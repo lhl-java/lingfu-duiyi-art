@@ -1,0 +1,51 @@
+{
+  "id": "ctrl-023",
+  "variantId": "ctrl-023::locked",
+  "state": "locked",
+  "file": "delivery/ui/controls/avatar_frame--locked.png",
+  "sha256": "6286a7b6f4e43be3f377f6921259318acb51790fc50b4b34861a95131553120c",
+  "canvas": [
+    91,
+    91
+  ],
+  "derivedFrom": [
+    {
+      "path": "delivery/ui/controls/avatar_frame--normal.png",
+      "sha256": "920d271ede006157ef337f2467f666d5189f5ee9d7ec4d0cde9ac5626a35d945"
+    },
+    {
+      "path": "delivery/ui/icons/icon-046.png",
+      "sha256": "02844803d46c1908ac05601e955bb00d3a01d5a7b787fdd3aa1c7f8942977378"
+    }
+  ],
+  "operation": "painted_skin_composition_and_functional_state_derivation",
+  "steps": [
+    {
+      "operation": "aspect_preserving_downsample_and_composite",
+      "source": "delivery/ui/icons/icon-046.png",
+      "rect": [
+        22,
+        22,
+        45,
+        45
+      ]
+    }
+  ],
+  "newImageGeneration": false,
+  "noNativeHDGenerationClaim": true,
+  "borderLBRTPixels": null,
+  "pivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "coordinateOrigin": "top-left",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "containsDynamicText": false,
+  "artAcceptance": "passed_static_control_state_review_pending_unity",
+  "unityValidation": "not_started",
+  "recordedAt": "2026-10-30T19:52:20.079563+00:00",
+  "qaRecord": "qa/controls/control-acceptance.json"
+}

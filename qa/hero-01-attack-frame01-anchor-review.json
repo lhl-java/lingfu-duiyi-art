@@ -1,0 +1,37 @@
+{
+  "schema": "lingfu-duiyi.action-anchor-review.v1",
+  "reviewDate": "2026-10-29",
+  "entityId": "hero-01",
+  "actionId": "attack",
+  "view": "front3q",
+  "reviewedInputs": [
+    "art/characters/hero-01-master-v1.png",
+    "animations/hero-01/front3q/attack/source/frame-01-v1.png"
+  ],
+  "method": "实际查看母图与准备帧；Pillow/NumPy读取Alpha测量包围盒和底部，不对图像做修改",
+  "nativeCanvasBoth": [1254, 1254],
+  "measurements": {
+    "alphaBBoxThreshold": 32,
+    "bboxConvention": "left,top,rightExclusive,bottomExclusive; source pixels; origin top-left",
+    "masterAlphaBBox": [100, 38, 1168, 1207],
+    "frame01AlphaBBox": [76, 108, 1205, 1174],
+    "opaqueThreshold": 128,
+    "masterBottomOpaqueRow0Based": 1205,
+    "frame01BottomOpaqueRow0Based": 1172,
+    "baselineDeltaPx": 33
+  },
+  "visualObservation": "准备帧保留深棕高束发、玉绿米白金边服装、桃木剑和红穗，头部尺度目测接近母图；下蹲、左脚展开和抬剑造成整体包围盒高度缩短，不能据bbox高度将其放大约10%。剑尖与发带均在画布内。",
+  "suggestionOnly": {
+    "fixedSourceCanvas": [1254, 1254],
+    "sourceAnchor": [627, 1206],
+    "unityPivotNormalized": [0.5, 0.03827751196172249],
+    "frame01Scale": 1,
+    "frame01TranslationPixelsSuggested": [0, 33],
+    "coordinateOrigin": "source top-left,+x right,+y down,pixels",
+    "basis": "保持母版脚面基准与画布中央固定原点；保留横向开步及身体运动。后续帧若用frame01同一参考脚面1173生成，可共用同一个(0,+33)变换。",
+    "constraints": "不得逐帧按Alpha bbox缩放、裁切或强制吸附双脚中点；后续迈步、跳跃和攻击伸展保留真实运动。全部帧完成后按同一动作包络一次确定变换。"
+  },
+  "transformationApplied": false,
+  "acceptance": "single_preparation_frame_review_only",
+  "notProven": ["完整6帧普通攻击", "逐帧身份稳定", "攻击节奏", "收势", "全动作Alpha边缘", "Unity运行"]
+}

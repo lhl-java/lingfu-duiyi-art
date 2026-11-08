@@ -1,0 +1,60 @@
+{
+  "cardId": "collectible-f03-spell-08",
+  "name": "九转归元",
+  "brief": "A return-to-origin elixir spell: a single luminous pearl above a round sage-green tripod furnace, surrounded by nine small warm-gold light pearls arranged in a spacious circular orbit and a broad gentle jade spiral, returning energy toward the central pearl. Serene powerful alchemy, readable clean composition, no text.",
+  "formalOutputPath": "delivery/cards/art/collectible-f03-spell-08.png",
+  "resourceId": "card-collectible-f03-spell-08",
+  "type": "spell",
+  "factionId": "f03",
+  "version": 3,
+  "target": "art/cards/collectible-f03-spell-08-v3.png",
+  "promptFile": "prompts/continuation/collectible-f03-spell-08-v3.txt",
+  "prompt": "Use case: precise-object-edit. Revise this ONE finished square card illustration for 灵符对弈. Image 1 is the actual current illustration to repair. Images 2 and 3 are primary Daoist chibi hand-painted style references only. Preserve the exact subject identity, face, colors, clothes, props, species and fine hand-painted finish of image 1 except the targeted changes below. Repaint a wider view with the entire focal subject and every physical attachment inside generous 12 percent margins on all four sides. Native square opaque PNG. All wing tips, beak, feet, sword tips and tassels must be fully visible and separated from the image edges. Do not merely enlarge the existing pixels; paint the newly visible detail and environment coherently. No text, no UI frame, no letters or numbers, no sheet, no watermark. Targeted change: Make only ONE very small local change. This input has EIGHT small golden pearls around the one larger central pearl. Preserve all eight existing small pearls and preserve the large central pearl. ADD EXACTLY ONE more small golden pearl in the empty gap between the bottom pearl and the lower-right pearl, near image coordinate (735,535) on the 1254-square input. It should match their size and glow, be separately countable without overlapping, and sit naturally on the orbital light. After editing there must be NINE small pearls plus ONE larger central pearl. Keep the rest of the whole image unchanged. Do not replace the ring, do not remove or move existing pearls.",
+  "references": [
+    "art/cards/collectible-f03-spell-08-v2.png",
+    "references/art/mail-ui.png",
+    "references/art/team-ui.png"
+  ],
+  "transparent": false,
+  "preparedAt": "2026-10-30T14:43:07.161332+00:00",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "policyRead": [
+    {
+      "path": "D:\\work\\image\\AGENTS.md",
+      "sha256": "b247ee3eda4d04bc367ca6c36ed220a4ca54eb4179aa573df57f357861e63d6b"
+    },
+    {
+      "path": "D:\\work\\image\\docs\\IMAGE_MODEL_POLICY.md",
+      "sha256": "5f1ee419193e5e9ef9db5b651508f4e558523238c8ca5f49d75f5d9453b3bc02"
+    },
+    {
+      "path": "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\config\\image-generation.json",
+      "sha256": "284efd4945db0107b8aebe15ec3f1fcd88ee967f24f041e950ba8df099e80712"
+    }
+  ],
+  "revisionOf": {
+    "path": "art/cards/collectible-f03-spell-08-v2.png",
+    "sha256": "0bdb469f06a32cecdd649f35855deeb79290f008ee61c13836532a9b487cb889"
+  }
+}

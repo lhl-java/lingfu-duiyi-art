@@ -1,0 +1,59 @@
+{
+  "cardId": "collectible-f01-spell-01",
+  "name": "清风一剑",
+  "brief": "A single brilliant jade-green crescent sword stroke sweeping diagonally from lower left to upper right through clear air above a bamboo courtyard stone path. A small complete peachwood jian at the origin of the stroke, a few bright cut leaves and soft ivory wind ribbons; one decisive clean attack moment, strong readable silhouette. No human is necessary, no enemy wounds or gore.",
+  "formalOutputPath": "delivery/cards/art/collectible-f01-spell-01.png",
+  "resourceId": "card-collectible-f01-spell-01",
+  "type": "spell",
+  "factionId": "f01",
+  "version": 1,
+  "target": "art/cards/collectible-f01-spell-01-v1.png",
+  "promptFile": "prompts/continuation/collectible-f01-spell-01-v1.txt",
+  "prompt": "Create ONE original finished square full-bleed card ILLUSTRATION for 灵符对弈. Reference images 1 and 2 are actual primary hand-painted Daoist chibi style guides: jade green, teal, ivory silk, fine warm-gold craft, rounded ruyi clouds, soft detailed painting. Do not reproduce their UI, text, old title, business data or existing identities. Reference image 3 is only this project's already accepted rendering finish, not a subject to copy. Characters have expressive big heads and short bodies with distinct age/face/body/clothing; creatures remain their intended species and anatomically coherent. Use a single clear focal subject inside the central 70 percent with complete extremities, hands, feet, tails, wings and weapon tips all inside an 8 percent margin. Softly receding appropriate environment with clean value separation and gentle daylight. Spells depict the actual magical scene; relics depict one detailed magical object. No UI/card border/title/ribbon/caption/text/letters/numbers/written runes/logo/watermark, no multi-panel or sheet, photorealism, pixel art, plastic 3D rendering or blur. Opaque square PNG, desired native1536 square, minimum1024 square, never upscale. New subject: A single brilliant jade-green crescent sword stroke sweeping diagonally from lower left to upper right through clear air above a bamboo courtyard stone path. A small complete peachwood jian at the origin of the stroke, a few bright cut leaves and soft ivory wind ribbons; one decisive clean attack moment, strong readable silhouette. No human is necessary, no enemy wounds or gore.",
+  "references": [
+    "references/art/mail-ui.png",
+    "references/art/team-ui.png",
+    "art/cards/collectible-f01-minion-01-v1.png"
+  ],
+  "transparent": false,
+  "policyRead": [
+    {
+      "file": "D:\\work\\image\\AGENTS.md",
+      "sha256": "b247ee3eda4d04bc367ca6c36ed220a4ca54eb4179aa573df57f357861e63d6b",
+      "charactersRead": 4643
+    },
+    {
+      "file": "D:\\work\\image\\docs\\IMAGE_MODEL_POLICY.md",
+      "sha256": "5f1ee419193e5e9ef9db5b651508f4e558523238c8ca5f49d75f5d9453b3bc02",
+      "charactersRead": 3922
+    },
+    {
+      "file": "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\config\\image-generation.json",
+      "sha256": "284efd4945db0107b8aebe15ec3f1fcd88ee967f24f041e950ba8df099e80712",
+      "charactersRead": 737
+    }
+  ],
+  "preparedAt": "2026-10-30T03:52:37.223227+00:00",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  }
+}

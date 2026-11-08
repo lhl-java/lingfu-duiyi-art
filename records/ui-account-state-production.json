@@ -1,0 +1,585 @@
+{
+  "recordedAt": "2026-11-04T16:47:36.192927+00:00",
+  "screens": 9,
+  "states": 34,
+  "outputs": [
+    {
+      "id": "ui-001::default",
+      "file": "delivery/ui/screens/startup.png",
+      "sha256": "daf8dee3396686aca1e5ebd6d8943531d577ff6f40ee70d47118b38376c71d91",
+      "layout": "delivery/ui/screens/startup.layout.json",
+      "source": "art/ui/account/ui-001--default.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-01"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-002::checking",
+      "file": "delivery/ui/screens/updater--checking.png",
+      "sha256": "c58cfb9ce5cf167f65ea861e32e1d811d69e3bf572790510b8935bd042c97644",
+      "layout": "delivery/ui/screens/updater--checking.layout.json",
+      "source": "art/ui/account/ui-002--checking.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-03"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-002::complete",
+      "file": "delivery/ui/screens/updater--complete.png",
+      "sha256": "2ae11efdac608df7ba73f40bd89cf8f99c3fee21b43a6e2a7d441e5cee3dc4c0",
+      "layout": "delivery/ui/screens/updater--complete.layout.json",
+      "source": "art/ui/account/ui-002--complete.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-03"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-002::maintenance",
+      "file": "delivery/ui/screens/updater--maintenance.png",
+      "sha256": "ea5a87514703acbf8be5110560ed1551bad0594e5c382c80c4cce9a1faee6a45",
+      "layout": "delivery/ui/screens/updater--maintenance.layout.json",
+      "source": "art/ui/account/ui-002--maintenance.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-03"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-002::network_error",
+      "file": "delivery/ui/screens/updater--network_error.png",
+      "sha256": "367b5f564dca135604647c86a8342e5cb6994d125a290981e3aee8bdcfcfe68b",
+      "layout": "delivery/ui/screens/updater--network_error.layout.json",
+      "source": "art/ui/account/ui-002--network_error.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-03"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-002::progress",
+      "file": "delivery/ui/screens/updater--progress.png",
+      "sha256": "062a053ac62df26f6b55ad0519350f396a2ce5636c543392ccdbd79eadf6aca7",
+      "layout": "delivery/ui/screens/updater--progress.layout.json",
+      "source": "art/ui/account/ui-002--progress.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-03"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-002::unsupported",
+      "file": "delivery/ui/screens/updater--unsupported.png",
+      "sha256": "b60b52927af3a3a5c10833b5be3c0b6156aa1ef7e7554403c38d86294954c108",
+      "layout": "delivery/ui/screens/updater--unsupported.layout.json",
+      "source": "art/ui/account/ui-002--unsupported.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-03"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-003::empty",
+      "file": "delivery/ui/screens/announcement--empty.png",
+      "sha256": "c27c1cada05eea8b6415cc925037df2da341c9a3a4258d2bcac86df0e7b28b6b",
+      "layout": "delivery/ui/screens/announcement--empty.layout.json",
+      "source": "art/ui/account/ui-003--empty.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-003::error",
+      "file": "delivery/ui/screens/announcement--error.png",
+      "sha256": "4d579dfc9b9f9c79f3f6fea51b7e955888ed9b93c66421c72c8f0d8e02bfe047",
+      "layout": "delivery/ui/screens/announcement--error.layout.json",
+      "source": "art/ui/account/ui-003--error.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-003::list",
+      "file": "delivery/ui/screens/announcement--list.png",
+      "sha256": "e748d47c2396e1385266978376494558db91c5a2d9b9d8346025d7f1f2feab37",
+      "layout": "delivery/ui/screens/announcement--list.layout.json",
+      "source": "art/ui/account/ui-003--list.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-003::selected",
+      "file": "delivery/ui/screens/announcement--selected.png",
+      "sha256": "e748d47c2396e1385266978376494558db91c5a2d9b9d8346025d7f1f2feab37",
+      "layout": "delivery/ui/screens/announcement--selected.layout.json",
+      "source": "art/ui/account/ui-003--selected.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-004::agreement_required",
+      "file": "delivery/ui/screens/login--agreement_required.png",
+      "sha256": "a37815a421987d6b26618f0a2b8e9e0897d822846f59073646aebdb507725c2c",
+      "layout": "delivery/ui/screens/login--agreement_required.layout.json",
+      "source": "art/ui/account/ui-004--agreement_required.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-01"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-004::default",
+      "file": "delivery/ui/screens/login.png",
+      "sha256": "7e046ee593b1947a7dbc50686516e209d24172c7aa1f79182ff2dbf93d41eb7f",
+      "layout": "delivery/ui/screens/login.layout.json",
+      "source": "art/ui/account/ui-004--default.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-01"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-004::failure",
+      "file": "delivery/ui/screens/login--failure.png",
+      "sha256": "370fada7ddf229189c668da7a9f67fae1be8d9f6976fb747c82167cc6a76c31a",
+      "layout": "delivery/ui/screens/login--failure.layout.json",
+      "source": "art/ui/account/ui-004--failure.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-01"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-004::submitting",
+      "file": "delivery/ui/screens/login--submitting.png",
+      "sha256": "521e4bfa6dcae9c1be248bf3b0c9d393b9ffae7b2c1725901fb403c55ee249e2",
+      "layout": "delivery/ui/screens/login--submitting.layout.json",
+      "source": "art/ui/account/ui-004--submitting.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-01"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-005::list",
+      "file": "delivery/ui/screens/region--list.png",
+      "sha256": "fe9bb7c128b27873ea5b94203d75463b5805699878442622a1125273dadc4a19",
+      "layout": "delivery/ui/screens/region--list.layout.json",
+      "source": "art/ui/account/ui-005--list.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-005::maintenance",
+      "file": "delivery/ui/screens/region--maintenance.png",
+      "sha256": "670f0c8b3832afc676363a616cbc02e06ec429165078eeb70251ce222f21e04c",
+      "layout": "delivery/ui/screens/region--maintenance.layout.json",
+      "source": "art/ui/account/ui-005--maintenance.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-005::selected",
+      "file": "delivery/ui/screens/region--selected.png",
+      "sha256": "024b5dd2b8c7e3b9c019d0720587699b3fa52eb5c45219d997899441f16a4ccf",
+      "layout": "delivery/ui/screens/region--selected.layout.json",
+      "source": "art/ui/account/ui-005--selected.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-006::avatar_select",
+      "file": "delivery/ui/screens/profile_create--avatar_select.png",
+      "sha256": "f9b4a6241d8ab064879b20a22c46b931d87f9fd3ea5d63586df0766d0cef93da",
+      "layout": "delivery/ui/screens/profile_create--avatar_select.layout.json",
+      "source": "art/ui/account/ui-006--avatar_select.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-006::confirm",
+      "file": "delivery/ui/screens/profile_create--confirm.png",
+      "sha256": "96150c65147d7620d0da24e54c4a7466091baec26e62413ceaa071f9b3fcdd24",
+      "layout": "delivery/ui/screens/profile_create--confirm.layout.json",
+      "source": "art/ui/account/ui-006--confirm.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-006::editing",
+      "file": "delivery/ui/screens/profile_create--editing.png",
+      "sha256": "67a65909a1d2b344264b4977445261911087619ba626ba0fbc88faac8f04eb99",
+      "layout": "delivery/ui/screens/profile_create--editing.layout.json",
+      "source": "art/ui/account/ui-006--editing.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-006::invalid_name",
+      "file": "delivery/ui/screens/profile_create--invalid_name.png",
+      "sha256": "904bb1079d71c212425145df20ab354abd58c9c00cecbe7a17e177a38d7c14bc",
+      "layout": "delivery/ui/screens/profile_create--invalid_name.layout.json",
+      "source": "art/ui/account/ui-006--invalid_name.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-006::success",
+      "file": "delivery/ui/screens/profile_create--success.png",
+      "sha256": "7e73a1b5216c4fbd65404583bfb5ed04d31c638d56c0624ec351e6493a3cacbd",
+      "layout": "delivery/ui/screens/profile_create--success.layout.json",
+      "source": "art/ui/account/ui-006--success.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-007::avatar_select",
+      "file": "delivery/ui/screens/profile--avatar_select.png",
+      "sha256": "61dbd8d1ddc0db71daec184997ce50ba555cfd2ca96837f149f56efa77d508d6",
+      "layout": "delivery/ui/screens/profile--avatar_select.layout.json",
+      "source": "art/ui/account/ui-007--avatar_select.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-007::default",
+      "file": "delivery/ui/screens/profile.png",
+      "sha256": "99ab9402ffce884dbe3c7351b7191c13a4723ce91ab23c15228a94ca3696b7f5",
+      "layout": "delivery/ui/screens/profile.layout.json",
+      "source": "art/ui/account/ui-007--default.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-007::edit",
+      "file": "delivery/ui/screens/profile--edit.png",
+      "sha256": "8be85dd021ec017abbe640cda5744e07c4fae7d18cfec15d13cff4c58a8c672f",
+      "layout": "delivery/ui/screens/profile--edit.layout.json",
+      "source": "art/ui/account/ui-007--edit.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-007::error",
+      "file": "delivery/ui/screens/profile--error.png",
+      "sha256": "d0da6c49b9d83e848b0742fdacfda1e7498509120e96e7c21ad1fb7fcfc23d05",
+      "layout": "delivery/ui/screens/profile--error.layout.json",
+      "source": "art/ui/account/ui-007--error.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-008::default",
+      "file": "delivery/ui/screens/hall.png",
+      "sha256": "173edb8839a06be93a90fc2620bd8119665c021237b86382f0d2b481def98a67",
+      "layout": "delivery/ui/screens/hall.layout.json",
+      "source": "art/ui/account/ui-008--default.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-02"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-008::new_player",
+      "file": "delivery/ui/screens/hall--new_player.png",
+      "sha256": "eb6de20b9f8d06e04181dd7f8a351ec969e2b0f3591317c4ac8cfd879343223d",
+      "layout": "delivery/ui/screens/hall--new_player.layout.json",
+      "source": "art/ui/account/ui-008--new_player.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-02"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-008::reward_badge",
+      "file": "delivery/ui/screens/hall--reward_badge.png",
+      "sha256": "a8dde2da5d9f61e03bc026f13a966c05dbf8c1d430e8beedf0e2168ab5c72bfb",
+      "layout": "delivery/ui/screens/hall--reward_badge.layout.json",
+      "source": "art/ui/account/ui-008--reward_badge.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-02"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-009::list",
+      "file": "delivery/ui/screens/hero_select--list.png",
+      "sha256": "04f0578f633bdb462304fdc24a107525b1dd9378c54deeee87f2f4d3bb50178e",
+      "layout": "delivery/ui/screens/hero_select--list.layout.json",
+      "source": "art/ui/account/ui-009--list.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-009::locked",
+      "file": "delivery/ui/screens/hero_select--locked.png",
+      "sha256": "73b5a00f1c30a6e4ac7c557dc6ac36709f4cead2fdd2e9f6f145d123fc365dc3",
+      "layout": "delivery/ui/screens/hero_select--locked.layout.json",
+      "source": "art/ui/account/ui-009--locked.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-009::selected",
+      "file": "delivery/ui/screens/hero_select--selected.png",
+      "sha256": "bf4fb1300b0c8fa054220315ba8191d2ebbdf1ccfbb2d86f072fddf5d4232e2a",
+      "layout": "delivery/ui/screens/hero_select--selected.layout.json",
+      "source": "art/ui/account/ui-009--selected.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-009::unlock_detail",
+      "file": "delivery/ui/screens/hero_select--unlock_detail.png",
+      "sha256": "bb0e52d3e8c2226509cbccea24d5e50f5d12825be36df49beeb2102cedb4db28",
+      "layout": "delivery/ui/screens/hero_select--unlock_detail.layout.json",
+      "source": "art/ui/account/ui-009--unlock_detail.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    }
+  ],
+  "artAcceptance": "see_per_state_native_art_dependencies",
+  "processing": "Painted sources plus independent licensed text and technical layout; not new model art.",
+  "allGameArtComplete": false,
+  "businessLogicImplemented": false,
+  "unityValidated": false,
+  "layoutAcceptance": "accepted_static_layouts"
+}

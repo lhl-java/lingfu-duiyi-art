@@ -1,0 +1,687 @@
+{
+  "screenId": "ui-033",
+  "state": "reveal",
+  "canvas": [
+    1920,
+    1080
+  ],
+  "coordinateOrigin": "top-left",
+  "units": "pixels",
+  "layers": [
+    {
+      "kind": "control",
+      "id": "ctrl-001",
+      "state": "default",
+      "rect": [
+        24,
+        24,
+        1872,
+        1032
+      ],
+      "file": "delivery/ui/controls/panel_main.png",
+      "borderLBRTPixels": [
+        96,
+        96,
+        96,
+        96
+      ]
+    },
+    {
+      "kind": "control",
+      "id": "ctrl-004",
+      "state": "default",
+      "rect": [
+        600,
+        27,
+        720,
+        125
+      ],
+      "file": "delivery/ui/controls/title_plaque.png",
+      "borderLBRTPixels": [
+        142.0,
+        29.0,
+        142.0,
+        35.0
+      ]
+    },
+    {
+      "kind": "painted_image",
+      "file": "delivery/branding/logo-horizontal.png",
+      "rect": [
+        1518,
+        40,
+        310,
+        125
+      ],
+      "actualPlacedRect": [
+        1523,
+        40,
+        300,
+        125
+      ],
+      "aspectPreserved": true,
+      "upscaled": false
+    },
+    {
+      "kind": "control",
+      "id": "ctrl-006",
+      "state": "normal",
+      "rect": [
+        54,
+        52,
+        100,
+        66
+      ],
+      "file": "delivery/ui/controls/button_secondary--normal.png",
+      "borderLBRTPixels": [
+        45.0,
+        16.0,
+        45.0,
+        16.0
+      ]
+    },
+    {
+      "kind": "card",
+      "cardId": "collectible-f01-minion-01",
+      "rect": [
+        125,
+        330,
+        300,
+        400
+      ],
+      "textSeparateFromFormalFrame": true,
+      "previewValues": {
+        "cost": 1,
+        "attack": 1,
+        "health": 2,
+        "durability": 2,
+        "rarity": 1,
+        "rule": "登场：获得1点护身。",
+        "ruleLines": [
+          "登场：获得1点护身。"
+        ],
+        "craftDust": 40,
+        "disenchantDust": 5,
+        "previewOnly": true,
+        "notImplementedRules": true
+      }
+    },
+    {
+      "kind": "card",
+      "cardId": "collectible-f02-spell-01",
+      "rect": [
+        460,
+        330,
+        300,
+        400
+      ],
+      "textSeparateFromFormalFrame": true,
+      "previewValues": {
+        "cost": 1,
+        "attack": 1,
+        "health": 2,
+        "durability": 2,
+        "rarity": 1,
+        "rule": "使一个友方灵侍获得+2攻击。",
+        "ruleLines": [
+          "使一个友方灵侍",
+          "获得+2攻击。"
+        ],
+        "craftDust": 40,
+        "disenchantDust": 5,
+        "previewOnly": true,
+        "notImplementedRules": true
+      }
+    },
+    {
+      "kind": "card",
+      "cardId": "collectible-f03-relic-01",
+      "rect": [
+        795,
+        330,
+        300,
+        400
+      ],
+      "textSeparateFromFormalFrame": true,
+      "previewValues": {
+        "cost": 1,
+        "attack": 1,
+        "health": 2,
+        "durability": 2,
+        "rarity": 3,
+        "rule": "每回合首次出手时，获得1点护身。",
+        "ruleLines": [
+          "每回合首次出手时，",
+          "获得1点护身。"
+        ],
+        "craftDust": 40,
+        "disenchantDust": 5,
+        "previewOnly": true,
+        "notImplementedRules": true
+      }
+    },
+    {
+      "kind": "card",
+      "cardId": "collectible-neutral-minion-03",
+      "rect": [
+        1130,
+        330,
+        300,
+        400
+      ],
+      "textSeparateFromFormalFrame": true,
+      "previewValues": {
+        "cost": 3,
+        "attack": 2,
+        "health": 4,
+        "durability": 2,
+        "rarity": 1,
+        "rule": "登场：获得1点护身。",
+        "ruleLines": [
+          "登场：获得1点护身。"
+        ],
+        "craftDust": 40,
+        "disenchantDust": 5,
+        "previewOnly": true,
+        "notImplementedRules": true
+      }
+    },
+    {
+      "kind": "card",
+      "cardId": "collectible-neutral-spell-05",
+      "rect": [
+        1465,
+        330,
+        300,
+        400
+      ],
+      "textSeparateFromFormalFrame": true,
+      "previewValues": {
+        "cost": 5,
+        "attack": 3,
+        "health": 6,
+        "durability": 2,
+        "rarity": 1,
+        "rule": "使一个友方灵侍获得+2攻击。",
+        "ruleLines": [
+          "使一个友方灵侍",
+          "获得+2攻击。"
+        ],
+        "craftDust": 40,
+        "disenchantDust": 5,
+        "previewOnly": true,
+        "notImplementedRules": true
+      }
+    },
+    {
+      "kind": "control",
+      "id": "ctrl-006",
+      "state": "normal",
+      "rect": [
+        690,
+        940,
+        540,
+        70
+      ],
+      "file": "delivery/ui/controls/button_secondary--normal.png",
+      "borderLBRTPixels": [
+        45.0,
+        16.0,
+        45.0,
+        16.0
+      ]
+    },
+    {
+      "kind": "UI_opening_key_pose_only",
+      "animationAndFXDelivered": false,
+      "runtimePlayLogicImplemented": false
+    }
+  ],
+  "textLayers": [
+    {
+      "text": "灵符初现",
+      "rect": [
+        670,
+        48,
+        580,
+        70
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 44,
+      "weight": 600,
+      "color": "#fff0c4",
+      "align": "center",
+      "dynamic": true
+    },
+    {
+      "text": "返回",
+      "rect": [
+        54,
+        52,
+        100,
+        66
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 28,
+      "weight": 600,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true
+    },
+    {
+      "text": "云台牌包",
+      "rect": [
+        120,
+        185,
+        1380,
+        75
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 42,
+      "weight": 600,
+      "color": "#294d43",
+      "align": "left",
+      "dynamic": true
+    },
+    {
+      "text": "听风剑童",
+      "rect": [
+        207.5,
+        564.5,
+        135.0,
+        22.5
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 20.0,
+      "weight": 600,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true,
+      "renderedInCardPreview": true
+    },
+    {
+      "text": "1",
+      "rect": [
+        167.5,
+        386.25,
+        36.25,
+        35.0
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 33.0,
+      "weight": 600,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true,
+      "renderedInCardPreview": true
+    },
+    {
+      "text": "1",
+      "rect": [
+        160.0,
+        651.25,
+        42.5,
+        36.25
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 30.0,
+      "weight": 600,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true,
+      "renderedInCardPreview": true
+    },
+    {
+      "text": "2",
+      "rect": [
+        362.5,
+        651.25,
+        42.5,
+        36.25
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 30.0,
+      "weight": 600,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true,
+      "renderedInCardPreview": true
+    },
+    {
+      "text": "灵侍",
+      "rect": [
+        192.5,
+        601.25,
+        167.5,
+        58.75
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 22.5,
+      "weight": 400,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true,
+      "renderedInCardPreview": true
+    },
+    {
+      "text": "引雷符",
+      "rect": [
+        542.5,
+        564.5,
+        135.0,
+        22.5
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 20.0,
+      "weight": 600,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true,
+      "renderedInCardPreview": true
+    },
+    {
+      "text": "1",
+      "rect": [
+        502.5,
+        386.25,
+        36.25,
+        35.0
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 33.0,
+      "weight": 600,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true,
+      "renderedInCardPreview": true
+    },
+    {
+      "text": "法术",
+      "rect": [
+        527.5,
+        601.25,
+        167.5,
+        58.75
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 22.5,
+      "weight": 400,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true,
+      "renderedInCardPreview": true
+    },
+    {
+      "text": "玉葫芦",
+      "rect": [
+        877.5,
+        564.5,
+        135.0,
+        22.5
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 20.0,
+      "weight": 600,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true,
+      "renderedInCardPreview": true
+    },
+    {
+      "text": "1",
+      "rect": [
+        837.5,
+        386.25,
+        36.25,
+        35.0
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 33.0,
+      "weight": 600,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true,
+      "renderedInCardPreview": true
+    },
+    {
+      "text": "1",
+      "rect": [
+        830.0,
+        651.25,
+        42.5,
+        36.25
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 30.0,
+      "weight": 600,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true,
+      "renderedInCardPreview": true
+    },
+    {
+      "text": "2",
+      "rect": [
+        1032.5,
+        651.25,
+        42.5,
+        36.25
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 30.0,
+      "weight": 600,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true,
+      "renderedInCardPreview": true
+    },
+    {
+      "text": "法器",
+      "rect": [
+        862.5,
+        601.25,
+        167.5,
+        58.75
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 22.5,
+      "weight": 400,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true,
+      "renderedInCardPreview": true
+    },
+    {
+      "text": "送信雀",
+      "rect": [
+        1212.5,
+        564.5,
+        135.0,
+        22.5
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 20.0,
+      "weight": 600,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true,
+      "renderedInCardPreview": true
+    },
+    {
+      "text": "3",
+      "rect": [
+        1172.5,
+        386.25,
+        36.25,
+        35.0
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 33.0,
+      "weight": 600,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true,
+      "renderedInCardPreview": true
+    },
+    {
+      "text": "2",
+      "rect": [
+        1165.0,
+        651.25,
+        42.5,
+        36.25
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 30.0,
+      "weight": 600,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true,
+      "renderedInCardPreview": true
+    },
+    {
+      "text": "4",
+      "rect": [
+        1367.5,
+        651.25,
+        42.5,
+        36.25
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 30.0,
+      "weight": 600,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true,
+      "renderedInCardPreview": true
+    },
+    {
+      "text": "灵侍",
+      "rect": [
+        1197.5,
+        601.25,
+        167.5,
+        58.75
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 22.5,
+      "weight": 400,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true,
+      "renderedInCardPreview": true
+    },
+    {
+      "text": "云开见月",
+      "rect": [
+        1547.5,
+        564.5,
+        135.0,
+        22.5
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 20.0,
+      "weight": 600,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true,
+      "renderedInCardPreview": true
+    },
+    {
+      "text": "5",
+      "rect": [
+        1507.5,
+        386.25,
+        36.25,
+        35.0
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 33.0,
+      "weight": 600,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true,
+      "renderedInCardPreview": true
+    },
+    {
+      "text": "法术",
+      "rect": [
+        1532.5,
+        601.25,
+        167.5,
+        58.75
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 22.5,
+      "weight": 400,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true,
+      "renderedInCardPreview": true
+    },
+    {
+      "text": "灵符已现，愿你出牌从容",
+      "rect": [
+        470,
+        815,
+        980,
+        65
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 34,
+      "weight": 400,
+      "color": "#597267",
+      "align": "center",
+      "dynamic": true
+    },
+    {
+      "text": "查看结果",
+      "rect": [
+        690,
+        940,
+        540,
+        70
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 28,
+      "weight": 600,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true
+    }
+  ],
+  "actions": [
+    {
+      "label": "返回",
+      "rect": [
+        54,
+        52,
+        100,
+        66
+      ],
+      "controlId": "ctrl-006",
+      "state": "normal",
+      "nextDesignState": "ui-008::default",
+      "businessLogicImplemented": false
+    },
+    {
+      "label": "查看结果",
+      "rect": [
+        690,
+        940,
+        540,
+        70
+      ],
+      "controlId": "ctrl-006",
+      "state": "normal",
+      "nextDesignState": "ui-034::five_cards",
+      "businessLogicImplemented": false
+    }
+  ],
+  "font": "delivery/fonts/NotoSansSC-Variable.ttf",
+  "fontSha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+  "previewDataStatus": "original_art_layout_assumptions_not_account_or_implemented_game_data",
+  "businessLogicImplemented": false,
+  "unityValidated": false,
+  "dataBindingScope": "Dynamic selected objects and filters bind these independent text/image slots next stage. The static viewer navigates only exact pre-rendered examples, never silently substitutes another card or faction."
+}

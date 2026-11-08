@@ -1,0 +1,108 @@
+{
+  "schema": "lingfu-duiyi.image-generation.v1",
+  "file": "art/scenes/board-03-background-v1.png",
+  "assetId": "board-03-background",
+  "sceneName": "竹海丹房",
+  "sha256": "9f600c9953cb6e85d16c6c026c750bae6cbd32e3e5f459f6ba813cc72f6b696f",
+  "generatedAt": "2026-10-29T08:08:22.316434+00:00",
+  "native": {
+    "width": 1672,
+    "height": 941,
+    "format": "PNG",
+    "mode": "RGB"
+  },
+  "export": {
+    "width": 1672,
+    "height": 941,
+    "operation": "byte copy only; no crop, scale or upscale"
+  },
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "art_source": "host_image",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": false,
+    "promptFile": "prompts/board-03-background-v1.txt",
+    "referenced_image_paths": [
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\mail-ui.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\team-ui.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理，工具没有model/quality选择器，结果未披露可核实的实际型号和质量。",
+  "references": [
+    {
+      "path": "references/art/mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "role": "style only; no UI, text, characters or night lighting copied"
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "role": "style only; no UI, text, characters or night lighting copied"
+    }
+  ],
+  "evidence": {
+    "toolReceipt": "builtin image_gen result exec-92fddee7-a272-49aa-bc68-1a43cc61d33b.png; host returned output_hint only",
+    "builtinOutputPath": "C:\\Users\\luyua\\.codex\\generated_images\\01a186a1-32a2-70e0-bef4-e9914c6b1f88\\exec-92fddee7-a272-49aa-bc68-1a43cc61d33b.png",
+    "pngMetadataKeys": []
+  },
+  "acceptance": {
+    "technical": {
+      "pngDecodable": true,
+      "hashMatchesRecord": true,
+      "promptExists": true,
+      "actualNativeSize": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "requestedNativeMinimum": [
+        1920,
+        1080
+      ],
+      "nativeMinimumMet": false,
+      "noUpscale": true
+    },
+    "visual": {
+      "status": "reviewed_basic_style_and_clearance",
+      "method": "实际查看每次内置工具返回的完整原生成图",
+      "observation": "竹林、左上丹炉、右上丹房与瓶罐集中外围；丹炉烟气未进入中央，近边缘有竹叶影。",
+      "fullCardOverlayTest": "not_done",
+      "Unity": "not_tested"
+    },
+    "overall": "pending_native_resolution_and_card_overlay_review"
+  },
+  "deliveryScope": "background plate only; foreground, props, interactive table layers and runtime are not supplied by this image",
+  "generatedAtEvidence": "在宿主生成完成并复制到项目时记录；宿主没有单独返回精确生成时间字段。",
+  "remaining": [
+    "原生输出低于请求1920×1080，未放大；需按最终显示规格决定重绘或验收",
+    "14灵侍及上下英雄/完整HUD叠放待核实",
+    "独立foreground、props和table-layer未交付",
+    "Unity导入及运行未验证"
+  ]
+}

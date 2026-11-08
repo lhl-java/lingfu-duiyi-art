@@ -1,0 +1,101 @@
+{
+  "file": "art/cards/collectible-f03-spell-04-v1.png",
+  "sha256": "619f6a9fc8499c0e35511f13fda37a2c853e862b5d7147bdde5966288fa40ce5",
+  "generatedAt": "2026-10-30T11:06:42.929193+00:00",
+  "generatedAtEvidence": "host_output_file_creation_time_not_service_timestamp",
+  "recordedAt": "2026-10-30T11:06:43.610478+00:00",
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGB",
+  "format": "PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": false,
+    "referenced_image_paths": [
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\mail-ui.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\team-ui.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\art\\cards\\collectible-f03-minion-01-v1.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理，工具无型号/质量选择器且返回未披露实际值。",
+  "evidence": {
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a1869f-9c84-7523-af8f-8fd20927a3ed\\exec-3dc327fe-9927-4e75-8118-6c389abb71fb.png",
+    "resultId": "exec-3dc327fe-9927-4e75-8118-6c389abb71fb",
+    "returnedFields": [
+      "image_url",
+      "output_hint"
+    ]
+  },
+  "prompt": "prompts/continuation/collectible-f03-spell-04-v1.txt",
+  "promptSha256": "18b6e3aefea8ddd787fa36d9c5dc3d1db6d6fc8679902b858f31b89843a83005",
+  "references": [
+    {
+      "path": "references/art/mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "purpose": "style; exact role in prompt"
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "purpose": "style; exact role in prompt"
+    },
+    {
+      "path": "art/cards/collectible-f03-minion-01-v1.png",
+      "sha256": "bb780a9348ac4da8adab4366e504a444239f963c34a2dc6c8d6560259e057e6d",
+      "purpose": "style; exact role in prompt"
+    }
+  ],
+  "nativePixelsUnscaled": true,
+  "acceptance": "passed_static_card_art_review_pending_unity",
+  "policyRead": [
+    {
+      "file": "D:\\work\\image\\AGENTS.md",
+      "sha256": "b247ee3eda4d04bc367ca6c36ed220a4ca54eb4179aa573df57f357861e63d6b",
+      "charactersRead": 4643
+    },
+    {
+      "file": "D:\\work\\image\\docs\\IMAGE_MODEL_POLICY.md",
+      "sha256": "5f1ee419193e5e9ef9db5b651508f4e558523238c8ca5f49d75f5d9453b3bc02",
+      "charactersRead": 3922
+    },
+    {
+      "file": "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\config\\image-generation.json",
+      "sha256": "284efd4945db0107b8aebe15ec3f1fcd88ee967f24f041e950ba8df099e80712",
+      "charactersRead": 737
+    }
+  ],
+  "visualReview": {
+    "at": "2026-10-30T11:48:03.227269+00:00",
+    "method": "actual returned image visually inspected",
+    "note": "实看丹炉、炉门、火流完整，边缘手部正是简报指定的局部手，非错误人体截断。",
+    "battlefieldPortraitComplete": false,
+    "animationComplete": false
+  }
+}

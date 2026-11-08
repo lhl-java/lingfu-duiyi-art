@@ -1,0 +1,47 @@
+{
+  "file": "branding/logo-emblem-padded-v1.png",
+  "sha256": "551054ec2f786261686d1d5a7867c3c6ee926f6db66125ec5f6716cf087a4c09",
+  "processedAt": "2026-10-29T08:04:09.901329+00:00",
+  "width": 1410,
+  "height": 1391,
+  "format": "PNG",
+  "mode": "RGBA",
+  "type": "derived_logo",
+  "tool": "Pillow local composition",
+  "modelInvoked": false,
+  "derivedFrom": [
+    {
+      "file": "branding/logo-emblem-v1.png",
+      "sha256": "c22c929c95a9ff1063bc1bcf8fb83081f10d10ba0d2b4da0dcbdcd9fee09fec9",
+      "generationRecord": "branding/logo-emblem-v1.png.generation.json"
+    }
+  ],
+  "operations": [
+    {
+      "operation": "crop_outer_transparent_margin_and_pad",
+      "crop": [
+        0,
+        39,
+        1218,
+        1238
+      ],
+      "paddingEachSide": 96,
+      "scale": 1.0,
+      "note": "Canvas is larger through transparent padding; no added native image detail."
+    }
+  ],
+  "nativeGeneratedResolutionClaim": false,
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "bbox": [
+      96,
+      96,
+      1314,
+      1295
+    ],
+    "fullyTransparentPixels": 1072994
+  }
+}

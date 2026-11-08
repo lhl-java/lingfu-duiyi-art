@@ -1,0 +1,173 @@
+{
+  "assetId": "fx-006",
+  "name": "普通攻击命中",
+  "artSource": "host_image",
+  "source": {
+    "path": "art/fx/fx-006-sheet-v1.png",
+    "sha256": "300288444d238b91909e83845ff12e14e26360642ee6eba907935a9f2655c7a9",
+    "generationRecord": "art/fx/fx-006-sheet-v1.png.generation.json"
+  },
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "nativeCellCanvas": [
+    627,
+    627
+  ],
+  "atlas": "delivery/fx/attack/atlas.png",
+  "atlasSha256": "9025c51ec76b133a88325dcdc22d60f8878540382cd3c98e5814089ef94478bd",
+  "atlasCanvas": [
+    1024,
+    1024
+  ],
+  "frameCanvas": [
+    500,
+    500
+  ],
+  "pivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "coordinateOrigin": "top-left",
+  "frameCount": 4,
+  "durationsMs": [
+    60,
+    60,
+    90,
+    110
+  ],
+  "totalDurationMs": 320,
+  "loop": false,
+  "blend": "alpha",
+  "frames": [
+    {
+      "file": "delivery/fx/attack/frames/frame-01.png",
+      "sha256": "2be5fe23cb97c9fd7accc7331153282b786432cf73588ae0f5b4d8c00de47892",
+      "canvas": [
+        500,
+        500
+      ],
+      "sourceBox": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 222,
+      "visibleSourceBounds": [
+        222,
+        235,
+        400,
+        398
+      ],
+      "atlasRectTopLeft": [
+        8,
+        8,
+        500,
+        500
+      ],
+      "durationMs": 60,
+      "frameIndex": 0
+    },
+    {
+      "file": "delivery/fx/attack/frames/frame-02.png",
+      "sha256": "d125d52ee6a247c8081baf859002b36b2072a2f6323efc0360fbc96cc77114ba",
+      "canvas": [
+        500,
+        500
+      ],
+      "sourceBox": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "minimumNativeClearancePx": 70,
+      "visibleSourceBounds": [
+        70,
+        84,
+        550,
+        541
+      ],
+      "atlasRectTopLeft": [
+        516,
+        8,
+        500,
+        500
+      ],
+      "durationMs": 60,
+      "frameIndex": 1
+    },
+    {
+      "file": "delivery/fx/attack/frames/frame-03.png",
+      "sha256": "759af6194aec727e09c3680538f517321185033aff473c03ab65f0843c5008ca",
+      "canvas": [
+        500,
+        500
+      ],
+      "sourceBox": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "minimumNativeClearancePx": 101,
+      "visibleSourceBounds": [
+        115,
+        101,
+        524,
+        499
+      ],
+      "atlasRectTopLeft": [
+        8,
+        516,
+        500,
+        500
+      ],
+      "durationMs": 90,
+      "frameIndex": 2
+    },
+    {
+      "file": "delivery/fx/attack/frames/frame-04.png",
+      "sha256": "486f9f3e2f0f803c1d7af00a0fe698314f5ba56d245ff69a914265d2cfe139db",
+      "canvas": [
+        500,
+        500
+      ],
+      "sourceBox": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "minimumNativeClearancePx": 146,
+      "visibleSourceBounds": [
+        146,
+        148,
+        478,
+        464
+      ],
+      "atlasRectTopLeft": [
+        516,
+        516,
+        500,
+        500
+      ],
+      "durationMs": 110,
+      "frameIndex": 3
+    }
+  ],
+  "preview": {
+    "light": "previews/fx/attack-light.gif",
+    "dark": "previews/fx/attack-dark.gif"
+  },
+  "contactSheet": "qa/resumed-art/fx-006-light-dark.jpg",
+  "artAcceptance": "passed_fx_sequence_visual_and_playback_review",
+  "unityValidation": "not_started",
+  "review": {
+    "at": "2026-11-04T16:52:19.182627+00:00",
+    "note": "明暗底逐帧与本地浏览器实际播放通过。四个独立阶段表现聚力、斩弧、命中及消散，320毫秒单次播放。",
+    "playbackEvidence": "qa/resumed-art/fx-browser-playback.json"
+  }
+}

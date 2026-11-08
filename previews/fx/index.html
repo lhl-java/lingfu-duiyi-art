@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>灵符对弈 · 特效检视</title>
+<style>
+  body { margin: 32px auto; max-width: 920px; padding: 0 18px; font: 16px system-ui; background: #eee6d4; color: #123c36; }
+  main { display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 16px; }
+  section { padding: 14px; background: #f9f4e6; border: 1px solid #ad986b; border-radius: 14px; }
+  img { width: 100%; max-width: 232px; aspect-ratio: 1; object-fit: contain; }
+</style>
+<h1>灵符对弈 · 特效检视</h1>
+<p>预览以交付时序连续重播。游戏中的每次触发播放一遍。</p>
+<main>
+  <section><h2>普通攻击命中</h2><p>四帧，320毫秒</p>
+    <img src="attack-light.gif" alt="普通攻击命中浅底">
+    <img src="attack-dark.gif" alt="普通攻击命中深底">
+  </section>
+  <section><h2>回春治疗</h2><p>四帧，480毫秒</p>
+    <img src="heal-light.gif" alt="回春治疗浅底">
+    <img src="heal-dark.gif" alt="回春治疗深底">
+  </section>
+</main>
+</html>

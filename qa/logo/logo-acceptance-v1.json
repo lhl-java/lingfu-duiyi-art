@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "project": "灵符对弈",
+  "reviewed_on": "2026-10-29",
+  "reviewed_by": "Codex visual inspection of actual generated outputs and light/dark composites",
+  "status": "not_finally_accepted_edge_refinement_required",
+  "all_logo_requirements_accepted": false,
+  "identity_and_layout_review": "passed_with_known_edge_issue",
+  "checks": {
+    "chinese_title": {"expected":"灵符对弈","status":"visually_readable","evidence":["branding/logo-wordmark-v1.png","qa/logo/logo-320px-light-v1.png","qa/logo/logo-320px-dark-v1.png"]},
+    "independent_wordmark": {"status":"produced","file":"branding/logo-wordmark-v1.png","native_size":[1774,887]},
+    "independent_emblem": {"status":"produced","file":"branding/logo-emblem-v1.png","native_size":[1254,1254]},
+    "transparent_rgba": {"status":"passed_pixel_verification","alpha_extrema":[0,255],"note":"True alpha; no checkerboard painted into background"},
+    "native_detail_claim": {"status":"passed","note":"AI native outputs retained; larger padded canvases and composed exports explicitly marked derivatives, no source pixel upscaling"},
+    "layout_variants": {"status":"produced","horizontal":[1920,800],"compact":[1280,1280],"source":"independent generated emblem and wordmark"},
+    "light_dark_backgrounds": {"status":"actually_viewed","evidence":"qa/logo/logo-display-review-v1.png"},
+    "320px_recognition": {"status":"readable_in_static_preview","note":"320px combined logo readable in actual-size files; does not imply all edge defects are fixed"},
+    "edge_cleanliness": {"status":"failed_pending_refinement","issue":"Small yellow/red specks and fine colored fringe around some native contours; not clean. Derivatives inherit source artifacts."},
+    "source_margin": {"status":"requires_padded_or_recomposed_variant","issue":"Low-alpha pixels in combined source and emblem approach canvas edge; no missing major ornament seen, but native 8% safe margin was not met."},
+    "placement": {"status":"diagrams_produced_not_complete_screens","evidence":["qa/logo/logo-placement-startup-v1.png","qa/logo/logo-placement-login-v1.png","qa/logo/logo-placement-loading-v1.png"]},
+    "provenance": {"status":"recorded","note":"Actual model/quality null; file creation timestamp evidence, not service timestamp"},
+    "unity_validation": {"status":"not_performed"}
+  },
+  "open_issues": [
+    {"id":"LOGO-EDGE-001","severity":"required_before_final_acceptance","next_action":"AI edit contour fringe without changing correct glyphs and emblem identity; inspect over light/dark at native and intended display sizes"},
+    {"id":"LOGO-ENGINE-001","severity":"next_phase","next_action":"Verify actual Unity alpha import, compression, display scale, Pivot and device resolution"}
+  ],
+  "not_claimed": ["clean_alpha_edges","service_generation_timestamp","confirmed_actual_sunburst_max","native_2048px_output","complete_login_or_loading_screen","Unity_import_success","whole_game_art_complete"]
+}

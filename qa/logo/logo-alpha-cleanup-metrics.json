@@ -1,0 +1,99 @@
+{
+  "threshold": 8,
+  "modelInvoked": false,
+  "results": [
+    {
+      "file": "delivery/branding/logo-horizontal-clean-v1.png",
+      "size": [
+        1774,
+        887
+      ],
+      "operation": "low_alpha_residue_cleanup",
+      "alphaThresholdInclusive": 8,
+      "rule": "if source alpha <= 8 then output alpha = 0; otherwise unchanged",
+      "changedNonzeroAlphaPixels": 50544,
+      "rgbBytesIdentical": true,
+      "alphaAboveThresholdIdentical": true,
+      "resized": false,
+      "beforeAlphaBBox": [
+        0,
+        23,
+        1773,
+        887
+      ],
+      "afterAlphaBBox": [
+        19,
+        160,
+        1760,
+        730
+      ],
+      "maximumRemovedOpacity": 0.03137254901960784,
+      "reason": "Obvious red/near-pure-yellow contour residue was measured primarily at alpha 1-3; threshold 8 removes faint residue without eroding opaque or soft body contours."
+    },
+    {
+      "file": "delivery/branding/logo-wordmark-clean-v1.png",
+      "size": [
+        1774,
+        887
+      ],
+      "operation": "low_alpha_residue_cleanup",
+      "alphaThresholdInclusive": 8,
+      "rule": "if source alpha <= 8 then output alpha = 0; otherwise unchanged",
+      "changedNonzeroAlphaPixels": 18336,
+      "rgbBytesIdentical": true,
+      "alphaAboveThresholdIdentical": true,
+      "resized": false,
+      "beforeAlphaBBox": [
+        51,
+        96,
+        1741,
+        827
+      ],
+      "afterAlphaBBox": [
+        59,
+        163,
+        1737,
+        797
+      ],
+      "maximumRemovedOpacity": 0.03137254901960784,
+      "reason": "Obvious red/near-pure-yellow contour residue was measured primarily at alpha 1-3; threshold 8 removes faint residue without eroding opaque or soft body contours."
+    },
+    {
+      "file": "delivery/branding/logo-emblem-clean-v1.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "operation": "low_alpha_residue_cleanup",
+      "alphaThresholdInclusive": 8,
+      "rule": "if source alpha <= 8 then output alpha = 0; otherwise unchanged",
+      "changedNonzeroAlphaPixels": 14787,
+      "rgbBytesIdentical": true,
+      "alphaAboveThresholdIdentical": true,
+      "resized": false,
+      "beforeAlphaBBox": [
+        0,
+        39,
+        1218,
+        1238
+      ],
+      "afterAlphaBBox": [
+        45,
+        79,
+        1182,
+        1193
+      ],
+      "maximumRemovedOpacity": 0.03137254901960784,
+      "reason": "Obvious red/near-pure-yellow contour residue was measured primarily at alpha 1-3; threshold 8 removes faint residue without eroding opaque or soft body contours."
+    }
+  ],
+  "wordmarkResidueProbe": {
+    "pureRedDefinition": "R>200,G<50,B<60,A>0",
+    "pureRedCount": 3897,
+    "pureRedMaxAlpha": 3,
+    "nearPureYellowDefinition": "R>225,G>225,B<30,A>0",
+    "nearPureYellowCount": 3848,
+    "nearPureYellowAboveAlpha8": 1,
+    "note": "One high-alpha gold pixel retained. No RGB-based color removal was performed."
+  }
+}

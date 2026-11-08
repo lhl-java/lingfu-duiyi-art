@@ -1,0 +1,39 @@
+{
+  "file": "qa/logo/logo-wordmark-edge-before-after-3x.png",
+  "sha256": "90dcd4df4edd1417d9aa2b7d4be0e904c056dda857230914db7843cd6b053ee7",
+  "processedAt": "2026-10-29T08:08:44.637554+00:00",
+  "width": 1520,
+  "height": 1210,
+  "format": "PNG",
+  "mode": "RGB",
+  "kind": "qa_edge_magnification",
+  "tool": "Pillow",
+  "modelInvoked": false,
+  "nativeGeneratedResolutionClaim": false,
+  "derivedFrom": [
+    {
+      "file": "branding/logo-wordmark-v1.png",
+      "sha256": "a546b75e4db7cc5529addb8e48e21ea83a039989282f519613af7feeddefc1b8",
+      "record": "branding/logo-wordmark-v1.png.generation.json"
+    },
+    {
+      "file": "delivery/branding/logo-wordmark-clean-v1.png",
+      "sha256": "b22b34995b1c9d4def70437a24daf8f7e8c94e7598d454366fd09ea17107c598",
+      "record": "delivery/branding/logo-wordmark-clean-v1.png.processing.json"
+    }
+  ],
+  "operations": [
+    {
+      "operation": "edge_crop_before_after_review",
+      "crop": [
+        350,
+        140,
+        590,
+        320
+      ],
+      "magnification": 3,
+      "filter": "NEAREST",
+      "note": "Inspection magnification only, never a native detail claim"
+    }
+  ]
+}

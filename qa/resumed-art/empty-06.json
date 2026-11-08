@@ -1,0 +1,59 @@
+{
+  "stagedAt": "2026-11-04T16:46:58.005168+00:00",
+  "proof": "qa/resumed-art/empty-06-light-dark.jpg",
+  "candidates": [
+    {
+      "id": "empty-06",
+      "processingRecord": "delivery/ui/empty/empty-06.png.processing.json",
+      "file": "delivery/ui/empty/empty-06.png",
+      "sha256": "3c901a70e290af1f612d251c590d76ee30a3de82d6818450e8feb3acdb34aef3",
+      "source": "art/ui/empty/empty-sheet-b-v2.png",
+      "generationRecord": "art/ui/empty/empty-sheet-b-v2.png.generation.json",
+      "derivedFrom": [
+        {
+          "path": "art/ui/empty/empty-sheet-b-v2.png",
+          "sha256": "9b2599d7bc410a877f1968efbbf800b1e18a349f4d3ce87ea9dad6ad04b99913",
+          "generationRecord": "art/ui/empty/empty-sheet-b-v2.png.generation.json"
+        }
+      ],
+      "sourceNativeSize": [
+        1254,
+        1254
+      ],
+      "canvas": [
+        512,
+        384
+      ],
+      "sheetSlice": [
+        627,
+        0,
+        627,
+        627
+      ],
+      "visibleCellBox": [
+        84,
+        131,
+        535,
+        516
+      ],
+      "sourceOffset": [
+        59,
+        24
+      ],
+      "fittedSize": [
+        394,
+        336
+      ],
+      "upscaled": false,
+      "operation": "native_sheet_slice_fit_and_padding",
+      "artAcceptance": "pending_light_dark_visual_review",
+      "unityValidation": "not_started"
+    }
+  ],
+  "artAcceptance": "accepted",
+  "visualReview": {
+    "at": "2026-11-04T16:47:34.109053+00:00",
+    "method": "native output and light/dark contact sheet visually inspected",
+    "note": "放大镜与空白玉签的剪影完整。返修去掉跨格光晕，明暗底通过。"
+  }
+}

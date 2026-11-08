@@ -1,0 +1,55 @@
+{
+  "status": "passed_browser_timing_and_preview_render_checks",
+  "checks": {
+    "allSixFramesObserved": true,
+    "nonLoopStoppedOnLastFrame": true,
+    "durationWithinOneBrowserFrame": true,
+    "impactWithinOneBrowserFrame": true,
+    "noScriptErrors": true,
+    "actualGifDisplayedDifferentPoses": true
+  },
+  "observedFrames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "measuredFinishMs": 665.5999999955297,
+  "impactEvents": [
+    {
+      "name": "impact",
+      "elapsedMs": 298.8999999955297
+    }
+  ],
+  "errors": [],
+  "screenshots": [
+    {
+      "file": "qa/hero01-browser/png-player-frame-0.png",
+      "sha256": "eed6d820fd380e262327096bc634f5540881d6d7defcb69ae4245c19c49ad700"
+    },
+    {
+      "file": "qa/hero01-browser/png-player-frame-3.png",
+      "sha256": "b854239fe64adde43abe5286e872c565fc0940830f3f3e31e7ccae146a575f78"
+    },
+    {
+      "file": "qa/hero01-browser/png-player-frame-5.png",
+      "sha256": "b8283a863ebf0e8995aff5719a7425106b14e725b6a050dfd7714d693daead3c"
+    },
+    {
+      "file": "qa/hero01-browser/actual-gif-playback-0.png",
+      "sha256": "bd9b8a3c1d0f99bdf55ac8b4ca0108db5cee3f270adc9ba01236e908a3f55c1c"
+    },
+    {
+      "file": "qa/hero01-browser/actual-gif-playback-1.png",
+      "sha256": "7843f617562c2998b84bc623ef66dd5b99433b5db9ac40f0ea30594c003d0017"
+    },
+    {
+      "file": "qa/hero01-browser/actual-gif-playback-2.png",
+      "sha256": "06ffbcb67c9c09879545a10200605bfac873937332ec78f97ebae232b35d689b"
+    }
+  ],
+  "scope": "Actual browser playback of the PNG keyframes and actual GIF image; not Unity runtime validation",
+  "recordedAt": "2026-10-29T11:59:54.830Z"
+}

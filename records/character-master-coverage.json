@@ -1,0 +1,2153 @@
+{
+  "recordedAt": "2026-11-04T16:52:18.327366+00:00",
+  "requiredEntities": 81,
+  "requiredMasters": 81,
+  "acceptedMasters": 13,
+  "unacceptedMasters": 68,
+  "newInventoryRowsAddedThisRun": [],
+  "gapRowsForExistingEntities": [
+    "master-collectible-f01-minion-01",
+    "master-collectible-f01-minion-02",
+    "master-collectible-f01-minion-03",
+    "master-collectible-f01-minion-04",
+    "master-collectible-f01-minion-05",
+    "master-collectible-f01-minion-06",
+    "master-collectible-f01-minion-07",
+    "master-collectible-f01-minion-08",
+    "master-collectible-f01-minion-09",
+    "master-collectible-f01-minion-10",
+    "master-collectible-f01-minion-11",
+    "master-collectible-f01-minion-12",
+    "master-collectible-f01-minion-13",
+    "master-collectible-f01-minion-14",
+    "master-collectible-f02-minion-01",
+    "master-collectible-f02-minion-02",
+    "master-collectible-f02-minion-03",
+    "master-collectible-f02-minion-04",
+    "master-collectible-f02-minion-05",
+    "master-collectible-f02-minion-06",
+    "master-collectible-f02-minion-07",
+    "master-collectible-f02-minion-08",
+    "master-collectible-f02-minion-09",
+    "master-collectible-f02-minion-10",
+    "master-collectible-f02-minion-11",
+    "master-collectible-f02-minion-12",
+    "master-collectible-f02-minion-13",
+    "master-collectible-f02-minion-14",
+    "master-collectible-f03-minion-01",
+    "master-collectible-f03-minion-02",
+    "master-collectible-f03-minion-03",
+    "master-collectible-f03-minion-04",
+    "master-collectible-f03-minion-05",
+    "master-collectible-f03-minion-06",
+    "master-collectible-f03-minion-07",
+    "master-collectible-f03-minion-08",
+    "master-collectible-f03-minion-09",
+    "master-collectible-f03-minion-10",
+    "master-collectible-f03-minion-11",
+    "master-collectible-f03-minion-12",
+    "master-collectible-f03-minion-13",
+    "master-collectible-f03-minion-14",
+    "master-collectible-neutral-minion-01",
+    "master-collectible-neutral-minion-02",
+    "master-collectible-neutral-minion-03",
+    "master-collectible-neutral-minion-04",
+    "master-collectible-neutral-minion-05",
+    "master-collectible-neutral-minion-06",
+    "master-collectible-neutral-minion-07",
+    "master-collectible-neutral-minion-08",
+    "master-collectible-neutral-minion-09",
+    "master-collectible-neutral-minion-10",
+    "master-collectible-neutral-minion-11",
+    "master-collectible-neutral-minion-12",
+    "master-collectible-neutral-minion-13",
+    "master-collectible-neutral-minion-14",
+    "master-collectible-neutral-minion-15",
+    "master-collectible-neutral-minion-16",
+    "master-collectible-neutral-minion-17",
+    "master-collectible-neutral-minion-18",
+    "master-token-01",
+    "master-token-02",
+    "master-token-03",
+    "master-token-04",
+    "master-token-05",
+    "master-token-06",
+    "master-token-07",
+    "master-token-08",
+    "master-token-09",
+    "master-token-10",
+    "master-token-11",
+    "master-token-12"
+  ],
+  "newCharactersAdded": 0,
+  "newImagesProduced": 0,
+  "entities": [
+    {
+      "entityId": "hero-01",
+      "name": "沈青岚",
+      "role": "hero",
+      "masterAssetId": "master-hero-01",
+      "requiredMasterFile": "delivery/characters/hero-01/master.png",
+      "artAcceptance": "accepted",
+      "formalFileExists": true,
+      "approvedForActions": true,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "cast",
+        "hurt",
+        "victory",
+        "defeat"
+      ],
+      "referenceCardArt": null
+    },
+    {
+      "entityId": "hero-02",
+      "name": "苏小铃",
+      "role": "hero",
+      "masterAssetId": "master-hero-02",
+      "requiredMasterFile": "delivery/characters/hero-02/master.png",
+      "artAcceptance": "accepted",
+      "formalFileExists": true,
+      "approvedForActions": true,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "cast",
+        "hurt",
+        "victory",
+        "defeat"
+      ],
+      "referenceCardArt": null
+    },
+    {
+      "entityId": "hero-03",
+      "name": "胡百草",
+      "role": "hero",
+      "masterAssetId": "master-hero-03",
+      "requiredMasterFile": "delivery/characters/hero-03/master.png",
+      "artAcceptance": "accepted",
+      "formalFileExists": true,
+      "approvedForActions": true,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "cast",
+        "hurt",
+        "victory",
+        "defeat"
+      ],
+      "referenceCardArt": null
+    },
+    {
+      "entityId": "enemy-01",
+      "name": "守门小道",
+      "role": "tutorial_enemy",
+      "masterAssetId": "master-enemy-01",
+      "requiredMasterFile": "delivery/characters/enemy-01/master.png",
+      "artAcceptance": "accepted",
+      "formalFileExists": true,
+      "approvedForActions": true,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "defeat"
+      ],
+      "referenceCardArt": null
+    },
+    {
+      "entityId": "enemy-02",
+      "name": "竹影剑客",
+      "role": "tutorial_enemy",
+      "masterAssetId": "master-enemy-02",
+      "requiredMasterFile": "delivery/characters/enemy-02/master.png",
+      "artAcceptance": "accepted",
+      "formalFileExists": true,
+      "approvedForActions": true,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "defeat"
+      ],
+      "referenceCardArt": null
+    },
+    {
+      "entityId": "enemy-03",
+      "name": "云铃符师",
+      "role": "tutorial_enemy",
+      "masterAssetId": "master-enemy-03",
+      "requiredMasterFile": "delivery/characters/enemy-03/master.png",
+      "artAcceptance": "accepted",
+      "formalFileExists": true,
+      "approvedForActions": true,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "defeat"
+      ],
+      "referenceCardArt": null
+    },
+    {
+      "entityId": "enemy-04",
+      "name": "赤炉药翁",
+      "role": "tutorial_enemy",
+      "masterAssetId": "master-enemy-04",
+      "requiredMasterFile": "delivery/characters/enemy-04/master.png",
+      "artAcceptance": "accepted",
+      "formalFileExists": true,
+      "approvedForActions": true,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "defeat"
+      ],
+      "referenceCardArt": null
+    },
+    {
+      "entityId": "enemy-05",
+      "name": "雷台守将",
+      "role": "tutorial_enemy",
+      "masterAssetId": "master-enemy-05",
+      "requiredMasterFile": "delivery/characters/enemy-05/master.png",
+      "artAcceptance": "accepted",
+      "formalFileExists": true,
+      "approvedForActions": true,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "defeat"
+      ],
+      "referenceCardArt": null
+    },
+    {
+      "entityId": "enemy-06",
+      "name": "星坛掌教",
+      "role": "tutorial_enemy",
+      "masterAssetId": "master-enemy-06",
+      "requiredMasterFile": "delivery/characters/enemy-06/master.png",
+      "artAcceptance": "accepted",
+      "formalFileExists": true,
+      "approvedForActions": true,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "defeat"
+      ],
+      "referenceCardArt": null
+    },
+    {
+      "entityId": "collectible-f01-minion-01",
+      "name": "听风剑童",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f01-minion-01",
+      "requiredMasterFile": "delivery/characters/collectible-f01-minion-01/master.png",
+      "artAcceptance": "accepted",
+      "formalFileExists": true,
+      "approvedForActions": true,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f01-minion-01",
+        "file": "delivery/cards/art/collectible-f01-minion-01.png",
+        "sha256": "c7c3ae88bc803cb1454493fbb39b292ba5f53215dedec2ea54c1200c4efe98c6",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f01-minion-02",
+      "name": "青竹剑客",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f01-minion-02",
+      "requiredMasterFile": "delivery/characters/collectible-f01-minion-02/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f01-minion-02",
+        "file": "delivery/cards/art/collectible-f01-minion-02.png",
+        "sha256": "8daf045aab95524a8e2d26149648ee2fa2974b520e684d9b9d6b8a8b2ce7c74a",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f01-minion-03",
+      "name": "松纹剑侍",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f01-minion-03",
+      "requiredMasterFile": "delivery/characters/collectible-f01-minion-03/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f01-minion-03",
+        "file": "delivery/cards/art/collectible-f01-minion-03.png",
+        "sha256": "23b3c8a4ff45fabc45e9c827ba5d28843e4264112c7acfb26cc00d3a24632aa0",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f01-minion-04",
+      "name": "踏云女侠",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f01-minion-04",
+      "requiredMasterFile": "delivery/characters/collectible-f01-minion-04/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f01-minion-04",
+        "file": "delivery/cards/art/collectible-f01-minion-04.png",
+        "sha256": "b3ecbb1b6f588b04009ef4c95345f57633231728b1ce3e592afa55b98de89e5f",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f01-minion-05",
+      "name": "桃木剑灵",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f01-minion-05",
+      "requiredMasterFile": "delivery/characters/collectible-f01-minion-05/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f01-minion-05",
+        "file": "delivery/cards/art/collectible-f01-minion-05.png",
+        "sha256": "f3fc61be75e5b6f8b2a12b369c024f85d57ea91538aaba10e161804d47fea978",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f01-minion-06",
+      "name": "归雁剑士",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f01-minion-06",
+      "requiredMasterFile": "delivery/characters/collectible-f01-minion-06/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f01-minion-06",
+        "file": "delivery/cards/art/collectible-f01-minion-06.png",
+        "sha256": "956086fec0abc7dc65b93a8e710e454a1ebbfb7184f168edc3d897ae33d3aef4",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f01-minion-07",
+      "name": "霜眉剑师",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f01-minion-07",
+      "requiredMasterFile": "delivery/characters/collectible-f01-minion-07/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f01-minion-07",
+        "file": "delivery/cards/art/collectible-f01-minion-07.png",
+        "sha256": "fb44b162496f1e93a86eeea91d0271bf1fc283b6e03543460661ab7932e9fea7",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f01-minion-08",
+      "name": "双剑小师妹",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f01-minion-08",
+      "requiredMasterFile": "delivery/characters/collectible-f01-minion-08/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f01-minion-08",
+        "file": "delivery/cards/art/collectible-f01-minion-08.png",
+        "sha256": "0339ca4abce68ce3eedc8a02d6c9800d54a234e39233892ebf25e44740ddc7dc",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f01-minion-09",
+      "name": "护山石狮",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f01-minion-09",
+      "requiredMasterFile": "delivery/characters/collectible-f01-minion-09/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f01-minion-09",
+        "file": "delivery/cards/art/collectible-f01-minion-09.png",
+        "sha256": "7e448c4b8b7c3197ab3e5ef4bbb11b4d6edbcff382a33995968f25232485e629",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f01-minion-10",
+      "name": "游峰剑鹤",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f01-minion-10",
+      "requiredMasterFile": "delivery/characters/collectible-f01-minion-10/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f01-minion-10",
+        "file": "delivery/cards/art/collectible-f01-minion-10.png",
+        "sha256": "cc51b6948e9cc09b9e488264a926a4d4f8cbc3aa790ee06bed917c9e7b02e320",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f01-minion-11",
+      "name": "藏锋老道",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f01-minion-11",
+      "requiredMasterFile": "delivery/characters/collectible-f01-minion-11/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f01-minion-11",
+        "file": "delivery/cards/art/collectible-f01-minion-11.png",
+        "sha256": "acbd8ca7a9936378f35c1f73d999c3de41631be244951af6e8dbfb95afbca7e1",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f01-minion-12",
+      "name": "晨星剑狐",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f01-minion-12",
+      "requiredMasterFile": "delivery/characters/collectible-f01-minion-12/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f01-minion-12",
+        "file": "delivery/cards/art/collectible-f01-minion-12.png",
+        "sha256": "4ff9ee613114bf86cd9328d8a820fcc094d6a556bf0a33877c646a638123500b",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f01-minion-13",
+      "name": "御风剑主",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f01-minion-13",
+      "requiredMasterFile": "delivery/characters/collectible-f01-minion-13/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f01-minion-13",
+        "file": "delivery/cards/art/collectible-f01-minion-13.png",
+        "sha256": "18e9123079571d7cc30732bf83298ef5e5695a63dea6025b826fb3d8c486b180",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f01-minion-14",
+      "name": "问心剑仙",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f01-minion-14",
+      "requiredMasterFile": "delivery/characters/collectible-f01-minion-14/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f01-minion-14",
+        "file": "delivery/cards/art/collectible-f01-minion-14.png",
+        "sha256": "9bcb94f93b1c166f1fb75f14eff601b7a6d982b03c118ce38c4f60d5e6073876",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f02-minion-01",
+      "name": "朱砂符童",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f02-minion-01",
+      "requiredMasterFile": "delivery/characters/collectible-f02-minion-01/master.png",
+      "artAcceptance": "accepted",
+      "formalFileExists": true,
+      "approvedForActions": true,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f02-minion-01",
+        "file": "delivery/cards/art/collectible-f02-minion-01.png",
+        "sha256": "4925bc487f9c735b451ebae59539d486446d8a89b87fcea99e2ee5a01498567c",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f02-minion-02",
+      "name": "摇铃小师妹",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f02-minion-02",
+      "requiredMasterFile": "delivery/characters/collectible-f02-minion-02/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f02-minion-02",
+        "file": "delivery/cards/art/collectible-f02-minion-02.png",
+        "sha256": "0e8fe76e7a9c06d98d5e27f479a9a806388a0c15748e513ae0b0b5235d36b514",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f02-minion-03",
+      "name": "巡山纸鹤",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f02-minion-03",
+      "requiredMasterFile": "delivery/characters/collectible-f02-minion-03/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f02-minion-03",
+        "file": "delivery/cards/art/collectible-f02-minion-03.png",
+        "sha256": "de43325155987eaee87315a835daf5c5ea6309abd0f26a724d5e3be2bb6d52ed",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f02-minion-04",
+      "name": "抱符灵狐",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f02-minion-04",
+      "requiredMasterFile": "delivery/characters/collectible-f02-minion-04/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f02-minion-04",
+        "file": "delivery/cards/art/collectible-f02-minion-04.png",
+        "sha256": "58804c8e655a2818ffa5909ee5432c7be43292df317838dc27038cc793054d14",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f02-minion-05",
+      "name": "云笺使者",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f02-minion-05",
+      "requiredMasterFile": "delivery/characters/collectible-f02-minion-05/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f02-minion-05",
+        "file": "delivery/cards/art/collectible-f02-minion-05.png",
+        "sha256": "7de79e0538e7ed8a9b65c267dde9b4f2027c951ffaa9e74dd1ed941969db2b34",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f02-minion-06",
+      "name": "墨眉判官",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f02-minion-06",
+      "requiredMasterFile": "delivery/characters/collectible-f02-minion-06/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f02-minion-06",
+        "file": "delivery/cards/art/collectible-f02-minion-06.png",
+        "sha256": "cee5099de3fb55e6ebeb1795655467bdbfd5cf9b61cc5b599671ebe4b4702b6c",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f02-minion-07",
+      "name": "灯穗小仙",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f02-minion-07",
+      "requiredMasterFile": "delivery/characters/collectible-f02-minion-07/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f02-minion-07",
+        "file": "delivery/cards/art/collectible-f02-minion-07.png",
+        "sha256": "9485f77040f957480a1814aadcafb0042949653e1d5ece5bff90743d6f595357",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f02-minion-08",
+      "name": "执印玄龟",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f02-minion-08",
+      "requiredMasterFile": "delivery/characters/collectible-f02-minion-08/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f02-minion-08",
+        "file": "delivery/cards/art/collectible-f02-minion-08.png",
+        "sha256": "b33afd19e9562f17c5c588abbc185dca60862c679e60dba3a0b6d6527ac9e1e8",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f02-minion-09",
+      "name": "纸甲卫士",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f02-minion-09",
+      "requiredMasterFile": "delivery/characters/collectible-f02-minion-09/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f02-minion-09",
+        "file": "delivery/cards/art/collectible-f02-minion-09.png",
+        "sha256": "ad238504320463a2ce5806076f993ba26b4b0060ba75cf15ec78b4d8149b98d9",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f02-minion-10",
+      "name": "踏罡符师",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f02-minion-10",
+      "requiredMasterFile": "delivery/characters/collectible-f02-minion-10/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f02-minion-10",
+        "file": "delivery/cards/art/collectible-f02-minion-10.png",
+        "sha256": "178b058d9b354f4d5af4e88db6227bf3fb1c70736aadda0a4021fd4ccf162749",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f02-minion-11",
+      "name": "镇岳符将",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f02-minion-11",
+      "requiredMasterFile": "delivery/characters/collectible-f02-minion-11/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f02-minion-11",
+        "file": "delivery/cards/art/collectible-f02-minion-11.png",
+        "sha256": "28d6a8c5095cc71eb8dd711687be59aa5b5c033835b25d0af3be088281cac17c",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f02-minion-12",
+      "name": "星斗铃灵",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f02-minion-12",
+      "requiredMasterFile": "delivery/characters/collectible-f02-minion-12/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f02-minion-12",
+        "file": "delivery/cards/art/collectible-f02-minion-12.png",
+        "sha256": "183f121751b9f8f77fba4e36916bce0d4a1cc05d688b6fd68bdc875e3cdf80a0",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f02-minion-13",
+      "name": "天书守卷人",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f02-minion-13",
+      "requiredMasterFile": "delivery/characters/collectible-f02-minion-13/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f02-minion-13",
+        "file": "delivery/cards/art/collectible-f02-minion-13.png",
+        "sha256": "9cbed51bda68b787e27a87baae6e23a463ea45b36d5fe340aa73eb70e7f9e919",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f02-minion-14",
+      "name": "紫府符宗",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f02-minion-14",
+      "requiredMasterFile": "delivery/characters/collectible-f02-minion-14/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f02-minion-14",
+        "file": "delivery/cards/art/collectible-f02-minion-14.png",
+        "sha256": "215f57177de44c676454b2c0fcf2d70122be5466d04a83230a1db73bcd863589",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f03-minion-01",
+      "name": "采露药童",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f03-minion-01",
+      "requiredMasterFile": "delivery/characters/collectible-f03-minion-01/master.png",
+      "artAcceptance": "accepted",
+      "formalFileExists": true,
+      "approvedForActions": true,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f03-minion-01",
+        "file": "delivery/cards/art/collectible-f03-minion-01.png",
+        "sha256": "bb780a9348ac4da8adab4366e504a444239f963c34a2dc6c8d6560259e057e6d",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f03-minion-02",
+      "name": "小炉灵",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f03-minion-02",
+      "requiredMasterFile": "delivery/characters/collectible-f03-minion-02/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f03-minion-02",
+        "file": "delivery/cards/art/collectible-f03-minion-02.png",
+        "sha256": "212adabbb89335dfc5a05f7293eebcdf434e5c84e8e970dc52b12e3195ab8116",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f03-minion-03",
+      "name": "白眉药师",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f03-minion-03",
+      "requiredMasterFile": "delivery/characters/collectible-f03-minion-03/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f03-minion-03",
+        "file": "delivery/cards/art/collectible-f03-minion-03.png",
+        "sha256": "722f4ca2306c0d52a7cfd97a32702075a421ee0fa0289c794007a0013c579f87",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f03-minion-04",
+      "name": "抱罐小熊",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f03-minion-04",
+      "requiredMasterFile": "delivery/characters/collectible-f03-minion-04/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f03-minion-04",
+        "file": "delivery/cards/art/collectible-f03-minion-04.png",
+        "sha256": "d59fd36df5792b619682a666ad0c81ced52cc8987ae65ad85ba36d4103b219e9",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f03-minion-05",
+      "name": "青瓷丹灵",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f03-minion-05",
+      "requiredMasterFile": "delivery/characters/collectible-f03-minion-05/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f03-minion-05",
+        "file": "delivery/cards/art/collectible-f03-minion-05.png",
+        "sha256": "150b26af9e6e746d782171917d69449bb802825d86dfa6a08f87cf0cd4195d52",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f03-minion-06",
+      "name": "灵芝小仙",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f03-minion-06",
+      "requiredMasterFile": "delivery/characters/collectible-f03-minion-06/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f03-minion-06",
+        "file": "delivery/cards/art/collectible-f03-minion-06.png",
+        "sha256": "6f5c73d4ab2e5b52f304ed80dd5ca47eec7ab97bdc74f3cfbfe335f79d76770f",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f03-minion-07",
+      "name": "背篓药婆",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f03-minion-07",
+      "requiredMasterFile": "delivery/characters/collectible-f03-minion-07/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f03-minion-07",
+        "file": "delivery/cards/art/collectible-f03-minion-07.png",
+        "sha256": "41a2b5fc66cab1095e12835219764a7459560323817cf7c8ec312853bcab1b57",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f03-minion-08",
+      "name": "护炉石傀",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f03-minion-08",
+      "requiredMasterFile": "delivery/characters/collectible-f03-minion-08/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f03-minion-08",
+        "file": "delivery/cards/art/collectible-f03-minion-08.png",
+        "sha256": "c7429f6c0e5ef79ab90778c84bb0382c750426d7d485420403544f3eb13a86b1",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f03-minion-09",
+      "name": "百草鹿",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f03-minion-09",
+      "requiredMasterFile": "delivery/characters/collectible-f03-minion-09/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f03-minion-09",
+        "file": "delivery/cards/art/collectible-f03-minion-09.png",
+        "sha256": "0c4ca270cf887b0d2098764ff307fc30d7bc8c89d108b65185e657cc91d45593",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f03-minion-10",
+      "name": "流火丹侍",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f03-minion-10",
+      "requiredMasterFile": "delivery/characters/collectible-f03-minion-10/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f03-minion-10",
+        "file": "delivery/cards/art/collectible-f03-minion-10.png",
+        "sha256": "040d2be4e74dacde9cdc3f352953eafa8c89dac9680c3437538b122701368ce7",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f03-minion-11",
+      "name": "醉葫芦仙",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f03-minion-11",
+      "requiredMasterFile": "delivery/characters/collectible-f03-minion-11/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f03-minion-11",
+        "file": "delivery/cards/art/collectible-f03-minion-11.png",
+        "sha256": "84c6601a7f608860b4526fa105c7b76edff4d5cf1f911d351a38624ad0b1eb61",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f03-minion-12",
+      "name": "云顶丹鹤",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f03-minion-12",
+      "requiredMasterFile": "delivery/characters/collectible-f03-minion-12/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f03-minion-12",
+        "file": "delivery/cards/art/collectible-f03-minion-12.png",
+        "sha256": "2c343525374c757d041e8a26dc93a02802bfe46af6df96b14971c5f82009190a",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f03-minion-13",
+      "name": "九转炉君",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f03-minion-13",
+      "requiredMasterFile": "delivery/characters/collectible-f03-minion-13/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f03-minion-13",
+        "file": "delivery/cards/art/collectible-f03-minion-13.png",
+        "sha256": "92cc954f4856d89581a0b2f225fc70e0e7dfc8264f2ac68b6c8c42392f98445c",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-f03-minion-14",
+      "name": "长生丹祖",
+      "role": "minion",
+      "masterAssetId": "master-collectible-f03-minion-14",
+      "requiredMasterFile": "delivery/characters/collectible-f03-minion-14/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-f03-minion-14",
+        "file": "delivery/cards/art/collectible-f03-minion-14.png",
+        "sha256": "e19dfc889a6085e3bdad05076eece3bf3a9441e7ab20fcaf0e365df52284e61a",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-neutral-minion-01",
+      "name": "青石小龟",
+      "role": "minion",
+      "masterAssetId": "master-collectible-neutral-minion-01",
+      "requiredMasterFile": "delivery/characters/collectible-neutral-minion-01/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-neutral-minion-01",
+        "file": "delivery/cards/art/collectible-neutral-minion-01.png",
+        "sha256": "e046cc06cec54f8cb726d29631a30b2c5df69b57ee7510b027fb369395654f4c",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-neutral-minion-02",
+      "name": "桃花狸",
+      "role": "minion",
+      "masterAssetId": "master-collectible-neutral-minion-02",
+      "requiredMasterFile": "delivery/characters/collectible-neutral-minion-02/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-neutral-minion-02",
+        "file": "delivery/cards/art/collectible-neutral-minion-02.png",
+        "sha256": "e3b93d1f34ec1514346f32e6a1eff3651b70d2302e919bc2be50d6b2a4d18e0e",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-neutral-minion-03",
+      "name": "送信雀",
+      "role": "minion",
+      "masterAssetId": "master-collectible-neutral-minion-03",
+      "requiredMasterFile": "delivery/characters/collectible-neutral-minion-03/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-neutral-minion-03",
+        "file": "delivery/cards/art/collectible-neutral-minion-03.png",
+        "sha256": "bb6fffb5a29f968a57ee32a3cce6064f44c0c73d46282535b80ef5b01867e76f",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-neutral-minion-04",
+      "name": "竹篓小狸",
+      "role": "minion",
+      "masterAssetId": "master-collectible-neutral-minion-04",
+      "requiredMasterFile": "delivery/characters/collectible-neutral-minion-04/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-neutral-minion-04",
+        "file": "delivery/cards/art/collectible-neutral-minion-04.png",
+        "sha256": "1f3fece9c0468d2c12530e7732d96311301f01cf8d0409cb2959f0fa94d462f6",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-neutral-minion-05",
+      "name": "赶集小道",
+      "role": "minion",
+      "masterAssetId": "master-collectible-neutral-minion-05",
+      "requiredMasterFile": "delivery/characters/collectible-neutral-minion-05/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-neutral-minion-05",
+        "file": "delivery/cards/art/collectible-neutral-minion-05.png",
+        "sha256": "223edac18c94e494545f4a00fb449fc347cb776deb7f1056ce60897ccdf6e2ed",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-neutral-minion-06",
+      "name": "山门石灵",
+      "role": "minion",
+      "masterAssetId": "master-collectible-neutral-minion-06",
+      "requiredMasterFile": "delivery/characters/collectible-neutral-minion-06/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-neutral-minion-06",
+        "file": "delivery/cards/art/collectible-neutral-minion-06.png",
+        "sha256": "baea7ed1785324e37808807aacd3c0e7b04e0e0657dbfa3c37a1c218ef96889e",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-neutral-minion-07",
+      "name": "云朵绵羊",
+      "role": "minion",
+      "masterAssetId": "master-collectible-neutral-minion-07",
+      "requiredMasterFile": "delivery/characters/collectible-neutral-minion-07/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-neutral-minion-07",
+        "file": "delivery/cards/art/collectible-neutral-minion-07.png",
+        "sha256": "db9b617907d19896ed9b8cf1c11025936cc52a8c0c80d9723dc9d7fb9db6f190",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-neutral-minion-08",
+      "name": "灯笼团子",
+      "role": "minion",
+      "masterAssetId": "master-collectible-neutral-minion-08",
+      "requiredMasterFile": "delivery/characters/collectible-neutral-minion-08/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-neutral-minion-08",
+        "file": "delivery/cards/art/collectible-neutral-minion-08.png",
+        "sha256": "2b36936dccccbf0d92362a3bc4b90b3f31c6d75341a0a034a7d0ce76feea517a",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-neutral-minion-09",
+      "name": "护院木偶",
+      "role": "minion",
+      "masterAssetId": "master-collectible-neutral-minion-09",
+      "requiredMasterFile": "delivery/characters/collectible-neutral-minion-09/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-neutral-minion-09",
+        "file": "delivery/cards/art/collectible-neutral-minion-09.png",
+        "sha256": "cd9e3427ce1f83c8bf9615b3a06df2e19aea6c55d416b1f5cf311105af6e405a",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-neutral-minion-10",
+      "name": "寻宝小鼬",
+      "role": "minion",
+      "masterAssetId": "master-collectible-neutral-minion-10",
+      "requiredMasterFile": "delivery/characters/collectible-neutral-minion-10/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-neutral-minion-10",
+        "file": "delivery/cards/art/collectible-neutral-minion-10.png",
+        "sha256": "7a50c14b2abced927912245e5964d6c0a173d71919642ce0514162af3c6f740e",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-neutral-minion-11",
+      "name": "太极小熊",
+      "role": "minion",
+      "masterAssetId": "master-collectible-neutral-minion-11",
+      "requiredMasterFile": "delivery/characters/collectible-neutral-minion-11/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-neutral-minion-11",
+        "file": "delivery/cards/art/collectible-neutral-minion-11.png",
+        "sha256": "842a8ca3d344834a4fafbdd92f74f16ed748d85aebae5dfc55b59338d4aaf080",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-neutral-minion-12",
+      "name": "荷叶青蛙",
+      "role": "minion",
+      "masterAssetId": "master-collectible-neutral-minion-12",
+      "requiredMasterFile": "delivery/characters/collectible-neutral-minion-12/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-neutral-minion-12",
+        "file": "delivery/cards/art/collectible-neutral-minion-12.png",
+        "sha256": "91f0f5e6fb3a0db4118d2524c5224262801064eef5b6643650b639610c9d2240",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-neutral-minion-13",
+      "name": "月桂玉兔",
+      "role": "minion",
+      "masterAssetId": "master-collectible-neutral-minion-13",
+      "requiredMasterFile": "delivery/characters/collectible-neutral-minion-13/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-neutral-minion-13",
+        "file": "delivery/cards/art/collectible-neutral-minion-13.png",
+        "sha256": "8c55465456dc8492a62147d5778ba3caeb53b110136ef8c53851ed091967065d",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-neutral-minion-14",
+      "name": "河灯水灵",
+      "role": "minion",
+      "masterAssetId": "master-collectible-neutral-minion-14",
+      "requiredMasterFile": "delivery/characters/collectible-neutral-minion-14/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-neutral-minion-14",
+        "file": "delivery/cards/art/collectible-neutral-minion-14.png",
+        "sha256": "bd1fd52a2cdc0117ab21bc46b71001dc44355da295538964c1da50aa530bcf2d",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-neutral-minion-15",
+      "name": "守桥老翁",
+      "role": "minion",
+      "masterAssetId": "master-collectible-neutral-minion-15",
+      "requiredMasterFile": "delivery/characters/collectible-neutral-minion-15/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-neutral-minion-15",
+        "file": "delivery/cards/art/collectible-neutral-minion-15.png",
+        "sha256": "2c5d03d6ef6f3c105005a0b46f4e78c7b312ad39acb37ec6ee2a717b50ab7425",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-neutral-minion-16",
+      "name": "巡夜小虎",
+      "role": "minion",
+      "masterAssetId": "master-collectible-neutral-minion-16",
+      "requiredMasterFile": "delivery/characters/collectible-neutral-minion-16/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-neutral-minion-16",
+        "file": "delivery/cards/art/collectible-neutral-minion-16.png",
+        "sha256": "d8d056af6c4391d78b786d28d9f78e1c6063df07c41e4bdec26e515fb3b82704",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-neutral-minion-17",
+      "name": "云海幼龙",
+      "role": "minion",
+      "masterAssetId": "master-collectible-neutral-minion-17",
+      "requiredMasterFile": "delivery/characters/collectible-neutral-minion-17/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-neutral-minion-17",
+        "file": "delivery/cards/art/collectible-neutral-minion-17.png",
+        "sha256": "2bcf9830988e24b5b7f1fb281d91300f32db87368aa1b22403674259eb8de881",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "collectible-neutral-minion-18",
+      "name": "镇山灵狮",
+      "role": "minion",
+      "masterAssetId": "master-collectible-neutral-minion-18",
+      "requiredMasterFile": "delivery/characters/collectible-neutral-minion-18/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-collectible-neutral-minion-18",
+        "file": "delivery/cards/art/collectible-neutral-minion-18.png",
+        "sha256": "0fda942ee22b987c2177a3072d5b0c3e0e19f47e771f24a10ecd3e61e33a2eea",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "token-01",
+      "name": "竹剑残影",
+      "role": "token_minion",
+      "masterAssetId": "master-token-01",
+      "requiredMasterFile": "delivery/characters/token-01/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-token-01",
+        "file": "delivery/cards/art/token-01.png",
+        "sha256": "d0fa0a77da50defbf48adb9d60f20c48c18f02c59fa59b5fd92395b277607b2c",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "token-02",
+      "name": "护身纸人",
+      "role": "token_minion",
+      "masterAssetId": "master-token-02",
+      "requiredMasterFile": "delivery/characters/token-02/master.png",
+      "artAcceptance": "accepted",
+      "formalFileExists": true,
+      "approvedForActions": true,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-token-02",
+        "file": "delivery/cards/art/token-02.png",
+        "sha256": "084a0ab9739b4758e860442ffb39384fbba9fffd6a3d4c527209e084eb56024d",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "token-03",
+      "name": "灵火团",
+      "role": "token_minion",
+      "masterAssetId": "master-token-03",
+      "requiredMasterFile": "delivery/characters/token-03/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-token-03",
+        "file": "delivery/cards/art/token-03.png",
+        "sha256": "a1ffc65c527933a236c111af5a7fcae1c381184d13d25aecef0f6dd087167f58",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "token-04",
+      "name": "青木芽灵",
+      "role": "token_minion",
+      "masterAssetId": "master-token-04",
+      "requiredMasterFile": "delivery/characters/token-04/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-token-04",
+        "file": "delivery/cards/art/token-04.png",
+        "sha256": "b97554fdd11cb32ebe51c6a32612bc167816b649f5c18b12feddc91a88c3c3c3",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "token-05",
+      "name": "小雷灵",
+      "role": "token_minion",
+      "masterAssetId": "master-token-05",
+      "requiredMasterFile": "delivery/characters/token-05/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-token-05",
+        "file": "delivery/cards/art/token-05.png",
+        "sha256": "fa81a2dbd9674b6fee7ea57b83e2011e340e02c7122a228ea6a69c10885d270d",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "token-06",
+      "name": "丹炉火童",
+      "role": "token_minion",
+      "masterAssetId": "master-token-06",
+      "requiredMasterFile": "delivery/characters/token-06/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-token-06",
+        "file": "delivery/cards/art/token-06.png",
+        "sha256": "ef8800cbcf63d600aa9ab510ae46d8efb221cf812247c3afd4cee09fe09e1d62",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "token-07",
+      "name": "云中小鹤",
+      "role": "token_minion",
+      "masterAssetId": "master-token-07",
+      "requiredMasterFile": "delivery/characters/token-07/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-token-07",
+        "file": "delivery/cards/art/token-07.png",
+        "sha256": "52944cb180facbfcd4280fbf103421b6fe405692f8f66376a7b7fa37b3e87789",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "token-08",
+      "name": "桃花小妖",
+      "role": "token_minion",
+      "masterAssetId": "master-token-08",
+      "requiredMasterFile": "delivery/characters/token-08/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-token-08",
+        "file": "delivery/cards/art/token-08.png",
+        "sha256": "9fe8226b0a21d22cf12fb482867fde89dea0a0720209ce04e4d25d90ecb1ddf5",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "token-09",
+      "name": "召来石卫",
+      "role": "token_minion",
+      "masterAssetId": "master-token-09",
+      "requiredMasterFile": "delivery/characters/token-09/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-token-09",
+        "file": "delivery/cards/art/token-09.png",
+        "sha256": "b60d0b8a74b44ae947ede4f4b9b2f37cc2726d5f48ab764608f7a468ca2542c8",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "token-10",
+      "name": "太极纸虎",
+      "role": "token_minion",
+      "masterAssetId": "master-token-10",
+      "requiredMasterFile": "delivery/characters/token-10/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-token-10",
+        "file": "delivery/cards/art/token-10.png",
+        "sha256": "938dfe51d75f873dca6581b75d71be9655f60515407e3b063e7693ca9aa0f78e",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "token-11",
+      "name": "药香灵蝶",
+      "role": "token_minion",
+      "masterAssetId": "master-token-11",
+      "requiredMasterFile": "delivery/characters/token-11/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-token-11",
+        "file": "delivery/cards/art/token-11.png",
+        "sha256": "28297f1bfdf58acf562dfa80d467618ba19423f40bc12ded64e63f3843c64dc8",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    },
+    {
+      "entityId": "token-12",
+      "name": "星砂灯灵",
+      "role": "token_minion",
+      "masterAssetId": "master-token-12",
+      "requiredMasterFile": "delivery/characters/token-12/master.png",
+      "artAcceptance": "not_reviewed",
+      "formalFileExists": false,
+      "approvedForActions": false,
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "requiredActions": [
+        "idle",
+        "enter",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "referenceCardArt": {
+        "assetId": "card-token-12",
+        "file": "delivery/cards/art/token-12.png",
+        "sha256": "a962b2e1a9c177132eab441bcbd222aa4c75411ec25467c41c0aff269d9bfec7",
+        "relation": "identity_reference_only_not_character_master"
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "file": "delivery/cards/components/frame-minion--locked.png",
+  "sha256": "f1714c316aa6907bb190d9cbf3f6caf9a91eee7b87af9c160bb500aaf6a0da7a",
+  "operation": "painted_frame_state_derivative",
+  "newImageGeneration": false,
+  "derivedFrom": [
+    {
+      "path": "delivery/cards/components/frame-minion.png",
+      "sha256": "fb46aa9df7500cc7d8b598fe3cc2cf86ae9b490beb072567d4b6591c29785fec"
+    },
+    {
+      "path": "delivery/ui/icons/icon-046.png",
+      "sha256": "02844803d46c1908ac05601e955bb00d3a01d5a7b787fdd3aa1c7f8942977378"
+    }
+  ],
+  "steps": [
+    {
+      "operation": "desaturation_and_brightness_state",
+      "state": "locked"
+    },
+    {
+      "operation": "place_actual_painted_padlock",
+      "rect": [
+        930,
+        220,
+        155,
+        155
+      ]
+    }
+  ],
+  "nativeDetailUpscaled": false,
+  "canvas": [
+    1200,
+    1600
+  ],
+  "coordinateOrigin": "top-left",
+  "pivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "recordedAt": "2026-10-30T21:22:59.342311+00:00",
+  "artAcceptance": "passed_actual_five_state_light_dark_visual_review_pending_unity",
+  "state": "locked",
+  "qaRecord": "qa/cards/frame-states-acceptance.json"
+}

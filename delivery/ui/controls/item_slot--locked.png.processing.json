@@ -1,0 +1,65 @@
+{
+  "id": "ctrl-022",
+  "variantId": "ctrl-022::locked",
+  "state": "locked",
+  "file": "delivery/ui/controls/item_slot--locked.png",
+  "sha256": "55df631ecc52a2a81c3ad1d7261644f210ef2f37bb1ec9515f8c277fdc1c701f",
+  "canvas": [
+    160,
+    160
+  ],
+  "derivedFrom": [
+    {
+      "path": "delivery/ui/controls/panel_tooltip.png",
+      "sha256": "3296c51cee62208be6f4af16d5009999384edb2dacaa6ef88f52eda2192e6d2e"
+    },
+    {
+      "path": "delivery/ui/icons/icon-046.png",
+      "sha256": "02844803d46c1908ac05601e955bb00d3a01d5a7b787fdd3aa1c7f8942977378"
+    }
+  ],
+  "operation": "painted_skin_composition_and_functional_state_derivation",
+  "steps": [
+    {
+      "operation": "nine_slice_flat_center_stretch",
+      "canvas": [
+        160,
+        160
+      ],
+      "borderLBRTPixels": [
+        27,
+        24,
+        27,
+        24
+      ],
+      "nativePaintedCornersRetainedUnlessSmallerTargetRequiresDownsample": true
+    },
+    {
+      "operation": "aspect_preserving_downsample_and_composite",
+      "source": "delivery/ui/icons/icon-046.png",
+      "rect": [
+        36,
+        36,
+        88,
+        88
+      ]
+    }
+  ],
+  "newImageGeneration": false,
+  "noNativeHDGenerationClaim": true,
+  "borderLBRTPixels": null,
+  "pivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "coordinateOrigin": "top-left",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "containsDynamicText": false,
+  "artAcceptance": "passed_static_control_state_review_pending_unity",
+  "unityValidation": "not_started",
+  "recordedAt": "2026-10-30T19:52:20.068461+00:00",
+  "qaRecord": "qa/controls/control-acceptance.json"
+}

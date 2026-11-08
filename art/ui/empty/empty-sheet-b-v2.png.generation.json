@@ -1,0 +1,115 @@
+{
+  "file": "art/ui/empty/empty-sheet-b-v2.png",
+  "sha256": "9b2599d7bc410a877f1968efbbf800b1e18a349f4d3ce87ea9dad6ad04b99913",
+  "generatedAt": "2026-11-04T11:45:47.9507739-05:00",
+  "generatedAtEvidence": "file_creation_time_not_service_timestamp",
+  "recordedAt": "2026-11-04T11:46:57.432234-05:00",
+  "width": 1254,
+  "height": 1254,
+  "format": "PNG",
+  "mode": "RGBA",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "callId": "exec-285b1248-a70a-4354-b4fd-c10ab286dc99",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\art\\ui\\empty\\empty-sheet-b-v1.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\art\\ui\\empty\\empty-sheet-a-v1.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\team-ui.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理，工具未披露实际型号、质量或可核实的模型元数据；无型号/质量选择器。",
+  "evidence": {
+    "returnedFields": [
+      "image_url",
+      "output_hint"
+    ],
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a1869f-9c84-7523-af8f-8fd20927a3ed\\exec-285b1248-a70a-4354-b4fd-c10ab286dc99.png",
+    "resultId": "exec-285b1248-a70a-4354-b4fd-c10ab286dc99",
+    "imageMetadataKeys": []
+  },
+  "prompt": "prompts/continuation/empty-sheet-b-v2.txt",
+  "promptSha256": "84100890a79da5d15d0fc2fb4f10543c8e962b61c3789ab512951d4c7599efcb",
+  "references": [
+    {
+      "path": "art/ui/empty/empty-sheet-b-v1.png",
+      "sha256": "95783551a73d25a3175a3895810237b421096ea1c15365fb3edb68cb65cd94fb",
+      "role": "generation/edit input; exact role stated in prompt"
+    },
+    {
+      "path": "art/ui/empty/empty-sheet-a-v1.png",
+      "sha256": "d782e84bcae7156e210fb8637f3e8d72d6c29b54a60b9fd4ddba2e75931a3dc8",
+      "role": "generation/edit input; exact role stated in prompt"
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "role": "style reference"
+    }
+  ],
+  "acceptance": "reviewed_per_slice",
+  "nativePixelsUnscaled": true,
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "fullyTransparentPixels": 1147646,
+    "fullyOpaquePixels": 913,
+    "bbox": [
+      0,
+      0,
+      1248,
+      1254
+    ]
+  },
+  "sliceReviews": {
+    "empty-05": {
+      "at": "2026-11-04T16:47:33.890212+00:00",
+      "method": "native output and light/dark contact sheet visually inspected",
+      "note": "空白卷轴的纸面、玉轴和金穗完整，返修后明暗底通过。"
+    },
+    "empty-06": {
+      "at": "2026-11-04T16:47:34.109053+00:00",
+      "method": "native output and light/dark contact sheet visually inspected",
+      "note": "放大镜与空白玉签的剪影完整。返修去掉跨格光晕，明暗底通过。"
+    },
+    "empty-07": {
+      "at": "2026-11-04T16:47:34.304413+00:00",
+      "method": "native output and light/dark contact sheet visually inspected",
+      "note": "玉锁、如意云、孔与红穗清晰，返修后透明边通过。"
+    },
+    "empty-08": {
+      "at": "2026-11-04T16:47:34.531128+00:00",
+      "method": "native output and light/dark contact sheet visually inspected",
+      "note": "分离的成对云佩与两道金气清楚，返修后真透明分隔通过。"
+    }
+  }
+}

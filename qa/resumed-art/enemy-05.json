@@ -1,0 +1,76 @@
+{
+  "stagedAt": "2026-11-04T16:21:44.618047+00:00",
+  "proof": "qa/resumed-art/enemy-05-light-dark.jpg",
+  "candidates": [
+    {
+      "id": "master-enemy-05",
+      "processingRecord": "delivery/characters/enemy-05/master.png.processing.json",
+      "file": "delivery/characters/enemy-05/master.png",
+      "sha256": "34cb312e0664654722edb2d2c0f260e0736d42a9cab513fca574cec26d805f26",
+      "source": "art/characters/enemy-05-master-v2.png",
+      "generationRecord": "art/characters/enemy-05-master-v2.png.generation.json",
+      "derivedFrom": [
+        {
+          "path": "art/characters/enemy-05-master-v2.png",
+          "sha256": "98264ed52ec63d9931dc80513a2e01dc806437875ad516d4893cecdacb270c52",
+          "generationRecord": "art/characters/enemy-05-master-v2.png.generation.json"
+        }
+      ],
+      "sourceNativeSize": [
+        1254,
+        1254
+      ],
+      "canvas": [
+        1344,
+        1344
+      ],
+      "operation": "alpha_le8_cleanup_and_native_padding",
+      "upscaled": false,
+      "artAcceptance": "pending_light_dark_visual_review",
+      "unityValidation": "not_started",
+      "sourceOffset": [
+        45,
+        45
+      ]
+    },
+    {
+      "id": "portrait-enemy-05",
+      "processingRecord": "delivery/characters/enemy-05/portrait.png.processing.json",
+      "file": "delivery/characters/enemy-05/portrait.png",
+      "sha256": "36dfd4a317c07be223cf3415e1f5081d62e8205d7aabff117b9f9d08779f10aa",
+      "source": "art/characters/enemy-05-master-v2.png",
+      "generationRecord": "art/characters/enemy-05-master-v2.png.generation.json",
+      "derivedFrom": [
+        {
+          "path": "art/characters/enemy-05-master-v2.png",
+          "sha256": "98264ed52ec63d9931dc80513a2e01dc806437875ad516d4893cecdacb270c52",
+          "generationRecord": "art/characters/enemy-05-master-v2.png.generation.json"
+        }
+      ],
+      "sourceNativeSize": [
+        1254,
+        1254
+      ],
+      "canvas": [
+        768,
+        896
+      ],
+      "operation": "native_pixel_bust_crop_and_alpha_le8_cleanup",
+      "upscaled": false,
+      "artAcceptance": "pending_light_dark_visual_review",
+      "unityValidation": "not_started",
+      "cropRect": [
+        330,
+        125,
+        768,
+        896
+      ]
+    }
+  ],
+  "artAcceptance": "accepted",
+  "visualReview": {
+    "at": "2026-11-04T16:22:17.233759+00:00",
+    "method": "native output and light/dark contact sheet visually inspected",
+    "note": "明暗底通过。雷台守将头盔云饰、羽穗、盾、雷杖与双靴完整，保持旧身份。半身视窗保留冠饰与脸部。"
+  }
+}

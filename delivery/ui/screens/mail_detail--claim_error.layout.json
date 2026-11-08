@@ -1,0 +1,444 @@
+{
+  "screenId": "ui-045",
+  "state": "claim_error",
+  "canvas": [
+    1920,
+    1080
+  ],
+  "coordinateOrigin": "top-left",
+  "units": "pixels",
+  "layers": [
+    {
+      "kind": "control",
+      "id": "ctrl-001",
+      "state": "default",
+      "rect": [
+        24,
+        24,
+        1872,
+        1032
+      ],
+      "file": "delivery/ui/controls/panel_main.png",
+      "borderLBRTPixels": [
+        96,
+        96,
+        96,
+        96
+      ]
+    },
+    {
+      "kind": "control",
+      "id": "ctrl-004",
+      "state": "default",
+      "rect": [
+        600,
+        27,
+        720,
+        125
+      ],
+      "file": "delivery/ui/controls/title_plaque.png",
+      "borderLBRTPixels": [
+        142.0,
+        29.0,
+        142.0,
+        35.0
+      ]
+    },
+    {
+      "kind": "painted_image",
+      "file": "delivery/branding/logo-horizontal.png",
+      "rect": [
+        1518,
+        40,
+        310,
+        125
+      ],
+      "actualPlacedRect": [
+        1523,
+        40,
+        300,
+        125
+      ],
+      "aspectPreserved": true,
+      "upscaled": false
+    },
+    {
+      "kind": "control",
+      "id": "ctrl-006",
+      "state": "normal",
+      "rect": [
+        54,
+        52,
+        100,
+        66
+      ],
+      "file": "delivery/ui/controls/button_secondary--normal.png",
+      "borderLBRTPixels": [
+        45.0,
+        16.0,
+        45.0,
+        16.0
+      ]
+    },
+    {
+      "kind": "control",
+      "id": "ctrl-003",
+      "state": "default",
+      "rect": [
+        215,
+        180,
+        1490,
+        825
+      ],
+      "file": "delivery/ui/controls/panel_tooltip.png",
+      "borderLBRTPixels": [
+        27.0,
+        24.0,
+        27.0,
+        24.0
+      ]
+    },
+    {
+      "kind": "control",
+      "id": "ctrl-022",
+      "state": "normal",
+      "rect": [
+        300,
+        710,
+        130,
+        130
+      ],
+      "file": "delivery/ui/controls/item_slot--normal.png",
+      "borderLBRTPixels": null
+    },
+    {
+      "kind": "painted_image",
+      "file": "delivery/ui/icons/icon-001.png",
+      "rect": [
+        327,
+        722,
+        75,
+        75
+      ],
+      "actualPlacedRect": [
+        327,
+        722,
+        75,
+        75
+      ],
+      "aspectPreserved": true,
+      "upscaled": false
+    },
+    {
+      "kind": "control",
+      "id": "ctrl-022",
+      "state": "normal",
+      "rect": [
+        566,
+        710,
+        130,
+        130
+      ],
+      "file": "delivery/ui/controls/item_slot--normal.png",
+      "borderLBRTPixels": null
+    },
+    {
+      "kind": "painted_image",
+      "file": "delivery/ui/icons/icon-002.png",
+      "rect": [
+        593,
+        722,
+        75,
+        75
+      ],
+      "actualPlacedRect": [
+        593,
+        722,
+        75,
+        75
+      ],
+      "aspectPreserved": true,
+      "upscaled": false
+    },
+    {
+      "kind": "control",
+      "id": "ctrl-022",
+      "state": "normal",
+      "rect": [
+        832,
+        710,
+        130,
+        130
+      ],
+      "file": "delivery/ui/controls/item_slot--normal.png",
+      "borderLBRTPixels": null
+    },
+    {
+      "kind": "painted_image",
+      "file": "delivery/ui/icons/icon-003.png",
+      "rect": [
+        859,
+        722,
+        75,
+        75
+      ],
+      "actualPlacedRect": [
+        859,
+        722,
+        75,
+        75
+      ],
+      "aspectPreserved": true,
+      "upscaled": false
+    },
+    {
+      "kind": "control",
+      "id": "ctrl-005",
+      "state": "normal",
+      "rect": [
+        1180,
+        875,
+        430,
+        72
+      ],
+      "file": "delivery/ui/controls/button_primary--normal.png",
+      "borderLBRTPixels": [
+        45.0,
+        16.0,
+        45.0,
+        16.0
+      ]
+    }
+  ],
+  "textLayers": [
+    {
+      "text": "来信详情",
+      "rect": [
+        670,
+        48,
+        580,
+        70
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 44,
+      "weight": 600,
+      "color": "#fff0c4",
+      "align": "center",
+      "dynamic": true
+    },
+    {
+      "text": "返回",
+      "rect": [
+        54,
+        52,
+        100,
+        66
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 28,
+      "weight": 600,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true
+    },
+    {
+      "text": "云台来信",
+      "rect": [
+        290,
+        230,
+        1320,
+        75
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 42,
+      "weight": 600,
+      "color": "#294d43",
+      "align": "left",
+      "dynamic": true
+    },
+    {
+      "text": "寄信人：云台信使   ·   剩余7天",
+      "rect": [
+        290,
+        325,
+        1320,
+        50
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 27,
+      "weight": 400,
+      "color": "#597267",
+      "align": "left",
+      "dynamic": true
+    },
+    {
+      "text": "道友亲启：",
+      "rect": [
+        290,
+        430,
+        1320,
+        46
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 32,
+      "weight": 400,
+      "color": "#294d43",
+      "align": "left",
+      "dynamic": true
+    },
+    {
+      "text": "欢迎来到灵符对弈。备好一套卡组，与同道切磋，",
+      "rect": [
+        290,
+        476,
+        1320,
+        46
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 32,
+      "weight": 400,
+      "color": "#294d43",
+      "align": "left",
+      "dynamic": true
+    },
+    {
+      "text": "在一回合一回合的交锋中，找到自己的出牌之道。",
+      "rect": [
+        290,
+        522,
+        1320,
+        46
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 32,
+      "weight": 400,
+      "color": "#294d43",
+      "align": "left",
+      "dynamic": true
+    },
+    {
+      "text": "愿你落符从容，常得仙趣。",
+      "rect": [
+        290,
+        568,
+        1320,
+        46
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 32,
+      "weight": 400,
+      "color": "#294d43",
+      "align": "left",
+      "dynamic": true
+    },
+    {
+      "text": "100",
+      "rect": [
+        306,
+        797,
+        118,
+        35
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 25,
+      "weight": 400,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true
+    },
+    {
+      "text": "40",
+      "rect": [
+        572,
+        797,
+        118,
+        35
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 25,
+      "weight": 400,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true
+    },
+    {
+      "text": "1",
+      "rect": [
+        838,
+        797,
+        118,
+        35
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 25,
+      "weight": 400,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true
+    },
+    {
+      "text": "领取未成功，请检查网络后重试。",
+      "rect": [
+        300,
+        900,
+        780,
+        50
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 27,
+      "weight": 400,
+      "color": "#a44733",
+      "align": "left",
+      "dynamic": true
+    },
+    {
+      "text": "重试领取",
+      "rect": [
+        1180,
+        875,
+        430,
+        72
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 28,
+      "weight": 600,
+      "color": "#fff0c4",
+      "align": "center",
+      "dynamic": true
+    }
+  ],
+  "actions": [
+    {
+      "label": "返回",
+      "rect": [
+        54,
+        52,
+        100,
+        66
+      ],
+      "controlId": "ctrl-006",
+      "state": "normal",
+      "nextDesignState": "ui-008::default",
+      "businessLogicImplemented": false
+    },
+    {
+      "label": "重试领取",
+      "rect": [
+        1180,
+        875,
+        430,
+        72
+      ],
+      "controlId": "ctrl-005",
+      "state": "normal",
+      "nextDesignState": "ui-045::claimed",
+      "businessLogicImplemented": false
+    }
+  ],
+  "font": "delivery/fonts/NotoSansSC-Variable.ttf",
+  "fontSha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+  "previewDataStatus": "original_art_layout_assumptions_not_account_or_implemented_game_data",
+  "businessLogicImplemented": false,
+  "unityValidated": false,
+  "dataBindingScope": "Dynamic selected objects and filters bind these independent text/image slots next stage. The static viewer navigates only exact pre-rendered examples, never silently substitutes another card or faction."
+}

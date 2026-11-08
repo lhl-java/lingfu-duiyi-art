@@ -1,0 +1,45 @@
+{
+  "file": "delivery/cards/components/frame-relic--locked.png",
+  "sha256": "d40f14cb3bd8efd1ac76665099338f7b0c449872a951a64d5f0f4c463c5f50bb",
+  "operation": "painted_frame_state_derivative",
+  "newImageGeneration": false,
+  "derivedFrom": [
+    {
+      "path": "delivery/cards/components/frame-relic.png",
+      "sha256": "08a00de8a82045e3303c01ce8d98b8be269c2765799d7252e0ed5d51c9c28e8e"
+    },
+    {
+      "path": "delivery/ui/icons/icon-046.png",
+      "sha256": "02844803d46c1908ac05601e955bb00d3a01d5a7b787fdd3aa1c7f8942977378"
+    }
+  ],
+  "steps": [
+    {
+      "operation": "desaturation_and_brightness_state",
+      "state": "locked"
+    },
+    {
+      "operation": "place_actual_painted_padlock",
+      "rect": [
+        930,
+        220,
+        155,
+        155
+      ]
+    }
+  ],
+  "nativeDetailUpscaled": false,
+  "canvas": [
+    1200,
+    1600
+  ],
+  "coordinateOrigin": "top-left",
+  "pivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "recordedAt": "2026-10-30T21:23:04.661667+00:00",
+  "artAcceptance": "passed_actual_five_state_light_dark_visual_review_pending_unity",
+  "state": "locked",
+  "qaRecord": "qa/cards/frame-states-acceptance.json"
+}

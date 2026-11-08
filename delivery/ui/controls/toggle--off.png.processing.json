@@ -1,0 +1,65 @@
+{
+  "id": "ctrl-015",
+  "variantId": "ctrl-015::off",
+  "state": "off",
+  "file": "delivery/ui/controls/toggle--off.png",
+  "sha256": "affbfe1771d3d334abc66fb296675a13697cbe3949cc9d325be40c6eeaf1111e",
+  "canvas": [
+    192,
+    96
+  ],
+  "derivedFrom": [
+    {
+      "path": "delivery/ui/controls/button_secondary--normal.png",
+      "sha256": "d1703b1c9ea3bb659addd4682a76d7955d045ddd6652e9312769352dc2fcdecc"
+    },
+    {
+      "path": "delivery/cards/components/rarity-01.png",
+      "sha256": "25f646d132615464c2f069fd0e39744829286a70974a2cd574d293a709c06b8a"
+    }
+  ],
+  "operation": "painted_skin_composition_and_functional_state_derivation",
+  "steps": [
+    {
+      "operation": "nine_slice_flat_center_stretch",
+      "canvas": [
+        192,
+        96
+      ],
+      "borderLBRTPixels": [
+        45,
+        16,
+        45,
+        16
+      ],
+      "nativePaintedCornersRetainedUnlessSmallerTargetRequiresDownsample": true
+    },
+    {
+      "operation": "aspect_preserving_downsample_and_composite",
+      "source": "delivery/cards/components/rarity-01.png",
+      "rect": [
+        12,
+        16,
+        64,
+        64
+      ]
+    }
+  ],
+  "newImageGeneration": false,
+  "noNativeHDGenerationClaim": true,
+  "borderLBRTPixels": null,
+  "pivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "coordinateOrigin": "top-left",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "containsDynamicText": false,
+  "artAcceptance": "passed_static_control_state_review_pending_unity",
+  "unityValidation": "not_started",
+  "recordedAt": "2026-10-30T19:52:19.989053+00:00",
+  "qaRecord": "qa/controls/control-acceptance.json"
+}

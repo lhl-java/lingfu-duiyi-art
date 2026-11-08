@@ -1,0 +1,41 @@
+{
+  "schema": "lingfu-duiyi.action-contract-check.v2",
+  "checkedAt": "2026-10-29T09:54:30.942213+00:00",
+  "status": "contract_valid_direct2d_actions_not_accepted",
+  "checks": [
+    {
+      "id": "entity-count",
+      "passed": true,
+      "actual": 81,
+      "expected": 81
+    },
+    {
+      "id": "action-count",
+      "passed": true,
+      "actual": 411,
+      "expected": 411
+    },
+    {
+      "id": "unique-action-ids",
+      "passed": true
+    },
+    {
+      "id": "hero-normal-attacks-required",
+      "passed": true
+    },
+    {
+      "id": "video-not-a-hard-prerequisite",
+      "passed": true
+    }
+  ],
+  "actualCompletedActions": 0,
+  "actualAcceptedActions": 0,
+  "inProgressAction": "hero-01/front3q/attack",
+  "notProven": [
+    "full action identity consistency",
+    "complete timing and loop playback",
+    "alpha edges in every frame",
+    "Unity import"
+  ],
+  "contractSha256": "9e4068f4d994f6cc5ec5819570a9cd24852431b8ca81bf14cc0a1f5c2043c3ee"
+}

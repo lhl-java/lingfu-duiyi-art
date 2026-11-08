@@ -1,0 +1,92 @@
+{
+  "file": "art/fx/fx-006-sheet-v1.png",
+  "sha256": "300288444d238b91909e83845ff12e14e26360642ee6eba907935a9f2655c7a9",
+  "generatedAt": "2026-11-04T11:25:43.3568318-05:00",
+  "generatedAtEvidence": "file_creation_time_not_service_timestamp",
+  "recordedAt": "2026-11-04T11:29:06.286506-05:00",
+  "width": 1254,
+  "height": 1254,
+  "format": "PNG",
+  "mode": "RGBA",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "callId": "exec-280e8b39-c25e-4fd7-8bc3-592678666852",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\mail-ui.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\team-ui.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理，工具未披露实际型号、质量或可核实的模型元数据；无型号/质量选择器。",
+  "evidence": {
+    "returnedFields": [
+      "image_url",
+      "output_hint"
+    ],
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a1869f-9c84-7523-af8f-8fd20927a3ed\\exec-280e8b39-c25e-4fd7-8bc3-592678666852.png",
+    "resultId": "exec-280e8b39-c25e-4fd7-8bc3-592678666852",
+    "imageMetadataKeys": []
+  },
+  "prompt": "prompts/continuation/fx-006-sheet-v1.txt",
+  "promptSha256": "03b48589335a520894b5521beb879fe5a5aab91a3404f6fba0995f352e48e7e4",
+  "references": [
+    {
+      "path": "references/art/mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "role": "style reference"
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "role": "style reference"
+    }
+  ],
+  "acceptance": "passed_fx_sequence_visual_and_playback_review",
+  "nativePixelsUnscaled": true,
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "fullyTransparentPixels": 938289,
+    "fullyOpaquePixels": 1,
+    "bbox": [
+      0,
+      0,
+      1254,
+      1254
+    ]
+  },
+  "visualReview": {
+    "at": "2026-11-04T16:52:19.182627+00:00",
+    "note": "明暗底逐帧与本地浏览器实际播放通过。四个独立阶段表现聚力、斩弧、命中及消散，320毫秒单次播放。",
+    "playbackEvidence": "qa/resumed-art/fx-browser-playback.json"
+  }
+}

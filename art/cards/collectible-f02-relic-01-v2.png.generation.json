@@ -1,0 +1,103 @@
+{
+  "file": "art/cards/collectible-f02-relic-01-v2.png",
+  "sha256": "106b06852e312bc9bcde825a2f657ae3fba708f3189ee7e601d01a38c8333182",
+  "generatedAt": "2026-10-30T10:25:16.024199+00:00",
+  "generatedAtEvidence": "host_output_file_creation_time_not_service_timestamp",
+  "recordedAt": "2026-10-30T10:25:16.451063+00:00",
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGB",
+  "format": "PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": false,
+    "referenced_image_paths": [
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\art\\cards\\collectible-f02-relic-01-v1.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\mail-ui.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\team-ui.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理；无选择器或实际型号与质量返回值。",
+  "evidence": {
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a1869f-9c84-7523-af8f-8fd20927a3ed\\exec-2c7438dd-a9fb-4641-bbeb-478e5ab0994d.png",
+    "resultId": "exec-2c7438dd-a9fb-4641-bbeb-478e5ab0994d",
+    "returnedFields": [
+      "image_url",
+      "output_hint"
+    ]
+  },
+  "prompt": "prompts/continuation/collectible-f02-relic-01-v2.txt",
+  "promptSha256": "54cb475df12c253e8d5bdec2ea3b27a397ac87b46bd749ca1e1bef1fe9156a2b",
+  "references": [
+    {
+      "path": "art/cards/collectible-f02-relic-01-v1.png",
+      "sha256": "731f45f1262c198e969b56fc1375d9dce9661cb156379330c40e99efcbc250c2",
+      "purpose": "edit input / style; exact roles in prompt"
+    },
+    {
+      "path": "references/art/mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "purpose": "edit input / style; exact roles in prompt"
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "purpose": "edit input / style; exact roles in prompt"
+    }
+  ],
+  "nativePixelsUnscaled": true,
+  "operation": "AI_image_edit",
+  "revisionOf": {
+    "path": "art/cards/collectible-f02-relic-01-v1.png",
+    "sha256": "731f45f1262c198e969b56fc1375d9dce9661cb156379330c40e99efcbc250c2"
+  },
+  "policyRead": [
+    {
+      "path": "D:\\work\\image\\AGENTS.md",
+      "sha256": "b247ee3eda4d04bc367ca6c36ed220a4ca54eb4179aa573df57f357861e63d6b"
+    },
+    {
+      "path": "D:\\work\\image\\docs\\IMAGE_MODEL_POLICY.md",
+      "sha256": "5f1ee419193e5e9ef9db5b651508f4e558523238c8ca5f49d75f5d9453b3bc02"
+    },
+    {
+      "path": "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\config\\image-generation.json",
+      "sha256": "284efd4945db0107b8aebe15ec3f1fcd88ee967f24f041e950ba8df099e80712"
+    }
+  ],
+  "acceptance": "passed_static_card_art_review_pending_unity",
+  "visualReview": {
+    "at": "2026-10-30T10:58:48.373111+00:00",
+    "method": "actual returned image visually inspected",
+    "note": "实看返修原生图：朱砂笔、挂绳、玉葫芦、红穗所有末端及朱砂碗完整，右穗已离开画框。保持玉金材质与原身份；边距以实际图为准，未宣称全部达到提示词12%。",
+    "battlefieldPortraitComplete": false,
+    "animationComplete": false
+  }
+}

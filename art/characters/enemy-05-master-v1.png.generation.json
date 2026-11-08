@@ -1,0 +1,98 @@
+{
+  "file": "art/characters/enemy-05-master-v1.png",
+  "sha256": "f5be1988dca9bbe92ab54cb887be7dc5df1c1ffbadff98097855d8cad65a958b",
+  "generatedAt": "2026-10-30T14:14:24.9790777-04:00",
+  "generatedAtEvidence": "file_creation_time_not_service_timestamp",
+  "recordedAt": "2026-10-30T14:14:25.554577-04:00",
+  "width": 1254,
+  "height": 1254,
+  "format": "PNG",
+  "mode": "RGBA",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "callId": "exec-1ddeeeda-980b-4179-bd51-5e49bbd13132",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\mail-ui.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\team-ui.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\art\\characters\\hero-01-master-v1.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理，工具未披露实际型号、质量或可核实的模型元数据；无型号/质量选择器。",
+  "evidence": {
+    "returnedFields": [
+      "image_url",
+      "output_hint"
+    ],
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a1869f-9c84-7523-af8f-8fd20927a3ed\\exec-1ddeeeda-980b-4179-bd51-5e49bbd13132.png",
+    "resultId": "exec-1ddeeeda-980b-4179-bd51-5e49bbd13132",
+    "imageMetadataKeys": []
+  },
+  "prompt": "prompts/characters/enemy-05-master-v1.txt",
+  "promptSha256": "6d16961cff38cd568d895155a18cdeda837d7249a5d4512124b4e40d5a7bf03d",
+  "references": [
+    {
+      "path": "references/art/mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "role": "style reference"
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "role": "style reference"
+    },
+    {
+      "path": "art/characters/hero-01-master-v1.png",
+      "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39",
+      "role": "generation/edit input; exact role stated in prompt"
+    }
+  ],
+  "acceptance": "needs_revision_clipped_helmet_crest",
+  "nativePixelsUnscaled": true,
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "fullyTransparentPixels": 724699,
+    "fullyOpaquePixels": 763,
+    "bbox": [
+      0,
+      0,
+      1240,
+      1254
+    ]
+  },
+  "visualReview": {
+    "at": "2026-10-30T18:48:09.485987+00:00",
+    "method": "actual returned native image inspected",
+    "note": "头盔顶部云饰/羽穗触到上画框，不能通过；右盾也偏贴边。母图未采用，不能用于正式动作。"
+  }
+}

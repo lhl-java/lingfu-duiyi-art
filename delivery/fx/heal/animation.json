@@ -1,0 +1,173 @@
+{
+  "assetId": "fx-008",
+  "name": "回春治疗",
+  "artSource": "host_image",
+  "source": {
+    "path": "art/fx/fx-008-sheet-v1.png",
+    "sha256": "57786182fa24afb0420bf5be3a35435cd25cb598da12a93124719fadf833b12e",
+    "generationRecord": "art/fx/fx-008-sheet-v1.png.generation.json"
+  },
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "nativeCellCanvas": [
+    627,
+    627
+  ],
+  "atlas": "delivery/fx/heal/atlas.png",
+  "atlasSha256": "30c619351606cb37f26ee1a3601913e8b8faa75e216d65f99d4595a773ae4d8a",
+  "atlasCanvas": [
+    1024,
+    1024
+  ],
+  "frameCanvas": [
+    500,
+    500
+  ],
+  "pivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "coordinateOrigin": "top-left",
+  "frameCount": 4,
+  "durationsMs": [
+    100,
+    110,
+    130,
+    140
+  ],
+  "totalDurationMs": 480,
+  "loop": false,
+  "blend": "alpha",
+  "frames": [
+    {
+      "file": "delivery/fx/heal/frames/frame-01.png",
+      "sha256": "afb925b07a7a777eac996b942c1a4af15ea38861fadead61ecc85b47b0ade721",
+      "canvas": [
+        500,
+        500
+      ],
+      "sourceBox": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 225,
+      "visibleSourceBounds": [
+        243,
+        243,
+        402,
+        390
+      ],
+      "atlasRectTopLeft": [
+        8,
+        8,
+        500,
+        500
+      ],
+      "durationMs": 100,
+      "frameIndex": 0
+    },
+    {
+      "file": "delivery/fx/heal/frames/frame-02.png",
+      "sha256": "df38f9c87fb461151d486099dffe2e8da0043e35728f90620e52375d9886bff6",
+      "canvas": [
+        500,
+        500
+      ],
+      "sourceBox": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "minimumNativeClearancePx": 120,
+      "visibleSourceBounds": [
+        120,
+        159,
+        484,
+        451
+      ],
+      "atlasRectTopLeft": [
+        516,
+        8,
+        500,
+        500
+      ],
+      "durationMs": 110,
+      "frameIndex": 1
+    },
+    {
+      "file": "delivery/fx/heal/frames/frame-03.png",
+      "sha256": "5c3189c0fc0aa820bd7ec9687273807f5fa4a8d90fd4ab3ea216345ff2f1eaf9",
+      "canvas": [
+        500,
+        500
+      ],
+      "sourceBox": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "minimumNativeClearancePx": 58,
+      "visibleSourceBounds": [
+        75,
+        95,
+        569,
+        505
+      ],
+      "atlasRectTopLeft": [
+        8,
+        516,
+        500,
+        500
+      ],
+      "durationMs": 130,
+      "frameIndex": 2
+    },
+    {
+      "file": "delivery/fx/heal/frames/frame-04.png",
+      "sha256": "1fa84595a862ea0b52ff20e31f432149602bd13e05d1cdfaa16f0abc273929b2",
+      "canvas": [
+        500,
+        500
+      ],
+      "sourceBox": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "minimumNativeClearancePx": 90,
+      "visibleSourceBounds": [
+        98,
+        125,
+        537,
+        469
+      ],
+      "atlasRectTopLeft": [
+        516,
+        516,
+        500,
+        500
+      ],
+      "durationMs": 140,
+      "frameIndex": 3
+    }
+  ],
+  "preview": {
+    "light": "previews/fx/heal-light.gif",
+    "dark": "previews/fx/heal-dark.gif"
+  },
+  "contactSheet": "qa/resumed-art/fx-008-light-dark.jpg",
+  "artAcceptance": "passed_fx_sequence_visual_and_playback_review",
+  "unityValidation": "not_started",
+  "review": {
+    "at": "2026-11-04T16:52:19.733647+00:00",
+    "note": "明暗底逐帧与本地浏览器实际播放通过。四个独立阶段表现萌芽、展开、回复及消散，480毫秒单次播放。",
+    "playbackEvidence": "qa/resumed-art/fx-browser-playback.json"
+  }
+}

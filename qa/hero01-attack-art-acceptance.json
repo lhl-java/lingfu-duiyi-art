@@ -1,0 +1,86 @@
+{
+  "entityId": "hero-01",
+  "action": "attack",
+  "direction": "front3q",
+  "presentation": "full_body_2d_keyframe_master",
+  "status": "passed_stage_2d_keyframe_art_review_pending_unity",
+  "reviewedAt": "2026-10-29T12:15:15.021735+00:00",
+  "sourceFrameCount": 6,
+  "approvedSourceVersions": [
+    1,
+    1,
+    1,
+    2,
+    1,
+    1
+  ],
+  "evidence": [
+    "qa/hero01-attack-source-contact.jpg",
+    "animations/hero-01/front3q/attack/previews/contact-light.png",
+    "animations/hero-01/front3q/attack/previews/contact-dark.png",
+    "qa/hero01-attack-export.json",
+    "qa/hero01-attack-browser-playback.json",
+    "qa/hero01-browser/actual-gif-playback-1.png",
+    "qa/hero01-browser/actual-gif-playback-2.png"
+  ],
+  "visualChecks": {
+    "identity_and_clothes_consistent": true,
+    "six_redrawn_body_poses": true,
+    "correct_weapon_hand_and_one_sword": true,
+    "full_visible_extremities_retained": true,
+    "anticipation_windup_impact_recovery_readable": true,
+    "ground_contact_consistent_after_manual_registration": true,
+    "light_dark_edges_and_game_size_reviewed": true,
+    "actual_browser_and_gif_playback_reviewed": true
+  },
+  "manualRegistration": {
+    "basis": "visible boot contact points, no intended vertical airborne motion",
+    "record": "qa/hero01-attack-registration.json",
+    "scaleAllFrames": 1,
+    "alphaBoundsTrim": false,
+    "maxMeasuredVerticalContactErrorPx": 2
+  },
+  "timing": {
+    "durationsMs": [
+      100,
+      120,
+      70,
+      100,
+      120,
+      140
+    ],
+    "totalMs": 650,
+    "impactAtMs": 290,
+    "loop": false,
+    "browserObservedFinishMs": 665.5999999955297,
+    "browserObservedImpact": [
+      {
+        "name": "impact",
+        "elapsedMs": 298.8999999955297
+      }
+    ]
+  },
+  "pixelContract": {
+    "sourceNativeCanvas": [
+      1254,
+      1254
+    ],
+    "exportCanvas": [
+      1344,
+      1344
+    ],
+    "detailEnlargement": false,
+    "atlas": [
+      4096,
+      2736
+    ],
+    "atlasIsPackingNotNative4KGeneration": true
+  },
+  "limits": [
+    "Six-keypose 2D action; no generated in-between frames claimed",
+    "Full-body action master accepted; card-portrait crop and remaining actions are separate unfinished assets",
+    "Unity import, compression, animation controller and business events remain next phase"
+  ],
+  "unityValidation": "not_started",
+  "scope": "This action only, not all 411 actions or full game art"
+}

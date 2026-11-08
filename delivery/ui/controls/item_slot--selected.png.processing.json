@@ -1,0 +1,55 @@
+{
+  "id": "ctrl-022",
+  "variantId": "ctrl-022::selected",
+  "state": "selected",
+  "file": "delivery/ui/controls/item_slot--selected.png",
+  "sha256": "5eb2e199706364114f6cfb8f6f07cc73fc033cd85d4cedcebafe0dedff18ba71",
+  "canvas": [
+    160,
+    160
+  ],
+  "derivedFrom": [
+    {
+      "path": "delivery/ui/controls/panel_tooltip.png",
+      "sha256": "3296c51cee62208be6f4af16d5009999384edb2dacaa6ef88f52eda2192e6d2e"
+    }
+  ],
+  "operation": "painted_skin_composition_and_functional_state_derivation",
+  "steps": [
+    {
+      "operation": "nine_slice_flat_center_stretch",
+      "canvas": [
+        160,
+        160
+      ],
+      "borderLBRTPixels": [
+        27,
+        24,
+        27,
+        24
+      ],
+      "nativePaintedCornersRetainedUnlessSmallerTargetRequiresDownsample": true
+    },
+    {
+      "operation": "tone_state_preserve_alpha",
+      "state": "selected"
+    }
+  ],
+  "newImageGeneration": false,
+  "noNativeHDGenerationClaim": true,
+  "borderLBRTPixels": null,
+  "pivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "coordinateOrigin": "top-left",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "containsDynamicText": false,
+  "artAcceptance": "passed_static_control_state_review_pending_unity",
+  "unityValidation": "not_started",
+  "recordedAt": "2026-10-30T19:52:20.060167+00:00",
+  "qaRecord": "qa/controls/control-acceptance.json"
+}

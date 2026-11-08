@@ -1,0 +1,64 @@
+{
+  "cardId": "collectible-f01-minion-04",
+  "name": "踏云女侠",
+  "index": 4,
+  "preparedAt": "2026-10-29T04:25:19.049462-04:00",
+  "rulesRead": [
+    {
+      "path": "D:\\work\\image\\AGENTS.md",
+      "sha256": "b247ee3eda4d04bc367ca6c36ed220a4ca54eb4179aa573df57f357861e63d6b",
+      "charactersRead": 4643
+    },
+    {
+      "path": "D:\\work\\image\\docs\\IMAGE_MODEL_POLICY.md",
+      "sha256": "5f1ee419193e5e9ef9db5b651508f4e558523238c8ca5f49d75f5d9453b3bc02",
+      "charactersRead": 3922
+    },
+    {
+      "path": "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\config\\image-generation.json",
+      "sha256": "284efd4945db0107b8aebe15ec3f1fcd88ee967f24f041e950ba8df099e80712",
+      "charactersRead": 737
+    }
+  ],
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "prompt": "prompts/collectible-f01-minion-04-v1.txt",
+  "promptSha256": "9c55d22b7a46dc8f30f5148a7338c2ab4b94e5652b213eba3ed49d627b91f139",
+  "references": [
+    {
+      "path": "references/art/mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "role": "style reference"
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "role": "style reference"
+    },
+    {
+      "path": "art/cards/collectible-f01-minion-01-v1.png",
+      "sha256": "c7c3ae88bc803cb1454493fbb39b292ba5f53215dedec2ea54c1200c4efe98c6",
+      "role": "same project rendering reference, not identity"
+    }
+  ]
+}

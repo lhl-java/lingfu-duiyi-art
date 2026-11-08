@@ -1,0 +1,34 @@
+{
+  "mode": "manual_foot_registration",
+  "registrationMode": "manual_foot_registration",
+  "coordinateOrigin": "top-left pixels",
+  "selectedSources": [
+    "animations/hero-01/front3q/attack/source/frame-01-v1.png",
+    "animations/hero-01/front3q/attack/source/frame-02-v1.png",
+    "animations/hero-01/front3q/attack/source/frame-03-v1.png",
+    "animations/hero-01/front3q/attack/source/frame-04-v2.png",
+    "animations/hero-01/front3q/attack/source/frame-05-v1.png",
+    "animations/hero-01/front3q/attack/source/frame-06-v1.png"
+  ],
+  "frameOffsets": [
+    {"dx": 0, "dy": 34},
+    {"dx": 0, "dy": 21},
+    {"dx": 0, "dy": 32},
+    {"dx": 0, "dy": 39},
+    {"dx": 0, "dy": 33},
+    {"dx": 0, "dy": 6}
+  ],
+  "commonCanvasPadding": {"left": 45, "top": 45, "right": 45, "bottom": 45},
+  "rootTopLeft": [715, 1252],
+  "sourceNativeCanvas": [1254, 1254],
+  "exportCanvas": [1344, 1344],
+  "bodyScaleAllFrames": 1.0,
+  "perFrameScale": false,
+  "perFrameAlphaBoundsTrim": false,
+  "horizontalRootSnapping": false,
+  "targetSourceFootPlaneY": 1207,
+  "evidence": ["qa/hero01-attack-source-measurements.json", "qa/hero01-attack-source-contact.jpg"],
+  "manualReview": "Six actual re-drawn body poses viewed together. This grounded attack has no intended jump or airborne displacement. Y offsets correct generation framing drift using visible boot contact planes, not whole-silhouette bounds. All crouching, torso rotation, weapon arcs, sleeves and body proportions remain intact. X positions are unchanged.",
+  "reason": "Source foot-plane means are approximately [1172.5,1186,1175,1168.5,1174,1201]. Manual integer Y translations place contact within two pixels of the common 1207 plane. Transparent padding prevents the fully visible horizontal sword tip and ribbons from touching export edges. No native artwork detail is enlarged.",
+  "visualAcceptance": "pending_registered_playback_review"
+}

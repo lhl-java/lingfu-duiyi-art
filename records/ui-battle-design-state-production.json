@@ -1,0 +1,454 @@
+{
+  "recordedAt": "2026-10-30T20:44:05.092695+00:00",
+  "screens": 5,
+  "states": 21,
+  "outputs": [
+    {
+      "id": "ui-021::board_full",
+      "file": "delivery/ui/screens/battle--board_full.png",
+      "sha256": "b2c087a3d3f125f4d8475a1fce4926f3701bc362d2f09ef2895cb6fcfd0a3a3c",
+      "layout": "delivery/ui/screens/battle--board_full.layout.json",
+      "source": "art/ui/battle-design/ui-021--board_full.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-021::fatigue",
+      "file": "delivery/ui/screens/battle--fatigue.png",
+      "sha256": "9b5fe99fc821c5a0417bcb3f678d0e06b905a1d6bc22e1e98fa8a73cfeac8d0c",
+      "layout": "delivery/ui/screens/battle--fatigue.layout.json",
+      "source": "art/ui/battle-design/ui-021--fatigue.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-021::hand_full",
+      "file": "delivery/ui/screens/battle--hand_full.png",
+      "sha256": "2b3194348de5e868bc0c9f7acca71c209d3b47a287857319d11b9f42c055a8fe",
+      "layout": "delivery/ui/screens/battle--hand_full.layout.json",
+      "source": "art/ui/battle-design/ui-021--hand_full.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-021::opponent_turn",
+      "file": "delivery/ui/screens/battle--opponent_turn.png",
+      "sha256": "1f57dbb3458a37eaa7a10e61055c7eb1dc487a5666502fda35583eeae3d8f9c1",
+      "layout": "delivery/ui/screens/battle--opponent_turn.layout.json",
+      "source": "art/ui/battle-design/ui-021--opponent_turn.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-021::player_turn",
+      "file": "delivery/ui/screens/battle--player_turn.png",
+      "sha256": "537ccee2bed049a843ffeb44b65e056d6ba8268e14806a8f8247ceb9687397d7",
+      "layout": "delivery/ui/screens/battle--player_turn.layout.json",
+      "source": "art/ui/battle-design/ui-021--player_turn.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-021::resource_shortage",
+      "file": "delivery/ui/screens/battle--resource_shortage.png",
+      "sha256": "3fc64e071c63f429f80ab374059f0199e018ab8a86784c13d69723efea3a2d54",
+      "layout": "delivery/ui/screens/battle--resource_shortage.layout.json",
+      "source": "art/ui/battle-design/ui-021--resource_shortage.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-021::turn_timeout",
+      "file": "delivery/ui/screens/battle--turn_timeout.png",
+      "sha256": "1c4ec912a567fc6275b93b1ee2afd2f9f3eaaf6cd13d472e4e1fb4a376952dd0",
+      "layout": "delivery/ui/screens/battle--turn_timeout.layout.json",
+      "source": "art/ui/battle-design/ui-021--turn_timeout.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-022::cancel",
+      "file": "delivery/ui/screens/targeting--cancel.png",
+      "sha256": "92818aa319771794e98497418d30b4373e49338051ec5d107d153d1d52ec22f1",
+      "layout": "delivery/ui/screens/targeting--cancel.layout.json",
+      "source": "art/ui/battle-design/ui-022--cancel.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-022::invalid",
+      "file": "delivery/ui/screens/targeting--invalid.png",
+      "sha256": "396f01fe884efecbfd5e8d419ea9e30c7d1db237feadd7dd0e7eb74818a92919",
+      "layout": "delivery/ui/screens/targeting--invalid.layout.json",
+      "source": "art/ui/battle-design/ui-022--invalid.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-022::valid",
+      "file": "delivery/ui/screens/targeting--valid.png",
+      "sha256": "781766c970acd90c15f7a0184b078cbc28fe2fab998ec0e106c50ee2f9f80b6c",
+      "layout": "delivery/ui/screens/targeting--valid.layout.json",
+      "source": "art/ui/battle-design/ui-022--valid.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-023::confirm",
+      "file": "delivery/ui/screens/choice--confirm.png",
+      "sha256": "835a6efd1252299ccd968da13569eda7648871b8bf37144454f1d6ad28c90f76",
+      "layout": "delivery/ui/screens/choice--confirm.layout.json",
+      "source": "art/ui/battle-design/ui-023--confirm.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-023::selected",
+      "file": "delivery/ui/screens/choice--selected.png",
+      "sha256": "1ca2d79c3df508e4cacd90f806324235f0aea92334036d2eb11f2506313398fe",
+      "layout": "delivery/ui/screens/choice--selected.layout.json",
+      "source": "art/ui/battle-design/ui-023--selected.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-023::three_choices",
+      "file": "delivery/ui/screens/choice--three_choices.png",
+      "sha256": "7b8a2f2b1be061cf38ccfccd3b962f0529bf57fa49a189ace72b871aeacfd538",
+      "layout": "delivery/ui/screens/choice--three_choices.layout.json",
+      "source": "art/ui/battle-design/ui-023--three_choices.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-024::empty",
+      "file": "delivery/ui/screens/battle_history--empty.png",
+      "sha256": "7f46ca6daea3f6c85281c040b39e6d6fcd973c93778024f90a52a91aaeadb836",
+      "layout": "delivery/ui/screens/battle_history--empty.layout.json",
+      "source": "art/ui/battle-design/ui-024--empty.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-024::expanded",
+      "file": "delivery/ui/screens/battle_history--expanded.png",
+      "sha256": "45bf8f2cae643d4daab3fe4e9a8fc39f76d0873122d21819adcda62ef243ccfc",
+      "layout": "delivery/ui/screens/battle_history--expanded.layout.json",
+      "source": "art/ui/battle-design/ui-024--expanded.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-024::list",
+      "file": "delivery/ui/screens/battle_history--list.png",
+      "sha256": "001e0cd0e840f97d013acc18131c88697e1e1f668ffbf43818000b95784d0cb4",
+      "layout": "delivery/ui/screens/battle_history--list.layout.json",
+      "source": "art/ui/battle-design/ui-024--list.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-048::completed",
+      "file": "delivery/ui/screens/tutorial--completed.png",
+      "sha256": "c53da3ed356f7861d47bfa0aeb7e79a89af62b8f6b8e3aa7740c253a9697a3a2",
+      "layout": "delivery/ui/screens/tutorial--completed.layout.json",
+      "source": "art/ui/battle-design/ui-048--completed.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-048::dialogue",
+      "file": "delivery/ui/screens/tutorial--dialogue.png",
+      "sha256": "0a6166fd0296461ed9a1f68b9eb74c282ccb6c6d07c8040556cf61f756464919",
+      "layout": "delivery/ui/screens/tutorial--dialogue.layout.json",
+      "source": "art/ui/battle-design/ui-048--dialogue.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-048::gesture",
+      "file": "delivery/ui/screens/tutorial--gesture.png",
+      "sha256": "d8274e6c1453f8d7fe69b299e34fead03cff341d35d4d6a057a477bf5e327a66",
+      "layout": "delivery/ui/screens/tutorial--gesture.layout.json",
+      "source": "art/ui/battle-design/ui-048--gesture.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-048::highlight",
+      "file": "delivery/ui/screens/tutorial--highlight.png",
+      "sha256": "82b8dc3e01be4d8ceaebd4c350d0772faf25734f8e611d16bbe2dcf3298ed17e",
+      "layout": "delivery/ui/screens/tutorial--highlight.layout.json",
+      "source": "art/ui/battle-design/ui-048--highlight.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-048::skip_confirm",
+      "file": "delivery/ui/screens/tutorial--skip_confirm.png",
+      "sha256": "eb2a087b880321c056d6361c86b141999d42cb4ac9ad52a38c4f54eaffe304da",
+      "layout": "delivery/ui/screens/tutorial--skip_confirm.layout.json",
+      "source": "art/ui/battle-design/ui-048--skip_confirm.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    }
+  ],
+  "artAcceptance": "see_per_state_native_art_dependencies",
+  "processing": "Painted sources plus independent licensed text and technical layout; not new model art.",
+  "allGameArtComplete": false,
+  "businessLogicImplemented": false,
+  "unityValidated": false,
+  "layoutAcceptance": "accepted_static_layouts"
+}

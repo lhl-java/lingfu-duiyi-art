@@ -1,0 +1,55 @@
+{
+  "operation": "UI_state_contact_downsample",
+  "formalAsset": false,
+  "sha256": "0915080f7dd35f8de6b5bd6c13380f9f75572db7fdd57b843ae1c8c91de1db95",
+  "derivedFrom": [
+    {
+      "id": "ui-004::default",
+      "file": "delivery/ui/screens/login.png",
+      "sha256": "7e046ee593b1947a7dbc50686516e209d24172c7aa1f79182ff2dbf93d41eb7f",
+      "layout": "delivery/ui/screens/login.layout.json",
+      "source": "art/ui/account/ui-004--default.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "needs_actual_full_screen_state_review"
+    },
+    {
+      "id": "ui-004::submitting",
+      "file": "delivery/ui/screens/login--submitting.png",
+      "sha256": "521e4bfa6dcae9c1be248bf3b0c9d393b9ffae7b2c1725901fb403c55ee249e2",
+      "layout": "delivery/ui/screens/login--submitting.layout.json",
+      "source": "art/ui/account/ui-004--submitting.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "needs_actual_full_screen_state_review"
+    },
+    {
+      "id": "ui-004::failure",
+      "file": "delivery/ui/screens/login--failure.png",
+      "sha256": "370fada7ddf229189c668da7a9f67fae1be8d9f6976fb747c82167cc6a76c31a",
+      "layout": "delivery/ui/screens/login--failure.layout.json",
+      "source": "art/ui/account/ui-004--failure.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "needs_actual_full_screen_state_review"
+    },
+    {
+      "id": "ui-004::agreement_required",
+      "file": "delivery/ui/screens/login--agreement_required.png",
+      "sha256": "a37815a421987d6b26618f0a2b8e9e0897d822846f59073646aebdb507725c2c",
+      "layout": "delivery/ui/screens/login--agreement_required.layout.json",
+      "source": "art/ui/account/ui-004--agreement_required.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "needs_actual_full_screen_state_review"
+    }
+  ]
+}

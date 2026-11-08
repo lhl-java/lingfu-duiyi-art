@@ -1,0 +1,93 @@
+{
+  "file": "art/cards/collectible-f01-minion-04-v1.png",
+  "sha256": "b3ecbb1b6f588b04009ef4c95345f57633231728b1ce3e592afa55b98de89e5f",
+  "generatedAt": "2026-10-29T04:28:53.090032-04:00",
+  "recordedAt": "2026-10-29T04:29:11.985901-04:00",
+  "width": 1254,
+  "height": 1254,
+  "format": "PNG",
+  "mode": "RGB",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "callId": "exec-932b6de7-d77c-43ea-ad73-a8830a49c1d2",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": false,
+    "referenced_image_paths": [
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\mail-ui.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\team-ui.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\art\\cards\\collectible-f01-minion-01-v1.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理，工具无model/quality选择器且未披露实际型号与质量。",
+  "evidence": {
+    "returnedFields": [
+      "image_url",
+      "output_hint"
+    ],
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a186a0-fc35-7a71-b588-85cdce7e13e9\\exec-932b6de7-d77c-43ea-ad73-a8830a49c1d2.png",
+    "resultId": "exec-932b6de7-d77c-43ea-ad73-a8830a49c1d2",
+    "imageMetadataKeys": [],
+    "timestampEvidence": {
+      "kind": "file_creation_time_not_service_timestamp",
+      "sourceFileBirthTimeUnix": 1793262533.0900316,
+      "sourceFileCreationTimeUtc": "2026-10-29T08:28:53.090032+00:00",
+      "serviceTimestampDisclosed": false
+    }
+  },
+  "prompt": "prompts/collectible-f01-minion-04-v1.txt",
+  "promptSha256": "9c55d22b7a46dc8f30f5148a7338c2ab4b94e5652b213eba3ed49d627b91f139",
+  "references": [
+    {
+      "path": "references/art/mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "role": "style reference"
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "role": "style reference"
+    },
+    {
+      "path": "art/cards/collectible-f01-minion-01-v1.png",
+      "sha256": "c7c3ae88bc803cb1454493fbb39b292ba5f53215dedec2ea54c1200c4efe98c6",
+      "role": "same project rendering reference, not identity"
+    }
+  ],
+  "preflightRecord": "records/f01-production/collectible-f01-minion-04.preflight.json",
+  "nativePixelsUnscaled": true,
+  "acceptance": "passed_static_card_art_review_pending_unity",
+  "scope": "card illustration only, not transparent battlefield portrait or animation",
+  "visualReview": {
+    "reviewedAt": "2026-10-29T04:29:12.114859-04:00",
+    "method": "actual tool image output visually inspected",
+    "note": "实看原生图：踏云女侠两臂动作与云上双靴完整，单剑尖端留在画内，女侠发型面孔与前男剑客有区分；桥与云层清晰，无卡框文字数字。",
+    "battlefieldPortraitComplete": false,
+    "animationComplete": false
+  }
+}

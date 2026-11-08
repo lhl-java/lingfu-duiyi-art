@@ -1,0 +1,110 @@
+{
+  "id": "ctrl-033",
+  "variantId": "ctrl-033::default",
+  "state": "default",
+  "file": "delivery/ui/controls/focus_cutout.png",
+  "sha256": "244eea21a7bbf2466f183be55d223f146c478c29a6f6364e30d49057566d8ebb",
+  "canvas": [
+    512,
+    512
+  ],
+  "derivedFrom": [
+    {
+      "path": "delivery/ui/controls/panel_tooltip.png",
+      "sha256": "3296c51cee62208be6f4af16d5009999384edb2dacaa6ef88f52eda2192e6d2e"
+    },
+    {
+      "path": "delivery/cards/components/rarity-02.png",
+      "sha256": "a5ff7cb8d53ae999fa1f571e3e6bdb473e13d02aa302083de3525480bac42e8a"
+    }
+  ],
+  "operation": "painted_skin_composition_and_functional_state_derivation",
+  "steps": [
+    {
+      "operation": "nine_slice_flat_center_stretch",
+      "canvas": [
+        512,
+        512
+      ],
+      "borderLBRTPixels": [
+        27,
+        24,
+        27,
+        24
+      ],
+      "nativePaintedCornersRetainedUnlessSmallerTargetRequiresDownsample": true
+    },
+    {
+      "operation": "aspect_preserving_downsample_and_composite",
+      "source": "delivery/cards/components/rarity-02.png",
+      "rect": [
+        6,
+        6,
+        24,
+        24
+      ]
+    },
+    {
+      "operation": "aspect_preserving_downsample_and_composite",
+      "source": "delivery/cards/components/rarity-02.png",
+      "rect": [
+        482,
+        6,
+        24,
+        24
+      ]
+    },
+    {
+      "operation": "aspect_preserving_downsample_and_composite",
+      "source": "delivery/cards/components/rarity-02.png",
+      "rect": [
+        6,
+        482,
+        24,
+        24
+      ]
+    },
+    {
+      "operation": "aspect_preserving_downsample_and_composite",
+      "source": "delivery/cards/components/rarity-02.png",
+      "rect": [
+        482,
+        482,
+        24,
+        24
+      ]
+    },
+    {
+      "operation": "clear_center_for_outline",
+      "rect": [
+        36,
+        36,
+        440,
+        440
+      ],
+      "reason": "Retain a narrow painted border without covering selected art."
+    }
+  ],
+  "newImageGeneration": false,
+  "noNativeHDGenerationClaim": true,
+  "borderLBRTPixels": [
+    36,
+    36,
+    36,
+    36
+  ],
+  "pivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "coordinateOrigin": "top-left",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "containsDynamicText": false,
+  "artAcceptance": "passed_static_control_state_review_pending_unity",
+  "unityValidation": "not_started",
+  "recordedAt": "2026-10-30T19:52:20.256704+00:00",
+  "qaRecord": "qa/controls/control-acceptance.json"
+}

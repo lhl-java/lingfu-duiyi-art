@@ -1,0 +1,59 @@
+{
+  "cardId": "collectible-f03-spell-04",
+  "name": "引炉火",
+  "brief": "An alchemy fire-kindling spell: a rounded sage-green bronze furnace in three-quarter view, its door opens as a graceful concentrated orange-gold flame ribbon curls into it from a jade-robed hand at the frame edge. Bright warm ember core and calm green surroundings; deliberate controlled magical ignition, no full character.",
+  "formalOutputPath": "delivery/cards/art/collectible-f03-spell-04.png",
+  "resourceId": "card-collectible-f03-spell-04",
+  "type": "spell",
+  "factionId": "f03",
+  "version": 1,
+  "target": "art/cards/collectible-f03-spell-04-v1.png",
+  "promptFile": "prompts/continuation/collectible-f03-spell-04-v1.txt",
+  "prompt": "Create ONE original finished square full-bleed card ILLUSTRATION for 灵符对弈. Reference images 1 and 2 are actual primary hand-painted Daoist chibi style guides: jade green, teal, ivory silk, fine warm-gold craft, rounded ruyi clouds, soft detailed painting. Do not reproduce their UI, text, old title, business data or existing identities. Reference image 3 is only this project's already accepted rendering finish, not a subject to copy. Characters have expressive big heads and short bodies with distinct age/face/body/clothing; creatures remain their intended species and anatomically coherent. Use a single clear focal subject seen from a little farther away, occupying no more than 65 percent of the image width and 75 percent of its height including every attachment. Keep complete hands, feet, tails, wings, tassels and weapon tips inside a generous 12 percent empty margin on every side; only environment and magical mist may bleed. Softly receding appropriate environment with clean value separation and gentle daylight. Spells depict the actual magical scene; relics depict one detailed magical object. No UI/card border/title/ribbon/caption/text/letters/numbers/written runes/logo/watermark, no multi-panel or sheet, photorealism, pixel art, plastic 3D rendering or blur. Opaque square PNG, desired native1536 square, minimum1024 square, never upscale. New subject: An alchemy fire-kindling spell: a rounded sage-green bronze furnace in three-quarter view, its door opens as a graceful concentrated orange-gold flame ribbon curls into it from a jade-robed hand at the frame edge. Bright warm ember core and calm green surroundings; deliberate controlled magical ignition, no full character.",
+  "references": [
+    "references/art/mail-ui.png",
+    "references/art/team-ui.png",
+    "art/cards/collectible-f03-minion-01-v1.png"
+  ],
+  "transparent": false,
+  "policyRead": [
+    {
+      "file": "D:\\work\\image\\AGENTS.md",
+      "sha256": "b247ee3eda4d04bc367ca6c36ed220a4ca54eb4179aa573df57f357861e63d6b",
+      "charactersRead": 4643
+    },
+    {
+      "file": "D:\\work\\image\\docs\\IMAGE_MODEL_POLICY.md",
+      "sha256": "5f1ee419193e5e9ef9db5b651508f4e558523238c8ca5f49d75f5d9453b3bc02",
+      "charactersRead": 3922
+    },
+    {
+      "file": "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\config\\image-generation.json",
+      "sha256": "284efd4945db0107b8aebe15ec3f1fcd88ee967f24f041e950ba8df099e80712",
+      "charactersRead": 737
+    }
+  ],
+  "preparedAt": "2026-10-30T11:00:00.875672+00:00",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  }
+}

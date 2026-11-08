@@ -1,0 +1,103 @@
+{
+  "file": "art/cards/collectible-f03-spell-08-v3.png",
+  "sha256": "a2ea8051de75ccbd75db42e90b1e139aa7b64216f2077d475f997b46bd4ea9d9",
+  "generatedAt": "2026-10-30T14:54:21.223821+00:00",
+  "generatedAtEvidence": "host_output_file_creation_time_not_service_timestamp",
+  "recordedAt": "2026-10-30T14:54:21.627282+00:00",
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGB",
+  "format": "PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": false,
+    "referenced_image_paths": [
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\art\\cards\\collectible-f03-spell-08-v2.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\mail-ui.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\team-ui.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理；无选择器或实际型号与质量返回值。",
+  "evidence": {
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a1869f-9c84-7523-af8f-8fd20927a3ed\\exec-5be297f6-d2c6-4dcf-9e17-7b6e2ff1835f.png",
+    "resultId": "exec-5be297f6-d2c6-4dcf-9e17-7b6e2ff1835f",
+    "returnedFields": [
+      "image_url",
+      "output_hint"
+    ]
+  },
+  "prompt": "prompts/continuation/collectible-f03-spell-08-v3.txt",
+  "promptSha256": "b69e9055e2f49608ffc994fdf0c9f2d6d9f9417e740867e3710c67981f298c75",
+  "references": [
+    {
+      "path": "art/cards/collectible-f03-spell-08-v2.png",
+      "sha256": "0bdb469f06a32cecdd649f35855deeb79290f008ee61c13836532a9b487cb889",
+      "purpose": "edit input / style; exact roles in prompt"
+    },
+    {
+      "path": "references/art/mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "purpose": "edit input / style; exact roles in prompt"
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "purpose": "edit input / style; exact roles in prompt"
+    }
+  ],
+  "nativePixelsUnscaled": true,
+  "operation": "AI_image_edit",
+  "revisionOf": {
+    "path": "art/cards/collectible-f03-spell-08-v2.png",
+    "sha256": "0bdb469f06a32cecdd649f35855deeb79290f008ee61c13836532a9b487cb889"
+  },
+  "policyRead": [
+    {
+      "path": "D:\\work\\image\\AGENTS.md",
+      "sha256": "b247ee3eda4d04bc367ca6c36ed220a4ca54eb4179aa573df57f357861e63d6b"
+    },
+    {
+      "path": "D:\\work\\image\\docs\\IMAGE_MODEL_POLICY.md",
+      "sha256": "5f1ee419193e5e9ef9db5b651508f4e558523238c8ca5f49d75f5d9453b3bc02"
+    },
+    {
+      "path": "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\config\\image-generation.json",
+      "sha256": "284efd4945db0107b8aebe15ec3f1fcd88ee967f24f041e950ba8df099e80712"
+    }
+  ],
+  "acceptance": "passed_static_card_art_review_pending_unity",
+  "visualReview": {
+    "at": "2026-10-30T16:25:34.093819+00:00",
+    "method": "actual returned image visually inspected",
+    "note": "实看v3：一枚较大中央珠，外围九枚小金珠逐一数清，新增一枚位于下珠与右下珠之间；丹炉、气流、双穗完整，无人物。",
+    "battlefieldPortraitComplete": false,
+    "animationComplete": false
+  }
+}

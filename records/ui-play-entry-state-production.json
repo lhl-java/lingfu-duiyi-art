@@ -1,0 +1,983 @@
+{
+  "recordedAt": "2026-11-04T17:01:05.161299+00:00",
+  "screens": 14,
+  "states": 55,
+  "outputs": [
+    {
+      "id": "ui-017::casual",
+      "file": "delivery/ui/screens/play_mode--casual.png",
+      "sha256": "a32bdc9e3bfb228ccb7f1acc86669b8079651240fa239483a89fc38e888be9b2",
+      "layout": "delivery/ui/screens/play_mode--casual.layout.json",
+      "source": "art/ui/play-entry/ui-017--casual.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-017::locked",
+      "file": "delivery/ui/screens/play_mode--locked.png",
+      "sha256": "69f11bcb86e8b4cb246b28765efb9fe0d6acf7bb8b50f649510e9898c438acc7",
+      "layout": "delivery/ui/screens/play_mode--locked.layout.json",
+      "source": "art/ui/play-entry/ui-017--locked.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-017::practice",
+      "file": "delivery/ui/screens/play_mode--practice.png",
+      "sha256": "e735881d664376eec75e3f3ce173a468a71aa572464be21c8cbb4eec82d262f3",
+      "layout": "delivery/ui/screens/play_mode--practice.layout.json",
+      "source": "art/ui/play-entry/ui-017--practice.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-017::ranked",
+      "file": "delivery/ui/screens/play_mode--ranked.png",
+      "sha256": "9b8a5aa1d7964d95af80898490895137f5484eb05ba8ca7b552fbbc4891d9e74",
+      "layout": "delivery/ui/screens/play_mode--ranked.layout.json",
+      "source": "art/ui/play-entry/ui-017--ranked.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-018::cancel",
+      "file": "delivery/ui/screens/matchmaking--cancel.png",
+      "sha256": "93ceaac59cf02c8d2cf954c5186900e5ac84e68571a63353c5cc20d6b53107e5",
+      "layout": "delivery/ui/screens/matchmaking--cancel.layout.json",
+      "source": "art/ui/play-entry/ui-018--cancel.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-018::found",
+      "file": "delivery/ui/screens/matchmaking--found.png",
+      "sha256": "c0db491671105a1fec6ee48bc209ca021fc82b0013df0f920d8c8a2a25bf2d19",
+      "layout": "delivery/ui/screens/matchmaking--found.layout.json",
+      "source": "art/ui/play-entry/ui-018--found.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-018::network_error",
+      "file": "delivery/ui/screens/matchmaking--network_error.png",
+      "sha256": "3c42248e8185b2690d8710c7388b649c7495f1db81648f184d7d2c025fb66354",
+      "layout": "delivery/ui/screens/matchmaking--network_error.layout.json",
+      "source": "art/ui/play-entry/ui-018--network_error.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-018::searching",
+      "file": "delivery/ui/screens/matchmaking--searching.png",
+      "sha256": "442cf7a2e078e619e66d6995ed9024a2a87f15f1c1b06cc33a404a46cd67d60a",
+      "layout": "delivery/ui/screens/matchmaking--searching.layout.json",
+      "source": "art/ui/play-entry/ui-018--searching.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-018::timeout",
+      "file": "delivery/ui/screens/matchmaking--timeout.png",
+      "sha256": "96c1c0043c92c6ec5750add8ca4e53510f1ee2eb1a5501fd3f8ac15ef814a1df",
+      "layout": "delivery/ui/screens/matchmaking--timeout.layout.json",
+      "source": "art/ui/play-entry/ui-018--timeout.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-019::default",
+      "file": "delivery/ui/screens/versus.png",
+      "sha256": "f9c6385cc1ce7299ea7565cb4d236603d7899a9400cd20413a02972bc8509af5",
+      "layout": "delivery/ui/screens/versus.layout.json",
+      "source": "art/ui/play-entry/ui-019--default.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-03"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-020::confirmed",
+      "file": "delivery/ui/screens/mulligan--confirmed.png",
+      "sha256": "3ce02d681cb2df5394e99d6654450213f12dc52b573286e9895752bb9fbe9510",
+      "layout": "delivery/ui/screens/mulligan--confirmed.layout.json",
+      "source": "art/ui/play-entry/ui-020--confirmed.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-020::second_player",
+      "file": "delivery/ui/screens/mulligan--second_player.png",
+      "sha256": "11d6e31c9e58e203c1b2fa2cebb66ca04b533ed56d7e8a938eb630edab473a1d",
+      "layout": "delivery/ui/screens/mulligan--second_player.layout.json",
+      "source": "art/ui/play-entry/ui-020--second_player.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-020::selected",
+      "file": "delivery/ui/screens/mulligan--selected.png",
+      "sha256": "5141a676df12148236be88f30ef0424e3c1f195229711bf8e86dad48a0d7e6ad",
+      "layout": "delivery/ui/screens/mulligan--selected.layout.json",
+      "source": "art/ui/play-entry/ui-020--selected.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-020::selecting",
+      "file": "delivery/ui/screens/mulligan--selecting.png",
+      "sha256": "4f34f2a6fd1a98b38fdf30d6a25778f56b170103a53b3defa4f72033aff0849d",
+      "layout": "delivery/ui/screens/mulligan--selecting.layout.json",
+      "source": "art/ui/play-entry/ui-020--selecting.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-020::waiting",
+      "file": "delivery/ui/screens/mulligan--waiting.png",
+      "sha256": "ea0f055526fdb35bf48f2f50be1d6d4dc77fb56ea17fca6e15a8987a7b126fc5",
+      "layout": "delivery/ui/screens/mulligan--waiting.layout.json",
+      "source": "art/ui/play-entry/ui-020--waiting.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-025::concede_confirm",
+      "file": "delivery/ui/screens/battle_menu--concede_confirm.png",
+      "sha256": "5d16f94c225a0fc1b54376e453cee3c62d2af6bf961fe1eb0c38eb82581fecd0",
+      "layout": "delivery/ui/screens/battle_menu--concede_confirm.layout.json",
+      "source": "art/ui/play-entry/ui-025--concede_confirm.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-025::default",
+      "file": "delivery/ui/screens/battle_menu.png",
+      "sha256": "5752d7a3634b36ab64843046df79a22ec360c1e3c9a1c2ece7e1914ae23826e0",
+      "layout": "delivery/ui/screens/battle_menu.layout.json",
+      "source": "art/ui/play-entry/ui-025--default.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-026::defeat",
+      "file": "delivery/ui/screens/battle_result--defeat.png",
+      "sha256": "a8b165d03a5eb2678f1a3c9af918c599730071d0198caf679f3908ef83829f35",
+      "layout": "delivery/ui/screens/battle_result--defeat.layout.json",
+      "source": "art/ui/play-entry/ui-026--defeat.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-06"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-026::draw",
+      "file": "delivery/ui/screens/battle_result--draw.png",
+      "sha256": "335a658d74610f8210871a5ba9c597a3d31139f037bf457c98262a2bf605ba10",
+      "layout": "delivery/ui/screens/battle_result--draw.layout.json",
+      "source": "art/ui/play-entry/ui-026--draw.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-06"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-026::rank_down",
+      "file": "delivery/ui/screens/battle_result--rank_down.png",
+      "sha256": "9cb2acf2cafe37d88fd37e44028558e0e18a6c1f0dcfeca41486a04dc2b34c86",
+      "layout": "delivery/ui/screens/battle_result--rank_down.layout.json",
+      "source": "art/ui/play-entry/ui-026--rank_down.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-06"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-026::rank_up",
+      "file": "delivery/ui/screens/battle_result--rank_up.png",
+      "sha256": "948f62b6d86b4f9f528dab8b8148d15abc7e0736cdb100a4658f8028dfd49b36",
+      "layout": "delivery/ui/screens/battle_result--rank_up.layout.json",
+      "source": "art/ui/play-entry/ui-026--rank_up.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-06"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-026::reward",
+      "file": "delivery/ui/screens/battle_result--reward.png",
+      "sha256": "cfea61d2851122ebf27418f820382d66fc19cc8f3fad5c07b8cbf16b74edaf97",
+      "layout": "delivery/ui/screens/battle_result--reward.layout.json",
+      "source": "art/ui/play-entry/ui-026--reward.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-06"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-026::victory",
+      "file": "delivery/ui/screens/battle_result--victory.png",
+      "sha256": "7e2e4f79772d5864b6c82e23afe79ebdc9ae8e1ce628653cddbd5feb53c04f8f",
+      "layout": "delivery/ui/screens/battle_result--victory.layout.json",
+      "source": "art/ui/play-entry/ui-026--victory.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-06"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-027::available",
+      "file": "delivery/ui/screens/lesson_map--available.png",
+      "sha256": "cda30169ca2548488398d19c284f5eefc663ec36af7c8d630c95b38bb2a83bed",
+      "layout": "delivery/ui/screens/lesson_map--available.layout.json",
+      "source": "art/ui/play-entry/ui-027--available.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-04",
+        "lesson-prop-01",
+        "lesson-prop-02",
+        "lesson-prop-03",
+        "lesson-prop-04",
+        "lesson-prop-05",
+        "lesson-prop-06"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-027::completed",
+      "file": "delivery/ui/screens/lesson_map--completed.png",
+      "sha256": "a9a47b2593960fc78297c40cf08b46ebd7daa40b9f1ffe396c10eb1c7e42dee7",
+      "layout": "delivery/ui/screens/lesson_map--completed.layout.json",
+      "source": "art/ui/play-entry/ui-027--completed.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-04",
+        "lesson-prop-01",
+        "lesson-prop-02",
+        "lesson-prop-03",
+        "lesson-prop-04",
+        "lesson-prop-05",
+        "lesson-prop-06"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-027::locked",
+      "file": "delivery/ui/screens/lesson_map--locked.png",
+      "sha256": "53c86590cf450f1c14b89f11077095f5356e64ae240fd558061737483c2b5214",
+      "layout": "delivery/ui/screens/lesson_map--locked.layout.json",
+      "source": "art/ui/play-entry/ui-027--locked.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-04",
+        "lesson-prop-01",
+        "lesson-prop-02",
+        "lesson-prop-03",
+        "lesson-prop-04",
+        "lesson-prop-05",
+        "lesson-prop-06"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-028::completed",
+      "file": "delivery/ui/screens/lesson_detail--completed.png",
+      "sha256": "da0696fd37e752c931a64253a6e4a543cb0eed4569432a434aaad58bc4f20185",
+      "layout": "delivery/ui/screens/lesson_detail--completed.layout.json",
+      "source": "art/ui/play-entry/ui-028--completed.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [
+        "master-enemy-05",
+        "master-enemy-06"
+      ],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-028::locked",
+      "file": "delivery/ui/screens/lesson_detail--locked.png",
+      "sha256": "e00e2ab471188cd76504a4ae73dce054c23f0c62fba5466c1585b1954bf2f7ce",
+      "layout": "delivery/ui/screens/lesson_detail--locked.layout.json",
+      "source": "art/ui/play-entry/ui-028--locked.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [
+        "master-enemy-05",
+        "master-enemy-06"
+      ],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-028::replay",
+      "file": "delivery/ui/screens/lesson_detail--replay.png",
+      "sha256": "da0696fd37e752c931a64253a6e4a543cb0eed4569432a434aaad58bc4f20185",
+      "layout": "delivery/ui/screens/lesson_detail--replay.layout.json",
+      "source": "art/ui/play-entry/ui-028--replay.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [
+        "master-enemy-05",
+        "master-enemy-06"
+      ],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-028::unlocked",
+      "file": "delivery/ui/screens/lesson_detail--unlocked.png",
+      "sha256": "2147396dd607353ae57e778de41c6e3cef21880de1644515a37df206bf295439",
+      "layout": "delivery/ui/screens/lesson_detail--unlocked.layout.json",
+      "source": "art/ui/play-entry/ui-028--unlocked.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [
+        "master-enemy-05",
+        "master-enemy-06"
+      ],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-029::empty",
+      "file": "delivery/ui/screens/shop--empty.png",
+      "sha256": "6603c043b54b16c01a86c3b1c7f289738803d8f55e0a0a87bb779fec83f5e94d",
+      "layout": "delivery/ui/screens/shop--empty.layout.json",
+      "source": "art/ui/play-entry/ui-029--empty.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-029::error",
+      "file": "delivery/ui/screens/shop--error.png",
+      "sha256": "7255dac9e30ab087ce4428c59875dd2c2d376b3f1371781d22abc7af3c71fc6d",
+      "layout": "delivery/ui/screens/shop--error.layout.json",
+      "source": "art/ui/play-entry/ui-029--error.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-029::list",
+      "file": "delivery/ui/screens/shop--list.png",
+      "sha256": "1ed03add0ca3bc67943e193453c266c46d9c49c8f1ea21ae487ccdb5178e84d8",
+      "layout": "delivery/ui/screens/shop--list.layout.json",
+      "source": "art/ui/play-entry/ui-029--list.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "pack-01"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-029::selected",
+      "file": "delivery/ui/screens/shop--selected.png",
+      "sha256": "d2e2cfcfe84192b2950998d9f703a2c6ab477f35d2ac631325b75245d11e2882",
+      "layout": "delivery/ui/screens/shop--selected.layout.json",
+      "source": "art/ui/play-entry/ui-029--selected.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "pack-01"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-029::sold_out",
+      "file": "delivery/ui/screens/shop--sold_out.png",
+      "sha256": "0392f86ba4128d7c29d2e07726b30cf6c1571a641a2564785fd50e6b96c8a493",
+      "layout": "delivery/ui/screens/shop--sold_out.layout.json",
+      "source": "art/ui/play-entry/ui-029--sold_out.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "pack-01"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-030::available",
+      "file": "delivery/ui/screens/product_detail--available.png",
+      "sha256": "0dff2ed500f2702fe4f97da6ca7d6ebb6a221763dd82d323bd6f4718d98dff29",
+      "layout": "delivery/ui/screens/product_detail--available.layout.json",
+      "source": "art/ui/play-entry/ui-030--available.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "pack-01"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-030::insufficient",
+      "file": "delivery/ui/screens/product_detail--insufficient.png",
+      "sha256": "85001d5fc69a150879951e57cbe4bd5109d748eddd285b962338318fb0dde139",
+      "layout": "delivery/ui/screens/product_detail--insufficient.layout.json",
+      "source": "art/ui/play-entry/ui-030--insufficient.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "pack-01"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-030::limited",
+      "file": "delivery/ui/screens/product_detail--limited.png",
+      "sha256": "80bc57c8c0bf5e95b1b6a16ea3e8aab4a4a6dedfd29abe46ab7f24ae97ef74ed",
+      "layout": "delivery/ui/screens/product_detail--limited.layout.json",
+      "source": "art/ui/play-entry/ui-030--limited.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "pack-01"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-030::owned",
+      "file": "delivery/ui/screens/product_detail--owned.png",
+      "sha256": "e2a6988c1e5e8bdd0b5592dd36cd3e4f715cad433f96bb6a699ec2d8d2abce56",
+      "layout": "delivery/ui/screens/product_detail--owned.layout.json",
+      "source": "art/ui/play-entry/ui-030--owned.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "pack-01"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-031::confirm",
+      "file": "delivery/ui/screens/purchase--confirm.png",
+      "sha256": "e4394fc56a2c1714ceefdf44f58cfc4afe76c95d2d9685f8f6682a337082a5f6",
+      "layout": "delivery/ui/screens/purchase--confirm.layout.json",
+      "source": "art/ui/play-entry/ui-031--confirm.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "pack-01"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-031::failure",
+      "file": "delivery/ui/screens/purchase--failure.png",
+      "sha256": "0569973d99535329dacc065fce8a7b120a3a31e97d9ac9afab4aa6ac6bbd6c2b",
+      "layout": "delivery/ui/screens/purchase--failure.layout.json",
+      "source": "art/ui/play-entry/ui-031--failure.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "pack-01"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-031::insufficient",
+      "file": "delivery/ui/screens/purchase--insufficient.png",
+      "sha256": "ca75b16c155822101c19ed556bcdab8400a4b2b85d64881d80cade6bc004b0a9",
+      "layout": "delivery/ui/screens/purchase--insufficient.layout.json",
+      "source": "art/ui/play-entry/ui-031--insufficient.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "pack-01"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-031::pending",
+      "file": "delivery/ui/screens/purchase--pending.png",
+      "sha256": "72359b63694542f4569b44237b10e381c08d3adfa2920846e09c1fc265cebb02",
+      "layout": "delivery/ui/screens/purchase--pending.layout.json",
+      "source": "art/ui/play-entry/ui-031--pending.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "pack-01"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-031::success",
+      "file": "delivery/ui/screens/purchase--success.png",
+      "sha256": "828166a118e580ce8c6627bdad189f347b6f905f1c57142259be53e6827582b8",
+      "layout": "delivery/ui/screens/purchase--success.layout.json",
+      "source": "art/ui/play-entry/ui-031--success.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "pack-01"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-032::empty",
+      "file": "delivery/ui/screens/pack_inventory--empty.png",
+      "sha256": "1919e7a259667da2c25077aa529ab94be95188875dd26a8a28a7a1b5a632b7ee",
+      "layout": "delivery/ui/screens/pack_inventory--empty.layout.json",
+      "source": "art/ui/play-entry/ui-032--empty.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-032::list",
+      "file": "delivery/ui/screens/pack_inventory--list.png",
+      "sha256": "2449221edcefd22c61dac254281cfdfd93c43bb5a3226aa6b22165b124bbd200",
+      "layout": "delivery/ui/screens/pack_inventory--list.layout.json",
+      "source": "art/ui/play-entry/ui-032--list.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "pack-01"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-032::selected",
+      "file": "delivery/ui/screens/pack_inventory--selected.png",
+      "sha256": "3691fb8392611ab273703a89b5fe051dd1a4732fcf0e6414771e46de1bb694af",
+      "layout": "delivery/ui/screens/pack_inventory--selected.layout.json",
+      "source": "art/ui/play-entry/ui-032--selected.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "pack-01"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-033::opening",
+      "file": "delivery/ui/screens/pack_open--opening.png",
+      "sha256": "b493302cbea17abcb925934ac2cebb6e03c0326d2e94ed2e9fca8605b971b651",
+      "layout": "delivery/ui/screens/pack_open--opening.layout.json",
+      "source": "art/ui/play-entry/ui-033--opening.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-05",
+        "pack-01"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-033::reveal",
+      "file": "delivery/ui/screens/pack_open--reveal.png",
+      "sha256": "326d46b04393f68d6e7f719640ff8a63acb00a7367b516e992669019a04c71e2",
+      "layout": "delivery/ui/screens/pack_open--reveal.layout.json",
+      "source": "art/ui/play-entry/ui-033--reveal.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-05",
+        "pack-01"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-033::sealed",
+      "file": "delivery/ui/screens/pack_open--sealed.png",
+      "sha256": "5136cfe3007c7f517263649bb41d30044997630fa053165b67b2f494fce941f6",
+      "layout": "delivery/ui/screens/pack_open--sealed.layout.json",
+      "source": "art/ui/play-entry/ui-033--sealed.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-05",
+        "pack-01"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-033::skip",
+      "file": "delivery/ui/screens/pack_open--skip.png",
+      "sha256": "326d46b04393f68d6e7f719640ff8a63acb00a7367b516e992669019a04c71e2",
+      "layout": "delivery/ui/screens/pack_open--skip.layout.json",
+      "source": "art/ui/play-entry/ui-033--skip.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "in_review",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [
+        "scene-05",
+        "pack-01"
+      ],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true
+    },
+    {
+      "id": "ui-034::duplicate",
+      "file": "delivery/ui/screens/pack_result--duplicate.png",
+      "sha256": "49a40d92232c37d111a77cdab21bd16acef6b9715599ad27a661908747811b99",
+      "layout": "delivery/ui/screens/pack_result--duplicate.layout.json",
+      "source": "art/ui/play-entry/ui-034--duplicate.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-034::five_cards",
+      "file": "delivery/ui/screens/pack_result--five_cards.png",
+      "sha256": "fe033898a7e6ce29b879b5ea3132e1c16d9e155139bd304ad199e4240e9d0b24",
+      "layout": "delivery/ui/screens/pack_result--five_cards.layout.json",
+      "source": "art/ui/play-entry/ui-034--five_cards.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-034::new_card",
+      "file": "delivery/ui/screens/pack_result--new_card.png",
+      "sha256": "63d82b033be93f46ede57d150c810e41ff30c9244f9336e9692b3b529034d559",
+      "layout": "delivery/ui/screens/pack_result--new_card.layout.json",
+      "source": "art/ui/play-entry/ui-034--new_card.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-034::rarity_highlight",
+      "file": "delivery/ui/screens/pack_result--rarity_highlight.png",
+      "sha256": "e856c3427e707147b1da569e4a36a55f901b789a0c5b87f265c95fccdb236c0c",
+      "layout": "delivery/ui/screens/pack_result--rarity_highlight.layout.json",
+      "source": "art/ui/play-entry/ui-034--rarity_highlight.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    }
+  ],
+  "artAcceptance": "see_per_state_native_art_dependencies",
+  "processing": "Painted sources plus independent licensed text and technical layout; not new model art.",
+  "allGameArtComplete": false,
+  "businessLogicImplemented": false,
+  "unityValidated": false,
+  "layoutAcceptance": "accepted_static_layouts"
+}

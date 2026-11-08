@@ -1,0 +1,90 @@
+{
+  "file": "delivery/branding/logo-compact.png",
+  "sha256": "bf7f43038e374a9e1a688a44237443796b65186d6d30d11a3e69d98a82536a9a",
+  "processedAt": "2026-10-29T08:08:43.321360+00:00",
+  "width": 1280,
+  "height": 1280,
+  "format": "PNG",
+  "mode": "RGBA",
+  "kind": "final_transparent_lockup",
+  "tool": "Pillow",
+  "modelInvoked": false,
+  "nativeGeneratedResolutionClaim": false,
+  "derivedFrom": [
+    {
+      "file": "delivery/branding/logo-emblem-clean-v1.png",
+      "sha256": "726ca391c9088e863b42d850196be2b49f6a00351607131515bf10858c1ce95d",
+      "record": "delivery/branding/logo-emblem-clean-v1.png.processing.json"
+    },
+    {
+      "file": "delivery/branding/logo-wordmark-clean-v1.png",
+      "sha256": "b22b34995b1c9d4def70437a24daf8f7e8c94e7598d454366fd09ea17107c598",
+      "record": "delivery/branding/logo-wordmark-clean-v1.png.processing.json"
+    }
+  ],
+  "operations": [
+    {
+      "operation": "downscale_and_stack",
+      "canvas": [
+        1280,
+        1280
+      ],
+      "emblemTransform": {
+        "crop": [
+          45,
+          79,
+          1182,
+          1193
+        ],
+        "scale": 0.5277044854881267,
+        "outputSize": [
+          600,
+          588
+        ],
+        "filter": "LANCZOS",
+        "upscaled": false
+      },
+      "wordmarkTransform": {
+        "crop": [
+          59,
+          163,
+          1737,
+          797
+        ],
+        "scale": 0.6555423122765197,
+        "outputSize": [
+          1100,
+          416
+        ],
+        "filter": "LANCZOS",
+        "upscaled": false
+      },
+      "emblemRect": [
+        340,
+        64,
+        600,
+        588
+      ],
+      "wordmarkRect": [
+        90,
+        705,
+        1100,
+        416
+      ],
+      "coordinateOrigin": "top_left_pixels"
+    }
+  ],
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "bbox": [
+      90,
+      64,
+      1190,
+      1121
+    ],
+    "fullyTransparentPixels": 1064997
+  }
+}

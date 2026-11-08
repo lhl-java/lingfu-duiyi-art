@@ -1,0 +1,12 @@
+{
+  "schema": "project.boundary-incident.v1",
+  "recordedAt": "2026-10-29T07:55:48.8628905+00:00",
+  "command": "git -c http.lowSpeedLimit=1 -c http.lowSpeedTime=30 fetch --depth 1 origin main",
+  "cwd": "D:/work/image/炉石卡牌独立项目_20261029_034724/references/agent-sprite-forge",
+  "output": "From https://luyuacpp.visualstudio.com/image/_git/image\n * branch                main       -> FETCH_HEAD",
+  "context": "Initial clone failed and its partial .git was no longer present. git resolved an ancestor repository, contrary to project boundary.",
+  "observedImpact": "Fetch reached the shared repository remote and updated FETCH_HEAD according to command output. No checkout, commit, push, or explicit ref manipulation was issued.",
+  "uncertainImpact": "Other fetch metadata, shallow state, downloaded objects, or shared Git files may have changed; not inspected or reversed because no further shared Git operation is authorized.",
+  "containment": "Stopped Git work on discovery. Parent instructed no more Git commands. No repair attempted. Reference reading switches to official GitHub HTTP API and raw files.",
+  "cloneRetry": "A shallow clone retry was started before parent stop instruction and interrupted via its own exec session immediately after instruction."
+}

@@ -1,0 +1,101 @@
+{
+  "file": "art/cards/collectible-neutral-minion-16-v1.png",
+  "sha256": "d8d056af6c4391d78b786d28d9f78e1c6063df07c41e4bdec26e515fb3b82704",
+  "generatedAt": "2026-10-30T09:19:59.669148+00:00",
+  "generatedAtEvidence": "host_output_file_creation_time_not_service_timestamp",
+  "recordedAt": "2026-10-30T09:20:00.079935+00:00",
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGB",
+  "format": "PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": false,
+    "referenced_image_paths": [
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\mail-ui.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\team-ui.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\art\\cards\\collectible-f01-minion-01-v1.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理，工具无型号/质量选择器且返回未披露实际值。",
+  "evidence": {
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a1869f-9c84-7523-af8f-8fd20927a3ed\\exec-e47d942f-121a-419f-975f-f98b3b3e3b31.png",
+    "resultId": "exec-e47d942f-121a-419f-975f-f98b3b3e3b31",
+    "returnedFields": [
+      "image_url",
+      "output_hint"
+    ]
+  },
+  "prompt": "prompts/continuation/collectible-neutral-minion-16-v1.txt",
+  "promptSha256": "d8f41f7a89469b980a40f75bec963bbfb8237d9534f76e3ee638a850f704541f",
+  "references": [
+    {
+      "path": "references/art/mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "purpose": "style; exact role in prompt"
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "purpose": "style; exact role in prompt"
+    },
+    {
+      "path": "art/cards/collectible-f01-minion-01-v1.png",
+      "sha256": "c7c3ae88bc803cb1454493fbb39b292ba5f53215dedec2ea54c1200c4efe98c6",
+      "purpose": "style; exact role in prompt"
+    }
+  ],
+  "nativePixelsUnscaled": true,
+  "acceptance": "passed_static_card_art_review_pending_unity",
+  "policyRead": [
+    {
+      "file": "D:\\work\\image\\AGENTS.md",
+      "sha256": "b247ee3eda4d04bc367ca6c36ed220a4ca54eb4179aa573df57f357861e63d6b",
+      "charactersRead": 4643
+    },
+    {
+      "file": "D:\\work\\image\\docs\\IMAGE_MODEL_POLICY.md",
+      "sha256": "5f1ee419193e5e9ef9db5b651508f4e558523238c8ca5f49d75f5d9453b3bc02",
+      "charactersRead": 3922
+    },
+    {
+      "file": "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\config\\image-generation.json",
+      "sha256": "284efd4945db0107b8aebe15ec3f1fcd88ee967f24f041e950ba8df099e80712",
+      "charactersRead": 737
+    }
+  ],
+  "visualReview": {
+    "at": "2026-10-30T09:25:48.783112+00:00",
+    "method": "actual returned image visually inspected",
+    "note": "实看完整虎崽、金灯、双臂与前后脚；身份、条纹、尾巴清楚，无实体裁断。",
+    "battlefieldPortraitComplete": false,
+    "animationComplete": false
+  }
+}

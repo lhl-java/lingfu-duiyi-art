@@ -1,0 +1,128 @@
+{
+  "schema": "lingfu-duiyi.portrait-action-derivative.v1",
+  "entityId": "hero-01",
+  "action": "attack",
+  "view": "portrait-front-three-quarter",
+  "sourceAcceptedAction": "delivery/animations/hero-01/front3q/attack/animation.json",
+  "sourceAcceptance": "qa/hero01-attack-art-acceptance.json",
+  "newModelImages": 0,
+  "newActionCount": 0,
+  "canvas": [
+    512,
+    512
+  ],
+  "coordinateOrigin": "top-left",
+  "pivotNormalizedUnityBottomLeft": [
+    0.5,
+    0.5
+  ],
+  "pivotKind": "fixed_crop_viewport_center_for_UI_not_full_body_foot_anchor",
+  "cropRectTopLeftXYWH": [
+    280,
+    45,
+    896,
+    896
+  ],
+  "scale": 0.5714285714285714,
+  "durationsMs": [
+    100,
+    120,
+    70,
+    100,
+    120,
+    140
+  ],
+  "totalDurationMs": 650,
+  "loop": false,
+  "events": [
+    {
+      "name": "impact",
+      "frameIndex": 3,
+      "timeMs": 290
+    }
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "file": "delivery/animations/hero-01/portrait/attack/frames/frame-00.png",
+      "sha256": "095b2275f19bc0b4387fd961ed526bf49ba7a154dbe3a4319f289840738b5a45",
+      "canvas": [
+        512,
+        512
+      ],
+      "durationMs": 100,
+      "startMs": 0,
+      "processingRecord": "delivery/animations/hero-01/portrait/attack/frames/frame-00.png.processing.json"
+    },
+    {
+      "index": 1,
+      "file": "delivery/animations/hero-01/portrait/attack/frames/frame-01.png",
+      "sha256": "3f92a806f8b4af80af367baf937b47e31a304f2e4233e193009ca74dd3132d21",
+      "canvas": [
+        512,
+        512
+      ],
+      "durationMs": 120,
+      "startMs": 100,
+      "processingRecord": "delivery/animations/hero-01/portrait/attack/frames/frame-01.png.processing.json"
+    },
+    {
+      "index": 2,
+      "file": "delivery/animations/hero-01/portrait/attack/frames/frame-02.png",
+      "sha256": "3e2f17deade9002ac4ffb7a2fe0b80949532a3d5d49351f193847f2225689f8d",
+      "canvas": [
+        512,
+        512
+      ],
+      "durationMs": 70,
+      "startMs": 220,
+      "processingRecord": "delivery/animations/hero-01/portrait/attack/frames/frame-02.png.processing.json"
+    },
+    {
+      "index": 3,
+      "file": "delivery/animations/hero-01/portrait/attack/frames/frame-03.png",
+      "sha256": "f999f100e16b84cddea2bb03919d044175446772c250a08153e3cbb0b8f59b3f",
+      "canvas": [
+        512,
+        512
+      ],
+      "durationMs": 100,
+      "startMs": 290,
+      "processingRecord": "delivery/animations/hero-01/portrait/attack/frames/frame-03.png.processing.json"
+    },
+    {
+      "index": 4,
+      "file": "delivery/animations/hero-01/portrait/attack/frames/frame-04.png",
+      "sha256": "8a734b905d9d5d3dec1437ff657551cf4e662e536bc90cacdb25898b49299d20",
+      "canvas": [
+        512,
+        512
+      ],
+      "durationMs": 120,
+      "startMs": 390,
+      "processingRecord": "delivery/animations/hero-01/portrait/attack/frames/frame-04.png.processing.json"
+    },
+    {
+      "index": 5,
+      "file": "delivery/animations/hero-01/portrait/attack/frames/frame-05.png",
+      "sha256": "f282d66b4d3562013b97c4a5dda436cd79475512b1139e8b967ee4517e6459e0",
+      "canvas": [
+        512,
+        512
+      ],
+      "durationMs": 140,
+      "startMs": 510,
+      "processingRecord": "delivery/animations/hero-01/portrait/attack/frames/frame-05.png.processing.json"
+    }
+  ],
+  "atlas": "atlas.png",
+  "sliceMap": "atlas.json",
+  "actualSpeedPreviews": [
+    "previews/attack-light-512.gif",
+    "previews/attack-dark-512.gif"
+  ],
+  "portraitCropLimit": "Intentionally cropped outer sword/ribbon and lower body; use in a UI viewport/mask. This does not replace full-body frames.",
+  "artAcceptance": "passed_fixed_crop_actual_speed_portrait_review_pending_unity",
+  "unityValidated": false,
+  "acceptanceRecord": "qa/hero01-attack-portrait-acceptance.json"
+}

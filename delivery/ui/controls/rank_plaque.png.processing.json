@@ -1,0 +1,79 @@
+{
+  "id": "ctrl-024",
+  "variantId": "ctrl-024::default",
+  "state": "default",
+  "file": "delivery/ui/controls/rank_plaque.png",
+  "sha256": "cddd987004b0db53755b026b0f4a2c40923d924ab8ccc94061af5617f62519bc",
+  "canvas": [
+    256,
+    320
+  ],
+  "derivedFrom": [
+    {
+      "path": "delivery/ui/controls/panel_tooltip.png",
+      "sha256": "3296c51cee62208be6f4af16d5009999384edb2dacaa6ef88f52eda2192e6d2e"
+    },
+    {
+      "path": "delivery/ui/controls/avatar_frame--normal.png",
+      "sha256": "920d271ede006157ef337f2467f666d5189f5ee9d7ec4d0cde9ac5626a35d945"
+    },
+    {
+      "path": "delivery/ui/controls/title_plaque.png",
+      "sha256": "7b81c7b17fa7d219f181c3edc1fa40412fe34a39e0bbe0e77b25088c83707871"
+    }
+  ],
+  "operation": "painted_skin_composition_and_functional_state_derivation",
+  "steps": [
+    {
+      "operation": "nine_slice_flat_center_stretch",
+      "canvas": [
+        256,
+        320
+      ],
+      "borderLBRTPixels": [
+        27,
+        24,
+        27,
+        24
+      ],
+      "nativePaintedCornersRetainedUnlessSmallerTargetRequiresDownsample": true
+    },
+    {
+      "operation": "aspect_preserving_downsample_and_composite",
+      "source": "delivery/ui/controls/avatar_frame--normal.png",
+      "rect": [
+        52,
+        12,
+        152,
+        152
+      ]
+    },
+    {
+      "operation": "aspect_preserving_downsample_and_composite",
+      "source": "delivery/ui/controls/title_plaque.png",
+      "rect": [
+        20,
+        207,
+        216,
+        80
+      ]
+    }
+  ],
+  "newImageGeneration": false,
+  "noNativeHDGenerationClaim": true,
+  "borderLBRTPixels": null,
+  "pivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "coordinateOrigin": "top-left",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "containsDynamicText": false,
+  "artAcceptance": "passed_static_control_state_review_pending_unity",
+  "unityValidation": "not_started",
+  "recordedAt": "2026-10-30T19:52:20.096265+00:00",
+  "qaRecord": "qa/controls/control-acceptance.json"
+}

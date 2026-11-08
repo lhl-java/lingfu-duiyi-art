@@ -1,0 +1,88 @@
+{
+  "file": "art/ui/rank/rank-sheet-v2.png",
+  "sha256": "5f7853a00644f48fcdad3001a159336f80e95970ae995dfc73d083cc2faa19fb",
+  "generatedAt": "2026-11-04T11:57:43.2406148-05:00",
+  "generatedAtEvidence": "file_creation_time_not_service_timestamp",
+  "recordedAt": "2026-11-04T11:58:48.588956-05:00",
+  "width": 1024,
+  "height": 1536,
+  "format": "PNG",
+  "mode": "RGBA",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "callId": "exec-447c9f06-1fe8-4c83-a760-336d6054fd0f",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\art\\ui\\rank\\rank-sheet-v1.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理，工具未披露实际型号、质量或可核实的模型元数据；无型号/质量选择器。",
+  "evidence": {
+    "returnedFields": [
+      "image_url",
+      "output_hint"
+    ],
+    "returnedNativePath": "C:/Users/luyua/.codex/generated_images/01a1869f-9c84-7523-af8f-8fd20927a3ed/exec-447c9f06-1fe8-4c83-a760-336d6054fd0f.png",
+    "resultId": "exec-447c9f06-1fe8-4c83-a760-336d6054fd0f",
+    "imageMetadataKeys": []
+  },
+  "prompt": "prompts/continuation/rank-sheet-v2.txt",
+  "promptSha256": "36a21e8b59ecfa56bce5c5b4c5a89fcc5534c666f4717f88b4e5fff57199a11f",
+  "references": [
+    {
+      "path": "art/ui/rank/rank-sheet-v1.png",
+      "sha256": "6d2d5880a093b6a47d628e57cc2a54064a6dac27c9b106cd008ed350bed9c761",
+      "role": "generation/edit input; exact role stated in prompt"
+    }
+  ],
+  "acceptance": "not_adopted",
+  "nativePixelsUnscaled": true,
+  "alpha": {
+    "extrema": [
+      0,
+      254
+    ],
+    "fullyTransparentPixels": 1103434,
+    "fullyOpaquePixels": 0,
+    "bbox": [
+      0,
+      21,
+      1014,
+      1520
+    ]
+  },
+  "visualReview": {
+    "note": "返修在等距网格中仍造成右侧两格边界挨近，减小了原生主体。首稿去除8以下低透明度像素后，按实际留空分隔位置切片，六件主体完整并通过明暗底。",
+    "adoptedSource": "art/ui/rank/rank-sheet-v1.png"
+  },
+  "sourceMediaRetained": false,
+  "sourceMediaRemovedAt": "2026-11-04T17:02:21.047988+00:00",
+  "retentionReason": "未采用返修稿，无正式资源依赖；按项目素材保留规则删除候选图，保留提示词与来源记录。"
+}

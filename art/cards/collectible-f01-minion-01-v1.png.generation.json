@@ -1,0 +1,93 @@
+{
+  "file": "art/cards/collectible-f01-minion-01-v1.png",
+  "sha256": "c7c3ae88bc803cb1454493fbb39b292ba5f53215dedec2ea54c1200c4efe98c6",
+  "generatedAt": "2026-10-29T04:20:42.216652-04:00",
+  "recordedAt": "2026-10-29T04:21:04.197888-04:00",
+  "width": 1254,
+  "height": 1254,
+  "format": "PNG",
+  "mode": "RGB",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "callId": "exec-5cb34131-442a-4ba3-8a77-ab0208948b2e",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": false,
+    "referenced_image_paths": [
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\mail-ui.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\team-ui.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\art\\characters\\hero-01-master-v1.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理，工具无model/quality选择器且未披露实际型号与质量。",
+  "evidence": {
+    "returnedFields": [
+      "image_url",
+      "output_hint"
+    ],
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a186a0-fc35-7a71-b588-85cdce7e13e9\\exec-5cb34131-442a-4ba3-8a77-ab0208948b2e.png",
+    "resultId": "exec-5cb34131-442a-4ba3-8a77-ab0208948b2e",
+    "imageMetadataKeys": [],
+    "timestampEvidence": {
+      "kind": "file_creation_time_not_service_timestamp",
+      "sourceFileBirthTimeUnix": 1793262042.2166517,
+      "sourceFileCreationTimeUtc": "2026-10-29T08:20:42.216652+00:00",
+      "serviceTimestampDisclosed": false
+    }
+  },
+  "prompt": "prompts/collectible-f01-minion-01-v1.txt",
+  "promptSha256": "7e19915136d552bd5fcaed0ff1c92e71d02d506649278a49d06ca1ab5215db24",
+  "references": [
+    {
+      "path": "references/art/mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "role": "style reference"
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "role": "style reference"
+    },
+    {
+      "path": "art/characters/hero-01-master-v1.png",
+      "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39",
+      "role": "same project rendering reference, not identity"
+    }
+  ],
+  "preflightRecord": "records/f01-production/collectible-f01-minion-01.preflight.json",
+  "nativePixelsUnscaled": true,
+  "acceptance": "passed_static_card_art_review_pending_unity",
+  "scope": "card illustration only, not transparent battlefield portrait or animation",
+  "visualReview": {
+    "reviewedAt": "2026-10-29T04:21:04.331072-04:00",
+    "method": "actual tool image output visually inspected",
+    "note": "实看原生图：听风剑童的两臂双腿与完整木剑清楚，Q版大头短身、玉绿米白暖金风格一致；画面无卡框、文字或数字，主体与竹林场景有层次。卡图通过，非透明肖像或动作。",
+    "battlefieldPortraitComplete": false,
+    "animationComplete": false
+  }
+}

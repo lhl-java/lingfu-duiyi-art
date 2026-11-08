@@ -1,0 +1,60 @@
+{
+  "id": "ctrl-016",
+  "variantId": "ctrl-016::disabled",
+  "state": "disabled",
+  "file": "delivery/ui/controls/slider_track--disabled.png",
+  "sha256": "e9c6c30791780db5e233f7bca20f2b1ad8364c5b43dc3299e0b5de3a7a69a2b8",
+  "canvas": [
+    640,
+    64
+  ],
+  "derivedFrom": [
+    {
+      "path": "delivery/ui/controls/button_secondary--normal.png",
+      "sha256": "d1703b1c9ea3bb659addd4682a76d7955d045ddd6652e9312769352dc2fcdecc"
+    }
+  ],
+  "operation": "painted_skin_composition_and_functional_state_derivation",
+  "steps": [
+    {
+      "operation": "nine_slice_flat_center_stretch",
+      "canvas": [
+        640,
+        64
+      ],
+      "borderLBRTPixels": [
+        45,
+        16,
+        45,
+        16
+      ],
+      "nativePaintedCornersRetainedUnlessSmallerTargetRequiresDownsample": true
+    },
+    {
+      "operation": "tone_state_preserve_alpha",
+      "state": "disabled"
+    }
+  ],
+  "newImageGeneration": false,
+  "noNativeHDGenerationClaim": true,
+  "borderLBRTPixels": [
+    45,
+    16,
+    45,
+    16
+  ],
+  "pivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "coordinateOrigin": "top-left",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "containsDynamicText": false,
+  "artAcceptance": "passed_static_control_state_review_pending_unity",
+  "unityValidation": "not_started",
+  "recordedAt": "2026-10-30T19:52:20.010136+00:00",
+  "qaRecord": "qa/controls/control-acceptance.json"
+}

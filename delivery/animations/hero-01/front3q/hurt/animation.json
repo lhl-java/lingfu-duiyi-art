@@ -1,0 +1,247 @@
+{
+  "entityId": "hero-01",
+  "actionId": "hurt",
+  "view": "front3q",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "exportCanvasSize": [
+    1344,
+    1344
+  ],
+  "anchorTopLeft": [
+    715,
+    1252
+  ],
+  "pivotNormalizedBottomLeft": [
+    0.5319940476190477,
+    0.06845238095238093
+  ],
+  "frameCount": 4,
+  "durationsMs": [
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 400,
+  "loop": false,
+  "events": [
+    {
+      "name": "hurt_start",
+      "atMs": 0
+    }
+  ],
+  "frames": [
+    {
+      "frameIndex": 0,
+      "file": "frames/frame-00.png",
+      "sha256": "079f236b410b1b40854aa3bd0729738d592e948e08e6fa7b0ac943c06be69d16",
+      "phase": "contact",
+      "durationMs": 70,
+      "startMs": 0,
+      "atlasRectTopLeft": [
+        8,
+        8,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-01/front3q/hurt/source/frame-01-v1.png",
+        "sha256": "c99bed25d095c6c5c92e1fc749758a0ae650196c1f3f3584f50957a8ccf2564b",
+        "generationRecord": "animations/hero-01/front3q/hurt/source/frame-01-v1.png.generation.json"
+      },
+      "registration": {
+        "scale": 1,
+        "registrationShiftTopLeft": [
+          0,
+          2
+        ],
+        "canvasPaddingLBRTPixels": [
+          45,
+          45,
+          45,
+          45
+        ],
+        "directSourcePasteOffsetTopLeft": [
+          45,
+          47
+        ],
+        "alphaOperation": "set alpha <= 8 to 0; preserve RGB and all alpha > 8",
+        "alphaPixelsCleared": 41526,
+        "visiblePixelsClipped": 0,
+        "sourceNativeSize": [
+          1254,
+          1254
+        ],
+        "exportCanvasSize": [
+          1344,
+          1344
+        ],
+        "detailUpscaled": false,
+        "trimmedToAlphaBounds": false
+      },
+      "nativeSolidFootBottomExclusive": 1205
+    },
+    {
+      "frameIndex": 1,
+      "file": "frames/frame-01.png",
+      "sha256": "b75cd89b217cb3bbf0401d15759e3b7352b158a33a650586dba450b633c1d8db",
+      "phase": "recoil",
+      "durationMs": 90,
+      "startMs": 70,
+      "atlasRectTopLeft": [
+        1368,
+        8,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-01/front3q/hurt/source/frame-02-v1.png",
+        "sha256": "ed0f3cb56ff281db90f406e1a2fa00200128c83570e8b337895a0fc1409466b3",
+        "generationRecord": "animations/hero-01/front3q/hurt/source/frame-02-v1.png.generation.json"
+      },
+      "registration": {
+        "scale": 1,
+        "registrationShiftTopLeft": [
+          0,
+          -2
+        ],
+        "canvasPaddingLBRTPixels": [
+          45,
+          45,
+          45,
+          45
+        ],
+        "directSourcePasteOffsetTopLeft": [
+          45,
+          43
+        ],
+        "alphaOperation": "set alpha <= 8 to 0; preserve RGB and all alpha > 8",
+        "alphaPixelsCleared": 39359,
+        "visiblePixelsClipped": 0,
+        "sourceNativeSize": [
+          1254,
+          1254
+        ],
+        "exportCanvasSize": [
+          1344,
+          1344
+        ],
+        "detailUpscaled": false,
+        "trimmedToAlphaBounds": false
+      },
+      "nativeSolidFootBottomExclusive": 1209
+    },
+    {
+      "frameIndex": 2,
+      "file": "frames/frame-02.png",
+      "sha256": "835cd6af9af0045f65090af50213b0d8ff0e844a93705d08fc3dfdb2de78882b",
+      "phase": "brace",
+      "durationMs": 100,
+      "startMs": 160,
+      "atlasRectTopLeft": [
+        8,
+        1368,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-01/front3q/hurt/source/frame-03-v1.png",
+        "sha256": "3af63f979e27df83b93d34b8c420dad660cae56332793254bb570d0b5d641099",
+        "generationRecord": "animations/hero-01/front3q/hurt/source/frame-03-v1.png.generation.json"
+      },
+      "registration": {
+        "scale": 1,
+        "registrationShiftTopLeft": [
+          0,
+          6
+        ],
+        "canvasPaddingLBRTPixels": [
+          45,
+          45,
+          45,
+          45
+        ],
+        "directSourcePasteOffsetTopLeft": [
+          45,
+          51
+        ],
+        "alphaOperation": "set alpha <= 8 to 0; preserve RGB and all alpha > 8",
+        "alphaPixelsCleared": 35329,
+        "visiblePixelsClipped": 0,
+        "sourceNativeSize": [
+          1254,
+          1254
+        ],
+        "exportCanvasSize": [
+          1344,
+          1344
+        ],
+        "detailUpscaled": false,
+        "trimmedToAlphaBounds": false
+      },
+      "nativeSolidFootBottomExclusive": 1201
+    },
+    {
+      "frameIndex": 3,
+      "file": "frames/frame-03.png",
+      "sha256": "cddca24f8de476e306f6d8d6ab703e25d0bc8efdd4f4dcd70d6131ff38ccfaae",
+      "phase": "regain_guard",
+      "durationMs": 140,
+      "startMs": 260,
+      "atlasRectTopLeft": [
+        1368,
+        1368,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-01/front3q/hurt/source/frame-04-v1.png",
+        "sha256": "01be8db77d0b2c538c762a0c57bc0137d2656a33307a8e219abb2e372b319fdb",
+        "generationRecord": "animations/hero-01/front3q/hurt/source/frame-04-v1.png.generation.json"
+      },
+      "registration": {
+        "scale": 1,
+        "registrationShiftTopLeft": [
+          0,
+          0
+        ],
+        "canvasPaddingLBRTPixels": [
+          45,
+          45,
+          45,
+          45
+        ],
+        "directSourcePasteOffsetTopLeft": [
+          45,
+          45
+        ],
+        "alphaOperation": "set alpha <= 8 to 0; preserve RGB and all alpha > 8",
+        "alphaPixelsCleared": 39867,
+        "visiblePixelsClipped": 0,
+        "sourceNativeSize": [
+          1254,
+          1254
+        ],
+        "exportCanvasSize": [
+          1344,
+          1344
+        ],
+        "detailUpscaled": false,
+        "trimmedToAlphaBounds": false
+      },
+      "nativeSolidFootBottomExclusive": 1207
+    }
+  ],
+  "atlas": "atlas.png",
+  "sliceMap": "atlas.json",
+  "approvedMaster": {
+    "file": "art/characters/hero-01-master-v1.png",
+    "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39"
+  },
+  "artAcceptance": "passed_stage_2d_keyframe_art_review_pending_unity",
+  "unityValidation": "not_started",
+  "acceptanceRecord": "qa/resumed-art/hero01-hurt-acceptance.json"
+}

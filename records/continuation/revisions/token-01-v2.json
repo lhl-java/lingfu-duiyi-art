@@ -1,0 +1,60 @@
+{
+  "cardId": "token-01",
+  "name": "竹剑残影",
+  "brief": "One small spectral bamboo-sword afterimage spirit: a single short jade bamboo sword with a gentle smiling glow face near the hilt, two soft ivory cloud curls like arms, translucent pale-jade echo trail, floating above a quiet courtyard; distinct spirit illustration, not a UI sword icon.",
+  "formalOutputPath": "delivery/cards/art/token-01.png",
+  "resourceId": "card-token-01",
+  "type": "minion",
+  "factionId": "token",
+  "version": 2,
+  "target": "art/cards/token-01-v2.png",
+  "promptFile": "prompts/continuation/token-01-v2.txt",
+  "prompt": "Use case: precise-object-edit. Revise this ONE finished square card illustration for 灵符对弈. Image 1 is the actual current illustration to repair. Images 2 and 3 are primary Daoist chibi hand-painted style references only. Preserve the exact subject identity, face, colors, clothes, props, species and fine hand-painted finish of image 1 except the targeted changes below. Repaint a wider view with the entire focal subject and every physical attachment inside generous 12 percent margins on all four sides. Native square opaque PNG. All wing tips, beak, feet, sword tips and tassels must be fully visible and separated from the image edges. Do not merely enlarge the existing pixels; paint the newly visible detail and environment coherently. No text, no UI frame, no letters or numbers, no sheet, no watermark. Targeted change: Keep the same smiling spectral bamboo sword and two cloud-curl arms. Show the whole hilt, blade and every strand of the attached green tassel with wide empty space on the right. The entire sword plus tassel fits within the central 65 percent width. No additional weapons.",
+  "references": [
+    "art/cards/token-01-v1.png",
+    "references/art/mail-ui.png",
+    "references/art/team-ui.png"
+  ],
+  "transparent": false,
+  "preparedAt": "2026-10-30T10:25:57.862371+00:00",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "policyRead": [
+    {
+      "path": "D:\\work\\image\\AGENTS.md",
+      "sha256": "b247ee3eda4d04bc367ca6c36ed220a4ca54eb4179aa573df57f357861e63d6b"
+    },
+    {
+      "path": "D:\\work\\image\\docs\\IMAGE_MODEL_POLICY.md",
+      "sha256": "5f1ee419193e5e9ef9db5b651508f4e558523238c8ca5f49d75f5d9453b3bc02"
+    },
+    {
+      "path": "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\config\\image-generation.json",
+      "sha256": "284efd4945db0107b8aebe15ec3f1fcd88ee967f24f041e950ba8df099e80712"
+    }
+  ],
+  "revisionOf": {
+    "path": "art/cards/token-01-v1.png",
+    "sha256": "8e58308194fd257d799eab569d0075cf4d16304b5b3f3716b6c0822152207297"
+  }
+}

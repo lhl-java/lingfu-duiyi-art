@@ -1,0 +1,418 @@
+{
+  "screenId": "ui-036",
+  "state": "claimed",
+  "canvas": [
+    1920,
+    1080
+  ],
+  "coordinateOrigin": "top-left",
+  "units": "pixels",
+  "layers": [
+    {
+      "kind": "control",
+      "id": "ctrl-001",
+      "state": "default",
+      "rect": [
+        24,
+        24,
+        1872,
+        1032
+      ],
+      "file": "delivery/ui/controls/panel_main.png",
+      "borderLBRTPixels": [
+        96,
+        96,
+        96,
+        96
+      ]
+    },
+    {
+      "kind": "control",
+      "id": "ctrl-004",
+      "state": "default",
+      "rect": [
+        600,
+        27,
+        720,
+        125
+      ],
+      "file": "delivery/ui/controls/title_plaque.png",
+      "borderLBRTPixels": [
+        142.0,
+        29.0,
+        142.0,
+        35.0
+      ]
+    },
+    {
+      "kind": "painted_image",
+      "file": "delivery/branding/logo-horizontal.png",
+      "rect": [
+        1518,
+        40,
+        310,
+        125
+      ],
+      "actualPlacedRect": [
+        1523,
+        40,
+        300,
+        125
+      ],
+      "aspectPreserved": true,
+      "upscaled": false
+    },
+    {
+      "kind": "control",
+      "id": "ctrl-006",
+      "state": "normal",
+      "rect": [
+        54,
+        52,
+        100,
+        66
+      ],
+      "file": "delivery/ui/controls/button_secondary--normal.png",
+      "borderLBRTPixels": [
+        45.0,
+        16.0,
+        45.0,
+        16.0
+      ]
+    },
+    {
+      "kind": "control",
+      "id": "ctrl-003",
+      "state": "default",
+      "rect": [
+        200,
+        190,
+        1520,
+        820
+      ],
+      "file": "delivery/ui/controls/panel_tooltip.png",
+      "borderLBRTPixels": [
+        27.0,
+        24.0,
+        27.0,
+        24.0
+      ]
+    },
+    {
+      "kind": "painted_image",
+      "file": "delivery/ui/icons/icon-031.png",
+      "rect": [
+        260,
+        270,
+        190,
+        190
+      ],
+      "actualPlacedRect": [
+        260,
+        270,
+        190,
+        190
+      ],
+      "aspectPreserved": true,
+      "upscaled": false
+    },
+    {
+      "kind": "control",
+      "id": "ctrl-020",
+      "state": "default",
+      "rect": [
+        530,
+        560,
+        900,
+        42
+      ],
+      "file": "delivery/ui/controls/progress_frame.png",
+      "borderLBRTPixels": [
+        45,
+        16,
+        45,
+        16
+      ]
+    },
+    {
+      "kind": "control",
+      "id": "ctrl-021",
+      "state": "default",
+      "rect": [
+        534,
+        564,
+        892,
+        34
+      ],
+      "file": "delivery/ui/controls/progress_fill.png",
+      "borderLBRTPixels": [
+        45,
+        16,
+        45,
+        16
+      ]
+    },
+    {
+      "kind": "progress_value",
+      "rect": [
+        530,
+        560,
+        900,
+        42
+      ],
+      "ratio": 1.0,
+      "previewOnly": true
+    },
+    {
+      "kind": "control",
+      "id": "ctrl-022",
+      "state": "normal",
+      "rect": [
+        530,
+        730,
+        130,
+        130
+      ],
+      "file": "delivery/ui/controls/item_slot--normal.png",
+      "borderLBRTPixels": null
+    },
+    {
+      "kind": "painted_image",
+      "file": "delivery/ui/icons/icon-001.png",
+      "rect": [
+        557,
+        742,
+        75,
+        75
+      ],
+      "actualPlacedRect": [
+        557,
+        742,
+        75,
+        75
+      ],
+      "aspectPreserved": true,
+      "upscaled": false
+    },
+    {
+      "kind": "control",
+      "id": "ctrl-022",
+      "state": "normal",
+      "rect": [
+        780,
+        730,
+        130,
+        130
+      ],
+      "file": "delivery/ui/controls/item_slot--normal.png",
+      "borderLBRTPixels": null
+    },
+    {
+      "kind": "painted_image",
+      "file": "delivery/ui/icons/icon-004.png",
+      "rect": [
+        807,
+        742,
+        75,
+        75
+      ],
+      "actualPlacedRect": [
+        807,
+        742,
+        75,
+        75
+      ],
+      "aspectPreserved": true,
+      "upscaled": false
+    },
+    {
+      "kind": "control",
+      "id": "ctrl-005",
+      "state": "disabled",
+      "rect": [
+        1140,
+        815,
+        430,
+        76
+      ],
+      "file": "delivery/ui/controls/button_primary--disabled.png",
+      "borderLBRTPixels": [
+        45.0,
+        16.0,
+        45.0,
+        16.0
+      ]
+    }
+  ],
+  "textLayers": [
+    {
+      "text": "任务详情",
+      "rect": [
+        670,
+        48,
+        580,
+        70
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 44,
+      "weight": 600,
+      "color": "#fff0c4",
+      "align": "center",
+      "dynamic": true
+    },
+    {
+      "text": "返回",
+      "rect": [
+        54,
+        52,
+        100,
+        66
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 28,
+      "weight": 600,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true
+    },
+    {
+      "text": "云台初试",
+      "rect": [
+        530,
+        260,
+        1020,
+        80
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 44,
+      "weight": 600,
+      "color": "#294d43",
+      "align": "left",
+      "dynamic": true
+    },
+    {
+      "text": "完成3局对弈，熟悉出牌、攻击与回合结束。",
+      "rect": [
+        530,
+        380,
+        1020,
+        49
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 34,
+      "weight": 400,
+      "color": "#294d43",
+      "align": "left",
+      "dynamic": true
+    },
+    {
+      "text": "3/3",
+      "rect": [
+        1450,
+        550,
+        160,
+        60
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 32,
+      "weight": 400,
+      "color": "#597267",
+      "align": "right",
+      "dynamic": true
+    },
+    {
+      "text": "每日任务 · 刷新后更新",
+      "rect": [
+        530,
+        640,
+        1020,
+        50
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 28,
+      "weight": 400,
+      "color": "#597267",
+      "align": "left",
+      "dynamic": true
+    },
+    {
+      "text": "30",
+      "rect": [
+        536,
+        817,
+        118,
+        35
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 25,
+      "weight": 400,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true
+    },
+    {
+      "text": "20",
+      "rect": [
+        786,
+        817,
+        118,
+        35
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 25,
+      "weight": 400,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true
+    },
+    {
+      "text": "已领取",
+      "rect": [
+        1140,
+        815,
+        430,
+        76
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 28,
+      "weight": 600,
+      "color": "#fff0c4",
+      "align": "center",
+      "dynamic": true
+    }
+  ],
+  "actions": [
+    {
+      "label": "返回",
+      "rect": [
+        54,
+        52,
+        100,
+        66
+      ],
+      "controlId": "ctrl-006",
+      "state": "normal",
+      "nextDesignState": "ui-008::default",
+      "businessLogicImplemented": false
+    },
+    {
+      "label": "已领取",
+      "rect": [
+        1140,
+        815,
+        430,
+        76
+      ],
+      "controlId": "ctrl-005",
+      "state": "disabled",
+      "nextDesignState": "ui-036::claimed",
+      "businessLogicImplemented": false
+    }
+  ],
+  "font": "delivery/fonts/NotoSansSC-Variable.ttf",
+  "fontSha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+  "previewDataStatus": "original_art_layout_assumptions_not_account_or_implemented_game_data",
+  "businessLogicImplemented": false,
+  "unityValidated": false,
+  "dataBindingScope": "Dynamic selected objects and filters bind these independent text/image slots next stage. The static viewer navigates only exact pre-rendered examples, never silently substitutes another card or faction."
+}

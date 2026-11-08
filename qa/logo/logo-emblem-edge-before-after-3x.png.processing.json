@@ -1,0 +1,39 @@
+{
+  "file": "qa/logo/logo-emblem-edge-before-after-3x.png",
+  "sha256": "f79a5054a5ab45a4f4f1f84dc919b0099132ae253eae0c718b6cd37d1d4e8a19",
+  "processedAt": "2026-10-29T08:08:44.699034+00:00",
+  "width": 1880,
+  "height": 1078,
+  "format": "PNG",
+  "mode": "RGB",
+  "kind": "qa_edge_magnification",
+  "tool": "Pillow",
+  "modelInvoked": false,
+  "nativeGeneratedResolutionClaim": false,
+  "derivedFrom": [
+    {
+      "file": "branding/logo-emblem-v1.png",
+      "sha256": "c22c929c95a9ff1063bc1bcf8fb83081f10d10ba0d2b4da0dcbdcd9fee09fec9",
+      "record": "branding/logo-emblem-v1.png.generation.json"
+    },
+    {
+      "file": "delivery/branding/logo-emblem-clean-v1.png",
+      "sha256": "726ca391c9088e863b42d850196be2b49f6a00351607131515bf10858c1ce95d",
+      "record": "delivery/branding/logo-emblem-clean-v1.png.processing.json"
+    }
+  ],
+  "operations": [
+    {
+      "operation": "edge_crop_before_after_review",
+      "crop": [
+        680,
+        1080,
+        980,
+        1238
+      ],
+      "magnification": 3,
+      "filter": "NEAREST",
+      "note": "Inspection magnification only, never a native detail claim"
+    }
+  ]
+}

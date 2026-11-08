@@ -1,0 +1,51 @@
+{
+  "id": "ctrl-013",
+  "variantId": "ctrl-013::off",
+  "state": "off",
+  "file": "delivery/ui/controls/checkbox--off.png",
+  "sha256": "633c7d39372e0ff50f8d9f348ac184956c73373ab586be74a6fb9fd8c3112a52",
+  "canvas": [
+    96,
+    96
+  ],
+  "derivedFrom": [
+    {
+      "path": "delivery/ui/controls/button_secondary--normal.png",
+      "sha256": "d1703b1c9ea3bb659addd4682a76d7955d045ddd6652e9312769352dc2fcdecc"
+    }
+  ],
+  "operation": "painted_skin_composition_and_functional_state_derivation",
+  "steps": [
+    {
+      "operation": "nine_slice_flat_center_stretch",
+      "canvas": [
+        96,
+        96
+      ],
+      "borderLBRTPixels": [
+        45,
+        16,
+        45,
+        16
+      ],
+      "nativePaintedCornersRetainedUnlessSmallerTargetRequiresDownsample": true
+    }
+  ],
+  "newImageGeneration": false,
+  "noNativeHDGenerationClaim": true,
+  "borderLBRTPixels": null,
+  "pivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "coordinateOrigin": "top-left",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "containsDynamicText": false,
+  "artAcceptance": "passed_static_control_state_review_pending_unity",
+  "unityValidation": "not_started",
+  "recordedAt": "2026-10-30T19:52:19.969402+00:00",
+  "qaRecord": "qa/controls/control-acceptance.json"
+}

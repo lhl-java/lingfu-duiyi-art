@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "entityId": "hero-03",
+  "file": "delivery/characters/hero-03/master.png",
+  "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+  "generatedAt": "2026-10-29T08:13:04.833123+00:00",
+  "timeEvidence": "recorded immediately after returned image; exact service generation timestamp undisclosed",
+  "width": 1254,
+  "height": 1254,
+  "format": "PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "D:/work/image/炉石卡牌独立项目_20261029_034724/references/art/mail-ui.png",
+      "D:/work/image/炉石卡牌独立项目_20261029_034724/references/art/team-ui.png",
+      "D:/work/image/炉石卡牌独立项目_20261029_034724/references/art/character-style.png",
+      "D:/work/image/炉石卡牌独立项目_20261029_034724/art/characters/hero-01-master-v1.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理，工具未披露实际型号或质量；没有model/quality参数。",
+  "prompt": "prompts/hero-03-master-v1.txt",
+  "references": [
+    {
+      "file": "references/art/mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "purpose": "primary specified hand-painted style"
+    },
+    {
+      "file": "references/art/team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "purpose": "primary specified hand-painted style"
+    },
+    {
+      "file": "references/art/character-style.png",
+      "sha256": "0e68fc89ad535b6f93fd3e6a724d3499de45d8c105d32902506e673d358d0155",
+      "purpose": "body proportion and finish only, not identity"
+    },
+    {
+      "file": "art/characters/hero-01-master-v1.png",
+      "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39",
+      "purpose": "existing project hero body scale and painterly finish only; new identity"
+    }
+  ],
+  "evidence": {
+    "toolReturnKeys": [
+      "image_url",
+      "output_hint"
+    ],
+    "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a186a1-6d4c-71d0-b99e-dc42d7b98d73\\exec-e0c4f6d6-b6cc-4f6f-bc1d-f33342d0a7bb.png",
+    "pngMetadataKeys": [],
+    "receipt": "records/hero-03-imagegen-receipt.json",
+    "actualMetadataDisclosure": "none"
+  },
+  "outputKind": "generated_original_master_still",
+  "originalNativeSize": [
+    1254,
+    1254
+  ],
+  "formalCopy": "delivery/characters/hero-03/master.png",
+  "qa": "qa/hero-03-master-v1.json",
+  "operation": "byte_identical_formal_copy",
+  "derivedFrom": {
+    "file": "art/characters/hero-03-master-v1.png",
+    "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+    "generationRecord": "art/characters/hero-03-master-v1.png.generation.json"
+  }
+}

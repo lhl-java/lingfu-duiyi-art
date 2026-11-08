@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "name": "灵符对弈",
+  "projectId": "lingfu-duiyi",
+  "coordinateOrigin": "top_left_pixels",
+  "unityPivot": [
+    0.5,
+    0.5
+  ],
+  "spriteType": "Single",
+  "textureType": "Sprite (2D and UI)",
+  "alphaIsTransparency": true,
+  "filterMode": "Bilinear recommended, pending Unity validation",
+  "mipmaps": false,
+  "meshType": "Full Rect",
+  "compression": "None for initial QA; later platform profile to be measured",
+  "border": {
+    "left": 0,
+    "bottom": 0,
+    "right": 0,
+    "top": 0
+  },
+  "nineSlice": false,
+  "ppu": "UI contract dependent; 100 recommended starting value, not yet Unity validated",
+  "uniformScaleOnly": true,
+  "nativeDimensions": {
+    "combinedV1": [
+      1774,
+      887
+    ],
+    "wordmarkV1": [
+      1774,
+      887
+    ],
+    "emblemV1": [
+      1254,
+      1254
+    ]
+  },
+  "exportDimensions": {
+    "horizontalV2": [
+      1920,
+      800
+    ],
+    "compactV1": [
+      1280,
+      1280
+    ]
+  },
+  "sourcePixelUpscaling": false,
+  "safeArea": {
+    "horizontalCanvasMarginsPx": 64,
+    "compactMinCanvasMarginPx": 64,
+    "independentPaddedMarginPx": 96,
+    "recommendedExternalClearSpace": "at least 0.15 × total lockup height"
+  },
+  "minimumDisplay": {
+    "combinedRecommendedWidthPx": 480,
+    "combinedCompactReviewWidthPx": 320,
+    "wordmarkRecommendedWidthPx": 320,
+    "emblemRecommendedWidthPx": 128,
+    "note": "Small placement checked as QA pixels; Unity device validation pending"
+  },
+  "backgroundAdaptation": "Identical jade outline/ivory face identity on light and dark; separate opaque plates are provided, transparent PNG remains preferred for UI.",
+  "forbidden": [
+    "non_uniform_scaling",
+    "nine_slice",
+    "cropping_letter_strokes",
+    "adding_unapproved_title",
+    "calling_padding_or_resize_native_high_resolution"
+  ],
+  "placementPreviewsCompleteScreenArt": false,
+  "files": {
+    "delivery/branding/logo-compact-dark.png": {
+      "size": [
+        1280,
+        1280
+      ],
+      "record": "delivery\\branding\\logo-compact-dark.png.processing.json"
+    },
+    "delivery/branding/logo-compact-light.png": {
+      "size": [
+        1280,
+        1280
+      ],
+      "record": "delivery\\branding\\logo-compact-light.png.processing.json"
+    },
+    "delivery/branding/logo-compact.png": {
+      "size": [
+        1280,
+        1280
+      ],
+      "record": "delivery\\branding\\logo-compact.png.processing.json"
+    },
+    "delivery/branding/logo-emblem-clean-v1.png": {
+      "size": [
+        1254,
+        1254
+      ],
+      "record": "delivery\\branding\\logo-emblem-clean-v1.png.processing.json"
+    },
+    "delivery/branding/logo-emblem.png": {
+      "size": [
+        1329,
+        1306
+      ],
+      "record": "delivery\\branding\\logo-emblem.png.processing.json"
+    },
+    "delivery/branding/logo-horizontal-clean-v1.png": {
+      "size": [
+        1774,
+        887
+      ],
+      "record": "delivery\\branding\\logo-horizontal-clean-v1.png.processing.json"
+    },
+    "delivery/branding/logo-horizontal-dark.png": {
+      "size": [
+        1920,
+        800
+      ],
+      "record": "delivery\\branding\\logo-horizontal-dark.png.processing.json"
+    },
+    "delivery/branding/logo-horizontal-light.png": {
+      "size": [
+        1920,
+        800
+      ],
+      "record": "delivery\\branding\\logo-horizontal-light.png.processing.json"
+    },
+    "delivery/branding/logo-horizontal.png": {
+      "size": [
+        1920,
+        800
+      ],
+      "record": "delivery\\branding\\logo-horizontal.png.processing.json"
+    },
+    "delivery/branding/logo-wordmark-clean-v1.png": {
+      "size": [
+        1774,
+        887
+      ],
+      "record": "delivery\\branding\\logo-wordmark-clean-v1.png.processing.json"
+    },
+    "delivery/branding/logo-wordmark.png": {
+      "size": [
+        1870,
+        826
+      ],
+      "record": "delivery\\branding\\logo-wordmark.png.processing.json"
+    }
+  },
+  "acceptance": "passed_static_game_art_review_pending_unity_validation",
+  "preferredDirectory": "delivery/branding",
+  "preferredFiles": {
+    "horizontal": "delivery/branding/logo-horizontal.png",
+    "compact": "delivery/branding/logo-compact.png",
+    "wordmark": "delivery/branding/logo-wordmark.png",
+    "emblem": "delivery/branding/logo-emblem.png"
+  },
+  "cleanup": {
+    "method": "alpha<=8 to zero only",
+    "RGB_unmodified": true,
+    "native_size_unmodified": true,
+    "metrics": "qa/logo/logo-alpha-cleanup-metrics.json",
+    "review": "qa/logo/logo-acceptance-clean-v1.json"
+  },
+  "cleanedComponentExportDimensions": {
+    "wordmark": [
+      1870,
+      826
+    ],
+    "emblem": [
+      1329,
+      1306
+    ]
+  },
+  "appIcon": "delivery/branding/app-icon.png",
+  "appIconVariants": "delivery/branding/app-icon-variants.json",
+  "currentPlacementPreviews": [
+    "delivery/branding/placement-startup.png",
+    "delivery/branding/placement-login.png",
+    "delivery/branding/placement-loading.png"
+  ],
+  "currentLogoPlacementAcceptance": "qa/logo/placement-acceptance.json"
+}

@@ -1,0 +1,135 @@
+{
+  "screenId": "ui-001",
+  "state": "default",
+  "canvas": [
+    1920,
+    1080
+  ],
+  "coordinateOrigin": "top-left",
+  "units": "pixels",
+  "layers": [
+    {
+      "kind": "control",
+      "id": "ctrl-001",
+      "state": "default",
+      "rect": [
+        24,
+        24,
+        1872,
+        1032
+      ],
+      "file": "delivery/ui/controls/panel_main.png",
+      "borderLBRTPixels": [
+        96,
+        96,
+        96,
+        96
+      ]
+    },
+    {
+      "kind": "painted_image",
+      "file": "art/scenes/board-01-background-v1.png",
+      "rect": [
+        124,
+        70,
+        1672,
+        941
+      ],
+      "actualPlacedRect": [
+        124,
+        70,
+        1672,
+        941
+      ],
+      "aspectPreserved": true,
+      "upscaled": false
+    },
+    {
+      "kind": "painted_image",
+      "file": "delivery/branding/logo-horizontal.png",
+      "rect": [
+        430,
+        180,
+        1060,
+        440
+      ],
+      "actualPlacedRect": [
+        432,
+        180,
+        1056,
+        440
+      ],
+      "aspectPreserved": true,
+      "upscaled": false
+    },
+    {
+      "kind": "control",
+      "id": "ctrl-003",
+      "state": "default",
+      "rect": [
+        420,
+        695,
+        1080,
+        220
+      ],
+      "file": "delivery/ui/controls/panel_tooltip.png",
+      "borderLBRTPixels": [
+        27.0,
+        24.0,
+        27.0,
+        24.0
+      ]
+    }
+  ],
+  "textLayers": [
+    {
+      "text": "轻叩灵符，来一局仙趣对弈",
+      "rect": [
+        490,
+        720,
+        940,
+        75
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 40,
+      "weight": 400,
+      "color": "#294d43",
+      "align": "center",
+      "dynamic": true
+    },
+    {
+      "text": "点击任意位置继续",
+      "rect": [
+        600,
+        825,
+        720,
+        50
+      ],
+      "fontFile": "delivery/fonts/NotoSansSC-Variable.ttf",
+      "fontSizePx": 30,
+      "weight": 400,
+      "color": "#597267",
+      "align": "center",
+      "dynamic": true
+    }
+  ],
+  "actions": [
+    {
+      "label": "继续",
+      "rect": [
+        124,
+        70,
+        1672,
+        941
+      ],
+      "nextDesignState": "ui-002::checking",
+      "businessLogicImplemented": false
+    }
+  ],
+  "font": "delivery/fonts/NotoSansSC-Variable.ttf",
+  "fontSha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+  "previewDataStatus": "original_art_layout_assumptions_not_account_or_implemented_game_data",
+  "businessLogicImplemented": false,
+  "unityValidated": false,
+  "dataBindingScope": "Dynamic selected objects and filters bind these independent text/image slots next stage. The static viewer navigates only exact pre-rendered examples, never silently substitutes another card or faction."
+}

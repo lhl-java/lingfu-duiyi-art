@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>沈青岚 · 卡内攻击派生检查</title><style>body{margin:24px;background:#eee6d4;color:#214d42;font:18px system-ui}img{width:512px;height:512px;display:block;background:#eee6d4}button,select{font:inherit;margin:8px;padding:8px}p{max-width:800px}</style><h1>卡内半身攻击 / 六帧 / 650ms</h1><p>来源为已验收全身动作的固定裁切降采样；没有新生成动作。外侧剑尖、飘带和下身为刻意裁切。逐帧时长不变。</p><img id="sprite" alt="沈青岚攻击半身序列" src="../frames/frame-00.png"><button id="play">原速播放一次</button><button id="theme">切换明暗</button><label>显示尺寸 <select id="scale"><option>512</option><option>256</option><option>128</option></select></label><p id="status">第1帧 · 待播放</p><script>
+const sprite=document.getElementById('sprite'),label=document.getElementById('status');
+const playButton=document.getElementById('play'),themeButton=document.getElementById('theme'),scaleSelect=document.getElementById('scale');
+const files=Array.from({length:6},(_,i)=>'../frames/frame-'+String(i).padStart(2,'0')+'.png');
+const starts=[0,100,220,290,390,510],images=[];let playing=false,start=0,dark=false;
+async function preload(){
+  playButton.disabled=true;
+  for(let i=0;i<files.length;i++){
+    label.textContent='载入 '+(i+1)+'/6';const im=new Image();
+    await new Promise((resolve,reject)=>{im.onload=resolve;im.onerror=()=>reject(new Error('第'+(i+1)+'帧载入失败'));im.src=files[i]});
+    images.push(im);
+  }
+  label.textContent='第1帧 / 已载入6帧 / 待播放';playButton.disabled=false;
+}
+const ready=preload().catch(error=>{label.textContent=error.message;throw error});
+playButton.onclick=async()=>{await ready;start=performance.now();playing=true;requestAnimationFrame(tick)};
+function tick(t){if(!playing)return;const ms=t-start,i=ms>=650?5:starts.findLastIndex(x=>x<=ms);
+  sprite.src=files[i];label.textContent='第'+(i+1)+'帧 / '+Math.round(Math.min(ms,650))+'ms'+(ms>=650?' / 单次结束':'');
+  if(ms>=650){playing=false;return}requestAnimationFrame(tick);
+}
+themeButton.onclick=()=>{dark=!dark;sprite.style.background=dark?'#143c36':'#eee6d4'};
+scaleSelect.onchange=()=>{sprite.style.width=scaleSelect.value+'px';sprite.style.height=scaleSelect.value+'px'};
+</script></html>

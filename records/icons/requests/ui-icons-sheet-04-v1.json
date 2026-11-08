@@ -1,0 +1,194 @@
+{
+  "id": "ui-icons-sheet-04",
+  "target": "art/ui/icons/ui-icons-sheet-04-v1.png",
+  "promptFile": "prompts/icons/ui-icons-sheet-04-v1.txt",
+  "prompt": "Use case: stylized-concept. Asset type: one production icon sprite sheet for 灵符对弈, exactly FOUR columns and FOUR rows of equal square cells, read left-to-right then top-to-bottom. Real transparent RGBA background across the whole sheet and between all sprites. The two attached actual images define the Daoist chibi hand-painted jade/teal/ivory/warm-gold style and fine rounded craft. Draw individual clean inventory/UI icons, not a screen or poster. No scene, no enclosing card, no common background plate, no sheet lines, no labels, no numbers, letters or watermarks. Each complete icon occupies the central 70 percent of its own cell with generous transparent margin. Keep all ornaments and glows within that cell; do not connect adjacent icons. Uniform optical weight, sharp readable silhouette at 48px, detailed hand-painted surfaces at 256px, restrained warm-gold lines, no plastic 3D shine, no pixel art. Square native image, desired 2048 square or highest available native size; never upscale. Layout assignment (positions are instructions only, must not be drawn):\nRow 1, column 1: one jade connection ring broken in two, with a small cinnabar slash, disconnected.\nRow 1, column 2: two jade connection arcs closing around a warm-gold center, reconnect.\nRow 1, column 3: one short peachwood sword rising from an ivory cloud, circled by a single jade sword-light arc, hero sword ability.\nRow 1, column 4: one jade bell between two floating ivory cloud-pattern talismans, one small coral spark, hero talisman ability.\nRow 2, column 1: one open jade gourd pouring three ivory healing drops toward a tiny jade heart, hero alchemy ability.\nRow 2, column 2: one simple round-cut ivory gemstone in a small gold socket, common rarity.\nRow 2, column 3: one square-cut jade-green gemstone in a small gold socket, spirit rarity.\nRow 2, column 4: one diamond-cut lavender gemstone in a small gold socket, immortal rarity.\nRow 3, column 1: one eight-point warm-amber gemstone in an ornate gold socket, celestial rarity.\nRow 3, column 2: one oval jade-and-gold minion portrait frame, a COMPLETELY TRANSPARENT empty oval center, no portrait, no filled background.\nRow 3, column 3: one protective transparent jade bubble rim with soft ivory highlights, clear alpha center, no creature.\nRow 3, column 4: one small crossed peachwood-sword seal with a muted cinnabar notch, already attacked marker.\nRow 4, column 1: one small ivory crescent moon partly covered by a soft jade cloud, asleep marker, no letters.\nRow 4, column 2: one rounded hexagonal jade relic socket with a gold cloud rim, transparent empty center, no object.\nRow 4, column 3: leave completely transparent and empty.\nRow 4, column 4: leave completely transparent and empty.\n",
+  "references": [
+    "references/art/mail-ui.png",
+    "references/art/team-ui.png"
+  ],
+  "transparent": true,
+  "grid": [
+    4,
+    4
+  ],
+  "cells": [
+    {
+      "id": "icon-049",
+      "brief": "one jade connection ring broken in two, with a small cinnabar slash, disconnected",
+      "name": "断线",
+      "output": "delivery/ui/icons/icon-049.png",
+      "outputSize": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "icon-050",
+      "brief": "two jade connection arcs closing around a warm-gold center, reconnect",
+      "name": "重连",
+      "output": "delivery/ui/icons/icon-050.png",
+      "outputSize": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "power-hero-01",
+      "brief": "one short peachwood sword rising from an ivory cloud, circled by a single jade sword-light arc, hero sword ability",
+      "name": "沈青岚英雄能力图标",
+      "output": "delivery/characters/hero-01/power.png",
+      "outputSize": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "power-hero-02",
+      "brief": "one jade bell between two floating ivory cloud-pattern talismans, one small coral spark, hero talisman ability",
+      "name": "苏小铃英雄能力图标",
+      "output": "delivery/characters/hero-02/power.png",
+      "outputSize": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "power-hero-03",
+      "brief": "one open jade gourd pouring three ivory healing drops toward a tiny jade heart, hero alchemy ability",
+      "name": "胡百草英雄能力图标",
+      "output": "delivery/characters/hero-03/power.png",
+      "outputSize": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "card-rarity-01",
+      "brief": "one simple round-cut ivory gemstone in a small gold socket, common rarity",
+      "name": "素品稀有度宝石",
+      "output": "delivery/cards/components/rarity-01.png",
+      "outputSize": [
+        192,
+        192
+      ]
+    },
+    {
+      "id": "card-rarity-02",
+      "brief": "one square-cut jade-green gemstone in a small gold socket, spirit rarity",
+      "name": "灵品稀有度宝石",
+      "output": "delivery/cards/components/rarity-02.png",
+      "outputSize": [
+        192,
+        192
+      ]
+    },
+    {
+      "id": "card-rarity-03",
+      "brief": "one diamond-cut lavender gemstone in a small gold socket, immortal rarity",
+      "name": "仙品稀有度宝石",
+      "output": "delivery/cards/components/rarity-03.png",
+      "outputSize": [
+        192,
+        192
+      ]
+    },
+    {
+      "id": "card-rarity-04",
+      "brief": "one eight-point warm-amber gemstone in an ornate gold socket, celestial rarity",
+      "name": "天品稀有度宝石",
+      "output": "delivery/cards/components/rarity-04.png",
+      "outputSize": [
+        192,
+        192
+      ]
+    },
+    {
+      "id": "card-common-06",
+      "brief": "one oval jade-and-gold minion portrait frame, a COMPLETELY TRANSPARENT empty oval center, no portrait, no filled background",
+      "name": "场上灵侍框",
+      "output": "delivery/cards/components/common-06.png",
+      "outputSize": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "card-common-07",
+      "brief": "one protective transparent jade bubble rim with soft ivory highlights, clear alpha center, no creature",
+      "name": "护身罩",
+      "output": "delivery/cards/components/common-07.png",
+      "outputSize": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "card-common-08",
+      "brief": "one small crossed peachwood-sword seal with a muted cinnabar notch, already attacked marker",
+      "name": "已攻击标记",
+      "output": "delivery/cards/components/common-08.png",
+      "outputSize": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "card-common-09",
+      "brief": "one small ivory crescent moon partly covered by a soft jade cloud, asleep marker, no letters",
+      "name": "沉睡标记",
+      "output": "delivery/cards/components/common-09.png",
+      "outputSize": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "card-common-10",
+      "brief": "one rounded hexagonal jade relic socket with a gold cloud rim, transparent empty center, no object",
+      "name": "法器槽",
+      "output": "delivery/cards/components/common-10.png",
+      "outputSize": [
+        256,
+        256
+      ]
+    }
+  ],
+  "preparedAt": "2026-10-30T16:42:37.602541+00:00",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "policyRead": [
+    {
+      "path": "D:\\work\\image\\AGENTS.md",
+      "sha256": "b247ee3eda4d04bc367ca6c36ed220a4ca54eb4179aa573df57f357861e63d6b"
+    },
+    {
+      "path": "D:\\work\\image\\docs\\IMAGE_MODEL_POLICY.md",
+      "sha256": "5f1ee419193e5e9ef9db5b651508f4e558523238c8ca5f49d75f5d9453b3bc02"
+    },
+    {
+      "path": "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\config\\image-generation.json",
+      "sha256": "284efd4945db0107b8aebe15ec3f1fcd88ee967f24f041e950ba8df099e80712"
+    }
+  ]
+}

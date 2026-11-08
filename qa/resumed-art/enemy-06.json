@@ -1,0 +1,76 @@
+{
+  "stagedAt": "2026-11-04T16:21:44.927472+00:00",
+  "proof": "qa/resumed-art/enemy-06-light-dark.jpg",
+  "candidates": [
+    {
+      "id": "master-enemy-06",
+      "processingRecord": "delivery/characters/enemy-06/master.png.processing.json",
+      "file": "delivery/characters/enemy-06/master.png",
+      "sha256": "d53335bcfff6e2be0894b84e6b7a487b1ccf2aa4059d63afdf1fd799cf897b11",
+      "source": "art/characters/enemy-06-master-v1.png",
+      "generationRecord": "art/characters/enemy-06-master-v1.png.generation.json",
+      "derivedFrom": [
+        {
+          "path": "art/characters/enemy-06-master-v1.png",
+          "sha256": "786843a0abc3f9f7a48eee072d6590f0243cd153e3e5e9dd89ba37b69533bc73",
+          "generationRecord": "art/characters/enemy-06-master-v1.png.generation.json"
+        }
+      ],
+      "sourceNativeSize": [
+        1254,
+        1254
+      ],
+      "canvas": [
+        1344,
+        1344
+      ],
+      "operation": "alpha_le8_cleanup_and_native_padding",
+      "upscaled": false,
+      "artAcceptance": "pending_light_dark_visual_review",
+      "unityValidation": "not_started",
+      "sourceOffset": [
+        45,
+        45
+      ]
+    },
+    {
+      "id": "portrait-enemy-06",
+      "processingRecord": "delivery/characters/enemy-06/portrait.png.processing.json",
+      "file": "delivery/characters/enemy-06/portrait.png",
+      "sha256": "9f5c0387bb27ddd10184a742a6547a980605566ea78c3c426590dea1fff20b44",
+      "source": "art/characters/enemy-06-master-v1.png",
+      "generationRecord": "art/characters/enemy-06-master-v1.png.generation.json",
+      "derivedFrom": [
+        {
+          "path": "art/characters/enemy-06-master-v1.png",
+          "sha256": "786843a0abc3f9f7a48eee072d6590f0243cd153e3e5e9dd89ba37b69533bc73",
+          "generationRecord": "art/characters/enemy-06-master-v1.png.generation.json"
+        }
+      ],
+      "sourceNativeSize": [
+        1254,
+        1254
+      ],
+      "canvas": [
+        768,
+        896
+      ],
+      "operation": "native_pixel_bust_crop_and_alpha_le8_cleanup",
+      "upscaled": false,
+      "artAcceptance": "pending_light_dark_visual_review",
+      "unityValidation": "not_started",
+      "cropRect": [
+        230,
+        65,
+        768,
+        896
+      ]
+    }
+  ],
+  "artAcceptance": "accepted",
+  "visualReview": {
+    "at": "2026-11-04T16:22:17.404699+00:00",
+    "method": "native output and light/dark contact sheet visually inspected",
+    "note": "明暗底通过。星坛掌教白发、星簪、如意及星盘清楚，双靴完整，半身视窗保持同源形象。"
+  }
+}

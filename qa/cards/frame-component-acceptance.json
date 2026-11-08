@@ -1,0 +1,173 @@
+{
+  "checkedAt": "2026-10-30T20:11:50.432365+00:00",
+  "assets": [
+    {
+      "id": "card-frame-01",
+      "file": "delivery/cards/components/frame-minion.png",
+      "sha256": "fb46aa9df7500cc7d8b598fe3cc2cf86ae9b490beb072567d4b6591c29785fec",
+      "canvas": [
+        1200,
+        1600
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBBox": [
+        86,
+        87,
+        1113,
+        1470
+      ]
+    },
+    {
+      "id": "card-frame-02",
+      "file": "delivery/cards/components/frame-spell.png",
+      "sha256": "b690a095b3eee2ff6fe2a69f8224f3e04ec086edf4f518db0c9fe0525fa2f66a",
+      "canvas": [
+        1200,
+        1600
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBBox": [
+        77,
+        84,
+        1124,
+        1469
+      ]
+    },
+    {
+      "id": "card-frame-03",
+      "file": "delivery/cards/components/frame-relic.png",
+      "sha256": "08a00de8a82045e3303c01ce8d98b8be269c2765799d7252e0ed5d51c9c28e8e",
+      "canvas": [
+        1200,
+        1600
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBBox": [
+        80,
+        84,
+        1122,
+        1475
+      ]
+    },
+    {
+      "id": "card-common-05",
+      "file": "delivery/cards/components/common-05.png",
+      "sha256": "4d5a7d62c60d2e224da104cb9ece59a62648b404a3eea57799421e9a37e94883",
+      "canvas": [
+        1200,
+        1600
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBBox": [
+        169,
+        236,
+        1031,
+        925
+      ]
+    },
+    {
+      "id": "card-window-mask-spell",
+      "file": "delivery/cards/components/window-mask-spell.png",
+      "sha256": "15adc5c1398767bc54c07c1b7c76481de2b9e90dcf8044f50e1190a5ac2264f9",
+      "canvas": [
+        1200,
+        1600
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBBox": [
+        170,
+        237,
+        1030,
+        934
+      ]
+    },
+    {
+      "id": "card-window-mask-relic",
+      "file": "delivery/cards/components/window-mask-relic.png",
+      "sha256": "addd1138064db7a440cac9157379d3af87c9e822312489313bac1c1acc05de01",
+      "canvas": [
+        1200,
+        1600
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBBox": [
+        170,
+        235,
+        1032,
+        925
+      ]
+    },
+    {
+      "id": "card-back-01",
+      "file": "delivery/cards/components/card-back-01.png",
+      "sha256": "f5f74f4f2d28628fee10a93400553095a7412cf4e98a5ccc68098c333488b07f",
+      "canvas": [
+        1200,
+        1600
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBBox": [
+        74,
+        78,
+        1126,
+        1489
+      ]
+    },
+    {
+      "id": "brand-009",
+      "file": "delivery/branding/app-icon.png",
+      "sha256": "bb551f055c6b68ba1f3067140db401ecd242b6323425768f640e3b09684dd531",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        1024
+      ]
+    }
+  ],
+  "visualReview": "Actually viewed native frame PNGs, full minion and spell embedded cards, three-kind light/dark contact, padded card-back on light/dark and app-icon at512/256/128/64px. Art windows close cleanly under painted frames; no checkerboard drawn into alpha. Exported frames/masks/back share1200x1600. Card text is independent preview data, not painted into formal frames or an implemented ruleset.",
+  "evidence": [
+    "qa/cards/frame-mask-embedding-contact.jpg",
+    "qa/cards/card-back-01-edges.jpg",
+    "qa/logo/app-icon-sizes.jpg",
+    "delivery/ui/screens/card_detail--owned.png"
+  ],
+  "processingOnly": "Frame padding, technical flood-filled window masks, alpha threshold cleanup, crop/downsample/composition and solid app-icon background; no new native model details claimed.",
+  "remainingCardBacks": [
+    "card-back-02",
+    "card-back-03",
+    "card-back-04"
+  ],
+  "unityValidation": "not_started",
+  "allGameArtComplete": false,
+  "scopeClarification": "Initial normal-frame/window/back/icon static review only. Complete five-state frame acceptance is qa/cards/frame-states-acceptance.json."
+}

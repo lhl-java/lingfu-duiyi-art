@@ -1,0 +1,612 @@
+{
+  "schema": "lingfu-duiyi.hero01-attack-export-qa.v1",
+  "recordedAt": "2026-10-29T11:48:12.094725+00:00",
+  "status": "technical_pass_visual_pending",
+  "technicalChecksPassed": true,
+  "artAcceptance": "not_accepted_requires_actual_contact_sheet_and_speed_review",
+  "unityValidation": "not_started",
+  "errors": [],
+  "registrationFile": "qa/hero01-attack-registration.json",
+  "registrationPresent": true,
+  "registrationMode": "manual_foot_registration",
+  "manualRegistrationEvidence": [
+    {
+      "file": "qa/hero01-attack-source-measurements.json",
+      "sha256": "c8c669f107fedbc5dca8528f503b55b7eb0d6d8af09075846b1da7b4a4b95380"
+    },
+    {
+      "file": "qa/hero01-attack-source-contact.jpg",
+      "sha256": "fa0e14f65b91da45dfc16b20fa089d7092f923edd1983e898e610d85bb9c90bb"
+    }
+  ],
+  "manualSoleContactChecks": [
+    {
+      "frameIndex": 0,
+      "sourceSolesY": [
+        1172,
+        1173
+      ],
+      "registeredSolesY": [
+        1206,
+        1207
+      ],
+      "exportedSolesY": [
+        1251,
+        1252
+      ],
+      "targetExportContactLineY": 1252,
+      "maxDistanceFromTargetPixels": 1,
+      "basis": "explicit human-labeled boot soles, not whole alpha bbox"
+    },
+    {
+      "frameIndex": 1,
+      "sourceSolesY": [
+        1185,
+        1187
+      ],
+      "registeredSolesY": [
+        1206,
+        1208
+      ],
+      "exportedSolesY": [
+        1251,
+        1253
+      ],
+      "targetExportContactLineY": 1252,
+      "maxDistanceFromTargetPixels": 1,
+      "basis": "explicit human-labeled boot soles, not whole alpha bbox"
+    },
+    {
+      "frameIndex": 2,
+      "sourceSolesY": [
+        1175,
+        1175
+      ],
+      "registeredSolesY": [
+        1207,
+        1207
+      ],
+      "exportedSolesY": [
+        1252,
+        1252
+      ],
+      "targetExportContactLineY": 1252,
+      "maxDistanceFromTargetPixels": 0,
+      "basis": "explicit human-labeled boot soles, not whole alpha bbox"
+    },
+    {
+      "frameIndex": 3,
+      "sourceSolesY": [
+        1167,
+        1170
+      ],
+      "registeredSolesY": [
+        1206,
+        1209
+      ],
+      "exportedSolesY": [
+        1251,
+        1254
+      ],
+      "targetExportContactLineY": 1252,
+      "maxDistanceFromTargetPixels": 2,
+      "basis": "explicit human-labeled boot soles, not whole alpha bbox"
+    },
+    {
+      "frameIndex": 4,
+      "sourceSolesY": [
+        1174,
+        1174
+      ],
+      "registeredSolesY": [
+        1207,
+        1207
+      ],
+      "exportedSolesY": [
+        1252,
+        1252
+      ],
+      "targetExportContactLineY": 1252,
+      "maxDistanceFromTargetPixels": 0,
+      "basis": "explicit human-labeled boot soles, not whole alpha bbox"
+    },
+    {
+      "frameIndex": 5,
+      "sourceSolesY": [
+        1202,
+        1200
+      ],
+      "registeredSolesY": [
+        1208,
+        1206
+      ],
+      "exportedSolesY": [
+        1253,
+        1251
+      ],
+      "targetExportContactLineY": 1252,
+      "maxDistanceFromTargetPixels": 1,
+      "basis": "explicit human-labeled boot soles, not whole alpha bbox"
+    }
+  ],
+  "registrationSha256": "b2fe498ac7f61ca60b13025f38102a44aafce94dc18a18494792eecde128e446",
+  "sources": [
+    {
+      "frameIndex": 0,
+      "file": "animations/hero-01/front3q/attack/source/frame-01-v1.png",
+      "sha256": "b1591183d11066876610ec3a0a7b4668808b733dd8b97be4744c8b119d1828ee",
+      "decodedRgbaSha256": "0362817f852ecee4e3f034a7dfba8255571746e03c8ee6567382b9b8d4ded147",
+      "positionIndependentVisiblePoseSha256": "cfd1ab377154d3914859096056185ff38c5e9a024ef143121a00b65b8a92470c",
+      "generationRecord": "animations/hero-01/front3q/attack/source/frame-01-v1.png.generation.json",
+      "generationRecordSha256": "c61d6c88c51dff6f1170f949e13e477b2403a823d1dcde37cf888f0494d30376",
+      "actualModel": null,
+      "actualQuality": null,
+      "configSnapshot": {
+        "schema_version": 1,
+        "model": "gpt-image-2.5-sunburst",
+        "quality": "max",
+        "builtin_product": "ChatGPT Images 2.5",
+        "selection": "latest_verified",
+        "preferred_route": "builtin",
+        "verified_on": "2026-10-29",
+        "sources": {
+          "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+          "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+          "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+        },
+        "actual_entry": {
+          "tool": "image_gen.imagegen",
+          "model_selector_available": false,
+          "quality_selector_available": false,
+          "actual_model": null,
+          "actual_quality": null,
+          "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+        }
+      },
+      "modelQualityEvidence": "Inherited from exact source generation record; packaging is not a model call.",
+      "rawAlphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "frameIndex": 1,
+      "file": "animations/hero-01/front3q/attack/source/frame-02-v1.png",
+      "sha256": "5f2d38d3c53853195652628b1d116d85bf3e74f364c2e74c5620f10b7a2b3184",
+      "decodedRgbaSha256": "1321b2c8f9ce055d432bdd4fdde35053515aab1542809a92415bfb87a35b1e7d",
+      "positionIndependentVisiblePoseSha256": "a5e419290b1187a46f7d28ac508dc8bf60237ff65d213f85d016a58a84ad65dc",
+      "generationRecord": "animations/hero-01/front3q/attack/source/frame-02-v1.png.generation.json",
+      "generationRecordSha256": "0b2d81f0e020396e8a4e11ef98ce793481335773f1d702204f1a2d1af73881ce",
+      "actualModel": null,
+      "actualQuality": null,
+      "configSnapshot": {
+        "schema_version": 1,
+        "model": "gpt-image-2.5-sunburst",
+        "quality": "max",
+        "builtin_product": "ChatGPT Images 2.5",
+        "selection": "latest_verified",
+        "preferred_route": "builtin",
+        "verified_on": "2026-10-29",
+        "sources": {
+          "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+          "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+          "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+        },
+        "actual_entry": {
+          "tool": "image_gen.imagegen",
+          "model_selector_available": false,
+          "quality_selector_available": false,
+          "actual_model": null,
+          "actual_quality": null,
+          "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+        }
+      },
+      "modelQualityEvidence": "Inherited from exact source generation record; packaging is not a model call.",
+      "rawAlphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "frameIndex": 2,
+      "file": "animations/hero-01/front3q/attack/source/frame-03-v1.png",
+      "sha256": "9bdc693fb643ebfc08b3ee7e0ad40bcb341d80d3f5673ac288112f5aed307ee7",
+      "decodedRgbaSha256": "84c959d29bbadc3de94fa0acbc32a0164a0c5302c0eb54b0047975e290569218",
+      "positionIndependentVisiblePoseSha256": "01409bfd9506daa018b27b8cd7b00d20133489f1319cc1ca654e6f931a002b48",
+      "generationRecord": "animations/hero-01/front3q/attack/source/frame-03-v1.png.generation.json",
+      "generationRecordSha256": "80510818b4a6c06f10dbb62512ef26f53500c0d57c7f85d007aa3ed573466255",
+      "actualModel": null,
+      "actualQuality": null,
+      "configSnapshot": {
+        "schema_version": 1,
+        "model": "gpt-image-2.5-sunburst",
+        "quality": "max",
+        "builtin_product": "ChatGPT Images 2.5",
+        "selection": "latest_verified",
+        "preferred_route": "builtin",
+        "verified_on": "2026-10-29",
+        "sources": {
+          "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+          "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+          "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+        },
+        "actual_entry": {
+          "tool": "image_gen.imagegen",
+          "model_selector_available": false,
+          "quality_selector_available": false,
+          "actual_model": null,
+          "actual_quality": null,
+          "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+        }
+      },
+      "modelQualityEvidence": "Inherited from exact source generation record; packaging is not a model call.",
+      "rawAlphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "frameIndex": 3,
+      "file": "animations/hero-01/front3q/attack/source/frame-04-v2.png",
+      "sha256": "7163638237e8776944e9e874d4437013c936e3a7019c75c09eed02451c7e8298",
+      "decodedRgbaSha256": "efe27718f73fb65ef4004c059cdd15321d3b53050bd5f5e9c850188af411df4e",
+      "positionIndependentVisiblePoseSha256": "7a62fb8e49cb1231e7f27efeed9f1566a4a9ee3582cf0a3c9ed63748715d1ab0",
+      "generationRecord": "animations/hero-01/front3q/attack/source/frame-04-v2.png.generation.json",
+      "generationRecordSha256": "db91170eb0e896a64fa652d89c149b1de4d58d8e51b4deb109fbe85191c19fe2",
+      "actualModel": null,
+      "actualQuality": null,
+      "configSnapshot": {
+        "schema_version": 1,
+        "model": "gpt-image-2.5-sunburst",
+        "quality": "max",
+        "builtin_product": "ChatGPT Images 2.5",
+        "selection": "latest_verified",
+        "preferred_route": "builtin",
+        "verified_on": "2026-10-29",
+        "sources": {
+          "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+          "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+          "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+        },
+        "actual_entry": {
+          "tool": "image_gen.imagegen",
+          "model_selector_available": false,
+          "quality_selector_available": false,
+          "actual_model": null,
+          "actual_quality": null,
+          "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+        }
+      },
+      "modelQualityEvidence": "Inherited from exact source generation record; packaging is not a model call.",
+      "rawAlphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "frameIndex": 4,
+      "file": "animations/hero-01/front3q/attack/source/frame-05-v1.png",
+      "sha256": "9e795abcacb98df57d2b98f1c5c46221823c2bac7a798875adb434fa1cb983da",
+      "decodedRgbaSha256": "02544e9966837016bb3ffba44c8c5dfbbd027acdbe5d01d0f71a5efa6bbfb35f",
+      "positionIndependentVisiblePoseSha256": "d5b69ac6a5245ed902a1aea19928b8f9a3e260f41cfffb5d10f4ce5c4a0b6d3e",
+      "generationRecord": "animations/hero-01/front3q/attack/source/frame-05-v1.png.generation.json",
+      "generationRecordSha256": "3a3cd5e2b6470c9037d5fcee39ca3e2cfcaf923e3abf0d1691ac0dc519e28b1b",
+      "actualModel": null,
+      "actualQuality": null,
+      "configSnapshot": {
+        "schema_version": 1,
+        "model": "gpt-image-2.5-sunburst",
+        "quality": "max",
+        "builtin_product": "ChatGPT Images 2.5",
+        "selection": "latest_verified",
+        "preferred_route": "builtin",
+        "verified_on": "2026-10-29",
+        "sources": {
+          "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+          "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+          "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+        },
+        "actual_entry": {
+          "tool": "image_gen.imagegen",
+          "model_selector_available": false,
+          "quality_selector_available": false,
+          "actual_model": null,
+          "actual_quality": null,
+          "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+        }
+      },
+      "modelQualityEvidence": "Inherited from exact source generation record; packaging is not a model call.",
+      "rawAlphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "frameIndex": 5,
+      "file": "animations/hero-01/front3q/attack/source/frame-06-v1.png",
+      "sha256": "7f2f90e9173ad181c0acc2b6f9370f88c010d2804e8090a9c5ed54136f756c03",
+      "decodedRgbaSha256": "dcc84e163b8c82ed6b9e78abf53872749eaae27f41d4710e4571adfa14501467",
+      "positionIndependentVisiblePoseSha256": "5d666f7a82bb5d2f1e960330e492d77cd0538c638f1b4ba70ab4ad4a1a55a77a",
+      "generationRecord": "animations/hero-01/front3q/attack/source/frame-06-v1.png.generation.json",
+      "generationRecordSha256": "853176a0053f2ec6da42207bc06e96aadbef1a3f36b9abf04aba937aafaca814",
+      "actualModel": null,
+      "actualQuality": null,
+      "configSnapshot": {
+        "schema_version": 1,
+        "model": "gpt-image-2.5-sunburst",
+        "quality": "max",
+        "builtin_product": "ChatGPT Images 2.5",
+        "selection": "latest_verified",
+        "preferred_route": "builtin",
+        "verified_on": "2026-10-29",
+        "sources": {
+          "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+          "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+          "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+        },
+        "actual_entry": {
+          "tool": "image_gen.imagegen",
+          "model_selector_available": false,
+          "quality_selector_available": false,
+          "actual_model": null,
+          "actual_quality": null,
+          "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+        }
+      },
+      "modelQualityEvidence": "Inherited from exact source generation record; packaging is not a model call.",
+      "rawAlphaExtrema": [
+        0,
+        255
+      ]
+    }
+  ],
+  "transforms": [
+    {
+      "scale": 1,
+      "registrationShiftTopLeft": [
+        0,
+        34
+      ],
+      "canvasPaddingLBRTPixels": [
+        45,
+        45,
+        45,
+        45
+      ],
+      "directSourcePasteOffsetTopLeft": [
+        45,
+        79
+      ],
+      "alphaOperation": "set alpha <= 8 to 0; preserve RGB and all alpha > 8",
+      "alphaPixelsCleared": 33881,
+      "visiblePixelsClipped": 0,
+      "sourceNativeSize": [
+        1254,
+        1254
+      ],
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "detailUpscaled": false,
+      "trimmedToAlphaBounds": false
+    },
+    {
+      "scale": 1,
+      "registrationShiftTopLeft": [
+        0,
+        21
+      ],
+      "canvasPaddingLBRTPixels": [
+        45,
+        45,
+        45,
+        45
+      ],
+      "directSourcePasteOffsetTopLeft": [
+        45,
+        66
+      ],
+      "alphaOperation": "set alpha <= 8 to 0; preserve RGB and all alpha > 8",
+      "alphaPixelsCleared": 32667,
+      "visiblePixelsClipped": 0,
+      "sourceNativeSize": [
+        1254,
+        1254
+      ],
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "detailUpscaled": false,
+      "trimmedToAlphaBounds": false
+    },
+    {
+      "scale": 1,
+      "registrationShiftTopLeft": [
+        0,
+        32
+      ],
+      "canvasPaddingLBRTPixels": [
+        45,
+        45,
+        45,
+        45
+      ],
+      "directSourcePasteOffsetTopLeft": [
+        45,
+        77
+      ],
+      "alphaOperation": "set alpha <= 8 to 0; preserve RGB and all alpha > 8",
+      "alphaPixelsCleared": 33824,
+      "visiblePixelsClipped": 0,
+      "sourceNativeSize": [
+        1254,
+        1254
+      ],
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "detailUpscaled": false,
+      "trimmedToAlphaBounds": false
+    },
+    {
+      "scale": 1,
+      "registrationShiftTopLeft": [
+        0,
+        39
+      ],
+      "canvasPaddingLBRTPixels": [
+        45,
+        45,
+        45,
+        45
+      ],
+      "directSourcePasteOffsetTopLeft": [
+        45,
+        84
+      ],
+      "alphaOperation": "set alpha <= 8 to 0; preserve RGB and all alpha > 8",
+      "alphaPixelsCleared": 40184,
+      "visiblePixelsClipped": 0,
+      "sourceNativeSize": [
+        1254,
+        1254
+      ],
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "detailUpscaled": false,
+      "trimmedToAlphaBounds": false
+    },
+    {
+      "scale": 1,
+      "registrationShiftTopLeft": [
+        0,
+        33
+      ],
+      "canvasPaddingLBRTPixels": [
+        45,
+        45,
+        45,
+        45
+      ],
+      "directSourcePasteOffsetTopLeft": [
+        45,
+        78
+      ],
+      "alphaOperation": "set alpha <= 8 to 0; preserve RGB and all alpha > 8",
+      "alphaPixelsCleared": 43506,
+      "visiblePixelsClipped": 0,
+      "sourceNativeSize": [
+        1254,
+        1254
+      ],
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "detailUpscaled": false,
+      "trimmedToAlphaBounds": false
+    },
+    {
+      "scale": 1,
+      "registrationShiftTopLeft": [
+        0,
+        6
+      ],
+      "canvasPaddingLBRTPixels": [
+        45,
+        45,
+        45,
+        45
+      ],
+      "directSourcePasteOffsetTopLeft": [
+        45,
+        51
+      ],
+      "alphaOperation": "set alpha <= 8 to 0; preserve RGB and all alpha > 8",
+      "alphaPixelsCleared": 34402,
+      "visiblePixelsClipped": 0,
+      "sourceNativeSize": [
+        1254,
+        1254
+      ],
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "detailUpscaled": false,
+      "trimmedToAlphaBounds": false
+    }
+  ],
+  "manualReviewRequired": [
+    "identity/clothes/weapon consistency",
+    "new poses and coherent attack arc",
+    "foot contact and actual drift",
+    "anticipation/impact/recovery",
+    "light/dark alpha edges",
+    "real-speed playback and non-loop runtime behavior"
+  ],
+  "noImageGenerationOrUnityExecution": true,
+  "gifTimingChecks": {
+    "light": {
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        120,
+        70,
+        100,
+        120,
+        140
+      ],
+      "totalMs": 650,
+      "loop": 0,
+      "loopIsPreviewOnly": true
+    },
+    "dark": {
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        120,
+        70,
+        100,
+        120,
+        140
+      ],
+      "totalMs": 650,
+      "loop": 0,
+      "loopIsPreviewOnly": true
+    }
+  },
+  "atlasPixelCopiesExact": true,
+  "exportedFrames": [
+    {
+      "file": "frames/frame-00.png",
+      "sha256": "5566fb4b0b2b5e2818b7d9ff8c713e1b4435b147e1584a22823dd471126eb5b3"
+    },
+    {
+      "file": "frames/frame-01.png",
+      "sha256": "307477deee1e14fa3deab896d1410b74a7545a9789fce5c75795ed358ea2cf15"
+    },
+    {
+      "file": "frames/frame-02.png",
+      "sha256": "d6c9b0e0d71e9c1a57227337386423bfaac7b9b24c2c5b0b27d8e7f7364dfb83"
+    },
+    {
+      "file": "frames/frame-03.png",
+      "sha256": "ad313b6174842cf2e8186c52ec78531faf5923f87d2d35c21d1187eb56b86ac9"
+    },
+    {
+      "file": "frames/frame-04.png",
+      "sha256": "8cc883c88834ee6bebc28e92d138ff136cc4a7640ebe3ba701fe5a467a7d008e"
+    },
+    {
+      "file": "frames/frame-05.png",
+      "sha256": "cccc6f6acbcc721a604fdd4238045e3fb06703f5954075b5b4e6abf838886924"
+    }
+  ],
+  "sourceAndFrameCanvasDistinguished": true
+}

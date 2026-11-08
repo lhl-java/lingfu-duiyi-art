@@ -1,0 +1,51 @@
+{
+  "id": "ctrl-014",
+  "variantId": "ctrl-014::disabled",
+  "state": "disabled",
+  "file": "delivery/ui/controls/radio--disabled.png",
+  "sha256": "606cf6654985b97b3ab111a7eb521787dfbec0eee27480aa5ca541066bc45351",
+  "canvas": [
+    96,
+    96
+  ],
+  "derivedFrom": [
+    {
+      "path": "delivery/ui/controls/avatar_frame--normal.png",
+      "sha256": "920d271ede006157ef337f2467f666d5189f5ee9d7ec4d0cde9ac5626a35d945"
+    }
+  ],
+  "operation": "painted_skin_composition_and_functional_state_derivation",
+  "steps": [
+    {
+      "operation": "aspect_preserving_downsample_and_composite",
+      "source": "delivery/ui/controls/avatar_frame--normal.png",
+      "rect": [
+        0,
+        0,
+        96,
+        96
+      ]
+    },
+    {
+      "operation": "tone_state_preserve_alpha",
+      "state": "disabled"
+    }
+  ],
+  "newImageGeneration": false,
+  "noNativeHDGenerationClaim": true,
+  "borderLBRTPixels": null,
+  "pivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "coordinateOrigin": "top-left",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "containsDynamicText": false,
+  "artAcceptance": "passed_static_control_state_review_pending_unity",
+  "unityValidation": "not_started",
+  "recordedAt": "2026-10-30T19:52:19.984264+00:00",
+  "qaRecord": "qa/controls/control-acceptance.json"
+}

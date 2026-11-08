@@ -1,0 +1,93 @@
+{
+  "file": "art/cards/collectible-f01-minion-02-v1.png",
+  "sha256": "8daf045aab95524a8e2d26149648ee2fa2974b520e684d9b9d6b8a8b2ce7c74a",
+  "generatedAt": "2026-10-29T04:23:12.118690-04:00",
+  "recordedAt": "2026-10-29T04:23:38.401709-04:00",
+  "width": 1254,
+  "height": 1254,
+  "format": "PNG",
+  "mode": "RGB",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "callId": "exec-ba0ea5c7-91aa-4c2f-b780-3e3fc5b1e92a",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": false,
+    "referenced_image_paths": [
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\mail-ui.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\team-ui.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\art\\cards\\collectible-f01-minion-01-v1.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理，工具无model/quality选择器且未披露实际型号与质量。",
+  "evidence": {
+    "returnedFields": [
+      "image_url",
+      "output_hint"
+    ],
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a186a0-fc35-7a71-b588-85cdce7e13e9\\exec-ba0ea5c7-91aa-4c2f-b780-3e3fc5b1e92a.png",
+    "resultId": "exec-ba0ea5c7-91aa-4c2f-b780-3e3fc5b1e92a",
+    "imageMetadataKeys": [],
+    "timestampEvidence": {
+      "kind": "file_creation_time_not_service_timestamp",
+      "sourceFileBirthTimeUnix": 1793262192.1186895,
+      "sourceFileCreationTimeUtc": "2026-10-29T08:23:12.118690+00:00",
+      "serviceTimestampDisclosed": false
+    }
+  },
+  "prompt": "prompts/collectible-f01-minion-02-v1.txt",
+  "promptSha256": "0c93bbd0f1fd2c0a35295b6fa8e2314f042a2474de75a4edbd619263113adb42",
+  "references": [
+    {
+      "path": "references/art/mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "role": "style reference"
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "role": "style reference"
+    },
+    {
+      "path": "art/cards/collectible-f01-minion-01-v1.png",
+      "sha256": "c7c3ae88bc803cb1454493fbb39b292ba5f53215dedec2ea54c1200c4efe98c6",
+      "role": "same project rendering reference, not identity"
+    }
+  ],
+  "preflightRecord": "records/f01-production/collectible-f01-minion-02.preflight.json",
+  "nativePixelsUnscaled": true,
+  "acceptance": "passed_static_card_art_review_pending_unity",
+  "scope": "card illustration only, not transparent battlefield portrait or animation",
+  "visualReview": {
+    "reviewedAt": "2026-10-29T04:23:38.546960-04:00",
+    "method": "actual tool image output visually inspected",
+    "note": "实看原生图：青竹剑客的青年窄脸、长马尾、竹帽背挂、单把银剑区别剑童；双手持械关系清楚，剑尖双脚完整，画面无框无字，风格一致。",
+    "battlefieldPortraitComplete": false,
+    "animationComplete": false
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schema": "lingfu-duiyi.image-generation.v1",
+  "resourceId": "card-collectible-f02-minion-07",
+  "cardId": "collectible-f02-minion-07",
+  "name": "灯穗小仙",
+  "file": "art/cards/collectible-f02-minion-07-v1.png",
+  "sha256": "9485f77040f957480a1814aadcafb0042949653e1d5ece5bff90743d6f595357",
+  "generatedAt": "2026-10-29T08:37:19.295191+00:00",
+  "generatedAtEvidence": "记录时间为宿主生成返回后复制时的UTC时间；宿主未返回精确生成时间",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "art_source": "host_image",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": false,
+    "promptFile": "prompts/cards/collectible-f02-minion-07-v1.txt",
+    "referenced_image_paths": [
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\mail-ui.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\team-ui.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\art\\characters\\hero-02-master-v1.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理，tool无model/quality选择器；返回未披露型号质量证据",
+  "native": {
+    "width": 1254,
+    "height": 1254,
+    "format": "PNG",
+    "mode": "RGB"
+  },
+  "prompt": "prompts/cards/collectible-f02-minion-07-v1.txt",
+  "references": [
+    {
+      "path": "references/art/mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "role": "style only"
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "role": "style only"
+    },
+    {
+      "path": "art/characters/hero-02-master-v1.png",
+      "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+      "role": "style only"
+    }
+  ],
+  "evidence": {
+    "toolReceipt": "image_gen output_hint: C:\\Users\\luyua\\.codex\\generated_images\\01a186a1-32a2-70e0-bef4-e9914c6b1f88\\exec-89d4edaf-870d-4a05-b369-237b8ab4f1a9.png; model and quality undisclosed",
+    "builtinOutputPath": "C:\\Users\\luyua\\.codex\\generated_images\\01a186a1-32a2-70e0-bef4-e9914c6b1f88\\exec-89d4edaf-870d-4a05-b369-237b8ab4f1a9.png",
+    "pngMetadataKeys": [],
+    "outputFileTimeUtc": "2026-10-29T08:37:18.772614+00:00",
+    "outputFileTimeMeaning": "宿主缓存文件mtime，不等同模型返回的生成时间"
+  },
+  "visualReview": {
+    "status": "passed_visual",
+    "reviewedAt": "2026-10-29T08:37:41.190458+00:00",
+    "method": "实际查看内置工具返回的原生成图；此记录仅美术视觉检查",
+    "observation": "实际查看：白短发灯穗小仙、玉色眼睛、双手双腿与灯笼流苏完整，悬浮姿态自然，无文字卡框。背景偏蓝调暮色，人物和主体灯笼仍明亮清楚；这是卡面插画，非日景棋盘地图。",
+    "reviewedSha256": "9485f77040f957480a1814aadcafb0042949653e1d5ece5bff90743d6f595357",
+    "notProven": [
+      "alpha portrait extraction",
+      "character animation",
+      "Unity display and crop"
+    ]
+  },
+  "unityValidation": "not_started",
+  "scope": "opaque independent card illustration only; not alpha portrait or animation"
+}

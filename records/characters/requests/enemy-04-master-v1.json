@@ -1,0 +1,52 @@
+{
+  "id": "enemy-04",
+  "name": "赤炉药翁",
+  "identity": "Stout elderly male red-furnace herbalist, rosy broad nose, balding crown with a short grey topknot, short auburn-and-grey moustache and squared beard. Warm brick-red alchemist apron over muted jade sleeves, ivory trousers, leather sandals, small herb satchel at hip. Anatomical right hand holds a squat dark-bronze alchemy furnace by its complete handle, left hand supports one lingzhi mushroom. Clearly different from white-bearded hero Hu Baicao.",
+  "target": "art/characters/enemy-04-master-v1.png",
+  "formal": "delivery/characters/enemy-04/master.png",
+  "promptFile": "prompts/characters/enemy-04-master-v1.txt",
+  "prompt": "Use case: stylized-concept. Asset type: ONE original 2D full-body character MASTER for the Daoist chibi card game 灵符对弈, not an illustration scene, not an animation sheet. Reference images 1 and 2 are the actual primary jade/ivory/warm-gold hand-painted style guides. Reference 3 is the already accepted hero rendering and body proportion finish only. Create this different identity, do not copy the reference hero face, hair or clothing. Large expressive head, short rounded body, clean finely painted fabric and jade/peachwood details, about 2.5 heads tall, age and gender identifiable, no plastic 3D rendering. Front three-quarter view, facing slightly toward image right, neutral ready pose with clear separation of arms and props, complete silhouette for later independent redraw animation. The entire figure including head, hair, staff/sword ends, sleeves, hands, feet and tassels fits inside generous 12 percent margins. No edge cropping. Feet around 87 percent canvas height, stable standing stance. True transparent RGBA background including all space between limbs; no floor, no opaque shadow puddle, no scene, no label, no border, no letters, written runes or watermark. Highest available native square resolution, minimum1024, no enlargement. Identity: Stout elderly male red-furnace herbalist, rosy broad nose, balding crown with a short grey topknot, short auburn-and-grey moustache and squared beard. Warm brick-red alchemist apron over muted jade sleeves, ivory trousers, leather sandals, small herb satchel at hip. Anatomical right hand holds a squat dark-bronze alchemy furnace by its complete handle, left hand supports one lingzhi mushroom. Clearly different from white-bearded hero Hu Baicao.",
+  "references": [
+    "references/art/mail-ui.png",
+    "references/art/team-ui.png",
+    "art/characters/hero-01-master-v1.png"
+  ],
+  "transparent": true,
+  "preparedAt": "2026-10-30T18:09:25.958658+00:00",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "policyRead": [
+    {
+      "path": "D:\\work\\image\\AGENTS.md",
+      "sha256": "b247ee3eda4d04bc367ca6c36ed220a4ca54eb4179aa573df57f357861e63d6b"
+    },
+    {
+      "path": "D:\\work\\image\\docs\\IMAGE_MODEL_POLICY.md",
+      "sha256": "5f1ee419193e5e9ef9db5b651508f4e558523238c8ca5f49d75f5d9453b3bc02"
+    },
+    {
+      "path": "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\config\\image-generation.json",
+      "sha256": "284efd4945db0107b8aebe15ec3f1fcd88ee967f24f041e950ba8df099e80712"
+    }
+  ]
+}

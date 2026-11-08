@@ -1,0 +1,98 @@
+{
+  "file": "art/cards/system-compensation-01-v1.png",
+  "sha256": "b92716f2cf01f59140e245c23446800069d7c280d020b1d9e867f046c6ac97ef",
+  "generatedAt": "2026-11-04T16:17:34.021408+00:00",
+  "generatedAtEvidence": "host_output_file_creation_time_not_service_timestamp",
+  "recordedAt": "2026-11-04T16:18:34.973780+00:00",
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGB",
+  "format": "PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": false,
+    "referenced_image_paths": [
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\mail-ui.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\references\\art\\team-ui.png",
+      "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\art\\cards\\collectible-f02-spell-01-v1.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理，工具无型号/质量选择器且返回未披露实际值。",
+  "evidence": {
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a1869f-9c84-7523-af8f-8fd20927a3ed\\exec-09217d76-3b72-4d26-897e-00b3efcb97d7.png",
+    "resultId": "exec-09217d76-3b72-4d26-897e-00b3efcb97d7",
+    "returnedFields": [
+      "image_url",
+      "output_hint"
+    ]
+  },
+  "prompt": "prompts/continuation/system-compensation-01-v1.txt",
+  "promptSha256": "b00e62d81cc114f1a3f6146892ed98e7e0e70b5613dbbec2f743d113026360be",
+  "references": [
+    {
+      "path": "references/art/mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "purpose": "style; exact role in prompt"
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "purpose": "style; exact role in prompt"
+    },
+    {
+      "path": "art/cards/collectible-f02-spell-01-v1.png",
+      "sha256": "35cbadd84329a82af87114d73cc338b650f26e98ce9ca9012b5fe0920a6818d2",
+      "purpose": "style; exact role in prompt"
+    }
+  ],
+  "nativePixelsUnscaled": true,
+  "acceptance": "passed_static_card_illustration",
+  "policyRead": [
+    {
+      "file": "D:\\work\\image\\AGENTS.md",
+      "sha256": "b247ee3eda4d04bc367ca6c36ed220a4ca54eb4179aa573df57f357861e63d6b"
+    },
+    {
+      "file": "D:\\work\\image\\docs\\IMAGE_MODEL_POLICY.md",
+      "sha256": "5f1ee419193e5e9ef9db5b651508f4e558523238c8ca5f49d75f5d9453b3bc02"
+    },
+    {
+      "file": "D:\\work\\image\\炉石卡牌独立项目_20261029_034724\\config\\image-generation.json",
+      "sha256": "284efd4945db0107b8aebe15ec3f1fcd88ee967f24f041e950ba8df099e80712"
+    }
+  ],
+  "visualReview": {
+    "at": "2026-11-04T16:18:34.990248+00:00",
+    "method": "actual returned image visually inspected",
+    "note": "实际看图通过。单颗金色灵气珠与朱砂云纹折符完整，清晰区别雷符，无文字和烘焙卡框。采用原生方图。",
+    "battlefieldPortraitComplete": false,
+    "animationComplete": false
+  }
+}

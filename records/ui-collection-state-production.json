@@ -1,0 +1,605 @@
+{
+  "recordedAt": "2026-11-04T16:47:38.208921+00:00",
+  "screens": 7,
+  "states": 37,
+  "outputs": [
+    {
+      "id": "ui-010::error",
+      "file": "delivery/ui/screens/collection--error.png",
+      "sha256": "1541bb796105b0e003fbed365bf25772d43a092330bcea85b98c03dc8f2839a0",
+      "layout": "delivery/ui/screens/collection--error.layout.json",
+      "source": "art/ui/collection/ui-010--error.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-010::filtered",
+      "file": "delivery/ui/screens/collection--filtered.png",
+      "sha256": "6912566fc49fb93bde19c8295122e9cc8a039a1537f899d25beb85f01484e4a2",
+      "layout": "delivery/ui/screens/collection--filtered.layout.json",
+      "source": "art/ui/collection/ui-010--filtered.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-010::list",
+      "file": "delivery/ui/screens/collection--list.png",
+      "sha256": "cf4634f0da5b15d8ba41b93040016af223be3b186d362afd71f66f4976263180",
+      "layout": "delivery/ui/screens/collection--list.layout.json",
+      "source": "art/ui/collection/ui-010--list.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-010::not_owned",
+      "file": "delivery/ui/screens/collection--not_owned.png",
+      "sha256": "85a8df3248dacbb08bc6238b176780803f665854144e541da06d61b39b316fb9",
+      "layout": "delivery/ui/screens/collection--not_owned.layout.json",
+      "source": "art/ui/collection/ui-010--not_owned.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-010::search_empty",
+      "file": "delivery/ui/screens/collection--search_empty.png",
+      "sha256": "feff13fa88d3da0a9a479524bfc0e7f8709b4e2557c709c59d3969c9cb268f69",
+      "layout": "delivery/ui/screens/collection--search_empty.layout.json",
+      "source": "art/ui/collection/ui-010--search_empty.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-011::craftable",
+      "file": "delivery/ui/screens/card_detail--craftable.png",
+      "sha256": "0a8f4842bcd9530c6e704bcbf1669853fabd63a17e354a89cf0978d699c032f9",
+      "layout": "delivery/ui/screens/card_detail--craftable.layout.json",
+      "source": "art/ui/collection/ui-011--craftable.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-011::insufficient",
+      "file": "delivery/ui/screens/card_detail--insufficient.png",
+      "sha256": "8a150e299f8ba7e4f0fd68bb615f6af6ca648be10eb7b6274804079d613345e2",
+      "layout": "delivery/ui/screens/card_detail--insufficient.layout.json",
+      "source": "art/ui/collection/ui-011--insufficient.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-011::not_owned",
+      "file": "delivery/ui/screens/card_detail--not_owned.png",
+      "sha256": "0a8f4842bcd9530c6e704bcbf1669853fabd63a17e354a89cf0978d699c032f9",
+      "layout": "delivery/ui/screens/card_detail--not_owned.layout.json",
+      "source": "art/ui/collection/ui-011--not_owned.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-011::owned",
+      "file": "delivery/ui/screens/card_detail--owned.png",
+      "sha256": "12d1c3a80f2fa4edeca65572dff59ed46739472299a73d9b4576c6e9eb6ef215",
+      "layout": "delivery/ui/screens/card_detail--owned.layout.json",
+      "source": "art/ui/collection/ui-011--owned.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-011::rarity",
+      "file": "delivery/ui/screens/card_detail--rarity.png",
+      "sha256": "ac5ecce324dd720bb026b24b1a3d2741375d9dc5e607b909bc903221da15c742",
+      "layout": "delivery/ui/screens/card_detail--rarity.layout.json",
+      "source": "art/ui/collection/ui-011--rarity.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-011::relic_owned",
+      "file": "delivery/ui/screens/card_detail--relic_owned.png",
+      "sha256": "87c95db36d94aa4db5c058410f8118ebfbbb0a594cdd178220430ec0e26ae392",
+      "layout": "delivery/ui/screens/card_detail--relic_owned.layout.json",
+      "source": "art/ui/collection/ui-011--relic_owned.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-011::spell_owned",
+      "file": "delivery/ui/screens/card_detail--spell_owned.png",
+      "sha256": "ece069d953ed32da4b8b04b1df6a9c23814df6449b7c81966a163c9903071025",
+      "layout": "delivery/ui/screens/card_detail--spell_owned.layout.json",
+      "source": "art/ui/collection/ui-011--spell_owned.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-011::token",
+      "file": "delivery/ui/screens/card_detail--token.png",
+      "sha256": "55f00b1641cec04dc941ba477862c987241c2f77609b1841432e8f25349bd4bc",
+      "layout": "delivery/ui/screens/card_detail--token.layout.json",
+      "source": "art/ui/collection/ui-011--token.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-012::confirm",
+      "file": "delivery/ui/screens/craft--confirm.png",
+      "sha256": "d2f3290ee05426fb0562f37796f28bb2227319e91b4d2021ab4eed88d85ef9a8",
+      "layout": "delivery/ui/screens/craft--confirm.layout.json",
+      "source": "art/ui/collection/ui-012--confirm.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-012::failure",
+      "file": "delivery/ui/screens/craft--failure.png",
+      "sha256": "84a5bb0d9da7a190eaab98b0e4bc855288384ce6b6a90fa7642cb5f86ccfcfe5",
+      "layout": "delivery/ui/screens/craft--failure.layout.json",
+      "source": "art/ui/collection/ui-012--failure.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-012::insufficient",
+      "file": "delivery/ui/screens/craft--insufficient.png",
+      "sha256": "057bb8e77a654e67f477ac7840479b89cf4fa9753f4e3155f641183fb21f05a8",
+      "layout": "delivery/ui/screens/craft--insufficient.layout.json",
+      "source": "art/ui/collection/ui-012--insufficient.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-012::pending",
+      "file": "delivery/ui/screens/craft--pending.png",
+      "sha256": "6867b7871c87af1d1e881a43d90305337edc54703c4446182f5b98ceb4d13cf4",
+      "layout": "delivery/ui/screens/craft--pending.layout.json",
+      "source": "art/ui/collection/ui-012--pending.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-012::success",
+      "file": "delivery/ui/screens/craft--success.png",
+      "sha256": "75e7ffdccf6d527da3ffab014d1156e19a7dce3155d34a1131ec823c333b4a75",
+      "layout": "delivery/ui/screens/craft--success.layout.json",
+      "source": "art/ui/collection/ui-012--success.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-013::confirm",
+      "file": "delivery/ui/screens/disenchant--confirm.png",
+      "sha256": "67a6038b97fac35a87fb381716e78fad9b1987e735a4597ed4b6dd539054997c",
+      "layout": "delivery/ui/screens/disenchant--confirm.layout.json",
+      "source": "art/ui/collection/ui-013--confirm.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-013::failure",
+      "file": "delivery/ui/screens/disenchant--failure.png",
+      "sha256": "4fc95165efbf73fb45d544538bf83c3ab0b0929e8a934bc0f81894a0aba060f3",
+      "layout": "delivery/ui/screens/disenchant--failure.layout.json",
+      "source": "art/ui/collection/ui-013--failure.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-013::pending",
+      "file": "delivery/ui/screens/disenchant--pending.png",
+      "sha256": "82370ee924ad59dfdcd4c9b82e8d7891fd629ea7a99938a4286088346f0ef88e",
+      "layout": "delivery/ui/screens/disenchant--pending.layout.json",
+      "source": "art/ui/collection/ui-013--pending.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-013::protected",
+      "file": "delivery/ui/screens/disenchant--protected.png",
+      "sha256": "1c710038547057b3d053f1388c1133f192c8d1ce1bfc6c03db1adab6f2d8ac2b",
+      "layout": "delivery/ui/screens/disenchant--protected.layout.json",
+      "source": "art/ui/collection/ui-013--protected.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-013::success",
+      "file": "delivery/ui/screens/disenchant--success.png",
+      "sha256": "539d5496183625ff37b2d1b888c643aa967d8c2b504ef3e359443b0a6cc8fa36",
+      "layout": "delivery/ui/screens/disenchant--success.layout.json",
+      "source": "art/ui/collection/ui-013--success.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-014::empty",
+      "file": "delivery/ui/screens/deck_list--empty.png",
+      "sha256": "a631f3fe70969e871e1c259b258e515ce5257d456ccc2fa2f97afc5f1fa6c9fb",
+      "layout": "delivery/ui/screens/deck_list--empty.layout.json",
+      "source": "art/ui/collection/ui-014--empty.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-014::limit_reached",
+      "file": "delivery/ui/screens/deck_list--limit_reached.png",
+      "sha256": "4259707e4b8b26fed863beef46affc117d753c1cee2d882d1217ed5e3315f6be",
+      "layout": "delivery/ui/screens/deck_list--limit_reached.layout.json",
+      "source": "art/ui/collection/ui-014--limit_reached.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-014::list",
+      "file": "delivery/ui/screens/deck_list--list.png",
+      "sha256": "c89e80b7a1945ba9d04b14707feeed2d9c249cbe83937049801eefa406e709b0",
+      "layout": "delivery/ui/screens/deck_list--list.layout.json",
+      "source": "art/ui/collection/ui-014--list.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-014::selected",
+      "file": "delivery/ui/screens/deck_list--selected.png",
+      "sha256": "bc1618efd6147211c68feed7d900abf7c808373acfdd375e0ddc21fbaee6ae51",
+      "layout": "delivery/ui/screens/deck_list--selected.layout.json",
+      "source": "art/ui/collection/ui-014--selected.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-015::copy_limit",
+      "file": "delivery/ui/screens/deck_editor--copy_limit.png",
+      "sha256": "b381f44d10dedaba50a9bb1dc43ece2db14990a84126214ee76de6fdf7191df7",
+      "layout": "delivery/ui/screens/deck_editor--copy_limit.layout.json",
+      "source": "art/ui/collection/ui-015--copy_limit.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-015::editing",
+      "file": "delivery/ui/screens/deck_editor--editing.png",
+      "sha256": "ec6301dd25d69e44efefae942c09362dcf36f3e776fc6c85d05461de56c01280",
+      "layout": "delivery/ui/screens/deck_editor--editing.layout.json",
+      "source": "art/ui/collection/ui-015--editing.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-015::full",
+      "file": "delivery/ui/screens/deck_editor--full.png",
+      "sha256": "3a10e67455af4d2e887f80acde6951cfb2eb0e18b0f4a2babec66469a719352e",
+      "layout": "delivery/ui/screens/deck_editor--full.layout.json",
+      "source": "art/ui/collection/ui-015--full.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-015::hero_conflict",
+      "file": "delivery/ui/screens/deck_editor--hero_conflict.png",
+      "sha256": "8729fa07e74388f31bbc0887952ab7ba19de51e708bc3cbce8e13b554ef54596",
+      "layout": "delivery/ui/screens/deck_editor--hero_conflict.layout.json",
+      "source": "art/ui/collection/ui-015--hero_conflict.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-015::incomplete",
+      "file": "delivery/ui/screens/deck_editor--incomplete.png",
+      "sha256": "856a194a560efab665ba49e418aaf373cedfb17fb8f5cd556f390d19512be4be",
+      "layout": "delivery/ui/screens/deck_editor--incomplete.layout.json",
+      "source": "art/ui/collection/ui-015--incomplete.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-015::unsaved",
+      "file": "delivery/ui/screens/deck_editor--unsaved.png",
+      "sha256": "b582c583bc62badb6f6da35fdb7b5436bbf94037afeff71e9f0f266f1137709b",
+      "layout": "delivery/ui/screens/deck_editor--unsaved.layout.json",
+      "source": "art/ui/collection/ui-015--unsaved.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-016::incompatible",
+      "file": "delivery/ui/screens/deck_validation--incompatible.png",
+      "sha256": "c321d3eb5add1cdf2acb1006af921c05e3ed14ef1ab6e43720db1f3632832dde",
+      "layout": "delivery/ui/screens/deck_validation--incompatible.layout.json",
+      "source": "art/ui/collection/ui-016--incompatible.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-016::invalid_count",
+      "file": "delivery/ui/screens/deck_validation--invalid_count.png",
+      "sha256": "5e6bb113684d59ededd29c895b682fb985d4d6bbbd0a6afdb3bdb7d8bbb65aca",
+      "layout": "delivery/ui/screens/deck_validation--invalid_count.layout.json",
+      "source": "art/ui/collection/ui-016--invalid_count.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-016::missing_cards",
+      "file": "delivery/ui/screens/deck_validation--missing_cards.png",
+      "sha256": "cc2b9863ae6c2a62c86dc3b8f8f56a547e2ca7daf2e2ca8a21ad75698a6ec29b",
+      "layout": "delivery/ui/screens/deck_validation--missing_cards.layout.json",
+      "source": "art/ui/collection/ui-016--missing_cards.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    },
+    {
+      "id": "ui-016::valid",
+      "file": "delivery/ui/screens/deck_validation--valid.png",
+      "sha256": "6d4a2beb33d94ea8b35f74a75761c69761d3fad6f7c5672f38f8afb0868f82c3",
+      "layout": "delivery/ui/screens/deck_validation--valid.layout.json",
+      "source": "art/ui/collection/ui-016--valid.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "acceptance": "accepted",
+      "layoutAcceptance": "passed_actual_static_layout_review",
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": false
+    }
+  ],
+  "artAcceptance": "see_per_state_native_art_dependencies",
+  "processing": "Painted sources plus independent licensed text and technical layout; not new model art.",
+  "allGameArtComplete": false,
+  "businessLogicImplemented": false,
+  "unityValidated": false,
+  "layoutAcceptance": "accepted_static_layouts"
+}

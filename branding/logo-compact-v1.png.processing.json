@@ -1,0 +1,99 @@
+{
+  "file": "branding/logo-compact-v1.png",
+  "sha256": "1d2ac9d7cb62353ef36e1b66f2b46409d6c49e38d38f2628f65fdf4a9a58d28a",
+  "processedAt": "2026-10-29T08:04:10.289966+00:00",
+  "width": 1280,
+  "height": 1280,
+  "format": "PNG",
+  "mode": "RGBA",
+  "type": "derived_logo",
+  "tool": "Pillow local composition",
+  "modelInvoked": false,
+  "derivedFrom": [
+    {
+      "file": "branding/logo-emblem-v1.png",
+      "sha256": "c22c929c95a9ff1063bc1bcf8fb83081f10d10ba0d2b4da0dcbdcd9fee09fec9",
+      "generationRecord": "branding/logo-emblem-v1.png.generation.json"
+    },
+    {
+      "file": "branding/logo-wordmark-v1.png",
+      "sha256": "a546b75e4db7cc5529addb8e48e21ea83a039989282f519613af7feeddefc1b8",
+      "generationRecord": "branding/logo-wordmark-v1.png.generation.json"
+    }
+  ],
+  "operations": [
+    {
+      "operation": "stack_independent_generated_components",
+      "emblem": {
+        "transparentMarginCrop": [
+          0,
+          39,
+          1218,
+          1238
+        ],
+        "sourceCropSize": [
+          1218,
+          1199
+        ],
+        "scale": 0.49261083743842365,
+        "outputSize": [
+          600,
+          591
+        ],
+        "filter": "LANCZOS",
+        "upscaled": false
+      },
+      "wordmark": {
+        "transparentMarginCrop": [
+          51,
+          96,
+          1741,
+          827
+        ],
+        "sourceCropSize": [
+          1690,
+          731
+        ],
+        "scale": 0.650887573964497,
+        "outputSize": [
+          1100,
+          476
+        ],
+        "filter": "LANCZOS",
+        "upscaled": false
+      },
+      "emblemRect": [
+        340,
+        64,
+        600,
+        591
+      ],
+      "wordmarkRect": [
+        90,
+        705,
+        1100,
+        476
+      ],
+      "coordinateOrigin": "top_left_pixels",
+      "canvas": [
+        1280,
+        1280
+      ],
+      "upscaled": false
+    }
+  ],
+  "nativeGeneratedResolutionClaim": false,
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "bbox": [
+      90,
+      81,
+      1190,
+      1181
+    ],
+    "fullyTransparentPixels": 1097187
+  }
+}

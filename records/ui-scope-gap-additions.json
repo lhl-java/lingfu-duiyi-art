@@ -1,0 +1,30 @@
+{
+  "recordedAt": "2026-10-30T19:55:47.817603+00:00",
+  "added": [
+    {
+      "id": "ui-052",
+      "reason": "内容范围已含seven_day_signin，原总清单遗漏独立整屏与领取状态。",
+      "requiredStates": [
+        "available",
+        "claimable",
+        "claimed",
+        "missed",
+        "all_complete"
+      ]
+    },
+    {
+      "id": "ui-053",
+      "reason": "卡组列表文案已包含重命名、复制及删除，补齐对应操作及异常状态图。",
+      "requiredStates": [
+        "rename",
+        "invalid_name",
+        "copy",
+        "limit_reached",
+        "delete_confirm",
+        "deleted"
+      ]
+    }
+  ],
+  "existingResourcesRemoved": false,
+  "scopeReduced": false
+}

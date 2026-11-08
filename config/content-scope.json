@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name_zh": "灵符对弈",
+    "name_en": "Talisman Duel",
+    "id": "lingfu-duiyi"
+  },
+  "scope_status": "adopted_independent_launch_assumptions_not_implemented",
+  "verified_on": "2026-10-29",
+  "timezone": "America/New_York",
+  "authorization": "用户已确认按常规双人回合制集换式卡牌对战推进并记录全部假设",
+  "functional_repository": {
+    "url": null,
+    "branch": null,
+    "commit": null,
+    "status": "not_provided_by_user",
+    "local_location": "references/game",
+    "cloned": false
+  },
+  "reference_game": {
+    "name": "炉石传说",
+    "reference_kind": "public_first_party_feature_research",
+    "full_historical_content_reproduction": false,
+    "current_total_cards_verified": false
+  },
+  "technical_contract": {
+    "route": "2d_hand_painted_fixed_card_board",
+    "engine_target": "Unity",
+    "unity_integrated": false,
+    "reference_resolution": [
+      1920,
+      1080
+    ],
+    "orientation": "landscape",
+    "platform_assumption": [
+      "desktop",
+      "tablet"
+    ],
+    "camera": "fixed_board_with_front_facing_cards_and_portraits",
+    "world_traversal": false,
+    "requires_3d_models": false
+  },
+  "rules_assumptions": {
+    "players": 2,
+    "turn_based": true,
+    "deck_size": 30,
+    "starting_health": 30,
+    "max_hand": 10,
+    "max_minions_per_side": 7,
+    "max_normal_copies": 2,
+    "max_legendary_copies": 1,
+    "opening_hand_first": 3,
+    "opening_hand_second": 4,
+    "second_player_compensation_card": "借气符",
+    "draw_per_turn": 1,
+    "mana_growth_per_turn": 1,
+    "base_max_mana": 10,
+    "implementation_verified": false
+  },
+  "factions": [
+    {
+      "id": "sword",
+      "name": "剑修",
+      "hero": "沈青岚",
+      "hero_identity": "年轻男剑修",
+      "minion_cards": 14,
+      "spell_cards": 8,
+      "artifact_cards": 2,
+      "collectible_cards": 24
+    },
+    {
+      "id": "talisman",
+      "name": "符师",
+      "hero": "苏小铃",
+      "hero_identity": "年轻女符师",
+      "minion_cards": 14,
+      "spell_cards": 8,
+      "artifact_cards": 2,
+      "collectible_cards": 24
+    },
+    {
+      "id": "alchemy",
+      "name": "丹修",
+      "hero": "胡百草",
+      "hero_identity": "白眉老者丹修",
+      "minion_cards": 14,
+      "spell_cards": 8,
+      "artifact_cards": 2,
+      "collectible_cards": 24
+    },
+    {
+      "id": "neutral",
+      "name": "中立",
+      "hero": null,
+      "minion_cards": 18,
+      "spell_cards": 12,
+      "artifact_cards": 6,
+      "collectible_cards": 36
+    }
+  ],
+  "content_counts": {
+    "collectible_cards": 108,
+    "collectible_minions": 60,
+    "collectible_spells": 36,
+    "collectible_artifacts": 12,
+    "noncollectible_tokens": 12,
+    "unique_card_illustrations": 121,
+    "player_heroes": 3,
+    "tutorial_opponents": 6,
+    "tutorial_stages": 6,
+    "battle_boards": 6,
+    "starter_deck_lists": 3,
+    "initial_card_illustrations": 120,
+    "system_noncollectible_spell_cards": 1
+  },
+  "content_completion": {
+    "status": "in_production",
+    "all_required_art_complete": false,
+    "all_required_art_accepted": false
+  },
+  "modes": [
+    {
+      "id": "tutorial",
+      "status": "required_original_assumption"
+    },
+    {
+      "id": "practice",
+      "status": "required_original_assumption"
+    },
+    {
+      "id": "casual_duel",
+      "status": "required_original_assumption"
+    },
+    {
+      "id": "ranked_duel",
+      "status": "required_original_assumption"
+    },
+    {
+      "id": "friendly_duel",
+      "status": "required_original_assumption"
+    }
+  ],
+  "required_systems": [
+    "boot_login_notice_update_loading",
+    "main_hall_navigation",
+    "hero_selection",
+    "collection_and_filters",
+    "card_detail",
+    "deck_builder_and_validation",
+    "craft_and_disenchant",
+    "shop_and_purchase_states",
+    "pack_opening",
+    "tutorial_stage_select",
+    "tutorial_guidance",
+    "matchmaking",
+    "mulligan",
+    "battle_board_and_targeting",
+    "battle_states_and_history",
+    "reconnect_and_concede",
+    "results_and_rewards",
+    "quests_and_achievements",
+    "rank_and_season_rewards",
+    "leaderboard",
+    "seven_day_signin",
+    "friends_and_duel_invites",
+    "private_chat",
+    "system_mail_and_attachments",
+    "settings_help",
+    "common_modals_and_errors"
+  ],
+  "not_applicable": [
+    {
+      "id": "battlegrounds_arena_brawl_mercenaries",
+      "reason": "本次授权为常规双人构筑，其他独立模式不自动叠加"
+    },
+    {
+      "id": "all_original_historical_cards_and_classes",
+      "reason": "原创有限首发合同，不是原作全量复刻；全部120幅本作卡图仍需逐项完成"
+    },
+    {
+      "id": "mmo_world_guild_party_dungeon_mount",
+      "reason": "固定卡牌棋盘无开放世界行走和MMO系统"
+    },
+    {
+      "id": "eight_direction_locomotion",
+      "reason": "无可行走角色，但适用战斗动态仍按动作清单实际制作"
+    },
+    {
+      "id": "3d_models_rigs_materials",
+      "reason": "本作采用2D合同"
+    },
+    {
+      "id": "unity_programming_and_integration",
+      "reason": "用户明确留待下一阶段"
+    }
+  ],
+  "evidence_document": "docs/gameplay-research.md",
+  "sources": [
+    "https://hearthstone.blizzard.com/en-us",
+    "https://news.blizzard.com/en-us/article/21363040/opening-moves-mulligans",
+    "https://hearthstone.blizzard.com/en-us/news/10245930/hearthstone-crafting-in-dust-we-trust",
+    "https://hearthstone.blizzard.com/en-gb/news/19995505",
+    "https://news.blizzard.com/en-us/article/24145858/30-6-patch-notes",
+    "https://hearthstone.blizzard.com/en-us/news/24267730",
+    "https://hearthstone.blizzard.com/en-us/cards?set=core&viewMode=table"
+  ],
+  "scope_additions": [
+    {
+      "id": "system-compensation-01",
+      "name": "借气符",
+      "reason": "规则假设早已要求后手补偿卡，原120张卡图漏列；新增1幅系统法术原画，不替换原有108+12内容。",
+      "produced": true
+    }
+  ]
+}

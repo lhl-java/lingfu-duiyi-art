@@ -1,0 +1,2777 @@
+{
+  "schemaVersion": 1,
+  "game": "灵符对弈",
+  "coordinateOrigin": "top-left",
+  "units": "pixels",
+  "borderOrder": [
+    "Left",
+    "Bottom",
+    "Right",
+    "Top"
+  ],
+  "controls": [
+    {
+      "id": "ctrl-001",
+      "name": "主窗米白玉绿金边",
+      "variants": [
+        {
+          "variantId": "ctrl-001::default",
+          "state": "default",
+          "file": "delivery/ui/controls/panel_main.png",
+          "sha256": "501f9d1720a7a1575b393a15f3aa52c7d8d7e03d1a3397574813e4b845b14456",
+          "canvas": [
+            1664,
+            705
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            1664,
+            705
+          ],
+          "borderLBRTPixels": [
+            96,
+            96,
+            96,
+            96
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/panel_main.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-002",
+      "name": "通用弹窗底板",
+      "variants": [
+        {
+          "variantId": "ctrl-002::default",
+          "state": "default",
+          "file": "delivery/ui/controls/panel_modal.png",
+          "sha256": "501f9d1720a7a1575b393a15f3aa52c7d8d7e03d1a3397574813e4b845b14456",
+          "canvas": [
+            1664,
+            705
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            1664,
+            705
+          ],
+          "borderLBRTPixels": [
+            96,
+            96,
+            96,
+            96
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/panel_modal.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-003",
+      "name": "提示纸面",
+      "variants": [
+        {
+          "variantId": "ctrl-003::default",
+          "state": "default",
+          "file": "delivery/ui/controls/panel_tooltip.png",
+          "sha256": "3296c51cee62208be6f4af16d5009999384edb2dacaa6ef88f52eda2192e6d2e",
+          "canvas": [
+            631,
+            198
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            631,
+            198
+          ],
+          "borderLBRTPixels": [
+            27.0,
+            24.0,
+            27.0,
+            24.0
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/panel_tooltip.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-004",
+      "name": "玉绿标题牌",
+      "variants": [
+        {
+          "variantId": "ctrl-004::default",
+          "state": "default",
+          "file": "delivery/ui/controls/title_plaque.png",
+          "sha256": "7b81c7b17fa7d219f181c3edc1fa40412fe34a39e0bbe0e77b25088c83707871",
+          "canvas": [
+            716,
+            145
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            5,
+            715,
+            142
+          ],
+          "borderLBRTPixels": [
+            142.0,
+            29.0,
+            142.0,
+            35.0
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/title_plaque.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-005",
+      "name": "主要按钮",
+      "variants": [
+        {
+          "variantId": "ctrl-005::normal",
+          "state": "normal",
+          "file": "delivery/ui/controls/button_primary--normal.png",
+          "sha256": "601439876422eb7cc1375b40960702c46e16728025d979d8d30b9b3dd4e1c4ea",
+          "canvas": [
+            225,
+            66
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            225,
+            65
+          ],
+          "borderLBRTPixels": [
+            45.0,
+            16.0,
+            45.0,
+            16.0
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/button_primary--normal.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-005::pressed",
+          "state": "pressed",
+          "file": "delivery/ui/controls/button_primary--pressed.png",
+          "sha256": "2489c111b55c291a75abdc2c65905f2cdcd44a65f574bb60931e31bc8036454c",
+          "canvas": [
+            225,
+            66
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            225,
+            65
+          ],
+          "borderLBRTPixels": [
+            45.0,
+            16.0,
+            45.0,
+            16.0
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/button_primary--pressed.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-005::selected",
+          "state": "selected",
+          "file": "delivery/ui/controls/button_primary--selected.png",
+          "sha256": "3e339f9ab65c649d5b0b4733f0f798feee42193994d6c5c1daa4a923e435ea25",
+          "canvas": [
+            225,
+            66
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            225,
+            65
+          ],
+          "borderLBRTPixels": [
+            45.0,
+            16.0,
+            45.0,
+            16.0
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/button_primary--selected.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-005::disabled",
+          "state": "disabled",
+          "file": "delivery/ui/controls/button_primary--disabled.png",
+          "sha256": "e6c6dda56be4996b0dab9f278ac53253ea96a87ed156a006eb80d4167e8350f5",
+          "canvas": [
+            225,
+            66
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            225,
+            65
+          ],
+          "borderLBRTPixels": [
+            45.0,
+            16.0,
+            45.0,
+            16.0
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/button_primary--disabled.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-006",
+      "name": "次要按钮",
+      "variants": [
+        {
+          "variantId": "ctrl-006::normal",
+          "state": "normal",
+          "file": "delivery/ui/controls/button_secondary--normal.png",
+          "sha256": "d1703b1c9ea3bb659addd4682a76d7955d045ddd6652e9312769352dc2fcdecc",
+          "canvas": [
+            220,
+            66
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            220,
+            65
+          ],
+          "borderLBRTPixels": [
+            45.0,
+            16.0,
+            45.0,
+            16.0
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/button_secondary--normal.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-006::pressed",
+          "state": "pressed",
+          "file": "delivery/ui/controls/button_secondary--pressed.png",
+          "sha256": "32ea684d75ccff8570d5e99d089cdb7a9ea95c7b2d9b8793cb5e099c14c6643c",
+          "canvas": [
+            220,
+            66
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            220,
+            65
+          ],
+          "borderLBRTPixels": [
+            45.0,
+            16.0,
+            45.0,
+            16.0
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/button_secondary--pressed.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-006::selected",
+          "state": "selected",
+          "file": "delivery/ui/controls/button_secondary--selected.png",
+          "sha256": "3ba9758b43b8c2bb6a20d7e9915dee58c3d77ee90a0c55ad487e00c456c2f495",
+          "canvas": [
+            220,
+            66
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            220,
+            65
+          ],
+          "borderLBRTPixels": [
+            45.0,
+            16.0,
+            45.0,
+            16.0
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/button_secondary--selected.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-006::disabled",
+          "state": "disabled",
+          "file": "delivery/ui/controls/button_secondary--disabled.png",
+          "sha256": "4ddf85397bceaf4aae32a01660194284b342f22ad941ab66fcaff74207674b24",
+          "canvas": [
+            220,
+            66
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            220,
+            65
+          ],
+          "borderLBRTPixels": [
+            45.0,
+            16.0,
+            45.0,
+            16.0
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/button_secondary--disabled.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-007",
+      "name": "危险操作按钮",
+      "variants": [
+        {
+          "variantId": "ctrl-007::normal",
+          "state": "normal",
+          "file": "delivery/ui/controls/button_danger--normal.png",
+          "sha256": "47788a3badc83d60949e88444d7973ae6382bc3c2828c6f711e67da5683e63c9",
+          "canvas": [
+            480,
+            144
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            480,
+            143
+          ],
+          "borderLBRTPixels": [
+            45,
+            16,
+            45,
+            16
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/button_danger--normal.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-007::pressed",
+          "state": "pressed",
+          "file": "delivery/ui/controls/button_danger--pressed.png",
+          "sha256": "0936de8e7ecce05516f6951332ddb09864e02bf8e848302d9da002b09d5d89d9",
+          "canvas": [
+            480,
+            144
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            480,
+            143
+          ],
+          "borderLBRTPixels": [
+            45,
+            16,
+            45,
+            16
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/button_danger--pressed.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-007::disabled",
+          "state": "disabled",
+          "file": "delivery/ui/controls/button_danger--disabled.png",
+          "sha256": "5dbdcc684fe0e2c31a6cb727aaf9bee7e5c86bb090f0ebd6f6d3f4002fb6a981",
+          "canvas": [
+            480,
+            144
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            480,
+            143
+          ],
+          "borderLBRTPixels": [
+            45,
+            16,
+            45,
+            16
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/button_danger--disabled.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-008",
+      "name": "方形图标按钮",
+      "variants": [
+        {
+          "variantId": "ctrl-008::normal",
+          "state": "normal",
+          "file": "delivery/ui/controls/button_icon--normal.png",
+          "sha256": "78fce87b3b6b11eb50296bd25698241fce3614e34338d48f59ff93bfc30efabb",
+          "canvas": [
+            128,
+            128
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            128,
+            127
+          ],
+          "borderLBRTPixels": [
+            45,
+            16,
+            45,
+            16
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/button_icon--normal.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-008::pressed",
+          "state": "pressed",
+          "file": "delivery/ui/controls/button_icon--pressed.png",
+          "sha256": "e9c21063a35b6df3d7bb9c7c6ec111d0021b2e79fd186b87c217108ab8ddae50",
+          "canvas": [
+            128,
+            128
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            128,
+            127
+          ],
+          "borderLBRTPixels": [
+            45,
+            16,
+            45,
+            16
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/button_icon--pressed.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-008::selected",
+          "state": "selected",
+          "file": "delivery/ui/controls/button_icon--selected.png",
+          "sha256": "7a6b37c5bcd8d781ffdae76d143a22e96860121d358463fdfe6b23f770a0b699",
+          "canvas": [
+            128,
+            128
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            128,
+            127
+          ],
+          "borderLBRTPixels": [
+            45,
+            16,
+            45,
+            16
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/button_icon--selected.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-008::disabled",
+          "state": "disabled",
+          "file": "delivery/ui/controls/button_icon--disabled.png",
+          "sha256": "7631cdd45fb46453c94b2acbed4ae6a8fddfaf95b8b793872b04daade94dfa4c",
+          "canvas": [
+            128,
+            128
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            128,
+            127
+          ],
+          "borderLBRTPixels": [
+            45,
+            16,
+            45,
+            16
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/button_icon--disabled.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-009",
+      "name": "横向页签",
+      "variants": [
+        {
+          "variantId": "ctrl-009::normal",
+          "state": "normal",
+          "file": "delivery/ui/controls/tab_horizontal--normal.png",
+          "sha256": "0233d6e1ba16bd2b4b7c11a5a4680ef61fae9b1c6b161c3f3d28f047d23c305f",
+          "canvas": [
+            433,
+            72
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            433,
+            71
+          ],
+          "borderLBRTPixels": [
+            76.0,
+            16.0,
+            72.0,
+            21.0
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/tab_horizontal--normal.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-009::pressed",
+          "state": "pressed",
+          "file": "delivery/ui/controls/tab_horizontal--pressed.png",
+          "sha256": "a726a5a465adbae7883395a06fbf20c5197bdacac49fe7abc478e798cda1ab0b",
+          "canvas": [
+            433,
+            72
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            433,
+            71
+          ],
+          "borderLBRTPixels": [
+            76.0,
+            16.0,
+            72.0,
+            21.0
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/tab_horizontal--pressed.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-009::selected",
+          "state": "selected",
+          "file": "delivery/ui/controls/tab_horizontal--selected.png",
+          "sha256": "20f0516d0e6decf517fea72508f9b96e69d969d74908b8ff60243651bf513230",
+          "canvas": [
+            433,
+            72
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            433,
+            71
+          ],
+          "borderLBRTPixels": [
+            76.0,
+            16.0,
+            72.0,
+            21.0
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/tab_horizontal--selected.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-009::disabled",
+          "state": "disabled",
+          "file": "delivery/ui/controls/tab_horizontal--disabled.png",
+          "sha256": "04d95d9fad75e0c5814914e3429a466a693be58d7e8559591a6950276ac18eb1",
+          "canvas": [
+            433,
+            72
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            433,
+            71
+          ],
+          "borderLBRTPixels": [
+            76.0,
+            16.0,
+            72.0,
+            21.0
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/tab_horizontal--disabled.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-010",
+      "name": "侧边页签",
+      "variants": [
+        {
+          "variantId": "ctrl-010::normal",
+          "state": "normal",
+          "file": "delivery/ui/controls/tab_vertical--normal.png",
+          "sha256": "2a1f9421b04ec7ca74ab7b99c2d1728e9b9ca0729994149f161da3cd86757704",
+          "canvas": [
+            256,
+            128
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            256,
+            127
+          ],
+          "borderLBRTPixels": [
+            45,
+            16,
+            45,
+            16
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/tab_vertical--normal.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-010::pressed",
+          "state": "pressed",
+          "file": "delivery/ui/controls/tab_vertical--pressed.png",
+          "sha256": "7ca671490695e22f00398ba03c50cbd82290c93d69e69729937f211730558921",
+          "canvas": [
+            256,
+            128
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            256,
+            127
+          ],
+          "borderLBRTPixels": [
+            45,
+            16,
+            45,
+            16
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/tab_vertical--pressed.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-010::selected",
+          "state": "selected",
+          "file": "delivery/ui/controls/tab_vertical--selected.png",
+          "sha256": "6cba82ed8d411cfc2c4d210a50c1b3c157ab28d509111f9925ece5c2087c79ef",
+          "canvas": [
+            256,
+            128
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            256,
+            127
+          ],
+          "borderLBRTPixels": [
+            45,
+            16,
+            45,
+            16
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/tab_vertical--selected.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-010::disabled",
+          "state": "disabled",
+          "file": "delivery/ui/controls/tab_vertical--disabled.png",
+          "sha256": "9d5c420d887e0a5ead1e83e55a133c0342112aa596ca680a9e695828a86b4dc7",
+          "canvas": [
+            256,
+            128
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            256,
+            127
+          ],
+          "borderLBRTPixels": [
+            45,
+            16,
+            45,
+            16
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/tab_vertical--disabled.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-011",
+      "name": "通用列表行",
+      "variants": [
+        {
+          "variantId": "ctrl-011::normal",
+          "state": "normal",
+          "file": "delivery/ui/controls/list_row--normal.png",
+          "sha256": "706797419d8d1d8daa67b3915af7b53a01f760ae5590ed5214655985a79a155b",
+          "canvas": [
+            851,
+            97
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            851,
+            97
+          ],
+          "borderLBRTPixels": [
+            24.0,
+            19.0,
+            24.0,
+            19.0
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/list_row--normal.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-011::hover",
+          "state": "hover",
+          "file": "delivery/ui/controls/list_row--hover.png",
+          "sha256": "ffd0a0e1eeea9d3ef1922e54cf9e6d0de5cdafa05ebc6eda38857c5b2ed4725a",
+          "canvas": [
+            851,
+            97
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            851,
+            97
+          ],
+          "borderLBRTPixels": [
+            24.0,
+            19.0,
+            24.0,
+            19.0
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/list_row--hover.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-011::selected",
+          "state": "selected",
+          "file": "delivery/ui/controls/list_row--selected.png",
+          "sha256": "1cadc5f0aa6d43200e19ed3afcba2636daf5fe8ddd9003cf57a1682114cb0b47",
+          "canvas": [
+            851,
+            97
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            851,
+            97
+          ],
+          "borderLBRTPixels": [
+            24.0,
+            19.0,
+            24.0,
+            19.0
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/list_row--selected.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-011::disabled",
+          "state": "disabled",
+          "file": "delivery/ui/controls/list_row--disabled.png",
+          "sha256": "9611f3e2d4c10e2c99b8dc62bdacda04e180ff2207b43f8188a673f567bfa62a",
+          "canvas": [
+            851,
+            97
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            851,
+            97
+          ],
+          "borderLBRTPixels": [
+            24.0,
+            19.0,
+            24.0,
+            19.0
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/list_row--disabled.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-012",
+      "name": "输入框",
+      "variants": [
+        {
+          "variantId": "ctrl-012::normal",
+          "state": "normal",
+          "file": "delivery/ui/controls/input_field--normal.png",
+          "sha256": "97833d136540755bdbeb71779d16f43e3df7c8d677d36a991df6c17b9d5d1cb7",
+          "canvas": [
+            640,
+            128
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            640,
+            128
+          ],
+          "borderLBRTPixels": [
+            24,
+            19,
+            24,
+            19
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/input_field--normal.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-012::focused",
+          "state": "focused",
+          "file": "delivery/ui/controls/input_field--focused.png",
+          "sha256": "90aff76277ae28229e2fab24c87d5bc1f436ea38e3168ab894b043959735c2ae",
+          "canvas": [
+            640,
+            128
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            640,
+            128
+          ],
+          "borderLBRTPixels": [
+            24,
+            19,
+            24,
+            19
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/input_field--focused.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-012::invalid",
+          "state": "invalid",
+          "file": "delivery/ui/controls/input_field--invalid.png",
+          "sha256": "ec95babf9195149c46d636cdd03c2ddbf6e9f7c5a540dd5b4bba05846fe597e8",
+          "canvas": [
+            640,
+            128
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            640,
+            128
+          ],
+          "borderLBRTPixels": [
+            24,
+            19,
+            24,
+            19
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/input_field--invalid.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-012::disabled",
+          "state": "disabled",
+          "file": "delivery/ui/controls/input_field--disabled.png",
+          "sha256": "c15d612af8c0cc95f0c069ecaf079b4856f0071a7b3aefbc1adc54f02ab7ae37",
+          "canvas": [
+            640,
+            128
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            640,
+            128
+          ],
+          "borderLBRTPixels": [
+            24,
+            19,
+            24,
+            19
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/input_field--disabled.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-013",
+      "name": "勾选框",
+      "variants": [
+        {
+          "variantId": "ctrl-013::off",
+          "state": "off",
+          "file": "delivery/ui/controls/checkbox--off.png",
+          "sha256": "633c7d39372e0ff50f8d9f348ac184956c73373ab586be74a6fb9fd8c3112a52",
+          "canvas": [
+            96,
+            96
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            96,
+            95
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/checkbox--off.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-013::on",
+          "state": "on",
+          "file": "delivery/ui/controls/checkbox--on.png",
+          "sha256": "6c03d739ccefbf4a1ba608bd39d978298e7c22d02df21e5b6cff75725a6b151b",
+          "canvas": [
+            96,
+            96
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            96,
+            95
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/checkbox--on.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-013::disabled",
+          "state": "disabled",
+          "file": "delivery/ui/controls/checkbox--disabled.png",
+          "sha256": "7b6718d55f6a08109153811de6aa9459dadbb16a93501b13d52eae516b99bfdd",
+          "canvas": [
+            96,
+            96
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            96,
+            95
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/checkbox--disabled.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-014",
+      "name": "单选框",
+      "variants": [
+        {
+          "variantId": "ctrl-014::off",
+          "state": "off",
+          "file": "delivery/ui/controls/radio--off.png",
+          "sha256": "1ad6d72e60e0ecf332c5cd138d06b28269529c7e16ce8351ef2bb520a76678ce",
+          "canvas": [
+            96,
+            96
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            2,
+            2,
+            93,
+            93
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/radio--off.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-014::on",
+          "state": "on",
+          "file": "delivery/ui/controls/radio--on.png",
+          "sha256": "9a342fdac6abee3ffbb57377f50ca729e851ec9cfee80d9696d7ccc67194a94c",
+          "canvas": [
+            96,
+            96
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            2,
+            2,
+            93,
+            93
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/radio--on.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-014::disabled",
+          "state": "disabled",
+          "file": "delivery/ui/controls/radio--disabled.png",
+          "sha256": "606cf6654985b97b3ab111a7eb521787dfbec0eee27480aa5ca541066bc45351",
+          "canvas": [
+            96,
+            96
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            2,
+            2,
+            93,
+            93
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/radio--disabled.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-015",
+      "name": "开关",
+      "variants": [
+        {
+          "variantId": "ctrl-015::off",
+          "state": "off",
+          "file": "delivery/ui/controls/toggle--off.png",
+          "sha256": "affbfe1771d3d334abc66fb296675a13697cbe3949cc9d325be40c6eeaf1111e",
+          "canvas": [
+            192,
+            96
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            192,
+            95
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/toggle--off.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-015::on",
+          "state": "on",
+          "file": "delivery/ui/controls/toggle--on.png",
+          "sha256": "e4bed0aa6961117f013cf16608c042d0483b1041f3e255aabd98fe3ebef5a840",
+          "canvas": [
+            192,
+            96
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            192,
+            95
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/toggle--on.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-015::disabled",
+          "state": "disabled",
+          "file": "delivery/ui/controls/toggle--disabled.png",
+          "sha256": "1458ea8e955ace78e38b70689731128c50a9130504295b8df6a4b02c6b53b39f",
+          "canvas": [
+            192,
+            96
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            192,
+            95
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/toggle--disabled.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-016",
+      "name": "滑条轨道",
+      "variants": [
+        {
+          "variantId": "ctrl-016::normal",
+          "state": "normal",
+          "file": "delivery/ui/controls/slider_track--normal.png",
+          "sha256": "c984a54ba49aa5ac5bea60acef55caee297ef3be6a67468c8345edfd8b67c654",
+          "canvas": [
+            640,
+            64
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            640,
+            63
+          ],
+          "borderLBRTPixels": [
+            45,
+            16,
+            45,
+            16
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/slider_track--normal.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-016::disabled",
+          "state": "disabled",
+          "file": "delivery/ui/controls/slider_track--disabled.png",
+          "sha256": "e9c6c30791780db5e233f7bca20f2b1ad8364c5b43dc3299e0b5de3a7a69a2b8",
+          "canvas": [
+            640,
+            64
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            640,
+            63
+          ],
+          "borderLBRTPixels": [
+            45,
+            16,
+            45,
+            16
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/slider_track--disabled.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-017",
+      "name": "滑条玉珠",
+      "variants": [
+        {
+          "variantId": "ctrl-017::normal",
+          "state": "normal",
+          "file": "delivery/ui/controls/slider_handle--normal.png",
+          "sha256": "5cc5bbd306d63426f15c7be1661e258276fa155f0f35541f9848ea6812009b5c",
+          "canvas": [
+            96,
+            96
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            16,
+            18,
+            78,
+            80
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/slider_handle--normal.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-017::pressed",
+          "state": "pressed",
+          "file": "delivery/ui/controls/slider_handle--pressed.png",
+          "sha256": "f8cd8b0fa9714430c91f26f709707ffd94123b64770e9879fd08de1fa10a0eeb",
+          "canvas": [
+            96,
+            96
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            16,
+            18,
+            78,
+            80
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/slider_handle--pressed.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-017::disabled",
+          "state": "disabled",
+          "file": "delivery/ui/controls/slider_handle--disabled.png",
+          "sha256": "9f34dcc9543d92a21014eee2bc71e06839d9b18cbe08b588d95f1c0c9ae054cc",
+          "canvas": [
+            96,
+            96
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            16,
+            18,
+            78,
+            80
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/slider_handle--disabled.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-018",
+      "name": "滚动轨道",
+      "variants": [
+        {
+          "variantId": "ctrl-018::default",
+          "state": "default",
+          "file": "delivery/ui/controls/scroll_track.png",
+          "sha256": "183850f58d5bbc1bcf0680a96623c5158e0b8e1866e8378fd1a749de5cbe308d",
+          "canvas": [
+            64,
+            512
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            3,
+            0,
+            63,
+            512
+          ],
+          "borderLBRTPixels": [
+            16,
+            45,
+            16,
+            45
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/scroll_track.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-019",
+      "name": "滚动柄",
+      "variants": [
+        {
+          "variantId": "ctrl-019::normal",
+          "state": "normal",
+          "file": "delivery/ui/controls/scroll_handle--normal.png",
+          "sha256": "f0853504ab1e88acca2b21826714d592f24954dc88c264e9054081354cda400f",
+          "canvas": [
+            64,
+            160
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            3,
+            0,
+            63,
+            160
+          ],
+          "borderLBRTPixels": [
+            16,
+            45,
+            16,
+            45
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/scroll_handle--normal.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-019::pressed",
+          "state": "pressed",
+          "file": "delivery/ui/controls/scroll_handle--pressed.png",
+          "sha256": "3e8209b707b95d560ff71a237429fcb02ac44b52d1b5f5cfe146239809cdcae1",
+          "canvas": [
+            64,
+            160
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            3,
+            0,
+            63,
+            160
+          ],
+          "borderLBRTPixels": [
+            16,
+            45,
+            16,
+            45
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/scroll_handle--pressed.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-020",
+      "name": "进度槽",
+      "variants": [
+        {
+          "variantId": "ctrl-020::default",
+          "state": "default",
+          "file": "delivery/ui/controls/progress_frame.png",
+          "sha256": "4a13d4de90f9c03f0e0d559240962b37a1184ec6113dca1ded3991602bd3ee01",
+          "canvas": [
+            960,
+            80
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            960,
+            79
+          ],
+          "borderLBRTPixels": [
+            45,
+            16,
+            45,
+            16
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/progress_frame.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-021",
+      "name": "进度填充",
+      "variants": [
+        {
+          "variantId": "ctrl-021::default",
+          "state": "default",
+          "file": "delivery/ui/controls/progress_fill.png",
+          "sha256": "033c8ed5f015c898d14f0e2ebf0ca636dbea40adf045896beb897f69160f0372",
+          "canvas": [
+            960,
+            80
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            960,
+            79
+          ],
+          "borderLBRTPixels": [
+            45,
+            16,
+            45,
+            16
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/progress_fill.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-022",
+      "name": "奖励物品槽",
+      "variants": [
+        {
+          "variantId": "ctrl-022::normal",
+          "state": "normal",
+          "file": "delivery/ui/controls/item_slot--normal.png",
+          "sha256": "f4eadb734fab02b195bad33c5fb94c70fc8d2a5916d4eb481bb5d478d95a1063",
+          "canvas": [
+            160,
+            160
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            160,
+            160
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/item_slot--normal.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-022::selected",
+          "state": "selected",
+          "file": "delivery/ui/controls/item_slot--selected.png",
+          "sha256": "5eb2e199706364114f6cfb8f6f07cc73fc033cd85d4cedcebafe0dedff18ba71",
+          "canvas": [
+            160,
+            160
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            160,
+            160
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/item_slot--selected.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-022::locked",
+          "state": "locked",
+          "file": "delivery/ui/controls/item_slot--locked.png",
+          "sha256": "55df631ecc52a2a81c3ad1d7261644f210ef2f37bb1ec9515f8c277fdc1c701f",
+          "canvas": [
+            160,
+            160
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            160,
+            160
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/item_slot--locked.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-022::disabled",
+          "state": "disabled",
+          "file": "delivery/ui/controls/item_slot--disabled.png",
+          "sha256": "4211c4741465a6d51a4a055f3025a1baae0347137996b2ef0daa730a40d482f0",
+          "canvas": [
+            160,
+            160
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            160,
+            160
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/item_slot--disabled.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-023",
+      "name": "头像框",
+      "variants": [
+        {
+          "variantId": "ctrl-023::normal",
+          "state": "normal",
+          "file": "delivery/ui/controls/avatar_frame--normal.png",
+          "sha256": "920d271ede006157ef337f2467f666d5189f5ee9d7ec4d0cde9ac5626a35d945",
+          "canvas": [
+            91,
+            91
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            91,
+            91
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/avatar_frame--normal.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-023::selected",
+          "state": "selected",
+          "file": "delivery/ui/controls/avatar_frame--selected.png",
+          "sha256": "4f2e2ed60fe93f46bbc6c36b83f221bdc8bfc77929a58a089aa524dae0047ee1",
+          "canvas": [
+            91,
+            91
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            91,
+            91
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/avatar_frame--selected.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-023::offline",
+          "state": "offline",
+          "file": "delivery/ui/controls/avatar_frame--offline.png",
+          "sha256": "0936910308e978d5301aa4e6099b5fc9d3a8dcaa10b68a07b44f7caf4f4d117d",
+          "canvas": [
+            91,
+            91
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            91,
+            91
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/avatar_frame--offline.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-023::locked",
+          "state": "locked",
+          "file": "delivery/ui/controls/avatar_frame--locked.png",
+          "sha256": "6286a7b6f4e43be3f377f6921259318acb51790fc50b4b34861a95131553120c",
+          "canvas": [
+            91,
+            91
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            91,
+            91
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/avatar_frame--locked.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-024",
+      "name": "段位牌",
+      "variants": [
+        {
+          "variantId": "ctrl-024::default",
+          "state": "default",
+          "file": "delivery/ui/controls/rank_plaque.png",
+          "sha256": "cddd987004b0db53755b026b0f4a2c40923d924ab8ccc94061af5617f62519bc",
+          "canvas": [
+            256,
+            320
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            256,
+            320
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/rank_plaque.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-025",
+      "name": "通知红点",
+      "variants": [
+        {
+          "variantId": "ctrl-025::default",
+          "state": "default",
+          "file": "delivery/ui/controls/notification_dot.png",
+          "sha256": "0c9ac2c833423973849963fd6d72e89004c685dd8c02de0896cf8f526667fe8b",
+          "canvas": [
+            64,
+            64
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            10,
+            11,
+            53,
+            54
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/notification_dot.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-026",
+      "name": "关闭图形",
+      "variants": [
+        {
+          "variantId": "ctrl-026::normal",
+          "state": "normal",
+          "file": "delivery/ui/controls/close--normal.png",
+          "sha256": "26b3ccd040e44df84573174ab22bbfe72bceacc35dd96f5538c879ccfb8df3cc",
+          "canvas": [
+            82,
+            82
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            82,
+            82
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/close--normal.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-026::pressed",
+          "state": "pressed",
+          "file": "delivery/ui/controls/close--pressed.png",
+          "sha256": "2c0fb5e6093025a4ae181f47cec310c2b068baabc0bcc5cfc90cb161624597ec",
+          "canvas": [
+            82,
+            82
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            82,
+            82
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/close--pressed.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-026::disabled",
+          "state": "disabled",
+          "file": "delivery/ui/controls/close--disabled.png",
+          "sha256": "c958b4eaa167470c0696e991b4d91a137f468bc12b2de19e9583e81ad5a07a75",
+          "canvas": [
+            82,
+            82
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            82,
+            82
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/close--disabled.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-027",
+      "name": "返回图形",
+      "variants": [
+        {
+          "variantId": "ctrl-027::normal",
+          "state": "normal",
+          "file": "delivery/ui/controls/back--normal.png",
+          "sha256": "150ccb9077d75ed9c24d3727f3e62617230a92b64853a2de4b9056c0e63ea1c0",
+          "canvas": [
+            96,
+            96
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            96,
+            95
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/back--normal.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-027::pressed",
+          "state": "pressed",
+          "file": "delivery/ui/controls/back--pressed.png",
+          "sha256": "9d6f603ab17e2607f1f042ca618a677c6d2e8446c2b7e56d39e3c17f5526442f",
+          "canvas": [
+            96,
+            96
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            96,
+            95
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/back--pressed.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-027::disabled",
+          "state": "disabled",
+          "file": "delivery/ui/controls/back--disabled.png",
+          "sha256": "093a2cecd06e3239ad46229e957f70640b563216bcfc08ed0f990ff94d3e5fc5",
+          "canvas": [
+            96,
+            96
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            96,
+            95
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/back--disabled.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-028",
+      "name": "数量减",
+      "variants": [
+        {
+          "variantId": "ctrl-028::normal",
+          "state": "normal",
+          "file": "delivery/ui/controls/stepper_minus--normal.png",
+          "sha256": "aca9d8cd1e6f2a2e79595b9494190bf9cd791709d1282b61d94ac2e245b6e6df",
+          "canvas": [
+            96,
+            96
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            96,
+            95
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/stepper_minus--normal.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-028::pressed",
+          "state": "pressed",
+          "file": "delivery/ui/controls/stepper_minus--pressed.png",
+          "sha256": "2c23d470afa3ed676396b4ee2a9b229d5b667338cd9925fae3ffd1fedc098876",
+          "canvas": [
+            96,
+            96
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            96,
+            95
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/stepper_minus--pressed.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-028::disabled",
+          "state": "disabled",
+          "file": "delivery/ui/controls/stepper_minus--disabled.png",
+          "sha256": "5e2961905edefcd63337fa08068c844031f349eb56e9501ccf3e8d05a1af31e3",
+          "canvas": [
+            96,
+            96
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            96,
+            95
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/stepper_minus--disabled.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-029",
+      "name": "数量加",
+      "variants": [
+        {
+          "variantId": "ctrl-029::normal",
+          "state": "normal",
+          "file": "delivery/ui/controls/stepper_plus--normal.png",
+          "sha256": "5f49b18b1d90c890c0b89f153f1b1f1677cd592046dfb9a668c1836065ac50c4",
+          "canvas": [
+            96,
+            96
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            96,
+            95
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/stepper_plus--normal.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-029::pressed",
+          "state": "pressed",
+          "file": "delivery/ui/controls/stepper_plus--pressed.png",
+          "sha256": "463e58e95f1664ec9573643d9ce5714a9c830a04394fdc4ca5ab6e16f5bda778",
+          "canvas": [
+            96,
+            96
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            96,
+            95
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/stepper_plus--pressed.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-029::disabled",
+          "state": "disabled",
+          "file": "delivery/ui/controls/stepper_plus--disabled.png",
+          "sha256": "2b3e1297abdd0dc9926cb673d0575164235096c2a3697aece447e49f542ca2aa",
+          "canvas": [
+            96,
+            96
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            3,
+            96,
+            95
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/stepper_plus--disabled.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-030",
+      "name": "选中轮廓",
+      "variants": [
+        {
+          "variantId": "ctrl-030::selected",
+          "state": "selected",
+          "file": "delivery/ui/controls/choice_outline--selected.png",
+          "sha256": "432296f8fb2d9aef36c622f7155841f1d77c001e147f540810fb0658a809a3ae",
+          "canvas": [
+            512,
+            768
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            512,
+            768
+          ],
+          "borderLBRTPixels": [
+            36,
+            36,
+            36,
+            36
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/choice_outline--selected.png.processing.json",
+          "unityValidation": "not_started"
+        },
+        {
+          "variantId": "ctrl-030::invalid",
+          "state": "invalid",
+          "file": "delivery/ui/controls/choice_outline--invalid.png",
+          "sha256": "347c46c21a75da220ff966d23f33c1cf1bd2bc2b36797908130dfdc3644f048d",
+          "canvas": [
+            512,
+            768
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            512,
+            768
+          ],
+          "borderLBRTPixels": [
+            36,
+            36,
+            36,
+            36
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/choice_outline--invalid.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-031",
+      "name": "金细分隔线",
+      "variants": [
+        {
+          "variantId": "ctrl-031::default",
+          "state": "default",
+          "file": "delivery/ui/controls/separator.png",
+          "sha256": "fede108c7abb1faca94e791e0858058893821ca9007465f239543ec99578681f",
+          "canvas": [
+            960,
+            16
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            6,
+            960,
+            9
+          ],
+          "borderLBRTPixels": [
+            8,
+            4,
+            8,
+            4
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/separator.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-032",
+      "name": "半透明遮罩",
+      "variants": [
+        {
+          "variantId": "ctrl-032::default",
+          "state": "default",
+          "file": "delivery/ui/controls/mask_dim.png",
+          "sha256": "0a4226b30d0707a780dc6bb54036e33a1965d5318f2c241ca7462d93b0c07cfe",
+          "canvas": [
+            16,
+            16
+          ],
+          "alphaExtrema": [
+            150,
+            150
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "borderLBRTPixels": null,
+          "nineSlice": false,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/mask_dim.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    },
+    {
+      "id": "ctrl-033",
+      "name": "引导聚焦框",
+      "variants": [
+        {
+          "variantId": "ctrl-033::default",
+          "state": "default",
+          "file": "delivery/ui/controls/focus_cutout.png",
+          "sha256": "244eea21a7bbf2466f183be55d223f146c478c29a6f6364e30d49057566d8ebb",
+          "canvas": [
+            512,
+            512
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "alphaBBox": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "borderLBRTPixels": [
+            36,
+            36,
+            36,
+            36
+          ],
+          "nineSlice": true,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "processingRecord": "delivery/ui/controls/focus_cutout.png.processing.json",
+          "unityValidation": "not_started"
+        }
+      ],
+      "sourceKind": "actual_painted_skin_reuse_or_recorded_processing",
+      "newGeneration": false
+    }
+  ],
+  "unityValidation": "not_started"
+}

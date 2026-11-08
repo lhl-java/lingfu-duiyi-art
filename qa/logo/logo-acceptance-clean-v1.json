@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "project": "灵符对弈",
+  "reviewed_on": "2026-10-29",
+  "status": "passed_static_game_art_review_pending_unity_validation",
+  "scope": "Logo image assets, alpha cleanup, lockup variants and static recognition; not complete screen UI or whole game art",
+  "formal_directory": "delivery/branding",
+  "unity_validation": "not_performed_next_phase",
+  "source_review": "qa/logo/logo-acceptance-v1.json is a historical uncleaned-source review and remains unchanged",
+  "cleanup": {
+    "method": "source alpha <= 8 set to zero only",
+    "model_invoked": false,
+    "rgb_bytes_identical": true,
+    "alpha_above_threshold_identical": true,
+    "native_canvas_sizes_unchanged": true,
+    "metrics": "qa/logo/logo-alpha-cleanup-metrics.json"
+  },
+  "visual_checks": {
+    "native_size_light_dark_composites": {
+      "status": "passed_actual_view_image_review",
+      "files": [
+        "qa/logo/logo-horizontal-clean-native-light.png",
+        "qa/logo/logo-horizontal-clean-native-dark.png",
+        "qa/logo/logo-wordmark-clean-native-light.png",
+        "qa/logo/logo-wordmark-clean-native-dark.png",
+        "qa/logo/logo-emblem-clean-native-light.png",
+        "qa/logo/logo-emblem-clean-native-dark.png"
+      ]
+    },
+    "magnified_edges": {
+      "status": "passed_for_static_game_use",
+      "files": ["qa/logo/logo-wordmark-edge-before-after-3x.png","qa/logo/logo-emblem-edge-before-after-3x.png"],
+      "note": "No conspicuous colored specks, background matte, major clipped ornament or erosion observed in reviewed contours. Fine painted/antialiased contour remains; not a claim of flawlessness at arbitrary magnification."
+    },
+    "chinese_and_320px_recognition": {
+      "status": "passed",
+      "expected": "灵符对弈",
+      "files": ["qa/logo/logo-clean-320px-light.png","qa/logo/logo-clean-320px-dark.png"],
+      "note": "Four glyphs readable; exact native samples were also viewed."
+    },
+    "identity": {"status":"passed","note":"Jade gourd, two parchment cards, taiji, cinnabar tassel and ivory ruyi clouds retained; wordmark faces and colors unchanged."},
+    "transparent_alpha": {"status":"passed","note":"RGBA with true alpha; no painted checkerboard. Opaque background adaptation files are labeled separately."},
+    "derived_records": {"status":"passed","note":"Each formal PNG has processing record and source hashes; no processing claimed as new model generation."},
+    "dimensions_and_margin": {"status":"passed","note":"Three cleaned native canvas sizes unchanged; padded components and recomposed variants explicitly documented with real dimensions."}
+  },
+  "open_items": [
+    {"id":"LOGO-ENGINE-001","phase":"Unity integration","requirement":"Verify transparent import, filtering/compression, Canvas scale, Pivot and actual device resolution"},
+    {"id":"LOGO-PLACEMENT-UI-001","phase":"remaining UI art","requirement":"Place actual logo over final startup/login/loading backgrounds; current placement diagrams do not replace those screens"}
+  ],
+  "closed_issues": [
+    {"id":"LOGO-EDGE-001","resolution":"Low-alpha residue removed conservatively; native light/dark and magnified edge review passed for static game art use"}
+  ],
+  "not_claimed": ["flawlessness_on_every_background","Unity_runtime_validation","confirmed_actual_model_or_quality","native_upscaled_detail","complete_startup_login_loading_screen","whole_game_art_complete"]
+}
