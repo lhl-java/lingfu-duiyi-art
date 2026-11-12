@@ -11,7 +11,10 @@ def required_art(sid,state):
     ids=[]
     ids+= {'ui-001':['scene-01'],'ui-002':['scene-03'],'ui-004':['scene-01'],'ui-008':['scene-02'],'ui-019':['scene-03'],
       'ui-026':['scene-06'],'ui-027':['scene-04']+[f'lesson-prop-{n:02d}' for n in range(1,7)],
-      'ui-028':['enemy-05-master','enemy-06-master'],'ui-033':['scene-05','pack-01'],'ui-039':[f'rank-{n:02d}' for n in range(1,7)]}.get(sid,[])
+      'ui-033':['scene-05','pack-01'],'ui-039':[f'rank-{n:02d}' for n in range(1,7)]}.get(sid,[])
+    # stage_detail uses the first lesson except for the locked second lesson.
+    # Dependencies follow the actual composition, not the full tutorial roster.
+    if sid=='ui-028':ids+=['master-enemy-02' if state=='locked' else 'master-enemy-01']
     if sid in ['ui-021','ui-022','ui-023','ui-024','ui-048']:ids+=board
     if sid=='ui-026' and state in ['rank_up','rank_down']:ids+=['rank-03' if state=='rank_up' else 'rank-02']
     if sid in ['ui-030','ui-031'] or sid=='ui-029' and state not in ['empty','error'] or sid=='ui-032' and state!='empty':ids+=['pack-01']

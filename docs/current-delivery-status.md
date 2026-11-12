@@ -1,61 +1,68 @@
 # 灵符对弈 · 当前真实交付状态
 
-核实时间：2026-11-04T17:04:04.829516+00:00。**整款游戏美术尚未完成，不能作为全量成品提交或Push。没有执行成果Git提交、推送或发布。**
+核实记录截点：2026-11-11T23:55:11-05:00（America/New_York）。**整款游戏美术尚未完成。**
 
-本对话目录：`D:/work/image/炉石卡牌独立项目_20261029_034724`。功能源码未提供；用户已授权按常规双人回合制构筑卡牌设计原创首发范围。所有功能为设计假设，不能声称已审计实现。正式名称“灵符对弈”，表现灵符召灵、法术、法器与双人对弈；不是世界探索MMO。
+唯一制作仓库：`E:/work/lingfu-duiyi-art`。当前分支 `main`；成果远端 [lhl-java/lingfu-duiyi-art](https://github.com/lhl-java/lingfu-duiyi-art)（private），`origin` 已配置为 `https://github.com/lhl-java/lingfu-duiyi-art.git`。用户已授权在本仓库正常 commit、push 及补全 pull；保存在制稿、部分验收成果和必要来源证据，与整款美术验收分别记录。发布范围见 [发布约定](PUBLICATION_STATUS.json)，文件清单见 [PUBLICATION_MANIFEST.json](../PUBLICATION_MANIFEST.json)。实际提交与 push 结果以具体保存回执为准。
 
-## 已落盘并通过对应范围检查
+## 当前统计与采用范围
 
-- Logo完整组合、透明横版/紧凑版、独立字标/图形、深浅背景适配、应用图标及启动/登录/加载摆放预览。摆放验收不代替场景原画验收。
-- 独立原生卡牌插画通过 121/121 幅。收藏卡、衍生卡和后手系统法术“借气符”均列入卡图审计。
-- UI共53系统、248张1920×1080状态图，布局通过248张。181张通过静态美术验收，67张待专用原画替换与复查。独立控件、文本区域和设计跳转见布局记录。
-- 通用控件33类81状态、三类卡框15状态、三类独立窗口遮罩、4款卡背和71个图标/卡面部件用途文件已通过各自验收。
-- 13张角色母图及9张透明半身肖像通过。84个256方卡内场上与法器肖像另列为裁切派生。
-- 2项透明序列特效通过，包括普通攻击命中、回春治疗。可检视 [实际速度播放](../previews/fx/index.html)。
-- 沈青岚普通攻击1段标准2D动作：6个重绘姿势、1344方固定画布、650ms、单次、impact290ms。RGBA帧、4096×2736打包图集、映射、逐帧时长及实际速度明暗GIF齐全。另已完成512方卡内半身固定裁切派生，保持同一六帧时序，图集1568×1048，并实际查看512/128像素播放；不计作新增动作或新增模型原画。Unity仍未验证。
-- 新增通过的标准2D动作 沈青岚·受击。4个独立姿势，400毫秒。 [验收记录](../qa/resumed-art/hero01-hurt-acceptance.json)
+资源总表 478 行、754 个用途变体；已验收 320 行、532 个用途变体。卡图 121/121，母图 13/81，动作 2/411，特效 2/30，完整棋盘 0/6。UI 布局通过 248 状态，静态美术通过 181/248 状态。
 
-- Noto Sans SC变量字体、完整OFL授权和来源已交付；当前1242个使用字形覆盖检查通过，Unity/TMP变量字体导入仍待验证。
+历史验收继续按各自范围保留：Logo及适配、独立卡图、通用控件、卡框/卡背/图标、静态派生肖像、既有母图和半身肖像、沈青岚攻击与受击、普通攻击命中与回春治疗序列。裁切派生、用途复用、静态母图、动作与 Unity 接入分别计数，不能互相替代。实际取用以 [已验收用途索引](../delivery/accepted-assets.json) 为准。
 
-机器总表为478行和754个用途变体，已通过320行及532个用途变体。变体统计包括适配、复用和合成。411段角色动作独立计数，已通过2段，剩409段。
+## 本批生成与待用户审核
 
-| 类别 | 资源行 | 要求用途变体 | 已验收行 | 已验收变体 |
-|---|---:|---:|---:|---:|
-| branding | 12 | 12 | 12 | 12 |
-| ui-screen | 53 | 248 | 35 | 181 |
-| ui-control | 33 | 81 | 33 | 81 |
-| card-art | 121 | 121 | 121 | 121 |
-| card-component | 27 | 39 | 27 | 39 |
-| character-master | 81 | 81 | 13 | 13 |
-| portrait | 13 | 21 | 9 | 9 |
-| icon | 53 | 53 | 53 | 53 |
-| board-layer | 24 | 24 | 0 | 0 |
-| scene-background | 6 | 6 | 0 | 0 |
-| map-prop | 6 | 9 | 0 | 0 |
-| badge | 6 | 12 | 6 | 12 |
-| ui-illustration | 8 | 8 | 8 | 8 |
-| prop | 4 | 8 | 0 | 0 |
-| fx-sequence | 30 | 30 | 2 | 2 |
-| font-support | 1 | 1 | 1 | 1 |
+本批已生成 10 张角色母图候选，保留源图、提示词、来源链、1344 方正式候选及明暗底/256 像素预览。视觉审核交用户；自动技术检查不能记作用户 PASS。
 
-## 明确未完成
+| 角色候选 | 源图与提示词证据 | 预览与 QA |
+|---|---|---|
+| 青竹剑客 `collectible-f01-minion-02` | [源图](../art/characters/collectible-f01-minion-02-master-v1.png) · [生成记录](../art/characters/collectible-f01-minion-02-master-v1.png.generation.json) | [明暗预览](../qa/continuation-20261111/collectible-f01-minion-02-master-light-dark.png) · [QA](../qa/continuation-20261111/collectible-f01-minion-02-master.json) |
+| 松纹剑侍 `collectible-f01-minion-03` | [源图](../art/characters/collectible-f01-minion-03-master-v1.png) · [生成记录](../art/characters/collectible-f01-minion-03-master-v1.png.generation.json) | [明暗预览](../qa/continuation-20261111/collectible-f01-minion-03-master-light-dark.png) · [QA](../qa/continuation-20261111/collectible-f01-minion-03-master.json) |
+| 踏云女侠 `collectible-f01-minion-04` | [源图](../art/characters/collectible-f01-minion-04-master-v1.png) · [生成记录](../art/characters/collectible-f01-minion-04-master-v1.png.generation.json) | [明暗预览](../qa/continuation-20261111/collectible-f01-minion-04-master-light-dark.png) · [QA](../qa/continuation-20261111/collectible-f01-minion-04-master.json) |
+| 桃木剑灵 `collectible-f01-minion-05` | [源图](../art/characters/collectible-f01-minion-05-master-v1.png) · [生成记录](../art/characters/collectible-f01-minion-05-master-v1.png.generation.json) | [明暗预览](../qa/continuation-20261111/collectible-f01-minion-05-master-light-dark.png) · [QA](../qa/continuation-20261111/collectible-f01-minion-05-master.json) |
+| 归雁剑士 `collectible-f01-minion-06` | [源图](../art/characters/collectible-f01-minion-06-master-v1.png) · [生成记录](../art/characters/collectible-f01-minion-06-master-v1.png.generation.json) | [明暗预览](../qa/continuation-20261111/collectible-f01-minion-06-master-light-dark.png) · [QA](../qa/continuation-20261111/collectible-f01-minion-06-master.json) |
+| 霜眉剑师 `collectible-f01-minion-07` | [源图](../art/characters/collectible-f01-minion-07-master-v1.png) · [生成记录](../art/characters/collectible-f01-minion-07-master-v1.png.generation.json) | [明暗预览](../qa/continuation-20261111/collectible-f01-minion-07-master-light-dark.png) · [QA](../qa/continuation-20261111/collectible-f01-minion-07-master.json) |
+| 双剑小师妹 `collectible-f01-minion-08` | [源图](../art/characters/collectible-f01-minion-08-master-v1.png) · [生成记录](../art/characters/collectible-f01-minion-08-master-v1.png.generation.json) | [明暗预览](../qa/continuation-20261111/collectible-f01-minion-08-master-light-dark.png) · [QA](../qa/continuation-20261111/collectible-f01-minion-08-master.json) |
+| 护山石狮 `collectible-f01-minion-09` | [源图](../art/characters/collectible-f01-minion-09-master-v1.png) · [生成记录](../art/characters/collectible-f01-minion-09-master-v1.png.generation.json) | [明暗预览](../qa/continuation-20261111/collectible-f01-minion-09-master-light-dark.png) · [QA](../qa/continuation-20261111/collectible-f01-minion-09-master.json) |
+| 游峰剑鹤 `collectible-f01-minion-10` | [源图](../art/characters/collectible-f01-minion-10-master-v1.png) · [生成记录](../art/characters/collectible-f01-minion-10-master-v1.png.generation.json) | [明暗预览](../qa/continuation-20261111/collectible-f01-minion-10-master-light-dark.png) · [QA](../qa/continuation-20261111/collectible-f01-minion-10-master.json) |
+| 藏锋老道 `collectible-f01-minion-11` | [源图](../art/characters/collectible-f01-minion-11-master-v1.png) · [生成记录](../art/characters/collectible-f01-minion-11-master-v1.png.generation.json) | [明暗预览](../qa/continuation-20261111/collectible-f01-minion-11-master-light-dark.png) · [QA](../qa/continuation-20261111/collectible-f01-minion-11-master.json) |
 
-1. 角色母图尚缺68张，半身肖像尚缺12个用途变体。逐项列于角色与资源清单。
-2. 409个角色动作待验收。沿用独立绘制关键姿势的标准2D方案。
-3. 28项透明序列特效待验收。
-4. 完整棋盘包仍为0/6。已有6幅1672×941在制背景，1920×1080背景及桌面、前景、交互物件层仍待完成。
-5. 专用展示、教学和开包场景，以及教学节点物件与牌包等仍待制作。UI仍有67张状态图待完成静态美术验收。
+`ui-028` 的 unlocked、locked、completed、replay 四态已修正真实依赖为 enemy-01/02，保留完整画面及技术复查证据：[四态复查记录](../qa/continuation-20261111/ui-028-review.json)。四态复用现有静态构图，completed/replay 为同图的两个用途；这一批也等待用户视觉审核。
 
-完整逐项缺口见 `delivery/uncompleted-assets.json`、`records/art-inventory.csv` 和 `records/character-actions.csv`。文件存在、布局通过、静态母图通过、动画通过和Unity验证分别记录，不相互替代。
+本批使用宿主内置 `image_gen.imagegen`，实际 model/quality 未披露，逐图记录为未知/null。原生像素、透明补边和任何加工分别记录；角色母图不计为动作完成。
 
-## 当前生成状态
+原始技术警告（保留原文）：
 
-11月4日内置生图已恢复，本批实际取得22张源图，其中2张候选未采用。入口未披露实际型号和质量，逐图记录保留调用证据。 [本批调用证据](../logs/builtin-generation-latest.json)
+> Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.
 
-## 检查与交接
+涉及：`collectible-f01-minion-02`、`collectible-f01-minion-03`、`collectible-f01-minion-04`、`collectible-f01-minion-05`、`collectible-f01-minion-06`、`collectible-f01-minion-07`、`collectible-f01-minion-08`、`collectible-f01-minion-09`、`collectible-f01-minion-10`、`collectible-f01-minion-11`。
 
-532个已验收用途变体已核对实际文件、尺寸、SHA与引用记录，错误和警告均为零。相关动作帧与84个派生肖像另按各自清单校验。详情见 [当前审计](../qa/current-delivery-audit.json) 和 [文件审计](../qa/delivery-file-audit.json)。
+[打开本批统一审核页](../previews/continuation-20261111/index.html)
 
-美术检视入口 `previews/index.html`，UI可直接本地打开 `previews/ui/index.html`。浏览器实际检查了248状态入口、卡牌到法术详情设计跳转、1920原图以1280×720显示、启动场景缺失标记；没有执行匹配、购买或对弈。
+请审核这一批。通过后再按用户确认更新视觉验收，具体返修点继续留在未完成清单。
 
-正式资源位于 `delivery`；总入口为 `delivery/project-art-manifest.json`，按 `delivery/accepted-assets.json` 的用途范围取用。未通过资源和预览不能混作成品。全部Unity验证为未开始，下一阶段事项见 `docs/unity-handoff.md`。成果GitHub账号、目标和提交要求未提供；整个公共根目录不归本项目成果管理。历史共享Git元数据边界事件保留在 `logs/boundary-incident.json`，不能宣称历史完全没有Git操作。
+最新用户约束：禁止 Computer Use/CUA/sky 等 GUI 操作；视觉审核交用户。自动核对 PNG 解码、实际尺寸、真 Alpha、SHA、源链和映射，仅能形成技术检查记录，不能作为用户视觉 PASS。
+
+## 明确剩余工作
+
+- 角色母图仍有 68 张未验收；透明半身肖像还有 12 个用途变体未验收。
+- 角色动作仍有 409 段未验收，按独立绘制关键姿势、固定画布、时序与实际速度播放合同推进。
+- 透明序列特效尚缺 28 项；完整棋盘仍为 0/6，背景、桌面、前景及交互物件按层验收。
+- UI 仍有 67 个静态状态未验收，含专用场景、教学节点物件、牌包等依赖；候选不计完成。
+- Unity 工程装配、导入/压缩、Animator/Prefab、输入和业务联调、设备显示与运行验收均未完成。
+
+下一未验收母图：`collectible-f01-minion-02` 青竹剑客，总表状态 `in_review`。
+
+下一缺源母图：`collectible-f01-minion-12` 晨星剑狐。
+
+完整逐项缺口见 [未完成清单](../delivery/uncompleted-assets.json)、[角色母图覆盖](../records/character-master-coverage.json) 和 [411 动作清单](../records/character-actions.csv)。批次保存是继续制作的断点。
+
+参照客户端到位后还需核对功能与动画；当前功能按 [首发合同](../config/content-scope.json) 的设计假设记录，[功能研究](gameplay-research.md) 不等于实现审计。直接2D动作仍按 [动作生产合同](action-production.md)，不依赖新增付费 API、订阅或密钥。
+
+## 核验与交接
+
+[文件一致性审计](../qa/delivery-file-audit.json) · [总审计](../qa/current-delivery-audit.json) · [来源索引](../records/image-provenance-index.json) · [UI状态记录](../qa/ui/state-layout-acceptance.json)。文件审计的零警告仅说明其检查范围，逐图的色彩编码、视觉审核及引擎限制继续保留。
+
+[总预览入口](../previews/index.html) · [UI状态预览](../previews/ui/index.html) · [正式资源入口](../delivery/README.md) · [资源规格](resource-specifications.md) · [Unity下一阶段](unity-handoff.md)。
+
+[来源和历史关联](image-reference-associations.md)、[规则快照](../records/reference-rule-snapshot.json)、[历史边界事件](../logs/boundary-incident.json) 保留当时证据；[发布约定](PUBLICATION_STATUS.json) 记录当前私有仓库范围。成果保存和整款验收分别管理。

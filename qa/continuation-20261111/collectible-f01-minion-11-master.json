@@ -1,0 +1,169 @@
+{
+  "stagedAt": "2026-11-12T04:52:39.137771+00:00",
+  "entityId": "collectible-f01-minion-11",
+  "assetId": "master-collectible-f01-minion-11",
+  "artAcceptance": "candidate_pending_user_review",
+  "visualReview": null,
+  "userReview": {
+    "status": "not_confirmed",
+    "reviewerType": null,
+    "evidence": null
+  },
+  "candidate": {
+    "schema": "lingfu-duiyi.character-master-stage.v1",
+    "entityId": "collectible-f01-minion-11",
+    "name": "藏锋老道·完整角色母图",
+    "recordedAt": "2026-11-12T04:52:39.137771+00:00",
+    "file": "delivery/characters/collectible-f01-minion-11/master.png",
+    "sha256": "2ee5e6d94f205c71a8559d86e25055b42c4abd5d5e06ca4a6d5f97d2490cdedd",
+    "source": "art/characters/collectible-f01-minion-11-master-v1.png",
+    "generationRecord": "art/characters/collectible-f01-minion-11-master-v1.png.generation.json",
+    "derivedFrom": [
+      {
+        "path": "art/characters/collectible-f01-minion-11-master-v1.png",
+        "sha256": "67aec8eb58e56bca83b3c0e63b9c93bce0f02bd51d86a28eb2f0cd29f9df3201",
+        "generationRecord": "art/characters/collectible-f01-minion-11-master-v1.png.generation.json",
+        "generationRecordSha256": "b2948f2ff9db5288e4310bca07ebc2e845f3b5ca873c881291fc59fdc653a244"
+      }
+    ],
+    "sourceNativeSize": [
+      1254,
+      1254
+    ],
+    "canvas": [
+      1344,
+      1344
+    ],
+    "actualOutputCanvas": [
+      1344,
+      1344
+    ],
+    "sourceOffset": [
+      45,
+      45
+    ],
+    "sourceScale": 1,
+    "upscaled": false,
+    "operation": "native_rgba_preserved_and_centered_transparent_padding",
+    "alphaCleanup": {
+      "enabled": false,
+      "rule": null,
+      "changedPixelCount": 0,
+      "rgbPreserved": true
+    },
+    "alpha": {
+      "thresholdExclusive": 0,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1086751,
+      "fullyOpaquePixels": 1145,
+      "partiallyTransparentPixels": 718440,
+      "bboxLTRBExclusive": [
+        45,
+        80,
+        1296,
+        1237
+      ],
+      "marginsLTRBPixels": [
+        45,
+        80,
+        48,
+        107
+      ]
+    },
+    "visibleAlphaAbove8": {
+      "thresholdExclusive": 8,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1086751,
+      "fullyOpaquePixels": 1145,
+      "partiallyTransparentPixels": 718440,
+      "bboxLTRBExclusive": [
+        177,
+        107,
+        1168,
+        1233
+      ],
+      "marginsLTRBPixels": [
+        177,
+        107,
+        176,
+        111
+      ]
+    },
+    "sourceAlpha": {
+      "thresholdExclusive": 0,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 852931,
+      "fullyOpaquePixels": 1145,
+      "partiallyTransparentPixels": 718440,
+      "bboxLTRBExclusive": [
+        0,
+        35,
+        1251,
+        1192
+      ],
+      "marginsLTRBPixels": [
+        0,
+        35,
+        3,
+        62
+      ]
+    },
+    "colorMetadata": {
+      "sRGBChunkPresent": false,
+      "sRGBRenderingIntent": null,
+      "iccProfilePresent": false,
+      "iccProfileBytes": 0,
+      "iccProfileSha256": null,
+      "gamma": null,
+      "chromaticity": null,
+      "colorSpaceVerified": false,
+      "note": "Metadata presence only; no color conversion or profile verification was performed."
+    },
+    "pivotNormalized": [
+      0.5,
+      0.5
+    ],
+    "pivotOrigin": "bottom-left; static master center only",
+    "actionRoot": null,
+    "actionRootTodo": "Measure this entity's torso and foot registration before animation; do not reuse another entity's root.",
+    "artAcceptance": "candidate_pending_user_review",
+    "visualReview": null,
+    "userReview": {
+      "status": "not_confirmed",
+      "reviewerType": null,
+      "evidence": null
+    },
+    "unityValidation": "not_started",
+    "warnings": [
+      "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+    ],
+    "qaRecord": "qa/continuation-20261111/collectible-f01-minion-11-master.json",
+    "previews": [
+      "qa/continuation-20261111/collectible-f01-minion-11-master-light-dark.png",
+      "qa/continuation-20261111/collectible-f01-minion-11-master-256-light-dark.png"
+    ],
+    "inventoryReadOnlyEvidence": {
+      "path": "records/art-inventory.json",
+      "sha256": "e6025830bb1d2c4948285faa75e2bf167069124f5d956b9255ab79c60296c741"
+    }
+  },
+  "processingRecord": "delivery/characters/collectible-f01-minion-11/master.png.processing.json",
+  "reviewChecklist": [
+    "View native source and both light/dark previews",
+    "Compare identity and hand ownership with approved card art",
+    "Inspect anatomy, complete silhouette, alpha edges and 256px readability",
+    "Measure a per-entity animation root separately"
+  ],
+  "sharedIndexesModified": false,
+  "allGameArtComplete": false,
+  "internalObservationRecord": "qa/continuation-20261111/collectible-f01-minion-11-master-internal-observations.json"
+}

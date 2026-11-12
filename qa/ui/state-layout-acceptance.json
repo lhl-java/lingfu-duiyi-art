@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-04T17:03:20.751668+00:00",
+  "checkedAt": "2026-11-12T04:55:11.691508+00:00",
   "requiredScreens": 53,
   "requiredStates": 248,
   "observedScreens": 53,
@@ -2979,17 +2979,19 @@
       "layoutAcceptance": "accepted",
       "artAcceptance": "in_review",
       "nativeArtDependencies": [
-        "master-enemy-05",
-        "master-enemy-06"
+        "master-enemy-01"
       ],
       "uncompletedNativeArtDependencies": [],
-      "unadoptedNativeArtDependencies": [
-        "master-enemy-05",
-        "master-enemy-06"
-      ],
+      "unadoptedNativeArtDependencies": [],
       "nativeReplacementVisualReviewPending": true,
       "businessLogicImplemented": false,
-      "unityValidated": false
+      "unityValidated": false,
+      "qaEvidence": [
+        "qa/ui/state-layout-acceptance.json",
+        "qa/ui/play-entry/ui-028-states.jpg",
+        "qa/continuation-20261111/ui-028-review.json"
+      ],
+      "userVisualReviewPending": true
     },
     {
       "id": "ui-028::locked",
@@ -2999,17 +3001,19 @@
       "layoutAcceptance": "accepted",
       "artAcceptance": "in_review",
       "nativeArtDependencies": [
-        "master-enemy-05",
-        "master-enemy-06"
+        "master-enemy-02"
       ],
       "uncompletedNativeArtDependencies": [],
-      "unadoptedNativeArtDependencies": [
-        "master-enemy-05",
-        "master-enemy-06"
-      ],
+      "unadoptedNativeArtDependencies": [],
       "nativeReplacementVisualReviewPending": true,
       "businessLogicImplemented": false,
-      "unityValidated": false
+      "unityValidated": false,
+      "qaEvidence": [
+        "qa/ui/state-layout-acceptance.json",
+        "qa/ui/play-entry/ui-028-states.jpg",
+        "qa/continuation-20261111/ui-028-review.json"
+      ],
+      "userVisualReviewPending": true
     },
     {
       "id": "ui-028::replay",
@@ -3019,17 +3023,19 @@
       "layoutAcceptance": "accepted",
       "artAcceptance": "in_review",
       "nativeArtDependencies": [
-        "master-enemy-05",
-        "master-enemy-06"
+        "master-enemy-01"
       ],
       "uncompletedNativeArtDependencies": [],
-      "unadoptedNativeArtDependencies": [
-        "master-enemy-05",
-        "master-enemy-06"
-      ],
+      "unadoptedNativeArtDependencies": [],
       "nativeReplacementVisualReviewPending": true,
       "businessLogicImplemented": false,
-      "unityValidated": false
+      "unityValidated": false,
+      "qaEvidence": [
+        "qa/ui/state-layout-acceptance.json",
+        "qa/ui/play-entry/ui-028-states.jpg",
+        "qa/continuation-20261111/ui-028-review.json"
+      ],
+      "userVisualReviewPending": true
     },
     {
       "id": "ui-028::unlocked",
@@ -3039,17 +3045,19 @@
       "layoutAcceptance": "accepted",
       "artAcceptance": "in_review",
       "nativeArtDependencies": [
-        "master-enemy-05",
-        "master-enemy-06"
+        "master-enemy-01"
       ],
       "uncompletedNativeArtDependencies": [],
-      "unadoptedNativeArtDependencies": [
-        "master-enemy-05",
-        "master-enemy-06"
-      ],
+      "unadoptedNativeArtDependencies": [],
       "nativeReplacementVisualReviewPending": true,
       "businessLogicImplemented": false,
-      "unityValidated": false
+      "unityValidated": false,
+      "qaEvidence": [
+        "qa/ui/state-layout-acceptance.json",
+        "qa/ui/play-entry/ui-028-states.jpg",
+        "qa/continuation-20261111/ui-028-review.json"
+      ],
+      "userVisualReviewPending": true
     },
     {
       "id": "ui-029::empty",
@@ -3988,5 +3996,8 @@
       "unityValidated": false
     }
   ],
-  "unityValidated": false
+  "unityValidated": false,
+  "additionalVisualReviews": [
+    "qa/continuation-20261111/ui-028-review.json"
+  ]
 }

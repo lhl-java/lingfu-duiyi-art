@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "projectName": "灵符对弈",
   "projectId": "lingfu-duiyi",
-  "updatedAt": "2026-11-04T17:04:04.829516+00:00",
+  "updatedAt": "2026-11-12T04:55:11.691508+00:00",
   "scopeStatus": "original_first_release_assumptions_no_game_source",
   "gameSourceRepository": null,
   "implementedFunctionStatus": "not_verified_no_source",
@@ -62,8 +62,8 @@
       "fx-sequence": 30,
       "font-support": 1
     },
-    "rowsWithAnyObservedOutput": 344,
-    "observedUseCaseVariants": 605,
+    "rowsWithAnyObservedOutput": 354,
+    "observedUseCaseVariants": 615,
     "unityValidatedRows": 0,
     "cardArtRequired": 121,
     "cardArtGenerated": 121,
@@ -6897,18 +6897,16 @@
           "layoutRecord": "delivery/ui/screens/lesson_detail--unlocked.layout.json",
           "qaEvidence": [
             "qa/ui/state-layout-acceptance.json",
-            "qa/ui/play-entry/ui-028-states.jpg"
+            "qa/ui/play-entry/ui-028-states.jpg",
+            "qa/continuation-20261111/ui-028-review.json"
           ],
           "nativeArtDependencies": [
-            "master-enemy-05",
-            "master-enemy-06"
+            "master-enemy-01"
           ],
           "uncompletedNativeArtDependencies": [],
-          "unadoptedNativeArtDependencies": [
-            "master-enemy-05",
-            "master-enemy-06"
-          ],
-          "nativeReplacementVisualReviewPending": true
+          "unadoptedNativeArtDependencies": [],
+          "nativeReplacementVisualReviewPending": true,
+          "userVisualReviewPending": true
         },
         {
           "id": "ui-028::locked",
@@ -6931,18 +6929,16 @@
           "layoutRecord": "delivery/ui/screens/lesson_detail--locked.layout.json",
           "qaEvidence": [
             "qa/ui/state-layout-acceptance.json",
-            "qa/ui/play-entry/ui-028-states.jpg"
+            "qa/ui/play-entry/ui-028-states.jpg",
+            "qa/continuation-20261111/ui-028-review.json"
           ],
           "nativeArtDependencies": [
-            "master-enemy-05",
-            "master-enemy-06"
+            "master-enemy-02"
           ],
           "uncompletedNativeArtDependencies": [],
-          "unadoptedNativeArtDependencies": [
-            "master-enemy-05",
-            "master-enemy-06"
-          ],
-          "nativeReplacementVisualReviewPending": true
+          "unadoptedNativeArtDependencies": [],
+          "nativeReplacementVisualReviewPending": true,
+          "userVisualReviewPending": true
         },
         {
           "id": "ui-028::completed",
@@ -6965,18 +6961,16 @@
           "layoutRecord": "delivery/ui/screens/lesson_detail--completed.layout.json",
           "qaEvidence": [
             "qa/ui/state-layout-acceptance.json",
-            "qa/ui/play-entry/ui-028-states.jpg"
+            "qa/ui/play-entry/ui-028-states.jpg",
+            "qa/continuation-20261111/ui-028-review.json"
           ],
           "nativeArtDependencies": [
-            "master-enemy-05",
-            "master-enemy-06"
+            "master-enemy-01"
           ],
           "uncompletedNativeArtDependencies": [],
-          "unadoptedNativeArtDependencies": [
-            "master-enemy-05",
-            "master-enemy-06"
-          ],
-          "nativeReplacementVisualReviewPending": true
+          "unadoptedNativeArtDependencies": [],
+          "nativeReplacementVisualReviewPending": true,
+          "userVisualReviewPending": true
         },
         {
           "id": "ui-028::replay",
@@ -6999,23 +6993,22 @@
           "layoutRecord": "delivery/ui/screens/lesson_detail--replay.layout.json",
           "qaEvidence": [
             "qa/ui/state-layout-acceptance.json",
-            "qa/ui/play-entry/ui-028-states.jpg"
+            "qa/ui/play-entry/ui-028-states.jpg",
+            "qa/continuation-20261111/ui-028-review.json"
           ],
           "nativeArtDependencies": [
-            "master-enemy-05",
-            "master-enemy-06"
+            "master-enemy-01"
           ],
           "uncompletedNativeArtDependencies": [],
-          "unadoptedNativeArtDependencies": [
-            "master-enemy-05",
-            "master-enemy-06"
-          ],
-          "nativeReplacementVisualReviewPending": true
+          "unadoptedNativeArtDependencies": [],
+          "nativeReplacementVisualReviewPending": true,
+          "userVisualReviewPending": true
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
+        "已修正真实依赖，四状态待用户视觉审核确认",
         "待Unity实际布局、输入、文字和业务接入验证"
       ],
       "layoutAcceptance": "accepted",
@@ -7024,7 +7017,8 @@
         1080
       ],
       "qaEvidence": [
-        "qa/ui/state-layout-acceptance.json"
+        "qa/ui/state-layout-acceptance.json",
+        "qa/continuation-20261111/ui-028-review.json"
       ],
       "uncompletedNativeArtDependencies": []
     },
@@ -47900,7 +47894,10 @@
           1344,
           1344
         ],
-        "actualNativeCanvas": null,
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
         "format": "PNG",
         "colorSpace": "sRGB",
         "alphaRequired": true,
@@ -47920,31 +47917,70 @@
           1024
         ],
         "minNative": 1024,
-        "actualOutputCanvas": null,
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
         "nativeSourceMinimum": [
           1024,
           1024
         ],
         "exportCanvasMayUsePaddingWithoutUpscale": true,
-        "basisNote": "既有81实体动作合同补列的未制作母图；目标画布1344，原生最少1024，实际生成尺寸尚未确认。"
+        "basisNote": "原生像素保持1:1，透明补边的静态母图候选；用户尚未确认，不能计通过。",
+        "sourceScale": 1,
+        "colorSpaceVerified": false,
+        "actualColorMetadata": {
+          "sRGBChunkPresent": false,
+          "sRGBRenderingIntent": null,
+          "iccProfilePresent": false,
+          "iccProfileBytes": 0,
+          "iccProfileSha256": null,
+          "gamma": null,
+          "chromaticity": null,
+          "colorSpaceVerified": false,
+          "note": "Metadata presence only; no color conversion or profile verification was performed."
+        }
       },
-      "sourceDesignPath": null,
+      "sourceDesignPath": "art/characters/collectible-f01-minion-02-master-v1.png",
       "formalOutputPath": "delivery/characters/collectible-f01-minion-02/master.png",
-      "previewPath": "previews/characters/collectible-f01-minion-02-master.png",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "previewPath": "qa/continuation-20261111/collectible-f01-minion-02-master-light-dark.png",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "master-collectible-f01-minion-02::default",
           "state": "default",
           "outputPath": "delivery/characters/collectible-f01-minion-02/master.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            1344,
+            1344
+          ],
+          "sha256": "bb5ad6629f07f1246de3aa21f5957686abc99558dfa7f830bd1a43457bfa6a2b",
+          "generationRecord": "art/characters/collectible-f01-minion-02-master-v1.png.generation.json",
+          "acceptanceScope": "candidate_only",
+          "actualOutputPath": "delivery/characters/collectible-f01-minion-02/master.png",
+          "mode": "RGBA",
+          "formalFileExists": true,
+          "processingRecord": "delivery/characters/collectible-f01-minion-02/master.png.processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261111/collectible-f01-minion-02-master.json",
+            "qa/continuation-20261111/collectible-f01-minion-02-master-light-dark.png",
+            "qa/continuation-20261111/collectible-f01-minion-02-master-256-light-dark.png"
+          ],
+          "sourceScale": 1,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "actionRoot": null,
+          "warnings": [
+            "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+          ],
+          "userVisualReviewPending": true
         }
       ],
       "directions": [
@@ -47958,10 +47994,10 @@
         "exit"
       ],
       "gaps": [
-        "尚未生成独立完整透明母图",
-        "生成前实际查看卡图，确定全身、脸部、服饰、法器和持械侧",
-        "母图验收后才能制作该角色动作",
-        "待Unity下一阶段接入"
+        "已生成完整透明母图候选，待用户视觉审核确认",
+        "动作仍需独立关键帧、锚点及实际速度审核",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "待Unity接入验证"
       ],
       "referenceCardArt": {
         "assetId": "card-collectible-f01-minion-02",
@@ -47969,7 +48005,64 @@
         "sha256": "8daf045aab95524a8e2d26149648ee2fa2974b520e684d9b9d6b8a8b2ce7c74a",
         "relation": "identity_reference_only_not_character_master"
       },
-      "isProducedByBattlefieldPortraitCrop": false
+      "isProducedByBattlefieldPortraitCrop": false,
+      "acceptanceScope": "candidate_only",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "sha256": "bb5ad6629f07f1246de3aa21f5957686abc99558dfa7f830bd1a43457bfa6a2b",
+      "generationRecord": "art/characters/collectible-f01-minion-02-master-v1.png.generation.json",
+      "processingRecord": "delivery/characters/collectible-f01-minion-02/master.png.processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261111/collectible-f01-minion-02-master.json",
+        "qa/continuation-20261111/collectible-f01-minion-02-master-light-dark.png",
+        "qa/continuation-20261111/collectible-f01-minion-02-master-256-light-dark.png"
+      ],
+      "pivotNormalized": [
+        0.5,
+        0.5
+      ],
+      "sourceScale": 1,
+      "actionRoot": null,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+      ],
+      "colorMetadata": {
+        "sRGBChunkPresent": false,
+        "sRGBRenderingIntent": null,
+        "iccProfilePresent": false,
+        "iccProfileBytes": 0,
+        "iccProfileSha256": null,
+        "gamma": null,
+        "chromaticity": null,
+        "colorSpaceVerified": false,
+        "note": "Metadata presence only; no color conversion or profile verification was performed."
+      },
+      "internalVisualReview": {
+        "at": "2026-11-12T04:41:36.639400+00:00",
+        "method": "Operator explicitly confirmed native source, 512px and 256px light/dark visual inspection",
+        "note": "实看原生、512与256明暗预览并对比卡图：青年窄圆脸、深色长高马尾、背挂编竹帽、竹纹玉白衣、双手持单银剑和红穗一致；剑尖、发带、双靴完整，透明边缘及小尺寸轮廓可读。仅通过静态母图，色彩编码与Unity未验证。",
+        "scope": "static_character_master_identity_and_silhouette_only",
+        "evidence": [
+          "qa/continuation-20261111/collectible-f01-minion-02-master.json",
+          "qa/continuation-20261111/collectible-f01-minion-02-master-light-dark.png",
+          "qa/continuation-20261111/collectible-f01-minion-02-master-256-light-dark.png"
+        ],
+        "animationAccepted": false,
+        "colorSpaceVerified": false,
+        "unityValidated": false
+      },
+      "userVisualReview": {
+        "status": "pending",
+        "instruction": "用户要求不要Computer Use或其他GUI自动化；尺寸、Alpha及来源检查继续，视觉审核交用户确认。新候选不能计作用户通过，既有历史通过项保留。",
+        "recordedAt": "2026-11-12T04:45:28.414344+00:00"
+      },
+      "userVisualReviewPending": true
     },
     {
       "id": "master-collectible-f01-minion-03",
@@ -47990,7 +48083,10 @@
           1344,
           1344
         ],
-        "actualNativeCanvas": null,
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
         "format": "PNG",
         "colorSpace": "sRGB",
         "alphaRequired": true,
@@ -48010,31 +48106,70 @@
           1024
         ],
         "minNative": 1024,
-        "actualOutputCanvas": null,
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
         "nativeSourceMinimum": [
           1024,
           1024
         ],
         "exportCanvasMayUsePaddingWithoutUpscale": true,
-        "basisNote": "既有81实体动作合同补列的未制作母图；目标画布1344，原生最少1024，实际生成尺寸尚未确认。"
+        "basisNote": "原生像素保持1:1，透明补边的静态母图候选；用户尚未确认，不能计通过。",
+        "sourceScale": 1,
+        "colorSpaceVerified": false,
+        "actualColorMetadata": {
+          "sRGBChunkPresent": false,
+          "sRGBRenderingIntent": null,
+          "iccProfilePresent": false,
+          "iccProfileBytes": 0,
+          "iccProfileSha256": null,
+          "gamma": null,
+          "chromaticity": null,
+          "colorSpaceVerified": false,
+          "note": "Metadata presence only; no color conversion or profile verification was performed."
+        }
       },
-      "sourceDesignPath": null,
+      "sourceDesignPath": "art/characters/collectible-f01-minion-03-master-v1.png",
       "formalOutputPath": "delivery/characters/collectible-f01-minion-03/master.png",
-      "previewPath": "previews/characters/collectible-f01-minion-03-master.png",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "previewPath": "qa/continuation-20261111/collectible-f01-minion-03-master-light-dark.png",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "master-collectible-f01-minion-03::default",
           "state": "default",
           "outputPath": "delivery/characters/collectible-f01-minion-03/master.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            1344,
+            1344
+          ],
+          "sha256": "d9a46566ac1cd6ce8f0b69cecede87fcf40533feeea49aa7b10b1cef3ab04331",
+          "generationRecord": "art/characters/collectible-f01-minion-03-master-v1.png.generation.json",
+          "acceptanceScope": "candidate_only",
+          "actualOutputPath": "delivery/characters/collectible-f01-minion-03/master.png",
+          "mode": "RGBA",
+          "formalFileExists": true,
+          "processingRecord": "delivery/characters/collectible-f01-minion-03/master.png.processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261111/collectible-f01-minion-03-master.json",
+            "qa/continuation-20261111/collectible-f01-minion-03-master-light-dark.png",
+            "qa/continuation-20261111/collectible-f01-minion-03-master-256-light-dark.png"
+          ],
+          "sourceScale": 1,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "actionRoot": null,
+          "warnings": [
+            "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+          ],
+          "userVisualReviewPending": true
         }
       ],
       "directions": [
@@ -48048,10 +48183,10 @@
         "exit"
       ],
       "gaps": [
-        "尚未生成独立完整透明母图",
-        "生成前实际查看卡图，确定全身、脸部、服饰、法器和持械侧",
-        "母图验收后才能制作该角色动作",
-        "待Unity下一阶段接入"
+        "已生成完整透明母图候选，待用户视觉审核确认",
+        "动作仍需独立关键帧、锚点及实际速度审核",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "待Unity接入验证"
       ],
       "referenceCardArt": {
         "assetId": "card-collectible-f01-minion-03",
@@ -48059,7 +48194,64 @@
         "sha256": "23b3c8a4ff45fabc45e9c827ba5d28843e4264112c7acfb26cc00d3a24632aa0",
         "relation": "identity_reference_only_not_character_master"
       },
-      "isProducedByBattlefieldPortraitCrop": false
+      "isProducedByBattlefieldPortraitCrop": false,
+      "acceptanceScope": "candidate_only",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "sha256": "d9a46566ac1cd6ce8f0b69cecede87fcf40533feeea49aa7b10b1cef3ab04331",
+      "generationRecord": "art/characters/collectible-f01-minion-03-master-v1.png.generation.json",
+      "processingRecord": "delivery/characters/collectible-f01-minion-03/master.png.processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261111/collectible-f01-minion-03-master.json",
+        "qa/continuation-20261111/collectible-f01-minion-03-master-light-dark.png",
+        "qa/continuation-20261111/collectible-f01-minion-03-master-256-light-dark.png"
+      ],
+      "pivotNormalized": [
+        0.5,
+        0.5
+      ],
+      "sourceScale": 1,
+      "actionRoot": null,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+      ],
+      "colorMetadata": {
+        "sRGBChunkPresent": false,
+        "sRGBRenderingIntent": null,
+        "iccProfilePresent": false,
+        "iccProfileBytes": 0,
+        "iccProfileSha256": null,
+        "gamma": null,
+        "chromaticity": null,
+        "colorSpaceVerified": false,
+        "note": "Metadata presence only; no color conversion or profile verification was performed."
+      },
+      "internalVisualReview": {
+        "at": "2026-11-12T04:41:37.290153+00:00",
+        "method": "Operator explicitly confirmed native source, 512px and 256px light/dark visual inspection",
+        "note": "实看原生、512与256明暗预览并对比卡图：宽厚中年男、短黑胡须、松纹袍、胸前玉璧一致；左手位于屏右握剑柄，完整棕金剑鞘随腿下垂，右手靠腰；双靴、发带和穗完整，无额外武器，明暗边缘和小尺寸可读。仅静态母图通过。",
+        "scope": "static_character_master_identity_and_silhouette_only",
+        "evidence": [
+          "qa/continuation-20261111/collectible-f01-minion-03-master.json",
+          "qa/continuation-20261111/collectible-f01-minion-03-master-light-dark.png",
+          "qa/continuation-20261111/collectible-f01-minion-03-master-256-light-dark.png"
+        ],
+        "animationAccepted": false,
+        "colorSpaceVerified": false,
+        "unityValidated": false
+      },
+      "userVisualReview": {
+        "status": "pending",
+        "instruction": "用户要求不要Computer Use或其他GUI自动化；尺寸、Alpha及来源检查继续，视觉审核交用户确认。新候选不能计作用户通过，既有历史通过项保留。",
+        "recordedAt": "2026-11-12T04:45:28.414344+00:00"
+      },
+      "userVisualReviewPending": true
     },
     {
       "id": "master-collectible-f01-minion-04",
@@ -48080,7 +48272,10 @@
           1344,
           1344
         ],
-        "actualNativeCanvas": null,
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
         "format": "PNG",
         "colorSpace": "sRGB",
         "alphaRequired": true,
@@ -48100,31 +48295,70 @@
           1024
         ],
         "minNative": 1024,
-        "actualOutputCanvas": null,
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
         "nativeSourceMinimum": [
           1024,
           1024
         ],
         "exportCanvasMayUsePaddingWithoutUpscale": true,
-        "basisNote": "既有81实体动作合同补列的未制作母图；目标画布1344，原生最少1024，实际生成尺寸尚未确认。"
+        "basisNote": "原生像素保持1:1，透明补边的静态母图候选；用户尚未确认，不能计通过。",
+        "sourceScale": 1,
+        "colorSpaceVerified": false,
+        "actualColorMetadata": {
+          "sRGBChunkPresent": false,
+          "sRGBRenderingIntent": null,
+          "iccProfilePresent": false,
+          "iccProfileBytes": 0,
+          "iccProfileSha256": null,
+          "gamma": null,
+          "chromaticity": null,
+          "colorSpaceVerified": false,
+          "note": "Metadata presence only; no color conversion or profile verification was performed."
+        }
       },
-      "sourceDesignPath": null,
+      "sourceDesignPath": "art/characters/collectible-f01-minion-04-master-v1.png",
       "formalOutputPath": "delivery/characters/collectible-f01-minion-04/master.png",
-      "previewPath": "previews/characters/collectible-f01-minion-04-master.png",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "previewPath": "qa/continuation-20261111/collectible-f01-minion-04-master-light-dark.png",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "master-collectible-f01-minion-04::default",
           "state": "default",
           "outputPath": "delivery/characters/collectible-f01-minion-04/master.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            1344,
+            1344
+          ],
+          "sha256": "80300feebac6044dfe7919120a58d9eb548d49a8e0bd7ebb7601521437b021c2",
+          "generationRecord": "art/characters/collectible-f01-minion-04-master-v1.png.generation.json",
+          "acceptanceScope": "candidate_only",
+          "actualOutputPath": "delivery/characters/collectible-f01-minion-04/master.png",
+          "mode": "RGBA",
+          "formalFileExists": true,
+          "processingRecord": "delivery/characters/collectible-f01-minion-04/master.png.processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261111/collectible-f01-minion-04-master.json",
+            "qa/continuation-20261111/collectible-f01-minion-04-master-light-dark.png",
+            "qa/continuation-20261111/collectible-f01-minion-04-master-256-light-dark.png"
+          ],
+          "sourceScale": 1,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "actionRoot": null,
+          "warnings": [
+            "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+          ],
+          "userVisualReviewPending": true
         }
       ],
       "directions": [
@@ -48138,10 +48372,10 @@
         "exit"
       ],
       "gaps": [
-        "尚未生成独立完整透明母图",
-        "生成前实际查看卡图，确定全身、脸部、服饰、法器和持械侧",
-        "母图验收后才能制作该角色动作",
-        "待Unity下一阶段接入"
+        "已生成完整透明母图候选，待用户视觉审核确认",
+        "动作仍需独立关键帧、锚点及实际速度审核",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "待Unity接入验证"
       ],
       "referenceCardArt": {
         "assetId": "card-collectible-f01-minion-04",
@@ -48149,7 +48383,64 @@
         "sha256": "b3ecbb1b6f588b04009ef4c95345f57633231728b1ce3e592afa55b98de89e5f",
         "relation": "identity_reference_only_not_character_master"
       },
-      "isProducedByBattlefieldPortraitCrop": false
+      "isProducedByBattlefieldPortraitCrop": false,
+      "acceptanceScope": "candidate_only",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "sha256": "80300feebac6044dfe7919120a58d9eb548d49a8e0bd7ebb7601521437b021c2",
+      "generationRecord": "art/characters/collectible-f01-minion-04-master-v1.png.generation.json",
+      "processingRecord": "delivery/characters/collectible-f01-minion-04/master.png.processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261111/collectible-f01-minion-04-master.json",
+        "qa/continuation-20261111/collectible-f01-minion-04-master-light-dark.png",
+        "qa/continuation-20261111/collectible-f01-minion-04-master-256-light-dark.png"
+      ],
+      "pivotNormalized": [
+        0.5,
+        0.5
+      ],
+      "sourceScale": 1,
+      "actionRoot": null,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+      ],
+      "colorMetadata": {
+        "sRGBChunkPresent": false,
+        "sRGBRenderingIntent": null,
+        "iccProfilePresent": false,
+        "iccProfileBytes": 0,
+        "iccProfileSha256": null,
+        "gamma": null,
+        "chromaticity": null,
+        "colorSpaceVerified": false,
+        "note": "Metadata presence only; no color conversion or profile verification was performed."
+      },
+      "internalVisualReview": {
+        "at": "2026-11-12T04:41:37.776502+00:00",
+        "method": "Operator explicitly confirmed native source, 512px and 256px light/dark visual inspection",
+        "note": "制作代理与主代理实看原生及512/256明暗预览：深蓝黑高马尾、金玉花冠、玉白短袍、右手屏左单银剑、左手张掌与卡图身份一致；剑尖、发梢、发带、裙摆和双靴完整，透明边缘干净，小尺寸形象可辨。仅静态母图通过。",
+        "scope": "static_character_master_identity_and_silhouette_only",
+        "evidence": [
+          "qa/continuation-20261111/collectible-f01-minion-04-master.json",
+          "qa/continuation-20261111/collectible-f01-minion-04-master-light-dark.png",
+          "qa/continuation-20261111/collectible-f01-minion-04-master-256-light-dark.png"
+        ],
+        "animationAccepted": false,
+        "colorSpaceVerified": false,
+        "unityValidated": false
+      },
+      "userVisualReview": {
+        "status": "pending",
+        "instruction": "用户要求不要Computer Use或其他GUI自动化；尺寸、Alpha及来源检查继续，视觉审核交用户确认。新候选不能计作用户通过，既有历史通过项保留。",
+        "recordedAt": "2026-11-12T04:45:28.414344+00:00"
+      },
+      "userVisualReviewPending": true
     },
     {
       "id": "master-collectible-f01-minion-05",
@@ -48170,7 +48461,10 @@
           1344,
           1344
         ],
-        "actualNativeCanvas": null,
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
         "format": "PNG",
         "colorSpace": "sRGB",
         "alphaRequired": true,
@@ -48190,31 +48484,70 @@
           1024
         ],
         "minNative": 1024,
-        "actualOutputCanvas": null,
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
         "nativeSourceMinimum": [
           1024,
           1024
         ],
         "exportCanvasMayUsePaddingWithoutUpscale": true,
-        "basisNote": "既有81实体动作合同补列的未制作母图；目标画布1344，原生最少1024，实际生成尺寸尚未确认。"
+        "basisNote": "原生像素保持1:1，透明补边的静态母图候选；用户尚未确认，不能计通过。",
+        "sourceScale": 1,
+        "colorSpaceVerified": false,
+        "actualColorMetadata": {
+          "sRGBChunkPresent": false,
+          "sRGBRenderingIntent": null,
+          "iccProfilePresent": false,
+          "iccProfileBytes": 0,
+          "iccProfileSha256": null,
+          "gamma": null,
+          "chromaticity": null,
+          "colorSpaceVerified": false,
+          "note": "Metadata presence only; no color conversion or profile verification was performed."
+        }
       },
-      "sourceDesignPath": null,
+      "sourceDesignPath": "art/characters/collectible-f01-minion-05-master-v1.png",
       "formalOutputPath": "delivery/characters/collectible-f01-minion-05/master.png",
-      "previewPath": "previews/characters/collectible-f01-minion-05-master.png",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "previewPath": "qa/continuation-20261111/collectible-f01-minion-05-master-light-dark.png",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "master-collectible-f01-minion-05::default",
           "state": "default",
           "outputPath": "delivery/characters/collectible-f01-minion-05/master.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            1344,
+            1344
+          ],
+          "sha256": "e5e9b1733a0567bf73d568e6030eb9b5021f92011c698504381503d4c11953f6",
+          "generationRecord": "art/characters/collectible-f01-minion-05-master-v1.png.generation.json",
+          "acceptanceScope": "candidate_only",
+          "actualOutputPath": "delivery/characters/collectible-f01-minion-05/master.png",
+          "mode": "RGBA",
+          "formalFileExists": true,
+          "processingRecord": "delivery/characters/collectible-f01-minion-05/master.png.processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261111/collectible-f01-minion-05-master.json",
+            "qa/continuation-20261111/collectible-f01-minion-05-master-light-dark.png",
+            "qa/continuation-20261111/collectible-f01-minion-05-master-256-light-dark.png"
+          ],
+          "sourceScale": 1,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "actionRoot": null,
+          "warnings": [
+            "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+          ],
+          "userVisualReviewPending": true
         }
       ],
       "directions": [
@@ -48228,10 +48561,10 @@
         "exit"
       ],
       "gaps": [
-        "尚未生成独立完整透明母图",
-        "生成前实际查看卡图，确定全身、脸部、服饰、法器和持械侧",
-        "母图验收后才能制作该角色动作",
-        "待Unity下一阶段接入"
+        "已生成完整透明母图候选，待用户视觉审核确认",
+        "动作仍需独立关键帧、锚点及实际速度审核",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "待Unity接入验证"
       ],
       "referenceCardArt": {
         "assetId": "card-collectible-f01-minion-05",
@@ -48239,7 +48572,64 @@
         "sha256": "f3fc61be75e5b6f8b2a12b369c024f85d57ea91538aaba10e161804d47fea978",
         "relation": "identity_reference_only_not_character_master"
       },
-      "isProducedByBattlefieldPortraitCrop": false
+      "isProducedByBattlefieldPortraitCrop": false,
+      "acceptanceScope": "candidate_only",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "sha256": "e5e9b1733a0567bf73d568e6030eb9b5021f92011c698504381503d4c11953f6",
+      "generationRecord": "art/characters/collectible-f01-minion-05-master-v1.png.generation.json",
+      "processingRecord": "delivery/characters/collectible-f01-minion-05/master.png.processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261111/collectible-f01-minion-05-master.json",
+        "qa/continuation-20261111/collectible-f01-minion-05-master-light-dark.png",
+        "qa/continuation-20261111/collectible-f01-minion-05-master-256-light-dark.png"
+      ],
+      "pivotNormalized": [
+        0.5,
+        0.5
+      ],
+      "sourceScale": 1,
+      "actionRoot": null,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+      ],
+      "colorMetadata": {
+        "sRGBChunkPresent": false,
+        "sRGBRenderingIntent": null,
+        "iccProfilePresent": false,
+        "iccProfileBytes": 0,
+        "iccProfileSha256": null,
+        "gamma": null,
+        "chromaticity": null,
+        "colorSpaceVerified": false,
+        "note": "Metadata presence only; no color conversion or profile verification was performed."
+      },
+      "internalVisualReview": {
+        "at": "2026-11-12T04:41:38.310452+00:00",
+        "method": "Operator explicitly confirmed native source, 512px and 256px light/dark visual inspection",
+        "note": "实看原生及512/256明暗预览并对比卡图：桃木剑身生灵、云形剑格、青玉大眼、握柄桃花、双枝臂、双木脚与玉珠红穗一致；木剑尖及全部附着枝叶丝带完整，真透明，明暗底和256像素轮廓可读；非人形角色，未算动作。",
+        "scope": "static_character_master_identity_and_silhouette_only",
+        "evidence": [
+          "qa/continuation-20261111/collectible-f01-minion-05-master.json",
+          "qa/continuation-20261111/collectible-f01-minion-05-master-light-dark.png",
+          "qa/continuation-20261111/collectible-f01-minion-05-master-256-light-dark.png"
+        ],
+        "animationAccepted": false,
+        "colorSpaceVerified": false,
+        "unityValidated": false
+      },
+      "userVisualReview": {
+        "status": "pending",
+        "instruction": "用户要求不要Computer Use或其他GUI自动化；尺寸、Alpha及来源检查继续，视觉审核交用户确认。新候选不能计作用户通过，既有历史通过项保留。",
+        "recordedAt": "2026-11-12T04:45:28.414344+00:00"
+      },
+      "userVisualReviewPending": true
     },
     {
       "id": "master-collectible-f01-minion-06",
@@ -48260,7 +48650,10 @@
           1344,
           1344
         ],
-        "actualNativeCanvas": null,
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
         "format": "PNG",
         "colorSpace": "sRGB",
         "alphaRequired": true,
@@ -48280,31 +48673,70 @@
           1024
         ],
         "minNative": 1024,
-        "actualOutputCanvas": null,
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
         "nativeSourceMinimum": [
           1024,
           1024
         ],
         "exportCanvasMayUsePaddingWithoutUpscale": true,
-        "basisNote": "既有81实体动作合同补列的未制作母图；目标画布1344，原生最少1024，实际生成尺寸尚未确认。"
+        "basisNote": "原生像素保持1:1，透明补边的静态母图候选；用户尚未确认，不能计通过。",
+        "sourceScale": 1,
+        "colorSpaceVerified": false,
+        "actualColorMetadata": {
+          "sRGBChunkPresent": false,
+          "sRGBRenderingIntent": null,
+          "iccProfilePresent": false,
+          "iccProfileBytes": 0,
+          "iccProfileSha256": null,
+          "gamma": null,
+          "chromaticity": null,
+          "colorSpaceVerified": false,
+          "note": "Metadata presence only; no color conversion or profile verification was performed."
+        }
       },
-      "sourceDesignPath": null,
+      "sourceDesignPath": "art/characters/collectible-f01-minion-06-master-v1.png",
       "formalOutputPath": "delivery/characters/collectible-f01-minion-06/master.png",
-      "previewPath": "previews/characters/collectible-f01-minion-06-master.png",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "previewPath": "qa/continuation-20261111/collectible-f01-minion-06-master-light-dark.png",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "master-collectible-f01-minion-06::default",
           "state": "default",
           "outputPath": "delivery/characters/collectible-f01-minion-06/master.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            1344,
+            1344
+          ],
+          "sha256": "734f616c6ad13db89c89c0daa80e98a00378df831db83cc0da9c6f7cc8afe4d5",
+          "generationRecord": "art/characters/collectible-f01-minion-06-master-v1.png.generation.json",
+          "acceptanceScope": "candidate_only",
+          "actualOutputPath": "delivery/characters/collectible-f01-minion-06/master.png",
+          "mode": "RGBA",
+          "formalFileExists": true,
+          "processingRecord": "delivery/characters/collectible-f01-minion-06/master.png.processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261111/collectible-f01-minion-06-master.json",
+            "qa/continuation-20261111/collectible-f01-minion-06-master-light-dark.png",
+            "qa/continuation-20261111/collectible-f01-minion-06-master-256-light-dark.png"
+          ],
+          "sourceScale": 1,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "actionRoot": null,
+          "warnings": [
+            "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+          ],
+          "userVisualReviewPending": true
         }
       ],
       "directions": [
@@ -48318,10 +48750,10 @@
         "exit"
       ],
       "gaps": [
-        "尚未生成独立完整透明母图",
-        "生成前实际查看卡图，确定全身、脸部、服饰、法器和持械侧",
-        "母图验收后才能制作该角色动作",
-        "待Unity下一阶段接入"
+        "已生成完整透明母图候选，待用户视觉审核确认",
+        "动作仍需独立关键帧、锚点及实际速度审核",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "待Unity接入验证"
       ],
       "referenceCardArt": {
         "assetId": "card-collectible-f01-minion-06",
@@ -48329,7 +48761,64 @@
         "sha256": "956086fec0abc7dc65b93a8e710e454a1ebbfb7184f168edc3d897ae33d3aef4",
         "relation": "identity_reference_only_not_character_master"
       },
-      "isProducedByBattlefieldPortraitCrop": false
+      "isProducedByBattlefieldPortraitCrop": false,
+      "acceptanceScope": "candidate_only",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "sha256": "734f616c6ad13db89c89c0daa80e98a00378df831db83cc0da9c6f7cc8afe4d5",
+      "generationRecord": "art/characters/collectible-f01-minion-06-master-v1.png.generation.json",
+      "processingRecord": "delivery/characters/collectible-f01-minion-06/master.png.processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261111/collectible-f01-minion-06-master.json",
+        "qa/continuation-20261111/collectible-f01-minion-06-master-light-dark.png",
+        "qa/continuation-20261111/collectible-f01-minion-06-master-256-light-dark.png"
+      ],
+      "pivotNormalized": [
+        0.5,
+        0.5
+      ],
+      "sourceScale": 1,
+      "actionRoot": null,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+      ],
+      "colorMetadata": {
+        "sRGBChunkPresent": false,
+        "sRGBRenderingIntent": null,
+        "iccProfilePresent": false,
+        "iccProfileBytes": 0,
+        "iccProfileSha256": null,
+        "gamma": null,
+        "chromaticity": null,
+        "colorSpaceVerified": false,
+        "note": "Metadata presence only; no color conversion or profile verification was performed."
+      },
+      "internalVisualReview": {
+        "at": "2026-11-12T04:41:38.748525+00:00",
+        "method": "Operator explicitly confirmed native source, 512px and 256px light/dark visual inspection",
+        "note": "实看原生及512/256明暗预览并对比卡图：栗发少年、高束发与浅青飘带、旅行围巾、象牙背囊、蓝灰铺卷、左腰带鞘单剑与红穗一致；右手握肩带，左手自然垂放；双靴、行囊和附件完整，明暗底与256像素可读，静态母图通过。",
+        "scope": "static_character_master_identity_and_silhouette_only",
+        "evidence": [
+          "qa/continuation-20261111/collectible-f01-minion-06-master.json",
+          "qa/continuation-20261111/collectible-f01-minion-06-master-light-dark.png",
+          "qa/continuation-20261111/collectible-f01-minion-06-master-256-light-dark.png"
+        ],
+        "animationAccepted": false,
+        "colorSpaceVerified": false,
+        "unityValidated": false
+      },
+      "userVisualReview": {
+        "status": "pending",
+        "instruction": "用户要求不要Computer Use或其他GUI自动化；尺寸、Alpha及来源检查继续，视觉审核交用户确认。新候选不能计作用户通过，既有历史通过项保留。",
+        "recordedAt": "2026-11-12T04:45:28.414344+00:00"
+      },
+      "userVisualReviewPending": true
     },
     {
       "id": "master-collectible-f01-minion-07",
@@ -48350,7 +48839,10 @@
           1344,
           1344
         ],
-        "actualNativeCanvas": null,
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
         "format": "PNG",
         "colorSpace": "sRGB",
         "alphaRequired": true,
@@ -48370,31 +48862,51 @@
           1024
         ],
         "minNative": 1024,
-        "actualOutputCanvas": null,
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
         "nativeSourceMinimum": [
           1024,
           1024
         ],
         "exportCanvasMayUsePaddingWithoutUpscale": true,
-        "basisNote": "既有81实体动作合同补列的未制作母图；目标画布1344，原生最少1024，实际生成尺寸尚未确认。"
+        "basisNote": "原生像素保持1:1，透明补边的静态母图候选；用户尚未确认，不能计通过。"
       },
-      "sourceDesignPath": null,
+      "sourceDesignPath": "art/characters/collectible-f01-minion-07-master-v1.png",
       "formalOutputPath": "delivery/characters/collectible-f01-minion-07/master.png",
-      "previewPath": "previews/characters/collectible-f01-minion-07-master.png",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "previewPath": "qa/continuation-20261111/collectible-f01-minion-07-master-light-dark.png",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "master-collectible-f01-minion-07::default",
           "state": "default",
           "outputPath": "delivery/characters/collectible-f01-minion-07/master.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            1344,
+            1344
+          ],
+          "sha256": "2f8ff59197e3ea09d40cff38a29d8c5a1d01cae9b4e9a5f26755b0608850a14c",
+          "generationRecord": "art/characters/collectible-f01-minion-07-master-v1.png.generation.json",
+          "acceptanceScope": "candidate_only",
+          "actualOutputPath": "delivery/characters/collectible-f01-minion-07/master.png",
+          "mode": "RGBA",
+          "formalFileExists": true,
+          "processingRecord": "delivery/characters/collectible-f01-minion-07/master.png.processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261111/collectible-f01-minion-07-master.json",
+            "qa/continuation-20261111/collectible-f01-minion-07-master-light-dark.png",
+            "qa/continuation-20261111/collectible-f01-minion-07-master-256-light-dark.png"
+          ],
+          "userVisualReviewPending": true,
+          "warnings": [
+            "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+          ]
         }
       ],
       "directions": [
@@ -48408,10 +48920,10 @@
         "exit"
       ],
       "gaps": [
-        "尚未生成独立完整透明母图",
-        "生成前实际查看卡图，确定全身、脸部、服饰、法器和持械侧",
-        "母图验收后才能制作该角色动作",
-        "待Unity下一阶段接入"
+        "已生成完整透明母图候选，待用户视觉审核确认",
+        "动作仍需独立关键帧、锚点及实际速度审核",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "待Unity接入验证"
       ],
       "referenceCardArt": {
         "assetId": "card-collectible-f01-minion-07",
@@ -48419,7 +48931,28 @@
         "sha256": "fb44b162496f1e93a86eeea91d0271bf1fc283b6e03543460661ab7932e9fea7",
         "relation": "identity_reference_only_not_character_master"
       },
-      "isProducedByBattlefieldPortraitCrop": false
+      "isProducedByBattlefieldPortraitCrop": false,
+      "acceptanceScope": "candidate_only",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "sha256": "2f8ff59197e3ea09d40cff38a29d8c5a1d01cae9b4e9a5f26755b0608850a14c",
+      "generationRecord": "art/characters/collectible-f01-minion-07-master-v1.png.generation.json",
+      "processingRecord": "delivery/characters/collectible-f01-minion-07/master.png.processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261111/collectible-f01-minion-07-master.json",
+        "qa/continuation-20261111/collectible-f01-minion-07-master-light-dark.png",
+        "qa/continuation-20261111/collectible-f01-minion-07-master-256-light-dark.png"
+      ],
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+      ],
+      "userVisualReviewPending": true
     },
     {
       "id": "master-collectible-f01-minion-08",
@@ -48440,7 +48973,10 @@
           1344,
           1344
         ],
-        "actualNativeCanvas": null,
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
         "format": "PNG",
         "colorSpace": "sRGB",
         "alphaRequired": true,
@@ -48460,31 +48996,51 @@
           1024
         ],
         "minNative": 1024,
-        "actualOutputCanvas": null,
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
         "nativeSourceMinimum": [
           1024,
           1024
         ],
         "exportCanvasMayUsePaddingWithoutUpscale": true,
-        "basisNote": "既有81实体动作合同补列的未制作母图；目标画布1344，原生最少1024，实际生成尺寸尚未确认。"
+        "basisNote": "原生像素保持1:1，透明补边的静态母图候选；用户尚未确认，不能计通过。"
       },
-      "sourceDesignPath": null,
+      "sourceDesignPath": "art/characters/collectible-f01-minion-08-master-v1.png",
       "formalOutputPath": "delivery/characters/collectible-f01-minion-08/master.png",
-      "previewPath": "previews/characters/collectible-f01-minion-08-master.png",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "previewPath": "qa/continuation-20261111/collectible-f01-minion-08-master-light-dark.png",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "master-collectible-f01-minion-08::default",
           "state": "default",
           "outputPath": "delivery/characters/collectible-f01-minion-08/master.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            1344,
+            1344
+          ],
+          "sha256": "d6bc74c8163e40da767ac17804b1ad794fd75e91bbfe21869f2eccb1b40d5246",
+          "generationRecord": "art/characters/collectible-f01-minion-08-master-v1.png.generation.json",
+          "acceptanceScope": "candidate_only",
+          "actualOutputPath": "delivery/characters/collectible-f01-minion-08/master.png",
+          "mode": "RGBA",
+          "formalFileExists": true,
+          "processingRecord": "delivery/characters/collectible-f01-minion-08/master.png.processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261111/collectible-f01-minion-08-master.json",
+            "qa/continuation-20261111/collectible-f01-minion-08-master-light-dark.png",
+            "qa/continuation-20261111/collectible-f01-minion-08-master-256-light-dark.png"
+          ],
+          "userVisualReviewPending": true,
+          "warnings": [
+            "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+          ]
         }
       ],
       "directions": [
@@ -48498,10 +49054,10 @@
         "exit"
       ],
       "gaps": [
-        "尚未生成独立完整透明母图",
-        "生成前实际查看卡图，确定全身、脸部、服饰、法器和持械侧",
-        "母图验收后才能制作该角色动作",
-        "待Unity下一阶段接入"
+        "已生成完整透明母图候选，待用户视觉审核确认",
+        "动作仍需独立关键帧、锚点及实际速度审核",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "待Unity接入验证"
       ],
       "referenceCardArt": {
         "assetId": "card-collectible-f01-minion-08",
@@ -48509,7 +49065,28 @@
         "sha256": "0339ca4abce68ce3eedc8a02d6c9800d54a234e39233892ebf25e44740ddc7dc",
         "relation": "identity_reference_only_not_character_master"
       },
-      "isProducedByBattlefieldPortraitCrop": false
+      "isProducedByBattlefieldPortraitCrop": false,
+      "acceptanceScope": "candidate_only",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "sha256": "d6bc74c8163e40da767ac17804b1ad794fd75e91bbfe21869f2eccb1b40d5246",
+      "generationRecord": "art/characters/collectible-f01-minion-08-master-v1.png.generation.json",
+      "processingRecord": "delivery/characters/collectible-f01-minion-08/master.png.processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261111/collectible-f01-minion-08-master.json",
+        "qa/continuation-20261111/collectible-f01-minion-08-master-light-dark.png",
+        "qa/continuation-20261111/collectible-f01-minion-08-master-256-light-dark.png"
+      ],
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+      ],
+      "userVisualReviewPending": true
     },
     {
       "id": "master-collectible-f01-minion-09",
@@ -48530,7 +49107,10 @@
           1344,
           1344
         ],
-        "actualNativeCanvas": null,
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
         "format": "PNG",
         "colorSpace": "sRGB",
         "alphaRequired": true,
@@ -48550,31 +49130,51 @@
           1024
         ],
         "minNative": 1024,
-        "actualOutputCanvas": null,
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
         "nativeSourceMinimum": [
           1024,
           1024
         ],
         "exportCanvasMayUsePaddingWithoutUpscale": true,
-        "basisNote": "既有81实体动作合同补列的未制作母图；目标画布1344，原生最少1024，实际生成尺寸尚未确认。"
+        "basisNote": "原生像素保持1:1，透明补边的静态母图候选；用户尚未确认，不能计通过。"
       },
-      "sourceDesignPath": null,
+      "sourceDesignPath": "art/characters/collectible-f01-minion-09-master-v1.png",
       "formalOutputPath": "delivery/characters/collectible-f01-minion-09/master.png",
-      "previewPath": "previews/characters/collectible-f01-minion-09-master.png",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "previewPath": "qa/continuation-20261111/collectible-f01-minion-09-master-light-dark.png",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "master-collectible-f01-minion-09::default",
           "state": "default",
           "outputPath": "delivery/characters/collectible-f01-minion-09/master.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            1344,
+            1344
+          ],
+          "sha256": "4e3dfd2cfb9883d248b414903c905813efb769568adc292f82365e7982b14385",
+          "generationRecord": "art/characters/collectible-f01-minion-09-master-v1.png.generation.json",
+          "acceptanceScope": "candidate_only",
+          "actualOutputPath": "delivery/characters/collectible-f01-minion-09/master.png",
+          "mode": "RGBA",
+          "formalFileExists": true,
+          "processingRecord": "delivery/characters/collectible-f01-minion-09/master.png.processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261111/collectible-f01-minion-09-master.json",
+            "qa/continuation-20261111/collectible-f01-minion-09-master-light-dark.png",
+            "qa/continuation-20261111/collectible-f01-minion-09-master-256-light-dark.png"
+          ],
+          "userVisualReviewPending": true,
+          "warnings": [
+            "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+          ]
         }
       ],
       "directions": [
@@ -48588,10 +49188,10 @@
         "exit"
       ],
       "gaps": [
-        "尚未生成独立完整透明母图",
-        "生成前实际查看卡图，确定全身、脸部、服饰、法器和持械侧",
-        "母图验收后才能制作该角色动作",
-        "待Unity下一阶段接入"
+        "已生成完整透明母图候选，待用户视觉审核确认",
+        "动作仍需独立关键帧、锚点及实际速度审核",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "待Unity接入验证"
       ],
       "referenceCardArt": {
         "assetId": "card-collectible-f01-minion-09",
@@ -48599,7 +49199,28 @@
         "sha256": "7e448c4b8b7c3197ab3e5ef4bbb11b4d6edbcff382a33995968f25232485e629",
         "relation": "identity_reference_only_not_character_master"
       },
-      "isProducedByBattlefieldPortraitCrop": false
+      "isProducedByBattlefieldPortraitCrop": false,
+      "acceptanceScope": "candidate_only",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "sha256": "4e3dfd2cfb9883d248b414903c905813efb769568adc292f82365e7982b14385",
+      "generationRecord": "art/characters/collectible-f01-minion-09-master-v1.png.generation.json",
+      "processingRecord": "delivery/characters/collectible-f01-minion-09/master.png.processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261111/collectible-f01-minion-09-master.json",
+        "qa/continuation-20261111/collectible-f01-minion-09-master-light-dark.png",
+        "qa/continuation-20261111/collectible-f01-minion-09-master-256-light-dark.png"
+      ],
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+      ],
+      "userVisualReviewPending": true
     },
     {
       "id": "master-collectible-f01-minion-10",
@@ -48620,7 +49241,10 @@
           1344,
           1344
         ],
-        "actualNativeCanvas": null,
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
         "format": "PNG",
         "colorSpace": "sRGB",
         "alphaRequired": true,
@@ -48640,31 +49264,51 @@
           1024
         ],
         "minNative": 1024,
-        "actualOutputCanvas": null,
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
         "nativeSourceMinimum": [
           1024,
           1024
         ],
         "exportCanvasMayUsePaddingWithoutUpscale": true,
-        "basisNote": "既有81实体动作合同补列的未制作母图；目标画布1344，原生最少1024，实际生成尺寸尚未确认。"
+        "basisNote": "原生像素保持1:1，透明补边的静态母图候选；用户尚未确认，不能计通过。"
       },
-      "sourceDesignPath": null,
+      "sourceDesignPath": "art/characters/collectible-f01-minion-10-master-v1.png",
       "formalOutputPath": "delivery/characters/collectible-f01-minion-10/master.png",
-      "previewPath": "previews/characters/collectible-f01-minion-10-master.png",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "previewPath": "qa/continuation-20261111/collectible-f01-minion-10-master-light-dark.png",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "master-collectible-f01-minion-10::default",
           "state": "default",
           "outputPath": "delivery/characters/collectible-f01-minion-10/master.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            1344,
+            1344
+          ],
+          "sha256": "bf3f561cd6025b0ba51d26ab9b137c25726dd210418b1ca399fde602fdcbfc9b",
+          "generationRecord": "art/characters/collectible-f01-minion-10-master-v1.png.generation.json",
+          "acceptanceScope": "candidate_only",
+          "actualOutputPath": "delivery/characters/collectible-f01-minion-10/master.png",
+          "mode": "RGBA",
+          "formalFileExists": true,
+          "processingRecord": "delivery/characters/collectible-f01-minion-10/master.png.processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261111/collectible-f01-minion-10-master.json",
+            "qa/continuation-20261111/collectible-f01-minion-10-master-light-dark.png",
+            "qa/continuation-20261111/collectible-f01-minion-10-master-256-light-dark.png"
+          ],
+          "userVisualReviewPending": true,
+          "warnings": [
+            "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+          ]
         }
       ],
       "directions": [
@@ -48678,10 +49322,10 @@
         "exit"
       ],
       "gaps": [
-        "尚未生成独立完整透明母图",
-        "生成前实际查看卡图，确定全身、脸部、服饰、法器和持械侧",
-        "母图验收后才能制作该角色动作",
-        "待Unity下一阶段接入"
+        "已生成完整透明母图候选，待用户视觉审核确认",
+        "动作仍需独立关键帧、锚点及实际速度审核",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "待Unity接入验证"
       ],
       "referenceCardArt": {
         "assetId": "card-collectible-f01-minion-10",
@@ -48689,7 +49333,28 @@
         "sha256": "cc51b6948e9cc09b9e488264a926a4d4f8cbc3aa790ee06bed917c9e7b02e320",
         "relation": "identity_reference_only_not_character_master"
       },
-      "isProducedByBattlefieldPortraitCrop": false
+      "isProducedByBattlefieldPortraitCrop": false,
+      "acceptanceScope": "candidate_only",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "sha256": "bf3f561cd6025b0ba51d26ab9b137c25726dd210418b1ca399fde602fdcbfc9b",
+      "generationRecord": "art/characters/collectible-f01-minion-10-master-v1.png.generation.json",
+      "processingRecord": "delivery/characters/collectible-f01-minion-10/master.png.processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261111/collectible-f01-minion-10-master.json",
+        "qa/continuation-20261111/collectible-f01-minion-10-master-light-dark.png",
+        "qa/continuation-20261111/collectible-f01-minion-10-master-256-light-dark.png"
+      ],
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+      ],
+      "userVisualReviewPending": true
     },
     {
       "id": "master-collectible-f01-minion-11",
@@ -48710,7 +49375,10 @@
           1344,
           1344
         ],
-        "actualNativeCanvas": null,
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
         "format": "PNG",
         "colorSpace": "sRGB",
         "alphaRequired": true,
@@ -48730,31 +49398,51 @@
           1024
         ],
         "minNative": 1024,
-        "actualOutputCanvas": null,
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
         "nativeSourceMinimum": [
           1024,
           1024
         ],
         "exportCanvasMayUsePaddingWithoutUpscale": true,
-        "basisNote": "既有81实体动作合同补列的未制作母图；目标画布1344，原生最少1024，实际生成尺寸尚未确认。"
+        "basisNote": "原生像素保持1:1，透明补边的静态母图候选；用户尚未确认，不能计通过。"
       },
-      "sourceDesignPath": null,
+      "sourceDesignPath": "art/characters/collectible-f01-minion-11-master-v1.png",
       "formalOutputPath": "delivery/characters/collectible-f01-minion-11/master.png",
-      "previewPath": "previews/characters/collectible-f01-minion-11-master.png",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "previewPath": "qa/continuation-20261111/collectible-f01-minion-11-master-light-dark.png",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "master-collectible-f01-minion-11::default",
           "state": "default",
           "outputPath": "delivery/characters/collectible-f01-minion-11/master.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            1344,
+            1344
+          ],
+          "sha256": "2ee5e6d94f205c71a8559d86e25055b42c4abd5d5e06ca4a6d5f97d2490cdedd",
+          "generationRecord": "art/characters/collectible-f01-minion-11-master-v1.png.generation.json",
+          "acceptanceScope": "candidate_only",
+          "actualOutputPath": "delivery/characters/collectible-f01-minion-11/master.png",
+          "mode": "RGBA",
+          "formalFileExists": true,
+          "processingRecord": "delivery/characters/collectible-f01-minion-11/master.png.processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261111/collectible-f01-minion-11-master.json",
+            "qa/continuation-20261111/collectible-f01-minion-11-master-light-dark.png",
+            "qa/continuation-20261111/collectible-f01-minion-11-master-256-light-dark.png"
+          ],
+          "userVisualReviewPending": true,
+          "warnings": [
+            "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+          ]
         }
       ],
       "directions": [
@@ -48768,10 +49456,10 @@
         "exit"
       ],
       "gaps": [
-        "尚未生成独立完整透明母图",
-        "生成前实际查看卡图，确定全身、脸部、服饰、法器和持械侧",
-        "母图验收后才能制作该角色动作",
-        "待Unity下一阶段接入"
+        "已生成完整透明母图候选，待用户视觉审核确认",
+        "动作仍需独立关键帧、锚点及实际速度审核",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "待Unity接入验证"
       ],
       "referenceCardArt": {
         "assetId": "card-collectible-f01-minion-11",
@@ -48779,7 +49467,28 @@
         "sha256": "acbd8ca7a9936378f35c1f73d999c3de41631be244951af6e8dbfb95afbca7e1",
         "relation": "identity_reference_only_not_character_master"
       },
-      "isProducedByBattlefieldPortraitCrop": false
+      "isProducedByBattlefieldPortraitCrop": false,
+      "acceptanceScope": "candidate_only",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "sha256": "2ee5e6d94f205c71a8559d86e25055b42c4abd5d5e06ca4a6d5f97d2490cdedd",
+      "generationRecord": "art/characters/collectible-f01-minion-11-master-v1.png.generation.json",
+      "processingRecord": "delivery/characters/collectible-f01-minion-11/master.png.processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261111/collectible-f01-minion-11-master.json",
+        "qa/continuation-20261111/collectible-f01-minion-11-master-light-dark.png",
+        "qa/continuation-20261111/collectible-f01-minion-11-master-256-light-dark.png"
+      ],
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+      ],
+      "userVisualReviewPending": true
     },
     {
       "id": "master-collectible-f01-minion-12",

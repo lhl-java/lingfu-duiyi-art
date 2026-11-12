@@ -1,0 +1,63 @@
+{
+  "recordedAt": "2026-11-12T04:47:55.757439+00:00",
+  "entityId": "collectible-f01-minion-08",
+  "status": "candidate_pending_user_review",
+  "inspectionScope": "Assistant observations and file checks only; not human-user approval",
+  "userReview": {
+    "status": "not_confirmed",
+    "reviewerType": null,
+    "evidence": null
+  },
+  "method": "Viewed actual image_gen output plus native local image and file-generated 512px/256px light/dark composites; no GUI automation",
+  "observations": [
+    "Two short high side pigtails, mint bows/blossoms, expressive brown eyes and mint vest are visible.",
+    "Exactly two silver short straight swords are shown, one held by each hand; both sword tips and both boots are inside the canvas.",
+    "Ivory wide sleeves/trousers, jade-and-gold belt and cinnabar/mint tassels retain the accepted card identity.",
+    "Native alpha includes sparse very low-opacity bottom-edge pixels; preserved without threshold cleanup."
+  ],
+  "reviewPointsForUser": [
+    "Confirm that the twin-pigtail face/costume matches the approved card.",
+    "Check two-hand ownership, both sword tips, boot anatomy and full silhouette.",
+    "Review bright/dark alpha edges and readability in the 256px preview."
+  ],
+  "source": {
+    "path": "art/characters/collectible-f01-minion-08-master-v1.png",
+    "sha256": "c28913df8f79af42db522972400c9c97ca419a9ce01b67ac878116c1e7181398",
+    "size": [
+      1254,
+      1254
+    ]
+  },
+  "formalCandidate": {
+    "path": "delivery/characters/collectible-f01-minion-08/master.png",
+    "sha256": "d6bc74c8163e40da767ac17804b1ad794fd75e91bbfe21869f2eccb1b40d5246",
+    "size": [
+      1344,
+      1344
+    ],
+    "sourceScale": 1,
+    "sourceOffset": [
+      45,
+      45
+    ]
+  },
+  "previews": [
+    {
+      "path": "qa/continuation-20261111/collectible-f01-minion-08-master-light-dark.png",
+      "sha256": "c2c6b8a65016ecc00f56cd3ab865a7b8be1b0073990eda2e933503c42e770e36"
+    },
+    {
+      "path": "qa/continuation-20261111/collectible-f01-minion-08-master-256-light-dark.png",
+      "sha256": "242aaf2993e46342e6980efc62cdaaa43ca7a67735a19435cf7e18a45dceb8e4"
+    }
+  ],
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+  ],
+  "actualModel": null,
+  "actualQuality": null,
+  "actionRoot": null,
+  "animationAccepted": false,
+  "unityValidated": false,
+  "sharedIndexesModified": false
+}

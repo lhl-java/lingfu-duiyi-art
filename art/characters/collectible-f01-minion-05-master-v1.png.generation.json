@@ -1,0 +1,125 @@
+{
+  "file": "art/characters/collectible-f01-minion-05-master-v1.png",
+  "sha256": "05ea5acf7b832c48156c792b49df15f79c0cc385781f68cf21a1cea6d2d87e79",
+  "generatedAt": "2026-11-11T23:36:40.6633125-05:00",
+  "generatedAtEvidence": "file_creation_time_not_service_timestamp",
+  "recordedAt": "2026-11-11T23:37:39.576619-05:00",
+  "width": 1254,
+  "height": 1254,
+  "format": "PNG",
+  "mode": "RGBA",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "callId": "exec-24638ad3-756b-41c8-8542-cd347d54cdc4",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\collectible-f01-minion-05.png",
+      "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-01-master-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理，工具未披露实际型号、质量或可核实的模型元数据；无型号/质量选择器。",
+  "evidence": {
+    "returnedFields": [
+      "image_url",
+      "output_hint"
+    ],
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a1ce02-2be3-75b3-8d63-064587a3876d\\exec-24638ad3-756b-41c8-8542-cd347d54cdc4.png",
+    "resultId": "exec-24638ad3-756b-41c8-8542-cd347d54cdc4",
+    "imageMetadataKeys": []
+  },
+  "prompt": "prompts/continuation/collectible-f01-minion-05-master-v1.txt",
+  "promptSha256": "cef4d87525763e5d1bb1bf88623cfa839a026d37885c3096038f91a0825b9346",
+  "references": [
+    {
+      "path": "delivery/cards/art/collectible-f01-minion-05.png",
+      "sha256": "f3fc61be75e5b6f8b2a12b369c024f85d57ea91538aaba10e161804d47fea978",
+      "role": "generation/edit input; exact role stated in prompt"
+    },
+    {
+      "path": "art/characters/collectible-f01-minion-01-master-v1.png",
+      "sha256": "cd4b12cd9807f0d21f671e70bef58f611cde825f7e32467a72c90a0d6088be11",
+      "role": "generation/edit input; exact role stated in prompt"
+    },
+    {
+      "path": "references/art/mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "role": "style reference"
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "role": "style reference"
+    }
+  ],
+  "acceptance": "candidate_pending_user_review",
+  "nativePixelsUnscaled": true,
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "fullyTransparentPixels": 1099057,
+    "fullyOpaquePixels": 843,
+    "bbox": [
+      0,
+      18,
+      1234,
+      1254
+    ]
+  },
+  "acceptanceScope": "candidate_only",
+  "limitations": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Static master review does not accept any action frames, motion or timing.",
+    "Animation torso/foot root has not been measured; static center pivot is not an action root.",
+    "Unity import and runtime display have not been validated."
+  ],
+  "internalVisualReview": {
+    "at": "2026-11-12T04:41:38.310452+00:00",
+    "method": "Operator explicitly confirmed native source, 512px and 256px light/dark visual inspection",
+    "note": "实看原生及512/256明暗预览并对比卡图：桃木剑身生灵、云形剑格、青玉大眼、握柄桃花、双枝臂、双木脚与玉珠红穗一致；木剑尖及全部附着枝叶丝带完整，真透明，明暗底和256像素轮廓可读；非人形角色，未算动作。",
+    "scope": "static_character_master_identity_and_silhouette_only",
+    "evidence": [
+      "qa/continuation-20261111/collectible-f01-minion-05-master.json",
+      "qa/continuation-20261111/collectible-f01-minion-05-master-light-dark.png",
+      "qa/continuation-20261111/collectible-f01-minion-05-master-256-light-dark.png"
+    ],
+    "animationAccepted": false,
+    "colorSpaceVerified": false,
+    "unityValidated": false
+  },
+  "userVisualReview": {
+    "status": "pending",
+    "instruction": "用户要求不要Computer Use或其他GUI自动化；尺寸、Alpha及来源检查继续，视觉审核交用户确认。新候选不能计作用户通过，既有历史通过项保留。",
+    "recordedAt": "2026-11-12T04:45:28.414344+00:00"
+  }
+}

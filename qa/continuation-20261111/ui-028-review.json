@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "game": "灵符对弈",
+  "scope": "Four existing lesson-detail static design states. Dependency correction and internal file-based re-review only. Awaiting explicit user review; no shared acceptance promotion.",
+  "mappingCorrection": {
+    "file": "scripts/review_ui_state_batches.py",
+    "sha256": "80ec8ddd9e22954db6f4c8905c36575b28bac96341ac13da47f1c4f8b7193661",
+    "basis": [
+      "scripts/compose_play_entry_ui.py::stage_detail",
+      "each state layout.layers painted_image",
+      "each state processing.derivedFrom"
+    ]
+  },
+  "sourcesActuallyViewed": [
+    {
+      "file": "delivery/characters/enemy-01/master.png",
+      "sha256": "74f1fffce3e4c04be5b19f32145a281a7b1bb4b12ba7367d4e4cb905b0e86752"
+    },
+    {
+      "file": "delivery/characters/enemy-02/master.png",
+      "sha256": "75a4cd6341b66ede6698f5f99abc556266c1182ae34cba1f13dc33dbdbadabd2"
+    }
+  ],
+  "states": [
+    {
+      "id": "ui-028::unlocked",
+      "file": "delivery/ui/screens/lesson_detail--unlocked.png",
+      "screenSha256": "2147396dd607353ae57e778de41c6e3cef21880de1644515a37df206bf295439",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "layout": "delivery/ui/screens/lesson_detail--unlocked.layout.json",
+      "layoutSha256": "a50b11031dde708793cfba6eb965b4fc3920ebaa0180c049b6d240e6a40aa316",
+      "sourceComposition": "art/ui/play-entry/ui-028--unlocked.png",
+      "sourceCompositionSha256": "2147396dd607353ae57e778de41c6e3cef21880de1644515a37df206bf295439",
+      "processingRecord": "delivery/ui/screens/lesson_detail--unlocked.png.processing.json",
+      "nativeArtDependencies": [
+        "master-enemy-01"
+      ],
+      "dependencyFiles": {
+        "master-enemy-01": "delivery/characters/enemy-01/master.png"
+      },
+      "dependencyHashes": {
+        "master-enemy-01": "74f1fffce3e4c04be5b19f32145a281a7b1bb4b12ba7367d4e4cb905b0e86752"
+      },
+      "previousIncorrectDependencies": [
+        "master-enemy-05",
+        "master-enemy-06"
+      ],
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true,
+      "layoutAcceptance": "accepted",
+      "artAcceptance": "candidate_pending_user_review",
+      "reviewNote": "实看1920×1080完整画面与enemy-01透明母图。守门小道的发髻、竹杖、钥匙、双手双靴全部在左侧520方区域内；人物与初入云台、修习对手名称对应。右侧目标两行完整，首次通关提示、50金币与20资源、绿色开始修习按钮各自清楚；人物与文字、奖励、按钮无相互遮挡。",
+      "visualReviewMethod": "Internal production self-check only: Actually viewed each complete 1920x1080 state image and both 1344x1344 transparent source masters using view_image; verified identity, full extremities, text legibility, overlap and disabled-state appearance.",
+      "technicalChecks": {
+        "nativeDependencyAccepted": true,
+        "dependencyHashInDerivedFrom": true,
+        "allDerivedFromHashesMatch": true,
+        "layoutAndCompositionHashesMatch": true,
+        "textRectanglesInsideCanvas": true,
+        "designTargetsExist": true,
+        "expectedActionLabelAndState": true
+      },
+      "businessLogicImplemented": false,
+      "unityValidated": false,
+      "internalReviewAt": "2026-11-12T04:32:24.232377+00:00",
+      "reviewedAt": null,
+      "userReviewConfirmed": false
+    },
+    {
+      "id": "ui-028::locked",
+      "file": "delivery/ui/screens/lesson_detail--locked.png",
+      "screenSha256": "e00e2ab471188cd76504a4ae73dce054c23f0c62fba5466c1585b1954bf2f7ce",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "layout": "delivery/ui/screens/lesson_detail--locked.layout.json",
+      "layoutSha256": "4a33907a360513737226c4894a10b542631826f217feb2d9fbd22b72cb0cc64b",
+      "sourceComposition": "art/ui/play-entry/ui-028--locked.png",
+      "sourceCompositionSha256": "e00e2ab471188cd76504a4ae73dce054c23f0c62fba5466c1585b1954bf2f7ce",
+      "processingRecord": "delivery/ui/screens/lesson_detail--locked.png.processing.json",
+      "nativeArtDependencies": [
+        "master-enemy-02"
+      ],
+      "dependencyFiles": {
+        "master-enemy-02": "delivery/characters/enemy-02/master.png"
+      },
+      "dependencyHashes": {
+        "master-enemy-02": "75a4cd6341b66ede6698f5f99abc556266c1182ae34cba1f13dc33dbdbadabd2"
+      },
+      "previousIncorrectDependencies": [
+        "master-enemy-05",
+        "master-enemy-06"
+      ],
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true,
+      "layoutAcceptance": "accepted",
+      "artAcceptance": "candidate_pending_user_review",
+      "reviewNote": "实看1920×1080完整画面与enemy-02透明母图。竹影剑客的长辫、斗笠、竹剑、剑鞘、双靴在左侧区域内，竹海试剑标题与对手名称相符。完成前一关后开启以朱红色显示，尚未解锁按钮为灰色；目标文字、50与20奖励数字仍可辨，剑尖与发辫未碰到文字或面板边。静态禁用外观通过，未验证真实输入。",
+      "visualReviewMethod": "Internal production self-check only: Actually viewed each complete 1920x1080 state image and both 1344x1344 transparent source masters using view_image; verified identity, full extremities, text legibility, overlap and disabled-state appearance.",
+      "technicalChecks": {
+        "nativeDependencyAccepted": true,
+        "dependencyHashInDerivedFrom": true,
+        "allDerivedFromHashesMatch": true,
+        "layoutAndCompositionHashesMatch": true,
+        "textRectanglesInsideCanvas": true,
+        "designTargetsExist": true,
+        "expectedActionLabelAndState": true
+      },
+      "businessLogicImplemented": false,
+      "unityValidated": false,
+      "internalReviewAt": "2026-11-12T04:32:24.232377+00:00",
+      "reviewedAt": null,
+      "userReviewConfirmed": false
+    },
+    {
+      "id": "ui-028::completed",
+      "file": "delivery/ui/screens/lesson_detail--completed.png",
+      "screenSha256": "da0696fd37e752c931a64253a6e4a543cb0eed4569432a434aaad58bc4f20185",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "layout": "delivery/ui/screens/lesson_detail--completed.layout.json",
+      "layoutSha256": "8e8a81b44f7e7d8bbc37742eba0c66c021aa7d183767050aff4441349e6983c1",
+      "sourceComposition": "art/ui/play-entry/ui-028--completed.png",
+      "sourceCompositionSha256": "da0696fd37e752c931a64253a6e4a543cb0eed4569432a434aaad58bc4f20185",
+      "processingRecord": "delivery/ui/screens/lesson_detail--completed.png.processing.json",
+      "nativeArtDependencies": [
+        "master-enemy-01"
+      ],
+      "dependencyFiles": {
+        "master-enemy-01": "delivery/characters/enemy-01/master.png"
+      },
+      "dependencyHashes": {
+        "master-enemy-01": "74f1fffce3e4c04be5b19f32145a281a7b1bb4b12ba7367d4e4cb905b0e86752"
+      },
+      "previousIncorrectDependencies": [
+        "master-enemy-05",
+        "master-enemy-06"
+      ],
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true,
+      "layoutAcceptance": "accepted",
+      "artAcceptance": "candidate_pending_user_review",
+      "reviewNote": "实看1920×1080完整画面。守门小道形象与enemy-01一致，已通过·可反复修习文案以及再次修习按钮清晰；目标、奖励和角色均无裁断或相互遮挡。此图与replay像素一致，作为两个用途状态复用，未计为两张独立原画。",
+      "visualReviewMethod": "Internal production self-check only: Actually viewed each complete 1920x1080 state image and both 1344x1344 transparent source masters using view_image; verified identity, full extremities, text legibility, overlap and disabled-state appearance.",
+      "technicalChecks": {
+        "nativeDependencyAccepted": true,
+        "dependencyHashInDerivedFrom": true,
+        "allDerivedFromHashesMatch": true,
+        "layoutAndCompositionHashesMatch": true,
+        "textRectanglesInsideCanvas": true,
+        "designTargetsExist": true,
+        "expectedActionLabelAndState": true
+      },
+      "businessLogicImplemented": false,
+      "unityValidated": false,
+      "internalReviewAt": "2026-11-12T04:32:24.232377+00:00",
+      "reviewedAt": null,
+      "userReviewConfirmed": false
+    },
+    {
+      "id": "ui-028::replay",
+      "file": "delivery/ui/screens/lesson_detail--replay.png",
+      "screenSha256": "da0696fd37e752c931a64253a6e4a543cb0eed4569432a434aaad58bc4f20185",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "layout": "delivery/ui/screens/lesson_detail--replay.layout.json",
+      "layoutSha256": "12889c265ada2cc2853dad45b1e34a83649e29309519935cdbc5b47e512a3200",
+      "sourceComposition": "art/ui/play-entry/ui-028--replay.png",
+      "sourceCompositionSha256": "da0696fd37e752c931a64253a6e4a543cb0eed4569432a434aaad58bc4f20185",
+      "processingRecord": "delivery/ui/screens/lesson_detail--replay.png.processing.json",
+      "nativeArtDependencies": [
+        "master-enemy-01"
+      ],
+      "dependencyFiles": {
+        "master-enemy-01": "delivery/characters/enemy-01/master.png"
+      },
+      "dependencyHashes": {
+        "master-enemy-01": "74f1fffce3e4c04be5b19f32145a281a7b1bb4b12ba7367d4e4cb905b0e86752"
+      },
+      "previousIncorrectDependencies": [
+        "master-enemy-05",
+        "master-enemy-06"
+      ],
+      "uncompletedNativeArtDependencies": [],
+      "unadoptedNativeArtDependencies": [],
+      "nativeReplacementVisualReviewPending": true,
+      "layoutAcceptance": "accepted",
+      "artAcceptance": "candidate_pending_user_review",
+      "reviewNote": "单独实看1920×1080重玩完整画面。初入云台与守门小道身份一致，已通过·可反复修习、再次修习与奖励区分明，人物、竹杖、文字与按钮完整清楚；与completed像素相同是有意复用的静态状态，不代表已验证重玩功能。",
+      "visualReviewMethod": "Internal production self-check only: Actually viewed each complete 1920x1080 state image and both 1344x1344 transparent source masters using view_image; verified identity, full extremities, text legibility, overlap and disabled-state appearance.",
+      "technicalChecks": {
+        "nativeDependencyAccepted": true,
+        "dependencyHashInDerivedFrom": true,
+        "allDerivedFromHashesMatch": true,
+        "layoutAndCompositionHashesMatch": true,
+        "textRectanglesInsideCanvas": true,
+        "designTargetsExist": true,
+        "expectedActionLabelAndState": true
+      },
+      "businessLogicImplemented": false,
+      "unityValidated": false,
+      "internalReviewAt": "2026-11-12T04:32:24.232377+00:00",
+      "reviewedAt": null,
+      "userReviewConfirmed": false
+    }
+  ],
+  "acceptedStates": 0,
+  "newOriginalImages": 0,
+  "pixelFilesChanged": false,
+  "existingPixelReuse": [
+    {
+      "states": [
+        "ui-028::completed",
+        "ui-028::replay"
+      ],
+      "sameScreenSha256": "da0696fd37e752c931a64253a6e4a543cb0eed4569432a434aaad58bc4f20185"
+    }
+  ],
+  "sharedInventoryUpdated": true,
+  "applicationInstructions": [
+    "Do not promote acceptance or increase accepted counts until the user reviews and approves these four states. Internal model observations are not user approval.",
+    "Apply each states entry only after checking current screenSha256 and dependencyHashes still match.",
+    "Update only matching ui-028 variants, their row aggregate, processing sidecars, records/ui-play-entry-state-production.json entries, records/ui-native-replacements-accepted.json reviews, qa/ui/state-layout-acceptance.json states and counts, delivery/ui/screen-manifest.json states and counts, and regenerated inventory CSV/accepted/missing indexes as appropriate.",
+    "Do not increase character, animation, FX, board or independent generation counts.",
+    "Original processing records will continue to show pending until root applies this independent report."
+  ],
+  "limits": [
+    "User approval is unconfirmed. All four states remain candidate_pending_user_review despite internal technical checks and file observations.",
+    "Static UI art review only; live input, lesson selection, reward eligibility and replay behavior were not tested.",
+    "Completed and replay are intentionally identical existing example images.",
+    "No reference client or Unity session was available; this review makes no implementation claim."
+  ],
+  "allGameArtComplete": false,
+  "unityValidated": false,
+  "mappingValidation": {
+    "method": "AST-extracted required_art function evaluated for all four ui-028 states without importing or executing the mutation script.",
+    "fourExpectedMappingsMatch": true,
+    "gitWhitespaceCheck": "git -c core.whitespace=cr-at-eol diff --check -- scripts/review_ui_state_batches.py passed; repository source retains its existing CRLF line endings."
+  },
+  "appliedAt": "2026-11-12T04:36:47.277169+00:00",
+  "internalReviewAt": "2026-11-12T04:32:24.232377+00:00",
+  "userReviewConfirmed": false,
+  "candidateStatesPendingUserReview": 4,
+  "currentFinalArtReadyStatesUnchanged": 181,
+  "currentRemainingUIStatesUnchanged": 67,
+  "possibleFinalArtReadyStatesAfterUserApproval": 185,
+  "possibleRemainingUIStatesAfterUserApproval": 63
+}

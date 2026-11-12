@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "internalReviewAt": "2026-11-12T04:46:24.247106+00:00",
+  "entityId": "collectible-f01-minion-07",
+  "assetId": "master-collectible-f01-minion-07",
+  "name": "霜眉剑师",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "source": "art/characters/collectible-f01-minion-07-master-v1.png",
+  "sourceSha256": "cb4eb315c1013c6982aafc1429260f698ad15ff6417d83c06e6109e6e01a7934",
+  "generationRecord": "art/characters/collectible-f01-minion-07-master-v1.png.generation.json",
+  "generationRecordSha256": "05ae3c43f6729ecee354510dbc59ac0925ac4f7a98a94fcea93cefa5dec450fd",
+  "file": "delivery/characters/collectible-f01-minion-07/master.png",
+  "sha256": "2f8ff59197e3ea09d40cff38a29d8c5a1d01cae9b4e9a5f26755b0608850a14c",
+  "canvas": [
+    1344,
+    1344
+  ],
+  "sourceNativeSize": [
+    1254,
+    1254
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "upscaled": false,
+  "processingRecord": "delivery/characters/collectible-f01-minion-07/master.png.processing.json",
+  "stageRecord": "qa/continuation-20261111/collectible-f01-minion-07-master.json",
+  "internalProductionOpinion": {
+    "authority": "Internal file-based production self-check only. User review is unconfirmed; these observations do not confer final acceptance.",
+    "method": "Viewed the adopted card art, previously viewed accepted peer master and two style guides, and actually attached all four to the built-in image call. Then inspected the full returned artwork and 512px/256px light/dark preview files. No GUI or CUA was used.",
+    "identity": "卡图中的老年女性身份保留：白色霜眉、银白高发髻、淡额纹与微笑纹、温和面孔、嵌玉金云簪与小白花、青玉衣带；未变成男性、少女、白须老翁。玉绿米白毛边短袍、深玉宽裤、靴与绿穗来自实际卡图。",
+    "handsAndSword": "两只手自然叠搭在同一把剑的圆剑首上，单把长剑保持入鞘，深色金纹剑鞘在观看者偏左，剑鞘尖、绿穗、玉饰与圆阴阳饰可辨；未生成出鞘银刃、第二把剑或额外手臂。",
+    "silhouette": "银发髻、发带、毛边、双臂、双靴、剑鞘和穗尖均在原生画布内。移除了雪地、松枝、石径、建筑和远山，衣领袖缘的白色毛边仍是服装。",
+    "lightDarkPreview": "512方明暗底可辨白发丝、浅毛边和绿色衣带，主体外没有实色雪景或棋盘格；细软毛与发丝保留半透明边。",
+    "smallSize": "256方预览能识别银发髻、白眉、老年女性脸形、直立剑鞘和毛边衣装；细额纹缩小后弱化，应由用户确认缩小年龄辨识是否符合预期。",
+    "framing": "原生可见Alpha>8边界[218, 34, 1083, 1229]；完整轮廓未触原生边。当前可见高度约95.3%原生画布，未达到prompt所请求80%高度目标，需用户审核画幅松紧。正式候选仅增加45像素透明边，没有缩放。"
+  },
+  "technicalChecks": {
+    "pngDecoded": true,
+    "sourceByteCopyVerified": true,
+    "nativeMinimum1024": true,
+    "realRGBAAlpha": true,
+    "sourceNativeCanvas": [
+      1254,
+      1254
+    ],
+    "formalCanvas": [
+      1344,
+      1344
+    ],
+    "formalSourceRegionByteIdentical": true,
+    "noUpscaling": true,
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "sourceVisibleAlphaAbove8BBox": [
+      218,
+      34,
+      1083,
+      1229
+    ],
+    "formalVisibleAlphaAbove8BBox": [
+      263,
+      79,
+      1128,
+      1274
+    ],
+    "fourReferencesActuallyAttachedAndRecorded": true
+  },
+  "previews": [
+    {
+      "file": "qa/continuation-20261111/collectible-f01-minion-07-master-light-dark.png",
+      "sha256": "b6706554004a25ab6d1066773abd29e8ae1956869ef067b699ade792584e1a69",
+      "actuallyViewedForInternalProductionCheck": true
+    },
+    {
+      "file": "qa/continuation-20261111/collectible-f01-minion-07-master-256-light-dark.png",
+      "sha256": "9ae524759921bc0a7132632c942f71877ad838043f75d8aadffd97e145242d39",
+      "actuallyViewedForInternalProductionCheck": true
+    }
+  ],
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+  ],
+  "additionalObservations": [
+    "Nonzero very faint alpha reaches the native source left edge; visible alpha above8 does not. No alpha cleanup was performed.",
+    "Source color metadata is unverified, and no sRGB/ICC profile was invented.",
+    "The requested maximum80% source-height framing was not met; actual visible height is about95.3%, although the whole silhouette remains in bounds."
+  ],
+  "userReviewChecklist": [
+    "确认仍是卡图中的老年女性：银发髻、白眉、额纹和温和面孔，未画成男性或少女。",
+    "检查两手叠在单把入鞘剑的剑首，剑鞘尖、绿穗、双靴、毛边与发带完整。",
+    "检查512/256明暗底预览的透明边与缩小年龄辨识，并确认当前人物在画布中的大小。"
+  ],
+  "actualModel": null,
+  "actualQuality": null,
+  "estimateUsd": null,
+  "art_source": "host_image",
+  "route": "builtin",
+  "callId": "exec-680c0d07-efa2-44e3-8bf8-f59687f36214",
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "unityValidation": "not_started",
+  "applyNote": "Keep candidate_pending_user_review until the user reviews and confirms. Do not increase accepted-master, accepted-action or other counts from internal observations. After user confirmation root must recheck hashes; animation registration and all five actions remain separate."
+}

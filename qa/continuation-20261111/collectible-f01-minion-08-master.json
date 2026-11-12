@@ -1,0 +1,169 @@
+{
+  "stagedAt": "2026-11-12T04:45:53.274489+00:00",
+  "entityId": "collectible-f01-minion-08",
+  "assetId": "master-collectible-f01-minion-08",
+  "artAcceptance": "candidate_pending_user_review",
+  "visualReview": null,
+  "candidate": {
+    "schema": "lingfu-duiyi.character-master-stage.v1",
+    "entityId": "collectible-f01-minion-08",
+    "name": "双剑小师妹·完整角色母图",
+    "recordedAt": "2026-11-12T04:45:53.274489+00:00",
+    "file": "delivery/characters/collectible-f01-minion-08/master.png",
+    "sha256": "d6bc74c8163e40da767ac17804b1ad794fd75e91bbfe21869f2eccb1b40d5246",
+    "source": "art/characters/collectible-f01-minion-08-master-v1.png",
+    "generationRecord": "art/characters/collectible-f01-minion-08-master-v1.png.generation.json",
+    "derivedFrom": [
+      {
+        "path": "art/characters/collectible-f01-minion-08-master-v1.png",
+        "sha256": "c28913df8f79af42db522972400c9c97ca419a9ce01b67ac878116c1e7181398",
+        "generationRecord": "art/characters/collectible-f01-minion-08-master-v1.png.generation.json",
+        "generationRecordSha256": "3a116a131f319336513442d2fc98649729a3f69b25ce1b8c18f1d8ac420a1d7b"
+      }
+    ],
+    "sourceNativeSize": [
+      1254,
+      1254
+    ],
+    "canvas": [
+      1344,
+      1344
+    ],
+    "actualOutputCanvas": [
+      1344,
+      1344
+    ],
+    "sourceOffset": [
+      45,
+      45
+    ],
+    "sourceScale": 1,
+    "upscaled": false,
+    "operation": "native_rgba_preserved_and_centered_transparent_padding",
+    "alphaCleanup": {
+      "enabled": false,
+      "rule": null,
+      "changedPixelCount": 0,
+      "rgbPreserved": true
+    },
+    "alpha": {
+      "thresholdExclusive": 0,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1290848,
+      "fullyOpaquePixels": 507,
+      "partiallyTransparentPixels": 514981,
+      "bboxLTRBExclusive": [
+        72,
+        73,
+        1289,
+        1299
+      ],
+      "marginsLTRBPixels": [
+        72,
+        73,
+        55,
+        45
+      ]
+    },
+    "visibleAlphaAbove8": {
+      "thresholdExclusive": 8,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1290848,
+      "fullyOpaquePixels": 507,
+      "partiallyTransparentPixels": 514981,
+      "bboxLTRBExclusive": [
+        143,
+        107,
+        1201,
+        1257
+      ],
+      "marginsLTRBPixels": [
+        143,
+        107,
+        143,
+        87
+      ]
+    },
+    "sourceAlpha": {
+      "thresholdExclusive": 0,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1057028,
+      "fullyOpaquePixels": 507,
+      "partiallyTransparentPixels": 514981,
+      "bboxLTRBExclusive": [
+        27,
+        28,
+        1244,
+        1254
+      ],
+      "marginsLTRBPixels": [
+        27,
+        28,
+        10,
+        0
+      ]
+    },
+    "colorMetadata": {
+      "sRGBChunkPresent": false,
+      "sRGBRenderingIntent": null,
+      "iccProfilePresent": false,
+      "iccProfileBytes": 0,
+      "iccProfileSha256": null,
+      "gamma": null,
+      "chromaticity": null,
+      "colorSpaceVerified": false,
+      "note": "Metadata presence only; no color conversion or profile verification was performed."
+    },
+    "pivotNormalized": [
+      0.5,
+      0.5
+    ],
+    "pivotOrigin": "bottom-left; static master center only",
+    "actionRoot": null,
+    "actionRootTodo": "Measure this entity's torso and foot registration before animation; do not reuse another entity's root.",
+    "artAcceptance": "candidate_pending_user_review",
+    "visualReview": null,
+    "unityValidation": "not_started",
+    "warnings": [
+      "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+    ],
+    "qaRecord": "qa/continuation-20261111/collectible-f01-minion-08-master.json",
+    "previews": [
+      "qa/continuation-20261111/collectible-f01-minion-08-master-light-dark.png",
+      "qa/continuation-20261111/collectible-f01-minion-08-master-256-light-dark.png"
+    ],
+    "inventoryReadOnlyEvidence": {
+      "path": "records/art-inventory.json",
+      "sha256": "37a5ad4082012d713619f1381bc829293ba624f18201785d64c258c41b63e528"
+    },
+    "userReview": {
+      "status": "not_confirmed",
+      "reviewerType": null,
+      "evidence": null
+    }
+  },
+  "processingRecord": "delivery/characters/collectible-f01-minion-08/master.png.processing.json",
+  "reviewChecklist": [
+    "View native source and both light/dark previews",
+    "Compare identity and hand ownership with approved card art",
+    "Inspect anatomy, complete silhouette, alpha edges and 256px readability",
+    "Measure a per-entity animation root separately"
+  ],
+  "sharedIndexesModified": false,
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "not_confirmed",
+    "reviewerType": null,
+    "evidence": null
+  },
+  "internalObservationRecord": "qa/continuation-20261111/collectible-f01-minion-08-master-internal-observations.json"
+}

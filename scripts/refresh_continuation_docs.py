@@ -1,0 +1,264 @@
+"""Write three current handoff documents from project-local factual records.
+
+No generation, image edits, GUI automation, acceptance mutation or Git writes.
+The current continuation batch remains subject to the user's visual review.
+Run after the parent has reconciled the inventory and refreshed its indexes.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import subprocess
+from collections import defaultdict
+from datetime import datetime
+from pathlib import Path
+from urllib.parse import urlsplit, urlunsplit
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
+
+ROOT = Path(__file__).resolve().parents[1]
+OUTPUTS = ("README.md", "docs/current-delivery-status.md", "docs/production-progress.md")
+
+
+def within(value):
+    path = (ROOT / value).resolve()
+    if not path.is_relative_to(ROOT):
+        raise ValueError(f"Path escapes this project: {value}")
+    return path
+
+
+def read(value):
+    return json.loads(within(value).read_text(encoding="utf-8-sig"))
+
+
+def link(document, title, target):
+    path = within(target)
+    relative = Path(os.path.relpath(path, within(document).parent)).as_posix()
+    return f"[{title}]({relative})"
+
+
+def git_read(*args):
+    result = subprocess.run(["git", *args], cwd=ROOT, text=True, capture_output=True, check=False)
+    return result.stdout.strip() if result.returncode == 0 else None
+
+
+def eastern_timestamp(value):
+    # Record timestamps are converted to the user's timezone; the host's local
+    # calendar is never used as the user-facing date.
+    parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    try:
+        return parsed.astimezone(ZoneInfo("America/New_York")).isoformat(timespec="seconds")
+    except ZoneInfoNotFoundError:
+        # Windows Python may have no IANA tzdata wheel. The system timezone
+        # database still provides the same rules through .NET, without adding
+        # dependencies or using the execution host's local timezone.
+        validated_iso = parsed.isoformat()
+        command = ("[TimeZoneInfo]::ConvertTimeBySystemTimeZoneId("
+            f"[DateTimeOffset]::Parse('{validated_iso}'), 'Eastern Standard Time').ToString('o')")
+        result = subprocess.run(["powershell", "-NoProfile", "-NonInteractive", "-Command", command],
+            cwd=ROOT, text=True, capture_output=True, check=True)
+        return datetime.fromisoformat(result.stdout.strip()).isoformat(timespec="seconds")
+
+
+def write_preserving_endings(name, text):
+    path = within(name)
+    original = path.read_bytes() if path.exists() else b""
+    crlf = original.count(b"\r\n")
+    ending = "\r\n" if crlf > original.count(b"\n") - crlf else "\n"
+    path.write_bytes(text.replace("\r\n", "\n").replace("\n", ending).encode("utf-8"))
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--batch-dir", default="qa/continuation-20261111")
+    args = parser.parse_args()
+    batch_dir = within(args.batch_dir)
+    inventory = read("records/art-inventory.json")
+    coverage = read("records/character-master-coverage.json")
+    publication = read("docs/PUBLICATION_STATUS.json")
+    contract = read("animations/action-contract.json")
+    summary = inventory["summary"]
+    rows = {row["id"]: row for row in inventory["items"]}
+    entity_names = {entity["entityId"]: entity["name"] for entity in coverage["entities"]}
+    cutoff = eastern_timestamp(inventory["updatedAt"])
+    origin = git_read("config", "--get", "remote.origin.url")
+    branch = git_read("branch", "--show-current") or publication.get("branch", "main")
+    if origin:
+        parts = urlsplit(origin)
+        origin = urlunsplit((parts.scheme, parts.hostname or "", parts.path, "", ""))
+    repository = publication["repository"]
+    candidate_reports = []
+    warnings = defaultdict(list)
+    for path in sorted(batch_dir.glob("*-master.json")):
+        report = read(path.relative_to(ROOT).as_posix())
+        candidate = report.get("candidate", {})
+        entity_id = report.get("entityId") or candidate.get("entityId")
+        row = rows.get("master-" + str(entity_id))
+        if not row:
+            raise ValueError(f"Batch report has no inventory master: {path.name}")
+        report_name = path.relative_to(ROOT).as_posix()
+        generation_name = candidate.get("generationRecord") or row.get("generationRecord")
+        generation = read(generation_name) if generation_name else {}
+        candidate_reports.append(dict(entityId=entity_id, name=entity_names.get(entity_id, row["name"]),
+            row=row, report=report, candidate=candidate, qa=report_name, generation=generation,
+            generationRecord=generation_name))
+        for warning in dict.fromkeys(report.get("warnings", []) + candidate.get("warnings", [])):
+            warnings[warning].append(entity_id)
+    ui_review_path = batch_dir / "ui-028-review.json"
+    ui_review = read(ui_review_path.relative_to(ROOT).as_posix()) if ui_review_path.is_file() else None
+    next_master = next((entity for entity in coverage["entities"]
+        if entity.get("artAcceptance") != "accepted"), None)
+    # The first unaccepted item can be a generated candidate awaiting the user.
+    # Also expose the next missing source so a review queue does not hide work.
+    next_missing = next((entity for entity in coverage["entities"]
+        if entity.get("artAcceptance") != "accepted" and not rows[entity["masterAssetId"]].get("sourceDesignPath")), None)
+    unaccepted_actions = sum(not a.get("acceptanceStatus", "").startswith("passed_") for a in contract["actions"])
+    portrait_rows = [r for r in inventory["items"] if r["category"] == "portrait"]
+    portrait_gap = sum(v.get("artAcceptance") != "accepted" for r in portrait_rows for v in r["variants"])
+    ui_gap = summary["uiRequiredStates"] - summary["uiFinalArtReadyStates"]
+    fx_gap = summary["requiredFXSequences"] - summary["acceptedFXSequences"]
+    board_ready = summary.get("completeBoardPackagesAccepted", 0)
+
+    def count_text():
+        return (f"资源总表 {summary['resourceRows']} 行、{summary['requiredVariantOutputs']} 个用途变体；"
+            f"已验收 {summary['acceptedRows']} 行、{summary['acceptedVariants']} 个用途变体。"
+            f"卡图 {summary['cardArtAccepted']}/{summary['cardArtRequired']}，"
+            f"母图 {summary['characterMastersAccepted']}/{summary['characterMastersRequired']}，"
+            f"动作 {summary['completeActionsAccepted']}/{summary['requiredActions']}，"
+            f"特效 {summary['acceptedFXSequences']}/{summary['requiredFXSequences']}，完整棋盘 {board_ready}/6。"
+            f"UI 布局通过 {summary['uiLayoutAcceptedStates']} 状态，静态美术通过 "
+            f"{summary['uiFinalArtReadyStates']}/{summary['uiRequiredStates']} 状态。")
+
+    def authorization(document):
+        return (f"唯一制作仓库：`{ROOT.as_posix()}`。当前分支 `{branch}`；成果远端 "
+            f"[lhl-java/lingfu-duiyi-art]({repository})（{publication['visibility']}），"
+            f"`origin` 已配置为 `{origin or repository}`。用户已授权在本仓库正常 commit、push 及补全 pull；"
+            "保存在制稿、部分验收成果和必要来源证据，与整款美术验收分别记录。"
+            f"发布范围见 {link(document, '发布约定', 'docs/PUBLICATION_STATUS.json')}，"
+            f"文件清单见 {link(document, 'PUBLICATION_MANIFEST.json', 'PUBLICATION_MANIFEST.json')}。"
+            "实际提交与 push 结果以具体保存回执为准。")
+
+    def batch_text(document):
+        lines = [f"本批已生成 {len(candidate_reports)} 张角色母图候选，保留源图、提示词、来源链、"
+            "1344 方正式候选及明暗底/256 像素预览。视觉审核交用户；自动技术检查不能记作用户 PASS。",
+            "", "| 角色候选 | 源图与提示词证据 | 预览与 QA |", "|---|---|---|"]
+        for entry in candidate_reports:
+            candidate = entry["candidate"]
+            preview = (candidate.get("previews") or entry["report"].get("previews") or [None])[0]
+            preview_link = link(document, "明暗预览", preview) if preview else "预览待补"
+            qa_link = link(document, "QA", entry["qa"])
+            source = candidate.get("source") or entry["row"].get("sourceDesignPath")
+            source_link = link(document, "源图", source) if source else "源图待登记"
+            generation_link = link(document, "生成记录", entry["generationRecord"]) if entry["generationRecord"] else "来源待登记"
+            lines.append(f"| {entry['name']} `{entry['entityId']}` | {source_link} · {generation_link} | {preview_link} · {qa_link} |")
+        if ui_review:
+            lines += ["", f"`ui-028` 的 unlocked、locked、completed、replay 四态已修正真实依赖为 enemy-01/02，"
+                f"保留完整画面及技术复查证据：{link(document, '四态复查记录', ui_review_path.relative_to(ROOT).as_posix())}。"
+                "四态复用现有静态构图，completed/replay 为同图的两个用途；这一批也等待用户视觉审核。"]
+        lines += ["", "本批使用宿主内置 `image_gen.imagegen`，实际 model/quality 未披露，逐图记录为未知/null。"
+            "原生像素、透明补边和任何加工分别记录；角色母图不计为动作完成。"]
+        if warnings:
+            lines += ["", "原始技术警告（保留原文）："]
+            for warning, ids in warnings.items():
+                lines += ["", f"> {warning}", "", "涉及：" + "、".join(f"`{value}`" for value in ids) + "。"]
+        lines += ["", link(document, "打开本批统一审核页", "previews/continuation-20261111/index.html"), "",
+                  "请审核这一批。通过后再按用户确认更新视觉验收，具体返修点继续留在未完成清单。"]
+        return "\n".join(lines)
+
+    def remaining_text(document):
+        lines = [f"- 角色母图仍有 {summary['characterMastersUnaccepted']} 张未验收；透明半身肖像还有 {portrait_gap} 个用途变体未验收。",
+            f"- 角色动作仍有 {unaccepted_actions} 段未验收，按独立绘制关键姿势、固定画布、时序与实际速度播放合同推进。",
+            f"- 透明序列特效尚缺 {fx_gap} 项；完整棋盘仍为 {board_ready}/6，背景、桌面、前景及交互物件按层验收。",
+            f"- UI 仍有 {ui_gap} 个静态状态未验收，含专用场景、教学节点物件、牌包等依赖；候选不计完成。",
+            "- Unity 工程装配、导入/压缩、Animator/Prefab、输入和业务联调、设备显示与运行验收均未完成。",
+            ""]
+        if next_master:
+            lines.append(f"下一未验收母图：`{next_master['entityId']}` {next_master['name']}，总表状态 `{next_master['artAcceptance']}`。")
+        if next_missing and (not next_master or next_missing["entityId"] != next_master["entityId"]):
+            lines += ["", f"下一缺源母图：`{next_missing['entityId']}` {next_missing['name']}。"]
+        lines += ["", f"完整逐项缺口见 {link(document, '未完成清单', 'delivery/uncompleted-assets.json')}、"
+            f"{link(document, '角色母图覆盖', 'records/character-master-coverage.json')} 和 "
+            f"{link(document, '411 动作清单', 'records/character-actions.csv')}。批次保存是继续制作的断点。"]
+        return "\n".join(lines)
+
+    readme = f"""# 灵符对弈 · 独立美术制作
+
+**整款游戏美术尚未完成，Unity 尚未验证。** 当前记录截点：{cutoff}（America/New_York）。
+
+{authorization('README.md')}
+
+正式名“灵符对弈”，英文 Talisman Duel，稳定标识 `lingfu-duiyi`。功能源码与参照客户端尚未核验，首发范围按已记录的原创双人构筑卡牌设计假设推进；见 [内容合同](config/content-scope.json)、[玩法研究](docs/gameplay-research.md) 与 [命名依据](docs/naming.md)。
+
+{count_text()}
+
+## 当前批次候选
+
+{batch_text('README.md')}
+
+## 接续与边界
+
+{remaining_text('README.md')}
+
+最新用户约束：禁止 Computer Use/CUA/sky 等 GUI 操作；视觉审核交用户。制作与技术检查通过已授权的项目内脚本和宿主生图推进，不以程序变形、静图、切片数或空映射抵动作完成。
+
+[当前详细状态](docs/current-delivery-status.md) · [总预览](previews/index.html) · [UI预览](previews/ui/index.html) · [卡图预览](previews/cards/index.html) · [局部正式资源入口](delivery/README.md) · [正式Logo](delivery/branding/README.md) · [特效播放](previews/fx/index.html)
+
+[总清单JSON](records/art-inventory.json) · [总清单CSV](records/art-inventory.csv) · [UI清单](docs/ui-inventory.md) · [动作生产合同](docs/action-production.md) · [资源规格](docs/resource-specifications.md) · [Unity交接](docs/unity-handoff.md)
+
+[来源与历史关联](docs/image-reference-associations.md) · [逐图来源索引](records/image-provenance-index.json) · [规则快照](records/reference-rule-snapshot.json) · [历史边界事件](logs/boundary-incident.json) · [图像配置](config/image-generation.json) · [型号证据边界](docs/model-evidence-audit.md)。历史记录按当时事实保留，当前路径和保存授权以本页为准。
+"""
+    status = f"""# 灵符对弈 · 当前真实交付状态
+
+核实记录截点：{cutoff}（America/New_York）。**整款游戏美术尚未完成。**
+
+{authorization('docs/current-delivery-status.md')}
+
+## 当前统计与采用范围
+
+{count_text()}
+
+历史验收继续按各自范围保留：Logo及适配、独立卡图、通用控件、卡框/卡背/图标、静态派生肖像、既有母图和半身肖像、沈青岚攻击与受击、普通攻击命中与回春治疗序列。裁切派生、用途复用、静态母图、动作与 Unity 接入分别计数，不能互相替代。实际取用以 [已验收用途索引](../delivery/accepted-assets.json) 为准。
+
+## 本批生成与待用户审核
+
+{batch_text('docs/current-delivery-status.md')}
+
+最新用户约束：禁止 Computer Use/CUA/sky 等 GUI 操作；视觉审核交用户。自动核对 PNG 解码、实际尺寸、真 Alpha、SHA、源链和映射，仅能形成技术检查记录，不能作为用户视觉 PASS。
+
+## 明确剩余工作
+
+{remaining_text('docs/current-delivery-status.md')}
+
+参照客户端到位后还需核对功能与动画；当前功能按 [首发合同](../config/content-scope.json) 的设计假设记录，[功能研究](gameplay-research.md) 不等于实现审计。直接2D动作仍按 [动作生产合同](action-production.md)，不依赖新增付费 API、订阅或密钥。
+
+## 核验与交接
+
+[文件一致性审计](../qa/delivery-file-audit.json) · [总审计](../qa/current-delivery-audit.json) · [来源索引](../records/image-provenance-index.json) · [UI状态记录](../qa/ui/state-layout-acceptance.json)。文件审计的零警告仅说明其检查范围，逐图的色彩编码、视觉审核及引擎限制继续保留。
+
+[总预览入口](../previews/index.html) · [UI状态预览](../previews/ui/index.html) · [正式资源入口](../delivery/README.md) · [资源规格](resource-specifications.md) · [Unity下一阶段](unity-handoff.md)。
+
+[来源和历史关联](image-reference-associations.md)、[规则快照](../records/reference-rule-snapshot.json)、[历史边界事件](../logs/boundary-incident.json) 保留当时证据；[发布约定](PUBLICATION_STATUS.json) 记录当前私有仓库范围。成果保存和整款验收分别管理。
+"""
+    progress = f"""# 制作进度与接续
+
+当前记录截点：{cutoff}（America/New_York）。唯一制作仓库：`{ROOT.as_posix()}`。
+
+{count_text()}
+
+本批 {len(candidate_reports)} 张母图及 ui-028 四个静态状态保留候选和技术记录，等待用户视觉审核。实际 model/quality 未披露；sRGB/ICC 警告见 [当前详细状态](current-delivery-status.md)。禁止 Computer Use/CUA/sky 等 GUI 操作；自动技术检查不能记作用户 PASS。请审核这一批。
+
+{remaining_text('docs/production-progress.md')}
+
+用户已授权在 [private 成果仓库]({repository}) 正常 commit/push 及补全 pull，保存当前在制和部分成果；整款美术、动作和 Unity 验收继续分别记录。实际 Git 结果见具体回执。
+
+[当前状态](current-delivery-status.md) · [总机器表](../records/art-inventory.json) · [文件审计](../qa/delivery-file-audit.json) · [总审计](../qa/current-delivery-audit.json) · [动作合同](action-production.md) · [来源及历史关联](image-reference-associations.md)。
+"""
+    for name, content in zip(OUTPUTS, (readme, status, progress)):
+        write_preserving_endings(name, content)
+    print(json.dumps(dict(updated=list(OUTPUTS), batchCandidates=len(candidate_reports),
+        nextUnacceptedMaster=next_master, nextMissingSourceMaster=next_missing,
+        visualApprovalGrantedByThisScript=False, guiUsed=False), ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

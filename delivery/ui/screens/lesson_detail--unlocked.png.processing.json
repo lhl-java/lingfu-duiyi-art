@@ -52,21 +52,31 @@
     }
   ],
   "layout": "delivery/ui/screens/lesson_detail--unlocked.layout.json",
-  "artAcceptance": "layout_passed_pending_required_native_art",
+  "artAcceptance": "pending_user_static_UI_review",
   "unityValidation": "not_started",
   "recordedAt": "2026-10-30T20:24:49.394625+00:00",
-  "layoutAcceptance": "passed_actual_static_layout_review",
+  "layoutAcceptance": "accepted",
   "nativeArtDependencies": [
-    "master-enemy-05",
-    "master-enemy-06"
+    "master-enemy-01"
   ],
   "uncompletedNativeArtDependencies": [],
-  "qaRecord": "qa/ui/state-layout-acceptance.json",
+  "qaRecord": "qa/continuation-20261111/ui-028-review.json",
   "doesNotCompleteAnimationFXOrScenes": true,
-  "unadoptedNativeArtDependencies": [
-    "master-enemy-05",
-    "master-enemy-06"
-  ],
+  "unadoptedNativeArtDependencies": [],
   "nativeReplacementVisualReviewPending": true,
-  "layoutSha256": "a50b11031dde708793cfba6eb965b4fc3920ebaa0180c049b6d240e6a40aa316"
+  "layoutSha256": "a50b11031dde708793cfba6eb965b4fc3920ebaa0180c049b6d240e6a40aa316",
+  "internalVisualReview": {
+    "screenSha256": "2147396dd607353ae57e778de41c6e3cef21880de1644515a37df206bf295439",
+    "dependencyHashes": {
+      "master-enemy-01": "74f1fffce3e4c04be5b19f32145a281a7b1bb4b12ba7367d4e4cb905b0e86752"
+    },
+    "reviewedAt": "2026-11-12T04:32:24.232377+00:00",
+    "reviewNote": "实看1920×1080完整画面与enemy-01透明母图。守门小道的发髻、竹杖、钥匙、双手双靴全部在左侧520方区域内；人物与初入云台、修习对手名称对应。右侧目标两行完整，首次通关提示、50金币与20资源、绿色开始修习按钮各自清楚；人物与文字、奖励、按钮无相互遮挡。",
+    "qaRecord": "qa/continuation-20261111/ui-028-review.json"
+  },
+  "userVisualReview": {
+    "status": "pending",
+    "instruction": "用户要求不要Computer Use或其他GUI自动化；尺寸、Alpha及来源检查继续，视觉审核交用户确认。新候选不能计作用户通过，既有历史通过项保留。",
+    "recordedAt": "2026-11-12T04:45:28.414344+00:00"
+  }
 }

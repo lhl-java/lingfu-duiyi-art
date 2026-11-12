@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "entityId": "collectible-f01-minion-04",
+  "assetId": "master-collectible-f01-minion-04",
+  "name": "踏云女侠",
+  "source": "art/characters/collectible-f01-minion-04-master-v1.png",
+  "sourceSha256": "e9cfa58257bea6cf18991196de040263961176dc65331c3e432d116be4c3cd93",
+  "generationRecord": "art/characters/collectible-f01-minion-04-master-v1.png.generation.json",
+  "generationRecordSha256": "e8639719a66ef026291c7fba088c044b83b185b07108eaec62fb8082cde52e3a",
+  "file": "delivery/characters/collectible-f01-minion-04/master.png",
+  "sha256": "80300feebac6044dfe7919120a58d9eb548d49a8e0bd7ebb7601521437b021c2",
+  "canvas": [
+    1344,
+    1344
+  ],
+  "sourceNativeSize": [
+    1254,
+    1254
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "upscaled": false,
+  "processingRecord": "delivery/characters/collectible-f01-minion-04/master.png.processing.json",
+  "stageRecord": "qa/continuation-20261111/collectible-f01-minion-04-master.json",
+  "artAcceptance": "candidate_pending_user_review",
+  "visualReview": {
+    "method": "Actually viewed adopted card art, accepted peer master and both style guides before attaching all four to the built-in call. Inspected the full returned artwork and both 512px and 256px light/dark review previews after staging.",
+    "identity": "与已采用卡图逐项对照：成年年轻女侠的圆润椭圆脸、深色大眼、深蓝黑高马尾、嵌玉金色云冠与白色小花发饰、青玉米白短骑装、金云纹、玉带扣、朱红剑穗与腰穗、米白青金长靴均保留。不是借用听风剑童的金发带、男童脸或桃木剑。",
+    "handOwnership": "单把银色直剑由角色右手持握，处于观看者左侧；左手在观看者右侧张开作平衡。剑格、剑身与手腕连贯，无镜像换手、第二把剑或缺手。",
+    "anatomyAndSilhouette": "两臂两腿可辨，完整双靴、剑尖、高马尾、冠饰、发带及红穗都处在图内。原卡图踏云动作调整为可供后续动作衔接的站姿，环境云台未带入，未用加透明边掩盖原生裁断。",
+    "lightDarkAlpha": "实看浅米与深玉底，身体、银剑、发丝和衣带轮廓分离，无实色背景块、棋盘格或大面积暗边。局部细发丝保留柔和半透明，未程序擦除。",
+    "smallSize": "256方画布预览中脸、高马尾、单银剑和朱红穗仍可辨，双靴与身体轮廓相互分离；细花饰与金云纹自然缩为装饰，未以256预览替代1254原生细节。",
+    "framing": "原生主体可见Alpha>8边界约[49,68,1155,1202]，左右上下均未裁断；1344正式候选只添加45像素透明边，源像素未缩放。",
+    "scope": "仅完整静态透明母图内部检查意见；本候选等待用户审核确认，未最终验收。五项角色动作及动画脚点/躯干注册仍另行制作。",
+    "reviewAuthority": "Internal file-based production self-check only, not user review or final acceptance."
+  },
+  "technicalChecks": {
+    "pngDecoded": true,
+    "nativeCanvasMinimum1024": true,
+    "realRGBAAlpha": true,
+    "sourceByteCopyVerified": true,
+    "formalSourceRegionByteIdentical": true,
+    "noResizingOrUpscaling": true,
+    "sourceNativeCanvas": [
+      1254,
+      1254
+    ],
+    "formalCanvas": [
+      1344,
+      1344
+    ],
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "sourceAlphaHistogramTop": [
+      {
+        "alpha": 0,
+        "pixels": 946740
+      },
+      {
+        "alpha": 253,
+        "pixels": 240777
+      },
+      {
+        "alpha": 252,
+        "pixels": 172732
+      },
+      {
+        "alpha": 251,
+        "pixels": 38238
+      },
+      {
+        "alpha": 1,
+        "pixels": 35978
+      },
+      {
+        "alpha": 250,
+        "pixels": 18915
+      },
+      {
+        "alpha": 2,
+        "pixels": 12537
+      },
+      {
+        "alpha": 249,
+        "pixels": 11618
+      }
+    ],
+    "allFourReferencesRecordedAndAttached": true
+  },
+  "previews": [
+    {
+      "file": "qa/continuation-20261111/collectible-f01-minion-04-master-light-dark.png",
+      "sha256": "585cc02ef5805c0e1277278af562e2f380fe97d4d218d4cf17d9a14faa9cbe0f",
+      "actuallyViewed": true
+    },
+    {
+      "file": "qa/continuation-20261111/collectible-f01-minion-04-master-256-light-dark.png",
+      "sha256": "4baf13e36383a690f487f11d34b27101bf5d492afda9aaf1bc08ea20a0c841cd",
+      "actuallyViewed": true
+    }
+  ],
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+  ],
+  "additionalObservations": [
+    "Nonzero alpha up to faint values reaches the native source left edge; the visible alpha-above-8 silhouette has at least49px native margin. The actual source and padded result were inspected for clipping; no clipped sword, hair or equipment was observed.",
+    "No sRGB/ICC metadata was returned. No profile was invented and no color conversion was performed."
+  ],
+  "actualModel": null,
+  "actualQuality": null,
+  "estimateUsd": null,
+  "route": "builtin",
+  "art_source": "host_image",
+  "callId": "exec-381f0acf-cf5a-4408-8dd2-d97bbbf945db",
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "generationOrProcessingAcceptanceNotPromoted": true,
+  "applyNote": "Keep candidate_pending_user_review until the user reviews the previews and confirms acceptance. Internal file self-checks do not authorize final acceptance or shared inventory promotion. After user confirmation, root must recheck all current hashes and retain the color metadata warning; no action is completed by this master.",
+  "unityValidation": "not_started",
+  "allGameArtComplete": false,
+  "internalReviewAt": "2026-11-12T04:39:07.835108+00:00",
+  "userReviewConfirmed": false,
+  "userReviewChecklist": [
+    "角色是否仍是卡图中的踏云女侠：高马尾、花饰金冠、米白玉绿短装。",
+    "角色右手持单把银剑（画面左边）；双手、双靴、剑尖及发带是否完整。",
+    "检查512与256像素明暗底预览，确认轮廓、脸和银剑可读，透明边没有可见问题。"
+  ]
+}

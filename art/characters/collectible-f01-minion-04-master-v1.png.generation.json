@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "file": "art/characters/collectible-f01-minion-04-master-v1.png",
+  "entityId": "collectible-f01-minion-04",
+  "name": "踏云女侠",
+  "sha256": "e9cfa58257bea6cf18991196de040263961176dc65331c3e432d116be4c3cd93",
+  "bytes": 1591873,
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "format": "PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "art_source": "host_image",
+  "callId": "exec-381f0acf-cf5a-4408-8dd2-d97bbbf945db",
+  "generatedAt": null,
+  "generatedAtEvidence": "Service generation timestamp was not disclosed. Local request/response observations are recorded separately.",
+  "requestObservedAt": "2026-11-12T04:36:22.937Z",
+  "responseObservedAt": "2026-11-12T04:37:50.548Z",
+  "recordedAt": "2026-11-12T04:37:51.430210+00:00",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "submittedParameters": {
+    "prompt": "Use case: identity-preserve.\nAsset type: complete transparent 2D character master for the Daoist chibi card game 灵符对弈, collectible-f01-minion-04, 踏云女侠.\nPrimary request: adapt the young adult female swordswoman in input image 1 into ONE isolated finished full-body character master in a calm ready stance, retaining her exact identity and costume. This is body art for future hand-drawn animation, not an animation sheet.\nInput images: Image 1 is the strict character identity source: dark blue-black long high ponytail, small warm-gold jade-set cloud crown, tiny white blossom hair ornaments, expressive dark brown eyes, cheerful oval chibi face, ivory and teal-jade short riding robe with warm-gold cloud embroidery, jade belt medallion, ivory boots with jade and gold trim, small cinnabar tassels, one silver straight Chinese jian with warm-gold jade-set guard. She holds the sword in HER RIGHT hand, which appears on the VIEWER'S LEFT, and holds her open left hand on the viewer's right for balance. Do not mirror her equipment. Image 2 is an accepted peer master: use only hand-painted finish, body scale, alpha separation and generous framing; do NOT copy the boy's face, hair, headband, trousers, wooden sword or two-hand grip. Images 3 and 4 are the established primary palette and finish references; do not copy their UI, lettering, logo or character identities.\nComposition: front three-quarter full-body view, head large and body short as in image 1. Both complete boots are visible in a stable, relaxed standing ready stance on the same imaginary floor. Her right elbow is softly bent and the one silver jian extends gently diagonally toward viewer-left with the complete blade tip well inside the canvas. Left hand open on viewer-right. Natural coherent wrists and fingers, exactly two arms and two legs. Ponytail and ribbons remain complete and legible.\nStyle: crisp high-definition soft hand-painted Daoist chibi game art, detailed but clean warm-gold ornament, rounded cloud patterns, jade/teal and ivory with restrained red tassels, gentle diffuse light. Match image 1's female identity and image 2's production finish.\nCanvas: desired native square 1344x1344 or larger, minimum native 1024x1024. Entire character including every hair tip, crown, ribbon, sword and tassel occupies at most 80 percent of canvas height and width, centered with a generous transparent safety margin on ALL four sides. No upscaling claim.\nBackground: true transparent RGBA everywhere outside the character and in all gaps between limbs, hair, ribbons and sword. Remove all bridge, mountains, sky, buildings, blossoms in the environment, ground, shadow puddles and cloud platform from image 1. Costume blossom ornaments stay. No detached FX or floating props.\nConstraints: one character and one sword only, full intact anatomy and equipment, same female identity, same hand ownership. No text, letters, written runes, watermark, border, grid, sprite sheet, copied UI, duplicate character, plastic 3D, pixel art, blur, opaque background or painted checkerboard.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\collectible-f01-minion-04.png",
+      "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-f01-minion-01\\master.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png"
+    ],
+    "transparent_background": true
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理；工具未披露实际型号、质量或服务生成时间，无型号/质量选择器。配置目标不作为实际型号质量证明。",
+  "prompt": "prompts/continuation/collectible-f01-minion-04-master-v1.txt",
+  "promptSha256": "42944bc437b8f145b766146b378d40039c0a18bf1b2437c95390ee1e3d29827c",
+  "references": [
+    {
+      "path": "delivery/cards/art/collectible-f01-minion-04.png",
+      "sha256": "b3ecbb1b6f588b04009ef4c95345f57633231728b1ce3e592afa55b98de89e5f",
+      "role": "strict identity reference: adopted card art",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttachedToCall": true
+    },
+    {
+      "path": "delivery/characters/collectible-f01-minion-01/master.png",
+      "sha256": "67ae7ba6c1a9e79c6f079386de38c683af9da61923f00241ffb726b5b54ba7a8",
+      "role": "accepted peer character master, finish and framing only",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttachedToCall": true
+    },
+    {
+      "path": "references/art/mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "role": "primary Daoist chibi painted style reference",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttachedToCall": true
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "role": "primary Daoist chibi painted style reference",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttachedToCall": true
+    }
+  ],
+  "evidence": {
+    "returnedFields": [
+      "image_url",
+      "output_hint"
+    ],
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a1ce02-bef8-7842-97a2-c1c50f4dc9ee\\exec-381f0acf-cf5a-4408-8dd2-d97bbbf945db.png",
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a1ce02-bef8-7842-97a2-c1c50f4dc9ee as C:\\Users\\luyua\\.codex\\generated_images\\01a1ce02-bef8-7842-97a2-c1c50f4dc9ee\\exec-381f0acf-cf5a-4408-8dd2-d97bbbf945db.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "resultId": "exec-381f0acf-cf5a-4408-8dd2-d97bbbf945db",
+    "imageMetadataKeys": []
+  },
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "bbox": [
+      0,
+      9,
+      1234,
+      1228
+    ],
+    "fullyTransparentPixels": 946740,
+    "fullyOpaquePixels": 515
+  },
+  "acceptance": "candidate_pending_user_review",
+  "nativePixelsUnscaled": true,
+  "copiedSourceByteForByte": true,
+  "estimateUsd": null,
+  "costNote": "Host built-in route; no paid API or CLI used, no cost amount disclosed.",
+  "acceptanceScope": "candidate_only",
+  "limitations": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Static master review does not accept any action frames, motion or timing.",
+    "Animation torso/foot root has not been measured; static center pivot is not an action root.",
+    "Unity import and runtime display have not been validated."
+  ],
+  "internalVisualReview": {
+    "at": "2026-11-12T04:41:37.776502+00:00",
+    "method": "Operator explicitly confirmed native source, 512px and 256px light/dark visual inspection",
+    "note": "制作代理与主代理实看原生及512/256明暗预览：深蓝黑高马尾、金玉花冠、玉白短袍、右手屏左单银剑、左手张掌与卡图身份一致；剑尖、发梢、发带、裙摆和双靴完整，透明边缘干净，小尺寸形象可辨。仅静态母图通过。",
+    "scope": "static_character_master_identity_and_silhouette_only",
+    "evidence": [
+      "qa/continuation-20261111/collectible-f01-minion-04-master.json",
+      "qa/continuation-20261111/collectible-f01-minion-04-master-light-dark.png",
+      "qa/continuation-20261111/collectible-f01-minion-04-master-256-light-dark.png"
+    ],
+    "animationAccepted": false,
+    "colorSpaceVerified": false,
+    "unityValidated": false
+  },
+  "userVisualReview": {
+    "status": "pending",
+    "instruction": "用户要求不要Computer Use或其他GUI自动化；尺寸、Alpha及来源检查继续，视觉审核交用户确认。新候选不能计作用户通过，既有历史通过项保留。",
+    "recordedAt": "2026-11-12T04:45:28.414344+00:00"
+  }
+}

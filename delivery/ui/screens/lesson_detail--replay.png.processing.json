@@ -52,21 +52,31 @@
     }
   ],
   "layout": "delivery/ui/screens/lesson_detail--replay.layout.json",
-  "artAcceptance": "layout_passed_pending_required_native_art",
+  "artAcceptance": "pending_user_static_UI_review",
   "unityValidation": "not_started",
   "recordedAt": "2026-10-30T20:24:50.272303+00:00",
-  "layoutAcceptance": "passed_actual_static_layout_review",
+  "layoutAcceptance": "accepted",
   "nativeArtDependencies": [
-    "master-enemy-05",
-    "master-enemy-06"
+    "master-enemy-01"
   ],
   "uncompletedNativeArtDependencies": [],
-  "qaRecord": "qa/ui/state-layout-acceptance.json",
+  "qaRecord": "qa/continuation-20261111/ui-028-review.json",
   "doesNotCompleteAnimationFXOrScenes": true,
-  "unadoptedNativeArtDependencies": [
-    "master-enemy-05",
-    "master-enemy-06"
-  ],
+  "unadoptedNativeArtDependencies": [],
   "nativeReplacementVisualReviewPending": true,
-  "layoutSha256": "12889c265ada2cc2853dad45b1e34a83649e29309519935cdbc5b47e512a3200"
+  "layoutSha256": "12889c265ada2cc2853dad45b1e34a83649e29309519935cdbc5b47e512a3200",
+  "internalVisualReview": {
+    "screenSha256": "da0696fd37e752c931a64253a6e4a543cb0eed4569432a434aaad58bc4f20185",
+    "dependencyHashes": {
+      "master-enemy-01": "74f1fffce3e4c04be5b19f32145a281a7b1bb4b12ba7367d4e4cb905b0e86752"
+    },
+    "reviewedAt": "2026-11-12T04:32:24.232377+00:00",
+    "reviewNote": "单独实看1920×1080重玩完整画面。初入云台与守门小道身份一致，已通过·可反复修习、再次修习与奖励区分明，人物、竹杖、文字与按钮完整清楚；与completed像素相同是有意复用的静态状态，不代表已验证重玩功能。",
+    "qaRecord": "qa/continuation-20261111/ui-028-review.json"
+  },
+  "userVisualReview": {
+    "status": "pending",
+    "instruction": "用户要求不要Computer Use或其他GUI自动化；尺寸、Alpha及来源检查继续，视觉审核交用户确认。新候选不能计作用户通过，既有历史通过项保留。",
+    "recordedAt": "2026-11-12T04:45:28.414344+00:00"
+  }
 }

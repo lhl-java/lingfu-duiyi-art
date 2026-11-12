@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "internalReviewAt": "2026-11-12T04:50:16.876788+00:00",
+  "entityId": "collectible-f01-minion-10",
+  "assetId": "master-collectible-f01-minion-10",
+  "name": "游峰剑鹤",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "source": "art/characters/collectible-f01-minion-10-master-v1.png",
+  "sourceSha256": "4ce1a31025765e3e66c5bb41b369f580bdfa1b6f642a3332669f3840eb5580cd",
+  "generationRecord": "art/characters/collectible-f01-minion-10-master-v1.png.generation.json",
+  "generationRecordSha256": "7c3d02bd21a37b626fdbdb8a190b144721e7014cac5d887f46e27be2c4dc38de",
+  "file": "delivery/characters/collectible-f01-minion-10/master.png",
+  "sha256": "bf3f561cd6025b0ba51d26ab9b137c25726dd210418b1ca399fde602fdcbfc9b",
+  "canvas": [
+    1344,
+    1344
+  ],
+  "sourceNativeSize": [
+    1254,
+    1254
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "upscaled": false,
+  "processingRecord": "delivery/characters/collectible-f01-minion-10/master.png.processing.json",
+  "stageRecord": "qa/continuation-20261111/collectible-f01-minion-10-master.json",
+  "internalProductionOpinion": {
+    "authority": "Internal file-based production self-check only; user review remains unconfirmed and these observations do not grant acceptance.",
+    "method": "Actually viewed the adopted crane card and previously viewed the accepted peer master and two primary style guides; all four were actual referenced_image_paths in the built-in call. Inspected the complete returned image and saved512px/256px light/dark review files. No GUI or CUA used.",
+    "identity": "以正式卡图核对：象牙白圆润鹤身、较长但圆润的鹤颈与颈侧深色斑、暖棕大眼、红橙冠斑、金色尖喙、卷曲白色冠羽、头侧金云饰及绿玉珠穗、玉青色羽尖与羽面金云纹均可辨。未套用男童的脸、衣裤或持剑姿势。",
+    "birdAnatomy": "主体保持鸟类形态，近侧一片折翼沿身体自然叠羽，远侧翼由身体自然遮挡；两条短金色鸟腿、两只完整鸟足与趾爪可辨。没有人手、哺乳动物四足或把翅膀画成持剑手臂。远翼并未作为独立多视角展开。",
+    "pendant": "单个小剑形玉佩垂挂胸前，金色连接件、绿玉珠与绿穗保持附件关系；未生成嘴叼剑、手持剑或第二件游离兵器。",
+    "silhouette": "喙尖、红冠、冠羽卷梢、头穗、尾羽、玉佩穗与双足全部处于原生图内。原场景的岩石、山峰、松枝、花草和云带已经移除。",
+    "lightDarkPreview": "512方浅米与深玉底预览中白羽和玉羽尖边界清楚，足趾与背景分离，没有实色场景块或假棋盘格；细羽缘保留半透明。",
+    "smallSize": "256方预览仍可识别红冠鹤、大眼金喙、白身玉翼、胸前玉佩与两只金色鸟足。小玉佩的金工细节自然缩为装饰，不冒称256方具有原生细节。",
+    "framing": "原生Alpha>8轮廓边界为[132, 104, 1020, 1168]，四边留白均未裁断。可见宽度约70.8%、高度约84.8%；高度没有达到prompt的最大76%目标，须用户确认松紧。正式候选仅透明加边45像素，无缩放。"
+  },
+  "technicalChecks": {
+    "pngDecoded": true,
+    "sourceByteCopyVerified": true,
+    "nativeMinimum1024": true,
+    "realRGBAAlpha": true,
+    "sourceNativeCanvas": [
+      1254,
+      1254
+    ],
+    "formalCanvas": [
+      1344,
+      1344
+    ],
+    "formalSourceRegionByteIdentical": true,
+    "noUpscaling": true,
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "sourceVisibleAlphaAbove8BBox": [
+      132,
+      104,
+      1020,
+      1168
+    ],
+    "formalVisibleAlphaAbove8BBox": [
+      177,
+      149,
+      1065,
+      1213
+    ],
+    "sourceVisibleWidthFraction": 0.7081339712918661,
+    "sourceVisibleHeightFraction": 0.8484848484848485,
+    "fourReferencesActuallyAttachedAndRecorded": true
+  },
+  "previews": [
+    {
+      "file": "qa/continuation-20261111/collectible-f01-minion-10-master-light-dark.png",
+      "sha256": "f5b081de751a9216f38a060385037e1a90ed609bde28eea2ad3f69c4c7b0c69e",
+      "actuallyViewedForInternalProductionCheck": true
+    },
+    {
+      "file": "qa/continuation-20261111/collectible-f01-minion-10-master-256-light-dark.png",
+      "sha256": "de691899bf090776b61fffb26a4924c36e055bbbf41dc8d3ef0d11b3d133dfa9",
+      "actuallyViewedForInternalProductionCheck": true
+    }
+  ],
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+  ],
+  "additionalObservations": [
+    "Nonzero very faint alpha reaches the native source left and bottom edges; the visible alpha-above8 silhouette does not touch any source edge. No alpha cleanup was performed.",
+    "Source color metadata is unverified; no sRGB/ICC profile was invented.",
+    "Visible source height exceeds the requested maximum76% while all visible extremities remain inside the image; user framing review is pending."
+  ],
+  "userReviewChecklist": [
+    "确认白鹤、红冠、玉色羽尖、长颈深斑与金喙身份仍匹配正式卡图。",
+    "核对折翼与两条鸟腿、两只鸟足，胸前小剑形玉佩是挂饰而非持械。",
+    "查看512/256明暗底的白羽边缘、尾羽与鸟足完整性，并确认人物画幅松紧。"
+  ],
+  "actualModel": null,
+  "actualQuality": null,
+  "estimateUsd": null,
+  "art_source": "host_image",
+  "route": "builtin",
+  "callId": "exec-7e1dfe3c-f3b1-43af-a6a7-650113213532",
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "unityValidation": "not_started",
+  "applyNote": "Keep candidate_pending_user_review until explicit user review confirms acceptance; internal observations do not promote any shared acceptance count. After user confirmation root must recheck hashes and keep limitations. All five animations and registration remain separate."
+}

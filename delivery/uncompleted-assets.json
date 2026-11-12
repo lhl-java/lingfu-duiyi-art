@@ -1,5 +1,5 @@
 {
-  "recordedAt": "2026-11-04T17:04:04.829516+00:00",
+  "recordedAt": "2026-11-12T04:55:11.691508+00:00",
   "staticUseCases": [
     {
       "rowId": "ui-001",
@@ -612,6 +612,7 @@
       "expectedFile": "delivery/ui/screens/lesson_detail--unlocked.png",
       "actualFile": "delivery/ui/screens/lesson_detail--unlocked.png",
       "gaps": [
+        "已修正真实依赖，四状态待用户视觉审核确认",
         "待Unity实际布局、输入、文字和业务接入验证"
       ]
     },
@@ -626,6 +627,7 @@
       "expectedFile": "delivery/ui/screens/lesson_detail--locked.png",
       "actualFile": "delivery/ui/screens/lesson_detail--locked.png",
       "gaps": [
+        "已修正真实依赖，四状态待用户视觉审核确认",
         "待Unity实际布局、输入、文字和业务接入验证"
       ]
     },
@@ -640,6 +642,7 @@
       "expectedFile": "delivery/ui/screens/lesson_detail--completed.png",
       "actualFile": "delivery/ui/screens/lesson_detail--completed.png",
       "gaps": [
+        "已修正真实依赖，四状态待用户视觉审核确认",
         "待Unity实际布局、输入、文字和业务接入验证"
       ]
     },
@@ -654,6 +657,7 @@
       "expectedFile": "delivery/ui/screens/lesson_detail--replay.png",
       "actualFile": "delivery/ui/screens/lesson_detail--replay.png",
       "gaps": [
+        "已修正真实依赖，四状态待用户视觉审核确认",
         "待Unity实际布局、输入、文字和业务接入验证"
       ]
     },
@@ -2412,15 +2416,15 @@
       "name": "青竹剑客·完整角色母图",
       "category": "character-master",
       "state": "default",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "expectedFile": "delivery/characters/collectible-f01-minion-02/master.png",
-      "actualFile": null,
+      "actualFile": "delivery/characters/collectible-f01-minion-02/master.png",
       "gaps": [
-        "尚未生成独立完整透明母图",
-        "生成前实际查看卡图，确定全身、脸部、服饰、法器和持械侧",
-        "母图验收后才能制作该角色动作",
-        "待Unity下一阶段接入"
+        "已生成完整透明母图候选，待用户视觉审核确认",
+        "动作仍需独立关键帧、锚点及实际速度审核",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "待Unity接入验证"
       ]
     },
     {
@@ -2429,15 +2433,15 @@
       "name": "松纹剑侍·完整角色母图",
       "category": "character-master",
       "state": "default",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "expectedFile": "delivery/characters/collectible-f01-minion-03/master.png",
-      "actualFile": null,
+      "actualFile": "delivery/characters/collectible-f01-minion-03/master.png",
       "gaps": [
-        "尚未生成独立完整透明母图",
-        "生成前实际查看卡图，确定全身、脸部、服饰、法器和持械侧",
-        "母图验收后才能制作该角色动作",
-        "待Unity下一阶段接入"
+        "已生成完整透明母图候选，待用户视觉审核确认",
+        "动作仍需独立关键帧、锚点及实际速度审核",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "待Unity接入验证"
       ]
     },
     {
@@ -2446,15 +2450,15 @@
       "name": "踏云女侠·完整角色母图",
       "category": "character-master",
       "state": "default",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "expectedFile": "delivery/characters/collectible-f01-minion-04/master.png",
-      "actualFile": null,
+      "actualFile": "delivery/characters/collectible-f01-minion-04/master.png",
       "gaps": [
-        "尚未生成独立完整透明母图",
-        "生成前实际查看卡图，确定全身、脸部、服饰、法器和持械侧",
-        "母图验收后才能制作该角色动作",
-        "待Unity下一阶段接入"
+        "已生成完整透明母图候选，待用户视觉审核确认",
+        "动作仍需独立关键帧、锚点及实际速度审核",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "待Unity接入验证"
       ]
     },
     {
@@ -2463,15 +2467,15 @@
       "name": "桃木剑灵·完整角色母图",
       "category": "character-master",
       "state": "default",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "expectedFile": "delivery/characters/collectible-f01-minion-05/master.png",
-      "actualFile": null,
+      "actualFile": "delivery/characters/collectible-f01-minion-05/master.png",
       "gaps": [
-        "尚未生成独立完整透明母图",
-        "生成前实际查看卡图，确定全身、脸部、服饰、法器和持械侧",
-        "母图验收后才能制作该角色动作",
-        "待Unity下一阶段接入"
+        "已生成完整透明母图候选，待用户视觉审核确认",
+        "动作仍需独立关键帧、锚点及实际速度审核",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "待Unity接入验证"
       ]
     },
     {
@@ -2480,15 +2484,15 @@
       "name": "归雁剑士·完整角色母图",
       "category": "character-master",
       "state": "default",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "expectedFile": "delivery/characters/collectible-f01-minion-06/master.png",
-      "actualFile": null,
+      "actualFile": "delivery/characters/collectible-f01-minion-06/master.png",
       "gaps": [
-        "尚未生成独立完整透明母图",
-        "生成前实际查看卡图，确定全身、脸部、服饰、法器和持械侧",
-        "母图验收后才能制作该角色动作",
-        "待Unity下一阶段接入"
+        "已生成完整透明母图候选，待用户视觉审核确认",
+        "动作仍需独立关键帧、锚点及实际速度审核",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "待Unity接入验证"
       ]
     },
     {
@@ -2497,15 +2501,15 @@
       "name": "霜眉剑师·完整角色母图",
       "category": "character-master",
       "state": "default",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "expectedFile": "delivery/characters/collectible-f01-minion-07/master.png",
-      "actualFile": null,
+      "actualFile": "delivery/characters/collectible-f01-minion-07/master.png",
       "gaps": [
-        "尚未生成独立完整透明母图",
-        "生成前实际查看卡图，确定全身、脸部、服饰、法器和持械侧",
-        "母图验收后才能制作该角色动作",
-        "待Unity下一阶段接入"
+        "已生成完整透明母图候选，待用户视觉审核确认",
+        "动作仍需独立关键帧、锚点及实际速度审核",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "待Unity接入验证"
       ]
     },
     {
@@ -2514,15 +2518,15 @@
       "name": "双剑小师妹·完整角色母图",
       "category": "character-master",
       "state": "default",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "expectedFile": "delivery/characters/collectible-f01-minion-08/master.png",
-      "actualFile": null,
+      "actualFile": "delivery/characters/collectible-f01-minion-08/master.png",
       "gaps": [
-        "尚未生成独立完整透明母图",
-        "生成前实际查看卡图，确定全身、脸部、服饰、法器和持械侧",
-        "母图验收后才能制作该角色动作",
-        "待Unity下一阶段接入"
+        "已生成完整透明母图候选，待用户视觉审核确认",
+        "动作仍需独立关键帧、锚点及实际速度审核",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "待Unity接入验证"
       ]
     },
     {
@@ -2531,15 +2535,15 @@
       "name": "护山石狮·完整角色母图",
       "category": "character-master",
       "state": "default",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "expectedFile": "delivery/characters/collectible-f01-minion-09/master.png",
-      "actualFile": null,
+      "actualFile": "delivery/characters/collectible-f01-minion-09/master.png",
       "gaps": [
-        "尚未生成独立完整透明母图",
-        "生成前实际查看卡图，确定全身、脸部、服饰、法器和持械侧",
-        "母图验收后才能制作该角色动作",
-        "待Unity下一阶段接入"
+        "已生成完整透明母图候选，待用户视觉审核确认",
+        "动作仍需独立关键帧、锚点及实际速度审核",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "待Unity接入验证"
       ]
     },
     {
@@ -2548,15 +2552,15 @@
       "name": "游峰剑鹤·完整角色母图",
       "category": "character-master",
       "state": "default",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "expectedFile": "delivery/characters/collectible-f01-minion-10/master.png",
-      "actualFile": null,
+      "actualFile": "delivery/characters/collectible-f01-minion-10/master.png",
       "gaps": [
-        "尚未生成独立完整透明母图",
-        "生成前实际查看卡图，确定全身、脸部、服饰、法器和持械侧",
-        "母图验收后才能制作该角色动作",
-        "待Unity下一阶段接入"
+        "已生成完整透明母图候选，待用户视觉审核确认",
+        "动作仍需独立关键帧、锚点及实际速度审核",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "待Unity接入验证"
       ]
     },
     {
@@ -2565,15 +2569,15 @@
       "name": "藏锋老道·完整角色母图",
       "category": "character-master",
       "state": "default",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "expectedFile": "delivery/characters/collectible-f01-minion-11/master.png",
-      "actualFile": null,
+      "actualFile": "delivery/characters/collectible-f01-minion-11/master.png",
       "gaps": [
-        "尚未生成独立完整透明母图",
-        "生成前实际查看卡图，确定全身、脸部、服饰、法器和持械侧",
-        "母图验收后才能制作该角色动作",
-        "待Unity下一阶段接入"
+        "已生成完整透明母图候选，待用户视觉审核确认",
+        "动作仍需独立关键帧、锚点及实际速度审核",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "待Unity接入验证"
       ]
     },
     {
