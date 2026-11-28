@@ -1,0 +1,2291 @@
+{
+  "schemaVersion": 2,
+  "preparedAt": "2026-11-28T13:29:18.544987+00:00",
+  "batchDate": "20261127",
+  "game": "灵符对弈",
+  "page": "previews/continuation-20261127/index-v4.html",
+  "pageSha256": "142f69c094168596cc3277a97a63e263e03cf9b1a5245c1d0f3705f45c9c6bd8",
+  "masters": [],
+  "uiStates": [
+    {
+      "id": "ui-028::unlocked",
+      "file": "delivery/ui/screens/lesson_detail--unlocked.png",
+      "sha256": "2147396dd607353ae57e778de41c6e3cef21880de1644515a37df206bf295439",
+      "nativeArtDependencies": [
+        "master-enemy-01"
+      ],
+      "qaRecord": "qa/continuation-20261111/ui-028-review.json",
+      "status": "candidate_pending_user_review",
+      "batchDate": "20261111"
+    },
+    {
+      "id": "ui-028::locked",
+      "file": "delivery/ui/screens/lesson_detail--locked.png",
+      "sha256": "e00e2ab471188cd76504a4ae73dce054c23f0c62fba5466c1585b1954bf2f7ce",
+      "nativeArtDependencies": [
+        "master-enemy-02"
+      ],
+      "qaRecord": "qa/continuation-20261111/ui-028-review.json",
+      "status": "candidate_pending_user_review",
+      "batchDate": "20261111"
+    },
+    {
+      "id": "ui-028::completed",
+      "file": "delivery/ui/screens/lesson_detail--completed.png",
+      "sha256": "da0696fd37e752c931a64253a6e4a543cb0eed4569432a434aaad58bc4f20185",
+      "nativeArtDependencies": [
+        "master-enemy-01"
+      ],
+      "qaRecord": "qa/continuation-20261111/ui-028-review.json",
+      "status": "candidate_pending_user_review",
+      "batchDate": "20261111"
+    },
+    {
+      "id": "ui-028::replay",
+      "file": "delivery/ui/screens/lesson_detail--replay.png",
+      "sha256": "da0696fd37e752c931a64253a6e4a543cb0eed4569432a434aaad58bc4f20185",
+      "nativeArtDependencies": [
+        "master-enemy-01"
+      ],
+      "qaRecord": "qa/continuation-20261111/ui-028-review.json",
+      "status": "candidate_pending_user_review",
+      "batchDate": "20261111"
+    }
+  ],
+  "actions": [
+    {
+      "id": "anim-hero-02-portrait-hurt",
+      "entityId": "hero-02",
+      "entityName": "苏小铃",
+      "actionId": "hurt",
+      "animation": "delivery/animations/hero-02/front3q/hurt/animation.json",
+      "qaRecord": "qa/continuation-20261127/hero-02-hurt-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/animations/hero-02/front3q/hurt/previews/hurt-light-512.gif",
+          "sha256": "17173db1662085bf6214862c397978c92effd3b9c552a85208281580c569b409"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/hurt/previews/hurt-light-128.gif",
+          "sha256": "194f8029f694ecde26ce79db591704024838fa3814081859216fd66c3ffbe244"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/hurt/previews/hurt-dark-512.gif",
+          "sha256": "987447b4bd6a0967912c2cb5cbbeb3aeb65ce98456ed2035b4ea3592ce24ff63"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/hurt/previews/hurt-dark-128.gif",
+          "sha256": "d820fb7573ae373ff999099823d1224063cbf595f282751e6a7c4b13196ffc2d"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/hurt/previews/contact-light-dark.png",
+          "sha256": "9361298a73c418136d3d191459cb37c7d91eb7b0ef741e5732898379808481cb"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/hurt/previews/index.html",
+          "sha256": "4b714b457cb8c649f85d7e7f5038329f91935976077545b08605d460e2c51a84"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "warnings": [
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 1,
+          "file": "animations/hero-02/front3q/hurt/source/frame-01-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 1,
+          "file": "animations/hero-02/front3q/hurt/source/frame-01-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 2,
+          "file": "animations/hero-02/front3q/hurt/source/frame-02-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 2,
+          "file": "animations/hero-02/front3q/hurt/source/frame-02-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 3,
+          "file": "animations/hero-02/front3q/hurt/source/frame-03-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 3,
+          "file": "animations/hero-02/front3q/hurt/source/frame-03-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 4,
+          "file": "animations/hero-02/front3q/hurt/source/frame-04-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 4,
+          "file": "animations/hero-02/front3q/hurt/source/frame-04-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "manual_root_pending_user_review",
+          "detail": "Root[690,1250] is a project-specific manual suggestion from hero-02 stance observations; user motion review and Unity verification are still required."
+        },
+        {
+          "id": "native_foot_placement_drift",
+          "detail": "Manual crop observation estimates recoil viewer-left boot about60px left of contact/recovery, with roughly10px sole-height change. Uniform source offset preserves this native change; user must judge grounded-motion continuity."
+        }
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "8e9c1eb9012490637e4586f4a2398a3c56076bf025405ac8273df4d1d4f4076d",
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "loop": false
+    },
+    {
+      "id": "anim-hero-02-portrait-idle",
+      "entityId": "hero-02",
+      "entityName": "苏小铃",
+      "actionId": "idle",
+      "animation": "delivery/animations/hero-02/front3q/idle/animation.json",
+      "qaRecord": "qa/continuation-20261127/hero-02-idle-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/animations/hero-02/front3q/idle/previews/idle-light-512.gif",
+          "sha256": "77c9c822c492fe817f101800c4d6da898c5258f4ca596d80caca7c141ec13fd5"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/idle/previews/idle-light-128.gif",
+          "sha256": "a99e7d8dd8436cdc0d9499b9f35b770611baa46505e211ada3280bc4ca17228f"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/idle/previews/idle-dark-512.gif",
+          "sha256": "14be9a04ccf797e2ff68f5716689cccd616012b4aba718c5875057e0038b3803"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/idle/previews/idle-dark-128.gif",
+          "sha256": "852b3b845f8b9cdf0c1c055fa2aaeb2734b62dd6ae5ae0a35d332756977f655b"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/idle/previews/contact-light-dark.png",
+          "sha256": "c1b3c6aaa1c2015ce6dd88c172acd53135fd2415009b5ab2d0980ff42c0d9067"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/idle/previews/index.html",
+          "sha256": "1ba00738ae55ca86416552309ddf4b988d218628d917c05f8f33a65b727cd836"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "loop": true,
+      "warnings": [
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 1,
+          "file": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 1,
+          "file": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 2,
+          "file": "animations/hero-02/front3q/idle/source/frame-02-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 3,
+          "file": "animations/hero-02/front3q/idle/source/frame-03-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 3,
+          "file": "animations/hero-02/front3q/idle/source/frame-03-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 4,
+          "file": "animations/hero-02/front3q/idle/source/frame-04-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 4,
+          "file": "animations/hero-02/front3q/idle/source/frame-04-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "manual_root_pending_user_review",
+          "detail": "Root[690,1250] is a manual hero02 stance suggestion from accepted master and current idle drawings; user loop review and Unity verification remain required."
+        },
+        {
+          "id": "idle_loop_continuity_pending_user_review",
+          "detail": "Four independent AI drawings can differ in face, cloth and accessory detail even with stable boots. Breathing subtlety and frame4-to1 loop seam have not been approved by a user or GUI playback review."
+        }
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "e53f2e82a1a47c6902ea29637ccbfde48215a448cd091c92a5b2a2fa83dc272a",
+      "exportCanvasSize": [
+        1344,
+        1344
+      ]
+    },
+    {
+      "id": "anim-hero-02-portrait-cast",
+      "entityId": "hero-02",
+      "entityName": "苏小铃",
+      "actionId": "cast",
+      "animation": "delivery/animations/hero-02/front3q/cast/animation.json",
+      "qaRecord": "qa/continuation-20261127/hero-02-cast-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/animations/hero-02/front3q/cast/previews/cast-light-512.gif",
+          "sha256": "34228fb1537431606ce00bb2627964cfb84e8e74190dfa860bbda21264f13f12"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/cast/previews/cast-light-128.gif",
+          "sha256": "9f12d38bb2d5b64605beb8902dccd6e6c9a3b8fe633d4ac129a83aff9a680bc0"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/cast/previews/cast-dark-512.gif",
+          "sha256": "0430e889ff557f8d164866c047fd7e690581f4d68127426186205f9f5fabcdff"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/cast/previews/cast-dark-128.gif",
+          "sha256": "a4a143d6939c07c41abc0bb2166d4df15461cb146e974eb8465cd0c2843dcdcd"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/cast/previews/contact-light-dark.png",
+          "sha256": "f9d8f02ef80716ce75307b3456af41aee809049e0e8b92981af0bea09d76b869"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/cast/previews/index.html",
+          "sha256": "9cb6ede840bc4e3cddce1582adfecf9cdc1609d285ceb1ba287928a517221d07"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        120,
+        100,
+        90,
+        140,
+        170
+      ],
+      "totalDurationMs": 720,
+      "loop": false,
+      "warnings": [
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 1,
+          "file": "animations/hero-02/front3q/cast/source/frame-01-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 1,
+          "file": "animations/hero-02/front3q/cast/source/frame-01-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 2,
+          "file": "animations/hero-02/front3q/cast/source/frame-02-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 2,
+          "file": "animations/hero-02/front3q/cast/source/frame-02-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 3,
+          "file": "animations/hero-02/front3q/cast/source/frame-03-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 3,
+          "file": "animations/hero-02/front3q/cast/source/frame-03-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 4,
+          "file": "animations/hero-02/front3q/cast/source/frame-04-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 4,
+          "file": "animations/hero-02/front3q/cast/source/frame-04-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 5,
+          "file": "animations/hero-02/front3q/cast/source/frame-05-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 5,
+          "file": "animations/hero-02/front3q/cast/source/frame-05-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 6,
+          "file": "animations/hero-02/front3q/cast/source/frame-06-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 6,
+          "file": "animations/hero-02/front3q/cast/source/frame-06-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "manual_root_pending_user_review",
+          "detail": "Root[690,1250] is a manual hero02 stance suggestion from the accepted master and current cast-file observations; user motion review and Unity verification remain required."
+        },
+        {
+          "id": "cast_native_foot_drift",
+          "detail": "Manual crop observation estimates viewer-left sole x405..465 across cast poses, compared with master x473, about60px source variation and up to70px from master; sole-height variation is about25px. No registration translation concealed this. User must review grounded-motion continuity and body-scale changes."
+        }
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "498b3046d8f3518b353cc21865e11ff5cd09fa4f9086a44d61692dd1388ab517",
+      "exportCanvasSize": [
+        1344,
+        1344
+      ]
+    },
+    {
+      "entityId": "hero-01",
+      "entityName": "沈青岚",
+      "actionId": "enter",
+      "id": "anim-hero-01-portrait-enter",
+      "recordedAt": "2026-11-28T13:20:38.821947+00:00",
+      "animation": "delivery/animations/hero-01/front3q/enter/animation.json",
+      "animationSha256": "9e54a0d94b67cdc866edc0cce78c9e100e47e8ab1d6729fa5a6e0134dd2ddabf",
+      "artAcceptance": "candidate_pending_user_review",
+      "status": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "internalChecksOnly": true,
+      "sourceCount": 6,
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        90,
+        100,
+        100,
+        110
+      ],
+      "totalDurationMs": 560,
+      "contactSheet": "delivery/animations/hero-01/front3q/enter/previews/contact-light-dark.png",
+      "playbackPreview": "delivery/animations/hero-01/front3q/enter/previews/enter-light-512.gif",
+      "previews": [
+        {
+          "file": "delivery/animations/hero-01/front3q/enter/previews/enter-light-512.gif",
+          "sha256": "46122c80f9887e984f870acf35492e59409f3accf88e4e4491c7574b989675aa"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/enter/previews/enter-light-128.gif",
+          "sha256": "0fa9674700b130843fb95fc8328c791938fafce33a5a989aa1cd05bab33bf0ba"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/enter/previews/enter-dark-512.gif",
+          "sha256": "b6a828414de521b74ae3d255c7aefbfd2a91a213742111628444d3c69c56853a"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/enter/previews/enter-dark-128.gif",
+          "sha256": "c3c1759896f2ce5dee388dccd58a2e366178e237f3ec2fe71953ab587122c4a7"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/enter/previews/contact-light-dark.png",
+          "sha256": "5dba4a9d058183730f866ad8434ab1b5b9627a55a10cf5796084ff594dd1318f"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/enter/previews/index.html",
+          "sha256": "c96116f52f993a81f8826f939455facfc8dce2971ffb38a75a04262764aaf736"
+        }
+      ],
+      "gifTechnicalChecks": [
+        {
+          "file": "delivery/animations/hero-01/front3q/enter/previews/enter-light-512.gif",
+          "sha256": "46122c80f9887e984f870acf35492e59409f3accf88e4e4491c7574b989675aa",
+          "canvas": [
+            512,
+            512
+          ],
+          "frames": 6,
+          "durationsMs": [
+            80,
+            80,
+            90,
+            100,
+            100,
+            110
+          ],
+          "totalDurationMs": 560,
+          "previewRepeats": true,
+          "clipLoop": false
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/enter/previews/enter-light-128.gif",
+          "sha256": "0fa9674700b130843fb95fc8328c791938fafce33a5a989aa1cd05bab33bf0ba",
+          "canvas": [
+            128,
+            128
+          ],
+          "frames": 6,
+          "durationsMs": [
+            80,
+            80,
+            90,
+            100,
+            100,
+            110
+          ],
+          "totalDurationMs": 560,
+          "previewRepeats": true,
+          "clipLoop": false
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/enter/previews/enter-dark-512.gif",
+          "sha256": "b6a828414de521b74ae3d255c7aefbfd2a91a213742111628444d3c69c56853a",
+          "canvas": [
+            512,
+            512
+          ],
+          "frames": 6,
+          "durationsMs": [
+            80,
+            80,
+            90,
+            100,
+            100,
+            110
+          ],
+          "totalDurationMs": 560,
+          "previewRepeats": true,
+          "clipLoop": false
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/enter/previews/enter-dark-128.gif",
+          "sha256": "c3c1759896f2ce5dee388dccd58a2e366178e237f3ec2fe71953ab587122c4a7",
+          "canvas": [
+            128,
+            128
+          ],
+          "frames": 6,
+          "durationsMs": [
+            80,
+            80,
+            90,
+            100,
+            100,
+            110
+          ],
+          "totalDurationMs": 560,
+          "previewRepeats": true,
+          "clipLoop": false
+        }
+      ],
+      "registrationObservation": "qa/continuation-20261127/hero-01-enter-registration.json",
+      "technicalChecks": {
+        "sixRealGenerationRecords": true,
+        "sixDistinctSourceHashes": true,
+        "sixDistinctFramePixels": true,
+        "referencesAndPromptsHashVerified": true,
+        "allFrames1254SourceAnd1344Output": true,
+        "scaleOneUniformPadding": true,
+        "atlasSlicesByteIdentical": true,
+        "allFourGifsHaveExactDurations": true,
+        "nativeVisibleSilhouetteMinimum4pxMargin": true
+      },
+      "warnings": [
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 1,
+          "file": "animations/hero-01/front3q/enter/source/frame-01-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 1,
+          "file": "animations/hero-01/front3q/enter/source/frame-01-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 2,
+          "file": "animations/hero-01/front3q/enter/source/frame-02-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 2,
+          "file": "animations/hero-01/front3q/enter/source/frame-02-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 3,
+          "file": "animations/hero-01/front3q/enter/source/frame-03-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 3,
+          "file": "animations/hero-01/front3q/enter/source/frame-03-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 4,
+          "file": "animations/hero-01/front3q/enter/source/frame-04-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 5,
+          "file": "animations/hero-01/front3q/enter/source/frame-05-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 6,
+          "file": "animations/hero-01/front3q/enter/source/frame-06-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 6,
+          "file": "animations/hero-01/front3q/enter/source/frame-06-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "manual_root_pending_user_review",
+          "detail": "Root[755,1235] is suggested from this hero01 master/current sources only; user visual and cross-action/Unity alignment review remain required."
+        },
+        {
+          "id": "enter_native_pose_registration_pending_user_review",
+          "detail": "An intentional lifted trailing boot appears in approach. Subsequent drawn landing/weight absorption also shifts source boot positions: viewer-left support spans approximately440..590px and viewer-right support approximately760..895px (including lifted foot), with a vertical lift to about1090px. These actual changes were preserved, not bbox-fitted or hidden by alignment. Foot skating/volume and560ms arrival pacing remain pending user review."
+        }
+      ],
+      "visualReview": "Internal static-file observations only; actual-speed playback and final art approval require user review. No GUI or browser automation was performed.",
+      "remaining": [
+        "User review of identity, pose progression, feet/scale drift, alpha and actual560ms playback",
+        "Unity import and runtime behavior"
+      ],
+      "sharedInventoryModified": false,
+      "actionContractModified": false,
+      "unityValidation": "not_started",
+      "allGameArtComplete": false,
+      "batchDate": "20261127",
+      "qaRecord": "qa/continuation-20261127/hero-01-enter-candidate.json",
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "loop": false
+    },
+    {
+      "entityId": "hero-01",
+      "entityName": "沈青岚",
+      "actionId": "idle",
+      "id": "anim-hero-01-portrait-idle",
+      "recordedAt": "2026-11-28T13:20:34.031227+00:00",
+      "animation": "delivery/animations/hero-01/front3q/idle/animation.json",
+      "animationSha256": "0854ad09b1b9a0e92ccae37bc5f6b2b5f913bf0ab255589db6dd1f7a426f7c08",
+      "artAcceptance": "candidate_pending_user_review",
+      "status": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "internalChecksOnly": true,
+      "sourceCount": 4,
+      "frameCount": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "contactSheet": "delivery/animations/hero-01/front3q/idle/previews/contact-light-dark.png",
+      "playbackPreview": "delivery/animations/hero-01/front3q/idle/previews/idle-light-512.gif",
+      "previews": [
+        {
+          "file": "delivery/animations/hero-01/front3q/idle/previews/idle-light-512.gif",
+          "sha256": "75be8d510c944e10eee7cc9c7a4e86ce878d4d233e8eff3e63669192e20ff0dd"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/idle/previews/idle-light-128.gif",
+          "sha256": "743d652b195a4cc3ed3ca88ee70ebf13c37c5060336bd322262e05113d7fa073"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/idle/previews/idle-dark-512.gif",
+          "sha256": "ad448f6d9417b70922080088704b1566843020a7d7997557ccd32ac7727382a8"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/idle/previews/idle-dark-128.gif",
+          "sha256": "04afa121413843ae326b3ac2d92c3331ebe221b93c2bc153dc92c4c9ede8d69d"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/idle/previews/contact-light-dark.png",
+          "sha256": "57eb91a829010637cdccd27e3878943e2f7208bbadd5b2ef142cbb6120d38d8e"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/idle/previews/index.html",
+          "sha256": "60a7a793b738874728aa86015dbec1e5120aa80344978429060cfb24b54110a5"
+        }
+      ],
+      "gifTechnicalChecks": [
+        {
+          "file": "delivery/animations/hero-01/front3q/idle/previews/idle-light-512.gif",
+          "sha256": "75be8d510c944e10eee7cc9c7a4e86ce878d4d233e8eff3e63669192e20ff0dd",
+          "canvas": [
+            512,
+            512
+          ],
+          "frames": 4,
+          "durationsMs": [
+            500,
+            420,
+            180,
+            500
+          ],
+          "totalDurationMs": 1600,
+          "previewRepeats": true,
+          "clipLoop": true
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/idle/previews/idle-light-128.gif",
+          "sha256": "743d652b195a4cc3ed3ca88ee70ebf13c37c5060336bd322262e05113d7fa073",
+          "canvas": [
+            128,
+            128
+          ],
+          "frames": 4,
+          "durationsMs": [
+            500,
+            420,
+            180,
+            500
+          ],
+          "totalDurationMs": 1600,
+          "previewRepeats": true,
+          "clipLoop": true
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/idle/previews/idle-dark-512.gif",
+          "sha256": "ad448f6d9417b70922080088704b1566843020a7d7997557ccd32ac7727382a8",
+          "canvas": [
+            512,
+            512
+          ],
+          "frames": 4,
+          "durationsMs": [
+            500,
+            420,
+            180,
+            500
+          ],
+          "totalDurationMs": 1600,
+          "previewRepeats": true,
+          "clipLoop": true
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/idle/previews/idle-dark-128.gif",
+          "sha256": "04afa121413843ae326b3ac2d92c3331ebe221b93c2bc153dc92c4c9ede8d69d",
+          "canvas": [
+            128,
+            128
+          ],
+          "frames": 4,
+          "durationsMs": [
+            500,
+            420,
+            180,
+            500
+          ],
+          "totalDurationMs": 1600,
+          "previewRepeats": true,
+          "clipLoop": true
+        }
+      ],
+      "registrationObservation": "qa/continuation-20261127/hero-01-idle-registration.json",
+      "technicalChecks": {
+        "fourRealGenerationRecords": true,
+        "fourDistinctSourceHashes": true,
+        "fourDistinctFramePixels": true,
+        "referencesAndPromptsHashVerified": true,
+        "allFrames1254SourceAnd1344Output": true,
+        "scaleOneUniformPadding": true,
+        "atlasSlicesByteIdentical": true,
+        "allFourGifsHaveExactDurations": true,
+        "nativeVisibleSilhouetteMinimum4pxMargin": true
+      },
+      "warnings": [
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 1,
+          "file": "animations/hero-01/front3q/idle/source/frame-01-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 1,
+          "file": "animations/hero-01/front3q/idle/source/frame-01-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 2,
+          "file": "animations/hero-01/front3q/idle/source/frame-02-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 2,
+          "file": "animations/hero-01/front3q/idle/source/frame-02-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 3,
+          "file": "animations/hero-01/front3q/idle/source/frame-03-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 4,
+          "file": "animations/hero-01/front3q/idle/source/frame-04-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 4,
+          "file": "animations/hero-01/front3q/idle/source/frame-04-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "manual_root_pending_user_review",
+          "detail": "Root[755,1235] is suggested from this hero01 master/current sources only; user visual and cross-action/Unity alignment review remain required."
+        },
+        {
+          "id": "idle_native_pose_registration_pending_user_review",
+          "detail": "Boot soles stay within roughly15px vertically and10px horizontally of the master support observations. Sleeve/hem, sword angle, face and ribbon details differ between independent drawings; loop seam and natural breathing/blink pacing await user review."
+        }
+      ],
+      "visualReview": "Internal static-file observations only; actual-speed playback and final art approval require user review. No GUI or browser automation was performed.",
+      "remaining": [
+        "User review of identity, breathing/blink pacing, feet/scale drift, alpha and actual1600ms loop seam",
+        "Unity import and runtime behavior"
+      ],
+      "sharedInventoryModified": false,
+      "actionContractModified": false,
+      "unityValidation": "not_started",
+      "allGameArtComplete": false,
+      "batchDate": "20261127",
+      "qaRecord": "qa/continuation-20261127/hero-01-idle-candidate.json",
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "loop": true
+    }
+  ],
+  "fx": [
+    {
+      "id": "fx-001",
+      "name": "抽牌云气",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/draw-v2/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-001-candidate-v2.json",
+      "previews": [
+        {
+          "file": "delivery/fx/draw-v2/previews/contact-light-dark.png",
+          "sha256": "c239294f9571c4ac5eabf44239f6bc5d7da90bf2e57413ed2924dc821869e80f"
+        },
+        {
+          "file": "delivery/fx/draw-v2/previews/fx-001-light-256.gif",
+          "sha256": "ba4dbc8ae5eec0b39529376a55418086e069fb6fb0dcff07a6dcf9c8d77d7c25"
+        },
+        {
+          "file": "delivery/fx/draw-v2/previews/fx-001-dark-256.gif",
+          "sha256": "6801060a1f7f4b2c455437eee8f9cab78050df02a232f0a54af829b58ac5e715"
+        },
+        {
+          "file": "delivery/fx/draw-v2/previews/index.html",
+          "sha256": "a0f854f76d77ed54bf4cafb9757d9a02ff8750cb130059901ea4ea6e1150de32"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        240,
+        240,
+        240,
+        240
+      ],
+      "totalDurationMs": 960,
+      "loop": true,
+      "designLoopRequired": true,
+      "loopSeamUserReview": "pending",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Four independently painted cyclic phases are proposed; user review of all transitions including phase4-to-phase1 remains pending. No reversed or duplicated frames were added.",
+        "Loop geometry observation: visible-alpha envelope center span is 55.5px horizontally and 79.5px vertically at native-cell scale; original placement is preserved and phase4-to-phase1 motion remains pending user review.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "6a903c408da7783b9d324ca51f4651bca95d342b9ebf750156dae7a6afcca299",
+      "entityId": null,
+      "actionId": null
+    },
+    {
+      "id": "fx-002",
+      "name": "灵侍入场",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/play_minion/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-002-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/play_minion/previews/contact-light-dark.png",
+          "sha256": "492eb5675a71b86a0c6079e45d403e54a54065e4ae5bb6f01181f35660406121"
+        },
+        {
+          "file": "delivery/fx/play_minion/previews/fx-002-light-256.gif",
+          "sha256": "7b18b5e8bdb6f6b20b9c4ff5b6a5e61ed411734fc5ecc616426912a1684be662"
+        },
+        {
+          "file": "delivery/fx/play_minion/previews/fx-002-dark-256.gif",
+          "sha256": "c03421aa2fff839febe147475dbab3b0c0c1d9338e0dfb88af4913c4b774bd36"
+        },
+        {
+          "file": "delivery/fx/play_minion/previews/index.html",
+          "sha256": "8ee40a7891fd6e78b7505fc6957a775f9a6f7af1ec0b781a6383f8b41e2231e3"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        80,
+        100,
+        120,
+        180
+      ],
+      "totalDurationMs": 480,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "35b015e5f6c0176586627e344f9b76eca6c6a9c3f5c29236947295dc62864de5",
+      "entityId": null,
+      "actionId": null,
+      "loop": false
+    },
+    {
+      "id": "fx-003",
+      "name": "剑气命中",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/spell_sword/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-003-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/spell_sword/previews/contact-light-dark.png",
+          "sha256": "f0a47e61a64c24182f52ac97e5fb47fa11a268d2ec0b52e9025078a90d67fd93"
+        },
+        {
+          "file": "delivery/fx/spell_sword/previews/fx-003-light-256.gif",
+          "sha256": "641ce1cca8c6534067e40988deca201769c04e9d9f41b9c96b431b4e8a285f04"
+        },
+        {
+          "file": "delivery/fx/spell_sword/previews/fx-003-dark-256.gif",
+          "sha256": "ae79162771fde5b32aabc0032d3eed84b2bf8e158eb20d2f4c74297ce2d5dbcd"
+        },
+        {
+          "file": "delivery/fx/spell_sword/previews/index.html",
+          "sha256": "30ff9f384044afaf9dcfa1c72189abfc6ad76068f67ae30e7b66b2b66204baec"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        50,
+        70,
+        90,
+        130
+      ],
+      "totalDurationMs": 340,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "4f7c33428f25c8bcca9ac1a59993b45ba4a5b39672f8dd4a130de4ce1884f1b1",
+      "entityId": null,
+      "actionId": null,
+      "loop": false
+    },
+    {
+      "id": "fx-004",
+      "name": "符雷命中",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/spell_talisman/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-004-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/spell_talisman/previews/contact-light-dark.png",
+          "sha256": "6eaf4fb720c5231b7454abcab2f5089315b7b7f16c2487057941a9be7742e5e3"
+        },
+        {
+          "file": "delivery/fx/spell_talisman/previews/fx-004-light-256.gif",
+          "sha256": "c616e6eecf6504652863425d6adbd79a72f27508b64a17fb51878de7b1a1ede7"
+        },
+        {
+          "file": "delivery/fx/spell_talisman/previews/fx-004-dark-256.gif",
+          "sha256": "8b8207d604ed84c8039818768d3bd9478dba063294dc2d2bf031fe3112de81bc"
+        },
+        {
+          "file": "delivery/fx/spell_talisman/previews/index.html",
+          "sha256": "847390e8788a3b319d06a6fe269831221a19e8f566e41dbb72e3679bf134242b"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        40,
+        60,
+        80,
+        100
+      ],
+      "totalDurationMs": 280,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "239306a63c1bc36317202322987bbe946cf3480bccbc93ab43c9971cd4d2e777",
+      "entityId": null,
+      "actionId": null,
+      "loop": false
+    },
+    {
+      "id": "fx-005",
+      "name": "丹火命中",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/spell_alchemy/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-005-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/spell_alchemy/previews/contact-light-dark.png",
+          "sha256": "38456d9ba2bc48b1364fc89480be6dcd10e24c8f30f155d86402eaf2b7f8e59e"
+        },
+        {
+          "file": "delivery/fx/spell_alchemy/previews/fx-005-light-256.gif",
+          "sha256": "4593ffab55a47c8719e509777aa2cd93b85176f3249820c8bbad548f803265e1"
+        },
+        {
+          "file": "delivery/fx/spell_alchemy/previews/fx-005-dark-256.gif",
+          "sha256": "4f6e9362fbff11fe2577bf1589d9ef00ff0b73e0e11ddf8425ef2e0e8db7a409"
+        },
+        {
+          "file": "delivery/fx/spell_alchemy/previews/index.html",
+          "sha256": "6918c183f45da25c4c0deab6e4f5f0021372839aae23b65d10df90142d7854e2"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        110,
+        150
+      ],
+      "totalDurationMs": 420,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "89d490dc817e2b2aae33e62d7887b01d683770f63c32bd3ff4e978642965daa1",
+      "entityId": null,
+      "actionId": null,
+      "loop": false
+    },
+    {
+      "id": "fx-007",
+      "name": "受击闪光",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/hurt/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-007-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/hurt/previews/contact-light-dark.png",
+          "sha256": "5805bb1ded57c7605a068cff2a564c3eca15778e06f8d808655da31ce034579a"
+        },
+        {
+          "file": "delivery/fx/hurt/previews/fx-007-light-256.gif",
+          "sha256": "42d38f7c694de763243e57735cde96bd90d0acf8006c55498b792a9c5d3b772e"
+        },
+        {
+          "file": "delivery/fx/hurt/previews/fx-007-dark-256.gif",
+          "sha256": "53d18e35c3b79d1f998792eb196271609dfb0d5ee3185bcae6c6bbe73cb04857"
+        },
+        {
+          "file": "delivery/fx/hurt/previews/index.html",
+          "sha256": "d54fe3635517cb3b79a6aee5b4b6f14544ef3f733fcd1f820bd7f0116beab323"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        40,
+        60,
+        80,
+        120
+      ],
+      "totalDurationMs": 300,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "2d83399f8f5ced6e5d7c3a667d670342c6ec8ccc704daa7125514b4ef713eb62",
+      "entityId": null,
+      "actionId": null,
+      "loop": false
+    },
+    {
+      "id": "fx-009",
+      "name": "护身罩循环",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/shield/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-009-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/shield/previews/contact-light-dark.png",
+          "sha256": "379f26bc4a90fdede3071258b6dfb0f93fa27bbdbbf0c745568042924f1b980d"
+        },
+        {
+          "file": "delivery/fx/shield/previews/fx-009-light-256.gif",
+          "sha256": "9d24f29b49702711b16c31d87882ca2df5326a2716835e663ece2196bba568bc"
+        },
+        {
+          "file": "delivery/fx/shield/previews/fx-009-dark-256.gif",
+          "sha256": "45ad1110da2f7cfc6bebd442236100ce216e3abe1b2c8ed52e65fb1089718391"
+        },
+        {
+          "file": "delivery/fx/shield/previews/index.html",
+          "sha256": "496ebc34b1b2dc16ee414a0b62fb5415c495532755d1f6e8448ed93df5a5e1cd"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        240,
+        240,
+        240,
+        240
+      ],
+      "totalDurationMs": 960,
+      "loop": true,
+      "designLoopRequired": true,
+      "loopSeamUserReview": "pending",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Four independently painted cyclic phases are proposed; user review of all transitions including phase4-to-phase1 remains pending. No reversed or duplicated frames were added.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "c46dce7ce063f6ca7af84e64bd533377c91986c66177e6ebbfd5ab893a22fecb",
+      "entityId": null,
+      "actionId": null
+    },
+    {
+      "id": "fx-010",
+      "name": "增益",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/buff/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-010-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/buff/previews/contact-light-dark.png",
+          "sha256": "4cd09f1b301cb70cf63b4106d6d24835fce2d6d6b4aad683d9a4bd37daa0e7e9"
+        },
+        {
+          "file": "delivery/fx/buff/previews/fx-010-light-256.gif",
+          "sha256": "f5cb9172d2b992e5845df08611a25d8cd86f8a00defee671aa6d7fccbc9d485b"
+        },
+        {
+          "file": "delivery/fx/buff/previews/fx-010-dark-256.gif",
+          "sha256": "e4c1e726c599b59bf862910062d105f2b60780dd713660101c2c0060fcec1936"
+        },
+        {
+          "file": "delivery/fx/buff/previews/index.html",
+          "sha256": "dab5c7e1f898f68ba78fd98b68f739a05360ed6516558e196acb9a2e3ac86c0f"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        90,
+        110,
+        130,
+        170
+      ],
+      "totalDurationMs": 500,
+      "loop": false,
+      "designLoopRequired": false,
+      "loopSeamUserReview": "not_applicable",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "752d0917e204ef9224f6ccccceb6f9326b05f9707edd4617a6329fd5169789b5",
+      "entityId": null,
+      "actionId": null
+    },
+    {
+      "id": "fx-011",
+      "name": "减益",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/debuff/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-011-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/debuff/previews/contact-light-dark.png",
+          "sha256": "386c91ebeb153a0b3c6c0abddaf729382bf9cc2679edc6082c28e91eaa024b91"
+        },
+        {
+          "file": "delivery/fx/debuff/previews/fx-011-light-256.gif",
+          "sha256": "b0183a63d2ef3ccd4dedeeb3f69df79df815aebc6400fee600d7f23f05d6fe1e"
+        },
+        {
+          "file": "delivery/fx/debuff/previews/fx-011-dark-256.gif",
+          "sha256": "410b9b443be1d6a1e413a8e49c6e0e66ac3ed4bef2ac707e1760a33bccb40770"
+        },
+        {
+          "file": "delivery/fx/debuff/previews/index.html",
+          "sha256": "93f7ebabd1bd948f414ed16fd532514323df769004db6a2b7c324b0339e8484e"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        80,
+        100,
+        120,
+        160
+      ],
+      "totalDurationMs": 460,
+      "loop": false,
+      "designLoopRequired": false,
+      "loopSeamUserReview": "not_applicable",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "da308b730b0d37a3d4f3a4483a7f2432b85b7e44bc63dc8cdc2cf041ea62f89e",
+      "entityId": null,
+      "actionId": null
+    },
+    {
+      "id": "fx-012",
+      "name": "冰缚循环",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/freeze/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-012-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/freeze/previews/contact-light-dark.png",
+          "sha256": "167018d32ab081c58f7c256645067cdb50be7d40728e993834e8b9c520721813"
+        },
+        {
+          "file": "delivery/fx/freeze/previews/fx-012-light-256.gif",
+          "sha256": "2519d6182bed6edc4cd6fcb55b4e975c08bfeb38d0d7eba36275a7516d34e322"
+        },
+        {
+          "file": "delivery/fx/freeze/previews/fx-012-dark-256.gif",
+          "sha256": "f0bc9e8b7608c0a085006bf99592d49a11407d7d6e2a1506b22495ba7cda0905"
+        },
+        {
+          "file": "delivery/fx/freeze/previews/index.html",
+          "sha256": "760b0a25a1b4acf4f8bb283763c1af7cc88568387fb8e0939a12c1ebf51052a0"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        260,
+        260,
+        260,
+        260
+      ],
+      "totalDurationMs": 1040,
+      "loop": true,
+      "designLoopRequired": true,
+      "loopSeamUserReview": "pending",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Four independently painted cyclic phases are proposed; user review of all transitions including phase4-to-phase1 remains pending. No reversed or duplicated frames were added.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Loop geometry remains pending: visible-alpha envelope center span is 44.0px horizontally and 29.5px vertically at native-cell scale. Original phase placement is preserved; user must assess jitter, including phase4-to-phase1."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "49ecdf93b286413762a84d70dba896b64f3108a86f594ad83284b7fdbaeb9210",
+      "entityId": null,
+      "actionId": null
+    },
+    {
+      "id": "fx-013",
+      "name": "毒雾循环",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/poison/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-013-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/poison/previews/contact-light-dark.png",
+          "sha256": "fbe0ae80a38f9e90454d2eeb244a350d6bd7f2b4f9e16fd96c0ef46c7fe90db5"
+        },
+        {
+          "file": "delivery/fx/poison/previews/fx-013-light-256.gif",
+          "sha256": "ca4c47d3cfea62c76c736f8459da8b9687176269b7f4b1f9aa07bdf9da086d8f"
+        },
+        {
+          "file": "delivery/fx/poison/previews/fx-013-dark-256.gif",
+          "sha256": "fb641a6ac452bf4ff860f751b84978ef755517b37fe7d02b070cb77ee6ca4281"
+        },
+        {
+          "file": "delivery/fx/poison/previews/index.html",
+          "sha256": "fd3bce58d17bde30162202af0440a4e6591ebcc6643b95b23ad4189bead9195b"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        220,
+        220,
+        220,
+        220
+      ],
+      "totalDurationMs": 880,
+      "loop": true,
+      "designLoopRequired": true,
+      "loopSeamUserReview": "pending",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Four independently painted cyclic phases are proposed; user review of all transitions including phase4-to-phase1 remains pending. No reversed or duplicated frames were added.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "f9cfb6aaf4a8c326fdcc60a0c72dbffe76a34a2a88916d4bec68bb1be90e7af0",
+      "entityId": null,
+      "actionId": null
+    },
+    {
+      "id": "fx-014",
+      "name": "封术",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/silence/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-014-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/silence/previews/contact-light-dark.png",
+          "sha256": "46992806621e23c0b2817127186094eebb93f4044fa7894590e6acfbeba9f2e9"
+        },
+        {
+          "file": "delivery/fx/silence/previews/fx-014-light-256.gif",
+          "sha256": "8fe03b5749fe6c4d319c2701e5273af26d0043c985964f61144f7b41b1874a5f"
+        },
+        {
+          "file": "delivery/fx/silence/previews/fx-014-dark-256.gif",
+          "sha256": "1241b55e985ffb32157c0c86e451c72e85179c2591c5a3d63628992d1cf384e2"
+        },
+        {
+          "file": "delivery/fx/silence/previews/index.html",
+          "sha256": "0d5ee85493cdaa0fc347b1eb07ca7ef64c934939b2fe5651dacad9445e328c95"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        110,
+        150
+      ],
+      "totalDurationMs": 420,
+      "loop": false,
+      "designLoopRequired": false,
+      "loopSeamUserReview": "not_applicable",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "cd367603467e013f8a75dcabfd75e37c7b44eeb6d6353d2b9e99448c81f02dba",
+      "entityId": null,
+      "actionId": null
+    },
+    {
+      "id": "fx-015",
+      "name": "灵侍退场",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/death/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-015-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/death/previews/contact-light-dark.png",
+          "sha256": "0de05940c1b3344ac5d80d4f596baadd315dd69978b503626ee54fc5ce0bcdee"
+        },
+        {
+          "file": "delivery/fx/death/previews/fx-015-light-256.gif",
+          "sha256": "2295a7fe22c0380d965840e1b103d7de18ddf53e01ad0a31f198cf3450960fe4"
+        },
+        {
+          "file": "delivery/fx/death/previews/fx-015-dark-256.gif",
+          "sha256": "bff124224382d703f97eb2985b8916316dfd9d619c9d8d7a264d1e95abb796c5"
+        },
+        {
+          "file": "delivery/fx/death/previews/index.html",
+          "sha256": "c8d1e3469c686a8d4b9d2f076a49730717dea0a8bcadf581c3b4c4a69bc38ece"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        80,
+        100,
+        130,
+        170
+      ],
+      "totalDurationMs": 480,
+      "loop": false,
+      "designLoopRequired": false,
+      "loopSeamUserReview": "not_applicable",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "2a9215171def66bd45e2cc89777273d4afd3a0ba1e1edabf1634463a4d335e89",
+      "entityId": null,
+      "actionId": null
+    },
+    {
+      "id": "fx-016",
+      "name": "衍生召唤",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/summon/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-016-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/summon/previews/contact-light-dark.png",
+          "sha256": "dffd1c4197e91c243d46c0ca4441bc4945f2d15d7b713dcf6ae0ac5d5556c0eb"
+        },
+        {
+          "file": "delivery/fx/summon/previews/fx-016-light-256.gif",
+          "sha256": "4f04213e7a7908c57aab696242719dc07ee05388376cc5e3d8f0653f6e5212a3"
+        },
+        {
+          "file": "delivery/fx/summon/previews/fx-016-dark-256.gif",
+          "sha256": "05fc0066616738023b2d8841984456d911652831763aef29974be02ccdc5e4ae"
+        },
+        {
+          "file": "delivery/fx/summon/previews/index.html",
+          "sha256": "a222b2e7ec4d8bb46abd110449ab47d4b858d316f25bba2bd94d3bc6cfed8b05"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        80,
+        100,
+        120,
+        160
+      ],
+      "totalDurationMs": 460,
+      "loop": false,
+      "designLoopRequired": false,
+      "loopSeamUserReview": "not_applicable",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "f4639c9217de8c9c9b2448fb6955abcfb331ac2330e720121e0a9337c2b3d6c2",
+      "entityId": null,
+      "actionId": null
+    },
+    {
+      "id": "fx-017",
+      "name": "英雄能力",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/hero_power/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-017-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/hero_power/previews/contact-light-dark.png",
+          "sha256": "ab63b219ac3a0d90c3cc9ceecea027acb4242ad6cb7c9a8c5be4ff3edb3dd372"
+        },
+        {
+          "file": "delivery/fx/hero_power/previews/fx-017-light-256.gif",
+          "sha256": "ccf4f4fd1678c05414c3d5c79c29febd55c42708a226698df73f550ac704b2df"
+        },
+        {
+          "file": "delivery/fx/hero_power/previews/fx-017-dark-256.gif",
+          "sha256": "7b8d20750877395b9023b1664ba94e197770b11f01152ae6d845cb1f251d6dc3"
+        },
+        {
+          "file": "delivery/fx/hero_power/previews/index.html",
+          "sha256": "0b946f2c444d4438ea86bd48ce2fdb3647312a03c12df94861ccf1ba03c535ab"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        110,
+        150
+      ],
+      "totalDurationMs": 420,
+      "loop": false,
+      "designLoopRequired": false,
+      "loopSeamUserReview": "not_applicable",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "31cf749607f628874d40759dddf33d09ae2c99926d0112ea58537dd419d9e00c",
+      "entityId": null,
+      "actionId": null
+    },
+    {
+      "id": "fx-018",
+      "name": "灵气恢复",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/resource/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-018-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/resource/previews/contact-light-dark.png",
+          "sha256": "aec8e4f612e6ca0bf356cb90f6e8b313ca2bf4f28b9be807d9a8c904dc2bf0c1"
+        },
+        {
+          "file": "delivery/fx/resource/previews/fx-018-light-256.gif",
+          "sha256": "501cc3b9664a932471f94a4100a599c3779ea4c892743a1839bf73a7ee962c67"
+        },
+        {
+          "file": "delivery/fx/resource/previews/fx-018-dark-256.gif",
+          "sha256": "dbf66b99ef8a605776915b737bede9052a7f21040f2e76b85421002b2e994bdf"
+        },
+        {
+          "file": "delivery/fx/resource/previews/index.html",
+          "sha256": "be570a6115a6ca43a5aa2bba1a929f660468baeb6b7b0f5a5f01b964b5ce54e7"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        80,
+        100,
+        120,
+        160
+      ],
+      "totalDurationMs": 460,
+      "loop": false,
+      "designLoopRequired": false,
+      "loopSeamUserReview": "not_applicable",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "c720eb4ad0f13b9f7dee3521faeb1ff72d1af40f9fb916ed010b243693e0f5d5",
+      "entityId": null,
+      "actionId": null
+    },
+    {
+      "id": "fx-019",
+      "name": "回合切换",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/turn/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-019-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/turn/previews/contact-light-dark.png",
+          "sha256": "bd3031308a2d758af8af6afb93323010d06dbae7ab925e60b7bb01a45b607a80"
+        },
+        {
+          "file": "delivery/fx/turn/previews/fx-019-light-256.gif",
+          "sha256": "e8ebabbc083692935d478dbf83e2368fbf740e07106442d0d0967dfd6b8efc6d"
+        },
+        {
+          "file": "delivery/fx/turn/previews/fx-019-dark-256.gif",
+          "sha256": "5d2f2435c0458627e676d35a3ccbf42682964287f7220b270527b0ad4573c432"
+        },
+        {
+          "file": "delivery/fx/turn/previews/index.html",
+          "sha256": "8fb26e34dd191d37de3c6bbe2cf61b3a093b0ce052d4e3f029b07d0032fb016e"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        110,
+        150
+      ],
+      "totalDurationMs": 420,
+      "loop": false,
+      "designLoopRequired": false,
+      "loopSeamUserReview": "not_applicable",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "a3ca1e9a3f47e02ac12e69518e860f71027b720d9a1e02536e708fc53f1af385",
+      "entityId": null,
+      "actionId": null
+    },
+    {
+      "id": "fx-020",
+      "name": "回合倒计时",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/rope/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-020-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/rope/previews/contact-light-dark.png",
+          "sha256": "2e23f011e878dd00c35e1b47972e4ac0971a738495c8b3b4318531c296ab3d15"
+        },
+        {
+          "file": "delivery/fx/rope/previews/fx-020-light-256.gif",
+          "sha256": "480ad92a4dd63d7a8a3fedcb5db078bd579441828d0f4eb20580877e9e57c40d"
+        },
+        {
+          "file": "delivery/fx/rope/previews/fx-020-dark-256.gif",
+          "sha256": "5afa6b1638061597087d7e25111d12bd482ff64a65c6c4b2faa4f7cac496262c"
+        },
+        {
+          "file": "delivery/fx/rope/previews/index.html",
+          "sha256": "84f225357e1c86305110900a8743b9dd050357a09d045763eef4651dced53752"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        250,
+        250,
+        250,
+        250
+      ],
+      "totalDurationMs": 1000,
+      "loop": true,
+      "designLoopRequired": true,
+      "loopSeamUserReview": "pending",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Four independently painted cyclic phases are proposed; user review of all transitions including phase4-to-phase1 remains pending. No reversed or duplicated frames were added.",
+        "Loop geometry observation: visible-alpha envelope center span is 29.0px horizontally and 31.0px vertically at native-cell scale; original placement is preserved and phase4-to-phase1 motion remains pending user review.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "40c8461cf28474e49ee85b79c7f6ee445e27e483fbd0a20775beac9af93d85bc",
+      "entityId": null,
+      "actionId": null
+    },
+    {
+      "id": "fx-021",
+      "name": "目标选中",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/target/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-021-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/target/previews/contact-light-dark.png",
+          "sha256": "3068484c8b309f8b9cbe5ba65ab5541a1d041a1b129a8fea3a5747417445e1b5"
+        },
+        {
+          "file": "delivery/fx/target/previews/fx-021-light-256.gif",
+          "sha256": "872d6a7dc5e51b103b222c46abfe4192f92dc2e622f0fadb93f498a270c6891c"
+        },
+        {
+          "file": "delivery/fx/target/previews/fx-021-dark-256.gif",
+          "sha256": "486a94b5414b7c3d124151ace2463f0b9cd5c303d9639827a03eccf4a0e70b85"
+        },
+        {
+          "file": "delivery/fx/target/previews/index.html",
+          "sha256": "7c0e80d6f9a20d9e8f79ac03701486d49774ed4fb5581ecce9641b5b512f257a"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        220,
+        220,
+        220,
+        220
+      ],
+      "totalDurationMs": 880,
+      "loop": true,
+      "designLoopRequired": true,
+      "loopSeamUserReview": "pending",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Four independently painted cyclic phases are proposed; user review of all transitions including phase4-to-phase1 remains pending. No reversed or duplicated frames were added.",
+        "Loop geometry observation: visible-alpha envelope center span is 71.5px horizontally and 54.5px vertically at native-cell scale; original placement is preserved and phase4-to-phase1 motion remains pending user review.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "aeea5c44665a460eb066e26936c494b553c1f73fee715f529201bf9334ce4a23",
+      "entityId": null,
+      "actionId": null
+    },
+    {
+      "id": "fx-022",
+      "name": "稀有卡揭示",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/card_rare/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-022-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/card_rare/previews/contact-light-dark.png",
+          "sha256": "b624a6323e28b1329350c746d78626e8c0a177b6179b91c46e08c4191bd6cf3a"
+        },
+        {
+          "file": "delivery/fx/card_rare/previews/fx-022-light-256.gif",
+          "sha256": "a88304001ca56e2cdf271dde0c8b8a28a9e1bd629dffb3a0b4affa8b1f2f0019"
+        },
+        {
+          "file": "delivery/fx/card_rare/previews/fx-022-dark-256.gif",
+          "sha256": "f450f9f56d5a0044f53ab0023eec174b0ef2a1f4b7c520c8861b3c948987f05a"
+        },
+        {
+          "file": "delivery/fx/card_rare/previews/index.html",
+          "sha256": "6e21c0f7fc420f49c8ad3d4650cb54d317da5b24f216eb6050b957e18dee0210"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        80,
+        100,
+        140,
+        180
+      ],
+      "totalDurationMs": 500,
+      "loop": false,
+      "designLoopRequired": false,
+      "loopSeamUserReview": "not_applicable",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "3a34b4fda5e8227f5e3e6edc8ecedbefe4ab47e3d7e3dadf9a53567e953d3c59",
+      "entityId": null,
+      "actionId": null
+    },
+    {
+      "id": "fx-023",
+      "name": "牌包开启",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/pack_open/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-023-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/pack_open/previews/contact-light-dark.png",
+          "sha256": "35bb3528f44bd0d9d7e47212e5cc466960298479329b17df47be5778c97a70ba"
+        },
+        {
+          "file": "delivery/fx/pack_open/previews/fx-023-light-256.gif",
+          "sha256": "297da3ca5d8c091d736c35f8838506a2589fbfb2cf08bace41ab25ecad7e67be"
+        },
+        {
+          "file": "delivery/fx/pack_open/previews/fx-023-dark-256.gif",
+          "sha256": "92bdc708a137e6363ca55b9b5f73c31f17391b3d0ddb3253f13805837c2005f9"
+        },
+        {
+          "file": "delivery/fx/pack_open/previews/index.html",
+          "sha256": "6b75835512bb33e3a9416b8e83e6f5d4ee2daf2b72de657b652de3b51c3911c9"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        80,
+        100,
+        120,
+        180
+      ],
+      "totalDurationMs": 480,
+      "loop": false,
+      "designLoopRequired": false,
+      "loopSeamUserReview": "not_applicable",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "e5ffc00dd1c0b3f5699212a640f2e0ef0e5cbaab2de217e7d7a83c9671465651",
+      "entityId": null,
+      "actionId": null
+    },
+    {
+      "id": "fx-024",
+      "name": "胜利玉光",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/victory/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-024-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/victory/previews/contact-light-dark.png",
+          "sha256": "307ee258de40e98050c3164090395214b6dabf01480f8ddc2cb2b2591368906e"
+        },
+        {
+          "file": "delivery/fx/victory/previews/fx-024-light-256.gif",
+          "sha256": "e71c421ea66192a174146ab2a60ac3a48e1f330b4b302f9d4a4bb98adf81346c"
+        },
+        {
+          "file": "delivery/fx/victory/previews/fx-024-dark-256.gif",
+          "sha256": "ce95a2965fbfbc8dfab1187916d79227feeeadd61f3e77673b224cb2fab0e181"
+        },
+        {
+          "file": "delivery/fx/victory/previews/index.html",
+          "sha256": "a4c86a042e8e92a9435c783c9dc418c2826ffe04fab99202237632ff1bcf3178"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        100,
+        140,
+        180,
+        220
+      ],
+      "totalDurationMs": 640,
+      "loop": false,
+      "designLoopRequired": false,
+      "loopSeamUserReview": "not_applicable",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "39f13f2c13951a303df3842d05d77e88ce657f1137c3cc895dc89a6cd5a8bb02",
+      "entityId": null,
+      "actionId": null
+    },
+    {
+      "id": "fx-025",
+      "name": "落败云散",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/defeat/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-025-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/defeat/previews/contact-light-dark.png",
+          "sha256": "69a30c71d700cda00191f4b68c356db5c2109728349c4622cfb699a1ead4e967"
+        },
+        {
+          "file": "delivery/fx/defeat/previews/fx-025-light-256.gif",
+          "sha256": "47d8c8f7bd6edaf1be5a2c76caf25845d02cdb05577078e090b355b7d315d697"
+        },
+        {
+          "file": "delivery/fx/defeat/previews/fx-025-dark-256.gif",
+          "sha256": "e198ca5e2987d8a34006b761f07962a2b23a96de90c6fd58f47049c6cf33c662"
+        },
+        {
+          "file": "delivery/fx/defeat/previews/index.html",
+          "sha256": "5ac0c67340ff71b1f1448e8265b5aa1233d780dde81fc5e7296479a489cbfeda"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        100,
+        140,
+        180,
+        220
+      ],
+      "totalDurationMs": 640,
+      "loop": false,
+      "designLoopRequired": false,
+      "loopSeamUserReview": "not_applicable",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "4cbc2c0ab303f288c67fb5bb0e3a3666b5af491c0d6b9aa05c65034580e6cfab",
+      "entityId": null,
+      "actionId": null
+    },
+    {
+      "id": "fx-026",
+      "name": "升段",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/rank_up/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-026-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/rank_up/previews/contact-light-dark.png",
+          "sha256": "b9c6d7733881d4f80aa23c1c2e4c45d283569743f083445a15e244621acf87aa"
+        },
+        {
+          "file": "delivery/fx/rank_up/previews/fx-026-light-256.gif",
+          "sha256": "284874a22068b48313e0395e19586a263881560fafa527942438e14da145247c"
+        },
+        {
+          "file": "delivery/fx/rank_up/previews/fx-026-dark-256.gif",
+          "sha256": "aa20841f9c281720bc7d59056445d04762d9241edc78e0e8bcae61bf3f270540"
+        },
+        {
+          "file": "delivery/fx/rank_up/previews/index.html",
+          "sha256": "e21dc24964a0ee9cc1c005271ec6444649060862fe3bbaf103c22b091a79b269"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        80,
+        110,
+        140,
+        190
+      ],
+      "totalDurationMs": 520,
+      "loop": false,
+      "designLoopRequired": false,
+      "loopSeamUserReview": "not_applicable",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "5b7308bd1180b5fcc2485d72418d68220022c43c39f44d7ec4b00817b9bcfb72",
+      "entityId": null,
+      "actionId": null
+    },
+    {
+      "id": "fx-027",
+      "name": "奖励领取",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/reward/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-027-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/reward/previews/contact-light-dark.png",
+          "sha256": "e791e07a075e5ef9fba00361f39d4980f1564b869ca87f1c259c28941186458b"
+        },
+        {
+          "file": "delivery/fx/reward/previews/fx-027-light-256.gif",
+          "sha256": "38bf2477c46bf4fa7621990943bd44a633a0f7b3247335f51b697f9f356eb378"
+        },
+        {
+          "file": "delivery/fx/reward/previews/fx-027-dark-256.gif",
+          "sha256": "7b030f541aec79f38cadb625d08496d2574aabb94cbd3671d64cd3d38617c24b"
+        },
+        {
+          "file": "delivery/fx/reward/previews/index.html",
+          "sha256": "d28de5802b41d5f2e8c9d335511c3a92378927f9fdf991d7ec5cdadb929801b9"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        120,
+        160
+      ],
+      "totalDurationMs": 440,
+      "loop": false,
+      "designLoopRequired": false,
+      "loopSeamUserReview": "not_applicable",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "5d961a850b4c9fea2727952ef00132306db1f8755a435d2b866da063c229aedf",
+      "entityId": null,
+      "actionId": null
+    },
+    {
+      "id": "fx-028",
+      "name": "按钮点击",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/button/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-028-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/button/previews/contact-light-dark.png",
+          "sha256": "8088c96866628897e500b4fda97608dfbe20898bf4f16166093729b6ebaa69ec"
+        },
+        {
+          "file": "delivery/fx/button/previews/fx-028-light-256.gif",
+          "sha256": "0c7fed6b2e95463390fa921813e5a690834e363e9178b3ed1b226ff70dbe23df"
+        },
+        {
+          "file": "delivery/fx/button/previews/fx-028-dark-256.gif",
+          "sha256": "50ff782f17ce1202884c437e1330bf4b01c18b6fe7a555f1cada01418db91e65"
+        },
+        {
+          "file": "delivery/fx/button/previews/index.html",
+          "sha256": "a3d0cab67d1b59a2238f5f53bf99e686a5e7d0f987fbb963f47ba2a690896c4e"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        40,
+        60,
+        80,
+        100
+      ],
+      "totalDurationMs": 280,
+      "loop": false,
+      "designLoopRequired": false,
+      "loopSeamUserReview": "not_applicable",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "8722cc9e09b4be3610eec1a51b90373ada3036d9c6f8f594f1ce1b47b4048eba",
+      "entityId": null,
+      "actionId": null
+    },
+    {
+      "id": "fx-029",
+      "name": "加载云纹",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/loading/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-029-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/loading/previews/contact-light-dark.png",
+          "sha256": "0d752dfae2fcabd12217df538d7f61a4b8c7a63d7a35044c7d0eb985d95da103"
+        },
+        {
+          "file": "delivery/fx/loading/previews/fx-029-light-256.gif",
+          "sha256": "59a9e94183c0f2f7acc79b612aa6dec04ce16bf8d316cd1543a7f017ff105e25"
+        },
+        {
+          "file": "delivery/fx/loading/previews/fx-029-dark-256.gif",
+          "sha256": "cfdb707db2f9748ed57cdba1003623e6abe3dc4529fcbc00a33aabbfd8a29e4b"
+        },
+        {
+          "file": "delivery/fx/loading/previews/index.html",
+          "sha256": "c401d8f8b346158d46041c7eaebb049b0a3f7a4f3e7ded65e980d4bf364bf140"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "totalDurationMs": 800,
+      "loop": true,
+      "designLoopRequired": true,
+      "loopSeamUserReview": "pending",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Four independently painted cyclic phases are proposed; user review of all transitions including phase4-to-phase1 remains pending. No reversed or duplicated frames were added.",
+        "Loop geometry observation: visible-alpha envelope center span is 33.5px horizontally and 12.0px vertically at native-cell scale; original placement is preserved and phase4-to-phase1 motion remains pending user review.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "32c56a940c856ad05ededa5c161fa6aedadb63706ed1fba074ecc7c7a5160de0",
+      "entityId": null,
+      "actionId": null
+    },
+    {
+      "id": "fx-030",
+      "name": "棋盘环境云气",
+      "category": "fx-sequence",
+      "animation": "delivery/fx/board_ambient/animation.json",
+      "qaRecord": "qa/continuation-20261127/fx-030-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/fx/board_ambient/previews/contact-light-dark.png",
+          "sha256": "9537ca298467a7502392973447ba9d1c556b51e943ba12144cd08d8249a83554"
+        },
+        {
+          "file": "delivery/fx/board_ambient/previews/fx-030-light-256.gif",
+          "sha256": "f9b091548e29cedd7dd3eecc51dffa7b2f6a8e71e0efd3806df36f1962c7eb2f"
+        },
+        {
+          "file": "delivery/fx/board_ambient/previews/fx-030-dark-256.gif",
+          "sha256": "9c0785727231af1281c3a5c06524ece7cd55a209ff6560646cd3fe0921d4c9e2"
+        },
+        {
+          "file": "delivery/fx/board_ambient/previews/index.html",
+          "sha256": "06be927c2a55e296a62100bd4a682b39fcf18b8b58239a67bcfc7a10d772774a"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        400,
+        400,
+        400,
+        400
+      ],
+      "totalDurationMs": 1600,
+      "loop": true,
+      "designLoopRequired": true,
+      "loopSeamUserReview": "pending",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Four independently painted cyclic phases are proposed; user review of all transitions including phase4-to-phase1 remains pending. No reversed or duplicated frames were added.",
+        "Loop geometry observation: visible-alpha envelope center span is 3.0px horizontally and 0.5px vertically at native-cell scale; original placement is preserved and phase4-to-phase1 motion remains pending user review.",
+        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "f33e566286890f46f55f566a2c73d05a2ac98ff275f1915849fb631e9bb86804",
+      "entityId": null,
+      "actionId": null
+    }
+  ],
+  "boards": [
+    {
+      "id": "board-01-background-v2",
+      "category": "board-layer",
+      "file": "art/scenes/board-01-background-v2.png",
+      "qaRecord": "qa/continuation-20261127/board-01-background-v2-candidate.json",
+      "previews": [
+        {
+          "file": "art/scenes/board-01-background-v2.png",
+          "sha256": "97bc4d81e3e5534b7161aeb7f6fe35972a58eb4919c05ec09e2846ff20b271f3"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "scope": "Background draft only; native resolution too small; complete board count remains zero",
+      "warnings": [
+        "Native 1672x941 below required1920x1080",
+        "Other three board layers remain missing"
+      ],
+      "batchDate": "20261127"
+    }
+  ],
+  "props": [],
+  "userReviewStatus": "pending",
+  "computerUseUsed": false,
+  "allGameArtComplete": false,
+  "categoryCounts": {
+    "masters": 0,
+    "uiStates": 4,
+    "actions": 5,
+    "fx": 28,
+    "boards": 1,
+    "props": 0
+  },
+  "currentBatchCounts": {
+    "masters": 0,
+    "uiStates": 0,
+    "actions": 5,
+    "fx": 28,
+    "boards": 1,
+    "props": 0
+  },
+  "sourceRoute": "See per-image generation records; actual model and quality remain unknown when undisclosed."
+}

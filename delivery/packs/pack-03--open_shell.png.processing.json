@@ -12,7 +12,7 @@
       "path": "art/props/pack-03-open-shell-v1.png",
       "sha256": "e66241fe01f9e45718f1c0783049a3ae127d5e253770fad7cb7ea931e563cac9",
       "generationRecord": "art/props/pack-03-open-shell-v1.png.generation.json",
-      "generationRecordSha256": "9881263e6d77991e111c416e0ca85e4748f0e6e4c21c43814057cf1aceffe5b4"
+      "generationRecordSha256": "76bc38ac2ad82f50c02a3bb6f761aa025a14c06c8397440f6898e37e2a8878c6"
     }
   ],
   "sourceNativeSize": [
@@ -52,12 +52,28 @@
       108
     ]
   },
-  "artAcceptance": "candidate_pending_user_review",
+  "artAcceptance": "accepted",
   "userReviewConfirmed": false,
   "warnings": [
     "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
     "Open-shell redraw changes local body/ornament pixels; state-to-state geometry and registration await user review. One fixed source transform is used; no bbox recentering.",
     "Static sealed/open-shell prop states do not complete pack-opening motion or FX."
   ],
-  "unityValidation": "not_started"
+  "unityValidation": "not_started",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "evidence": "records/user-reviews/20261128/pack-03-open_shell.json",
+    "evidenceSha256": "5d202f0067ec6fbb2397fa9ee3f9f6c6214a4982d731c96278d169e08cd79d14",
+    "quote": "审核通过",
+    "observedAt": "2026-11-28T13:18:26.829066+00:00",
+    "candidate": {
+      "path": "delivery/packs/pack-03--open_shell.png",
+      "sha256": "a16674ccc88f9a529cdd1051217aea28b5cc1c990163b54a31a4f51c9ad58a51"
+    },
+    "scope": "these_static_NPC_portrait_or_pack_states_only"
+  },
+  "userVisualReviewPending": false,
+  "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity"
 }

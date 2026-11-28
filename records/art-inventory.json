@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "projectName": "灵符对弈",
   "projectId": "lingfu-duiyi",
-  "updatedAt": "2026-11-28T13:09:31.127705+00:00",
+  "updatedAt": "2026-11-28T13:29:11.348313+00:00",
   "scopeStatus": "original_first_release_assumptions_no_game_source",
   "gameSourceRepository": null,
   "implementedFunctionStatus": "not_verified_no_source",
@@ -40,10 +40,10 @@
   "summary": {
     "resourceRows": 478,
     "requiredVariantOutputs": 754,
-    "acceptedRows": 386,
-    "acceptedVariants": 598,
-    "unacceptedRows": 92,
-    "unacceptedVariants": 156,
+    "acceptedRows": 394,
+    "acceptedVariants": 618,
+    "unacceptedRows": 84,
+    "unacceptedVariants": 136,
     "byCategory": {
       "branding": 12,
       "ui-screen": 53,
@@ -35862,7 +35862,7 @@
       "formalOutputPath": "delivery/characters/npc-01/portrait.png",
       "previewPath": "previews/portrait/npc-01.png",
       "production": "processed",
-      "artAcceptance": "in_review",
+      "artAcceptance": "accepted",
       "unityValidation": "not_started",
       "variants": [
         {
@@ -35870,7 +35870,7 @@
           "state": "normal",
           "outputPath": "delivery/characters/npc-01/portrait--normal.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             768,
@@ -35889,15 +35889,30 @@
             "previews/continuation-20261127/npc-portraits.html",
             "qa/continuation-20261127/npc-portraits-contact-light-dark.png"
           ],
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "source": "user_message_in_current_chat",
+            "evidence": "records/user-reviews/20261128/npc-01-normal.json",
+            "evidenceSha256": "90a3bf575c6b404ab5655e411e09bb56b16d1473b26568b0db53cb6ff59421d3",
+            "quote": "审核通过",
+            "observedAt": "2026-11-28T13:18:26.829066+00:00",
+            "candidate": {
+              "path": "delivery/characters/npc-01/portrait--normal.png",
+              "sha256": "cc303cba38542f55169717901f28e3c58bc1c02f296146a1c619c37ff63567a8"
+            },
+            "scope": "these_static_NPC_portrait_or_pack_states_only"
+          }
         },
         {
           "id": "npc-01::happy",
           "state": "happy",
           "outputPath": "delivery/characters/npc-01/portrait--happy.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             768,
@@ -35916,15 +35931,30 @@
             "previews/continuation-20261127/npc-portraits.html",
             "qa/continuation-20261127/npc-portraits-contact-light-dark.png"
           ],
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "source": "user_message_in_current_chat",
+            "evidence": "records/user-reviews/20261128/npc-01-happy.json",
+            "evidenceSha256": "9339e38412f3c952f4057f1379c429bf82f37adeff63a0bff879b4883f129e7d",
+            "quote": "审核通过",
+            "observedAt": "2026-11-28T13:18:26.829066+00:00",
+            "candidate": {
+              "path": "delivery/characters/npc-01/portrait--happy.png",
+              "sha256": "3663686cfef19e194ca8404153ea97fd06ee96e8202ac6f2c416335908a9e760"
+            },
+            "scope": "these_static_NPC_portrait_or_pack_states_only"
+          }
         },
         {
           "id": "npc-01::concerned",
           "state": "concerned",
           "outputPath": "delivery/characters/npc-01/portrait--concerned.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             768,
@@ -35943,8 +35973,23 @@
             "previews/continuation-20261127/npc-portraits.html",
             "qa/continuation-20261127/npc-portraits-contact-light-dark.png"
           ],
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "source": "user_message_in_current_chat",
+            "evidence": "records/user-reviews/20261128/npc-01-concerned.json",
+            "evidenceSha256": "ec4c850a96e72f052cd7581f787fca6e7e1ed6cb8a830785282118cde02bb38d",
+            "quote": "审核通过",
+            "observedAt": "2026-11-28T13:18:26.829066+00:00",
+            "candidate": {
+              "path": "delivery/characters/npc-01/portrait--concerned.png",
+              "sha256": "2adaa0a968abbea1a34295e90c01f25f1462e13b0ff6ca5e23609888d07171ef"
+            },
+            "scope": "these_static_NPC_portrait_or_pack_states_only"
+          }
         }
       ],
       "directions": [
@@ -35952,8 +35997,7 @@
       ],
       "actions": [],
       "gaps": [
-        "静态用途状态候选待用户审核",
-        "待Unity接入验证"
+        "静态用途已获用户确认；动作、特效及Unity分别验收"
       ],
       "generationRecord": "art/characters/npc-01-normal-v1.png.generation.json",
       "processingRecord": "delivery/characters/npc-01/portrait--normal.png.processing.json",
@@ -35965,16 +36009,27 @@
         768,
         896
       ],
-      "acceptanceScope": "candidate_only",
+      "acceptanceScope": "static_NPC_portraits_or_pack_states_only",
       "qaEvidence": [
         "qa/continuation-20261127/npc-01-concerned-candidate.json"
       ],
-      "userVisualReviewPending": true,
+      "userVisualReviewPending": false,
       "warnings": [
         "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
         "Expression redraw identity, facial scale, object shape and state-to-state registration await user review. One fixed full-canvas transform is used, without per-state bbox fitting.",
         "Static portrait states do not complete character animation; Unity integration is not performed."
-      ]
+      ],
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "审核通过",
+        "variantEvidence": [
+          "records/user-reviews/20261128/npc-01-normal.json",
+          "records/user-reviews/20261128/npc-01-happy.json",
+          "records/user-reviews/20261128/npc-01-concerned.json"
+        ]
+      }
     },
     {
       "id": "npc-02",
@@ -36014,7 +36069,7 @@
       "formalOutputPath": "delivery/characters/npc-02/portrait.png",
       "previewPath": "previews/portrait/npc-02.png",
       "production": "processed",
-      "artAcceptance": "in_review",
+      "artAcceptance": "accepted",
       "unityValidation": "not_started",
       "variants": [
         {
@@ -36022,7 +36077,7 @@
           "state": "normal",
           "outputPath": "delivery/characters/npc-02/portrait--normal.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             768,
@@ -36041,15 +36096,30 @@
             "previews/continuation-20261127/npc-portraits.html",
             "qa/continuation-20261127/npc-portraits-contact-light-dark.png"
           ],
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "source": "user_message_in_current_chat",
+            "evidence": "records/user-reviews/20261128/npc-02-normal.json",
+            "evidenceSha256": "8c743ae1c7c7265d6b34beb901f6cab9743e905bed73d72722f34d135e42318a",
+            "quote": "审核通过",
+            "observedAt": "2026-11-28T13:18:26.829066+00:00",
+            "candidate": {
+              "path": "delivery/characters/npc-02/portrait--normal.png",
+              "sha256": "4ce3e024cf78b2f05ce7bd9993cd46a3ac90a15f1b376fba92db43f2e90ede16"
+            },
+            "scope": "these_static_NPC_portrait_or_pack_states_only"
+          }
         },
         {
           "id": "npc-02::happy",
           "state": "happy",
           "outputPath": "delivery/characters/npc-02/portrait--happy.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             768,
@@ -36068,15 +36138,30 @@
             "previews/continuation-20261127/npc-portraits.html",
             "qa/continuation-20261127/npc-portraits-contact-light-dark.png"
           ],
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "source": "user_message_in_current_chat",
+            "evidence": "records/user-reviews/20261128/npc-02-happy.json",
+            "evidenceSha256": "664a26add54a4bdd5327badda027198f29b65bbc6758c272d56c9917bd0fd48e",
+            "quote": "审核通过",
+            "observedAt": "2026-11-28T13:18:26.829066+00:00",
+            "candidate": {
+              "path": "delivery/characters/npc-02/portrait--happy.png",
+              "sha256": "d5aa182f450950a51c800dcb7ea95b8425019ec99d3fab321ffb3eb4ac4ce98d"
+            },
+            "scope": "these_static_NPC_portrait_or_pack_states_only"
+          }
         },
         {
           "id": "npc-02::concerned",
           "state": "concerned",
           "outputPath": "delivery/characters/npc-02/portrait--concerned.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             768,
@@ -36095,8 +36180,23 @@
             "previews/continuation-20261127/npc-portraits.html",
             "qa/continuation-20261127/npc-portraits-contact-light-dark.png"
           ],
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "source": "user_message_in_current_chat",
+            "evidence": "records/user-reviews/20261128/npc-02-concerned.json",
+            "evidenceSha256": "0ddb7f92f5e08d2331479a2e99c9a32fa0fca21e31c2c5866674d4773a81d2c3",
+            "quote": "审核通过",
+            "observedAt": "2026-11-28T13:18:26.829066+00:00",
+            "candidate": {
+              "path": "delivery/characters/npc-02/portrait--concerned.png",
+              "sha256": "45ac91ea165704af771c467ef55bde98cbf69d1ac135ccfb4670a0e8e2509cee"
+            },
+            "scope": "these_static_NPC_portrait_or_pack_states_only"
+          }
         }
       ],
       "directions": [
@@ -36104,8 +36204,7 @@
       ],
       "actions": [],
       "gaps": [
-        "静态用途状态候选待用户审核",
-        "待Unity接入验证"
+        "静态用途已获用户确认；动作、特效及Unity分别验收"
       ],
       "generationRecord": "art/characters/npc-02-normal-v1.png.generation.json",
       "processingRecord": "delivery/characters/npc-02/portrait--normal.png.processing.json",
@@ -36117,16 +36216,27 @@
         768,
         896
       ],
-      "acceptanceScope": "candidate_only",
+      "acceptanceScope": "static_NPC_portraits_or_pack_states_only",
       "qaEvidence": [
         "qa/continuation-20261127/npc-02-concerned-candidate.json"
       ],
-      "userVisualReviewPending": true,
+      "userVisualReviewPending": false,
       "warnings": [
         "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
         "Expression redraw identity, facial scale, object shape and state-to-state registration await user review. One fixed full-canvas transform is used, without per-state bbox fitting.",
         "Static portrait states do not complete character animation; Unity integration is not performed."
-      ]
+      ],
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "审核通过",
+        "variantEvidence": [
+          "records/user-reviews/20261128/npc-02-normal.json",
+          "records/user-reviews/20261128/npc-02-happy.json",
+          "records/user-reviews/20261128/npc-02-concerned.json"
+        ]
+      }
     },
     {
       "id": "npc-03",
@@ -36166,7 +36276,7 @@
       "formalOutputPath": "delivery/characters/npc-03/portrait.png",
       "previewPath": "previews/portrait/npc-03.png",
       "production": "processed",
-      "artAcceptance": "in_review",
+      "artAcceptance": "accepted",
       "unityValidation": "not_started",
       "variants": [
         {
@@ -36174,7 +36284,7 @@
           "state": "normal",
           "outputPath": "delivery/characters/npc-03/portrait--normal.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             768,
@@ -36193,15 +36303,30 @@
             "previews/continuation-20261127/npc-portraits.html",
             "qa/continuation-20261127/npc-portraits-contact-light-dark.png"
           ],
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "source": "user_message_in_current_chat",
+            "evidence": "records/user-reviews/20261128/npc-03-normal.json",
+            "evidenceSha256": "31819a7b75f30708b65b6f979cffc1a2788efb71402c86ab3b519dc07ef56bfa",
+            "quote": "审核通过",
+            "observedAt": "2026-11-28T13:18:26.829066+00:00",
+            "candidate": {
+              "path": "delivery/characters/npc-03/portrait--normal.png",
+              "sha256": "9ad39a2852127e59b51ef46fc733f5cded5eac1b1bad38dd164281bba2cf932a"
+            },
+            "scope": "these_static_NPC_portrait_or_pack_states_only"
+          }
         },
         {
           "id": "npc-03::happy",
           "state": "happy",
           "outputPath": "delivery/characters/npc-03/portrait--happy.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             768,
@@ -36220,15 +36345,30 @@
             "previews/continuation-20261127/npc-portraits.html",
             "qa/continuation-20261127/npc-portraits-contact-light-dark.png"
           ],
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "source": "user_message_in_current_chat",
+            "evidence": "records/user-reviews/20261128/npc-03-happy.json",
+            "evidenceSha256": "169a92691bc09f0b13481dff27141eb1c412f798e8ede6cd198a6752e4ff6451",
+            "quote": "审核通过",
+            "observedAt": "2026-11-28T13:18:26.829066+00:00",
+            "candidate": {
+              "path": "delivery/characters/npc-03/portrait--happy.png",
+              "sha256": "20b921cf1e7331fb146b8d8328f4fc1cbb2873d585ba67565b6ff6d78e429ef5"
+            },
+            "scope": "these_static_NPC_portrait_or_pack_states_only"
+          }
         },
         {
           "id": "npc-03::concerned",
           "state": "concerned",
           "outputPath": "delivery/characters/npc-03/portrait--concerned.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             768,
@@ -36247,8 +36387,23 @@
             "previews/continuation-20261127/npc-portraits.html",
             "qa/continuation-20261127/npc-portraits-contact-light-dark.png"
           ],
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "source": "user_message_in_current_chat",
+            "evidence": "records/user-reviews/20261128/npc-03-concerned.json",
+            "evidenceSha256": "d389327dbddb8ff35232fc5d8ff3fff5f699e8f9fbbeb0e4c5a8e417443d7c1b",
+            "quote": "审核通过",
+            "observedAt": "2026-11-28T13:18:26.829066+00:00",
+            "candidate": {
+              "path": "delivery/characters/npc-03/portrait--concerned.png",
+              "sha256": "5c596aa11e59d1e390a1d7a342c1003112fee7f5b93cd8eed0316a677aeb15a4"
+            },
+            "scope": "these_static_NPC_portrait_or_pack_states_only"
+          }
         }
       ],
       "directions": [
@@ -36256,8 +36411,7 @@
       ],
       "actions": [],
       "gaps": [
-        "静态用途状态候选待用户审核",
-        "待Unity接入验证"
+        "静态用途已获用户确认；动作、特效及Unity分别验收"
       ],
       "generationRecord": "art/characters/npc-03-normal-v1.png.generation.json",
       "processingRecord": "delivery/characters/npc-03/portrait--normal.png.processing.json",
@@ -36269,16 +36423,27 @@
         768,
         896
       ],
-      "acceptanceScope": "candidate_only",
+      "acceptanceScope": "static_NPC_portraits_or_pack_states_only",
       "qaEvidence": [
         "qa/continuation-20261127/npc-03-concerned-candidate.json"
       ],
-      "userVisualReviewPending": true,
+      "userVisualReviewPending": false,
       "warnings": [
         "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
         "Expression redraw identity, facial scale, object shape and state-to-state registration await user review. One fixed full-canvas transform is used, without per-state bbox fitting.",
         "Static portrait states do not complete character animation; Unity integration is not performed."
-      ]
+      ],
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "审核通过",
+        "variantEvidence": [
+          "records/user-reviews/20261128/npc-03-normal.json",
+          "records/user-reviews/20261128/npc-03-happy.json",
+          "records/user-reviews/20261128/npc-03-concerned.json"
+        ]
+      }
     },
     {
       "id": "npc-04",
@@ -36318,7 +36483,7 @@
       "formalOutputPath": "delivery/characters/npc-04/portrait.png",
       "previewPath": "previews/portrait/npc-04.png",
       "production": "processed",
-      "artAcceptance": "in_review",
+      "artAcceptance": "accepted",
       "unityValidation": "not_started",
       "variants": [
         {
@@ -36326,7 +36491,7 @@
           "state": "normal",
           "outputPath": "delivery/characters/npc-04/portrait--normal.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             768,
@@ -36345,15 +36510,30 @@
             "previews/continuation-20261127/npc-portraits.html",
             "qa/continuation-20261127/npc-portraits-contact-light-dark.png"
           ],
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "source": "user_message_in_current_chat",
+            "evidence": "records/user-reviews/20261128/npc-04-normal.json",
+            "evidenceSha256": "5018e66eb83af5f2364b0c2ac002a2b3682e1476d7909b83edd7489fa19f88c4",
+            "quote": "审核通过",
+            "observedAt": "2026-11-28T13:18:26.829066+00:00",
+            "candidate": {
+              "path": "delivery/characters/npc-04/portrait--normal.png",
+              "sha256": "9e4850f08f7e8213ffa3c7adf0d22edbab07b50090d4d2a5ec9c7eb91253e0db"
+            },
+            "scope": "these_static_NPC_portrait_or_pack_states_only"
+          }
         },
         {
           "id": "npc-04::happy",
           "state": "happy",
           "outputPath": "delivery/characters/npc-04/portrait--happy.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             768,
@@ -36372,15 +36552,30 @@
             "previews/continuation-20261127/npc-portraits.html",
             "qa/continuation-20261127/npc-portraits-contact-light-dark.png"
           ],
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "source": "user_message_in_current_chat",
+            "evidence": "records/user-reviews/20261128/npc-04-happy.json",
+            "evidenceSha256": "cd9b1cf08e67ec485519d8ded05e0fa8e456552561e928c62d91adaaacab7122",
+            "quote": "审核通过",
+            "observedAt": "2026-11-28T13:18:26.829066+00:00",
+            "candidate": {
+              "path": "delivery/characters/npc-04/portrait--happy.png",
+              "sha256": "4164d8817dd96ac3bc42fc1a688734956b0c74958e55da4f02995c8e099a4a87"
+            },
+            "scope": "these_static_NPC_portrait_or_pack_states_only"
+          }
         },
         {
           "id": "npc-04::concerned",
           "state": "concerned",
           "outputPath": "delivery/characters/npc-04/portrait--concerned.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             768,
@@ -36399,8 +36594,23 @@
             "previews/continuation-20261127/npc-portraits.html",
             "qa/continuation-20261127/npc-portraits-contact-light-dark.png"
           ],
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "source": "user_message_in_current_chat",
+            "evidence": "records/user-reviews/20261128/npc-04-concerned.json",
+            "evidenceSha256": "a1fdc96be948854a57000b3815b79ad779b00d7aec15fff8a2e3c02a592b899f",
+            "quote": "审核通过",
+            "observedAt": "2026-11-28T13:18:26.829066+00:00",
+            "candidate": {
+              "path": "delivery/characters/npc-04/portrait--concerned.png",
+              "sha256": "d559b86337ce53fc8c97c154bd539fb079e4e833128ca3ac2c7bae2af1b41452"
+            },
+            "scope": "these_static_NPC_portrait_or_pack_states_only"
+          }
         }
       ],
       "directions": [
@@ -36408,8 +36618,7 @@
       ],
       "actions": [],
       "gaps": [
-        "静态用途状态候选待用户审核",
-        "待Unity接入验证"
+        "静态用途已获用户确认；动作、特效及Unity分别验收"
       ],
       "generationRecord": "art/characters/npc-04-normal-v1.png.generation.json",
       "processingRecord": "delivery/characters/npc-04/portrait--normal.png.processing.json",
@@ -36421,16 +36630,27 @@
         768,
         896
       ],
-      "acceptanceScope": "candidate_only",
+      "acceptanceScope": "static_NPC_portraits_or_pack_states_only",
       "qaEvidence": [
         "qa/continuation-20261127/npc-04-concerned-candidate.json"
       ],
-      "userVisualReviewPending": true,
+      "userVisualReviewPending": false,
       "warnings": [
         "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
         "Expression redraw identity, facial scale, object shape and state-to-state registration await user review. One fixed full-canvas transform is used, without per-state bbox fitting.",
         "Static portrait states do not complete character animation; Unity integration is not performed."
-      ]
+      ],
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "审核通过",
+        "variantEvidence": [
+          "records/user-reviews/20261128/npc-04-normal.json",
+          "records/user-reviews/20261128/npc-04-happy.json",
+          "records/user-reviews/20261128/npc-04-concerned.json"
+        ]
+      }
     },
     {
       "id": "board-01-background",
@@ -44707,7 +44927,7 @@
       "formalOutputPath": "delivery/packs/pack-01.png",
       "previewPath": "previews/prop/pack-01.png",
       "production": "processed",
-      "artAcceptance": "in_review",
+      "artAcceptance": "accepted",
       "unityValidation": "not_started",
       "variants": [
         {
@@ -44715,7 +44935,7 @@
           "state": "sealed",
           "outputPath": "delivery/packs/pack-01--sealed.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             768,
@@ -44732,15 +44952,30 @@
             "delivery/packs/pack-01--sealed.png",
             "qa/continuation-20261127/pack-01-sealed-light-dark.png"
           ],
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "source": "user_message_in_current_chat",
+            "evidence": "records/user-reviews/20261128/pack-01-sealed.json",
+            "evidenceSha256": "f2f333316db8a74cfb2a96bb5157de77efdf20d9b2e00b744ac509c8272e4e2c",
+            "quote": "审核通过",
+            "observedAt": "2026-11-28T13:18:26.829066+00:00",
+            "candidate": {
+              "path": "delivery/packs/pack-01--sealed.png",
+              "sha256": "924cf8fcce56abacfcf9b9826261d53436dabd89b81eff58bfb4314b6a27d1f3"
+            },
+            "scope": "these_static_NPC_portrait_or_pack_states_only"
+          }
         },
         {
           "id": "pack-01::open_shell",
           "state": "open_shell",
           "outputPath": "delivery/packs/pack-01--open_shell.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             768,
@@ -44757,16 +44992,29 @@
             "delivery/packs/pack-01--open_shell.png",
             "qa/continuation-20261127/pack-01-open_shell-light-dark.png"
           ],
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "source": "user_message_in_current_chat",
+            "evidence": "records/user-reviews/20261128/pack-01-open_shell.json",
+            "evidenceSha256": "ad8d93b10814633f89f38d2fa1cf574d32f0472884a746be737c4896ab783b7e",
+            "quote": "审核通过",
+            "observedAt": "2026-11-28T13:18:26.829066+00:00",
+            "candidate": {
+              "path": "delivery/packs/pack-01--open_shell.png",
+              "sha256": "0e9dc7916a140f9e8d2224786aface3edab99e756f6ce3da9f81511213379f53"
+            },
+            "scope": "these_static_NPC_portrait_or_pack_states_only"
+          }
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
-        "静态用途状态候选待用户审核",
-        "开包动作与特效另列；不由静态壳体替代",
-        "待Unity接入验证"
+        "静态用途已获用户确认；动作、特效及Unity分别验收"
       ],
       "generationRecord": "art/props/pack-01-sealed-v1.png.generation.json",
       "processingRecord": "delivery/packs/pack-01--sealed.png.processing.json",
@@ -44778,16 +45026,26 @@
         768,
         896
       ],
-      "acceptanceScope": "candidate_only",
+      "acceptanceScope": "static_NPC_portraits_or_pack_states_only",
       "qaEvidence": [
         "qa/continuation-20261127/pack-01-candidate.json"
       ],
-      "userVisualReviewPending": true,
+      "userVisualReviewPending": false,
       "warnings": [
         "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
         "Open-shell redraw changes local body/ornament pixels; state-to-state geometry and registration await user review. One fixed source transform is used; no bbox recentering.",
         "Static sealed/open-shell prop states do not complete pack-opening motion or FX."
-      ]
+      ],
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "审核通过",
+        "variantEvidence": [
+          "records/user-reviews/20261128/pack-01-sealed.json",
+          "records/user-reviews/20261128/pack-01-open_shell.json"
+        ]
+      }
     },
     {
       "id": "pack-02",
@@ -44827,7 +45085,7 @@
       "formalOutputPath": "delivery/packs/pack-02.png",
       "previewPath": "previews/prop/pack-02.png",
       "production": "processed",
-      "artAcceptance": "in_review",
+      "artAcceptance": "accepted",
       "unityValidation": "not_started",
       "variants": [
         {
@@ -44835,7 +45093,7 @@
           "state": "sealed",
           "outputPath": "delivery/packs/pack-02--sealed.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             768,
@@ -44852,15 +45110,30 @@
             "delivery/packs/pack-02--sealed.png",
             "qa/continuation-20261127/pack-02-sealed-light-dark.png"
           ],
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "source": "user_message_in_current_chat",
+            "evidence": "records/user-reviews/20261128/pack-02-sealed.json",
+            "evidenceSha256": "3172a8ea3896ad90959c673bd687880b1b44523860d53fac21c8ab4fec651d66",
+            "quote": "审核通过",
+            "observedAt": "2026-11-28T13:18:26.829066+00:00",
+            "candidate": {
+              "path": "delivery/packs/pack-02--sealed.png",
+              "sha256": "9968be3bd9273032b7abb85bc5e335c56e8d3045c1f06114695116943c5a69ef"
+            },
+            "scope": "these_static_NPC_portrait_or_pack_states_only"
+          }
         },
         {
           "id": "pack-02::open_shell",
           "state": "open_shell",
           "outputPath": "delivery/packs/pack-02--open_shell.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             768,
@@ -44877,16 +45150,29 @@
             "delivery/packs/pack-02--open_shell.png",
             "qa/continuation-20261127/pack-02-open_shell-light-dark.png"
           ],
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "source": "user_message_in_current_chat",
+            "evidence": "records/user-reviews/20261128/pack-02-open_shell.json",
+            "evidenceSha256": "d70d2d2ede7afef782640750f2d308bf9b94a74c907cef264c2c787d2a3890f1",
+            "quote": "审核通过",
+            "observedAt": "2026-11-28T13:18:26.829066+00:00",
+            "candidate": {
+              "path": "delivery/packs/pack-02--open_shell.png",
+              "sha256": "da76ef375f6306e3cfae661543af8da5f82f836409cc5acbf9e233f1fc040858"
+            },
+            "scope": "these_static_NPC_portrait_or_pack_states_only"
+          }
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
-        "静态用途状态候选待用户审核",
-        "开包动作与特效另列；不由静态壳体替代",
-        "待Unity接入验证"
+        "静态用途已获用户确认；动作、特效及Unity分别验收"
       ],
       "generationRecord": "art/props/pack-02-sealed-v1.png.generation.json",
       "processingRecord": "delivery/packs/pack-02--sealed.png.processing.json",
@@ -44898,16 +45184,26 @@
         768,
         896
       ],
-      "acceptanceScope": "candidate_only",
+      "acceptanceScope": "static_NPC_portraits_or_pack_states_only",
       "qaEvidence": [
         "qa/continuation-20261127/pack-02-candidate.json"
       ],
-      "userVisualReviewPending": true,
+      "userVisualReviewPending": false,
       "warnings": [
         "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
         "Open-shell redraw changes local body/ornament pixels; state-to-state geometry and registration await user review. One fixed source transform is used; no bbox recentering.",
         "Static sealed/open-shell prop states do not complete pack-opening motion or FX."
-      ]
+      ],
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "审核通过",
+        "variantEvidence": [
+          "records/user-reviews/20261128/pack-02-sealed.json",
+          "records/user-reviews/20261128/pack-02-open_shell.json"
+        ]
+      }
     },
     {
       "id": "pack-03",
@@ -44947,7 +45243,7 @@
       "formalOutputPath": "delivery/packs/pack-03.png",
       "previewPath": "previews/prop/pack-03.png",
       "production": "processed",
-      "artAcceptance": "in_review",
+      "artAcceptance": "accepted",
       "unityValidation": "not_started",
       "variants": [
         {
@@ -44955,7 +45251,7 @@
           "state": "sealed",
           "outputPath": "delivery/packs/pack-03--sealed.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             768,
@@ -44972,15 +45268,30 @@
             "delivery/packs/pack-03--sealed.png",
             "qa/continuation-20261127/pack-03-sealed-light-dark.png"
           ],
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "source": "user_message_in_current_chat",
+            "evidence": "records/user-reviews/20261128/pack-03-sealed.json",
+            "evidenceSha256": "724cd576623a6cca82209b780a4b3ae49e766cadbddc50853a6e603bb666ed5e",
+            "quote": "审核通过",
+            "observedAt": "2026-11-28T13:18:26.829066+00:00",
+            "candidate": {
+              "path": "delivery/packs/pack-03--sealed.png",
+              "sha256": "04172c815eceef18c664cd7f58b5a02a2987880728eb256053e21820dd348ec1"
+            },
+            "scope": "these_static_NPC_portrait_or_pack_states_only"
+          }
         },
         {
           "id": "pack-03::open_shell",
           "state": "open_shell",
           "outputPath": "delivery/packs/pack-03--open_shell.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             768,
@@ -44997,16 +45308,29 @@
             "delivery/packs/pack-03--open_shell.png",
             "qa/continuation-20261127/pack-03-open_shell-light-dark.png"
           ],
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "source": "user_message_in_current_chat",
+            "evidence": "records/user-reviews/20261128/pack-03-open_shell.json",
+            "evidenceSha256": "5d202f0067ec6fbb2397fa9ee3f9f6c6214a4982d731c96278d169e08cd79d14",
+            "quote": "审核通过",
+            "observedAt": "2026-11-28T13:18:26.829066+00:00",
+            "candidate": {
+              "path": "delivery/packs/pack-03--open_shell.png",
+              "sha256": "a16674ccc88f9a529cdd1051217aea28b5cc1c990163b54a31a4f51c9ad58a51"
+            },
+            "scope": "these_static_NPC_portrait_or_pack_states_only"
+          }
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
-        "静态用途状态候选待用户审核",
-        "开包动作与特效另列；不由静态壳体替代",
-        "待Unity接入验证"
+        "静态用途已获用户确认；动作、特效及Unity分别验收"
       ],
       "generationRecord": "art/props/pack-03-sealed-v1.png.generation.json",
       "processingRecord": "delivery/packs/pack-03--sealed.png.processing.json",
@@ -45018,16 +45342,26 @@
         768,
         896
       ],
-      "acceptanceScope": "candidate_only",
+      "acceptanceScope": "static_NPC_portraits_or_pack_states_only",
       "qaEvidence": [
         "qa/continuation-20261127/pack-03-candidate.json"
       ],
-      "userVisualReviewPending": true,
+      "userVisualReviewPending": false,
       "warnings": [
         "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
         "Open-shell redraw changes local body/ornament pixels; state-to-state geometry and registration await user review. One fixed source transform is used; no bbox recentering.",
         "Static sealed/open-shell prop states do not complete pack-opening motion or FX."
-      ]
+      ],
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "审核通过",
+        "variantEvidence": [
+          "records/user-reviews/20261128/pack-03-sealed.json",
+          "records/user-reviews/20261128/pack-03-open_shell.json"
+        ]
+      }
     },
     {
       "id": "pack-04",
@@ -45067,7 +45401,7 @@
       "formalOutputPath": "delivery/packs/pack-04.png",
       "previewPath": "previews/prop/pack-04.png",
       "production": "processed",
-      "artAcceptance": "in_review",
+      "artAcceptance": "accepted",
       "unityValidation": "not_started",
       "variants": [
         {
@@ -45075,7 +45409,7 @@
           "state": "sealed",
           "outputPath": "delivery/packs/pack-04--sealed.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             768,
@@ -45092,15 +45426,30 @@
             "delivery/packs/pack-04--sealed.png",
             "qa/continuation-20261127/pack-04-sealed-light-dark.png"
           ],
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "source": "user_message_in_current_chat",
+            "evidence": "records/user-reviews/20261128/pack-04-sealed.json",
+            "evidenceSha256": "936bf441aa7b4c44d106f1e398c09769facf25d4a4acf8b7711429441af0658e",
+            "quote": "审核通过",
+            "observedAt": "2026-11-28T13:18:26.829066+00:00",
+            "candidate": {
+              "path": "delivery/packs/pack-04--sealed.png",
+              "sha256": "fe65661e1aed1b0f570fedae2c72a4b26dc8154d7bfa2acb9dcf8cc31ff36477"
+            },
+            "scope": "these_static_NPC_portrait_or_pack_states_only"
+          }
         },
         {
           "id": "pack-04::open_shell",
           "state": "open_shell",
           "outputPath": "delivery/packs/pack-04--open_shell.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             768,
@@ -45117,16 +45466,29 @@
             "delivery/packs/pack-04--open_shell.png",
             "qa/continuation-20261127/pack-04-open_shell-light-dark.png"
           ],
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "source": "user_message_in_current_chat",
+            "evidence": "records/user-reviews/20261128/pack-04-open_shell.json",
+            "evidenceSha256": "6fb93585db1531d39fb9ce51e5cea50120ca7b4134e408540b16ffd9add803bd",
+            "quote": "审核通过",
+            "observedAt": "2026-11-28T13:18:26.829066+00:00",
+            "candidate": {
+              "path": "delivery/packs/pack-04--open_shell.png",
+              "sha256": "e2718cae2838bfc8394ec97e41734137cdeb4bc818abaa6da42b27f12de05fad"
+            },
+            "scope": "these_static_NPC_portrait_or_pack_states_only"
+          }
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
-        "静态用途状态候选待用户审核",
-        "开包动作与特效另列；不由静态壳体替代",
-        "待Unity接入验证"
+        "静态用途已获用户确认；动作、特效及Unity分别验收"
       ],
       "generationRecord": "art/props/pack-04-sealed-v1.png.generation.json",
       "processingRecord": "delivery/packs/pack-04--sealed.png.processing.json",
@@ -45138,16 +45500,26 @@
         768,
         896
       ],
-      "acceptanceScope": "candidate_only",
+      "acceptanceScope": "static_NPC_portraits_or_pack_states_only",
       "qaEvidence": [
         "qa/continuation-20261127/pack-04-candidate.json"
       ],
-      "userVisualReviewPending": true,
+      "userVisualReviewPending": false,
       "warnings": [
         "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
         "Open-shell redraw changes local body/ornament pixels; state-to-state geometry and registration await user review. One fixed source transform is used; no bbox recentering.",
         "Static sealed/open-shell prop states do not complete pack-opening motion or FX."
-      ]
+      ],
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "审核通过",
+        "variantEvidence": [
+          "records/user-reviews/20261128/pack-04-sealed.json",
+          "records/user-reviews/20261128/pack-04-open_shell.json"
+        ]
+      }
     },
     {
       "id": "fx-001",

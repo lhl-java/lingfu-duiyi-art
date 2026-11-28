@@ -34,8 +34,22 @@
     64
   ],
   "sharedTransform": true,
-  "userVisualReviewStatus": "pending",
-  "artAcceptance": "candidate_pending_user_review",
+  "userVisualReviewStatus": "confirmed",
+  "artAcceptance": "accepted",
   "checkScope": "Source hashes, RGBA, native size, transparent margins and fixed transform only; no visual approval.",
-  "allGameArtComplete": false
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "evidence": "records/user-reviews/20261128/npc-03-concerned.json",
+    "evidenceSha256": "d389327dbddb8ff35232fc5d8ff3fff5f699e8f9fbbeb0e4c5a8e417443d7c1b",
+    "quote": "审核通过",
+    "observedAt": "2026-11-28T13:18:26.829066+00:00",
+    "candidate": {
+      "path": "delivery/characters/npc-03/portrait--concerned.png",
+      "sha256": "5c596aa11e59d1e390a1d7a342c1003112fee7f5b93cd8eed0316a677aeb15a4"
+    },
+    "scope": "these_static_NPC_portrait_or_pack_states_only"
+  }
 }

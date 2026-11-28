@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "entityId": "hero-01",
+  "actionId": "idle",
+  "recordedAt": "2026-11-28T13:20:30.821105+00:00",
+  "masterFile": "delivery/characters/hero-01/master.png",
+  "masterSha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39",
+  "method": "Manual static-file observation of accepted hero01 master and every actual source in native1:1 boot crops with50px X and25px Y grid. No alpha-envelope baseline or another entity root.",
+  "measurementImage": "qa/continuation-20261127/hero-01-idle-feet-grid-1.png",
+  "measurementImageSha256": "fbd7b0359fe7ae99636918258f518510f5b524b9b455d837c57fda2121d8bcfd",
+  "measurementImages": [
+    {
+      "file": "qa/continuation-20261127/hero-01-idle-feet-grid-1.png",
+      "sha256": "fbd7b0359fe7ae99636918258f518510f5b524b9b455d837c57fda2121d8bcfd"
+    },
+    {
+      "file": "qa/continuation-20261127/hero-01-idle-feet-grid-2.png",
+      "sha256": "534e9759f7de31226f61785b74e1a5dc4564d07bf6f66180873a528d5ba0195e"
+    }
+  ],
+  "measurementCropRect": [
+    300,
+    900,
+    850,
+    354
+  ],
+  "measurementPixelScale": 1,
+  "coordinateOrigin": "top-left",
+  "units": "pixels",
+  "sourceCanvas": [
+    1254,
+    1254
+  ],
+  "sourceAnchorTopLeft": [
+    710,
+    1190
+  ],
+  "anchorTopLeft": [
+    755,
+    1235
+  ],
+  "anchorMeaning": "Current hero01 candidate reference support midpoint from this accepted master; common suggested root is not an automatic per-frame foot alignment or a replacement for historical accepted attack/hurt roots.",
+  "sourceToOutputOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "perFrameRegistrationShift": [
+    0,
+    0
+  ],
+  "perFrameBboxFit": false,
+  "perFrameRescaling": false,
+  "approximateManualSolePoints": [
+    {
+      "image": "master",
+      "viewerLeftSole": [
+        525,
+        1192
+      ],
+      "viewerRightSole": [
+        895,
+        1186
+      ],
+      "measurementUncertaintyPixels": 15
+    },
+    {
+      "image": "frame-01",
+      "source": "animations/hero-01/front3q/idle/source/frame-01-v1.png",
+      "sourceSha256": "557bf71581d4212e8431abe6e3e15229836a484f583dd9b06a4621e7d17b4a94",
+      "viewerLeftSole": [
+        525,
+        1202
+      ],
+      "viewerRightSole": [
+        885,
+        1192
+      ],
+      "measurementUncertaintyPixels": 15
+    },
+    {
+      "image": "frame-02",
+      "source": "animations/hero-01/front3q/idle/source/frame-02-v1.png",
+      "sourceSha256": "bfb7c5e00dc55cfa8b8247e52aee56a9ed1898db85415547c8da51ead2890a11",
+      "viewerLeftSole": [
+        525,
+        1203
+      ],
+      "viewerRightSole": [
+        895,
+        1194
+      ],
+      "measurementUncertaintyPixels": 15
+    },
+    {
+      "image": "frame-03",
+      "source": "animations/hero-01/front3q/idle/source/frame-03-v1.png",
+      "sourceSha256": "63825487c30d5a63c518d71eb51c2d76c671782a645756b374ee13a63e7c9738",
+      "viewerLeftSole": [
+        525,
+        1193
+      ],
+      "viewerRightSole": [
+        885,
+        1184
+      ],
+      "measurementUncertaintyPixels": 15
+    },
+    {
+      "image": "frame-04",
+      "source": "animations/hero-01/front3q/idle/source/frame-04-v1.png",
+      "sourceSha256": "37d29d059c7235c7e34db91a3ab63866459771e2921dedfac3de0c293007cf04",
+      "viewerLeftSole": [
+        525,
+        1204
+      ],
+      "viewerRightSole": [
+        895,
+        1195
+      ],
+      "measurementUncertaintyPixels": 15
+    }
+  ],
+  "internalOpinion": "Boot soles stay within roughly15px vertically and10px horizontally of the master support observations. Sleeve/hem, sword angle, face and ribbon details differ between independent drawings; loop seam and natural breathing/blink pacing await user review.",
+  "warnings": [
+    {
+      "id": "manual_root_pending_user_review",
+      "detail": "Root[755,1235] is suggested from this hero01 master/current sources only; user visual and cross-action/Unity alignment review remain required."
+    },
+    {
+      "id": "idle_native_pose_registration_pending_user_review",
+      "detail": "Boot soles stay within roughly15px vertically and10px horizontally of the master support observations. Sleeve/hem, sword angle, face and ribbon details differ between independent drawings; loop seam and natural breathing/blink pacing await user review."
+    }
+  ],
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

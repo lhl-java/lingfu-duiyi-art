@@ -12,7 +12,7 @@
       "path": "art/characters/npc-03-happy-v1.png",
       "sha256": "6971544d9a02239c1e1b1932193caf15ffda7311abe176aa2f4f3b1baca3fa44",
       "generationRecord": "art/characters/npc-03-happy-v1.png.generation.json",
-      "generationRecordSha256": "4fc85827ec76e9982b79fcbc41dc4a58bbe8189cb58d0335975c4538eb48970c"
+      "generationRecordSha256": "9a84c8eb197e521467661e55824834339d6ffb18075624a65e82dfd1583a8f43"
     }
   ],
   "sourceNativeSize": [
@@ -52,12 +52,28 @@
       64
     ]
   },
-  "artAcceptance": "candidate_pending_user_review",
+  "artAcceptance": "accepted",
   "userReviewConfirmed": false,
   "warnings": [
     "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
     "Expression redraw identity, facial scale, object shape and state-to-state registration await user review. One fixed full-canvas transform is used, without per-state bbox fitting.",
     "Static portrait states do not complete character animation; Unity integration is not performed."
   ],
-  "unityValidation": "not_started"
+  "unityValidation": "not_started",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "evidence": "records/user-reviews/20261128/npc-03-happy.json",
+    "evidenceSha256": "169a92691bc09f0b13481dff27141eb1c412f798e8ede6cd198a6752e4ff6451",
+    "quote": "审核通过",
+    "observedAt": "2026-11-28T13:18:26.829066+00:00",
+    "candidate": {
+      "path": "delivery/characters/npc-03/portrait--happy.png",
+      "sha256": "20b921cf1e7331fb146b8d8328f4fc1cbb2873d585ba67565b6ff6d78e429ef5"
+    },
+    "scope": "these_static_NPC_portrait_or_pack_states_only"
+  },
+  "userVisualReviewPending": false,
+  "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity"
 }

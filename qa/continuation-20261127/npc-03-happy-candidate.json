@@ -34,8 +34,22 @@
     64
   ],
   "sharedTransform": true,
-  "userVisualReviewStatus": "pending",
-  "artAcceptance": "candidate_pending_user_review",
+  "userVisualReviewStatus": "confirmed",
+  "artAcceptance": "accepted",
   "checkScope": "Source hashes, RGBA, native size, transparent margins and fixed transform only; no visual approval.",
-  "allGameArtComplete": false
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "evidence": "records/user-reviews/20261128/npc-03-happy.json",
+    "evidenceSha256": "169a92691bc09f0b13481dff27141eb1c412f798e8ede6cd198a6752e4ff6451",
+    "quote": "审核通过",
+    "observedAt": "2026-11-28T13:18:26.829066+00:00",
+    "candidate": {
+      "path": "delivery/characters/npc-03/portrait--happy.png",
+      "sha256": "20b921cf1e7331fb146b8d8328f4fc1cbb2873d585ba67565b6ff6d78e429ef5"
+    },
+    "scope": "these_static_NPC_portrait_or_pack_states_only"
+  }
 }

@@ -12,7 +12,7 @@
       "path": "art/characters/npc-03-concerned-v1.png",
       "sha256": "1ee98e268dd4434a1cc72b425435c171a49ce2db69086f9040c6bf647a6b4602",
       "generationRecord": "art/characters/npc-03-concerned-v1.png.generation.json",
-      "generationRecordSha256": "db3aa0317090380dcaa0704879d76a1b33364d6b8cd7e50361df5c06fea7c71f"
+      "generationRecordSha256": "4c59bb187357f859cca6e05cd0023942aac94777066861e5290bc105137b0f86"
     }
   ],
   "sourceNativeSize": [
@@ -52,12 +52,28 @@
       70
     ]
   },
-  "artAcceptance": "candidate_pending_user_review",
+  "artAcceptance": "accepted",
   "userReviewConfirmed": false,
   "warnings": [
     "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
     "Expression redraw identity, facial scale, object shape and state-to-state registration await user review. One fixed full-canvas transform is used, without per-state bbox fitting.",
     "Static portrait states do not complete character animation; Unity integration is not performed."
   ],
-  "unityValidation": "not_started"
+  "unityValidation": "not_started",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "evidence": "records/user-reviews/20261128/npc-03-concerned.json",
+    "evidenceSha256": "d389327dbddb8ff35232fc5d8ff3fff5f699e8f9fbbeb0e4c5a8e417443d7c1b",
+    "quote": "审核通过",
+    "observedAt": "2026-11-28T13:18:26.829066+00:00",
+    "candidate": {
+      "path": "delivery/characters/npc-03/portrait--concerned.png",
+      "sha256": "5c596aa11e59d1e390a1d7a342c1003112fee7f5b93cd8eed0316a677aeb15a4"
+    },
+    "scope": "these_static_NPC_portrait_or_pack_states_only"
+  },
+  "userVisualReviewPending": false,
+  "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity"
 }

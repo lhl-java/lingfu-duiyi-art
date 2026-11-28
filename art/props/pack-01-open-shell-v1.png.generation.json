@@ -106,9 +106,36 @@
     ]
   },
   "nativePixelsUnscaled": true,
-  "acceptance": "candidate_pending_user_review",
+  "acceptance": "accepted_static_use_case_visual_scope",
   "userReview": {
-    "status": "not_confirmed"
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "evidence": "records/user-reviews/20261128/pack-01-open_shell.json",
+    "evidenceSha256": "ad8d93b10814633f89f38d2fa1cf574d32f0472884a746be737c4896ab783b7e",
+    "quote": "审核通过",
+    "observedAt": "2026-11-28T13:18:26.829066+00:00",
+    "candidate": {
+      "path": "delivery/packs/pack-01--open_shell.png",
+      "sha256": "0e9dc7916a140f9e8d2224786aface3edab99e756f6ce3da9f81511213379f53"
+    },
+    "scope": "these_static_NPC_portrait_or_pack_states_only"
   },
-  "unverifiedReason": "Host image tool exposes no model, quality or native-size selector; unknown fields are not inferred from prompt."
+  "unverifiedReason": "Host image tool exposes no model, quality or native-size selector; unknown fields are not inferred from prompt.",
+  "userVisualReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "evidence": "records/user-reviews/20261128/pack-01-open_shell.json",
+    "evidenceSha256": "ad8d93b10814633f89f38d2fa1cf574d32f0472884a746be737c4896ab783b7e",
+    "quote": "审核通过",
+    "observedAt": "2026-11-28T13:18:26.829066+00:00",
+    "candidate": {
+      "path": "delivery/packs/pack-01--open_shell.png",
+      "sha256": "0e9dc7916a140f9e8d2224786aface3edab99e756f6ce3da9f81511213379f53"
+    },
+    "scope": "these_static_NPC_portrait_or_pack_states_only"
+  },
+  "userVisualReviewPending": false,
+  "acceptanceScope": "static_NPC_portrait_or_pack_state_only_not_motion_FX_UI_or_Unity"
 }

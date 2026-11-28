@@ -13,12 +13,26 @@
       "previews": [
         "qa/continuation-20261127/pack-04-sealed-light-dark.png"
       ],
-      "status": "candidate_pending_user_review",
+      "status": "accepted",
       "warnings": [
         "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
         "Open-shell redraw changes local body/ornament pixels; state-to-state geometry and registration await user review. One fixed source transform is used; no bbox recentering.",
         "Static sealed/open-shell prop states do not complete pack-opening motion or FX."
-      ]
+      ],
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "evidence": "records/user-reviews/20261128/pack-04-sealed.json",
+        "evidenceSha256": "936bf441aa7b4c44d106f1e398c09769facf25d4a4acf8b7711429441af0658e",
+        "quote": "审核通过",
+        "observedAt": "2026-11-28T13:18:26.829066+00:00",
+        "candidate": {
+          "path": "delivery/packs/pack-04--sealed.png",
+          "sha256": "fe65661e1aed1b0f570fedae2c72a4b26dc8154d7bfa2acb9dcf8cc31ff36477"
+        },
+        "scope": "these_static_NPC_portrait_or_pack_states_only"
+      }
     },
     {
       "id": "pack-04::open_shell",
@@ -30,12 +44,26 @@
       "previews": [
         "qa/continuation-20261127/pack-04-open_shell-light-dark.png"
       ],
-      "status": "candidate_pending_user_review",
+      "status": "accepted",
       "warnings": [
         "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
         "Open-shell redraw changes local body/ornament pixels; state-to-state geometry and registration await user review. One fixed source transform is used; no bbox recentering.",
         "Static sealed/open-shell prop states do not complete pack-opening motion or FX."
-      ]
+      ],
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "evidence": "records/user-reviews/20261128/pack-04-open_shell.json",
+        "evidenceSha256": "6fb93585db1531d39fb9ce51e5cea50120ca7b4134e408540b16ffd9add803bd",
+        "quote": "审核通过",
+        "observedAt": "2026-11-28T13:18:26.829066+00:00",
+        "candidate": {
+          "path": "delivery/packs/pack-04--open_shell.png",
+          "sha256": "e2718cae2838bfc8394ec97e41734137cdeb4bc818abaa6da42b27f12de05fad"
+        },
+        "scope": "these_static_NPC_portrait_or_pack_states_only"
+      }
     }
   ],
   "sourceGenerationRecords": [
@@ -48,8 +76,8 @@
   ],
   "sourceScale": 0.6124401913875598,
   "sharedTransform": true,
-  "userVisualReviewStatus": "pending",
-  "artAcceptance": "candidate_pending_user_review",
+  "userVisualReviewStatus": "confirmed",
+  "artAcceptance": "accepted",
   "checkScope": "Source hashes, RGBA, native size, clear alpha margins and fixed transform only; no visual approval.",
   "allGameArtComplete": false
 }

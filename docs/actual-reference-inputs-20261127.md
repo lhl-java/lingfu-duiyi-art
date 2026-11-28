@@ -1006,6 +1006,99 @@
 - 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted material direction; no UI
 - 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded form/material finishing direction; no UI
 
+## animations/collectible-f01-minion-02/front3q/idle/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/idle/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f01-minion-02-idle-frame-02-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — exact approved identity and outfit/sword hand ownership authority
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\idle\source\frame-01-v1.png` — actual idle-frame1 candidate for matching baseline stance, body scale and canvas registration; not visually approved
+
+## animations/collectible-f01-minion-02/front3q/idle/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/idle/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f01-minion-02-idle-frame-03-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — exact approved identity and outfit/sword hand ownership authority
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\idle\source\frame-01-v1.png` — actual idle-frame1 candidate for matching baseline stance, body scale and canvas registration; not visually approved
+
+## animations/collectible-f01-minion-02/front3q/idle/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/idle/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f01-minion-02-idle-frame-04-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — exact approved identity and outfit/sword hand ownership authority
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\idle\source\frame-01-v1.png` — actual idle-frame1 candidate for matching baseline stance, body scale and canvas registration; not visually approved
+
+## animations/hero-01/front3q/cast/source/frame-01-v1.png
+
+来源：`animations/hero-01/front3q/cast/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-cast/frame-01-prepare-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/cast/source/frame-02-v1.png
+
+来源：`animations/hero-01/front3q/cast/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-cast/frame-02-gather-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/cast/source/frame-03-v1.png
+
+来源：`animations/hero-01/front3q/cast/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-cast/frame-03-intensify-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/cast/source/frame-04-v1.png
+
+来源：`animations/hero-01/front3q/cast/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-cast/frame-04-release-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/cast/source/frame-05-v1.png
+
+来源：`animations/hero-01/front3q/cast/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-cast/frame-05-follow-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/cast/source/frame-06-v1.png
+
+来源：`animations/hero-01/front3q/cast/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-cast/frame-06-settle-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/defeat/source/frame-01-v1.png
+
+来源：`animations/hero-01/front3q/defeat/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-defeat/frame-01-react-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/defeat/source/frame-02-v1.png
+
+来源：`animations/hero-01/front3q/defeat/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-defeat/frame-02-sag-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/defeat/source/frame-03-v1.png
+
+来源：`animations/hero-01/front3q/defeat/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-defeat/frame-03-bend-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
 ## animations/hero-01/front3q/defeat/source/frame-04-v1.png
 
 来源：`animations/hero-01/front3q/defeat/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-defeat/frame-04-kneel-v1.txt`。
@@ -1014,9 +1107,73 @@
 - 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
 - 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
 
+## animations/hero-01/front3q/defeat/source/frame-05-v1.png
+
+来源：`animations/hero-01/front3q/defeat/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-defeat/frame-05-settle-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
 ## animations/hero-01/front3q/defeat/source/frame-06-v1.png
 
 来源：`animations/hero-01/front3q/defeat/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-defeat/frame-06-hold-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/enter/source/frame-01-v1.png
+
+来源：`animations/hero-01/front3q/enter/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-enter/frame-01-approach-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/enter/source/frame-02-v1.png
+
+来源：`animations/hero-01/front3q/enter/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-enter/frame-02-land-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/enter/source/frame-03-v1.png
+
+来源：`animations/hero-01/front3q/enter/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-enter/frame-03-compress-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/enter/source/frame-04-v1.png
+
+来源：`animations/hero-01/front3q/enter/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-enter/frame-04-rise-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/enter/source/frame-05-v1.png
+
+来源：`animations/hero-01/front3q/enter/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-enter/frame-05-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/enter/source/frame-06-v1.png
+
+来源：`animations/hero-01/front3q/enter/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-enter/frame-06-settle-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/idle/source/frame-01-v1.png
+
+来源：`animations/hero-01/front3q/idle/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-idle/frame-01-neutral-v1.txt`。
 
 - 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
 - 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
@@ -1046,9 +1203,41 @@
 - 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
 - 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
 
+## animations/hero-01/front3q/victory/source/frame-01-v1.png
+
+来源：`animations/hero-01/front3q/victory/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-victory/frame-01-react-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
 ## animations/hero-01/front3q/victory/source/frame-02-v1.png
 
 来源：`animations/hero-01/front3q/victory/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-victory/frame-02-lift-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/victory/source/frame-03-v1.png
+
+来源：`animations/hero-01/front3q/victory/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-victory/frame-03-celebrate-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/victory/source/frame-04-v1.png
+
+来源：`animations/hero-01/front3q/victory/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-victory/frame-04-acknowledge-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/victory/source/frame-05-v1.png
+
+来源：`animations/hero-01/front3q/victory/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-victory/frame-05-lower-v1.txt`。
 
 - 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
 - 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
