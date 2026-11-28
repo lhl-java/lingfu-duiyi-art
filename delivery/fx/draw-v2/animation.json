@@ -1,0 +1,223 @@
+{
+  "assetId": "fx-001",
+  "name": "抽牌云气",
+  "category": "fx-sequence",
+  "artSource": "host_image",
+  "source": {
+    "path": "art/fx/fx-001-sheet-v2.png",
+    "sha256": "d04880b1a4f8877ca89180b63f2526a6da5392bbd3855568e73e8537330821bb",
+    "generationRecord": "art/fx/fx-001-sheet-v2.png.generation.json",
+    "generationRecordSha256": "2b94be63f8d5d5f2cf17ca5c82ffad5a2b8753f5b63b67156ce5680d83601ceb"
+  },
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "nativeCellCanvas": [
+    627,
+    627
+  ],
+  "atlas": "delivery/fx/draw-v2/atlas.png",
+  "atlasSha256": "17cd2cf7d0c06b710bd6327a85ba4aef507a79d47731289a290fba7c91251e92",
+  "atlasCanvas": [
+    1024,
+    1024
+  ],
+  "sliceMap": "delivery/fx/draw-v2/atlas.json",
+  "frameCanvas": [
+    500,
+    500
+  ],
+  "frameCount": 4,
+  "frames": [
+    {
+      "file": "delivery/fx/draw-v2/frames/frame-01.png",
+      "sha256": "e7d284331fe6c50cb22693500fe7c47737c09544628305e06ba5da18af633c9d",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 0,
+      "phase": "draw_flow_quarter0",
+      "durationMs": 240,
+      "atlasRectTopLeft": [
+        8,
+        8,
+        500,
+        500
+      ],
+      "sourceBox": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "sourceRectXYWH": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 88
+    },
+    {
+      "file": "delivery/fx/draw-v2/frames/frame-02.png",
+      "sha256": "fc4059d52db951d1e21523b6b93d374cb50e58b5458670c2926b634207426145",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 1,
+      "phase": "draw_flow_quarter1",
+      "durationMs": 240,
+      "atlasRectTopLeft": [
+        516,
+        8,
+        500,
+        500
+      ],
+      "sourceBox": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "sourceRectXYWH": [
+        627,
+        0,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 88
+    },
+    {
+      "file": "delivery/fx/draw-v2/frames/frame-03.png",
+      "sha256": "6d05075e90ebaf9d704f7d8736a825ce90716f802406d096a1b66eca72323f01",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 2,
+      "phase": "draw_flow_quarter2",
+      "durationMs": 240,
+      "atlasRectTopLeft": [
+        8,
+        516,
+        500,
+        500
+      ],
+      "sourceBox": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "sourceRectXYWH": [
+        0,
+        627,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 110
+    },
+    {
+      "file": "delivery/fx/draw-v2/frames/frame-04.png",
+      "sha256": "ac9b53030bd56e9dd8e53d9ecc4e43f9a6ea35a304613ce9d6e9f8939e82877c",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 3,
+      "phase": "draw_flow_quarter3",
+      "durationMs": 240,
+      "atlasRectTopLeft": [
+        516,
+        516,
+        500,
+        500
+      ],
+      "sourceBox": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "sourceRectXYWH": [
+        627,
+        627,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 105
+    }
+  ],
+  "durationsMs": [
+    240,
+    240,
+    240,
+    240
+  ],
+  "totalDurationMs": 960,
+  "loop": true,
+  "designLoopRequired": true,
+  "loopDesignFlagMatched": true,
+  "loopContractResolved": false,
+  "loopSeamUserReview": "pending",
+  "loopGeometryObservation": {
+    "visibleAlphaThresholdExclusive": 8,
+    "envelopeCentersNativePixels": [
+      [
+        346.0,
+        354.0
+      ],
+      [
+        290.5,
+        362.5
+      ],
+      [
+        336.0,
+        285.0
+      ],
+      [
+        302.0,
+        283.0
+      ]
+    ],
+    "envelopeCenterSpanNativePixels": [
+      55.5,
+      79.5
+    ],
+    "visiblePixelCounts": [
+      75774,
+      79431,
+      77106,
+      79473
+    ],
+    "originalPlacementPreserved": true,
+    "automaticSmoothnessAcceptance": false,
+    "phase4ToPhase1UserReview": "pending"
+  },
+  "blend": "alpha",
+  "pivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "coordinateOrigin": "top-left",
+  "preview": {
+    "light": "delivery/fx/draw-v2/previews/fx-001-light-256.gif",
+    "dark": "delivery/fx/draw-v2/previews/fx-001-dark-256.gif"
+  },
+  "contactSheet": "delivery/fx/draw-v2/previews/contact-light-dark.png",
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Four independently painted cyclic phases are proposed; user review of all transitions including phase4-to-phase1 remains pending. No reversed or duplicated frames were added.",
+    "Loop geometry observation: visible-alpha envelope center span is 55.5px horizontally and 79.5px vertically at native-cell scale; original placement is preserved and phase4-to-phase1 motion remains pending user review.",
+    "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+  ],
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

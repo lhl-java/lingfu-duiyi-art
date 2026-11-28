@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "entityId": "collectible-neutral-minion-02",
+  "assetId": "master-collectible-neutral-minion-02",
+  "name": "桃花狸",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "internalReviewAt": "2026-11-27T22:00:07.980653+00:00",
+  "source": "art/characters/collectible-neutral-minion-02-master-v1.png",
+  "sourceSha256": "ce7194e8fb8f12f282209ca8df09edf19945156525c0a11201301a36c6b8625f",
+  "file": "delivery/characters/collectible-neutral-minion-02/master.png",
+  "sha256": "ad6fb9f43a5e4fc037d0e981a357dd20adc1a1e4e1b248cbd7ecf9238762e052",
+  "generationRecord": "art/characters/collectible-neutral-minion-02-master-v1.png.generation.json",
+  "stageRecord": "qa/continuation-20261127/collectible-neutral-minion-02-master.json",
+  "processingRecord": "delivery/characters/collectible-neutral-minion-02/master.png.processing.json",
+  "sourceNativeSize": [
+    1254,
+    1254
+  ],
+  "canvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "upscaled": false,
+  "internalProductionOpinion": {
+    "authority": "Internal file-based production self-check only; user review is unconfirmed and no final acceptance is granted.",
+    "identity": "橙白狸猫、琥珀大眼、粉鼻、耳侧桃花与叶、玉绿金边铃铛和围颈蝴蝶结、橙尾白尖均保留。",
+    "anatomy": "自然坐姿，两只前爪并排、后肢随坐姿遮挡，单尾绕到前景；无多尾或人手。",
+    "lightDark": "实际查看512与256明暗预览，主体轮廓完整，未见大块实色环境或假棋盘格；未裁边拟合或修改原生Alpha。",
+    "smallSize": "256预览中橙白脸、耳饰、绿铃和完整卷尾可辨，需用户确认整体画幅偏满。"
+  },
+  "previews": [
+    {
+      "file": "qa/continuation-20261127/collectible-neutral-minion-02-master-light-dark.png",
+      "sha256": "019451e2ad911728b0a60dc87ccc017f0e0b25db46894199d91f9806ca31e1a2",
+      "actuallyViewedForInternalCheck": true
+    },
+    {
+      "file": "qa/continuation-20261127/collectible-neutral-minion-02-master-256-light-dark.png",
+      "sha256": "5d855289e0c63d20f4111af339f4ab3df372666578023c0c490a1c3b8f9c74ed",
+      "actuallyViewedForInternalCheck": true
+    }
+  ],
+  "technicalChecks": {
+    "nativeRGBAAndMinimum1024": true,
+    "sourceRegionByteIdentical": true,
+    "sourceVisibleBBox": [
+      163,
+      66,
+      1053,
+      1203
+    ],
+    "nativeMarginsLTRBPixels": [
+      163,
+      66,
+      201,
+      51
+    ],
+    "visibleSourceWidthFraction": 0.7097288676236044,
+    "visibleSourceHeightFraction": 0.9066985645933014,
+    "requestedMaximum76PercentAnd12PercentMarginsMet": false
+  },
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+  ],
+  "framingNote": "The prompt requested at most76% width/height and12% margins. Actual fractions/margins above are measured; composition targets may not be met despite complete uncut silhouette. No upscaling/cropping/padding claim repairs a source framing target. User review pending.",
+  "actualModel": null,
+  "actualQuality": null,
+  "route": "builtin",
+  "art_source": "host_image",
+  "callId": "exec-52b9f2b9-8a1a-4c95-be0a-5adb9ecfd8d6",
+  "estimateUsd": null,
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "unityValidation": "not_started",
+  "userReviewChecklist": [
+    "确认物种、脸部配色及所有附着物与原卡身份一致。",
+    "查看512/256明暗底的轮廓、肢体遮挡、尾/翼/符件完整性与透明边。",
+    "确认实际画幅大小和留白；本静态母图不完成任何角色动作。"
+  ]
+}

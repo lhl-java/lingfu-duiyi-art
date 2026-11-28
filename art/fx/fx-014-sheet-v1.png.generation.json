@@ -1,0 +1,91 @@
+{
+  "file": "art/fx/fx-014-sheet-v1.png",
+  "sha256": "526c43189e752590d75d38725a03296708583d19b2ba378272310468a486be76",
+  "generatedAt": "2026-11-27T23:30:05+00:00",
+  "generatedAtEvidence": "tool_invocation_start_time_UTC_not_service_completion_time",
+  "recordedAt": "2026-11-27T23:35:34.351628+00:00",
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "format": "PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "artSource": "host_image",
+  "operation": "host_image_generation",
+  "actualModel": null,
+  "actualQuality": null,
+  "actualToolCallId": null,
+  "localInvocationId": "fx014-host-20261127-01",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "submittedParameters": {
+    "prompt": "Use case: stylized-concept. ONE transparent2x2 temporal FX sheet for 灵符对弈, fx-014 封术, four independent evolving frames of a spell-sealing application, one-shot.\nImage1 accepted ordinary-hitFX sheet supplies fine jade/ivory/warmgold painted material and framing only; image2 mailUI and image3 teamUI bind Daoist chibi hand-painted style. No copying interface, labels or characters.\nSame local center and perspective in all cells. Row-major: phase1 one thin short ivory-gold curled stroke converges on a tiny vermilion magical point; phase2 two opposing jade/ivory ruyi ribbons wrap inward toward that point, with a delicate warmgold arc around it; phase3 the ribbons briefly tighten into a small closed oval magical band with an EMPTY center and a single restrained amber glint, communicating suppressed spell energy; phase4 the band breaks into three dim isolated jade curls and two tiny warmgold flecks. Each frame is a freshly painted temporal silhouette, not a resized/copied icon or reversed sequence. No literal writing, paper talisman, rune, padlock, chain, prohibition slash, physical object, character or scene.\nSquare native1254x1254 or larger, exact2columns x2rows, four equal self-contained quadrants, chronological row-major. All paint/glow/particles within central60percent of each cell, at least80native pixels transparent clearance to every edge at1254size. No crossing center dividers, grid, visible borders, letters or numbers. Refined HD Daoist chibi gameFX, ivory/palejade/warmgold with a tiny vermilion accent. True RGBA transparent empty canvas/gutters, no white/gray background veil, opaque backdrop or fakecheckerboard. Soft LOCAL alpha edges only; no floor/shadow, UI, watermark, photorealism, pixelart or plastic3D.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\fx\\fx-006-sheet-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png"
+    ],
+    "transparent_background": true,
+    "model": null,
+    "quality": null
+  },
+  "prompt": "prompts/continuation-20261127/fx-014-sheet-v1.txt",
+  "promptSha256": "8dc5cf04d77d60fdf6c026074e998d61f99d3afec0da7d473225e18fcce49ed8",
+  "references": [
+    {
+      "path": "art/fx/fx-006-sheet-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\fx\\fx-006-sheet-v1.png",
+      "sha256": "300288444d238b91909e83845ff12e14e26360642ee6eba907935a9f2655c7a9",
+      "role": "accepted FX rendering and 2x2 framing"
+    },
+    {
+      "path": "references/art/mail-ui.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "role": "supporting accepted FX or binding Daoist style; exact role in prompt"
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "role": "supporting accepted FX or binding Daoist style; exact role in prompt"
+    }
+  ],
+  "nativePixelsUnscaled": true,
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "fullyTransparentPixels": 1200712
+  },
+  "evidence": {
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a1ce06-85c1-7603-8517-8f27448a3df9\\exec-ca297a37-ade0-4902-a729-79de6c5842b9.png",
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a1ce06-85c1-7603-8517-8f27448a3df9 as C:\\Users\\luyua\\.codex\\generated_images\\01a1ce06-85c1-7603-8517-8f27448a3df9\\exec-ca297a37-ade0-4902-a729-79de6c5842b9.png by default.",
+    "imageMetadataKeys": [],
+    "returnedModelOrQuality": false
+  },
+  "unverifiedReason": "Host tool exposes no model/quality selector or disclosed model/quality metadata.",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false
+}

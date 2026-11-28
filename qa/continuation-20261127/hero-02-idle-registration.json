@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "entityId": "hero-02",
+  "actionId": "idle",
+  "recordedAt": "2026-11-27T18:53:49.997088+00:00",
+  "masterFile": "delivery/characters/hero-02/master.png",
+  "masterSha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+  "method": "Manual file observation of the accepted master and four actual idle source images with1:1 native boot crops and50px source-coordinate grid. No hurt candidate used for image identity, no automatic alpha-bbox baseline and no another-entity root.",
+  "measurementImage": "qa/continuation-20261127/hero-02-idle-feet-measurement.png",
+  "measurementImageSha256": "306e1bff195345971ca3ae6e07fac247785e471249f66a94c5b61a0b2dd6daea",
+  "measurementCropRect": [
+    250,
+    1000,
+    700,
+    254
+  ],
+  "measurementPixelScale": 1,
+  "coordinateOrigin": "top-left",
+  "units": "pixels",
+  "sourceCanvas": [
+    1254,
+    1254
+  ],
+  "sourceAnchorTopLeft": [
+    645,
+    1205
+  ],
+  "anchorTopLeft": [
+    690,
+    1250
+  ],
+  "anchorMeaning": "Stable stance-center suggestion from this accepted hero02 master support midpoint and current idle source observations. Every frame uses the same root and same padding.",
+  "sourceToOutputOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "perFrameRegistrationShift": [
+    0,
+    0
+  ],
+  "perFrameBboxFit": false,
+  "perFrameRescaling": false,
+  "approximateManualSolePoints": [
+    {
+      "image": "master",
+      "viewerLeftSole": [
+        473,
+        1210
+      ],
+      "viewerRightSole": [
+        825,
+        1198
+      ],
+      "measurementUncertaintyPixels": 10
+    },
+    {
+      "image": "frame-01",
+      "viewerLeftSole": [
+        470,
+        1215
+      ],
+      "viewerRightSole": [
+        825,
+        1203
+      ],
+      "measurementUncertaintyPixels": 10
+    },
+    {
+      "image": "frame-02",
+      "viewerLeftSole": [
+        474,
+        1215
+      ],
+      "viewerRightSole": [
+        825,
+        1202
+      ],
+      "measurementUncertaintyPixels": 10
+    },
+    {
+      "image": "frame-03",
+      "viewerLeftSole": [
+        473,
+        1217
+      ],
+      "viewerRightSole": [
+        825,
+        1202
+      ],
+      "measurementUncertaintyPixels": 10
+    },
+    {
+      "image": "frame-04",
+      "viewerLeftSole": [
+        472,
+        1216
+      ],
+      "viewerRightSole": [
+        825,
+        1202
+      ],
+      "measurementUncertaintyPixels": 10
+    }
+  ],
+  "internalOpinion": "Both planted boots and lower-body stance remain close across all four idle drawings; approximate sole point differences stay within the10px manual observation uncertainty. No automatic alignment or scaling was used to conceal native rendering changes.",
+  "warnings": [
+    {
+      "id": "manual_root_pending_user_review",
+      "detail": "Root[690,1250] is a manual hero02 stance suggestion from accepted master and current idle drawings; user loop review and Unity verification remain required."
+    },
+    {
+      "id": "idle_loop_continuity_pending_user_review",
+      "detail": "Four independent AI drawings can differ in face, cloth and accessory detail even with stable boots. Breathing subtlety and frame4-to1 loop seam have not been approved by a user or GUI playback review."
+    }
+  ],
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

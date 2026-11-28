@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "entityId": "collectible-neutral-minion-07",
+  "assetId": "master-collectible-neutral-minion-07",
+  "name": "云朵绵羊",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "internalReviewAt": "2026-11-28T00:27:12.119531+00:00",
+  "source": "art/characters/collectible-neutral-minion-07-master-v1.png",
+  "sourceSha256": "60de08325804b966620294b5ff928fc96eee8bc42b885e5eb41c51f2f90fbc24",
+  "file": "delivery/characters/collectible-neutral-minion-07/master.png",
+  "sha256": "bf0ef0314a5b8fda1f350445881658ab6becde7773fa482a44f0866d0426d1ed",
+  "generationRecord": "art/characters/collectible-neutral-minion-07-master-v1.png.generation.json",
+  "stageRecord": "qa/continuation-20261127/collectible-neutral-minion-07-master.json",
+  "processingRecord": "delivery/characters/collectible-neutral-minion-07/master.png.processing.json",
+  "sourceNativeSize": [
+    1254,
+    1254
+  ],
+  "canvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "upscaled": false,
+  "internalProductionOpinion": {
+    "authority": "Internal static-file production opinion only; not user/final approval.",
+    "identity": "与本项正式卡身份比对：保留乳白卷云羊毛、珊瑚耳内和鼻头、棕金双眼、两只玉绿弯角及金云角座；红编绳、玉珠和正面玉金铃铛完整，外部云尾及场景未带入。",
+    "anatomy": "整张原生图与两档预览均实看：四条短腿分别以四个深褐分瓣蹄着地，未见额外腿或蹄；两耳、两角和卷毛尾部清楚。铃铛只悬于胸前，不与前腿混合。",
+    "lightDark": "Actually viewed512/256 light/dark preview files; no opaque environment block observed. Source RGBA preserved, no bbox fitting or upscaling. User alpha/framing review remains pending.",
+    "smallSize": "512和256明暗底均实看：四蹄及脸部轮廓能区分；256时卷毛小纹理合并，但玉角、红绳与金铃仍可识别。源图可见主体高度约80.6%，未达到提示要求的76%上限，完整边缘未裁断，用户需确认尺度。"
+  },
+  "previews": [
+    {
+      "file": "qa/continuation-20261127/collectible-neutral-minion-07-master-light-dark.png",
+      "sha256": "1e6b45930e6df87bb056de2e72fdb34ebae487d919e99e465b83f3644f897b99",
+      "actuallyViewedForInternalCheck": true
+    },
+    {
+      "file": "qa/continuation-20261127/collectible-neutral-minion-07-master-256-light-dark.png",
+      "sha256": "2ef71c189056430765ee27c7a658faeac3abf3d31aac07f2ea1d21982ba7fffd",
+      "actuallyViewedForInternalCheck": true
+    }
+  ],
+  "technicalChecks": {
+    "nativeRGBAAndMinimum1024": true,
+    "sourceRegionByteIdentical": true,
+    "sourceVisibleBBox": [
+      137,
+      137,
+      1088,
+      1148
+    ],
+    "nativeMarginsLTRBPixels": [
+      137,
+      137,
+      166,
+      106
+    ],
+    "visibleSourceWidthFraction": 0.7583732057416268,
+    "visibleSourceHeightFraction": 0.80622009569378,
+    "requestedMaximum76PercentAnd12PercentMarginsMet": false
+  },
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+  ],
+  "framingNote": "The prompt requested at most76% width/height and12% margins. Actual fractions/margins above are measured; composition targets may not be met despite complete uncut silhouette. No upscaling/cropping/padding claim repairs a source framing target. User review pending.",
+  "actualModel": null,
+  "actualQuality": null,
+  "route": "builtin",
+  "art_source": "host_image",
+  "callId": "exec-74f831e3-a7c9-4875-b746-f12b36d0679c",
+  "estimateUsd": null,
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "unityValidation": "not_started",
+  "userReviewChecklist": [
+    "确认物种、脸部配色及所有附着物与原卡身份一致。",
+    "查看512/256明暗底的轮廓、肢体遮挡、尾/翼/符件完整性与透明边。",
+    "确认实际画幅大小和留白；本静态母图不完成任何角色动作。"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "file": "art/scenes/board-01-background-v2.png",
+  "sha256": "97bc4d81e3e5534b7161aeb7f6fe35972a58eb4919c05ec09e2846ff20b271f3",
+  "width": 1672,
+  "height": 941,
+  "format": "PNG",
+  "mode": "RGB",
+  "imageMetadataKeys": [],
+  "colorEncoding": {
+    "iccPresent": false,
+    "sRGBChunkPresent": false,
+    "verified": false
+  },
+  "generatedAt": "2026-11-27T18:42:20.963552+00:00",
+  "generatedAtEvidence": "host_file_creation_time_not_service_timestamp",
+  "recordedAt": "2026-11-27T19:23:58.703557+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "art_source": "host_image",
+  "callId": "exec-b0de0bb5-14df-4736-af8a-9c87c3ea63b9",
+  "actualModel": null,
+  "actualQuality": null,
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "prompt": "prompts/continuation-20261127/board-01-background-v2.txt",
+  "promptSha256": "6c3b86dcc1c54e9564852acbd94fab9b7864bda2d215ad347574fee642bcea19",
+  "references": [
+    {
+      "path": "art/scenes/board-01-background-v1.png",
+      "role": "existing board scene/camera layout draft only; unaccepted native resolution",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-background-v1.png",
+      "sha256": "ecc5e55c6191b5108c77d6090dbab3becfb8877dec4130da8582aa5d982a59e5",
+      "inputImageIndex": 1
+    },
+    {
+      "path": "references/art/continuation-20261127/world-map-style.png",
+      "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png",
+      "role": "round architecture, natural environmental color and painting; no source UI/text/map labels",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+      "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+      "inputImageIndex": 2
+    },
+    {
+      "path": "references/art/mail-ui.png",
+      "role": "primary Daoist jade/ivory/gold hand-painted finish only; no UI or night lighting",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "inputImageIndex": 3
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "role": "primary round forms and controlled material/edge finish; no source UI/text",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "inputImageIndex": 4
+    }
+  ],
+  "submittedParameters": {
+    "prompt": "Use case: stylized-concept\nROLE/PURPOSE: A finished background layer ONLY for the original Daoist chibi card game 灵符对弈, board-01 天游道院, widescreen fixed duel tabletop, at least native 1920x1080, desired native 3840x2160. Output genuinely high native resolution, do not put a low resolution thumbnail on a large blank canvas.\nACTUAL INPUT REFERENCES: 1 is the existing board-01 scene layout/style draft to preserve its court and matching perspective; 2 is an environmental palette and round architectural painting reference, NOT its UI, island map geometry, labels or other game name; 3 and4 are this project's primary hand-painted jade/ivory/gold style references, not their text or UI.\nSUBJECT/VIEW: bright daytime Daoist mountain academy courtyard, fixed elevated close tabletop-like perspective. Calm enormous pale ivory stone rectangular court fills the lower 80%, broad continuous floor low-contrast texture. Distant soft jade mountains, waterfalls and tiny jade-tile pavilions occupy only the top 12% beyond a slim ivory balustrade. Far upper-left and upper-right rounded jade roof corners, gold finials. Restrained ornamental plants only extreme corners.\nLOCKS: keep same court orientation and light as image1; keep central rectangle x12%-88%,y19%-87% utterly clear, unmarked and flat so two rows of seven minion portraits, upper/lower heroes and hand fan can be separately drawn. This BACKGROUND layer must NOT contain the overlaid separate table rim, foreground branches or interactive props planned as other layers. No UI/card slots, cards, people, hero medallion, board grid, text, title, logo, symbols, taiji stamp, magic circle, central altar, central water or strong shadows across center. Fine seams and gentle stone variation acceptable but no busy ornament.\nART DIRECTION: refined high-definition hand-painted Chinese Daoist chibi, round architecture and cloud carvings, jade/teal greens, ivory light limestone, restrained warm-gold edges, soft sunlit rendering consistent with references. No plastic3D, pixel art or photorealism.\nTECHNICAL: native 16:9 landscape PNG, opaque entire background. No transparent margins, border, mockup sheet, letterbox, watermark or labels.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-background-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png"
+    ],
+    "transparent_background": false
+  },
+  "evidence": {
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a1ce02-2be3-75b3-8d63-064587a3876d\\exec-b0de0bb5-14df-4736-af8a-9c87c3ea63b9.png",
+    "resultId": "exec-b0de0bb5-14df-4736-af8a-9c87c3ea63b9",
+    "returnedFields": [
+      "image_url",
+      "output_hint"
+    ]
+  },
+  "nativePixelsUnscaled": true,
+  "acceptance": "candidate_pending_user_review",
+  "userReview": {
+    "status": "not_confirmed"
+  },
+  "unverifiedReason": "Host image tool exposes no model, quality or native-size selector; unknown fields are not inferred from prompt."
+}

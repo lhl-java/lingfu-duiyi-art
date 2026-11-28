@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "entityId": "hero-02",
+  "actionId": "hurt",
+  "recordedAt": "2026-11-27T18:24:08.503844+00:00",
+  "masterFile": "delivery/characters/hero-02/master.png",
+  "masterSha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+  "method": "Manual file observation of source master and each independently generated pose, assisted by a1:1 native-pixel boot crop with source-coordinate50px grid; not an automated alpha-bbox baseline and not another entity root.",
+  "measurementImage": "qa/continuation-20261127/hero-02-hurt-feet-measurement.png",
+  "measurementImageSha256": "7a11fc5d0a271d6c4edd50d80d3394c2c75b52a962f546ef26798f324d532b52",
+  "measurementCropRect": [
+    250,
+    1000,
+    700,
+    254
+  ],
+  "measurementPixelScale": 1,
+  "coordinateOrigin": "top-left",
+  "units": "pixels",
+  "sourceCanvas": [
+    1254,
+    1254
+  ],
+  "sourceAnchorTopLeft": [
+    645,
+    1205
+  ],
+  "anchorTopLeft": [
+    690,
+    1250
+  ],
+  "anchorMeaning": "One stable hero-02 stance-center/root suggestion based on the accepted master foot support midpoint; not a claim that each drawn sole is numerically coincident.",
+  "sourceToOutputOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "perFrameRegistrationShift": [
+    0,
+    0
+  ],
+  "perFrameBboxFit": false,
+  "perFrameRescaling": false,
+  "approximateManualSolePoints": [
+    {
+      "image": "master",
+      "viewerLeftSole": [
+        473,
+        1210
+      ],
+      "viewerRightSole": [
+        825,
+        1198
+      ],
+      "measurementUncertaintyPixels": 10
+    },
+    {
+      "image": "frame-01",
+      "viewerLeftSole": [
+        465,
+        1216
+      ],
+      "viewerRightSole": [
+        805,
+        1212
+      ],
+      "measurementUncertaintyPixels": 10
+    },
+    {
+      "image": "frame-02",
+      "viewerLeftSole": [
+        405,
+        1226
+      ],
+      "viewerRightSole": [
+        805,
+        1218
+      ],
+      "measurementUncertaintyPixels": 10
+    },
+    {
+      "image": "frame-03",
+      "viewerLeftSole": [
+        460,
+        1215
+      ],
+      "viewerRightSole": [
+        805,
+        1205
+      ],
+      "measurementUncertaintyPixels": 10
+    },
+    {
+      "image": "frame-04",
+      "viewerLeftSole": [
+        465,
+        1215
+      ],
+      "viewerRightSole": [
+        805,
+        1206
+      ],
+      "measurementUncertaintyPixels": 10
+    }
+  ],
+  "internalOpinion": "Talismans remain in the character right hand on viewer-left in every pose. Both whole boots are visible. The recoil pose flexes knees and places the viewer-left boot further left than the other poses; no programmatic foot snap or scale fitting was applied to conceal that change.",
+  "warnings": [
+    {
+      "id": "manual_root_pending_user_review",
+      "detail": "Root[690,1250] is a project-specific manual suggestion from hero-02 stance observations; user motion review and Unity verification are still required."
+    },
+    {
+      "id": "native_foot_placement_drift",
+      "detail": "Manual crop observation estimates recoil viewer-left boot about60px left of contact/recovery, with roughly10px sole-height change. Uniform source offset preserves this native change; user must judge grounded-motion continuity."
+    }
+  ],
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

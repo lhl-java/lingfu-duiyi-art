@@ -1,0 +1,1455 @@
+{
+  "recordedAt": "2026-11-28T07:24:57.496708+00:00",
+  "schema": "lingfu-duiyi.independent-master-group.v1",
+  "scope": "Only f02-13/14 and token-01,03..12 newly generated static masters; token02/historical assets unchanged.",
+  "route": "builtin image_gen.imagegen",
+  "model": null,
+  "quality": null,
+  "allReferenceImagesActuallyOpenedAndPassed": true,
+  "referenceCollagesUsed": false,
+  "acceptedCount": 0,
+  "candidateCount": 13,
+  "technicalErrors": [],
+  "userVisualReviewStatus": "pending",
+  "allGameArtComplete": false,
+  "assets": [
+    {
+      "entityId": "collectible-f02-minion-13",
+      "name": "天书守卷人·完整角色母图",
+      "source": "art/characters/collectible-f02-minion-13-master-v1.png",
+      "sourceSha256": "23e1f66b78f80783eed68f198e84364c4464ff4af4bdf0346eb4a06acce61e65",
+      "formalCandidate": "delivery/characters/collectible-f02-minion-13/master.png",
+      "formalSha256": "2bd08991ef673d21c7dbbd05fb5233daf0d842854930cf29e74c925722d231ec",
+      "qaRecord": "qa/continuation-20261127/collectible-f02-minion-13-master.json",
+      "prompt": "prompts/continuation-20261127/collectible-f02-minion-13-master-v1.txt",
+      "generationRecord": "art/characters/collectible-f02-minion-13-master-v1.png.generation.json",
+      "references": [
+        {
+          "path": "delivery/cards/art/collectible-f02-minion-13.png",
+          "role": "accepted card identity: white-haired scholar, round spectacles, braid, blossoms and jade pendant",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\collectible-f02-minion-13.png",
+          "sha256": "9cbed51bda68b787e27a87baae6e23a463ea45b36d5fe340aa73eb70e7f9e919",
+          "inputImageIndex": 1
+        },
+        {
+          "path": "art/characters/collectible-f02-minion-01-master-v1.png",
+          "role": "accepted same-faction full-body 2D craft and chibi proportions only",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f02-minion-01-master-v1.png",
+          "sha256": "95b1da2d09590ca2fe4a6b2fdd80d3bf24d81485bbb4b0c870c3e8ebfe306968",
+          "inputImageIndex": 2
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "primary jade/ivory/gold Daoist materials and painting; no UI copying",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "primary soft rounded forms and warm gold finish; no UI copying",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4
+        }
+      ],
+      "nativeCanvas": [
+        1254,
+        1254
+      ],
+      "formalCanvas": [
+        1344,
+        1344
+      ],
+      "sourceScale": 1,
+      "sourceAlpha": {
+        "thresholdExclusive": 0,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 1036828,
+        "fullyOpaquePixels": 663,
+        "partiallyTransparentPixels": 535025,
+        "bboxLTRBExclusive": [
+          0,
+          24,
+          1234,
+          1254
+        ],
+        "marginsLTRBPixels": [
+          0,
+          24,
+          20,
+          0
+        ]
+      },
+      "visibleSourceAlphaAbove8": {
+        "thresholdExclusive": 8,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 1036828,
+        "fullyOpaquePixels": 663,
+        "partiallyTransparentPixels": 535025,
+        "bboxLTRBExclusive": [
+          293,
+          29,
+          933,
+          1229
+        ],
+        "marginsLTRBPixels": [
+          293,
+          29,
+          321,
+          25
+        ]
+      },
+      "sourceAlphaLe8ResiduePixels": 20710,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Source alpha<=8 residue reaches a native canvas edge; all raw RGBA preserved without cleanup. Visible alpha>8 retains clear margins. Inspect native and light/dark previews before adoption."
+      ],
+      "internalObservation": "White braid, round spectacles, pendant cord grasp and compact scroll retained; two hands/two complete boots. Internal observation only.",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "technicalErrors": []
+    },
+    {
+      "entityId": "collectible-f02-minion-14",
+      "name": "紫府符宗·完整角色母图",
+      "source": "art/characters/collectible-f02-minion-14-master-v1.png",
+      "sourceSha256": "2c5f4688ee1264bf02d6b9317975d007c4bbb68334c3fe815400767a20847b00",
+      "formalCandidate": "delivery/characters/collectible-f02-minion-14/master.png",
+      "formalSha256": "69d601ae48b7e13450479972b52c0a74abc8efbfaf9c2fc006717b75054e034a",
+      "qaRecord": "qa/continuation-20261127/collectible-f02-minion-14-master.json",
+      "prompt": "prompts/continuation-20261127/collectible-f02-minion-14-master-v1.txt",
+      "generationRecord": "art/characters/collectible-f02-minion-14-master-v1.png.generation.json",
+      "references": [
+        {
+          "path": "delivery/cards/art/collectible-f02-minion-14.png",
+          "role": "accepted binding female grandmaster identity, white bun/crown, forehead mark, scroll and lion-finial jade seal",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\collectible-f02-minion-14.png",
+          "sha256": "215f57177de44c676454b2c0fcf2d70122be5466d04a83230a1db73bcd863589",
+          "inputImageIndex": 1
+        },
+        {
+          "path": "art/characters/collectible-f02-minion-01-master-v1.png",
+          "role": "accepted same-faction 2D craft/chibi proportions only, not identity",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f02-minion-01-master-v1.png",
+          "sha256": "95b1da2d09590ca2fe4a6b2fdd80d3bf24d81485bbb4b0c870c3e8ebfe306968",
+          "inputImageIndex": 2
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "primary jade ivory gold Daoist materials/paint finish, no UI",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "primary rounded forms and jade/gold detailing, no UI",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4
+        }
+      ],
+      "nativeCanvas": [
+        1254,
+        1254
+      ],
+      "formalCanvas": [
+        1344,
+        1344
+      ],
+      "sourceScale": 1,
+      "sourceAlpha": {
+        "thresholdExclusive": 0,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 925287,
+        "fullyOpaquePixels": 715,
+        "partiallyTransparentPixels": 646514,
+        "bboxLTRBExclusive": [
+          41,
+          18,
+          1228,
+          1238
+        ],
+        "marginsLTRBPixels": [
+          41,
+          18,
+          26,
+          16
+        ]
+      },
+      "visibleSourceAlphaAbove8": {
+        "thresholdExclusive": 8,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 925287,
+        "fullyOpaquePixels": 715,
+        "partiallyTransparentPixels": 646514,
+        "bboxLTRBExclusive": [
+          239,
+          20,
+          1008,
+          1234
+        ],
+        "marginsLTRBPixels": [
+          239,
+          20,
+          246,
+          20
+        ]
+      },
+      "sourceAlphaLe8ResiduePixels": 33429,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+      ],
+      "internalObservation": "White crown/bun, forehead ornament, partly opened scroll and palm-supported lion-finial seal retained; two hands/two boots. Internal observation only.",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "technicalErrors": []
+    },
+    {
+      "entityId": "token-01",
+      "name": "竹剑残影·完整角色母图",
+      "source": "art/characters/token-01-master-v1.png",
+      "sourceSha256": "e5d03023a3b629e685ccefd77e9ff4f0099a76b1a813df732a8d51a751db05aa",
+      "formalCandidate": "delivery/characters/token-01/master.png",
+      "formalSha256": "1a6f3ecb6bc7601e6a651b98005a799fe34042e2d693a0d10e8a9fa9d04c62d1",
+      "qaRecord": "qa/continuation-20261127/token-01-master.json",
+      "prompt": "prompts/continuation-20261127/token-01-master-v1.txt",
+      "generationRecord": "art/characters/token-01-master-v1.png.generation.json",
+      "references": [
+        {
+          "path": "delivery/cards/art/token-01.png",
+          "role": "accepted binding living bamboo sword identity, face, cloud arms, jade blade, tassel attachments",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\token-01.png",
+          "sha256": "d0fa0a77da50defbf48adb9d60f20c48c18f02c59fa59b5fd92395b277607b2c",
+          "inputImageIndex": 1
+        },
+        {
+          "path": "art/characters/token-02-master-v1.png",
+          "role": "accepted token category 2D painterly finish/rounded charm only, not paperhuman anatomy",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\token-02-master-v1.png",
+          "sha256": "7c0d988b513c29581708ee40d3df9b48751955c4fbaeaafd2bb11e0f3d5a7335",
+          "inputImageIndex": 2
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "primary jade ivory gold palette/materials and painted finish",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "primary soft rounded forms/gold craftsmanship, no UI",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4
+        }
+      ],
+      "nativeCanvas": [
+        1254,
+        1254
+      ],
+      "formalCanvas": [
+        1344,
+        1344
+      ],
+      "sourceScale": 1,
+      "sourceAlpha": {
+        "thresholdExclusive": 0,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 1211854,
+        "fullyOpaquePixels": 635,
+        "partiallyTransparentPixels": 360027,
+        "bboxLTRBExclusive": [
+          0,
+          19,
+          1234,
+          1228
+        ],
+        "marginsLTRBPixels": [
+          0,
+          19,
+          20,
+          26
+        ]
+      },
+      "visibleSourceAlphaAbove8": {
+        "thresholdExclusive": 8,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 1211854,
+        "fullyOpaquePixels": 635,
+        "partiallyTransparentPixels": 360027,
+        "bboxLTRBExclusive": [
+          136,
+          112,
+          1165,
+          1179
+        ],
+        "marginsLTRBPixels": [
+          136,
+          112,
+          89,
+          75
+        ]
+      },
+      "sourceAlphaLe8ResiduePixels": 38831,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Source alpha<=8 residue reaches a native canvas edge; all raw RGBA preserved without cleanup. Visible alpha>8 retains clear margins. Inspect native and light/dark previews before adoption."
+      ],
+      "internalObservation": "Single complete bamboo sword creature with two cloud arms and attached tassel; detached flight trails excluded. Internal observation only.",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "technicalErrors": []
+    },
+    {
+      "entityId": "token-03",
+      "name": "灵火团·完整角色母图",
+      "source": "art/characters/token-03-master-v1.png",
+      "sourceSha256": "58143a81ab05389b7bd9314f32efea9b3c2163f3d9ed91d4b3a7e786cfb4c4ee",
+      "formalCandidate": "delivery/characters/token-03/master.png",
+      "formalSha256": "2a1510d02dbb0f47d49a0f7495448f880040e19b72c03645537ea1b07e1574a4",
+      "qaRecord": "qa/continuation-20261127/token-03-master.json",
+      "prompt": "prompts/continuation-20261127/token-03-master-v1.txt",
+      "generationRecord": "art/characters/token-03-master-v1.png.generation.json",
+      "references": [
+        {
+          "path": "delivery/cards/art/token-03.png",
+          "role": "accepted binding flame-creature identity, face, intrinsic flame crest/body and jade belly core; exclude detached FX",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\token-03.png",
+          "sha256": "a1ffc65c527933a236c111af5a7fcae1c381184d13d25aecef0f6dd087167f58",
+          "inputImageIndex": 1
+        },
+        {
+          "path": "art/characters/token-02-master-v1.png",
+          "role": "accepted token category painterly finish and expressive chibi craft only, no paper anatomy",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\token-02-master-v1.png",
+          "sha256": "7c0d988b513c29581708ee40d3df9b48751955c4fbaeaafd2bb11e0f3d5a7335",
+          "inputImageIndex": 2
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "primary jade/ivory/gold Daoist material palette and controlled painting",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "primary soft rounded forms and finished painting, no UI",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4
+        }
+      ],
+      "nativeCanvas": [
+        1254,
+        1254
+      ],
+      "formalCanvas": [
+        1344,
+        1344
+      ],
+      "sourceScale": 1,
+      "sourceAlpha": {
+        "thresholdExclusive": 0,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 1004665,
+        "fullyOpaquePixels": 254,
+        "partiallyTransparentPixels": 567597,
+        "bboxLTRBExclusive": [
+          0,
+          17,
+          1240,
+          1254
+        ],
+        "marginsLTRBPixels": [
+          0,
+          17,
+          14,
+          0
+        ]
+      },
+      "visibleSourceAlphaAbove8": {
+        "thresholdExclusive": 8,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 1004665,
+        "fullyOpaquePixels": 254,
+        "partiallyTransparentPixels": 567597,
+        "bboxLTRBExclusive": [
+          124,
+          108,
+          1128,
+          1170
+        ],
+        "marginsLTRBPixels": [
+          124,
+          108,
+          126,
+          84
+        ]
+      },
+      "sourceAlphaLe8ResiduePixels": 37122,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Source alpha<=8 residue reaches a native canvas edge; all raw RGBA preserved without cleanup. Visible alpha>8 retains clear margins. Inspect native and light/dark previews before adoption."
+      ],
+      "internalObservation": "Single coherent flame creature and jade belly core; intrinsic flame silhouette retained, detached fire ribbons excluded. Intrinsic material readability awaits user review.",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "technicalErrors": []
+    },
+    {
+      "entityId": "token-04",
+      "name": "青木芽灵·完整角色母图",
+      "source": "art/characters/token-04-master-v1.png",
+      "sourceSha256": "a586c347060185d7a9ed3e6bd50c4b0ffe1259b009765c8bf8bd22aade5e2bc2",
+      "formalCandidate": "delivery/characters/token-04/master.png",
+      "formalSha256": "ccde34a6e8f2f761eff730d651d27ac7cc8b44513888e36424405232692e5d8c",
+      "qaRecord": "qa/continuation-20261127/token-04-master.json",
+      "prompt": "prompts/continuation-20261127/token-04-master-v1.txt",
+      "generationRecord": "art/characters/token-04-master-v1.png.generation.json",
+      "references": [
+        {
+          "path": "delivery/cards/art/token-04.png",
+          "role": "accepted seedling identity, two leaves/bud, cream head, twig hands/root feet, leaf collar and gold pendant",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\token-04.png",
+          "sha256": "b97554fdd11cb32ebe51c6a32612bc167816b649f5c18b12feddc91a88c3c3c3",
+          "inputImageIndex": 1
+        },
+        {
+          "path": "art/characters/token-02-master-v1.png",
+          "role": "accepted token category 2D craft/chibi readability only, not paper material",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\token-02-master-v1.png",
+          "sha256": "7c0d988b513c29581708ee40d3df9b48751955c4fbaeaafd2bb11e0f3d5a7335",
+          "inputImageIndex": 2
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "primary jade ivory warm gold Daoist finish and material palette",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "primary round forms/soft detailed painting, no UI copying",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4
+        }
+      ],
+      "nativeCanvas": [
+        1254,
+        1254
+      ],
+      "formalCanvas": [
+        1344,
+        1344
+      ],
+      "sourceScale": 1,
+      "sourceAlpha": {
+        "thresholdExclusive": 0,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 927583,
+        "fullyOpaquePixels": 494,
+        "partiallyTransparentPixels": 644439,
+        "bboxLTRBExclusive": [
+          0,
+          0,
+          1254,
+          1254
+        ],
+        "marginsLTRBPixels": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "visibleSourceAlphaAbove8": {
+        "thresholdExclusive": 8,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 927583,
+        "fullyOpaquePixels": 494,
+        "partiallyTransparentPixels": 644439,
+        "bboxLTRBExclusive": [
+          142,
+          66,
+          1125,
+          1190
+        ],
+        "marginsLTRBPixels": [
+          142,
+          66,
+          129,
+          64
+        ]
+      },
+      "sourceAlphaLe8ResiduePixels": 159002,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Source alpha<=8 residue reaches a native canvas edge; all raw RGBA preserved without cleanup. Visible alpha>8 retains clear margins. Inspect native and light/dark previews before adoption."
+      ],
+      "internalObservation": "Two sprout leaves plus central bud, two twig hands and two root feet; empty raised hand. Internal light/dark preview inspected; no acceptance.",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "technicalErrors": []
+    },
+    {
+      "entityId": "token-05",
+      "name": "小雷灵·完整角色母图",
+      "source": "art/characters/token-05-master-v1.png",
+      "sourceSha256": "b976aa479cb3e3e2c510db5bb94e6ed061685946f68f1aa9305539f15608d57f",
+      "formalCandidate": "delivery/characters/token-05/master.png",
+      "formalSha256": "1c10a37e8c10fd1353c392d3aec809cce0ce6874dc0f74a5b0e09896b8d36df7",
+      "qaRecord": "qa/continuation-20261127/token-05-master.json",
+      "prompt": "prompts/continuation-20261127/token-05-master-v1.txt",
+      "generationRecord": "art/characters/token-05-master-v1.png.generation.json",
+      "references": [
+        {
+          "path": "delivery/cards/art/token-05.png",
+          "role": "accepted binding cloud/lightning spirit identity, crest, two cuffed fists, disc collar/tassel",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\token-05.png",
+          "sha256": "fa81a2dbd9674b6fee7ea57b83e2011e340e02c7122a228ea6a69c10885d270d",
+          "inputImageIndex": 1
+        },
+        {
+          "path": "art/characters/token-02-master-v1.png",
+          "role": "accepted token category 2D painting/chibi charm only, not human or paper anatomy",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\token-02-master-v1.png",
+          "sha256": "7c0d988b513c29581708ee40d3df9b48751955c4fbaeaafd2bb11e0f3d5a7335",
+          "inputImageIndex": 2
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "primary jade ivory gold Daoist palette/materials and soft finished painting",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "primary cloud/rounded form and jade/gold craft, no UI",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4
+        }
+      ],
+      "nativeCanvas": [
+        1254,
+        1254
+      ],
+      "formalCanvas": [
+        1344,
+        1344
+      ],
+      "sourceScale": 1,
+      "sourceAlpha": {
+        "thresholdExclusive": 0,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 641255,
+        "fullyOpaquePixels": 435,
+        "partiallyTransparentPixels": 930826,
+        "bboxLTRBExclusive": [
+          0,
+          0,
+          1230,
+          1254
+        ],
+        "marginsLTRBPixels": [
+          0,
+          0,
+          24,
+          0
+        ]
+      },
+      "visibleSourceAlphaAbove8": {
+        "thresholdExclusive": 8,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 641255,
+        "fullyOpaquePixels": 435,
+        "partiallyTransparentPixels": 930826,
+        "bboxLTRBExclusive": [
+          145,
+          58,
+          1065,
+          1215
+        ],
+        "marginsLTRBPixels": [
+          145,
+          58,
+          189,
+          39
+        ]
+      },
+      "sourceAlphaLe8ResiduePixels": 320757,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Source alpha<=8 residue reaches a native canvas edge; all raw RGBA preserved without cleanup. Visible alpha>8 retains clear margins. Inspect native and light/dark previews before adoption."
+      ],
+      "internalObservation": "One lightning crest, two cuffed cloud fists and attached jade disc/tassel; no separate companion clouds. Internal light/dark preview inspected; no acceptance.",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "technicalErrors": []
+    },
+    {
+      "entityId": "token-06",
+      "name": "丹炉火童·完整角色母图",
+      "source": "art/characters/token-06-master-v1.png",
+      "sourceSha256": "b3397e39264f9c6c384cd7af5fb3c64ddb5f95a8bd2cdcaf65588f09d37f3dac",
+      "formalCandidate": "delivery/characters/token-06/master.png",
+      "formalSha256": "640a5a8e3e3852bbefa87e5e2cdda1a82aaf55a6890aca1d29eaa1233ce7b2aa",
+      "qaRecord": "qa/continuation-20261127/token-06-master.json",
+      "prompt": "prompts/continuation-20261127/token-06-master-v1.txt",
+      "generationRecord": "art/characters/token-06-master-v1.png.generation.json",
+      "references": [
+        {
+          "path": "delivery/cards/art/token-06.png",
+          "role": "accepted binding furnace-attendant identity, orange hair, outfit, mittens and alchemy tongs; exclude furnace/FX",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\token-06.png",
+          "sha256": "ef8800cbcf63d600aa9ab510ae46d8efb221cf812247c3afd4cee09fe09e1d62",
+          "inputImageIndex": 1
+        },
+        {
+          "path": "art/characters/collectible-f02-minion-01-master-v1.png",
+          "role": "accepted human child full-body proportions and 2D craft only, not brown-haired identity",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f02-minion-01-master-v1.png",
+          "sha256": "95b1da2d09590ca2fe4a6b2fdd80d3bf24d81485bbb4b0c870c3e8ebfe306968",
+          "inputImageIndex": 2
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "primary jade ivory gold Daoist material palette and painted craft",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "primary rounded forms and polished jade/silk/gold finish, no UI",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4
+        }
+      ],
+      "nativeCanvas": [
+        1254,
+        1254
+      ],
+      "formalCanvas": [
+        1344,
+        1344
+      ],
+      "sourceScale": 1,
+      "sourceAlpha": {
+        "thresholdExclusive": 0,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 1118914,
+        "fullyOpaquePixels": 644,
+        "partiallyTransparentPixels": 452958,
+        "bboxLTRBExclusive": [
+          0,
+          0,
+          1224,
+          1254
+        ],
+        "marginsLTRBPixels": [
+          0,
+          0,
+          30,
+          0
+        ]
+      },
+      "visibleSourceAlphaAbove8": {
+        "thresholdExclusive": 8,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 1118914,
+        "fullyOpaquePixels": 644,
+        "partiallyTransparentPixels": 452958,
+        "bboxLTRBExclusive": [
+          271,
+          25,
+          973,
+          1223
+        ],
+        "marginsLTRBPixels": [
+          271,
+          25,
+          281,
+          31
+        ]
+      },
+      "sourceAlphaLe8ResiduePixels": 23484,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Source alpha<=8 residue reaches a native canvas edge; all raw RGBA preserved without cleanup. Visible alpha>8 retains clear margins. Inspect native and light/dark previews before adoption."
+      ],
+      "internalObservation": "Orange-haired furnace attendant without furnace, two mittens holding one alchemy tong prop; grip and tong construction await user review.",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "technicalErrors": []
+    },
+    {
+      "entityId": "token-07",
+      "name": "云中小鹤·完整角色母图",
+      "source": "art/characters/token-07-master-v1.png",
+      "sourceSha256": "f1bc732304699e47e0d1e012f9ef7c54c94fa693e12309e7bcca0a5275787dbb",
+      "formalCandidate": "delivery/characters/token-07/master.png",
+      "formalSha256": "57ae11d244262dc92d36545032e111c84564b17573618c3830f7de5b4e4cb07e",
+      "qaRecord": "qa/continuation-20261127/token-07-master.json",
+      "prompt": "prompts/continuation-20261127/token-07-master-v1.txt",
+      "generationRecord": "art/characters/token-07-master-v1.png.generation.json",
+      "references": [
+        {
+          "path": "delivery/cards/art/token-07.png",
+          "role": "accepted binding baby crane identity, short body/crest, wings, scarf, two orange feet; omit cloud base",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\token-07.png",
+          "sha256": "52944cb180facbfcd4280fbf103421b6fe405692f8f66376a7b7fa37b3e87789",
+          "inputImageIndex": 1
+        },
+        {
+          "path": "art/characters/collectible-f01-minion-10-master-v1.png",
+          "role": "user-accepted crane mother art for feather/jade/gold painting only; not adult proportions or sword ornament",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-10-master-v1.png",
+          "sha256": "4ce1a31025765e3e66c5bb41b369f580bdfa1b6f642a3332669f3840eb5580cd",
+          "inputImageIndex": 2
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "primary jade/ivory/gold palette and soft hand-painted Daoist craft",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "primary silk/gold/jade finishing and rounded form, no UI",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4
+        }
+      ],
+      "nativeCanvas": [
+        1254,
+        1254
+      ],
+      "formalCanvas": [
+        1344,
+        1344
+      ],
+      "sourceScale": 1,
+      "sourceAlpha": {
+        "thresholdExclusive": 0,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 921797,
+        "fullyOpaquePixels": 363,
+        "partiallyTransparentPixels": 650356,
+        "bboxLTRBExclusive": [
+          0,
+          0,
+          1236,
+          1254
+        ],
+        "marginsLTRBPixels": [
+          0,
+          0,
+          18,
+          0
+        ]
+      },
+      "visibleSourceAlphaAbove8": {
+        "thresholdExclusive": 8,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 921797,
+        "fullyOpaquePixels": 363,
+        "partiallyTransparentPixels": 650356,
+        "bboxLTRBExclusive": [
+          45,
+          109,
+          1214,
+          1134
+        ],
+        "marginsLTRBPixels": [
+          45,
+          109,
+          40,
+          120
+        ]
+      },
+      "sourceAlphaLe8ResiduePixels": 68556,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Source alpha<=8 residue reaches a native canvas edge; all raw RGBA preserved without cleanup. Visible alpha>8 retains clear margins. Inspect native and light/dark previews before adoption."
+      ],
+      "internalObservation": "Baby crane with two spread wings, two complete orange feet, short beak and jade scarf; no cloud base. Internal observation only.",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "technicalErrors": []
+    },
+    {
+      "entityId": "token-08",
+      "name": "桃花小妖·完整角色母图",
+      "source": "art/characters/token-08-master-v1.png",
+      "sourceSha256": "050ed70d2a9434c84c25cd205c9f9054ca46d753aba018ab455c1256bd634e15",
+      "formalCandidate": "delivery/characters/token-08/master.png",
+      "formalSha256": "df07f6ac656e514ea98ac58b4327a0f6907ff847f5a2b52e54016af9af8843dc",
+      "qaRecord": "qa/continuation-20261127/token-08-master.json",
+      "prompt": "prompts/continuation-20261127/token-08-master-v1.txt",
+      "generationRecord": "art/characters/token-08-master-v1.png.generation.json",
+      "references": [
+        {
+          "path": "delivery/cards/art/token-08.png",
+          "role": "accepted binding peach-flower child identity, five-petal hood, pink curl, leaf clothes, bud/root boots",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\token-08.png",
+          "sha256": "9fe8226b0a21d22cf12fb482867fde89dea0a0720209ce04e4d25d90ecb1ddf5",
+          "inputImageIndex": 1
+        },
+        {
+          "path": "art/characters/token-02-master-v1.png",
+          "role": "accepted token category 2D chibi craft/readability only; no paper material",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\token-02-master-v1.png",
+          "sha256": "7c0d988b513c29581708ee40d3df9b48751955c4fbaeaafd2bb11e0f3d5a7335",
+          "inputImageIndex": 2
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "primary jade ivory gold Daoist hand-painted materials/style",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "primary rounded forms/silk and gold finish; no UI",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4
+        }
+      ],
+      "nativeCanvas": [
+        1254,
+        1254
+      ],
+      "formalCanvas": [
+        1344,
+        1344
+      ],
+      "sourceScale": 1,
+      "sourceAlpha": {
+        "thresholdExclusive": 0,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 970949,
+        "fullyOpaquePixels": 1355,
+        "partiallyTransparentPixels": 600212,
+        "bboxLTRBExclusive": [
+          27,
+          35,
+          1212,
+          1254
+        ],
+        "marginsLTRBPixels": [
+          27,
+          35,
+          42,
+          0
+        ]
+      },
+      "visibleSourceAlphaAbove8": {
+        "thresholdExclusive": 8,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 970949,
+        "fullyOpaquePixels": 1355,
+        "partiallyTransparentPixels": 600212,
+        "bboxLTRBExclusive": [
+          179,
+          60,
+          1066,
+          1190
+        ],
+        "marginsLTRBPixels": [
+          179,
+          60,
+          188,
+          64
+        ]
+      },
+      "sourceAlphaLe8ResiduePixels": 23762,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Source alpha<=8 residue reaches a native canvas edge; all raw RGBA preserved without cleanup. Visible alpha>8 retains clear margins. Inspect native and light/dark previews before adoption."
+      ],
+      "internalObservation": "Peach petal hood, one hand-held bud, two hands/two root boots and connected ribbons complete. Internal observation only.",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "technicalErrors": []
+    },
+    {
+      "entityId": "token-09",
+      "name": "召来石卫·完整角色母图",
+      "source": "art/characters/token-09-master-v1.png",
+      "sourceSha256": "110a09797b2d408806f8e7a7dc7681e9ae77bb61d47140e7c31a8c34245ec07e",
+      "formalCandidate": "delivery/characters/token-09/master.png",
+      "formalSha256": "64027c5e29b275d100ace162865d02bfc27a22b3bf1da32c60ebd00be7c34e22",
+      "qaRecord": "qa/continuation-20261127/token-09-master.json",
+      "prompt": "prompts/continuation-20261127/token-09-master-v1.txt",
+      "generationRecord": "art/characters/token-09-master-v1.png.generation.json",
+      "references": [
+        {
+          "path": "delivery/cards/art/token-09.png",
+          "role": "accepted binding boulder golem identity, head jade eyes, two arm/leg joints and gold/jade armor",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\token-09.png",
+          "sha256": "b60d0b8a74b44ae947ede4f4b9b2f37cc2726d5f48ab764608f7a468ca2542c8",
+          "inputImageIndex": 1
+        },
+        {
+          "path": "art/characters/collectible-f01-minion-09-master-v1.png",
+          "role": "user-accepted stone creature material/2D craft reference only, no lion anatomy",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-09-master-v1.png",
+          "sha256": "23ebe245cb00bd06f59e77901df2761d093f06fa041736236a3523571b9d30ce",
+          "inputImageIndex": 2
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "primary jade ivory gold Daoist colors/materials and painted finish",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "primary soft rounded forms and polished gold/jade craft, no UI",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4
+        }
+      ],
+      "nativeCanvas": [
+        1254,
+        1254
+      ],
+      "formalCanvas": [
+        1344,
+        1344
+      ],
+      "sourceScale": 1,
+      "sourceAlpha": {
+        "thresholdExclusive": 0,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 780478,
+        "fullyOpaquePixels": 434,
+        "partiallyTransparentPixels": 791604,
+        "bboxLTRBExclusive": [
+          0,
+          19,
+          1240,
+          1254
+        ],
+        "marginsLTRBPixels": [
+          0,
+          19,
+          14,
+          0
+        ]
+      },
+      "visibleSourceAlphaAbove8": {
+        "thresholdExclusive": 8,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 780478,
+        "fullyOpaquePixels": 434,
+        "partiallyTransparentPixels": 791604,
+        "bboxLTRBExclusive": [
+          78,
+          91,
+          1176,
+          1169
+        ],
+        "marginsLTRBPixels": [
+          78,
+          91,
+          78,
+          85
+        ]
+      },
+      "sourceAlphaLe8ResiduePixels": 50284,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Source alpha<=8 residue reaches a native canvas edge; all raw RGBA preserved without cleanup. Visible alpha>8 retains clear margins. Inspect native and light/dark previews before adoption."
+      ],
+      "internalObservation": "Stone golem with two attached fists and two broad feet; no detached rocks/dust. Internal observation only.",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "technicalErrors": []
+    },
+    {
+      "entityId": "token-10",
+      "name": "太极纸虎·完整角色母图",
+      "source": "art/characters/token-10-master-v1.png",
+      "sourceSha256": "a54a56b7c90d44838dc34754da6ede6cc0dbf2ba82e328bf5582dce99360fbcd",
+      "formalCandidate": "delivery/characters/token-10/master.png",
+      "formalSha256": "c6f94fb70bea85d9f69649c434efd8f13b739c0f43932287fd0bc021b100888a",
+      "qaRecord": "qa/continuation-20261127/token-10-master.json",
+      "prompt": "prompts/continuation-20261127/token-10-master-v1.txt",
+      "generationRecord": "art/characters/token-10-master-v1.png.generation.json",
+      "references": [
+        {
+          "path": "delivery/cards/art/token-10.png",
+          "role": "accepted binding origami tiger identity: four folded legs, head/tail stripes, forehead yin-yang and bell",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\token-10.png",
+          "sha256": "938dfe51d75f873dca6581b75d71be9655f60515407e3b063e7693ca9aa0f78e",
+          "inputImageIndex": 1
+        },
+        {
+          "path": "art/characters/token-02-master-v1.png",
+          "role": "accepted paper token for folded ivory paper texture and jade/gold craft; no humanoid anatomy",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\token-02-master-v1.png",
+          "sha256": "7c0d988b513c29581708ee40d3df9b48751955c4fbaeaafd2bb11e0f3d5a7335",
+          "inputImageIndex": 2
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "primary jade ivory warmgold Daoist palette and controlled painting",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "primary roundchibi forms/gold detail finish, noUI",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4
+        }
+      ],
+      "nativeCanvas": [
+        1254,
+        1254
+      ],
+      "formalCanvas": [
+        1344,
+        1344
+      ],
+      "sourceScale": 1,
+      "sourceAlpha": {
+        "thresholdExclusive": 0,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 849575,
+        "fullyOpaquePixels": 472,
+        "partiallyTransparentPixels": 722469,
+        "bboxLTRBExclusive": [
+          0,
+          25,
+          1224,
+          1254
+        ],
+        "marginsLTRBPixels": [
+          0,
+          25,
+          30,
+          0
+        ]
+      },
+      "visibleSourceAlphaAbove8": {
+        "thresholdExclusive": 8,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 849575,
+        "fullyOpaquePixels": 472,
+        "partiallyTransparentPixels": 722469,
+        "bboxLTRBExclusive": [
+          102,
+          113,
+          1149,
+          1149
+        ],
+        "marginsLTRBPixels": [
+          102,
+          113,
+          105,
+          105
+        ]
+      },
+      "sourceAlphaLe8ResiduePixels": 23831,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Source alpha<=8 residue reaches a native canvas edge; all raw RGBA preserved without cleanup. Visible alpha>8 retains clear margins. Inspect native and light/dark previews before adoption."
+      ],
+      "internalObservation": "Origami tiger has four visible paws; far hind leg is mostly occluded behind the near foreleg, so leg ownership needs user review. No automatic anatomy acceptance.",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "technicalErrors": []
+    },
+    {
+      "entityId": "token-11",
+      "name": "药香灵蝶·完整角色母图",
+      "source": "art/characters/token-11-master-v1.png",
+      "sourceSha256": "cf3d197e7ae85a6fdef730754d7dc9ddcc84db2d2b648b821c8a52ffe163c4ee",
+      "formalCandidate": "delivery/characters/token-11/master.png",
+      "formalSha256": "148d8f3c6ade72d782bb04d1df355026d381c36885ae7d383db195bc724b8403",
+      "qaRecord": "qa/continuation-20261127/token-11-master.json",
+      "prompt": "prompts/continuation-20261127/token-11-master-v1.txt",
+      "generationRecord": "art/characters/token-11-master-v1.png.generation.json",
+      "references": [
+        {
+          "path": "delivery/cards/art/token-11.png",
+          "role": "accepted binding butterfly identity, four jade/ivory/gold wings, antennae, attached blossom wreath and tassel",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\token-11.png",
+          "sha256": "28297f1bfdf58acf562dfa80d467618ba19423f40bc12ded64e63f3843c64dc8",
+          "inputImageIndex": 1
+        },
+        {
+          "path": "art/characters/token-02-master-v1.png",
+          "role": "accepted token category 2D painterly craft/expressive charm only, not paperhuman anatomy",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\token-02-master-v1.png",
+          "sha256": "7c0d988b513c29581708ee40d3df9b48751955c4fbaeaafd2bb11e0f3d5a7335",
+          "inputImageIndex": 2
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "primary jade ivory gold Daoist material/painting palette",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "primary soft round forms and gold/jade ornamental finish, noUI",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4
+        }
+      ],
+      "nativeCanvas": [
+        1254,
+        1254
+      ],
+      "formalCanvas": [
+        1344,
+        1344
+      ],
+      "sourceScale": 1,
+      "sourceAlpha": {
+        "thresholdExclusive": 0,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 898152,
+        "fullyOpaquePixels": 1216,
+        "partiallyTransparentPixels": 673148,
+        "bboxLTRBExclusive": [
+          0,
+          17,
+          1248,
+          1254
+        ],
+        "marginsLTRBPixels": [
+          0,
+          17,
+          6,
+          0
+        ]
+      },
+      "visibleSourceAlphaAbove8": {
+        "thresholdExclusive": 8,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 898152,
+        "fullyOpaquePixels": 1216,
+        "partiallyTransparentPixels": 673148,
+        "bboxLTRBExclusive": [
+          29,
+          81,
+          1219,
+          1185
+        ],
+        "marginsLTRBPixels": [
+          29,
+          81,
+          35,
+          69
+        ]
+      },
+      "sourceAlphaLe8ResiduePixels": 29700,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Source alpha<=8 residue reaches a native canvas edge; all raw RGBA preserved without cleanup. Visible alpha>8 retains clear margins. Inspect native and light/dark previews before adoption."
+      ],
+      "internalObservation": "Four complete butterfly wings, two antennae, two visible front paws and connected head wreath/tassel; translucent wing readability awaits user review.",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "technicalErrors": []
+    },
+    {
+      "entityId": "token-12",
+      "name": "星砂灯灵·完整角色母图",
+      "source": "art/characters/token-12-master-v2.png",
+      "sourceSha256": "38e66173542b91f4649299f0457625ae2cf0d33f6e28115f44f6b91f29146fe3",
+      "formalCandidate": "delivery/characters/token-12/master.png",
+      "formalSha256": "ba24a725029dd7bfa1288bb0da691a701f28ec81ecf41dce120481ea888fe816",
+      "qaRecord": "qa/continuation-20261127/token-12-master.json",
+      "prompt": "prompts/continuation-20261127/token-12-master-v2.txt",
+      "generationRecord": "art/characters/token-12-master-v2.png.generation.json",
+      "references": [
+        {
+          "path": "art/characters/token-12-master-v1.png",
+          "role": "actual edit target preserving lantern identity, attachments and registration; v1 rejected for background alpha>8 reaching native top edge",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\token-12-master-v1.png",
+          "sha256": "b62af204f2c41c2f63be863c20afce7ae8f5ae5ac9dda5464b5d8296926d8d97",
+          "inputImageIndex": 1
+        },
+        {
+          "path": "art/characters/token-02-master-v1.png",
+          "role": "accepted token material/painting craft only, no humanoid anatomy",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\token-02-master-v1.png",
+          "sha256": "7c0d988b513c29581708ee40d3df9b48751955c4fbaeaafd2bb11e0f3d5a7335",
+          "inputImageIndex": 2
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "primary Daoist ivory/jade/gold materials finish; noUI",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "primary hand-painted rounded forms and jade/gold finish; noUI",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4
+        }
+      ],
+      "nativeCanvas": [
+        1254,
+        1254
+      ],
+      "formalCanvas": [
+        1344,
+        1344
+      ],
+      "sourceScale": 1,
+      "sourceAlpha": {
+        "thresholdExclusive": 0,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 1067524,
+        "fullyOpaquePixels": 476,
+        "partiallyTransparentPixels": 504516,
+        "bboxLTRBExclusive": [
+          0,
+          4,
+          1240,
+          1254
+        ],
+        "marginsLTRBPixels": [
+          0,
+          4,
+          14,
+          0
+        ]
+      },
+      "visibleSourceAlphaAbove8": {
+        "thresholdExclusive": 8,
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 1067524,
+        "fullyOpaquePixels": 476,
+        "partiallyTransparentPixels": 504516,
+        "bboxLTRBExclusive": [
+          178,
+          37,
+          1060,
+          1233
+        ],
+        "marginsLTRBPixels": [
+          178,
+          37,
+          194,
+          21
+        ]
+      },
+      "sourceAlphaLe8ResiduePixels": 37457,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Source alpha<=8 residue reaches a native canvas edge; all raw RGBA preserved without cleanup. Visible alpha>8 retains clear margins. Inspect native and light/dark previews before adoption."
+      ],
+      "internalObservation": "V2 is an actual image-tool edit to remove the v1 background fog: gourd lantern, two cloud arms, complete hook and attached star chains/red tassel remain. Local redraw consistency awaits user review; not a programmatic mask or lossless edit.",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "technicalErrors": []
+    }
+  ],
+  "rejectedSourceHistory": [
+    {
+      "source": "art/characters/token-12-master-v1.png",
+      "sourceSha256": "b62af204f2c41c2f63be863c20afce7ae8f5ae5ac9dda5464b5d8296926d8d97",
+      "generationRecord": "art/characters/token-12-master-v1.png.generation.json",
+      "prompt": "prompts/continuation-20261127/token-12-master-v1.txt",
+      "references": [
+        {
+          "path": "delivery/cards/art/token-12.png",
+          "role": "accepted binding gourd-lantern spirit identity: two lobes, hook, cloud arms, jade eyes, connected star chains/red tassel",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\token-12.png",
+          "sha256": "a962b2e1a9c177132eab441bcbd222aa4c75411ec25467c41c0aff269d9bfec7",
+          "inputImageIndex": 1
+        },
+        {
+          "path": "art/characters/token-02-master-v1.png",
+          "role": "accepted token category ivory painted material/chibi craft only, no human paper anatomy",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\token-02-master-v1.png",
+          "sha256": "7c0d988b513c29581708ee40d3df9b48751955c4fbaeaafd2bb11e0f3d5a7335",
+          "inputImageIndex": 2
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "primary jade ivory warmgold palette and Daoist paper/metal painting",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "primary soft rounded finish/jade gold detail, noUI",
+          "actuallyViewedBeforeThisCall": true,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4
+        }
+      ],
+      "acceptance": "rejected_technical_background_alpha",
+      "reason": {
+        "recordedAt": "2026-11-28T07:24:56.188986+00:00",
+        "reason": "Native alpha>8 background fog reaches top edge, despite complete solid hook contour. Actual image edit v2 requested; raw v1 retained.",
+        "userReview": false
+      }
+    }
+  ]
+}

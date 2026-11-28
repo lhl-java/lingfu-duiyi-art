@@ -1,0 +1,136 @@
+{
+  "assetId": "fx-015",
+  "atlas": "delivery/fx/death/atlas.png",
+  "atlasSha256": "9d8c6a7282a4625ad39ea88f35baaa9a73f455122de664aa5809ee158b57fc7e",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "coordinateOrigin": "top-left",
+  "rotation": false,
+  "trim": false,
+  "padding": 8,
+  "cellGap": 8,
+  "frames": [
+    {
+      "file": "delivery/fx/death/frames/frame-01.png",
+      "sha256": "854798a20bf78840a1511fa5e8d22416c1f6bde30387514410e6258ebd60baa5",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 0,
+      "phase": "exit_cloud_gather",
+      "durationMs": 80,
+      "atlasRectTopLeft": [
+        8,
+        8,
+        500,
+        500
+      ],
+      "sourceBox": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "sourceRectXYWH": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 119
+    },
+    {
+      "file": "delivery/fx/death/frames/frame-02.png",
+      "sha256": "61c7c5edb37e5f535a767bc0ee5ed0e5621091000e40e03d4e8b502d17c7e1f8",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 1,
+      "phase": "exit_cloud_unfold",
+      "durationMs": 100,
+      "atlasRectTopLeft": [
+        516,
+        8,
+        500,
+        500
+      ],
+      "sourceBox": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "sourceRectXYWH": [
+        627,
+        0,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 76
+    },
+    {
+      "file": "delivery/fx/death/frames/frame-03.png",
+      "sha256": "95b0af6c2cd8a82d7670af8baa1ad668f7e791c2b9b7377bf32ae48830103478",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 2,
+      "phase": "exit_lifting_wisps",
+      "durationMs": 130,
+      "atlasRectTopLeft": [
+        8,
+        516,
+        500,
+        500
+      ],
+      "sourceBox": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "sourceRectXYWH": [
+        0,
+        627,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 110
+    },
+    {
+      "file": "delivery/fx/death/frames/frame-04.png",
+      "sha256": "055b2be75992fa9ac0e9e1ccf908fc3e2aaf4145d734c5b1b606addf983c3387",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 3,
+      "phase": "exit_fading_motes",
+      "durationMs": 170,
+      "atlasRectTopLeft": [
+        516,
+        516,
+        500,
+        500
+      ],
+      "sourceBox": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "sourceRectXYWH": [
+        627,
+        627,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 138
+    }
+  ]
+}

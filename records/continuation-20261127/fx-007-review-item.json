@@ -1,0 +1,31 @@
+{
+  "id": "fx-007",
+  "name": "受击闪光",
+  "category": "fx-sequence",
+  "animation": "delivery/fx/hurt/animation.json",
+  "qaRecord": "qa/continuation-20261127/fx-007-candidate.json",
+  "previews": [
+    "delivery/fx/hurt/previews/contact-light-dark.png",
+    "delivery/fx/hurt/previews/fx-007-light-256.gif",
+    "delivery/fx/hurt/previews/fx-007-dark-256.gif",
+    "delivery/fx/hurt/previews/index.html"
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "frameCount": 4,
+  "durationsMs": [
+    40,
+    60,
+    80,
+    120
+  ],
+  "totalDurationMs": 300,
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+  ]
+}

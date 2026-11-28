@@ -1,0 +1,173 @@
+{
+  "stagedAt": "2026-11-28T07:18:54.962314+00:00",
+  "entityId": "token-12",
+  "assetId": "master-token-12",
+  "artAcceptance": "rejected_technical_background_alpha",
+  "visualReview": null,
+  "userReview": {
+    "status": "not_confirmed",
+    "reviewerType": null,
+    "evidence": null
+  },
+  "candidate": {
+    "schema": "lingfu-duiyi.character-master-stage.v1",
+    "entityId": "token-12",
+    "name": "星砂灯灵·完整角色母图",
+    "recordedAt": "2026-11-28T07:18:54.962314+00:00",
+    "file": "qa/continuation-20261127/rejected/token-12-v1/master.png",
+    "sha256": "f2169636ca9e3ccc64c5080f4bb7274e502f442de403ed8d83b909f8a445260b",
+    "source": "art/characters/token-12-master-v1.png",
+    "generationRecord": "art/characters/token-12-master-v1.png.generation.json",
+    "derivedFrom": [
+      {
+        "path": "art/characters/token-12-master-v1.png",
+        "sha256": "b62af204f2c41c2f63be863c20afce7ae8f5ae5ac9dda5464b5d8296926d8d97",
+        "generationRecord": "art/characters/token-12-master-v1.png.generation.json",
+        "generationRecordSha256": "9371ab081356fa557ab06b72d7f27077de2649351bc19b3f0186d75a591d36ff"
+      }
+    ],
+    "sourceNativeSize": [
+      1254,
+      1254
+    ],
+    "canvas": [
+      1344,
+      1344
+    ],
+    "actualOutputCanvas": [
+      1344,
+      1344
+    ],
+    "sourceOffset": [
+      45,
+      45
+    ],
+    "sourceScale": 1,
+    "upscaled": false,
+    "operation": "native_rgba_preserved_and_centered_transparent_padding",
+    "alphaCleanup": {
+      "enabled": false,
+      "rule": null,
+      "changedPixelCount": 0,
+      "rgbPreserved": true
+    },
+    "alpha": {
+      "thresholdExclusive": 0,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1176518,
+      "fullyOpaquePixels": 385,
+      "partiallyTransparentPixels": 629433,
+      "bboxLTRBExclusive": [
+        45,
+        45,
+        1293,
+        1278
+      ],
+      "marginsLTRBPixels": [
+        45,
+        45,
+        51,
+        66
+      ]
+    },
+    "visibleAlphaAbove8": {
+      "thresholdExclusive": 8,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1176518,
+      "fullyOpaquePixels": 385,
+      "partiallyTransparentPixels": 629433,
+      "bboxLTRBExclusive": [
+        225,
+        45,
+        1104,
+        1272
+      ],
+      "marginsLTRBPixels": [
+        225,
+        45,
+        240,
+        72
+      ]
+    },
+    "sourceAlpha": {
+      "thresholdExclusive": 0,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 942698,
+      "fullyOpaquePixels": 385,
+      "partiallyTransparentPixels": 629433,
+      "bboxLTRBExclusive": [
+        0,
+        0,
+        1248,
+        1233
+      ],
+      "marginsLTRBPixels": [
+        0,
+        0,
+        6,
+        21
+      ]
+    },
+    "colorMetadata": {
+      "sRGBChunkPresent": false,
+      "sRGBRenderingIntent": null,
+      "iccProfilePresent": false,
+      "iccProfileBytes": 0,
+      "iccProfileSha256": null,
+      "gamma": null,
+      "chromaticity": null,
+      "colorSpaceVerified": false,
+      "note": "Metadata presence only; no color conversion or profile verification was performed."
+    },
+    "pivotNormalized": [
+      0.5,
+      0.5
+    ],
+    "pivotOrigin": "bottom-left; static master center only",
+    "actionRoot": null,
+    "actionRootTodo": "Measure this entity's torso and foot registration before animation; do not reuse another entity's root.",
+    "artAcceptance": "rejected_technical_background_alpha",
+    "visualReview": null,
+    "userReview": {
+      "status": "not_confirmed",
+      "reviewerType": null,
+      "evidence": null
+    },
+    "unityValidation": "not_started",
+    "warnings": [
+      "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+    ],
+    "qaRecord": "qa/continuation-20261127/rejected/token-12-v1/stage.json",
+    "previews": [
+      "qa/continuation-20261127/rejected/token-12-v1/token-12-master-light-dark.png",
+      "qa/continuation-20261127/rejected/token-12-v1/token-12-master-256-light-dark.png"
+    ],
+    "inventoryReadOnlyEvidence": {
+      "path": "records/art-inventory.json",
+      "sha256": "1bb1b64c5e37f23685f0ce9605c086453fb043217259dd8a3ff95c42b0e458e5"
+    },
+    "archiveReason": {
+      "recordedAt": "2026-11-28T07:24:56.188986+00:00",
+      "reason": "Native alpha>8 background fog reaches top edge, despite complete solid hook contour. Actual image edit v2 requested; raw v1 retained.",
+      "userReview": false
+    }
+  },
+  "processingRecord": "qa/continuation-20261127/rejected/token-12-v1/master.png.processing.json",
+  "reviewChecklist": [
+    "View native source and both light/dark previews",
+    "Compare identity and hand ownership with approved card art",
+    "Inspect anatomy, complete silhouette, alpha edges and 256px readability",
+    "Measure a per-entity animation root separately"
+  ],
+  "sharedIndexesModified": false,
+  "allGameArtComplete": false
+}

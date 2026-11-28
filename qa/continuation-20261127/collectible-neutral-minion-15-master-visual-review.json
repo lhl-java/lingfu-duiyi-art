@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "entityId": "collectible-neutral-minion-15",
+  "assetId": "master-collectible-neutral-minion-15",
+  "name": "守桥老翁",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "internalReviewAt": "2026-11-28T01:32:19.575619+00:00",
+  "source": "art/characters/collectible-neutral-minion-15-master-v1.png",
+  "sourceSha256": "7b93675003ee94c06ecb9251834fe765e377caa5b7ea4bd2a4bc4b85ea4fdcc0",
+  "file": "delivery/characters/collectible-neutral-minion-15/master.png",
+  "sha256": "0fd909e15202447d0f08d76c0acfab67cd29ac7f13ddd5f0196abce1785b404f",
+  "generationRecord": "art/characters/collectible-neutral-minion-15-master-v1.png.generation.json",
+  "stageRecord": "qa/continuation-20261127/collectible-neutral-minion-15-master.json",
+  "processingRecord": "delivery/characters/collectible-neutral-minion-15/master.png.processing.json",
+  "sourceNativeSize": [
+    1254,
+    1254
+  ],
+  "canvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "upscaled": false,
+  "internalProductionOpinion": {
+    "authority": "Internal static-file production opinion only; not user/final approval.",
+    "identity": "保留原卡闭眼笑的白眉白须老翁、灰白发、宽编织草帽、金棕蓑肩、褐金云纹长袍/白袖/玉绿腰带、玉环与黄穗、深色裤和绑腿草底布鞋。角色右手(画面左)握唯一木杖，杖顶葫芦/玉环/绿穗完整；背篓、侧边草编容器与帽上白带均保留，桥和地面已去除。",
+    "anatomy": "实际看返回全图及512/256：两只穿鞋足完整、站姿连贯，持杖右手握木杆未见多指多杖；左手按原卡藏于背后，未强行补出可见手。杖底和草帽全边缘未截断，背篓/侧容器与衣身有明确连接。",
+    "lightDark": "Actually viewed512/256 light/dark preview files; no opaque environment block observed. Source RGBA preserved, no bbox fitting or upscaling. User alpha/framing review remains pending.",
+    "smallSize": "512/256明暗底均实看：老年白眉须、斗笠、木杖葫芦和蓑肩保持识别，256草编细纹与玉环小饰合并。源主体宽69.9%、高82.1%，顶部129px/底部96px留边不足12%目标；完整无裁切，用户需确认站立体量。"
+  },
+  "previews": [
+    {
+      "file": "qa/continuation-20261127/collectible-neutral-minion-15-master-light-dark.png",
+      "sha256": "0aa6852293d3052afb0d143e8efbe346c5f506d0e1a41a7617f73e7d3a8bd63a",
+      "actuallyViewedForInternalCheck": true
+    },
+    {
+      "file": "qa/continuation-20261127/collectible-neutral-minion-15-master-256-light-dark.png",
+      "sha256": "6f286e87e9904f953725723d976e90e6e5f9f06a0ef1c174ae7ca7702e1c6b34",
+      "actuallyViewedForInternalCheck": true
+    }
+  ],
+  "technicalChecks": {
+    "nativeRGBAAndMinimum1024": true,
+    "sourceRegionByteIdentical": true,
+    "sourceVisibleBBox": [
+      214,
+      129,
+      1090,
+      1158
+    ],
+    "nativeMarginsLTRBPixels": [
+      214,
+      129,
+      164,
+      96
+    ],
+    "visibleSourceWidthFraction": 0.6985645933014354,
+    "visibleSourceHeightFraction": 0.8205741626794258,
+    "requestedMaximum76PercentAnd12PercentMarginsMet": false
+  },
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+  ],
+  "framingNote": "The prompt requested at most76% width/height and12% margins. Actual fractions/margins above are measured; composition targets may not be met despite complete uncut silhouette. No upscaling/cropping/padding claim repairs a source framing target. User review pending.",
+  "actualModel": null,
+  "actualQuality": null,
+  "route": "builtin",
+  "art_source": "host_image",
+  "callId": "exec-1bc1512f-22ff-4155-9904-eff10bd572df",
+  "estimateUsd": null,
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "unityValidation": "not_started",
+  "userReviewChecklist": [
+    "确认物种、脸部配色及所有附着物与原卡身份一致。",
+    "查看512/256明暗底的轮廓、肢体遮挡、尾/翼/符件完整性与透明边。",
+    "确认实际画幅大小和留白；本静态母图不完成任何角色动作。"
+  ]
+}

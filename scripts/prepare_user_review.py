@@ -1,84 +1,100 @@
-"""Build a local static review page; never drive a GUI or accept an asset."""
+"""Build a versioned static review page across pending batches; no GUI or acceptance."""
+import argparse
 from html import escape
 from pathlib import Path
-from continue_card_production import ROOT, read, write, rel, sha, stamp
 
-qa_dir = ROOT / 'qa/continuation-20261111'
-page_dir = ROOT / 'previews/continuation-20261111'
-page_dir.mkdir(parents=True, exist_ok=True)
-inventory = read(ROOT / 'records/art-inventory.json')
-by_id = {r['id']: r for r in inventory['items']}
-masters, sections = [], []
+from review_batch_utils import (ROOT, DEFAULT_BATCH_DATE, batch_date, discover_pending, fresh_path,
+    read, rel, sha, stamp, write, refresh_pending_index)
+
+
 def link(value):
-    return '../../' + value
-for qa_file in sorted(qa_dir.glob('collectible-*-master.json')):
-    report = read(qa_file)
-    candidate = report['candidate']
-    entity = report['entityId']
-    row = by_id[report['assetId']]
-    assert sha(ROOT / candidate['file']) == candidate['sha256']
-    generation = read(ROOT / candidate['generationRecord'])
-    source_file = candidate['source']
-    assert sha(ROOT / source_file) == generation['sha256']
-    entry = {'entityId': entity, 'name': row['name'], 'qaRecord': rel(qa_file),
-             'file': candidate['file'], 'sha256': candidate['sha256'],
-             'source': source_file, 'sourceSha256': generation['sha256'],
-             'sourceNativeSize': candidate['sourceNativeSize'], 'outputCanvas': candidate['canvas'],
-             'previews': [{'file': p, 'sha256': sha(ROOT / p)} for p in candidate['previews']],
-             'warnings': candidate['warnings'], 'status': 'candidate_pending_user_review',
-             'actualModel': generation.get('actualModel'), 'actualQuality': generation.get('actualQuality')}
-    masters.append(entry)
-    sections.append(f'''<article><h2>{escape(row['name'])}</h2><p>{escape(entity)} · 原生 {candidate['sourceNativeSize'][0]}×{candidate['sourceNativeSize'][1]} → {candidate['canvas'][0]}×{candidate['canvas'][1]}，仅透明补边，未放大</p>
-<a href="{link(candidate['previews'][0])}"><img src="{link(candidate['previews'][0])}" alt="{escape(row['name'])} 明暗背景预览"></a>
-<a href="{link(candidate['previews'][1])}"><img class="small" src="{link(candidate['previews'][1])}" alt="256像素预览"></a>
-<p><a href="{link(source_file)}">原生源图</a> · <a href="{link(candidate['file'])}">正式画布候选</a> · <a href="{link(row['referenceCardArt']['file'])}">身份参考卡图</a> · <a href="{link(rel(qa_file))}">检查记录</a></p>
-<p>审核：身份是否一致；手脚与武器数量是否正确；剑尖、发带、脚和附件是否完整；明暗边缘及256像素是否清楚。</p></article>''')
-ui_report = read(qa_dir / 'ui-028-review.json')
-ui_entries = []
-for state in ui_report['states']:
-    assert sha(ROOT / state['file']) == state['screenSha256']
-    ui_entries.append({'id': state['id'], 'file': state['file'], 'sha256': state['screenSha256'],
-                       'nativeArtDependencies': state['nativeArtDependencies'], 'status': 'candidate_pending_user_review'})
-    sections.append(f'''<article><h2>教学关卡 {escape(state['id'].split('::')[1])}</h2>
-<a href="{link(state['file'])}"><img src="{link(state['file'])}" alt="{escape(state['id'])}" loading="lazy"></a>
-<p>1920×1080现存静态设计。审核角色与关卡名称、目标/奖励文字、按钮状态和相互遮挡；实际功能尚未验证。</p></article>''')
-html = '''<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>灵符对弈 · 待用户审核</title><style>body{margin:0;background:#eee6d4;color:#163e35;font:16px/1.7 system-ui,sans-serif}main{max-width:1180px;margin:auto;padding:28px}h1{font-size:30px}h2{font-size:22px}article{background:#fffdf7;border:1px solid #c9b37a;border-radius:12px;margin:24px 0;padding:22px}img{display:block;width:100%;height:auto;margin:14px 0}.small{max-width:512px}a{color:#116451}p{margin:8px 0}.notice{background:#173e35;color:#fff8e7;padding:20px;border-radius:12px}</style>
-<main><h1>灵符对弈 · 请审核这一批</h1><div class="notice">本页全部为待用户确认的候选，未计入历史通过数。没有使用 Computer Use 或其他GUI自动化。文件尺寸、Alpha及哈希已核对，自动检查不等于用户视觉通过。<br>请按角色/状态名称指出“通过”或需要修改的具体部位；角色母图不包含动作验收。</div>
-<p>新图均由内置 image_gen 实际生成并传入参考；实际模型与质量入口未披露，记录为未知。源图没有sRGB/ICC标记，色彩编码未确认，Unity未验证。此页为静态文件，需由你打开查看。</p>
-''' + '\n'.join(sections) + '</main></html>\n'
-(page_dir / 'index.html').write_text(html, encoding='utf-8')
-write(ROOT / 'records/continuation-20261111/user-review-batch.json', {
-    'preparedAt': stamp(), 'game': '灵符对弈', 'page': rel(page_dir / 'index.html'),
-    'pageSha256': sha(page_dir / 'index.html'), 'masters': masters, 'uiStates': ui_entries,
-    'userReviewStatus': 'pending', 'computerUseUsed': False, 'allGameArtComplete': False,
-    'warning': 'Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.',
-    'sourceRoute': 'builtin image_gen; actual model and quality unknown'})
-policy_path = ROOT / 'records/continuation-20261111/user-review-policy.json'
-policy = read(policy_path)
-policy.update(newMastersPendingUserReview=[entry['entityId'] for entry in masters], recordedAt=stamp())
-write(policy_path, policy)
-latest_path = ROOT / 'logs/builtin-generation-latest.json'
-latest = read(latest_path)
-historical_entries = latest.get('historicalEntries', latest.get('entries', []))
-historical_note = latest.get('historicalStatusNote', latest.get('statusNote'))
-entries = []
-for entry in masters:
-    row = by_id['master-' + entry['entityId']]
-    generation = read(ROOT / row['generationRecord'])
-    entries.append({'file': entry['source'], 'generationRecord': row['generationRecord'],
-                    'resultId': generation.get('callId'), 'generatedAt': generation.get('generatedAt'),
-                    'sha256': entry['sourceSha256'], 'acceptance': 'candidate_pending_user_review',
-                    'actualModel': generation.get('actualModel'), 'actualQuality': generation.get('actualQuality')})
-latest.update(recordedAt=stamp(), tool='image_gen.imagegen', currentBlocker=None,
-    nativeResults=len(entries), entries=entries, historicalEntries=historical_entries, historicalStatusNote=historical_note,
-    statusNote=f'当前续作实际生成{len(entries)}张完整透明角色母图候选，全部待用户视觉审核；没有新增动作、FX或完整棋盘通过。实际型号/质量未披露。历史批次证据保留在historicalEntries。',
-    userReviewBatch='records/continuation-20261111/user-review-batch.json', computerUseUsed=False)
-write(latest_path, latest)
-manifest_path = ROOT / 'delivery/project-art-manifest.json'
-manifest = read(manifest_path)
-manifest.update(recordedAt=stamp(), pendingUserReview={
-    'page': rel(page_dir / 'index.html'), 'batchRecord': 'records/continuation-20261111/user-review-batch.json',
-    'candidateMasters': len(masters), 'uiStates': len(ui_entries), 'status': 'pending'})
-write(manifest_path, manifest)
-print({'reviewPage': rel(page_dir / 'index.html'), 'masterCandidates': len(masters), 'uiStates': len(ui_entries), 'userReviewStatus': 'pending'})
+    return "../../" + rel(value)
+
+
+def image_tag(value, title):
+    suffix = Path(value).suffix.lower()
+    if suffix not in {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"}:
+        return f'<p><a href="{escape(link(value))}">{escape(title)}</a></p>'
+    return f'<a href="{escape(link(value))}"><img src="{escape(link(value))}" alt="{escape(title)}" loading="lazy"></a>'
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--batch-date", default=DEFAULT_BATCH_DATE, type=batch_date)
+    parser.add_argument('--exclude-master', action='append', default=[], help='Do not present a known repair in progress as ready for review')
+    args = parser.parse_args()
+    date = args.batch_date
+    pending = discover_pending()
+    pending['masters'] = [e for e in pending['masters'] if e['entityId'] not in args.exclude_master]
+    page = fresh_path(f"previews/continuation-{date}/index.html")
+    record = fresh_path(f"records/continuation-{date}/user-review-batch.json")
+    sections = []
+    if args.exclude_master:
+        sections.append('<p>仍在返修、未包含在本页：' + escape('、'.join(args.exclude_master)) + '。完成修正后另行交审。</p>')
+    reference_report = f'docs/actual-reference-inputs-{date}.md'
+    if (ROOT / reference_report).is_file():
+        sections.append(f'<p><a href="{link(reference_report)}">按成图逐张列出的实际参考图绝对路径与用途</a></p>')
+    titles = {"masters": "角色母图", "uiStates": "UI静态状态", "actions": "角色动作", "fx": "透明序列特效", "boards": "棋盘及分层", "props": "独立物件状态"}
+    for category, title in titles.items():
+        entries = pending[category]
+        sections.append(f'<section id="{category}"><h2>{title}（{len(entries)}项待审）</h2>')
+        if not entries:
+            sections.append('<p>当前没有可链接的本分类待审包；缺项仍见总清单，未计完成。</p>')
+        for entry in entries:
+            name = entry.get("name") or entry.get("id") or str(entry.get("entityId")) + " · " + str(entry.get("actionId"))
+            origin = "本批新候选" if entry.get("batchDate") == date else f"旧批 {entry.get('batchDate') or '未知'} 待审"
+            sections.append(f'<article><h3>{escape(name)}</h3><p>{escape(origin)} · candidate_pending_user_review</p>')
+            if category == "masters":
+                native, output = entry["sourceNativeSize"], entry["outputCanvas"]
+                sections.append(f'<p>原生 {native[0]}×{native[1]} → 输出 {output[0]}×{output[1]}；实际变换以加工记录为准。</p>')
+                for preview in entry.get("previews", []):
+                    sections.append(image_tag(preview["file"], name + " 明暗/缩小预览"))
+                sections.append(f'<p><a href="{link(entry["source"])}">原生源图</a> · <a href="{link(entry["file"])}">输出候选</a> · <a href="{link(entry["qaRecord"])}">QA/源链</a></p>')
+                if entry.get("referenceCardArt"):
+                    sections.append(f'<p><a href="{link(entry["referenceCardArt"])}">身份参考卡图</a></p>')
+                sections.append('<p>核对身份、肢体/武器数量、完整轮廓、明暗透明边缘、256像素可读性。母图通过不包含动作验收。</p>')
+            elif category == "uiStates":
+                sections.append(image_tag(entry["file"], name))
+                sections.append('<p>核对角色与名称、文字、目标/奖励、按钮状态及遮挡；现存静态图不证明业务实现。</p>')
+            else:
+                for preview in entry.get("previews", []):
+                    sections.append(image_tag(preview["file"], name + " 预览"))
+                if entry.get("animation"):
+                    sections.append(f'<p><a href="{link(entry["animation"])}">实际动画/分层清单</a>；帧数 {escape(str(entry.get("frameCount", "未记录")))}，时长 {escape(str(entry.get("totalDurationMs", "未记录")))} ms。</p>')
+                sections.append('<p>按实际包核对帧序、发力/恢复、锚点、尺度、实速与循环、透明边缘或棋盘层对齐。只有裸图/部分帧时仍是部分候选。</p>')
+            if entry.get("qaRecord"):
+                sections.append(f'<p><a href="{link(entry["qaRecord"])}">检查记录</a></p>')
+            for warning in entry.get("warnings", []):
+                sections.append(f'<p class="warning">{escape(str(warning))}</p>')
+            sections.append('</article>')
+        sections.append('</section>')
+    html = '''<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>灵符对弈 · 待用户审核</title><style>body{margin:0;background:#eee6d4;color:#163e35;font:16px/1.7 system-ui,sans-serif}main{max-width:1180px;margin:auto;padding:28px}h1{font-size:30px}h2{font-size:24px;margin-top:42px}h3{font-size:21px}article{background:#fffdf7;border:1px solid #c9b37a;border-radius:12px;margin:24px 0;padding:22px}img{display:block;width:100%;height:auto;margin:14px 0}a{color:#116451}.notice{background:#173e35;color:#fff8e7;padding:20px;border-radius:12px}.warning{color:#854b22}</style>
+<main><h1>灵符对弈 · 请审核这一批</h1><div class="notice">本页合并旧待审与本批实际存在的候选，均未记作用户通过。没有使用 Computer Use/CUA/sky 等GUI自动化。自动技术检查不能替代你的视觉审核。请按名称指出通过项及具体返修部位。</div>
+<p>实际型号、质量以逐图返回证据为准；未披露字段保持未知。色彩编码、动作完整性及Unity限制见各QA。此页为本地静态文件；早期审核页和日志保留。</p>
+''' + "\n".join(sections) + "</main></html>\n"
+    page.parent.mkdir(parents=True, exist_ok=True)
+    page.write_text(html, encoding="utf-8", newline="")
+    data = dict(schemaVersion=2, preparedAt=stamp(), batchDate=date, game="灵符对弈", page=rel(page),
+        pageSha256=sha(page), **pending, userReviewStatus="pending", computerUseUsed=False, allGameArtComplete=False,
+        categoryCounts={key: len(value) for key, value in pending.items()},
+        currentBatchCounts={key: sum(entry.get("batchDate") == date for entry in value) for key, value in pending.items()},
+        sourceRoute="See per-image generation records; actual model and quality remain unknown when undisclosed.")
+    write(record, data)
+    log_path = fresh_path(f"logs/continuation-{date}-review-preparation.json")
+    write(log_path, dict(recordedAt=stamp(), batchDate=date, batchRecord=rel(record), page=rel(page),
+        categoryCounts=data["categoryCounts"], currentBatchCounts=data["currentBatchCounts"], acceptedByThisScript=0, computerUseUsed=False))
+    latest_log = read('logs/builtin-generation-latest.json')
+    latest_log['currentContinuation'] = dict(batchDate=date, preparationLog=rel(log_path),
+        reviewBatch=rel(record), reviewPage=rel(page), categoryCounts=data['categoryCounts'],
+        currentBatchCounts=data['currentBatchCounts'], userVisualReviewStatus='pending',
+        actualReferenceInputs=f'records/continuation-{date}/actual-reference-inputs.json',
+        note='Earlier entries in this historical log remain unchanged; this pointer describes the current continuation.')
+    write('logs/builtin-generation-latest.json', latest_log)
+    refresh_pending_index(date, record)
+    print({"reviewPage": rel(page), "batchRecord": rel(record), "counts": data["categoryCounts"],
+        "currentBatchCounts": data["currentBatchCounts"], "pendingIndex": "records/pending-review-index.json"})
+
+
+if __name__ == "__main__":
+    main()

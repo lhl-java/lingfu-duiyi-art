@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "entityId": "hero-02",
+  "actionId": "cast",
+  "recordedAt": "2026-11-27T21:00:31.045233+00:00",
+  "masterFile": "delivery/characters/hero-02/master.png",
+  "masterSha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+  "method": "Manual static-file observations of accepted master and six actual source poses using native1:1 boot crops and50px coordinate grid. Not a global another-character root or alpha-bbox fitting.",
+  "measurementImage": "qa/continuation-20261127/hero-02-cast-feet-measurement.png",
+  "measurementImageSha256": "33f754186b9e7308616a00390d0cc842b33f6652185f6da848ebd1d486dd1623",
+  "measurementCropRect": [
+    250,
+    1000,
+    700,
+    254
+  ],
+  "measurementPixelScale": 1,
+  "coordinateOrigin": "top-left",
+  "units": "pixels",
+  "sourceCanvas": [
+    1254,
+    1254
+  ],
+  "sourceAnchorTopLeft": [
+    645,
+    1205
+  ],
+  "anchorTopLeft": [
+    690,
+    1250
+  ],
+  "anchorMeaning": "Stable hero02 stance-center suggestion based on accepted master foot support midpoint. Not a claim that AI feet stayed perfectly fixed in every pose.",
+  "sourceToOutputOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "perFrameRegistrationShift": [
+    0,
+    0
+  ],
+  "perFrameBboxFit": false,
+  "perFrameRescaling": false,
+  "approximateManualSolePoints": [
+    {
+      "image": "master",
+      "viewerLeftSole": [
+        473,
+        1210
+      ],
+      "viewerRightSole": [
+        825,
+        1198
+      ],
+      "measurementUncertaintyPixels": 10
+    },
+    {
+      "image": "frame-01",
+      "viewerLeftSole": [
+        450,
+        1215
+      ],
+      "viewerRightSole": [
+        805,
+        1203
+      ],
+      "measurementUncertaintyPixels": 10
+    },
+    {
+      "image": "frame-02",
+      "viewerLeftSole": [
+        445,
+        1214
+      ],
+      "viewerRightSole": [
+        805,
+        1197
+      ],
+      "measurementUncertaintyPixels": 10
+    },
+    {
+      "image": "frame-03",
+      "viewerLeftSole": [
+        430,
+        1220
+      ],
+      "viewerRightSole": [
+        840,
+        1209
+      ],
+      "measurementUncertaintyPixels": 10
+    },
+    {
+      "image": "frame-04",
+      "viewerLeftSole": [
+        405,
+        1215
+      ],
+      "viewerRightSole": [
+        805,
+        1205
+      ],
+      "measurementUncertaintyPixels": 10
+    },
+    {
+      "image": "frame-05",
+      "viewerLeftSole": [
+        460,
+        1215
+      ],
+      "viewerRightSole": [
+        800,
+        1199
+      ],
+      "measurementUncertaintyPixels": 10
+    },
+    {
+      "image": "frame-06",
+      "viewerLeftSole": [
+        465,
+        1223
+      ],
+      "viewerRightSole": [
+        805,
+        1213
+      ],
+      "measurementUncertaintyPixels": 10
+    }
+  ],
+  "internalOpinion": "Both entire boots are visible in all poses; talisman side stays fixed. The intensify/release source drawings widen or shift foot placement despite fixed-stance prompts. The native variation is preserved with uniform padding and disclosed for user review, without per-frame foot snapping or scale fitting.",
+  "warnings": [
+    {
+      "id": "manual_root_pending_user_review",
+      "detail": "Root[690,1250] is a manual hero02 stance suggestion from the accepted master and current cast-file observations; user motion review and Unity verification remain required."
+    },
+    {
+      "id": "cast_native_foot_drift",
+      "detail": "Manual crop observation estimates viewer-left sole x405..465 across cast poses, compared with master x473, about60px source variation and up to70px from master; sole-height variation is about25px. No registration translation concealed this. User must review grounded-motion continuity and body-scale changes."
+    }
+  ],
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

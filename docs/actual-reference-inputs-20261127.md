@@ -1,0 +1,1217 @@
+# 本批图片的实际参考图
+
+按每次真实生成或编辑逐图列出绝对路径和用途。没有使用参考拼图。实际型号/质量未披露时记为未知；此清单不授予视觉通过。
+
+## art/characters/collectible-f01-minion-12-master-v1.png
+
+来源：`art/characters/collectible-f01-minion-12-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f01-minion-12-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f01-minion-12.png` — binding accepted card-art identity reference: species/face/hair/costume/equipment
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted character master: painterly finish, compact chibi proportions and complete framing only; not identity
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi style: jade/ivory/warm-gold palette, rounded hand-painted finish; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi style: jade/ivory/warm-gold craft and character painting; no UI copying
+
+## art/characters/collectible-f01-minion-13-master-v1.png
+
+来源：`art/characters/collectible-f01-minion-13-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f01-minion-13-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f01-minion-13.png` — binding accepted card-art identity reference: species/face/hair/costume/equipment
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted character master: painterly finish, compact chibi proportions and complete framing only; not identity
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi style: jade/ivory/warm-gold palette, rounded hand-painted finish; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi style: jade/ivory/warm-gold craft and character painting; no UI copying
+
+## art/characters/collectible-f01-minion-14-master-v1.png
+
+来源：`art/characters/collectible-f01-minion-14-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f01-minion-14-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f01-minion-14.png` — binding accepted card-art identity reference: species/face/hair/costume/equipment
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted character master: painterly finish, compact chibi proportions and complete framing only; not identity
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi style: jade/ivory/warm-gold palette, rounded hand-painted finish; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi style: jade/ivory/warm-gold craft and character painting; no UI copying
+
+## art/characters/collectible-f02-minion-02-master-v1.png
+
+来源：`art/characters/collectible-f02-minion-02-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f02-minion-02-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f02-minion-02.png` — binding accepted card identity: face, hairstyle, robe, hand ownership and ritual bell
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f02-minion-01-master-v1.png` — accepted same-faction character master: detailed2D hand-painted finish and compact chibi proportions only; not identity
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi hand-painted style: jade/ivory/warm-gold palette and rounded finish; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi hand-painted style: materials, craft and visual language; no UI copying
+
+## art/characters/collectible-f02-minion-03-master-v1.png
+
+来源：`art/characters/collectible-f02-minion-03-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f02-minion-03-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f02-minion-03.png` — binding accepted folded-paper crane identity: head, paper folds, two wings, tail and neck charm
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f02-minion-01-master-v1.png` — accepted same-faction character master: detailed2D hand-painted finish and palette only; not human anatomy or props
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi hand-painted style: jade/ivory/warm-gold palette and rounded finish; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi hand-painted style: materials, craft and visual language; no UI copying
+
+## art/characters/collectible-f02-minion-04-master-v1.png
+
+来源：`art/characters/collectible-f02-minion-04-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f02-minion-04-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f02-minion-04.png` — binding accepted fox identity: pale-gold fur, amber eyes, sole curled tail, seated paws and rolled talisman scroll
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f02-minion-01-master-v1.png` — accepted same-faction character master: detailed2D hand-painted finish and palette only; not human anatomy or props
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi hand-painted style: jade/ivory/warm-gold palette and rounded finish; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi hand-painted style: materials, craft and visual language; no UI copying
+
+## art/characters/collectible-f02-minion-05-master-v1.png
+
+来源：`art/characters/collectible-f02-minion-05-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f02-minion-05-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f02-minion-05.png` — binding accepted identity: courier hair/face, cape, messenger bag, rolled letters and hand-held jade paperweight
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f02-minion-01-master-v1.png` — accepted same-faction master:2D hand-painted quality and compact chibi proportions only; do not copy identity
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary jade/ivory/warm-gold Daoist palette and soft rounded hand-painted style; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist materials, craft and character painting style; no UI copying
+
+## art/characters/collectible-f02-minion-06-master-v1.png
+
+来源：`art/characters/collectible-f02-minion-06-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f02-minion-06-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f02-minion-06.png` — binding accepted identity: judge face/black eyebrows, official hat, brush/seal and hand ownership
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f02-minion-01-master-v1.png` — accepted same-faction master:2D hand-painted quality and compact chibi proportions only; do not copy identity
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary jade/ivory/warm-gold Daoist palette and soft rounded hand-painted style; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist materials, craft and character painting style; no UI copying
+
+## art/characters/collectible-f02-minion-07-master-v1.png
+
+来源：`art/characters/collectible-f02-minion-07-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f02-minion-07-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f02-minion-07.png` — binding accepted identity: silver-haired fairy face/hair, flower hairpins, petal dress, lantern and hand ownership
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f02-minion-01-master-v1.png` — accepted same-faction master:2D hand-painted quality and compact chibi proportions only; do not copy identity
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary jade/ivory/warm-gold Daoist palette and soft rounded hand-painted style; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist materials, craft and character painting style; no UI copying
+
+## art/characters/collectible-f02-minion-08-master-v1.png
+
+来源：`art/characters/collectible-f02-minion-08-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f02-minion-08-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f02-minion-08.png` — binding accepted turtle identity: face/scales, shell, back seal/finial, cords and tassel
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f02-minion-01-master-v1.png` — accepted same-faction master:2D hand-painted craft and palette only; not human anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary jade/ivory/warm-gold Daoist palette and soft rounded hand-painted style; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist materials, craft and character painting style; no UI copying
+
+## art/characters/collectible-f02-minion-09-master-v1.png
+
+来源：`art/characters/collectible-f02-minion-09-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f02-minion-09-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f02-minion-09.png` — binding accepted paper guardian identity: origami helmet/body, jade eyes, paper limbs and rolled shield
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f02-minion-01-master-v1.png` — accepted same-faction master:2D hand-painted craft/palette and chibi framing only; not organic anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary jade/ivory/warm-gold Daoist palette and soft rounded hand-painted style; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist materials, craft and character painting style; no UI copying
+
+## art/characters/collectible-f02-minion-10-master-v1.png
+
+来源：`art/characters/collectible-f02-minion-10-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f02-minion-10-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f02-minion-10.png` — binding accepted identity: adult female face, high bun/taiji hair ornament, flowing robe and fan/gesture hand ownership
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f02-minion-01-master-v1.png` — accepted same-faction master:2D hand-painted quality and compact chibi proportions only; not boy identity
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary jade/ivory/warm-gold Daoist palette and soft rounded hand-painted style; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist materials, craft and character painting style; no UI copying
+
+## art/characters/collectible-f02-minion-11-master-v1.png
+
+来源：`art/characters/collectible-f02-minion-11-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f02-minion-11-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f02-minion-11.png` — binding accepted general identity: mature beard/face, helmet/plume, lamellar armor, cape and jade seal-mallet
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f02-minion-01-master-v1.png` — accepted same-faction master:2D hand-painted quality and compact chibi proportions only; not young-boy identity
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary jade/ivory/warm-gold Daoist palette and soft rounded hand-painted style; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist materials, craft and character painting style; no UI copying
+
+## art/characters/collectible-f02-minion-12-master-v1.png
+
+来源：`art/characters/collectible-f02-minion-12-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f02-minion-12-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f02-minion-12.png` — binding accepted bell spirit identity: bell body/face, ring, cloud arms, jade clapper and exactly three star ornaments
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f02-minion-01-master-v1.png` — accepted same-faction master:2D hand-painted craft and palette only; not human anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary jade/ivory/warm-gold Daoist palette and soft rounded hand-painted style; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist materials, craft and character painting style; no UI copying
+
+## art/characters/collectible-f02-minion-13-master-v1.png
+
+来源：`art/characters/collectible-f02-minion-13-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f02-minion-13-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f02-minion-13.png` — accepted card identity: white-haired scholar, round spectacles, braid, blossoms and jade pendant
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f02-minion-01-master-v1.png` — accepted same-faction full-body 2D craft and chibi proportions only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary jade/ivory/gold Daoist materials and painting; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary soft rounded forms and warm gold finish; no UI copying
+
+## art/characters/collectible-f02-minion-14-master-v1.png
+
+来源：`art/characters/collectible-f02-minion-14-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f02-minion-14-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f02-minion-14.png` — accepted binding female grandmaster identity, white bun/crown, forehead mark, scroll and lion-finial jade seal
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f02-minion-01-master-v1.png` — accepted same-faction 2D craft/chibi proportions only, not identity
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary jade ivory gold Daoist materials/paint finish, no UI
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded forms and jade/gold detailing, no UI
+
+## art/characters/collectible-f03-minion-02-master-v1.png
+
+来源：`art/characters/collectible-f03-minion-02-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f03-minion-02-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f03-minion-02.png` — binding card identity: round alchemy stove spirit, all attachments and limb ownership
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f03-minion-01-master-v1.png` — accepted alchemy peer rendering, chibi proportion and costume material finish only; not identity
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary jade/ivory/warm-gold refined hand-painted Daoist art direction; no UI copied
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded form and material finish; no UI or source text copied
+
+## art/characters/collectible-f03-minion-03-master-v1.png
+
+来源：`art/characters/collectible-f03-minion-03-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f03-minion-03-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f03-minion-03.png` — binding identity: elderly pharmacist, white hair/beard, spectacles, herb, balance and hand ownership; cropped lower body is extended as new design
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f03-minion-01-master-v1.png` — accepted alchemy peer rendering, proportions and lower-body material vocabulary only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/warm-gold high-definition hand-painted art direction
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded forms and material finish; no copied UI/text
+
+## art/characters/collectible-f03-minion-04-master-v1.png
+
+来源：`art/characters/collectible-f03-minion-04-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f03-minion-04-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f03-minion-04.png` — binding bear identity, jade jar/cover, four paw anatomy and outfit attachments
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f03-minion-01-master-v1.png` — accepted alchemy peer rendering and material finish only; never human anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/warm-gold high-definition hand-painted art direction
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded form and refined material finish; no UI or source text
+
+## art/characters/collectible-f03-minion-05-master-v1.png
+
+来源：`art/characters/collectible-f03-minion-05-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f03-minion-05-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f03-minion-05.png` — binding ceramic spirit identity, lotus lid, smiling face, one jade orb and limb ownership
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f03-minion-01-master-v1.png` — accepted alchemy peer rendering/proportion/material finish only; not identity or anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold refined hand-painted direction
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded forms and material finish; no source UI/text copied
+
+## art/characters/collectible-f03-minion-06-master-v1.png
+
+来源：`art/characters/collectible-f03-minion-06-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f03-minion-06-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f03-minion-06.png` — accepted card identity: girl, lingzhi hat and fan, braid, leaves and blossom costume
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f03-minion-01\master.png` — accepted same-faction full-body chibi proportions and high-definition hand-painted material finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/warmgold style and material finish; no UI
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded chibi proportions and hand-painted finish; no UI
+
+## art/characters/collectible-f03-minion-07-master-v1.png
+
+来源：`art/characters/collectible-f03-minion-07-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f03-minion-07-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f03-minion-07.png` — accepted card identity: elderly herb woman, hood/braid, backpack and walking staff ownership
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f03-minion-01\master.png` — accepted same-faction full-body chibi proportions and high-definition hand-painted finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/warmgold style and material finish; no UI
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded chibi proportions and hand-painted finish; no UI
+
+## art/characters/collectible-f03-minion-08-master-v1.png
+
+来源：`art/characters/collectible-f03-minion-08-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f03-minion-08-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f03-minion-08.png` — accepted card identity: ivory stone golem anatomy, face, cloud inlays, moss, apron and tassels
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-09\master.png` — newly user-accepted stone creature master: ivory stone/jade/gold hand-painted material finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/warmgold style and material finish; no UI
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded chibi proportions and hand-painted finish; no UI
+
+## art/characters/collectible-f03-minion-09-master-v1.png
+
+来源：`art/characters/collectible-f03-minion-09-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f03-minion-09-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f03-minion-09.png` — accepted card identity: ivory herb deer, four hooves, flowering antlers, collar and bell
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-10\master.png` — newly user-accepted ivory spirit animal master: refined hand-painted finish/palette only, no bird anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/warmgold style and material finish; no UI
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded chibi proportions and hand-painted finish; no UI
+
+## art/characters/collectible-f03-minion-09-master-v2.png
+
+来源：`art/characters/collectible-f03-minion-09-master-v2.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f03-minion-09-master-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f03-minion-09-master-v1.png` — actual edit target: retain deer identity/anatomy/pose, remove surrounding fog and restore clear antler margins; rejected v1 retained
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f03-minion-09.png` — accepted card identity: herb-deer face, flowering antlers, markings, four hooves, bell and ribbon
+- 参考 3：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-10\master.png` — newly user-accepted spirit-animal HD hand-painted finish only
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted finish; no UI
+- 参考 5：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded chibi material finish; no UI
+
+## art/characters/collectible-f03-minion-10-master-v1.png
+
+来源：`art/characters/collectible-f03-minion-10-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f03-minion-10-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f03-minion-10.png` — accepted card identity: boy, red headband, alchemy apron and two-hand ember scoop ownership
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f03-minion-01\master.png` — accepted same-faction full-body chibi proportions and high-definition hand-painted finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/warmgold style and material finish; no UI
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded chibi proportions and hand-painted finish; no UI
+
+## art/characters/collectible-f03-minion-11-master-v1.png
+
+来源：`art/characters/collectible-f03-minion-11-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f03-minion-11-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f03-minion-11.png` — accepted card identity: dark-haired middle-aged gourd immortal, cup/gourd ownership and purple robe
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-11\master.png` — newly user-accepted plump Daoist full-body master: compact HD chibi finish only, not identity/costume
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/warmgold style and material finish; no UI
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded chibi proportions and hand-painted finish; no UI
+
+## art/characters/collectible-f03-minion-12-master-v1.png
+
+来源：`art/characters/collectible-f03-minion-12-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f03-minion-12-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f03-minion-12.png` — accepted final crane card identity: red crown/black neck/dark legs/gourd pendant/feathers; authoritative over earlier revisions
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-10\master.png` — newly user-accepted same-species crane master: HD chibi feathering/full-body finish only, no identity/accessory transfer
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/warmgold style and material finish; no UI
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded chibi proportions and hand-painted finish; no UI
+
+## art/characters/collectible-f03-minion-13-master-v1.png
+
+来源：`art/characters/collectible-f03-minion-13-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f03-minion-13-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f03-minion-13.png` — accepted card identity: round golden cauldron guardian, lid handle, yin-yang belly and alchemy scepter
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f03-minion-01\master.png` — accepted same-faction compact full-body chibi proportions and HD hand-painted finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/warmgold style and material finish; no UI
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded chibi proportions and hand-painted finish; no UI
+
+## art/characters/collectible-f03-minion-14-master-v1.png
+
+来源：`art/characters/collectible-f03-minion-14-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f03-minion-14-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f03-minion-14.png` — accepted card identity: elderly female alchemy ancestor, silver bun, robes, lingzhi staff and lotus
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-11\master.png` — newly user-accepted elderly Daoist master: HD compact full-body chibi finish/framing only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/warmgold style and material finish; no UI
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded chibi proportions and hand-painted finish; no UI
+
+## art/characters/collectible-neutral-minion-01-master-v1.png
+
+来源：`art/characters/collectible-neutral-minion-01-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-neutral-minion-01-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-minion-01.png` — strict adopted card identity/species, anatomy, colors and attached equipment
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-01\master.png` — accepted peer human master for painterly finish and alpha framing ONLY; never identity or animal anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi painted style/palette only
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi painted style/palette only
+
+## art/characters/collectible-neutral-minion-02-master-v1.png
+
+来源：`art/characters/collectible-neutral-minion-02-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-neutral-minion-02-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-minion-02.png` — strict adopted card identity/species, anatomy, colors and attached equipment
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-01\master.png` — accepted peer human master for painterly finish and alpha framing ONLY; never identity or animal anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi painted style/palette only
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi painted style/palette only
+
+## art/characters/collectible-neutral-minion-03-master-v1.png
+
+来源：`art/characters/collectible-neutral-minion-03-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-neutral-minion-03-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-minion-03.png` — strict adopted card identity/species, anatomy, colors and attached equipment
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-01\master.png` — accepted peer human master for painterly finish and alpha framing ONLY; never identity or animal anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi painted style/palette only
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi painted style/palette only
+
+## art/characters/collectible-neutral-minion-04-master-v1.png
+
+来源：`art/characters/collectible-neutral-minion-04-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-neutral-minion-04-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-minion-04.png` — strict adopted card identity/species, anatomy, colors and attached equipment
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-01\master.png` — accepted peer human master for painterly finish and alpha framing ONLY; never identity or animal anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi painted style/palette only
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi painted style/palette only
+
+## art/characters/collectible-neutral-minion-05-master-v1.png
+
+来源：`art/characters/collectible-neutral-minion-05-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-neutral-minion-05-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-minion-05.png` — strict adopted card identity/species, anatomy, colors and attached equipment
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-01\master.png` — accepted peer human master for painterly finish and alpha framing ONLY; never identity or animal anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi painted style/palette only
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi painted style/palette only
+
+## art/characters/collectible-neutral-minion-06-master-v1.png
+
+来源：`art/characters/collectible-neutral-minion-06-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-neutral-minion-06-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-minion-06.png` — strict adopted card identity/species, anatomy, colors and attached equipment
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-01\master.png` — accepted peer human master for painterly finish and alpha framing ONLY; never identity or animal anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi painted style/palette only
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi painted style/palette only
+
+## art/characters/collectible-neutral-minion-06-master-v2.png
+
+来源：`art/characters/collectible-neutral-minion-06-master-v2.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-neutral-minion-06-master-v2-anatomy-fix.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-neutral-minion-06-master-v1.png` — actual edit target with rejected extra central stone foot; source kept
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-minion-06.png` — strict adopted card identity and two-leg anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-01\master.png` — accepted peer master for finish and alpha framing only, not identity
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi painted style/palette only
+- 参考 5：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi painted style/palette only
+
+## art/characters/collectible-neutral-minion-07-master-v1.png
+
+来源：`art/characters/collectible-neutral-minion-07-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-neutral-minion-07-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-minion-07.png` — strict adopted card identity/species, anatomy, colors and attached equipment
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-01\master.png` — accepted peer human master for painterly finish and alpha framing ONLY; never identity or animal anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi painted style/palette only
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi painted style/palette only
+
+## art/characters/collectible-neutral-minion-08-master-v1.png
+
+来源：`art/characters/collectible-neutral-minion-08-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-neutral-minion-08-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-minion-08.png` — strict adopted card identity/species, anatomy, colors and attached equipment
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-01\master.png` — accepted peer human master for painterly finish and alpha framing ONLY; never identity or animal anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi painted style/palette only
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi painted style/palette only
+
+## art/characters/collectible-neutral-minion-09-master-v1.png
+
+来源：`art/characters/collectible-neutral-minion-09-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-neutral-minion-09-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-minion-09.png` — strict adopted card identity/species, anatomy, colors and attached equipment
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-01\master.png` — accepted peer human master for painterly finish and alpha framing ONLY; never identity or animal anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi painted style/palette only
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi painted style/palette only
+
+## art/characters/collectible-neutral-minion-10-master-v1.png
+
+来源：`art/characters/collectible-neutral-minion-10-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-neutral-minion-10-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-minion-10.png` — strict adopted card identity/species, anatomy, colors and attached equipment
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-01\master.png` — accepted peer human master for painterly finish and alpha framing ONLY; never identity or animal anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi painted style/palette only
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi painted style/palette only
+
+## art/characters/collectible-neutral-minion-11-master-v1.png
+
+来源：`art/characters/collectible-neutral-minion-11-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-neutral-minion-11-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-minion-11.png` — strict adopted card identity/species, anatomy, colors and attached equipment
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-01\master.png` — accepted peer human master for painterly finish and alpha framing ONLY; never identity or animal anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi painted style/palette only
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi painted style/palette only
+
+## art/characters/collectible-neutral-minion-12-master-v1.png
+
+来源：`art/characters/collectible-neutral-minion-12-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-neutral-minion-12-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-minion-12.png` — strict adopted card identity/species, anatomy, colors and attached equipment
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-01\master.png` — accepted peer human master for painterly finish and alpha framing ONLY; never identity or animal anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi painted style/palette only
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi painted style/palette only
+
+## art/characters/collectible-neutral-minion-13-master-v1.png
+
+来源：`art/characters/collectible-neutral-minion-13-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-neutral-minion-13-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-minion-13.png` — strict adopted card identity/species, anatomy, colors and attached equipment
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-01\master.png` — accepted peer human master for painterly finish and alpha framing ONLY; never identity or animal anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi painted style/palette only
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi painted style/palette only
+
+## art/characters/collectible-neutral-minion-14-master-v1.png
+
+来源：`art/characters/collectible-neutral-minion-14-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-neutral-minion-14-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-minion-14.png` — strict adopted card identity/species, anatomy, colors and attached equipment
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-01\master.png` — accepted peer human master for painterly finish and alpha framing ONLY; never identity or animal anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi painted style/palette only
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi painted style/palette only
+
+## art/characters/collectible-neutral-minion-15-master-v1.png
+
+来源：`art/characters/collectible-neutral-minion-15-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-neutral-minion-15-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-minion-15.png` — strict adopted card identity/species, anatomy, colors and attached equipment
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-01\master.png` — accepted peer human master for painterly finish and alpha framing ONLY; never identity or animal anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi painted style/palette only
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi painted style/palette only
+
+## art/characters/collectible-neutral-minion-16-master-v1.png
+
+来源：`art/characters/collectible-neutral-minion-16-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-neutral-minion-16-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-minion-16.png` — strict adopted card identity/species, anatomy, colors and attached equipment
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-01\master.png` — accepted peer human master for painterly finish and alpha framing ONLY; never identity or animal anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi painted style/palette only
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi painted style/palette only
+
+## art/characters/collectible-neutral-minion-17-master-v1.png
+
+来源：`art/characters/collectible-neutral-minion-17-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-neutral-minion-17-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-minion-17.png` — strict adopted card identity/species, anatomy, colors and attached equipment
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-01\master.png` — accepted peer human master for painterly finish and alpha framing ONLY; never identity or animal anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi painted style/palette only
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi painted style/palette only
+
+## art/characters/collectible-neutral-minion-18-master-v1.png
+
+来源：`art/characters/collectible-neutral-minion-18-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-neutral-minion-18-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-minion-18.png` — strict adopted card identity/species, anatomy, colors and attached equipment
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-01\master.png` — accepted peer human master for painterly finish and alpha framing ONLY; never identity or animal anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi painted style/palette only
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi painted style/palette only
+
+## art/characters/npc-01-concerned-v1.png
+
+来源：`art/characters/npc-01-concerned-v1.png.generation.json`；提示词：`prompts/continuation-20261127/npc-01-concerned-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\npc-01-normal-v1.png` — actual normal NPC candidate edit target; preserve identity, costume, object, camera and registration; change facial expression only; not accepted
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — approved primary Daoist jade/ivory/warm-gold hand-painted material and color direction; no interface copied
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — approved primary chibi facial rendering and silk/jade finish; no interface copied
+
+## art/characters/npc-01-happy-v1.png
+
+来源：`art/characters/npc-01-happy-v1.png.generation.json`；提示词：`prompts/continuation-20261127/npc-01-happy-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\npc-01-normal-v1.png` — actual normal NPC candidate edit target; preserve identity, costume, object, camera and registration; change facial expression only; not accepted
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — approved primary Daoist jade/ivory/warm-gold hand-painted material and color direction; no interface copied
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — approved primary chibi facial rendering and silk/jade finish; no interface copied
+
+## art/characters/npc-01-normal-v1.png
+
+来源：`art/characters/npc-01-normal-v1.png.generation.json`；提示词：`prompts/continuation-20261127/npc-01-normal-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\enemy-01\portrait.png` — already accepted same-project chibi portrait rendering, facial scale and hand-painted cloth; a style reference, not the new NPC identity
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary approved Daoist jade/ivory/warm-gold color and rounded material direction; no interface copied
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary approved hand-painted portrait finish, rounded details and silk/jade material cohesion; no interface copied
+
+## art/characters/npc-02-concerned-v1.png
+
+来源：`art/characters/npc-02-concerned-v1.png.generation.json`；提示词：`prompts/continuation-20261127/npc-02-concerned-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\npc-02-normal-v1.png` — actual normal NPC candidate edit target; preserve identity, costume, object, camera and registration; change facial expression only; not accepted
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — approved primary Daoist jade/ivory/warm-gold hand-painted material and color direction; no interface copied
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — approved primary chibi facial rendering and silk/jade finish; no interface copied
+
+## art/characters/npc-02-happy-v1.png
+
+来源：`art/characters/npc-02-happy-v1.png.generation.json`；提示词：`prompts/continuation-20261127/npc-02-happy-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\npc-02-normal-v1.png` — actual normal NPC candidate edit target; preserve identity, costume, object, camera and registration; change facial expression only; not accepted
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — approved primary Daoist jade/ivory/warm-gold hand-painted material and color direction; no interface copied
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — approved primary chibi facial rendering and silk/jade finish; no interface copied
+
+## art/characters/npc-02-normal-v1.png
+
+来源：`art/characters/npc-02-normal-v1.png.generation.json`；提示词：`prompts/continuation-20261127/npc-02-normal-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\portrait.png` — already accepted same-project chibi portrait rendering, facial scale and hand-painted cloth; a style reference, not the new NPC identity
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary approved Daoist jade/ivory/warm-gold color and rounded material direction; no interface copied
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary approved hand-painted portrait finish, rounded details and silk/jade material cohesion; no interface copied
+
+## art/characters/npc-03-concerned-v1.png
+
+来源：`art/characters/npc-03-concerned-v1.png.generation.json`；提示词：`prompts/continuation-20261127/npc-03-concerned-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\npc-03-normal-v1.png` — actual normal NPC candidate edit target; preserve identity, costume, object, camera and registration; change facial expression only; not accepted
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — approved primary Daoist jade/ivory/warm-gold hand-painted material and color direction; no interface copied
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — approved primary chibi facial rendering and silk/jade finish; no interface copied
+
+## art/characters/npc-03-happy-v1.png
+
+来源：`art/characters/npc-03-happy-v1.png.generation.json`；提示词：`prompts/continuation-20261127/npc-03-happy-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\npc-03-normal-v1.png` — actual normal NPC candidate edit target; preserve identity, costume, object, camera and registration; change facial expression only; not accepted
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — approved primary Daoist jade/ivory/warm-gold hand-painted material and color direction; no interface copied
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — approved primary chibi facial rendering and silk/jade finish; no interface copied
+
+## art/characters/npc-03-normal-v1.png
+
+来源：`art/characters/npc-03-normal-v1.png.generation.json`；提示词：`prompts/continuation-20261127/npc-03-normal-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\portrait.png` — already accepted same-project chibi portrait rendering, facial scale and hand-painted cloth; a style reference, not the new NPC identity
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary approved Daoist jade/ivory/warm-gold color and rounded material direction; no interface copied
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary approved hand-painted portrait finish, rounded details and silk/jade material cohesion; no interface copied
+
+## art/characters/npc-04-concerned-v1.png
+
+来源：`art/characters/npc-04-concerned-v1.png.generation.json`；提示词：`prompts/continuation-20261127/npc-04-concerned-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\npc-04-normal-v1.png` — actual normal NPC candidate edit target; preserve identity, costume, object, camera and registration; change facial expression only; not accepted
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — approved primary Daoist jade/ivory/warm-gold hand-painted material and color direction; no interface copied
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — approved primary chibi facial rendering and silk/jade finish; no interface copied
+
+## art/characters/npc-04-happy-v1.png
+
+来源：`art/characters/npc-04-happy-v1.png.generation.json`；提示词：`prompts/continuation-20261127/npc-04-happy-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\npc-04-normal-v1.png` — actual normal NPC candidate edit target; preserve identity, costume, object, camera and registration; change facial expression only; not accepted
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — approved primary Daoist jade/ivory/warm-gold hand-painted material and color direction; no interface copied
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — approved primary chibi facial rendering and silk/jade finish; no interface copied
+
+## art/characters/npc-04-normal-v1.png
+
+来源：`art/characters/npc-04-normal-v1.png.generation.json`；提示词：`prompts/continuation-20261127/npc-04-normal-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f01-minion-11\master.png` — user-approved same-project mature male Daoist facial age, beard and silk material reference; new NPC has compact black beard, not this old sage identity
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary approved Daoist jade/ivory/warm-gold color and rounded material direction; no interface copied
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary approved hand-painted portrait finish, rounded details and silk/jade material cohesion; no interface copied
+
+## art/characters/token-01-master-v1.png
+
+来源：`art/characters/token-01-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/token-01-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\token-01.png` — accepted binding living bamboo sword identity, face, cloud arms, jade blade, tassel attachments
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\token-02-master-v1.png` — accepted token category 2D painterly finish/rounded charm only, not paperhuman anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary jade ivory gold palette/materials and painted finish
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary soft rounded forms/gold craftsmanship, no UI
+
+## art/characters/token-03-master-v1.png
+
+来源：`art/characters/token-03-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/token-03-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\token-03.png` — accepted binding flame-creature identity, face, intrinsic flame crest/body and jade belly core; exclude detached FX
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\token-02-master-v1.png` — accepted token category painterly finish and expressive chibi craft only, no paper anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary jade/ivory/gold Daoist material palette and controlled painting
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary soft rounded forms and finished painting, no UI
+
+## art/characters/token-04-master-v1.png
+
+来源：`art/characters/token-04-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/token-04-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\token-04.png` — accepted seedling identity, two leaves/bud, cream head, twig hands/root feet, leaf collar and gold pendant
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\token-02-master-v1.png` — accepted token category 2D craft/chibi readability only, not paper material
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary jade ivory warm gold Daoist finish and material palette
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary round forms/soft detailed painting, no UI copying
+
+## art/characters/token-05-master-v1.png
+
+来源：`art/characters/token-05-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/token-05-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\token-05.png` — accepted binding cloud/lightning spirit identity, crest, two cuffed fists, disc collar/tassel
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\token-02-master-v1.png` — accepted token category 2D painting/chibi charm only, not human or paper anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary jade ivory gold Daoist palette/materials and soft finished painting
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary cloud/rounded form and jade/gold craft, no UI
+
+## art/characters/token-06-master-v1.png
+
+来源：`art/characters/token-06-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/token-06-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\token-06.png` — accepted binding furnace-attendant identity, orange hair, outfit, mittens and alchemy tongs; exclude furnace/FX
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f02-minion-01-master-v1.png` — accepted human child full-body proportions and 2D craft only, not brown-haired identity
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary jade ivory gold Daoist material palette and painted craft
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded forms and polished jade/silk/gold finish, no UI
+
+## art/characters/token-07-master-v1.png
+
+来源：`art/characters/token-07-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/token-07-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\token-07.png` — accepted binding baby crane identity, short body/crest, wings, scarf, two orange feet; omit cloud base
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-10-master-v1.png` — user-accepted crane mother art for feather/jade/gold painting only; not adult proportions or sword ornament
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary jade/ivory/gold palette and soft hand-painted Daoist craft
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary silk/gold/jade finishing and rounded form, no UI
+
+## art/characters/token-08-master-v1.png
+
+来源：`art/characters/token-08-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/token-08-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\token-08.png` — accepted binding peach-flower child identity, five-petal hood, pink curl, leaf clothes, bud/root boots
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\token-02-master-v1.png` — accepted token category 2D chibi craft/readability only; no paper material
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary jade ivory gold Daoist hand-painted materials/style
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded forms/silk and gold finish; no UI
+
+## art/characters/token-09-master-v1.png
+
+来源：`art/characters/token-09-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/token-09-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\token-09.png` — accepted binding boulder golem identity, head jade eyes, two arm/leg joints and gold/jade armor
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-09-master-v1.png` — user-accepted stone creature material/2D craft reference only, no lion anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary jade ivory gold Daoist colors/materials and painted finish
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary soft rounded forms and polished gold/jade craft, no UI
+
+## art/characters/token-10-master-v1.png
+
+来源：`art/characters/token-10-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/token-10-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\token-10.png` — accepted binding origami tiger identity: four folded legs, head/tail stripes, forehead yin-yang and bell
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\token-02-master-v1.png` — accepted paper token for folded ivory paper texture and jade/gold craft; no humanoid anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary jade ivory warmgold Daoist palette and controlled painting
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary roundchibi forms/gold detail finish, noUI
+
+## art/characters/token-11-master-v1.png
+
+来源：`art/characters/token-11-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/token-11-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\token-11.png` — accepted binding butterfly identity, four jade/ivory/gold wings, antennae, attached blossom wreath and tassel
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\token-02-master-v1.png` — accepted token category 2D painterly craft/expressive charm only, not paperhuman anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary jade ivory gold Daoist material/painting palette
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary soft round forms and gold/jade ornamental finish, noUI
+
+## art/characters/token-12-master-v1.png
+
+来源：`art/characters/token-12-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/token-12-master-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\cards\art\token-12.png` — accepted binding gourd-lantern spirit identity: two lobes, hook, cloud arms, jade eyes, connected star chains/red tassel
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\token-02-master-v1.png` — accepted token category ivory painted material/chibi craft only, no human paper anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary jade ivory warmgold palette and Daoist paper/metal painting
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary soft rounded finish/jade gold detail, noUI
+
+## art/characters/token-12-master-v2.png
+
+来源：`art/characters/token-12-master-v2.png.generation.json`；提示词：`prompts/continuation-20261127/token-12-master-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\token-12-master-v1.png` — actual edit target preserving lantern identity, attachments and registration; v1 rejected for background alpha>8 reaching native top edge
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\token-02-master-v1.png` — accepted token material/painting craft only, no humanoid anatomy
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist ivory/jade/gold materials finish; noUI
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary hand-painted rounded forms and jade/gold finish; noUI
+
+## art/fx/fx-001-sheet-v1.png
+
+来源：`art/fx/fx-001-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-001-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-008-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — binding Daoist chibi style/palette
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — binding Daoist chibi style/palette
+
+## art/fx/fx-001-sheet-v2.png
+
+来源：`art/fx/fx-001-sheet-v2.png.generation.json`；提示词：`prompts/continuation-20261127/fx-001-sheet-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-001-sheet-v1.png` — previous nonloop candidate cloud identity/material only; revised cyclic chronology replaces it
+- 参考 2：`E:\work\lingfu-duiyi-art\art\fx\fx-008-sheet-v1.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-002-sheet-v1.png
+
+来源：`art/fx/fx-002-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-002-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-008-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — binding Daoist chibi style/palette
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — binding Daoist chibi style/palette
+
+## art/fx/fx-003-sheet-v1.png
+
+来源：`art/fx/fx-003-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-003-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-006-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — binding Daoist chibi style/palette
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — binding Daoist chibi style/palette
+
+## art/fx/fx-004-sheet-v1.png
+
+来源：`art/fx/fx-004-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-004-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-006-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — binding Daoist chibi style/palette
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — binding Daoist chibi style/palette
+
+## art/fx/fx-005-sheet-v1.png
+
+来源：`art/fx/fx-005-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-005-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-006-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — binding Daoist chibi style/palette
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — binding Daoist chibi style/palette
+
+## art/fx/fx-007-sheet-v1.png
+
+来源：`art/fx/fx-007-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-007-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-006-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — binding Daoist chibi style/palette
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — binding Daoist chibi style/palette
+
+## art/fx/fx-009-sheet-v1.png
+
+来源：`art/fx/fx-009-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-009-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-008-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-009-sheet-v2.png
+
+来源：`art/fx/fx-009-sheet-v2.png.generation.json`；提示词：`prompts/continuation-20261127/fx-009-sheet-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-009-sheet-v1.png` — edit target: failed-alpha original four-phase shield sheet, background extraction only
+- 参考 2：`E:\work\lingfu-duiyi-art\art\fx\fx-008-sheet-v1.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-010-sheet-v1.png
+
+来源：`art/fx/fx-010-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-010-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-008-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-011-sheet-v1.png
+
+来源：`art/fx/fx-011-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-011-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-008-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-012-sheet-v1.png
+
+来源：`art/fx/fx-012-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-012-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-008-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-013-sheet-v1.png
+
+来源：`art/fx/fx-013-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-013-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-008-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-014-sheet-v1.png
+
+来源：`art/fx/fx-014-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-014-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-006-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-015-sheet-v1.png
+
+来源：`art/fx/fx-015-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-015-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-008-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-016-sheet-v1.png
+
+来源：`art/fx/fx-016-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-016-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-008-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-017-sheet-v1.png
+
+来源：`art/fx/fx-017-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-017-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-006-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-018-sheet-v1.png
+
+来源：`art/fx/fx-018-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-018-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-008-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-019-sheet-v1.png
+
+来源：`art/fx/fx-019-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-019-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-006-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-020-sheet-v1.png
+
+来源：`art/fx/fx-020-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-020-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-006-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-020-sheet-v2.png
+
+来源：`art/fx/fx-020-sheet-v2.png.generation.json`；提示词：`prompts/continuation-20261127/fx-020-sheet-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-020-sheet-v1.png` — edit target: retained failed fx020v1 sheet; repair alpha veil and margins, preserve four loop phases
+- 参考 2：`E:\work\lingfu-duiyi-art\art\fx\fx-006-sheet-v1.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-021-sheet-v1.png
+
+来源：`art/fx/fx-021-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-021-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-006-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-021-sheet-v2.png
+
+来源：`art/fx/fx-021-sheet-v2.png.generation.json`；提示词：`prompts/continuation-20261127/fx-021-sheet-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-021-sheet-v1.png` — edit target: retained failed fx021v1; correct lower-cell clockwise loop phase order, preserve persistent brackets
+- 参考 2：`E:\work\lingfu-duiyi-art\art\fx\fx-006-sheet-v1.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-022-sheet-v1.png
+
+来源：`art/fx/fx-022-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-022-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-006-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-023-sheet-v1.png
+
+来源：`art/fx/fx-023-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-023-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-008-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-024-sheet-v1.png
+
+来源：`art/fx/fx-024-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-024-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-008-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-025-sheet-v1.png
+
+来源：`art/fx/fx-025-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-025-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-008-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-026-sheet-v1.png
+
+来源：`art/fx/fx-026-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-026-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-008-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-027-sheet-v1.png
+
+来源：`art/fx/fx-027-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-027-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-008-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-028-sheet-v1.png
+
+来源：`art/fx/fx-028-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-028-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-006-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-029-sheet-v1.png
+
+来源：`art/fx/fx-029-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-029-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-008-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/fx/fx-030-sheet-v1.png
+
+来源：`art/fx/fx-030-sheet-v1.png.generation.json`；提示词：`prompts/continuation-20261127/fx-030-sheet-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\fx\fx-008-sheet-v1.png` — accepted FX rendering and 2x2 framing
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — supporting accepted FX or binding Daoist style; exact role in prompt
+
+## art/props/pack-01-open-shell-v1.png
+
+来源：`art/props/pack-01-open-shell-v1.png.generation.json`；提示词：`prompts/continuation-20261127/pack-01-open-shell-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\props\pack-01-sealed-v1.png` — actual edit target: preserve package body identity, camera, material, scale and lower-body registration; change top fold and cord only
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\ui\icons\icon-003.png` — accepted pack icon binding original packet identity and attachment vocabulary
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted direction
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary round ornament and material finish; no UI/text
+
+## art/props/pack-01-sealed-v1.png
+
+来源：`art/props/pack-01-sealed-v1.png.generation.json`；提示词：`prompts/continuation-20261127/pack-01-sealed-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\ui\icons\icon-003.png` — accepted pack icon: binding packet silhouette, ivory wrap, jade center, gold cloud seal, red cord/tassel
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\cards\components\card-back-01.png` — accepted same-game paper/jade/gold rendering finish only, not card-face or layout
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted material direction
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded cloud ornament and refined materials; no UI/text
+
+## art/props/pack-02-open-shell-v1.png
+
+来源：`art/props/pack-02-open-shell-v1.png.generation.json`；提示词：`prompts/continuation-20261127/pack-02-open-shell-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\props\pack-02-sealed-v1.png` — actual edit target: preserve package body identity, camera, material, scale and lower-body registration; change top fold and cord only
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\ui\icons\icon-003.png` — accepted pack icon binding original packet identity and attachment vocabulary
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted direction
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary round ornament and material finish; no UI/text
+
+## art/props/pack-02-open-shell-v2.png
+
+来源：`art/props/pack-02-open-shell-v2.png.generation.json`；提示词：`prompts/continuation-20261127/pack-02-open-shell-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\props\pack-02-open-shell-v1.png` — actual edit target; remove floating background residues only, preserve physical object
+- 参考 2：`E:\work\lingfu-duiyi-art\art\props\pack-02-sealed-v1.png` — matching sealed state; preserve sword/bamboo wrapper material and body registration
+
+## art/props/pack-02-sealed-v1.png
+
+来源：`art/props/pack-02-sealed-v1.png.generation.json`；提示词：`prompts/continuation-20261127/pack-02-sealed-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\props\pack-01-sealed-v1.png` — actual edit target: shared wrapper geometry, material, camera and scale; new faction-specific emblem only; candidate not accepted master
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\ui\icons\icon-003.png` — accepted pack icon structural identity and attachment vocabulary
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted direction
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded form/material finish; no UI/text
+
+## art/props/pack-03-open-shell-v1.png
+
+来源：`art/props/pack-03-open-shell-v1.png.generation.json`；提示词：`prompts/continuation-20261127/pack-03-open-shell-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\props\pack-03-sealed-v1.png` — actual edit target: preserve package body identity, camera, material, scale and lower-body registration; change top fold and cord only
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\ui\icons\icon-003.png` — accepted pack icon binding original packet identity and attachment vocabulary
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted direction
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary round ornament and material finish; no UI/text
+
+## art/props/pack-03-sealed-v1.png
+
+来源：`art/props/pack-03-sealed-v1.png.generation.json`；提示词：`prompts/continuation-20261127/pack-03-sealed-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\props\pack-01-sealed-v1.png` — actual edit target: shared wrapper geometry, material, camera and scale; new faction-specific emblem only; candidate not accepted master
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\ui\icons\icon-003.png` — accepted pack icon structural identity and attachment vocabulary
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted direction
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded form/material finish; no UI/text
+
+## art/props/pack-04-open-shell-v1.png
+
+来源：`art/props/pack-04-open-shell-v1.png.generation.json`；提示词：`prompts/continuation-20261127/pack-04-open-shell-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\props\pack-04-sealed-v1.png` — actual edit target: preserve package body identity, camera, material, scale and lower-body registration; change top fold and cord only
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\ui\icons\icon-003.png` — accepted pack icon binding original packet identity and attachment vocabulary
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted direction
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary round ornament and material finish; no UI/text
+
+## art/props/pack-04-sealed-v1.png
+
+来源：`art/props/pack-04-sealed-v1.png.generation.json`；提示词：`prompts/continuation-20261127/pack-04-sealed-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\props\pack-01-sealed-v1.png` — actual edit target: shared wrapper geometry, material, camera and scale; new faction-specific emblem only; candidate not accepted master
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\ui\icons\icon-003.png` — accepted pack icon structural identity and attachment vocabulary
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted direction
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded form/material finish; no UI/text
+
+## art/scenes/board-01-background-v2.png
+
+来源：`art/scenes/board-01-background-v2.png.generation.json`；提示词：`prompts/continuation-20261127/board-01-background-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\scenes\board-01-background-v1.png` — existing board scene/camera layout draft only; unaccepted native resolution
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\world-map-style.png` — round architecture, natural environmental color and painting; no source UI/text/map labels
+  原始指定来源：`F:\work\image\designs\world-map-original-20260925\world-map-original.png`（本项目副本作为实际图像输入）。
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted finish only; no UI or night lighting
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary round forms and controlled material/edge finish; no source UI/text
+
+## animations/collectible-f01-minion-02/front3q/idle/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/idle/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f01-minion-02-idle-frame-01-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — exact user-approved native identity master, body scale, clothing, sword hand ownership and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted material direction; no UI
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded form/material finishing direction; no UI
+
+## animations/hero-01/front3q/defeat/source/frame-04-v1.png
+
+来源：`animations/hero-01/front3q/defeat/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-defeat/frame-04-kneel-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/defeat/source/frame-06-v1.png
+
+来源：`animations/hero-01/front3q/defeat/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-defeat/frame-06-hold-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/idle/source/frame-02-v1.png
+
+来源：`animations/hero-01/front3q/idle/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-idle/frame-02-inhale-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/idle/source/frame-03-v1.png
+
+来源：`animations/hero-01/front3q/idle/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-idle/frame-03-blink-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/idle/source/frame-04-v1.png
+
+来源：`animations/hero-01/front3q/idle/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-idle/frame-04-settle-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/victory/source/frame-02-v1.png
+
+来源：`animations/hero-01/front3q/victory/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-victory/frame-02-lift-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-01/front3q/victory/source/frame-06-v1.png
+
+来源：`animations/hero-01/front3q/victory/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-01-victory/frame-06-hold-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-01\master.png` — accepted hero01 identity, handedness, full-body scale and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
+
+## animations/hero-02/front3q/cast/source/frame-01-v1.png
+
+来源：`animations/hero-02/front3q/cast/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-cast/frame-01-prepare-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero-02 identity, stable stance, body scale, equipment hand ownership and camera; not a hurt candidate
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi hand-painted palette/style only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi hand-painted palette/style only
+
+## animations/hero-02/front3q/cast/source/frame-02-v1.png
+
+来源：`animations/hero-02/front3q/cast/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-cast/frame-02-gather-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero-02 identity, stable stance, body scale, equipment hand ownership and camera; not a hurt candidate
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi hand-painted palette/style only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi hand-painted palette/style only
+
+## animations/hero-02/front3q/cast/source/frame-03-v1.png
+
+来源：`animations/hero-02/front3q/cast/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-cast/frame-03-intensify-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero-02 identity, stable stance, body scale, equipment hand ownership and camera; not a hurt candidate
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi hand-painted palette/style only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi hand-painted palette/style only
+
+## animations/hero-02/front3q/cast/source/frame-04-v1.png
+
+来源：`animations/hero-02/front3q/cast/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-cast/frame-04-release-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero-02 identity, stable stance, body scale, equipment hand ownership and camera; not a hurt candidate
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi hand-painted palette/style only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi hand-painted palette/style only
+
+## animations/hero-02/front3q/cast/source/frame-05-v1.png
+
+来源：`animations/hero-02/front3q/cast/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-cast/frame-05-follow-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero-02 identity, stable stance, body scale, equipment hand ownership and camera; not a hurt candidate
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi hand-painted palette/style only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi hand-painted palette/style only
+
+## animations/hero-02/front3q/cast/source/frame-06-v1.png
+
+来源：`animations/hero-02/front3q/cast/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-cast/frame-06-settle-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero-02 identity, stable stance, body scale, equipment hand ownership and camera; not a hurt candidate
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi hand-painted palette/style only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi hand-painted palette/style only
+
+## animations/hero-02/front3q/hurt/source/frame-01-v1.png
+
+来源：`animations/hero-02/front3q/hurt/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-hurt/frame-01-contact-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero-02 identity, body scale, equipment hand ownership and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi hand-painted palette/style only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi hand-painted palette/style only
+
+## animations/hero-02/front3q/hurt/source/frame-02-v1.png
+
+来源：`animations/hero-02/front3q/hurt/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-hurt/frame-02-recoil-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero-02 identity, body scale, equipment hand ownership and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi hand-painted palette/style only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi hand-painted palette/style only
+
+## animations/hero-02/front3q/hurt/source/frame-03-v1.png
+
+来源：`animations/hero-02/front3q/hurt/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-hurt/frame-03-brace-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero-02 identity, body scale, equipment hand ownership and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi hand-painted palette/style only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi hand-painted palette/style only
+
+## animations/hero-02/front3q/hurt/source/frame-04-v1.png
+
+来源：`animations/hero-02/front3q/hurt/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-hurt/frame-04-regain-guard-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero-02 identity, body scale, equipment hand ownership and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi hand-painted palette/style only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi hand-painted palette/style only
+
+## animations/hero-02/front3q/idle/source/frame-01-v1.png
+
+来源：`animations/hero-02/front3q/idle/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-idle/frame-01-neutral-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero-02 identity, stable stance, body scale, equipment hand ownership and camera; not a hurt candidate
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi hand-painted palette/style only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi hand-painted palette/style only
+
+## animations/hero-02/front3q/idle/source/frame-02-v1.png
+
+来源：`animations/hero-02/front3q/idle/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-idle/frame-02-inhale-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero-02 identity, stable stance, body scale, equipment hand ownership and camera; not a hurt candidate
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi hand-painted palette/style only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi hand-painted palette/style only
+
+## animations/hero-02/front3q/idle/source/frame-03-v1.png
+
+来源：`animations/hero-02/front3q/idle/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-idle/frame-03-blink-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero-02 identity, stable stance, body scale, equipment hand ownership and camera; not a hurt candidate
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi hand-painted palette/style only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi hand-painted palette/style only
+
+## animations/hero-02/front3q/idle/source/frame-04-v1.png
+
+来源：`animations/hero-02/front3q/idle/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-idle/frame-04-settle-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero-02 identity, stable stance, body scale, equipment hand ownership and camera; not a hurt candidate
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi hand-painted palette/style only
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi hand-painted palette/style only
+
+## animations/hero-03/front3q/cast/source/frame-01-v1.png
+
+来源：`animations/hero-03/front3q/cast/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-cast/frame-01-prepare-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted hero03 identity, equipment hand ownership, camera and fixed body scale
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+
+## animations/hero-03/front3q/hurt/source/frame-01-v1.png
+
+来源：`animations/hero-03/front3q/hurt/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-hurt/frame-01-contact-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted hero03 identity, equipment hand ownership, camera and fixed body scale
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+
+## animations/hero-03/front3q/hurt/source/frame-02-v1.png
+
+来源：`animations/hero-03/front3q/hurt/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-hurt/frame-02-recoil-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted hero03 identity, equipment hand ownership, camera and fixed body scale
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-03\front3q\hurt\source\frame-01-v1.png` — previous independently redrawn frame CANDIDATE for pose progression and scale continuity only; not accepted
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+
+## animations/hero-03/front3q/idle/source/frame-01-v1.png
+
+来源：`animations/hero-03/front3q/idle/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-idle/frame-01-neutral-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted hero03 identity, equipment hand ownership, camera and fixed body scale
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+
+## animations/hero-03/front3q/idle/source/frame-02-v1.png
+
+来源：`animations/hero-03/front3q/idle/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-idle/frame-02-inhale-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted hero03 identity, equipment hand ownership, camera and fixed body scale
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-03\front3q\idle\source\frame-01-v1.png` — previous independently redrawn frame CANDIDATE for pose progression and scale continuity only; not accepted
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying

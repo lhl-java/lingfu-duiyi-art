@@ -1,0 +1,34 @@
+{
+  "id": "fx-010",
+  "name": "增益",
+  "category": "fx-sequence",
+  "animation": "delivery/fx/buff/animation.json",
+  "qaRecord": "qa/continuation-20261127/fx-010-candidate.json",
+  "previews": [
+    "delivery/fx/buff/previews/contact-light-dark.png",
+    "delivery/fx/buff/previews/fx-010-light-256.gif",
+    "delivery/fx/buff/previews/fx-010-dark-256.gif",
+    "delivery/fx/buff/previews/index.html"
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "frameCount": 4,
+  "durationsMs": [
+    90,
+    110,
+    130,
+    170
+  ],
+  "totalDurationMs": 500,
+  "loop": false,
+  "designLoopRequired": false,
+  "loopSeamUserReview": "not_applicable",
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+  ]
+}

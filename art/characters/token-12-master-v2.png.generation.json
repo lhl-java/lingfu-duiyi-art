@@ -1,0 +1,183 @@
+{
+  "file": "art/characters/token-12-master-v2.png",
+  "sha256": "38e66173542b91f4649299f0457625ae2cf0d33f6e28115f44f6b91f29146fe3",
+  "width": 1254,
+  "height": 1254,
+  "format": "PNG",
+  "mode": "RGBA",
+  "imageMetadataKeys": [],
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "fullyTransparentPixels": 1067524,
+    "bbox": [
+      0,
+      4,
+      1240,
+      1254
+    ]
+  },
+  "colorEncoding": {
+    "iccPresent": false,
+    "sRGBChunkPresent": false,
+    "verified": false
+  },
+  "generatedAt": "2026-11-28T07:24:36.511733+00:00",
+  "generatedAtEvidence": "host_file_creation_time_not_service_timestamp",
+  "recordedAt": "2026-11-28T07:24:56.018582+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "art_source": "host_image",
+  "callId": "exec-e15822a5-31e5-4b44-ae01-70d649bbcd57",
+  "actualModel": null,
+  "actualQuality": null,
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "prompt": "prompts/continuation-20261127/token-12-master-v2.txt",
+  "promptSha256": "5d76641bec73c95dba7710e06266d833d0cc27c84ae5df56ddc604ed6a2bdaa0",
+  "references": [
+    {
+      "path": "art/characters/token-12-master-v1.png",
+      "role": "actual edit target preserving lantern identity, attachments and registration; v1 rejected for background alpha>8 reaching native top edge",
+      "actuallyViewedBeforeThisCall": true,
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\token-12-master-v1.png",
+      "sha256": "b62af204f2c41c2f63be863c20afce7ae8f5ae5ac9dda5464b5d8296926d8d97",
+      "inputImageIndex": 1
+    },
+    {
+      "path": "art/characters/token-02-master-v1.png",
+      "role": "accepted token material/painting craft only, no humanoid anatomy",
+      "actuallyViewedBeforeThisCall": true,
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\token-02-master-v1.png",
+      "sha256": "7c0d988b513c29581708ee40d3df9b48751955c4fbaeaafd2bb11e0f3d5a7335",
+      "inputImageIndex": 2
+    },
+    {
+      "path": "references/art/mail-ui.png",
+      "role": "primary Daoist ivory/jade/gold materials finish; noUI",
+      "actuallyViewedBeforeThisCall": true,
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "inputImageIndex": 3
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "role": "primary hand-painted rounded forms and jade/gold finish; noUI",
+      "actuallyViewedBeforeThisCall": true,
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "inputImageIndex": 4
+    }
+  ],
+  "submittedParameters": {
+    "prompt": "Use case: background-extraction, precise-object-edit. EDIT ONLY image1 星砂灯灵 token-12 master to correct its nontransparent gray/gold background fog. Preserve SAME exact creature identity, gourd body, face, twin jade eyes, gold hook, attached goldstar chains, both cloud arms, paper rib lines, jade/gold caps, red silk tassel, pose/tilt, size/location and square canvas. Image2 accepted token craft reference, images3/4 actual primary Daoist jade/ivory/gold painted finish; no UI. Remove ALL faint gray/yellow halo/background wash around and above the top goldhook, in hook opening, between hangingchains, between cloudarms and body, and around redtassel. Make EVERY background area outside the actual closed object contour fully transparent alpha0, especially a generous clear gap from object top to canvasedge. Keep genuine gold/paper/jade/cloud painted object edges clean antialiased, no outward bloom. Do not redraw costume/face or change body into human; do not crop, resize/recenter, add backdrop/shadow/glow/particles or any new ornaments. Actual transparent RGBA cutout, not black/white/checkerboard painted background. ONE full lantern creature only, all attachments complete. Keep1344+ native desired/min1024 square, no enlargement. This is actual clean alpha extraction of image1 while preserving character pixels as closely as possible.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\characters\\token-12-master-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\art\\characters\\token-02-master-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png"
+    ],
+    "transparent_background": true
+  },
+  "evidence": {
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a220ed-413b-76c2-af79-1643d655e90a\\exec-e15822a5-31e5-4b44-ae01-70d649bbcd57.png",
+    "resultId": "exec-e15822a5-31e5-4b44-ae01-70d649bbcd57",
+    "returnedFields": [
+      "image_url",
+      "output_hint"
+    ]
+  },
+  "nativePixelsUnscaled": true,
+  "acceptance": "accepted_static_master_visual_scope",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "evidence": "records/user-reviews/20261128/token-12-master.json",
+    "evidenceSha256": "d343e18cd000bba5b897adbee5315e56fc33c1f0315a4b72a5c82e8ba577fa40",
+    "source": "user_message_in_current_chat",
+    "observedAt": "2026-11-28T13:05:40.078814+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "messageId": null,
+    "quote": "都通过",
+    "candidate": {
+      "path": "delivery/characters/token-12/master.png",
+      "sha256": "ba24a725029dd7bfa1288bb0da691a701f28ec81ecf41dce120481ea888fe816"
+    }
+  },
+  "unverifiedReason": "Host image tool exposes no model, quality or native-size selector; unknown fields are not inferred from prompt.",
+  "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+  "visualReview": {
+    "at": "2026-11-28T13:07:40.772012+00:00",
+    "method": "Human user's verbatim explicit approval is recorded for this exact candidate SHA256; file and source-chain checks are separate",
+    "note": "用户在本聊天审核56张分组母图页面后明确回复“都通过”；仅应用静态母图验收，动作和Unity仍独立。",
+    "scope": "static_character_master_identity_and_silhouette_only",
+    "humanReview": {
+      "status": "confirmed",
+      "reviewerType": "human_user",
+      "evidence": "records/user-reviews/20261128/token-12-master.json",
+      "evidenceSha256": "d343e18cd000bba5b897adbee5315e56fc33c1f0315a4b72a5c82e8ba577fa40",
+      "source": "user_message_in_current_chat",
+      "observedAt": "2026-11-28T13:05:40.078814+00:00",
+      "timestampEvidence": "recorded_observation_time_not_message_service_time",
+      "messageId": null,
+      "quote": "都通过",
+      "candidate": {
+        "path": "delivery/characters/token-12/master.png",
+        "sha256": "ba24a725029dd7bfa1288bb0da691a701f28ec81ecf41dce120481ea888fe816"
+      }
+    },
+    "evidence": [
+      "qa/continuation-20261127/token-12-master.json",
+      "qa/continuation-20261127/token-12-master-light-dark.png",
+      "qa/continuation-20261127/token-12-master-256-light-dark.png"
+    ],
+    "animationAccepted": false,
+    "colorSpaceVerified": false,
+    "unityValidated": false
+  },
+  "limitations": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Source alpha<=8 residue reaches a native canvas edge; all raw RGBA preserved without cleanup. Visible alpha>8 retains clear margins. Inspect native and light/dark previews before adoption.",
+    "Static master review does not accept any action frames, motion or timing.",
+    "Animation torso/foot root has not been measured; static center pivot is not an action root.",
+    "Unity import and runtime display have not been validated."
+  ],
+  "userVisualReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "evidence": "records/user-reviews/20261128/token-12-master.json",
+    "evidenceSha256": "d343e18cd000bba5b897adbee5315e56fc33c1f0315a4b72a5c82e8ba577fa40",
+    "source": "user_message_in_current_chat",
+    "observedAt": "2026-11-28T13:05:40.078814+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "messageId": null,
+    "quote": "都通过",
+    "candidate": {
+      "path": "delivery/characters/token-12/master.png",
+      "sha256": "ba24a725029dd7bfa1288bb0da691a701f28ec81ecf41dce120481ea888fe816"
+    }
+  },
+  "userVisualReviewPending": false
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "entityId": "collectible-neutral-minion-03",
+  "assetId": "master-collectible-neutral-minion-03",
+  "name": "送信雀",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "internalReviewAt": "2026-11-27T22:00:08.023370+00:00",
+  "source": "art/characters/collectible-neutral-minion-03-master-v1.png",
+  "sourceSha256": "2a291078dbb395b85582cbae337ff356546d493c33f46478dab792790c5bae86",
+  "file": "delivery/characters/collectible-neutral-minion-03/master.png",
+  "sha256": "9b5e9be6a043b62239329a2a19bffb409a537338de88c36345d8cbf6c1070a97",
+  "generationRecord": "art/characters/collectible-neutral-minion-03-master-v1.png.generation.json",
+  "stageRecord": "qa/continuation-20261127/collectible-neutral-minion-03-master.json",
+  "processingRecord": "delivery/characters/collectible-neutral-minion-03/master.png.processing.json",
+  "sourceNativeSize": [
+    1254,
+    1254
+  ],
+  "canvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "upscaled": false,
+  "internalProductionOpinion": {
+    "authority": "Internal file-based production self-check only; user review is unconfirmed and no final acceptance is granted.",
+    "identity": "栗棕米白雀、金喙衔单卷空白信、玉绳珠穗、玉绿金云披带、画面左侧邮袋与金铃对应卡图，未用人的嘴或手拿信。",
+    "anatomy": "两羽翼展开、两鸟腿与两只趾爪完整，尾羽自然在后；枝条已移除。",
+    "lightDark": "实际查看512与256明暗预览，主体轮廓完整，未见大块实色环境或假棋盘格；未裁边拟合或修改原生Alpha。",
+    "smallSize": "256预览仍能识别鸟脸、卷信、邮袋和双足；展开翼与披带横向占画幅较满，需用户确认。"
+  },
+  "previews": [
+    {
+      "file": "qa/continuation-20261127/collectible-neutral-minion-03-master-light-dark.png",
+      "sha256": "62b191aa9156939f66bf10f804d9b55320af4f53737d62276c8d7de9c0dfef7e",
+      "actuallyViewedForInternalCheck": true
+    },
+    {
+      "file": "qa/continuation-20261127/collectible-neutral-minion-03-master-256-light-dark.png",
+      "sha256": "e2eb1fe7c2f2f00a4ea171535163b5a1a3272b8fd5ffcc6721e9f1cd27b6cdcb",
+      "actuallyViewedForInternalCheck": true
+    }
+  ],
+  "technicalChecks": {
+    "nativeRGBAAndMinimum1024": true,
+    "sourceRegionByteIdentical": true,
+    "sourceVisibleBBox": [
+      29,
+      180,
+      1192,
+      1069
+    ],
+    "nativeMarginsLTRBPixels": [
+      29,
+      180,
+      62,
+      185
+    ],
+    "visibleSourceWidthFraction": 0.9274322169059012,
+    "visibleSourceHeightFraction": 0.7089314194577353,
+    "requestedMaximum76PercentAnd12PercentMarginsMet": false
+  },
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+  ],
+  "framingNote": "The prompt requested at most76% width/height and12% margins. Actual fractions/margins above are measured; composition targets may not be met despite complete uncut silhouette. No upscaling/cropping/padding claim repairs a source framing target. User review pending.",
+  "actualModel": null,
+  "actualQuality": null,
+  "route": "builtin",
+  "art_source": "host_image",
+  "callId": "exec-2b2ecf39-3bdc-46b6-8746-cff6826de323",
+  "estimateUsd": null,
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "unityValidation": "not_started",
+  "userReviewChecklist": [
+    "确认物种、脸部配色及所有附着物与原卡身份一致。",
+    "查看512/256明暗底的轮廓、肢体遮挡、尾/翼/符件完整性与透明边。",
+    "确认实际画幅大小和留白；本静态母图不完成任何角色动作。"
+  ]
+}

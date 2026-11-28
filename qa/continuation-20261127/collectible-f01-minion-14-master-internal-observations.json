@@ -1,0 +1,64 @@
+{
+  "recordedAt": "2026-11-27T18:01:38.127733+00:00",
+  "entityId": "collectible-f01-minion-14",
+  "status": "candidate_pending_user_review",
+  "inspectionScope": "Assistant observations and file checks only; not human-user approval",
+  "userReview": {
+    "status": "not_confirmed",
+    "reviewerType": null,
+    "evidence": null
+  },
+  "method": "Viewed accepted card14, reference image files, actual tool-generated image and project512/256 light/dark composites; no GUI automation",
+  "observations": [
+    "One elderly white-haired male with a single high bun, curved moustache and short pointed beard is visible.",
+    "Taiji hair ornament, jade/ivory robes with gold cloud trim, matching taiji belt and two complete shoes retain the accepted card identity.",
+    "Exactly one jade-green straight sword floats vertically on image-left above the anatomical right open palm; complete blade, guard, pommel and tassel stay in the canvas.",
+    "No scenic lake/cloud, aura or spell spiral was retained in the master.",
+    "The floating sword is part of this static character identity; no motion, action root or timing is approved."
+  ],
+  "reviewPointsForUser": [
+    "Confirm aged face, white hair/beard and taiji costume against card14.",
+    "Check open-hand anatomy, separate floating sword and complete silhouette.",
+    "Review pale hair/silk alpha edges over dark background and readability at256px."
+  ],
+  "formalCandidate": {
+    "path": "delivery/characters/collectible-f01-minion-14/master.png",
+    "sha256": "075b05a2f9371820e1685d11a8545b1accf5283eef7c686b80250ec9b29c273f",
+    "canvas": [
+      1344,
+      1344
+    ],
+    "sourceScale": 1,
+    "sourceOffset": [
+      45,
+      45
+    ]
+  },
+  "source": {
+    "path": "art/characters/collectible-f01-minion-14-master-v1.png",
+    "sha256": "0b6a5b464ce74847dc7fd6a09c5eb9674144683a6df807222770bf5f0ba92525",
+    "canvas": [
+      1254,
+      1254
+    ]
+  },
+  "previews": [
+    {
+      "path": "qa/continuation-20261127/collectible-f01-minion-14-master-light-dark.png",
+      "sha256": "6dfbbaa0d1b5fc99666d24ee9e6e4ca84d087964a539cb8b5c1b3b3eae9b630e"
+    },
+    {
+      "path": "qa/continuation-20261127/collectible-f01-minion-14-master-256-light-dark.png",
+      "sha256": "8b0741ef553fdeef57f4131a9d62ee5f05c848083daf052ca8ab963790ab9fb3"
+    }
+  ],
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+  ],
+  "actualModel": null,
+  "actualQuality": null,
+  "actionRoot": null,
+  "animationAccepted": false,
+  "unityValidated": false,
+  "sharedIndexesModified": false
+}

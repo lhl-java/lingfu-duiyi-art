@@ -1,0 +1,41 @@
+{
+  "recordedAt": "2026-11-28T07:13:38.894469+00:00",
+  "id": "npc-01::normal",
+  "category": "npc-portrait",
+  "candidate": {
+    "id": "npc-01::normal",
+    "name": "引路童 normal",
+    "category": "npc-portrait",
+    "file": "delivery/characters/npc-01/portrait--normal.png",
+    "sha256": "cc303cba38542f55169717901f28e3c58bc1c02f296146a1c619c37ff63567a8",
+    "qaRecord": "qa/continuation-20261127/npc-01-normal-candidate.json",
+    "previews": [
+      "qa/continuation-20261127/npc-01-normal-light-dark.png"
+    ],
+    "status": "candidate_pending_user_review",
+    "generationRecord": "art/characters/npc-01-normal-v1.png.generation.json",
+    "warnings": [
+      "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+      "Expression redraw identity, facial scale, object shape and state-to-state registration await user review. One fixed full-canvas transform is used, without per-state bbox fitting.",
+      "Static portrait states do not complete character animation; Unity integration is not performed."
+    ]
+  },
+  "sourceGenerationRecords": [
+    "art/characters/npc-01-normal-v1.png.generation.json"
+  ],
+  "outputCanvas": [
+    768,
+    896
+  ],
+  "processingRecord": "delivery/characters/npc-01/portrait--normal.png.processing.json",
+  "sourceScale": 0.6124401913875598,
+  "sourceOffset": [
+    0,
+    64
+  ],
+  "sharedTransform": true,
+  "userVisualReviewStatus": "pending",
+  "artAcceptance": "candidate_pending_user_review",
+  "checkScope": "Source hashes, RGBA, native size, transparent margins and fixed transform only; no visual approval.",
+  "allGameArtComplete": false
+}

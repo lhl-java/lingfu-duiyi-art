@@ -1,0 +1,98 @@
+{
+  "file": "art/props/pack-02-open-shell-v2.png",
+  "sha256": "ee0033645a7452c534528ec9091c5fa0be33bfffb1f64fd29e41ef015d32121d",
+  "width": 1254,
+  "height": 1254,
+  "format": "PNG",
+  "mode": "RGBA",
+  "imageMetadataKeys": [],
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "fullyTransparentPixels": 899488,
+    "bbox": [
+      73,
+      25,
+      1230,
+      1222
+    ]
+  },
+  "colorEncoding": {
+    "iccPresent": false,
+    "sRGBChunkPresent": false,
+    "verified": false
+  },
+  "generatedAt": "2026-11-28T08:16:22.377920+00:00",
+  "generatedAtEvidence": "host_file_creation_time_not_service_timestamp",
+  "recordedAt": "2026-11-28T11:04:39.068552+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "art_source": "host_image",
+  "callId": "exec-331f03e3-4045-482e-b1d4-b5d69539d0a8",
+  "actualModel": null,
+  "actualQuality": null,
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "prompt": "prompts/continuation-20261127/pack-02-open-shell-v2.txt",
+  "promptSha256": "b67943aaf2a9616449111af781551a24b99be64b4eefacb9d80dad09c8ae6d52",
+  "references": [
+    {
+      "path": "art/props/pack-02-open-shell-v1.png",
+      "role": "actual edit target; remove floating background residues only, preserve physical object",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\props\\pack-02-open-shell-v1.png",
+      "sha256": "cd028ac6a9edb91fe202160c06fa4f9a93dfc60d1715ed5c1366b2d54d9984eb",
+      "inputImageIndex": 1
+    },
+    {
+      "path": "art/props/pack-02-sealed-v1.png",
+      "role": "matching sealed state; preserve sword/bamboo wrapper material and body registration",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\props\\pack-02-sealed-v1.png",
+      "sha256": "8d028802f72ad3bf8604c79cb97126de5f8c75ef32795303d5a8bf2311b29aae",
+      "inputImageIndex": 2
+    }
+  ],
+  "submittedParameters": {
+    "prompt": "Use case: precise-object-edit. Repair actual input1 OPEN_SHELL sword/bamboo card packet. Input2 is its matching sealed state for body identity. Keep the complete open packet, jade front plaque and gold bamboo/sword relief, loose red cord, green bead/tassel, ivory paper material, scale, placement and lower silhouette exactly as input1. The opening remains a narrow empty dark-jade hollow, no exposed cards. Change ONLY the accidental floating white/gray background speckles/fog above and around the flap and outer wrapper into truly transparent background. No smoke or glow belongs outside the solid object. Keep fine antialiased physical edges and actual paper fold intact; avoid cutting the top flap or tassel. Same native square dimensions and real RGBA transparency, generous clear margins on all sides, absolutely no added background or effects. Do not mirror or recenter or refit the packet. One isolated complete prop, no text/sheet/watermark.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\props\\pack-02-open-shell-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\art\\props\\pack-02-sealed-v1.png"
+    ],
+    "transparent_background": true
+  },
+  "evidence": {
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a1ce02-2be3-75b3-8d63-064587a3876d\\exec-331f03e3-4045-482e-b1d4-b5d69539d0a8.png",
+    "resultId": "exec-331f03e3-4045-482e-b1d4-b5d69539d0a8",
+    "returnedFields": [
+      "image_url",
+      "output_hint"
+    ]
+  },
+  "nativePixelsUnscaled": true,
+  "acceptance": "candidate_pending_user_review",
+  "userReview": {
+    "status": "not_confirmed"
+  },
+  "unverifiedReason": "Host image tool exposes no model, quality or native-size selector; unknown fields are not inferred from prompt."
+}

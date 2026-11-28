@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "entityId": "collectible-neutral-minion-01",
+  "assetId": "master-collectible-neutral-minion-01",
+  "name": "青石小龟",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "internalReviewAt": "2026-11-27T22:00:07.930984+00:00",
+  "source": "art/characters/collectible-neutral-minion-01-master-v1.png",
+  "sourceSha256": "be9eaa5114dfbbc382757fc4550a0c55a5d403de5425c9dbe2890449fd2dc5b3",
+  "file": "delivery/characters/collectible-neutral-minion-01/master.png",
+  "sha256": "89dfe1d4ec2e9b27d8faf8ab5075fe0290320441e446e41f1c07791075d1fa36",
+  "generationRecord": "art/characters/collectible-neutral-minion-01-master-v1.png.generation.json",
+  "stageRecord": "qa/continuation-20261127/collectible-neutral-minion-01-master.json",
+  "processingRecord": "delivery/characters/collectible-neutral-minion-01/master.png.processing.json",
+  "sourceNativeSize": [
+    1254,
+    1254
+  ],
+  "canvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "upscaled": false,
+  "internalProductionOpinion": {
+    "authority": "Internal file-based production self-check only; user review is unconfirmed and no final acceptance is granted.",
+    "identity": "灰石多边龟壳与缝隙苔藓、浅灰圆头、橄榄玉绿眼、米白腹甲、绿编绳玉圈与绿穗均对应正式卡图；未增加玺印或人物装备。",
+    "anatomy": "低伏龟体，近侧两前肢与一侧后肢清楚，远侧后肢受龟壳自然遮挡；没有把三处可见腿部宣称为四腿全部可见。",
+    "lightDark": "实际查看512与256明暗预览，主体轮廓完整，未见大块实色环境或假棋盘格；未裁边拟合或修改原生Alpha。",
+    "smallSize": "256预览中龟壳、绿眼和颈饰仍可辨，苔藓与石纹缩为小细节。"
+  },
+  "previews": [
+    {
+      "file": "qa/continuation-20261127/collectible-neutral-minion-01-master-light-dark.png",
+      "sha256": "5d6f5e9ccc265cd1cb2734eaf2f969fd11bbfbe22d08a327be6630433d75cdfe",
+      "actuallyViewedForInternalCheck": true
+    },
+    {
+      "file": "qa/continuation-20261127/collectible-neutral-minion-01-master-256-light-dark.png",
+      "sha256": "f11f0e455c850fc0bbb8bd8957f991054d8acfdc6df86f0fea786e30ea1ddd7d",
+      "actuallyViewedForInternalCheck": true
+    }
+  ],
+  "technicalChecks": {
+    "nativeRGBAAndMinimum1024": true,
+    "sourceRegionByteIdentical": true,
+    "sourceVisibleBBox": [
+      129,
+      304,
+      1092,
+      1013
+    ],
+    "nativeMarginsLTRBPixels": [
+      129,
+      304,
+      162,
+      241
+    ],
+    "visibleSourceWidthFraction": 0.7679425837320574,
+    "visibleSourceHeightFraction": 0.5653907496012759,
+    "requestedMaximum76PercentAnd12PercentMarginsMet": false
+  },
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+  ],
+  "framingNote": "The prompt requested at most76% width/height and12% margins. Actual fractions/margins above are measured; composition targets may not be met despite complete uncut silhouette. No upscaling/cropping/padding claim repairs a source framing target. User review pending.",
+  "actualModel": null,
+  "actualQuality": null,
+  "route": "builtin",
+  "art_source": "host_image",
+  "callId": "exec-888c1a2a-6163-4bde-8397-246d40bbc5e1",
+  "estimateUsd": null,
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "unityValidation": "not_started",
+  "userReviewChecklist": [
+    "确认物种、脸部配色及所有附着物与原卡身份一致。",
+    "查看512/256明暗底的轮廓、肢体遮挡、尾/翼/符件完整性与透明边。",
+    "确认实际画幅大小和留白；本静态母图不完成任何角色动作。"
+  ]
+}

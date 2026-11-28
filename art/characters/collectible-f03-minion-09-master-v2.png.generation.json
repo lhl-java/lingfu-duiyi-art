@@ -1,0 +1,186 @@
+{
+  "file": "art/characters/collectible-f03-minion-09-master-v2.png",
+  "sha256": "604137316cd241fdbc59bf6d808052130ccd0731586d86879849f5e64981b552",
+  "width": 1254,
+  "height": 1254,
+  "format": "PNG",
+  "mode": "RGBA",
+  "imageMetadataKeys": [],
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "fullyTransparentPixels": 890201,
+    "bbox": [
+      0,
+      29,
+      1242,
+      1222
+    ]
+  },
+  "colorEncoding": {
+    "iccPresent": false,
+    "sRGBChunkPresent": false,
+    "verified": false
+  },
+  "generatedAt": "2026-11-28T07:17:28.458791+00:00",
+  "generatedAtEvidence": "host_file_creation_time_not_service_timestamp",
+  "recordedAt": "2026-11-28T07:20:13.662989+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "art_source": "host_image",
+  "callId": "exec-38b5c048-90be-41cb-85db-c6b1df6b222d",
+  "actualModel": null,
+  "actualQuality": null,
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "prompt": "prompts/continuation-20261127/collectible-f03-minion-09-master-v2.txt",
+  "promptSha256": "2eb7ab950d952c51aad0a77a1738bd2520ce40d4594276c3140026d22b47e2fc",
+  "references": [
+    {
+      "path": "art/characters/collectible-f03-minion-09-master-v1.png",
+      "role": "actual edit target: retain deer identity/anatomy/pose, remove surrounding fog and restore clear antler margins; rejected v1 retained",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f03-minion-09-master-v1.png",
+      "sha256": "e20a76442aa6891804cb903d03e7e9cb32b8737e7521559a846f46049dac898f",
+      "inputImageIndex": 1
+    },
+    {
+      "path": "delivery/cards/art/collectible-f03-minion-09.png",
+      "role": "accepted card identity: herb-deer face, flowering antlers, markings, four hooves, bell and ribbon",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\collectible-f03-minion-09.png",
+      "sha256": "0c4ca270cf887b0d2098764ff307fc30d7bc8c89d108b65185e657cc91d45593",
+      "inputImageIndex": 2
+    },
+    {
+      "path": "delivery/characters/collectible-f01-minion-10/master.png",
+      "role": "newly user-accepted spirit-animal HD hand-painted finish only",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-f01-minion-10\\master.png",
+      "sha256": "bf3f561cd6025b0ba51d26ab9b137c25726dd210418b1ca399fde602fdcbfc9b",
+      "inputImageIndex": 3
+    },
+    {
+      "path": "references/art/mail-ui.png",
+      "role": "primary Daoist jade/ivory/gold hand-painted finish; no UI",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "inputImageIndex": 4
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "role": "primary rounded chibi material finish; no UI",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "inputImageIndex": 5
+    }
+  ],
+  "submittedParameters": {
+    "prompt": "Use case: precise-object-edit. Edit input1 herb-deer candidate for one targeted cleanup: REMOVE the pale translucent fog/halo/background mass surrounding the entire animal, including behind/between antlers, leaves and legs. Every exterior gap and margin must be genuine alpha0 transparent. Keep the deer itself opaque, fluffy fur-edge antialiasing localized within2pixels only, no exterior glow. No beige/gray veil, no aura, no cloud or shadow.\nPreserve exactly the SAME four-legged ivory fawn, face/olive eyes/open smile, branching wood antlers with white blossoms/leaves, palejade fur markings, collar/bell and ribbons/tassels. Do not change pose, limb count, outfit, fur design or expression. Also keep every antler tip fully inside the canvas by framing the WHOLE existing animal a little smaller in a native square, at least60pixels clear alpha0 margin above the highest antler and below/around all hooves/tail/ribbons. Render the complete form without clipping. Do not programmatically resize/copy-paste a cutout; perform a genuine edited redraw with clean edges.\nInput2 accepted card binds identity, input3 accepted crane is detailed chibi animal finish only, input4/5 mail/team bind Daoist jade/ivory/warmgold craft, no UI. Retain highly detailed hand-painted fur, wood/leaves, silk and gold. One whole character only, desired1344square or larger minimum1024, RGBA actual transparency, no floor/base/particles/text/watermark/sheet/photorealism/plastic3D.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f03-minion-09-master-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\collectible-f03-minion-09.png",
+      "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-f01-minion-10\\master.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png"
+    ],
+    "transparent_background": true
+  },
+  "evidence": {
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a220ed-0613-7ac2-bc6b-58fe6d90c532\\exec-38b5c048-90be-41cb-85db-c6b1df6b222d.png",
+    "resultId": "exec-38b5c048-90be-41cb-85db-c6b1df6b222d",
+    "returnedFields": [
+      "image_url",
+      "output_hint"
+    ]
+  },
+  "nativePixelsUnscaled": true,
+  "acceptance": "accepted_static_master_visual_scope",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "evidence": "records/user-reviews/20261128/collectible-f03-minion-09-master.json",
+    "evidenceSha256": "211def0607760bf21403cbd8eff4252f306abfe406a43814a8a15bd6a835a1aa",
+    "source": "user_message_in_current_chat",
+    "observedAt": "2026-11-28T13:05:40.078814+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "messageId": null,
+    "quote": "都通过",
+    "candidate": {
+      "path": "delivery/characters/collectible-f03-minion-09/master.png",
+      "sha256": "0bcc4734c2b425d34d7659f6ece01ccaed8cc99a4f92e16ba9d621245e2b6ec9"
+    }
+  },
+  "unverifiedReason": "Host image tool exposes no model, quality or native-size selector; unknown fields are not inferred from prompt.",
+  "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+  "visualReview": {
+    "at": "2026-11-28T13:07:34.051634+00:00",
+    "method": "Human user's verbatim explicit approval is recorded for this exact candidate SHA256; file and source-chain checks are separate",
+    "note": "用户在本聊天审核56张分组母图页面后明确回复“都通过”；仅应用静态母图验收，动作和Unity仍独立。",
+    "scope": "static_character_master_identity_and_silhouette_only",
+    "humanReview": {
+      "status": "confirmed",
+      "reviewerType": "human_user",
+      "evidence": "records/user-reviews/20261128/collectible-f03-minion-09-master.json",
+      "evidenceSha256": "211def0607760bf21403cbd8eff4252f306abfe406a43814a8a15bd6a835a1aa",
+      "source": "user_message_in_current_chat",
+      "observedAt": "2026-11-28T13:05:40.078814+00:00",
+      "timestampEvidence": "recorded_observation_time_not_message_service_time",
+      "messageId": null,
+      "quote": "都通过",
+      "candidate": {
+        "path": "delivery/characters/collectible-f03-minion-09/master.png",
+        "sha256": "0bcc4734c2b425d34d7659f6ece01ccaed8cc99a4f92e16ba9d621245e2b6ec9"
+      }
+    },
+    "evidence": [
+      "qa/continuation-20261127/collectible-f03-minion-09-master.json",
+      "qa/continuation-20261127/collectible-f03-minion-09-master-light-dark.png",
+      "qa/continuation-20261127/collectible-f03-minion-09-master-256-light-dark.png"
+    ],
+    "animationAccepted": false,
+    "colorSpaceVerified": false,
+    "unityValidated": false
+  },
+  "limitations": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Static master review does not accept any action frames, motion or timing.",
+    "Animation torso/foot root has not been measured; static center pivot is not an action root.",
+    "Unity import and runtime display have not been validated."
+  ],
+  "userVisualReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "evidence": "records/user-reviews/20261128/collectible-f03-minion-09-master.json",
+    "evidenceSha256": "211def0607760bf21403cbd8eff4252f306abfe406a43814a8a15bd6a835a1aa",
+    "source": "user_message_in_current_chat",
+    "observedAt": "2026-11-28T13:05:40.078814+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "messageId": null,
+    "quote": "都通过",
+    "candidate": {
+      "path": "delivery/characters/collectible-f03-minion-09/master.png",
+      "sha256": "0bcc4734c2b425d34d7659f6ece01ccaed8cc99a4f92e16ba9d621245e2b6ec9"
+    }
+  },
+  "userVisualReviewPending": false
+}

@@ -1,0 +1,63 @@
+{
+  "file": "delivery/characters/npc-04/portrait--happy.png",
+  "sha256": "4164d8817dd96ac3bc42fc1a688734956b0c74958e55da4f02995c8e099a4a87",
+  "canvas": [
+    768,
+    896
+  ],
+  "source": "art/characters/npc-04-happy-v1.png",
+  "generationRecord": "art/characters/npc-04-happy-v1.png.generation.json",
+  "derivedFrom": [
+    {
+      "path": "art/characters/npc-04-happy-v1.png",
+      "sha256": "81f6aa01b8fd3ecb771af0cdefec53da901383122520855e0abad6daf165c145",
+      "generationRecord": "art/characters/npc-04-happy-v1.png.generation.json",
+      "generationRecordSha256": "be9060890776cfde88a05aa023459ebc9007698d6f41935706fe171bb9d610b1"
+    }
+  ],
+  "sourceNativeSize": [
+    1254,
+    1254
+  ],
+  "sourceScale": 0.6124401913875598,
+  "sourceOffset": [
+    0,
+    64
+  ],
+  "upscaled": false,
+  "operation": "same_full_canvas_premultiplied_downsample_and_transparent_padding_for_all_npc_states",
+  "pivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "alpha": {
+    "thresholdExclusive": 0,
+    "extrema": [
+      0,
+      255
+    ],
+    "fullyTransparentPixels": 432038,
+    "fullyOpaquePixels": 1771,
+    "partiallyTransparentPixels": 254319,
+    "bboxLTRBExclusive": [
+      0,
+      64,
+      740,
+      832
+    ],
+    "marginsLTRBPixels": [
+      0,
+      64,
+      28,
+      64
+    ]
+  },
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Expression redraw identity, facial scale, object shape and state-to-state registration await user review. One fixed full-canvas transform is used, without per-state bbox fitting.",
+    "Static portrait states do not complete character animation; Unity integration is not performed."
+  ],
+  "unityValidation": "not_started"
+}

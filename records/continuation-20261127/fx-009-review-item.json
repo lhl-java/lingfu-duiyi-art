@@ -1,0 +1,35 @@
+{
+  "id": "fx-009",
+  "name": "护身罩循环",
+  "category": "fx-sequence",
+  "animation": "delivery/fx/shield/animation.json",
+  "qaRecord": "qa/continuation-20261127/fx-009-candidate.json",
+  "previews": [
+    "delivery/fx/shield/previews/contact-light-dark.png",
+    "delivery/fx/shield/previews/fx-009-light-256.gif",
+    "delivery/fx/shield/previews/fx-009-dark-256.gif",
+    "delivery/fx/shield/previews/index.html"
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "frameCount": 4,
+  "durationsMs": [
+    240,
+    240,
+    240,
+    240
+  ],
+  "totalDurationMs": 960,
+  "loop": true,
+  "designLoopRequired": true,
+  "loopSeamUserReview": "pending",
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Four independently painted cyclic phases are proposed; user review of all transitions including phase4-to-phase1 remains pending. No reversed or duplicated frames were added.",
+    "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+  ]
+}

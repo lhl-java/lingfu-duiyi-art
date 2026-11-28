@@ -25,16 +25,43 @@ MISSING_MASTER_GAPS = {
     "尚未生成独立完整透明母图",
     "生成前实际查看卡图，确定全身、脸部、服饰、法器和持械侧",
     "母图验收后才能制作该角色动作",
+    "已生成完整透明母图候选，待用户视觉审核确认",
+    "本批新母图待用户视觉审核确认",
 }
 
 
-def json_bytes(data):
-    return (json.dumps(data, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+def json_bytes(data, original=b''):
+    crlf = original.count(b'\r\n')
+    ending = '\r\n' if crlf > original.count(b'\n') - crlf else '\n'
+    return (json.dumps(data, ensure_ascii=False, indent=2) + "\n").replace('\n', ending).encode("utf-8")
 
 
 def require(condition, message):
     if not condition:
         raise ValueError(message)
+
+
+def identity_input_reachable(references, identity, depth=0, visited=None):
+    """A real edit may carry identity through its exact image input and source chain."""
+    if depth > 8:
+        return False
+    visited = set() if visited is None else visited
+    for reference in references:
+        name = reference['path']
+        require(sha(within(name)) == reference['sha256'], 'Identity input source bytes changed')
+        if name == identity['file'] and reference['sha256'] == identity['sha256']:
+            return True
+        if name in visited:
+            continue
+        visited.add(name)
+        sidecar = within(name + '.generation.json')
+        if sidecar.is_file():
+            generation = read_json(sidecar)
+            require(generation['file'] == name and generation['sha256'] == reference['sha256'], 'Edited identity source generation mismatch')
+            require(sha(within(generation['prompt'])) == generation['promptSha256'], 'Edited identity source prompt changed')
+            if identity_input_reachable(generation.get('references', []), identity, depth+1, visited):
+                return True
+    return False
 
 
 def check_png(path, expected_hash, expected_size=None):
@@ -79,12 +106,15 @@ def validate_human_review(entity_id, value, candidate, source_path, formal_path)
             "messageId": evidence.get("messageId"), "quote": evidence["userQuote"], "candidate": deepcopy(evidence["candidate"])}
 
 
-def build_changes(entity_id, visual_note, human_review_value):
+def build_changes(entity_id, visual_note, human_review_value, batch_date=None):
     require(bool(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", entity_id)), "Invalid entityId")
     require(bool(visual_note.strip()), "A concrete operator visual-review note is required")
     inventory_path = ROOT / "records/art-inventory.json"
     contract_path = ROOT / "animations/action-contract.json"
-    report_path = within(QA_DIR / f"{entity_id}-master.json")
+    if batch_date is not None:
+        require(bool(re.fullmatch(r'\d{8}', batch_date)), 'Invalid batch date')
+    qa_dir = ROOT / f'qa/continuation-{batch_date}' if batch_date else QA_DIR
+    report_path = within(qa_dir / f"{entity_id}-master.json")
     originals = {}
 
     def read_target(path):
@@ -111,13 +141,17 @@ def build_changes(entity_id, visual_note, human_review_value):
     require(all(action.get("blockers", []).count("approved_character_master_missing") == 1 for action in actions),
             "Each pending action must have exactly one missing-master blocker")
     require(report.get("entityId") == entity_id and report.get("assetId") == row["id"], "Staged QA entity mismatch")
-    require(report.get("artAcceptance") in {"needs_visual_review", "candidate_pending_user_review"}, "QA is not awaiting user review")
+    require(report.get("artAcceptance") in {"needs_visual_review", "candidate_pending_user_review", "in_review"}, "QA is not awaiting user review")
     candidate = report["candidate"]
     processing_path = within(report["processingRecord"])
     processing = read_target(processing_path)
     require(processing == candidate, "Staged QA candidate differs from its processing record")
-    require(processing.get("entityId") == entity_id and processing.get("artAcceptance") in {"needs_visual_review", "candidate_pending_user_review"}, "Processing is not this pending entity")
-    require(candidate["file"] == row["formalOutputPath"] == f"delivery/characters/{entity_id}/master.png", "Formal master path mismatch")
+    require(processing.get("entityId") == entity_id and processing.get("artAcceptance") in {"needs_visual_review", "candidate_pending_user_review", "in_review"}, "Processing is not this pending entity")
+    expected_directory = f'delivery/characters/{entity_id}/'
+    require(candidate['file'].startswith(expected_directory)
+        and bool(re.fullmatch(r'master(?:-v[1-9]\d*)?\.png', candidate['file'][len(expected_directory):])),
+        'Unexpected selected master path')
+    require(candidate['file'] == row['variants'][0].get('actualOutputPath'), 'Selected master differs from registered candidate')
     formal_path = within(candidate["file"])
     require(processing_path == within(str(formal_path) + ".processing.json"), "Unexpected processing sidecar")
     source_path = within(candidate["source"])
@@ -153,8 +187,8 @@ def build_changes(entity_id, visual_note, human_review_value):
         require(sha(within(reference["path"])) == reference.get("sha256"), f"Reference SHA mismatch: {reference['path']}")
     identity_reference = row["referenceCardArt"]
     require(sha(within(identity_reference["file"])) == identity_reference["sha256"], "Inventory identity reference SHA mismatch")
-    require(any(reference["path"] == identity_reference["file"] and reference["sha256"] == identity_reference["sha256"] for reference in references),
-            "Approved card identity was not an actual recorded generation input")
+    require(identity_input_reachable(references, identity_reference),
+            "Approved card identity is absent from the actual generation/edit input chain")
     require(entity.get("referenceCardArt") == identity_reference, "Contract and inventory identity-reference mismatch")
     require(len(candidate.get("previews", [])) == 2, "Expected both 512px and 256px light/dark previews")
     preview_sizes = set()
@@ -186,14 +220,16 @@ def build_changes(entity_id, visual_note, human_review_value):
         "acceptance": "accepted_static_master_visual_scope",
         "acceptanceScope": SCOPE, "visualReview": deepcopy(review), "limitations": limitations,
         "userReview": deepcopy(human_review),
+        "userVisualReview": deepcopy(human_review), "userVisualReviewPending": False,
     })
-    generation_payload = json_bytes(generation)
+    generation_payload = json_bytes(generation, originals[generation_path])
     generation_hash = hashlib.sha256(generation_payload).hexdigest()
     processing.update({
         "artAcceptance": "accepted", "acceptanceScope": SCOPE, "visualReview": deepcopy(review),
         "limitations": limitations, "actionRoot": None, "actionRootMeasured": False,
         "actualModel": generation.get("actualModel"), "actualQuality": generation.get("actualQuality"),
         "userReview": deepcopy(human_review),
+        "userVisualReview": deepcopy(human_review), "userVisualReviewPending": False,
     })
     processing["derivedFrom"][0]["generationRecordSha256"] = generation_hash
     qa_evidence = [rel(report_path), *candidate["previews"]]
@@ -211,7 +247,13 @@ def build_changes(entity_id, visual_note, human_review_value):
         "visualReview": deepcopy(review), "warnings": list(candidate.get("warnings", [])),
         "colorMetadata": deepcopy(candidate["colorMetadata"]), "gaps": remaining_gaps,
         "userReview": deepcopy(human_review),
+        "userVisualReview": deepcopy(human_review), "userVisualReviewPending": False,
     })
+    if row['formalOutputPath'] != candidate['file']:
+        row.setdefault('originalFormalOutputPath', row['formalOutputPath'])
+        row['formalOutputPath'] = candidate['file']
+        row['variants'][0].setdefault('originalOutputPath', row['variants'][0]['outputPath'])
+        row['variants'][0]['outputPath'] = candidate['file']
     row["specification"].update({
         "actualNativeCanvas": candidate["sourceNativeSize"], "actualOutputCanvas": candidate["canvas"],
         "sourceScale": 1, "pivotNormalized": [0.5, 0.5], "colorSpaceVerified": False,
@@ -225,6 +267,7 @@ def build_changes(entity_id, visual_note, human_review_value):
         "processingRecord": rel(processing_path), "qaEvidence": qa_evidence,
         "sourceScale": 1, "pivotNormalized": [0.5, 0.5], "actionRoot": None,
         "warnings": list(candidate.get("warnings", [])),
+        "userReview": deepcopy(human_review), "userVisualReviewPending": False,
     })
     approved_master = {
         "file": candidate["file"], "sha256": candidate["sha256"],
@@ -238,6 +281,7 @@ def build_changes(entity_id, visual_note, human_review_value):
     }
     entity.update({"masterStatus": "accepted_master_identity", "approvedMaster": deepcopy(approved_master),
                    "identity": visual_note.strip(), "identityEvidence": rel(report_path)})
+    entity.pop('candidateMaster', None)
     for action in actions:
         action["approvedMaster"] = deepcopy(approved_master)
         action["blockers"] = [blocker for blocker in action.get("blockers", []) if blocker != "approved_character_master_missing"]
@@ -246,13 +290,14 @@ def build_changes(entity_id, visual_note, human_review_value):
     report.update({
         "artAcceptance": "accepted", "acceptanceScope": SCOPE, "visualReview": deepcopy(review),
         "userReview": deepcopy(human_review),
+        "userVisualReview": deepcopy(human_review), "userVisualReviewPending": False,
         "candidate": deepcopy(processing), "sharedIndexesModified": True,
         "sharedIndexUpdateScope": "One inventory master row/default variant and one contract entity plus its five approvedMaster links; only the missing-master blocker removed",
         "actionCompletionChanged": False, "totalsRefreshed": False, "allGameArtComplete": False,
     })
     changes = {
-        generation_path: generation_payload, processing_path: json_bytes(processing), report_path: json_bytes(report),
-        inventory_path: json_bytes(inventory), contract_path: json_bytes(contract),
+        generation_path: generation_payload, processing_path: json_bytes(processing, originals[processing_path]), report_path: json_bytes(report, originals[report_path]),
+        inventory_path: json_bytes(inventory, originals[inventory_path]), contract_path: json_bytes(contract, originals[contract_path]),
     }
     result = {"entityId": entity_id, "acceptedScope": SCOPE, "linkedActions": len(actions),
               "actionCompletionChanged": False, "totalsRefreshed": False,
@@ -290,9 +335,10 @@ def main():
     parser.add_argument("visual_note", help="Concrete note from actual native/light/dark/256px visual inspection")
     parser.add_argument("--human-review", required=True, help="Real human-user approval evidence JSON, bound to these exact image hashes")
     parser.add_argument("--check-only", action="store_true", help="Verify inputs and prospective changes without writing")
+    parser.add_argument('--batch-date', help='Exact staged QA batch; defaults to the original continuation batch')
     args = parser.parse_args()
     try:
-        changes, originals, result = build_changes(args.entityId, args.visual_note, args.human_review)
+        changes, originals, result = build_changes(args.entityId, args.visual_note, args.human_review, args.batch_date)
         if not args.check_only:
             apply_changes(changes, originals)
         result["written"] = not args.check_only

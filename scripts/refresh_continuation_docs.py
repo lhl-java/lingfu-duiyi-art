@@ -15,6 +15,7 @@ from datetime import datetime
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
+from review_batch_utils import batch_date, discover_pending
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUTS = ("README.md", "docs/current-delivery-status.md", "docs/production-progress.md")
@@ -70,9 +71,10 @@ def write_preserving_endings(name, text):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--batch-dir", default="qa/continuation-20261111")
+    parser.add_argument("--batch-date", default="20261111", type=batch_date)
+    parser.add_argument("--batch-dir", help="Optional exact QA directory; otherwise aggregate all pending batches")
     args = parser.parse_args()
-    batch_dir = within(args.batch_dir)
+    batch_dir = within(args.batch_dir or f"qa/continuation-{args.batch_date}")
     inventory = read("records/art-inventory.json")
     coverage = read("records/character-master-coverage.json")
     publication = read("docs/PUBLICATION_STATUS.json")
@@ -89,13 +91,18 @@ def main():
     repository = publication["repository"]
     candidate_reports = []
     warnings = defaultdict(list)
-    for path in sorted(batch_dir.glob("*-master.json")):
+    pending = discover_pending()
+    pending_qa = {entry['qaRecord'] for entry in pending['masters']}
+    candidate_paths = sorted(batch_dir.glob("*-master.json")) if args.batch_dir else [within(value) for value in sorted(pending_qa)]
+    for path in candidate_paths:
         report = read(path.relative_to(ROOT).as_posix())
         candidate = report.get("candidate", {})
         entity_id = report.get("entityId") or candidate.get("entityId")
         row = rows.get("master-" + str(entity_id))
         if not row:
             raise ValueError(f"Batch report has no inventory master: {path.name}")
+        if row.get('artAcceptance') == 'accepted':
+            continue
         report_name = path.relative_to(ROOT).as_posix()
         generation_name = candidate.get("generationRecord") or row.get("generationRecord")
         generation = read(generation_name) if generation_name else {}
@@ -104,7 +111,7 @@ def main():
             generationRecord=generation_name))
         for warning in dict.fromkeys(report.get("warnings", []) + candidate.get("warnings", [])):
             warnings[warning].append(entity_id)
-    ui_review_path = batch_dir / "ui-028-review.json"
+    ui_review_path = within(pending['uiStates'][0]['qaRecord']) if pending['uiStates'] else batch_dir / "ui-028-review.json"
     ui_review = read(ui_review_path.relative_to(ROOT).as_posix()) if ui_review_path.is_file() else None
     next_master = next((entity for entity in coverage["entities"]
         if entity.get("artAcceptance") != "accepted"), None)
@@ -139,8 +146,9 @@ def main():
             "实际提交与 push 结果以具体保存回执为准。")
 
     def batch_text(document):
-        lines = [f"本批已生成 {len(candidate_reports)} 张角色母图候选，保留源图、提示词、来源链、"
-            "1344 方正式候选及明暗底/256 像素预览。视觉审核交用户；自动技术检查不能记作用户 PASS。",
+        current_masters = sum(f"continuation-{args.batch_date}/" in entry['qa'] for entry in candidate_reports)
+        lines = [f"待审队列包含 {len(candidate_reports)} 张角色母图候选，其中 {current_masters} 张来自 {args.batch_date} 批。保留源图、提示词、来源链、"
+            "实际输出画布及明暗底/256 像素预览；大于1344的原生画布按实际尺寸保留。视觉审核交用户；自动技术检查不能记作用户 PASS。",
             "", "| 角色候选 | 源图与提示词证据 | 预览与 QA |", "|---|---|---|"]
         for entry in candidate_reports:
             candidate = entry["candidate"]
@@ -161,14 +169,29 @@ def main():
             lines += ["", "原始技术警告（保留原文）："]
             for warning, ids in warnings.items():
                 lines += ["", f"> {warning}", "", "涉及：" + "、".join(f"`{value}`" for value in ids) + "。"]
-        lines += ["", link(document, "打开本批统一审核页", "previews/continuation-20261111/index.html"), "",
+        for category, title in (('actions', '角色动作'), ('fx', '特效'), ('boards', '棋盘'), ('props', '独立物件状态')):
+            lines += ['', f"{title}待审记录：{len(pending[category])} 项；仅在实际文件和JSON引用存在时列入审核页，部分帧或静图不算整项完成。"]
+        ref_report = f'docs/actual-reference-inputs-{args.batch_date}.md'
+        if within(ref_report).is_file():
+            lines += ['', link(document, '每张成图实际参考的绝对路径与用途', ref_report)]
+        registry_path = within('records/pending-review-index.json')
+        review_page = f'previews/continuation-{args.batch_date}/index.html'
+        if registry_path.is_file():
+            registry = read('records/pending-review-index.json')
+            matching = next((entry for entry in registry.get('batches', []) if entry.get('batchDate') == args.batch_date), None)
+            if matching:
+                review_page = matching['reviewPage']
+            lines += ['', link(document, '全部批次审核索引', 'records/pending-review-index.json')]
+        if within(review_page).is_file():
+            lines += ["", link(document, "打开本批统一审核页", review_page)]
+        lines += ["",
                   "请审核这一批。通过后再按用户确认更新视觉验收，具体返修点继续留在未完成清单。"]
         return "\n".join(lines)
 
     def remaining_text(document):
         lines = [f"- 角色母图仍有 {summary['characterMastersUnaccepted']} 张未验收；透明半身肖像还有 {portrait_gap} 个用途变体未验收。",
             f"- 角色动作仍有 {unaccepted_actions} 段未验收，按独立绘制关键姿势、固定画布、时序与实际速度播放合同推进。",
-            f"- 透明序列特效尚缺 {fx_gap} 项；完整棋盘仍为 {board_ready}/6，背景、桌面、前景及交互物件按层验收。",
+            f"- 透明序列特效仍有 {fx_gap} 项未验收，其中 {len(pending['fx'])} 项已有待审记录；完整棋盘仍为 {board_ready}/6，背景、桌面、前景及交互物件按层验收。",
             f"- UI 仍有 {ui_gap} 个静态状态未验收，含专用场景、教学节点物件、牌包等依赖；候选不计完成。",
             "- Unity 工程装配、导入/压缩、Animator/Prefab、输入和业务联调、设备显示与运行验收均未完成。",
             ""]
@@ -245,7 +268,7 @@ def main():
 
 {count_text()}
 
-本批 {len(candidate_reports)} 张母图及 ui-028 四个静态状态保留候选和技术记录，等待用户视觉审核。实际 model/quality 未披露；sRGB/ICC 警告见 [当前详细状态](current-delivery-status.md)。禁止 Computer Use/CUA/sky 等 GUI 操作；自动技术检查不能记作用户 PASS。请审核这一批。
+待审队列含 {len(candidate_reports)} 张母图、{len(pending['uiStates'])} 个静态UI状态、{len(pending['actions'])} 个动作记录、{len(pending['fx'])} 个FX记录、{len(pending['boards'])} 个棋盘记录及 {len(pending['props'])} 个物件/肖像用途状态，保留候选和技术记录，等待用户视觉审核。实际 model/quality 未披露；sRGB/ICC 警告见 [当前详细状态](current-delivery-status.md)。禁止 Computer Use/CUA/sky 等 GUI 操作；自动技术检查不能记作用户 PASS。请审核这一批。
 
 {remaining_text('docs/production-progress.md')}
 

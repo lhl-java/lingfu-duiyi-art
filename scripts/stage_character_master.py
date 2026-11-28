@@ -134,7 +134,7 @@ def preview(image, size, entity_id):
     return contact
 
 
-def stage(entity_id, source_value, clean_alpha_le8=False):
+def stage(entity_id, source_value, clean_alpha_le8=False, qa_dir=None):
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", entity_id):
         raise ValueError("entityId must be a lowercase hyphenated project ID")
     inventory_path = ROOT / "records/art-inventory.json"
@@ -158,9 +158,10 @@ def stage(entity_id, source_value, clean_alpha_le8=False):
     if formal_path != expected_path.resolve():
         raise ValueError("Inventory formal output does not match this entity's master path")
     processing_path = Path(str(formal_path) + ".processing.json")
-    report_path = within(QA_DIR / f"{entity_id}-master.json")
-    contact_path = within(QA_DIR / f"{entity_id}-master-light-dark.png")
-    small_path = within(QA_DIR / f"{entity_id}-master-256-light-dark.png")
+    batch_qa_dir = within(qa_dir) if qa_dir is not None else QA_DIR
+    report_path = within(batch_qa_dir / f"{entity_id}-master.json")
+    contact_path = within(batch_qa_dir / f"{entity_id}-master-light-dark.png")
+    small_path = within(batch_qa_dir / f"{entity_id}-master-256-light-dark.png")
     destinations = [formal_path, processing_path, report_path, contact_path, small_path]
     destinations += [Path(str(path) + ".processing.json") for path in (contact_path, small_path)]
     if any(path.exists() for path in destinations):
@@ -185,7 +186,7 @@ def stage(entity_id, source_value, clean_alpha_le8=False):
     if max(native_size) > 1344:
         warnings.append("Source exceeds 1344px; formal output keeps its full native canvas without scaling.")
     formal_path.parent.mkdir(parents=True, exist_ok=True)
-    QA_DIR.mkdir(parents=True, exist_ok=True)
+    batch_qa_dir.mkdir(parents=True, exist_ok=True)
     output.save(formal_path, **png_save_options(source_info))
     preview(output, 512, entity_id).save(contact_path)
     preview(output, 256, entity_id).save(small_path)
@@ -239,9 +240,11 @@ def main():
     parser.add_argument("entityId")
     parser.add_argument("source", help="Source PNG path inside this repository")
     parser.add_argument("--clean-alpha-le8", action="store_true", help="Explicitly set source alpha values <= 8 to 0; default preserves alpha")
+    from review_batch_utils import batch_date
+    parser.add_argument("--batch-date", default="20261111", type=batch_date)
     args = parser.parse_args()
     try:
-        result = stage(args.entityId, args.source, args.clean_alpha_le8)
+        result = stage(args.entityId, args.source, args.clean_alpha_le8, ROOT / f"qa/continuation-{args.batch_date}")
     except (ValueError, OSError, KeyError, json.JSONDecodeError) as error:
         parser.exit(1, f"error: {error}\n")
     print(json.dumps(result, ensure_ascii=False))

@@ -1,0 +1,55 @@
+{
+  "recordedAt": "2026-11-28T01:10:40.959977+00:00",
+  "id": "pack-01",
+  "category": "prop",
+  "states": [
+    {
+      "id": "pack-01::sealed",
+      "name": "基础牌包 sealed",
+      "category": "prop",
+      "file": "delivery/packs/pack-01--sealed.png",
+      "sha256": "924cf8fcce56abacfcf9b9826261d53436dabd89b81eff58bfb4314b6a27d1f3",
+      "qaRecord": "qa/continuation-20261127/pack-01-candidate.json",
+      "previews": [
+        "qa/continuation-20261127/pack-01-sealed-light-dark.png"
+      ],
+      "status": "candidate_pending_user_review",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Open-shell redraw changes local body/ornament pixels; state-to-state geometry and registration await user review. One fixed source transform is used; no bbox recentering.",
+        "Static sealed/open-shell prop states do not complete pack-opening motion or FX."
+      ]
+    },
+    {
+      "id": "pack-01::open_shell",
+      "name": "基础牌包 open_shell",
+      "category": "prop",
+      "file": "delivery/packs/pack-01--open_shell.png",
+      "sha256": "0e9dc7916a140f9e8d2224786aface3edab99e756f6ce3da9f81511213379f53",
+      "qaRecord": "qa/continuation-20261127/pack-01-candidate.json",
+      "previews": [
+        "qa/continuation-20261127/pack-01-open_shell-light-dark.png"
+      ],
+      "status": "candidate_pending_user_review",
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Open-shell redraw changes local body/ornament pixels; state-to-state geometry and registration await user review. One fixed source transform is used; no bbox recentering.",
+        "Static sealed/open-shell prop states do not complete pack-opening motion or FX."
+      ]
+    }
+  ],
+  "sourceGenerationRecords": [
+    "art/props/pack-01-sealed-v1.png.generation.json",
+    "art/props/pack-01-open-shell-v1.png.generation.json"
+  ],
+  "outputCanvas": [
+    768,
+    896
+  ],
+  "sourceScale": 0.6124401913875598,
+  "sharedTransform": true,
+  "userVisualReviewStatus": "pending",
+  "artAcceptance": "candidate_pending_user_review",
+  "checkScope": "Source hashes, RGBA, native size, clear alpha margins and fixed transform only; no visual approval.",
+  "allGameArtComplete": false
+}

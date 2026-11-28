@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "entityId": "collectible-neutral-minion-09",
+  "assetId": "master-collectible-neutral-minion-09",
+  "name": "护院木偶",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "internalReviewAt": "2026-11-28T00:27:12.227943+00:00",
+  "source": "art/characters/collectible-neutral-minion-09-master-v1.png",
+  "sourceSha256": "3d284d5ba9f30f6e2843c2f685df2acce15dc4ae208fdf548b247aa2d1b05113",
+  "file": "delivery/characters/collectible-neutral-minion-09/master.png",
+  "sha256": "6daca03ca6dfeebd34b2c2761fbb99f419e76d630abfa5711ee3ffe613495fd0",
+  "generationRecord": "art/characters/collectible-neutral-minion-09-master-v1.png.generation.json",
+  "stageRecord": "qa/continuation-20261127/collectible-neutral-minion-09-master.json",
+  "processingRecord": "delivery/characters/collectible-neutral-minion-09/master.png.processing.json",
+  "sourceNativeSize": [
+    1254,
+    1254
+  ],
+  "canvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "upscaled": false,
+  "internalProductionOpinion": {
+    "authority": "Internal static-file production opinion only; not user/final approval.",
+    "identity": "保留原卡的木纹大头、木质盘耳/发髻、金色额云饰、玉白金道服、玉珠绿穗及绑脚配色。画面左侧为角色右手张掌；画面右侧为角色左手握唯一一根斜向玉竹棍，两端金云头均完整；背景小猫和场地未带入。",
+    "anatomy": "完整源图与两档预览实际查看：两只分节木臂、两只分节木腿，关节盘与木纹连贯；张掌可见五指，握棍手和棍体关系可读，没有第三条腿/额外手或第二武器。头带是有材质的连接飘带，未作为外部光效。",
+    "lightDark": "Actually viewed512/256 light/dark preview files; no opaque environment block observed. Source RGBA preserved, no bbox fitting or upscaling. User alpha/framing review remains pending.",
+    "smallSize": "512/256明暗底实看：木纹身份、张掌/握棍两手及双脚可辨，256细木纹与衣纹简化。棍与头带宽度约84.8%、高度87.7%，没有断头断棍但不满足76%主体/12%边距目标，保留原像素供用户确认。"
+  },
+  "previews": [
+    {
+      "file": "qa/continuation-20261127/collectible-neutral-minion-09-master-light-dark.png",
+      "sha256": "52a1e0b9d3b343ddd0296d3c249205342a13fb359214cd8ba261cafaef9204f1",
+      "actuallyViewedForInternalCheck": true
+    },
+    {
+      "file": "qa/continuation-20261127/collectible-neutral-minion-09-master-256-light-dark.png",
+      "sha256": "cdea117acbdc4cafb47b3b8147be61b4d436fd918d79059c8ea9e4f70bd2d793",
+      "actuallyViewedForInternalCheck": true
+    }
+  ],
+  "technicalChecks": {
+    "nativeRGBAAndMinimum1024": true,
+    "sourceRegionByteIdentical": true,
+    "sourceVisibleBBox": [
+      96,
+      72,
+      1159,
+      1172
+    ],
+    "nativeMarginsLTRBPixels": [
+      96,
+      72,
+      95,
+      82
+    ],
+    "visibleSourceWidthFraction": 0.8476874003189793,
+    "visibleSourceHeightFraction": 0.8771929824561403,
+    "requestedMaximum76PercentAnd12PercentMarginsMet": false
+  },
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+  ],
+  "framingNote": "The prompt requested at most76% width/height and12% margins. Actual fractions/margins above are measured; composition targets may not be met despite complete uncut silhouette. No upscaling/cropping/padding claim repairs a source framing target. User review pending.",
+  "actualModel": null,
+  "actualQuality": null,
+  "route": "builtin",
+  "art_source": "host_image",
+  "callId": "exec-82668b71-5829-4f86-a60f-5e48cf86718b",
+  "estimateUsd": null,
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "unityValidation": "not_started",
+  "userReviewChecklist": [
+    "确认物种、脸部配色及所有附着物与原卡身份一致。",
+    "查看512/256明暗底的轮廓、肢体遮挡、尾/翼/符件完整性与透明边。",
+    "确认实际画幅大小和留白；本静态母图不完成任何角色动作。"
+  ]
+}

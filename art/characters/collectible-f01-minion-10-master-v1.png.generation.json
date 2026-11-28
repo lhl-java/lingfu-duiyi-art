@@ -109,10 +109,77 @@
     "fullyTransparentPixels": 1067053,
     "fullyOpaquePixels": 512
   },
-  "acceptance": "candidate_pending_user_review",
+  "acceptance": "accepted_static_master_visual_scope",
   "userReviewConfirmed": false,
   "nativePixelsUnscaled": true,
   "copiedSourceByteForByte": true,
   "estimateUsd": null,
-  "costNote": "Host built-in route; no paid API or CLI used, no cost amount disclosed."
+  "costNote": "Host built-in route; no paid API or CLI used, no cost amount disclosed.",
+  "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+  "visualReview": {
+    "at": "2026-11-28T06:40:02.022633+00:00",
+    "method": "Human user's verbatim explicit approval is recorded for this exact candidate SHA256; file and source-chain checks are separate",
+    "note": "用户在当前聊天明确确认上批10张母图全部通过；仅登记本角色静态母图，动作、色彩编码与Unity仍单独待验证。",
+    "scope": "static_character_master_identity_and_silhouette_only",
+    "humanReview": {
+      "status": "confirmed",
+      "reviewerType": "human_user",
+      "evidence": "records/user-reviews/20261128/collectible-f01-minion-10-master.json",
+      "evidenceSha256": "3e3d784650d1b279a6ab28720cba119a3409a853ff488024bc4ef33bdb1fe8ae",
+      "source": "user_message_in_current_chat",
+      "observedAt": "2026-11-28T05:56:42.009097+00:00",
+      "timestampEvidence": "recorded_observation_time_not_message_service_time",
+      "messageId": null,
+      "quote": "这10张母图全部通过",
+      "candidate": {
+        "path": "delivery/characters/collectible-f01-minion-10/master.png",
+        "sha256": "bf3f561cd6025b0ba51d26ab9b137c25726dd210418b1ca399fde602fdcbfc9b"
+      }
+    },
+    "evidence": [
+      "qa/continuation-20261111/collectible-f01-minion-10-master.json",
+      "qa/continuation-20261111/collectible-f01-minion-10-master-light-dark.png",
+      "qa/continuation-20261111/collectible-f01-minion-10-master-256-light-dark.png"
+    ],
+    "animationAccepted": false,
+    "colorSpaceVerified": false,
+    "unityValidated": false
+  },
+  "limitations": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Static master review does not accept any action frames, motion or timing.",
+    "Animation torso/foot root has not been measured; static center pivot is not an action root.",
+    "Unity import and runtime display have not been validated."
+  ],
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "evidence": "records/user-reviews/20261128/collectible-f01-minion-10-master.json",
+    "evidenceSha256": "3e3d784650d1b279a6ab28720cba119a3409a853ff488024bc4ef33bdb1fe8ae",
+    "source": "user_message_in_current_chat",
+    "observedAt": "2026-11-28T05:56:42.009097+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "messageId": null,
+    "quote": "这10张母图全部通过",
+    "candidate": {
+      "path": "delivery/characters/collectible-f01-minion-10/master.png",
+      "sha256": "bf3f561cd6025b0ba51d26ab9b137c25726dd210418b1ca399fde602fdcbfc9b"
+    }
+  },
+  "userVisualReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "evidence": "records/user-reviews/20261128/collectible-f01-minion-10-master.json",
+    "evidenceSha256": "3e3d784650d1b279a6ab28720cba119a3409a853ff488024bc4ef33bdb1fe8ae",
+    "source": "user_message_in_current_chat",
+    "observedAt": "2026-11-28T05:56:42.009097+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "messageId": null,
+    "quote": "这10张母图全部通过",
+    "candidate": {
+      "path": "delivery/characters/collectible-f01-minion-10/master.png",
+      "sha256": "bf3f561cd6025b0ba51d26ab9b137c25726dd210418b1ca399fde602fdcbfc9b"
+    }
+  },
+  "userVisualReviewPending": false
 }

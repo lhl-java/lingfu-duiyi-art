@@ -18,7 +18,8 @@ from pathlib import Path, PurePosixPath
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = "PUBLICATION_MANIFEST.json"
 OBJECT_ID = re.compile(r"[0-9a-f]{40}(?:[0-9a-f]{24})?\Z")
-MASTER_IMAGE = re.compile(r"(?:art/characters/[^/]+-master-v\d+\.png|delivery/characters/[^/]+/master\.png)\Z")
+MASTER_IMAGE = re.compile(r"(?:art/characters/[^/]+-master-v\d+\.png|delivery/characters/[^/]+/master(?:-v\d+)?\.png)\Z")
+PENDING_STATES = {"candidate_pending_user_review", "pending_user_static_UI_review", "pending_user_review", "in_review"}
 GIT_ENV = {**os.environ, "GIT_OPTIONAL_LOCKS": "0", "GIT_NO_LAZY_FETCH": "1"}
 
 
@@ -97,11 +98,59 @@ def linked_paths(value, indexed):
 def pending_user_review(record):
     if not isinstance(record, dict):
         return False
-    return (record.get("acceptance") == "candidate_pending_user_review"
-        or record.get("masterStatus") == "candidate_pending_user_review"
+    return (any(isinstance(record.get(key), str) and record[key] in PENDING_STATES for key in
+            ("acceptance", "artAcceptance", "masterStatus", "status", "acceptanceStatus"))
+        or record.get("acceptanceScope") == "candidate_only"
         or record.get("userVisualReviewPending") is True
+        or record.get("userReviewConfirmed") is False
         or (isinstance(record.get("userVisualReview"), dict)
-            and record["userVisualReview"].get("status") == "pending"))
+            and record["userVisualReview"].get("status") in {"pending", "not_confirmed"})
+        or (isinstance(record.get("userReview"), dict)
+            and record["userReview"].get("status") in {"pending", "not_confirmed"}))
+
+
+def pending_nodes(value):
+    """Find explicitly pending subrecords without treating every reference as art."""
+    if isinstance(value, dict):
+        if pending_user_review(value):
+            yield value
+        for key, child in value.items():
+            if key not in {"references", "configSnapshot", "historicalEntries", "internalVisualReview"}:
+                yield from pending_nodes(child)
+    elif isinstance(value, list):
+        for child in value:
+            yield from pending_nodes(child)
+
+
+def candidate_paths(record_name, node, indexed):
+    """Resolve exact indexed candidate/package paths, including relative frames."""
+    result = set()
+    parent = PurePosixPath(record_name).parent
+
+    def add(value):
+        if isinstance(value, str):
+            for option in (value, (parent / value).as_posix()):
+                if option in indexed:
+                    result.add(option)
+        elif isinstance(value, list):
+            for item in value:
+                add(item)
+        elif isinstance(value, dict):
+            for key in ("file", "path", "source", "generationRecord", "processingRecord"):
+                if key in value:
+                    add(value[key])
+
+    for key in ("file", "source", "generationRecord", "processingRecord", "qaRecord",
+            "previews", "animation", "animationManifest", "manifest", "atlas", "sliceMap",
+            "contactSheet", "playbackPreview", "frames"):
+        if key in node:
+            add(node[key])
+    package_manifests = {path for path in result | {record_name}
+        if path.endswith('/animation.json') and path.startswith(('delivery/animations/', 'delivery/fx/', 'delivery/boards/'))}
+    for manifest in package_manifests:
+        prefix = str(PurePosixPath(manifest).parent) + '/'
+        result.update(path for path in indexed if path.startswith(prefix))
+    return result
 
 
 def main():
@@ -124,6 +173,8 @@ def main():
         json_records = {}
         reverse_evidence = {}
         candidates = set()
+        accepted_outputs = set()
+        accepted_support = set()
 
         def read_json(name):
             if name not in json_records:
@@ -135,7 +186,13 @@ def main():
             inventory = read_json(inventory_name)
             for row in inventory["items"]:
                 row_pending = pending_user_review(row)
+                if row.get('artAcceptance') == 'accepted':
+                    support = [row.get('sourceDesignPath'),row.get('generationRecord'),row.get('processingRecord'),
+                        row.get('previewPath'),*row.get('qaEvidence',[])]
+                    accepted_support.update(path for path in support if isinstance(path,str) and path in files)
                 for variant in row.get("variants", []):
+                    if variant.get('artAcceptance') == 'accepted':
+                        accepted_outputs.update(path for path in (variant.get('actualOutputPath') or variant.get('outputPath'),) if path in files)
                     if row_pending or pending_user_review(variant):
                         relevant = [row.get("sourceDesignPath"), row.get("formalOutputPath"),
                             row.get("previewPath"), row.get("generationRecord"), row.get("processingRecord"),
@@ -155,18 +212,55 @@ def main():
             for target in linked_paths(data, indexed):
                 if target != name:
                     reverse_evidence.setdefault(target, set()).add(name)
+            nodes = list(pending_nodes(data))
             if pending_user_review(data):
                 candidates.add(name)
-                specific = data.get("candidate") if isinstance(data.get("candidate"), dict) else data
-                for key in ("file", "source", "generationRecord", "processingRecord", "qaRecord"):
-                    value = specific.get(key)
-                    if value in files:
-                        candidates.add(value)
-                candidates.update(value for value in specific.get("previews", []) if value in files)
+            for node in nodes:
+                paths = candidate_paths(name, node, files)
+                candidates.update(paths)
+                for path in paths:
+                    if path != name:
+                        reverse_evidence.setdefault(path, set()).add(name)
+
+        # An image arriving from a concurrent render must be saved with its
+        # complete matching sidecar before it can enter this checkpoint.
+        source_bindings_checked = 0
+        def check_binding(path, digest, context):
+            nonlocal source_bindings_checked
+            if not isinstance(path,str) or path not in files:
+                raise ValueError(f'Missing staged source binding in {context}: {path}')
+            if hashlib.sha256(blobs.get(indexed[path]['gitBlob'])).hexdigest() != digest:
+                raise ValueError(f'Staged source binding mismatch in {context}: {path}')
+            source_bindings_checked += 1
+        for name in added:
+            raw_source = name.startswith(('art/characters/','art/fx/','art/props/','art/scenes/')) or (name.startswith('animations/') and '/source/' in name)
+            if raw_source and name.endswith('.png') and name+'.generation.json' not in files:
+                raise ValueError(f'Raw image is still being saved; stage again after its sidecar exists: {name}')
+        for name in sorted(changed):
+            if not name.endswith(('.generation.json','.processing.json')) or '/rejected/' in name:
+                continue
+            data = read_json(name)
+            if isinstance(data.get('file'),str) and isinstance(data.get('sha256'),str):
+                check_binding(data['file'],data['sha256'],name)
+            if name.endswith('.generation.json'):
+                if data.get('promptSha256'):
+                    check_binding(data['prompt'],data['promptSha256'],name)
+                for reference in data.get('references',[]):
+                    if reference.get('path') and reference.get('sha256'):
+                        check_binding(reference['path'],reference['sha256'],name)
+            for dependency in data.get('derivedFrom',[]):
+                if dependency.get('path') and dependency.get('sha256'):
+                    check_binding(dependency['path'],dependency['sha256'],name)
+                if dependency.get('generationRecordSha256'):
+                    check_binding(dependency['generationRecord'],dependency['generationRecordSha256'],name)
 
         # Newly introduced master pixels are pending by default. A directory
         # named delivery or a file's existence never supplies user approval.
         candidates.update(name for name in added if MASTER_IMAGE.fullmatch(name))
+        # A newly added action/FX/board package is pending until explicit user
+        # acceptance is recorded. This covers PNG frames, atlases and previews,
+        # rather than classifying them as accepted because they are in delivery.
+        candidates.update(name for name in added if name.startswith(('delivery/animations/', 'delivery/fx/', 'delivery/boards/')))
         entries, metadata_only, reused = [], [], 0
         for name in sorted(files):
             info = files[name]
@@ -188,7 +282,11 @@ def main():
             if name in changed or name in candidates:
                 evidence.update(reverse_evidence.get(name, set()))
             entry["sourceEvidence"] = sorted(evidence)
-            if name in candidates:
+            if name in accepted_outputs:
+                entry['role'] = 'accepted_delivery_within_recorded_scope'
+            elif name in accepted_support:
+                entry['role'] = 'source_or_review_support_for_accepted_asset'
+            elif name in candidates:
                 entry["role"] = "candidate_pending_user_review"
             elif not same_blob:
                 entry["role"] = ("accepted_or_candidate_delivery" if name.startswith("delivery/")
@@ -206,6 +304,7 @@ def main():
                 removed=removed, metadataOnlyUpdated=metadata_only,
                 explanation="Blob/mode comparisons use the prior indexed manifest; metadata-only changes update staged evidence links or review roles."),
             currentSaveEvidence=dict(contentBasis="git_index_stage_0_blobs", indexSnapshotSha256ExcludingManifest=snapshot_sha,
+                stagedSourceBindingsChecked=source_bindings_checked,
                 reusedUnchangedBlobMetadata=reused, recomputedBlobMetadata=len(entries) - reused,
                 candidateRoleFiles=sum(entry["role"] == "candidate_pending_user_review" for entry in entries),
                 manifestSelfHashExcluded=True, worktreeMediaRead=False,

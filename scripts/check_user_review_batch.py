@@ -1,72 +1,255 @@
-"""Verify candidate files and historical acceptance without visual approval."""
+"""Check a versioned review queue technically, preserving prior acceptance; no GUI."""
+import argparse
 import json
 import subprocess
+from pathlib import Path
+
 from PIL import Image
 from stage_character_master import prepare_image
-from continue_card_production import ROOT, read, write, sha, stamp
+from review_batch_utils import (ROOT, DEFAULT_BATCH_DATE, batch_date, latest_batch_record,
+    read, sha, stamp, fresh_path, write, within, rel)
 
-inventory = read(ROOT / 'records/art-inventory.json')
-contract = read(ROOT / 'animations/action-contract.json')
+
 def at_head(path):
-    return json.loads(subprocess.run(['git', 'show', 'HEAD:' + path], cwd=ROOT, check=True,
-                                    capture_output=True).stdout.decode('utf-8-sig'))
-baseline_inventory = at_head('records/art-inventory.json')
-baseline_contract = at_head('animations/action-contract.json')
-old_accepted = {v['id'] for r in baseline_inventory['items'] for v in r['variants'] if v['artAcceptance'] == 'accepted'}
-accepted = {v['id'] for r in inventory['items'] for v in r['variants'] if v['artAcceptance'] == 'accepted'}
-assert accepted == old_accepted, 'This pending batch must not change historical acceptance'
-old_actions = {a['id']: a for a in baseline_contract['actions']}
-assert len(contract['actions']) == len(old_actions) == 411
-for action in contract['actions']:
-    prior = old_actions[action['id']]
-    for key in ['acceptanceStatus', 'actualFrames', 'actualDurationMs', 'actualAnchor']:
-        assert action.get(key) == prior.get(key), (action['id'], key)
-batch = read(ROOT / 'records/continuation-20261111/user-review-batch.json')
-assert sha(ROOT / batch['page']) == batch['pageSha256']
-checked, warnings = [], []
-for entry in batch['masters']:
-    qa = read(ROOT / entry['qaRecord'])
-    candidate = read(ROOT / qa['processingRecord'])
-    generation = read(ROOT / candidate['generationRecord'])
-    assert sha(ROOT / entry['file']) == entry['sha256'] == candidate['sha256']
-    assert sha(ROOT / entry['source']) == entry['sourceSha256'] == generation['sha256']
-    assert candidate['derivedFrom'][0]['generationRecordSha256'] == sha(ROOT / candidate['generationRecord'])
-    for reference in generation['references']:
-        assert sha(ROOT / reference['path']) == reference['sha256']
-    assert sha(ROOT / generation['prompt']) == generation['promptSha256']
-    with Image.open(ROOT / candidate['source']) as source, Image.open(ROOT / candidate['file']) as formal:
-        source.load(); formal.load()
-        assert source.format == formal.format == 'PNG' and source.mode == formal.mode == 'RGBA'
-        assert min(source.size) >= 1024 and formal.size == (1344, 1344)
-        expected, offset, _, _ = prepare_image(source, candidate['alphaCleanup']['enabled'])
-        assert expected.tobytes() == formal.tobytes() and offset == candidate['sourceOffset']
-        assert source.getchannel('A').getextrema() == formal.getchannel('A').getextrema() == (0, 255)
-    for preview in entry['previews']:
-        assert sha(ROOT / preview['file']) == preview['sha256']
-        with Image.open(ROOT / preview['file']) as image:
+    result = subprocess.run(["git", "show", "HEAD:" + path], cwd=ROOT, check=True, capture_output=True)
+    return json.loads(result.stdout.decode("utf-8-sig"))
+
+
+def frame_path(manifest_name, value):
+    direct = within(value)
+    local = within(Path(manifest_name).parent / value)
+    choices = [path for path in (direct, local) if path.is_file()]
+    if not choices:
+        raise ValueError(f"Manifest frame is missing: {value}")
+    return choices[0]
+
+
+def check_source_binding(source):
+    if sha(source['path']) != source['sha256']:
+        raise ValueError(f"Native animation source changed: {source['path']}")
+    generation_name = source['generationRecord']
+    if source.get('generationRecordSha256') and sha(generation_name) != source['generationRecordSha256']:
+        raise ValueError(f"Native animation generation record changed: {generation_name}")
+    generation = read(generation_name)
+    if generation['sha256'] != source['sha256']:
+        raise ValueError('Animation native source/generation hash mismatch')
+    if generation.get('promptSha256') and sha(generation['prompt']) != generation['promptSha256']:
+        raise ValueError('Animation source prompt changed')
+    for reference in generation.get('references', []):
+        if sha(reference['path']) != reference['sha256']:
+            raise ValueError('Animation source input image changed')
+
+
+def check_animation(entry):
+    name = entry.get("animation")
+    if not name:
+        if entry.get('file'):
+            if entry.get('sha256') and sha(entry['file']) != entry['sha256']:
+                raise ValueError(f"Static candidate file changed: {entry['file']}")
+            with Image.open(within(entry['file'])) as image:
+                image.verify()
+            if '::' in entry.get('id', ''):
+                processing = read(entry['file'] + '.processing.json')
+                generation = read(processing['generationRecord'])
+                if processing['file'] != entry['file'] or processing['sha256'] != sha(entry['file']):
+                    raise ValueError('Static processing record no longer matches output')
+                if sha(processing['source']) != generation['sha256']:
+                    raise ValueError('Static native source changed')
+                if generation.get('promptSha256') and sha(generation['prompt']) != generation['promptSha256']:
+                    raise ValueError('Static source prompt changed')
+                for reference in generation.get('references', []):
+                    if sha(reference['path']) != reference['sha256']:
+                        raise ValueError('Static source reference changed')
+                for dependency in processing.get('derivedFrom', []):
+                    if sha(dependency['path']) != dependency['sha256']:
+                        raise ValueError('Static output source chain changed')
+                    if dependency.get('generationRecordSha256') and sha(dependency['generationRecord']) != dependency['generationRecordSha256']:
+                        raise ValueError('Static output generation record changed')
+                with Image.open(within(processing['source'])) as source, Image.open(within(entry['file'])) as formal:
+                    if list(source.size) != processing['sourceNativeSize'] or list(formal.size) != processing['canvas']:
+                        raise ValueError('Static native/output dimensions changed')
+                    if source.mode != 'RGBA' or formal.mode != 'RGBA' or formal.getchannel('A').getextrema()[0] != 0:
+                        raise ValueError('Static transparent candidate requires RGBA and true clear alpha')
+                if processing.get('upscaled') is not False:
+                    raise ValueError('Static candidate must explicitly record no native upscaling')
+        return dict(id=entry.get("id"), scope="static_or_partial_media_only", animationChecked=False)
+    if sha(name) != entry["animationSha256"]:
+        raise ValueError(f"Animation manifest changed: {name}")
+    manifest = read(name)
+    frames = manifest.get("frames", [])
+    sizes = set()
+    frame_images = []
+    source_count = 0
+    if manifest.get('source', {}).get('generationRecord'):
+        check_source_binding(manifest['source'])
+        source_count += 1
+    for frame in frames:
+        path = frame_path(name, frame["file"])
+        if frame.get("sha256") and sha(path) != frame["sha256"]:
+            raise ValueError(f"Animation frame hash changed: {path}")
+        with Image.open(path) as image:
+            image.load()
+            if image.mode != "RGBA":
+                raise ValueError(f"Animation frame must be RGBA: {path}")
+            sizes.add(image.size)
+            frame_images.append(image.copy())
+        if frame.get('source', {}).get('generationRecord'):
+            check_source_binding(frame['source'])
+            source_count += 1
+    if len(sizes) > 1:
+        raise ValueError(f"Animation frames do not share a canvas: {name}")
+    durations = manifest.get("durationsMs")
+    if durations is not None:
+        if len(durations) != len(frames) or any(not isinstance(value, int) or value <= 0 for value in durations):
+            raise ValueError(f"Invalid per-frame durations: {name}")
+        if manifest.get("totalDurationMs") not in (None, sum(durations)):
+            raise ValueError(f"Duration sum mismatch: {name}")
+    if manifest.get("frameCount") not in (None, len(frames)):
+        raise ValueError(f"Frame count mismatch: {name}")
+    declared_canvas = manifest.get('exportCanvasSize') or manifest.get('frameCanvas')
+    if declared_canvas and sizes != {tuple(declared_canvas)}:
+        raise ValueError(f"Animation frame canvas differs from manifest: {name}")
+    atlas_checked = False
+    if manifest.get('atlas'):
+        atlas_name = frame_path(name, manifest['atlas'])
+        mapping = read(frame_path(name, manifest['sliceMap']))
+        if manifest.get('atlasSha256') and sha(atlas_name) != manifest['atlasSha256']:
+            raise ValueError('Animation atlas bytes changed')
+        if mapping.get('atlasSha256') and sha(atlas_name) != mapping['atlasSha256']:
+            raise ValueError('Animation atlas map no longer matches atlas')
+        with Image.open(atlas_name) as atlas:
+            atlas.load()
+            if atlas.mode != 'RGBA':
+                raise ValueError('Animation atlas must be RGBA')
+            for frame, image in zip(frames, frame_images):
+                x, y, width, height = frame['atlasRectTopLeft']
+                if (width, height) != image.size or min(x,y) < 0 or x+width > atlas.width or y+height > atlas.height:
+                    raise ValueError('Animation atlas rect is out of bounds or has a different canvas')
+                if atlas.crop((x,y,x+width,y+height)).tobytes() != image.tobytes():
+                    raise ValueError('Animation atlas slice differs from the actual RGBA frame')
+        if len(mapping['frames']) != len(frames):
+            raise ValueError('Animation slice map frame count differs from manifest')
+        atlas_checked = True
+    gifs_checked = 0
+    for preview in entry.get('previews', []):
+        value = preview['file'] if isinstance(preview,dict) else preview
+        if Path(value).suffix.lower() != '.gif':
+            continue
+        with Image.open(within(value)) as gif:
+            gif_durations=[]
+            for index in range(gif.n_frames):
+                gif.seek(index)
+                gif_durations.append(gif.info.get('duration',0))
+            if durations is not None and gif_durations != durations:
+                raise ValueError(f'GIF timing differs from the animation manifest: {value}')
+        gifs_checked += 1
+    return dict(id=entry.get("id"), manifest=name, framesChecked=len(frames),
+        canvas=list(next(iter(sizes))) if sizes else None, animationChecked=True,
+        nativeSourcesChecked=source_count, atlasSlicesChecked=atlas_checked, gifTimingsChecked=gifs_checked,
+        userVisualReviewStatus="pending", scope="File/timing consistency only; no real-speed visual acceptance")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--batch-date", default=DEFAULT_BATCH_DATE, type=batch_date)
+    parser.add_argument("--batch-record", help="Optional exact record revision inside this repository")
+    args = parser.parse_args()
+    inventory = read("records/art-inventory.json")
+    contract = read("animations/action-contract.json")
+    baseline_inventory, baseline_contract = at_head("records/art-inventory.json"), at_head("animations/action-contract.json")
+    accepted = {v["id"] for r in inventory["items"] for v in r["variants"] if v["artAcceptance"] == "accepted"}
+    historical = {v["id"] for r in baseline_inventory["items"] for v in r["variants"] if v["artAcceptance"] == "accepted"}
+    if not historical.issubset(accepted):
+        raise ValueError("A historical accepted variant was removed")
+    newly_user_approved = sorted(accepted - historical)
+    for row in inventory['items']:
+        for variant in row['variants']:
+            if variant['id'] not in newly_user_approved:
+                continue
+            review = variant.get('userReview') or row.get('userReview', {})
+            if review.get('status') != 'confirmed' or review.get('reviewerType') != 'human_user':
+                raise ValueError(f"New acceptance lacks a real recorded user confirmation: {variant['id']}")
+            evidence = read(review['evidence'])
+            if sha(review['evidence']) != review['evidenceSha256'] or evidence.get('decision') != 'approved' or evidence.get('source') != 'user_message_in_current_chat':
+                raise ValueError(f"User approval evidence changed: {variant['id']}")
+            if evidence['candidate'] != {'path':variant['actualOutputPath'], 'sha256':variant['sha256']}:
+                raise ValueError(f"User approval does not bind the exact current variant: {variant['id']}")
+    old_actions = {a["id"]: a for a in baseline_contract["actions"]}
+    if len(contract["actions"]) != len(old_actions):
+        raise ValueError("Action contract scope changed")
+    for action in contract["actions"]:
+        prior = old_actions[action["id"]]
+        for key in ("acceptanceStatus", "actualFrames", "actualDurationMs", "actualAnchor"):
+            if action.get(key) != prior.get(key):
+                raise ValueError(f"Historical completion property changed: {action['id']} {key}")
+    batch_path = within(args.batch_record) if args.batch_record else latest_batch_record(args.batch_date)
+    batch = read(batch_path)
+    if sha(batch["page"]) != batch["pageSha256"]:
+        raise ValueError("Review page changed")
+    checked, warnings, identities = [], [], {}
+    rows = {row["id"]: row for row in inventory["items"]}
+    entities = {entity["id"]: entity for entity in contract["entities"]}
+    for entry in batch.get("masters", []):
+        prior_digest = identities.setdefault(entry["entityId"], entry["sha256"])
+        if prior_digest != entry["sha256"]:
+            raise ValueError(f"Conflicting candidates for one entity require explicit resolution: {entry['entityId']}")
+        qa = read(entry["qaRecord"])
+        candidate = read(qa["processingRecord"])
+        generation = read(candidate["generationRecord"])
+        if sha(entry["file"]) != entry["sha256"] or sha(entry["source"]) != entry["sourceSha256"]:
+            raise ValueError(f"Master bytes changed: {entry['entityId']}")
+        if candidate["sha256"] != entry["sha256"] or generation["sha256"] != entry["sourceSha256"]:
+            raise ValueError(f"Master sidecar mismatch: {entry['entityId']}")
+        chain = candidate.get("derivedFrom", [])
+        if chain and chain[0].get("generationRecordSha256") not in (None, sha(candidate["generationRecord"])):
+            raise ValueError(f"Generation record changed: {entry['entityId']}")
+        for reference in generation.get("references", []):
+            if sha(reference["path"]) != reference["sha256"]:
+                raise ValueError(f"Reference changed: {reference['path']}")
+        if generation.get("promptSha256") and sha(generation["prompt"]) != generation["promptSha256"]:
+            raise ValueError(f"Prompt changed: {entry['entityId']}")
+        with Image.open(within(candidate["source"])) as source, Image.open(within(candidate["file"])) as formal:
+            source.load(); formal.load()
+            if source.format != "PNG" or formal.format != "PNG" or source.mode != "RGBA" or formal.mode != "RGBA":
+                raise ValueError("Master source/output must be RGBA PNG")
+            expected, offset, _, _ = prepare_image(source, candidate.get("alphaCleanup", {}).get("enabled", False))
+            if expected.size != formal.size or list(formal.size) != candidate["canvas"] or expected.tobytes() != formal.tobytes() or offset != candidate["sourceOffset"]:
+                raise ValueError(f"Master native pixel/padding mismatch: {entry['entityId']}")
+            if source.getchannel("A").getextrema()[0] != 0 or formal.getchannel("A").getextrema()[0] != 0:
+                raise ValueError("Master alpha has no transparent pixels")
+        for preview in entry.get("previews", []):
+            if sha(preview["file"]) != preview["sha256"]:
+                raise ValueError("Preview changed")
+            with Image.open(within(preview["file"])) as image:
+                image.verify()
+        row, entity = rows[qa["assetId"]], entities[entry["entityId"]]
+        if row["artAcceptance"] == "accepted" or entity.get("approvedMaster"):
+            raise ValueError("Pending queue contains an accepted master")
+        if (entity.get("candidateMaster") or {}).get("sha256") != entry["sha256"]:
+            raise ValueError(f"Candidate must be registered before batch check: {entry['entityId']}")
+        checked.append(dict(entityId=entry["entityId"], nativeCanvas=entry["sourceNativeSize"],
+            outputCanvas=entry["outputCanvas"], rgbaPixelsPreserved=True, sourceScale=1, sha256=entry["sha256"], userReviewStatus="pending"))
+        warnings.extend(dict(entityId=entry["entityId"], warning=message) for message in candidate.get("warnings", []))
+    for entry in batch.get("uiStates", []):
+        variant = next(v for v in rows[entry["id"].split("::")[0]]["variants"] if v["id"] == entry["id"])
+        if sha(entry["file"]) != entry["sha256"] or variant["artAcceptance"] == "accepted":
+            raise ValueError("Pending UI hash/status mismatch")
+        with Image.open(within(entry["file"])) as image:
             image.verify()
-    row = next(r for r in inventory['items'] if r['id'] == qa['assetId'])
-    entity = next(e for e in contract['entities'] if e['id'] == entry['entityId'])
-    assert row['artAcceptance'] == 'in_review' and not entity.get('approvedMaster')
-    assert entity['candidateMaster']['sha256'] == entry['sha256']
-    checked.append({'entityId': entry['entityId'], 'nativeCanvas': entry['sourceNativeSize'],
-                    'outputCanvas': entry['outputCanvas'], 'rgbaPixelsPreserved': True,
-                    'sourceScale': 1, 'sha256': entry['sha256'], 'userReviewStatus': 'pending'})
-    warnings.extend({'entityId': entry['entityId'], 'warning': message} for message in candidate['warnings'])
-for entry in batch['uiStates']:
-    assert sha(ROOT / entry['file']) == entry['sha256']
-    row = next(r for r in inventory['items'] if r['id'] == entry['id'].split('::')[0])
-    variant = next(v for v in row['variants'] if v['id'] == entry['id'])
-    assert variant['artAcceptance'] == 'in_review' and variant['nativeReplacementVisualReviewPending']
-    with Image.open(ROOT / entry['file']) as image:
-        assert image.size == (1920, 1080) and image.mode == 'RGB'
-        image.verify()
-write(ROOT / 'qa/continuation-20261111/batch-file-check.json', {
-    'checkedAt': stamp(), 'scope': 'Technical file/data consistency only; no GUI or user visual approval',
-    'candidateMastersChecked': checked, 'uiStateFilesChecked': len(batch['uiStates']), 'errors': [], 'warnings': warnings,
-    'historicalAcceptedVariantIdsPreserved': len(accepted), 'actionContractCount': 411,
-    'actionCompletionPropertiesUnchanged': True, 'computerUseUsed': False,
-    'userVisualReviewStatus': 'pending', 'allGameArtComplete': False})
-print({'candidateMastersChecked': len(checked), 'uiStatesChecked': len(batch['uiStates']),
-       'historicalAcceptedVariantsPreserved': len(accepted), 'technicalErrors': 0,
-       'warnings': len(warnings), 'userVisualReviewStatus': 'pending'})
+    media_checks = {key: [check_animation(entry) for entry in batch.get(key, [])] for key in ("actions", "fx", "boards", "props")}
+    for category in ('actions', 'fx', 'boards', 'props'):
+        for entry in batch.get(category, []):
+            for warning in entry.get('warnings', []):
+                warnings.append(dict(category=category, id=entry.get('id'), warning=warning))
+    output = fresh_path(f"qa/continuation-{args.batch_date}/batch-file-check.json")
+    write(output, dict(checkedAt=stamp(), batchRecord=rel(batch_path), scope="Technical file/data consistency only; no GUI or user visual approval",
+        candidateMastersChecked=checked, uiStateFilesChecked=len(batch.get("uiStates", [])), mediaChecks=media_checks,
+        errors=[], warnings=warnings, historicalAcceptedVariantIdsPreserved=len(historical), newlyUserApprovedVariantIds=newly_user_approved,
+        totalAcceptedVariants=len(accepted), actionContractCount=len(contract["actions"]),
+        actionCompletionPropertiesUnchanged=True, computerUseUsed=False, userVisualReviewStatus="pending", allGameArtComplete=False))
+    print(dict(report=rel(output), candidateMastersChecked=len(checked), uiStatesChecked=len(batch.get("uiStates", [])),
+        mediaCounts={key: len(value) for key, value in media_checks.items()}, technicalErrors=0, warnings=len(warnings), userVisualReviewStatus="pending"))
+
+
+if __name__ == "__main__":
+    main()

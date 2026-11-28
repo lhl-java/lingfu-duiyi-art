@@ -1,0 +1,63 @@
+{
+  "file": "delivery/characters/npc-03/portrait--normal.png",
+  "sha256": "9ad39a2852127e59b51ef46fc733f5cded5eac1b1bad38dd164281bba2cf932a",
+  "canvas": [
+    768,
+    896
+  ],
+  "source": "art/characters/npc-03-normal-v1.png",
+  "generationRecord": "art/characters/npc-03-normal-v1.png.generation.json",
+  "derivedFrom": [
+    {
+      "path": "art/characters/npc-03-normal-v1.png",
+      "sha256": "9b0a77e57541a85f5502edb80766d2df48a9fb5c9a463ca6f6c8cc5c248cda0c",
+      "generationRecord": "art/characters/npc-03-normal-v1.png.generation.json",
+      "generationRecordSha256": "4c00b53e5332f750a07adb0de3351ce941dfcfea11c65d86d49e394ca2c42a9a"
+    }
+  ],
+  "sourceNativeSize": [
+    1254,
+    1254
+  ],
+  "sourceScale": 0.6124401913875598,
+  "sourceOffset": [
+    0,
+    64
+  ],
+  "upscaled": false,
+  "operation": "same_full_canvas_premultiplied_downsample_and_transparent_padding_for_all_npc_states",
+  "pivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "alpha": {
+    "thresholdExclusive": 0,
+    "extrema": [
+      0,
+      255
+    ],
+    "fullyTransparentPixels": 426802,
+    "fullyOpaquePixels": 1278,
+    "partiallyTransparentPixels": 260048,
+    "bboxLTRBExclusive": [
+      0,
+      72,
+      762,
+      832
+    ],
+    "marginsLTRBPixels": [
+      0,
+      72,
+      6,
+      64
+    ]
+  },
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Expression redraw identity, facial scale, object shape and state-to-state registration await user review. One fixed full-canvas transform is used, without per-state bbox fitting.",
+    "Static portrait states do not complete character animation; Unity integration is not performed."
+  ],
+  "unityValidation": "not_started"
+}

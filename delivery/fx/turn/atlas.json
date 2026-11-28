@@ -1,0 +1,136 @@
+{
+  "assetId": "fx-019",
+  "atlas": "delivery/fx/turn/atlas.png",
+  "atlasSha256": "8288809bd415afc7732bb51a01b79a0eb67c91e7b7e9ba845d7f9c207d28c457",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "coordinateOrigin": "top-left",
+  "rotation": false,
+  "trim": false,
+  "padding": 8,
+  "cellGap": 8,
+  "frames": [
+    {
+      "file": "delivery/fx/turn/frames/frame-01.png",
+      "sha256": "a8d6ff1ece42da127ed351c0663895ac24a316299a899bba3bc79b66025c0548",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 0,
+      "phase": "turn_cloud_lead",
+      "durationMs": 70,
+      "atlasRectTopLeft": [
+        8,
+        8,
+        500,
+        500
+      ],
+      "sourceBox": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "sourceRectXYWH": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 206
+    },
+    {
+      "file": "delivery/fx/turn/frames/frame-02.png",
+      "sha256": "b17f6d5671f640f01a3cbb27ace5275665b902697b2e7e80b8cc0771a0a51a4b",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 1,
+      "phase": "turn_sweep_cross",
+      "durationMs": 90,
+      "atlasRectTopLeft": [
+        516,
+        8,
+        500,
+        500
+      ],
+      "sourceBox": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "sourceRectXYWH": [
+        627,
+        0,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 83
+    },
+    {
+      "file": "delivery/fx/turn/frames/frame-03.png",
+      "sha256": "bef15e6bbb4bce4209fb0c234e7661a362e3bb05736be2c351289051c3193e0b",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 2,
+      "phase": "turn_open_ripple",
+      "durationMs": 110,
+      "atlasRectTopLeft": [
+        8,
+        516,
+        500,
+        500
+      ],
+      "sourceBox": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "sourceRectXYWH": [
+        0,
+        627,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 59
+    },
+    {
+      "file": "delivery/fx/turn/frames/frame-04.png",
+      "sha256": "9988eb2cc598684b2fc81298df00b5c8fa49ef5c2e2d0bca05d0b9ad914a0e23",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 3,
+      "phase": "turn_trailing_wisps",
+      "durationMs": 150,
+      "atlasRectTopLeft": [
+        516,
+        516,
+        500,
+        500
+      ],
+      "sourceBox": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "sourceRectXYWH": [
+        627,
+        627,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 116
+    }
+  ]
+}

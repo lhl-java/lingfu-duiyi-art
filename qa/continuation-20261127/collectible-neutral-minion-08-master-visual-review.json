@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "entityId": "collectible-neutral-minion-08",
+  "assetId": "master-collectible-neutral-minion-08",
+  "name": "灯笼团子",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "internalReviewAt": "2026-11-28T00:27:12.170149+00:00",
+  "source": "art/characters/collectible-neutral-minion-08-master-v1.png",
+  "sourceSha256": "b71c5f3cc0548e7972767f7616670138c2d91e9c72c4afc1e972c4258b402a1c",
+  "file": "delivery/characters/collectible-neutral-minion-08/master.png",
+  "sha256": "b673a9d28d38b6b8044e14595e1b4923ac0ecb58e8a004d0c769b54de411d9e1",
+  "generationRecord": "art/characters/collectible-neutral-minion-08-master-v1.png.generation.json",
+  "stageRecord": "qa/continuation-20261127/collectible-neutral-minion-08-master.json",
+  "processingRecord": "delivery/characters/collectible-neutral-minion-08/master.png.processing.json",
+  "sourceNativeSize": [
+    1254,
+    1254
+  ],
+  "canvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "upscaled": false,
+  "internalProductionOpinion": {
+    "authority": "Internal static-file production opinion only; not user/final approval.",
+    "identity": "保留卡图的象牙白团子脸、玉金球形灯笼框、两只玉绿手套状手、金色顶部提环与玉珠、上小红穗以及下部花形金托/玉珠/长橙红穗。没有从人形风格参考迁入腿脚或服装。",
+    "anatomy": "实看完整图及512/256：两只短臂各接一只玉绿手，无脚和额外身体；上下挂件连属完整。下部长穗单束弯曲，未与臂混淆。面部和灯笼内部暖光保留，未见外部不透明背景块。",
+    "lightDark": "Actually viewed512/256 light/dark preview files; no opaque environment block observed. Source RGBA preserved, no bbox fitting or upscaling. User alpha/framing review remains pending.",
+    "smallSize": "512/256明暗底实际查看，圆脸、双手、金框和上下穗均可读；256时金框细纹与团子脸高光合并。源图提环至长穗高度约94.3%，上下原生余量约41/30px，未裁断但未达12%留白，须用户审核构图。"
+  },
+  "previews": [
+    {
+      "file": "qa/continuation-20261127/collectible-neutral-minion-08-master-light-dark.png",
+      "sha256": "68b0f88f79c38656a9e0716bad6f7f2e91625bea6a9908362547a23f9f3ec7ff",
+      "actuallyViewedForInternalCheck": true
+    },
+    {
+      "file": "qa/continuation-20261127/collectible-neutral-minion-08-master-256-light-dark.png",
+      "sha256": "02033e7023400f602f496f9a0287f89ad1bd5247df512ad613927e2f13dac1bc",
+      "actuallyViewedForInternalCheck": true
+    }
+  ],
+  "technicalChecks": {
+    "nativeRGBAAndMinimum1024": true,
+    "sourceRegionByteIdentical": true,
+    "sourceVisibleBBox": [
+      272,
+      41,
+      965,
+      1224
+    ],
+    "nativeMarginsLTRBPixels": [
+      272,
+      41,
+      289,
+      30
+    ],
+    "visibleSourceWidthFraction": 0.5526315789473685,
+    "visibleSourceHeightFraction": 0.9433811802232854,
+    "requestedMaximum76PercentAnd12PercentMarginsMet": false
+  },
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+  ],
+  "framingNote": "The prompt requested at most76% width/height and12% margins. Actual fractions/margins above are measured; composition targets may not be met despite complete uncut silhouette. No upscaling/cropping/padding claim repairs a source framing target. User review pending.",
+  "actualModel": null,
+  "actualQuality": null,
+  "route": "builtin",
+  "art_source": "host_image",
+  "callId": "exec-f9f0f398-ffa2-43e4-8a20-d27f31b5eee1",
+  "estimateUsd": null,
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "unityValidation": "not_started",
+  "userReviewChecklist": [
+    "确认物种、脸部配色及所有附着物与原卡身份一致。",
+    "查看512/256明暗底的轮廓、肢体遮挡、尾/翼/符件完整性与透明边。",
+    "确认实际画幅大小和留白；本静态母图不完成任何角色动作。"
+  ]
+}

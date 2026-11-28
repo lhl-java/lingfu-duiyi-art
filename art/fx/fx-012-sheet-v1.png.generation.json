@@ -1,0 +1,91 @@
+{
+  "file": "art/fx/fx-012-sheet-v1.png",
+  "sha256": "4ee2c3836b2a932c4e4339b13daec5d7d4b5b19a76aaf41d2183987e73250eb2",
+  "generatedAt": "2026-11-27T23:24:47+00:00",
+  "generatedAtEvidence": "tool_invocation_start_time_UTC_not_service_completion_time",
+  "recordedAt": "2026-11-27T23:29:06.264102+00:00",
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "format": "PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "artSource": "host_image",
+  "operation": "host_image_generation",
+  "actualModel": null,
+  "actualQuality": null,
+  "actualToolCallId": null,
+  "localInvocationId": "fx012-host-20261127-01",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "submittedParameters": {
+    "prompt": "Use case: stylized-concept. ONE genuine transparent2x2 sprite sheet for 灵符对弈, fx-012 冰缚循环. Four cyclic phases of an ALREADY ACTIVE frost-binding aura; never appearance-to-disappearance.\nImage1 is accepted healingFX sheet for delicate painterly edges and equal-cell framing only. Image2 mailUI and image3 teamUI bind the Daoist chibi HD hand-painted finish. For frost use paleicy jade-blue, ivory and a trace of warmgold glint, not a green healing orb.\nSame center, scale, perspective and outer envelope in every cell. A thin frosty oval rim surrounds an EMPTY transparent center, with a rounded crescent of ice at its bottom and three small softly faceted ice crystals fixed at lower-left, bottom and lower-right. These ice bindings remain fully present at the same positions in all four phases. Subtle individually painted frost ripples circulate inside the rim; a small ivory glint visits upper-left in phase0, upper-right in phase1, lower-right in phase2, lower-left in phase3, with brightness/envelope consistent. Last-to-first is another quarter-step of the same repeating ripple. Redraw the phase-specific ripples and sparkle positions; do not duplicate, rotate or scale complete sprites, add reversed frames, grow/shrink the entire effect or fade the last phase away. No physical chain, character, floor, target, text, rune or snow landscape.\nNative square desired1254x1254 or larger, exact2columns x2rows, four equal quadrants in row-major temporal order. Each aura is compact inside central60percent of its own quadrant, at least80native pixels clear of every cell boundary at1254size. No cross-cell glow, visible grid or labels. TRUE RGBA alpha: every empty outer/gutter/center pixel must be transparent, not a white/gray veil, solid disk or fakecheckerboard. Draw colored frosty strokes and LOCAL soft antialiasing only; do not cover the whole sheet with mist. Refined Daoist chibi HD painting, restrained glow legible on ivory/darkjade, no UI, watermark, photorealism, pixelart or plastic3D.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\fx\\fx-008-sheet-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png"
+    ],
+    "transparent_background": true,
+    "model": null,
+    "quality": null
+  },
+  "prompt": "prompts/continuation-20261127/fx-012-sheet-v1.txt",
+  "promptSha256": "6119745345c36bcfacd3cbb6d667a84af81c1b93116997eccc7cd3fb2d572328",
+  "references": [
+    {
+      "path": "art/fx/fx-008-sheet-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\fx\\fx-008-sheet-v1.png",
+      "sha256": "57786182fa24afb0420bf5be3a35435cd25cb598da12a93124719fadf833b12e",
+      "role": "accepted FX rendering and 2x2 framing"
+    },
+    {
+      "path": "references/art/mail-ui.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "role": "supporting accepted FX or binding Daoist style; exact role in prompt"
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "role": "supporting accepted FX or binding Daoist style; exact role in prompt"
+    }
+  ],
+  "nativePixelsUnscaled": true,
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "fullyTransparentPixels": 219812
+  },
+  "evidence": {
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a1ce06-85c1-7603-8517-8f27448a3df9\\exec-7c75aa23-44f6-4243-9d42-5c92492da5cc.png",
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a1ce06-85c1-7603-8517-8f27448a3df9 as C:\\Users\\luyua\\.codex\\generated_images\\01a1ce06-85c1-7603-8517-8f27448a3df9\\exec-7c75aa23-44f6-4243-9d42-5c92492da5cc.png by default.",
+    "imageMetadataKeys": [],
+    "returnedModelOrQuality": false
+  },
+  "unverifiedReason": "Host tool exposes no model/quality selector or disclosed model/quality metadata.",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false
+}

@@ -1,0 +1,32 @@
+{
+  "id": "fx-001",
+  "name": "抽牌云气",
+  "category": "fx-sequence",
+  "animation": "delivery/fx/draw/animation.json",
+  "qaRecord": "qa/continuation-20261127/fx-001-candidate.json",
+  "previews": [
+    "delivery/fx/draw/previews/contact-light-dark.png",
+    "delivery/fx/draw/previews/fx-001-light-256.gif",
+    "delivery/fx/draw/previews/fx-001-dark-256.gif",
+    "delivery/fx/draw/previews/index.html"
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "frameCount": 4,
+  "durationsMs": [
+    90,
+    110,
+    140,
+    160
+  ],
+  "totalDurationMs": 500,
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Original design requires loop=true; this four-phase proposal is non-looping. Loop contract remains unresolved and unchanged.",
+    "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+  ]
+}

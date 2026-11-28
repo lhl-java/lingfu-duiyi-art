@@ -1,0 +1,63 @@
+{
+  "recordedAt": "2026-11-27T17:43:46.625779+00:00",
+  "entityId": "collectible-f01-minion-12",
+  "status": "candidate_pending_user_review",
+  "inspectionScope": "Assistant internal observations and technical file checks only; not human-user approval",
+  "userReview": {
+    "status": "not_confirmed",
+    "reviewerType": null,
+    "evidence": null
+  },
+  "method": "Viewed accepted card/reference images, actual image_gen output and project-local512/256 light/dark composite files; no GUI automation",
+  "observations": [
+    "One ivory fox with two pointed ears, jade-green eyes and one four-point gold forehead star is visible.",
+    "Four short paws and exactly one large curled tail remain separate; all are within the canvas.",
+    "The jade-and-gold collar, pendant, bell, cloth ribbons and a single sheathed back sword retain the accepted card identity.",
+    "Fine pale-fur and ribbon edges require human review against both background colors; alpha was preserved without threshold cleanup."
+  ],
+  "reviewPointsForUser": [
+    "Confirm single-tail fox face/species and back-sword identity against card12.",
+    "Inspect paw anatomy, back straps, sword/tail separation and full silhouette.",
+    "Review pale fur transparency over dark green and detail readability at256px."
+  ],
+  "formalCandidate": {
+    "path": "delivery/characters/collectible-f01-minion-12/master.png",
+    "sha256": "0ac21eb76dcacc6cd689e43274ba1bcadc672cff8d1c9b656f0757f6209d3d75",
+    "canvas": [
+      1344,
+      1344
+    ],
+    "sourceScale": 1,
+    "sourceOffset": [
+      45,
+      45
+    ]
+  },
+  "source": {
+    "path": "art/characters/collectible-f01-minion-12-master-v1.png",
+    "sha256": "0f71c1e6ac26e633980b2a02aa9747ecda2d8cc97e773d05a889985ce80fabc9",
+    "canvas": [
+      1254,
+      1254
+    ]
+  },
+  "previews": [
+    {
+      "path": "qa/continuation-20261127/collectible-f01-minion-12-master-light-dark.png",
+      "sha256": "49009c020a43f00d64349f728e3b0d47fc26f0e607584a565ea56e9e8237a471"
+    },
+    {
+      "path": "qa/continuation-20261127/collectible-f01-minion-12-master-256-light-dark.png",
+      "sha256": "f6e6ffdeee252fbb94c7128386a43526455474a458f76fab76f7e2a207baacfa"
+    }
+  ],
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+  ],
+  "actualModel": null,
+  "actualQuality": null,
+  "actionRoot": null,
+  "animationAccepted": false,
+  "unityValidated": false,
+  "sharedIndexesModified": false
+}

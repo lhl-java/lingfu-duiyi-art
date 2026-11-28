@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "entityId": "collectible-neutral-minion-10",
+  "assetId": "master-collectible-neutral-minion-10",
+  "name": "寻宝小鼬",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "internalReviewAt": "2026-11-28T00:43:12.259737+00:00",
+  "source": "art/characters/collectible-neutral-minion-10-master-v1.png",
+  "sourceSha256": "7f29640a49719cfcdadcd3fd4aa62547696c8b157deb3474868534c8f6573741",
+  "file": "delivery/characters/collectible-neutral-minion-10/master.png",
+  "sha256": "15d5453bfd1ba284e4c0c8b7db3ccda2e38e823a732cfb536bae3994fbc96440",
+  "generationRecord": "art/characters/collectible-neutral-minion-10-master-v1.png.generation.json",
+  "stageRecord": "qa/continuation-20261127/collectible-neutral-minion-10-master.json",
+  "processingRecord": "delivery/characters/collectible-neutral-minion-10/master.png.processing.json",
+  "sourceNativeSize": [
+    1254,
+    1254
+  ],
+  "canvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "upscaled": false,
+  "internalProductionOpinion": {
+    "authority": "Internal static-file production opinion only; not user/final approval.",
+    "identity": "严格按正式卡图保留棕色小鼬的超大圆耳/粉耳内、棕金眼、象牙白颊腹、一条画面左侧深尖蓬尾、玉绿金云纹围巾、画面左腰帆布宝袋及金铃玉珠绿穗。两只深棕前爪共同捧唯一一枚云纹圆金币；地面散币和宝箱未带入。",
+    "anatomy": "实际查看返回完整图及512/256明暗预览：两前爪分别接于两个前肢，两后足站立；只有一条完整蓬尾。宝袋挂在躯干侧，不与腿或尾根混成额外肢体；金币边缘和双爪握持关系可读。",
+    "lightDark": "Actually viewed512/256 light/dark preview files; no opaque environment block observed. Source RGBA preserved, no bbox fitting or upscaling. User alpha/framing review remains pending.",
+    "smallSize": "512/256均已实看，耳、尾、金圆币与挂袋形成清楚轮廓；256时袋绣细节简化，金铃与绿穗仍可见。源图主体宽74.2%/高79.2%，部分边距不足12%；完整无裁切，实际尺度交用户确认。"
+  },
+  "previews": [
+    {
+      "file": "qa/continuation-20261127/collectible-neutral-minion-10-master-light-dark.png",
+      "sha256": "1174337722c4ea89c105ae56f6a5ab1104b17db6382cf54c3a97b4d8d9333b93",
+      "actuallyViewedForInternalCheck": true
+    },
+    {
+      "file": "qa/continuation-20261127/collectible-neutral-minion-10-master-256-light-dark.png",
+      "sha256": "6c205d6361b47636b2c2ed2ca1cc37ad9e20c3f2fbb65b453ca4e8adcc90f548",
+      "actuallyViewedForInternalCheck": true
+    }
+  ],
+  "technicalChecks": {
+    "nativeRGBAAndMinimum1024": true,
+    "sourceRegionByteIdentical": true,
+    "sourceVisibleBBox": [
+      121,
+      143,
+      1051,
+      1136
+    ],
+    "nativeMarginsLTRBPixels": [
+      121,
+      143,
+      203,
+      118
+    ],
+    "visibleSourceWidthFraction": 0.7416267942583732,
+    "visibleSourceHeightFraction": 0.7918660287081339,
+    "requestedMaximum76PercentAnd12PercentMarginsMet": false
+  },
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+  ],
+  "framingNote": "The prompt requested at most76% width/height and12% margins. Actual fractions/margins above are measured; composition targets may not be met despite complete uncut silhouette. No upscaling/cropping/padding claim repairs a source framing target. User review pending.",
+  "actualModel": null,
+  "actualQuality": null,
+  "route": "builtin",
+  "art_source": "host_image",
+  "callId": "exec-a3a264ea-45c7-4670-babf-f58614ae89cb",
+  "estimateUsd": null,
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "unityValidation": "not_started",
+  "userReviewChecklist": [
+    "确认物种、脸部配色及所有附着物与原卡身份一致。",
+    "查看512/256明暗底的轮廓、肢体遮挡、尾/翼/符件完整性与透明边。",
+    "确认实际画幅大小和留白；本静态母图不完成任何角色动作。"
+  ]
+}

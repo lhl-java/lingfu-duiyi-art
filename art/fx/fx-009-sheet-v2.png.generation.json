@@ -1,0 +1,98 @@
+{
+  "file": "art/fx/fx-009-sheet-v2.png",
+  "sha256": "6893febcd27c35159376e6f84c033e4300c4a0517b73b412e53128891d6fcdfb",
+  "generatedAt": "2026-11-27T20:17:40+00:00",
+  "generatedAtEvidence": "tool_invocation_start_time_UTC_not_service_completion_time",
+  "recordedAt": "2026-11-27T20:25:41.039430+00:00",
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "format": "PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "artSource": "host_image",
+  "operation": "host_image_edit_background_extraction",
+  "actualModel": null,
+  "actualQuality": null,
+  "actualToolCallId": null,
+  "localInvocationId": "fx009-host-20261127-02",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "submittedParameters": {
+    "prompt": "Use case: background-extraction. Edit the first image ONLY to repair genuine transparent alpha for the four-phase protective shield FX. Image1 is the precise edit target from this project. Image2 is the accepted healingFX sheet's soft transparent-edge rendering guide. Images3and4 are binding mail/team Daoist chibi style references.\nKeep image1's same2x2 layout, all four shield centers/diameters/perspective, fixed cloud ornaments, hand-painted jade rim/ripples and the four different clockwise golden crescent highlight phases. Do not generate new shield designs, rearrange cells, rotate/resize/copy the sprites, or add disappearance frames. Preserve the established quarter0/1/2/3 cyclic phases and ivory/jade/gold art.\nChange ONLY background extraction and local alpha: the current target has an unwanted white/gray translucent veil over the ENTIRE sheet, even in gutters and empty shield centers. Remove that backdrop completely. All empty outer canvas, cell gutters and each shield's central opening must be actual alpha0 transparent pixels, not white or faintly translucent paper. Preserve the colored shield ring, cloud ornaments, gold crescent and local soft edge glow with high-quality mixed alpha. Keep white painted rim highlights visible; do not erase highlights merely because they are ivory. No broad opaque/white interior disk. A character portrait should show through the empty opening without a rectangular white wash.\nOutput real PNG RGBA with many truly zero-alpha pixels, soft local antialiasing only around surviving painted edges. Same square native1254x1254 or higher, four equal quadrants. Every shield and its surviving local glow stays well inside its cell with at least12pixels clear gutter. Do not paint a checkerboard, background color, labels, UI, frames, text, numbers or watermark. No global color shift or style change. This is a transparent cyclic aura asset, not a white-background contact sheet.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\fx\\fx-009-sheet-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\art\\fx\\fx-008-sheet-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png"
+    ],
+    "transparent_background": true,
+    "model": null,
+    "quality": null
+  },
+  "prompt": "prompts/continuation-20261127/fx-009-sheet-v2.txt",
+  "promptSha256": "1607bfda1e1b2e155df81e53a318ee9c6bf94b15a7a4fd3eb23d4640821a59bd",
+  "references": [
+    {
+      "path": "art/fx/fx-009-sheet-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\fx\\fx-009-sheet-v1.png",
+      "sha256": "4414a41e0100848302f27ad2870b9550489df937b8207b3d1a98cfd7a2d6118b",
+      "role": "edit target: failed-alpha original four-phase shield sheet, background extraction only"
+    },
+    {
+      "path": "art/fx/fx-008-sheet-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\fx\\fx-008-sheet-v1.png",
+      "sha256": "57786182fa24afb0420bf5be3a35435cd25cb598da12a93124719fadf833b12e",
+      "role": "supporting accepted FX or binding Daoist style; exact role in prompt"
+    },
+    {
+      "path": "references/art/mail-ui.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "role": "supporting accepted FX or binding Daoist style; exact role in prompt"
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "role": "supporting accepted FX or binding Daoist style; exact role in prompt"
+    }
+  ],
+  "nativePixelsUnscaled": true,
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "fullyTransparentPixels": 799539
+  },
+  "evidence": {
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a1ce06-85c1-7603-8517-8f27448a3df9\\exec-58a6d4c0-a798-4531-afbd-3f03d7fa6cf7.png",
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a1ce06-85c1-7603-8517-8f27448a3df9 as C:\\Users\\luyua\\.codex\\generated_images\\01a1ce06-85c1-7603-8517-8f27448a3df9\\exec-58a6d4c0-a798-4531-afbd-3f03d7fa6cf7.png by default.",
+    "imageMetadataKeys": [],
+    "returnedModelOrQuality": false
+  },
+  "unverifiedReason": "Host tool exposes no model/quality selector or disclosed model/quality metadata.",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false
+}

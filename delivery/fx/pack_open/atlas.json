@@ -1,0 +1,136 @@
+{
+  "assetId": "fx-023",
+  "atlas": "delivery/fx/pack_open/atlas.png",
+  "atlasSha256": "6b08879e85771f7c8b96ca7031446fe66fe1a41cf089f276619a5f793fcfea74",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "coordinateOrigin": "top-left",
+  "rotation": false,
+  "trim": false,
+  "padding": 8,
+  "cellGap": 8,
+  "frames": [
+    {
+      "file": "delivery/fx/pack_open/frames/frame-01.png",
+      "sha256": "8ed04196e56aea9bfeb52731495e40955f14a8fb6947e46181c3f0e49c18d8c3",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 0,
+      "phase": "pack_energy_gather",
+      "durationMs": 80,
+      "atlasRectTopLeft": [
+        8,
+        8,
+        500,
+        500
+      ],
+      "sourceBox": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "sourceRectXYWH": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 167
+    },
+    {
+      "file": "delivery/fx/pack_open/frames/frame-02.png",
+      "sha256": "83964325c9c6a008b1ea584d7e392ef6410e3a8be9182f3b48b65daa0b73df30",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 1,
+      "phase": "pack_energy_split",
+      "durationMs": 100,
+      "atlasRectTopLeft": [
+        516,
+        8,
+        500,
+        500
+      ],
+      "sourceBox": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "sourceRectXYWH": [
+        627,
+        0,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 65
+    },
+    {
+      "file": "delivery/fx/pack_open/frames/frame-03.png",
+      "sha256": "b78be1e73fa45d429cc560688ced854056111ffc9b8306fc8fd2cfdf34ea92bf",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 2,
+      "phase": "pack_burst_open",
+      "durationMs": 120,
+      "atlasRectTopLeft": [
+        8,
+        516,
+        500,
+        500
+      ],
+      "sourceBox": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "sourceRectXYWH": [
+        0,
+        627,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 83
+    },
+    {
+      "file": "delivery/fx/pack_open/frames/frame-04.png",
+      "sha256": "8c54ce725ac9a7d907632941b321837303699976e9f820a418fb4bf4886f4173",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 3,
+      "phase": "pack_settling_fragments",
+      "durationMs": 180,
+      "atlasRectTopLeft": [
+        516,
+        516,
+        500,
+        500
+      ],
+      "sourceBox": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "sourceRectXYWH": [
+        627,
+        627,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 74
+    }
+  ]
+}

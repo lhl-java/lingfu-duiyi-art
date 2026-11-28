@@ -7,15 +7,18 @@ warnings remain in their original QA records. Run only after adoption is complet
 """
 from __future__ import annotations
 
+import argparse
 import csv
 import hashlib
 import io
 import json
 import subprocess
+import re
 from datetime import datetime, timezone
 from pathlib import Path
 
 from PIL import Image
+from review_batch_utils import batch_date
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -74,6 +77,9 @@ def git_read(*args):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--batch-date", default="20261111", type=batch_date)
+    args = parser.parse_args()
     now = stamp()
     inventory = read("records/art-inventory.json")
     contract = read("animations/action-contract.json")
@@ -302,7 +308,7 @@ def main():
     pending_links = []
     for row, variant in variants:
         evidence = variant.get('qaEvidence', row.get('qaEvidence', []))
-        if variant.get('artAcceptance') == 'accepted' or not any(p.startswith('qa/continuation-20261111/') for p in evidence):
+        if variant.get('artAcceptance') == 'accepted' or not any(re.match(r'^qa/continuation-\d{8}/', p) for p in evidence):
             continue
         record = variant.get('processingRecord')
         if not record or not within(record).is_file():
@@ -318,7 +324,7 @@ def main():
             qaEvidence=evidence, userVisualReviewStatus='pending'))
     provenance.update(indexedAt=now, existingSourceRecords=list(source_entries.values()), pendingCandidateUseCaseLinks=pending_links,
         acceptedUseCaseLinks=use_case_links, continuationProcessingRecords=list(processing_entries.values()),
-        incrementalRefresh=dict(at=now, changedGenerationRecords=changed_source_records,
+        incrementalRefresh=dict(at=now, batchDate=args.batch_date, changedGenerationRecords=changed_source_records,
             preservedHistoricalEntries=True, parentProjectRead=False))
 
     flat = [dict(resourceId=r["id"], variantId=v["id"], name=r["name"], system=r["system"], category=r["category"],

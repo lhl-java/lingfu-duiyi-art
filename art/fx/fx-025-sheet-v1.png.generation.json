@@ -1,0 +1,91 @@
+{
+  "file": "art/fx/fx-025-sheet-v1.png",
+  "sha256": "5e01b8589ff4dd412f6576f3ae4cdba871b13d1fbbb7972a3a9917f64a90304e",
+  "generatedAt": "2026-11-28T00:07:09+00:00",
+  "generatedAtEvidence": "tool_invocation_start_time_UTC_not_service_completion_time",
+  "recordedAt": "2026-11-28T00:10:10.559590+00:00",
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "format": "PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "artSource": "host_image",
+  "operation": "host_image_generation",
+  "actualModel": null,
+  "actualQuality": null,
+  "actualToolCallId": null,
+  "localInvocationId": "fx025-host-20261127-01",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "submittedParameters": {
+    "prompt": "Use case: stylized-concept. ONE transparent2x2 temporal FX sheet for 灵符对弈, fx-025 落败云散.\nImage1 is the historically accepted healingFX008 sheet: match its refined cloud/energy brushwork, local alpha edge and equal four-cell framing. Images2and3 are the mail/teamUI references binding the Daoist chibi palette, material and polished craft; do not reproduce their UI, lettering or characters.\nA one-shot defeat dispersal overlay, restrained and gentle, muted bluejade/grayivory with very little gold. Row-major phases:1 a compact slack low cloud coil with transparent center;2 the coil sags and parts into two soft downward-facing clouds;3 four thin small cloud fragments drift lower and farther apart with a broad empty center, one dimgold mote sinks;4 two very faint low wisps and one tiny muted mote remain. A downward deflating motion, distinct from the upward minion-exit exhale. No skull, corpse, defeat lettering, tear face or UI.\nNative square desired1254x1254 or larger, exact2columns x2rows four equal self-contained temporal cells, row-major order. Fixed local registration and perspective. All visible paint/glow/motes inside central60percent of each cell, minimum80native pixels clear transparent margin from ALL boundaries at1254sheet size; no cross-cell spill, grid, dividers, labels or numbers. Genuine RGBA alpha0 background/gutters/empty gaps. No whole-sheet white or gray veil, opaque backdrop, bakedcheckerboard, bloom touching cell boundaries or fake transparency. Fine HD Daoist chibi hand-painted jade/ivory/warmgold finish, LOCAL soft alpha only, no UI, watermark, photorealism, pixelart, plastic3D or copied/rescaled/mirrored frames.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\fx\\fx-008-sheet-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png"
+    ],
+    "transparent_background": true,
+    "model": null,
+    "quality": null
+  },
+  "prompt": "prompts/continuation-20261127/fx-025-sheet-v1.txt",
+  "promptSha256": "597c17e858c6979db543d49a1e57ea5954a1bb9c16459980ff8809fccb94b47e",
+  "references": [
+    {
+      "path": "art/fx/fx-008-sheet-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\fx\\fx-008-sheet-v1.png",
+      "sha256": "57786182fa24afb0420bf5be3a35435cd25cb598da12a93124719fadf833b12e",
+      "role": "accepted FX rendering and 2x2 framing"
+    },
+    {
+      "path": "references/art/mail-ui.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "role": "supporting accepted FX or binding Daoist style; exact role in prompt"
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "role": "supporting accepted FX or binding Daoist style; exact role in prompt"
+    }
+  ],
+  "nativePixelsUnscaled": true,
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "fullyTransparentPixels": 1161236
+  },
+  "evidence": {
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a1ce06-85c1-7603-8517-8f27448a3df9\\exec-a135379a-ef4e-44ce-b562-92a8646da6d0.png",
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a1ce06-85c1-7603-8517-8f27448a3df9 as C:\\Users\\luyua\\.codex\\generated_images\\01a1ce06-85c1-7603-8517-8f27448a3df9\\exec-a135379a-ef4e-44ce-b562-92a8646da6d0.png by default.",
+    "imageMetadataKeys": [],
+    "returnedModelOrQuality": false
+  },
+  "unverifiedReason": "Host tool exposes no model/quality selector or disclosed model/quality metadata.",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false
+}

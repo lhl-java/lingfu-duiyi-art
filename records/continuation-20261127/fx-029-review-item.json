@@ -1,0 +1,36 @@
+{
+  "id": "fx-029",
+  "name": "加载云纹",
+  "category": "fx-sequence",
+  "animation": "delivery/fx/loading/animation.json",
+  "qaRecord": "qa/continuation-20261127/fx-029-candidate.json",
+  "previews": [
+    "delivery/fx/loading/previews/contact-light-dark.png",
+    "delivery/fx/loading/previews/fx-029-light-256.gif",
+    "delivery/fx/loading/previews/fx-029-dark-256.gif",
+    "delivery/fx/loading/previews/index.html"
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "frameCount": 4,
+  "durationsMs": [
+    200,
+    200,
+    200,
+    200
+  ],
+  "totalDurationMs": 800,
+  "loop": true,
+  "designLoopRequired": true,
+  "loopSeamUserReview": "pending",
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Four independently painted cyclic phases are proposed; user review of all transitions including phase4-to-phase1 remains pending. No reversed or duplicated frames were added.",
+    "Loop geometry observation: visible-alpha envelope center span is 33.5px horizontally and 12.0px vertically at native-cell scale; original placement is preserved and phase4-to-phase1 motion remains pending user review.",
+    "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+  ]
+}

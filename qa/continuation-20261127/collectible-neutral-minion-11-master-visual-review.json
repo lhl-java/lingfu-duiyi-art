@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "entityId": "collectible-neutral-minion-11",
+  "assetId": "master-collectible-neutral-minion-11",
+  "name": "太极小熊",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "internalReviewAt": "2026-11-28T00:43:12.307700+00:00",
+  "source": "art/characters/collectible-neutral-minion-11-master-v1.png",
+  "sourceSha256": "4a48973a76fc676e7bd1b3507cf25d0820d9511ce98226681fcdbb02ebd26252",
+  "file": "delivery/characters/collectible-neutral-minion-11/master.png",
+  "sha256": "760e6df0f465a7b4c7976f70885da88ca3d0315b7222f2d5783d4ede5dff0677",
+  "generationRecord": "art/characters/collectible-neutral-minion-11-master-v1.png.generation.json",
+  "stageRecord": "qa/continuation-20261127/collectible-neutral-minion-11-master.json",
+  "processingRecord": "delivery/characters/collectible-neutral-minion-11/master.png.processing.json",
+  "sourceNativeSize": [
+    1254,
+    1254
+  ],
+  "canvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "upscaled": false,
+  "internalProductionOpinion": {
+    "authority": "Internal static-file production opinion only; not user/final approval.",
+    "identity": "保留原卡坐姿熊猫的黑耳黑眼圈、暖棕双眼、白脸白腹、四个黑色熊掌肢体、玉白金短道服、正面金框黑白太极坠/玉珠/绿穗。两前爪共同抱一根带叶玉绿竹段，竹子方向与卡图一致；筐、地面笋和背景竹林已排除。",
+    "anatomy": "实看完整图、512及256明暗底：两只前熊掌与两只朝前后脚掌分别清楚，未见多肢。竹段从左上带叶端连至右下切口，手掌抱握连贯；两后脚掌各显示大肉垫和小趾垫，不是人手或鞋。",
+    "lightDark": "Actually viewed512/256 light/dark preview files; no opaque environment block observed. Source RGBA preserved, no bbox fitting or upscaling. User alpha/framing review remains pending.",
+    "smallSize": "512/256明暗预览实际查看：黑白熊猫身份、竹叶/竹段和太极胸饰仍可分；256的衣服云纹和毛束合并。源图宽73.8%、高76.5%，略超76%高度目标、部分边距少于12%；未切耳/足/竹端。"
+  },
+  "previews": [
+    {
+      "file": "qa/continuation-20261127/collectible-neutral-minion-11-master-light-dark.png",
+      "sha256": "e917398a118d8645dbedf1c1f053a22bc8f7a68adb46618d5bc0f579a978ae46",
+      "actuallyViewedForInternalCheck": true
+    },
+    {
+      "file": "qa/continuation-20261127/collectible-neutral-minion-11-master-256-light-dark.png",
+      "sha256": "5ae178a9b881e20bc5efb17255240b79e61fcd9f495f831fd3824d0c5c844e67",
+      "actuallyViewedForInternalCheck": true
+    }
+  ],
+  "technicalChecks": {
+    "nativeRGBAAndMinimum1024": true,
+    "sourceRegionByteIdentical": true,
+    "sourceVisibleBBox": [
+      138,
+      168,
+      1063,
+      1127
+    ],
+    "nativeMarginsLTRBPixels": [
+      138,
+      168,
+      191,
+      127
+    ],
+    "visibleSourceWidthFraction": 0.7376395534290271,
+    "visibleSourceHeightFraction": 0.7647527910685805,
+    "requestedMaximum76PercentAnd12PercentMarginsMet": false
+  },
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+  ],
+  "framingNote": "The prompt requested at most76% width/height and12% margins. Actual fractions/margins above are measured; composition targets may not be met despite complete uncut silhouette. No upscaling/cropping/padding claim repairs a source framing target. User review pending.",
+  "actualModel": null,
+  "actualQuality": null,
+  "route": "builtin",
+  "art_source": "host_image",
+  "callId": "exec-91da9bfe-2d2a-4ab0-909a-d1d935e02125",
+  "estimateUsd": null,
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "unityValidation": "not_started",
+  "userReviewChecklist": [
+    "确认物种、脸部配色及所有附着物与原卡身份一致。",
+    "查看512/256明暗底的轮廓、肢体遮挡、尾/翼/符件完整性与透明边。",
+    "确认实际画幅大小和留白；本静态母图不完成任何角色动作。"
+  ]
+}
