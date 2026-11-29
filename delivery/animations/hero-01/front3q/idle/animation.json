@@ -59,7 +59,7 @@
         "path": "animations/hero-01/front3q/idle/source/frame-01-v1.png",
         "sha256": "557bf71581d4212e8431abe6e3e15229836a484f583dd9b06a4621e7d17b4a94",
         "generationRecord": "animations/hero-01/front3q/idle/source/frame-01-v1.png.generation.json",
-        "generationRecordSha256": "142e09dbfa52a06763da821c54507e5db152494b90cca28543c3f905e09c67a1",
+        "generationRecordSha256": "2e28af2ebd957e2f10b046b85071ad581ac4191cb165fbe93bc3b45a64b4d4b3",
         "phase": "neutral",
         "visibleAlphaAbove8BBox": [
           106,
@@ -118,7 +118,7 @@
         "path": "animations/hero-01/front3q/idle/source/frame-02-v1.png",
         "sha256": "bfb7c5e00dc55cfa8b8247e52aee56a9ed1898db85415547c8da51ead2890a11",
         "generationRecord": "animations/hero-01/front3q/idle/source/frame-02-v1.png.generation.json",
-        "generationRecordSha256": "7ea810203a2c46d1d2dca50e352ca17b62cab7564c5c207f9b615af738251b6c",
+        "generationRecordSha256": "ac8252afb4e9b0d9a0f2acd513f9cfedd777302b02c27d6bb9226dbb77ab0b14",
         "phase": "inhale",
         "visibleAlphaAbove8BBox": [
           100,
@@ -177,7 +177,7 @@
         "path": "animations/hero-01/front3q/idle/source/frame-03-v1.png",
         "sha256": "63825487c30d5a63c518d71eb51c2d76c671782a645756b374ee13a63e7c9738",
         "generationRecord": "animations/hero-01/front3q/idle/source/frame-03-v1.png.generation.json",
-        "generationRecordSha256": "e9e4f4596164705c01f1fddcfc97c4bd714f5c9c5238552fa4b51ea49d2fb428",
+        "generationRecordSha256": "69e71e71a5ae8841913ad00ad772b7ce7c1f719ff67fda94c53fb9c8882e536b",
         "phase": "blink",
         "visibleAlphaAbove8BBox": [
           99,
@@ -236,7 +236,7 @@
         "path": "animations/hero-01/front3q/idle/source/frame-04-v1.png",
         "sha256": "37d29d059c7235c7e34db91a3ab63866459771e2921dedfac3de0c293007cf04",
         "generationRecord": "animations/hero-01/front3q/idle/source/frame-04-v1.png.generation.json",
-        "generationRecordSha256": "788058e1cc6478dd1f0407bd24c4fe7e77de5ce85cb79cbfb6ab69d7fb350f53",
+        "generationRecordSha256": "180a3ef4f40906e4122da4984770921461dfbc155a6d0c70d3d05a6fac357000",
         "phase": "settle",
         "visibleAlphaAbove8BBox": [
           106,
@@ -279,8 +279,8 @@
     "file": "delivery/characters/hero-01/master.png",
     "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39"
   },
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "warnings": [
     {
@@ -334,5 +334,22 @@
       "detail": "Boot soles stay within roughly15px vertically and10px horizontally of the master support observations. Sleeve/hem, sword angle, face and ribbon details differ between independent drawings; loop seam and natural breathing/blink pacing await user review."
     }
   ],
-  "qaRecord": "qa/continuation-20261127/hero-01-idle-candidate.json"
+  "qaRecord": "qa/continuation-20261127/hero-01-idle-candidate.json",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261128/anim-hero-01-portrait-idle.json",
+    "evidenceSha256": "2ff34cdd75152b28b3b8ae41f5bc9101be59ffe13d4799d01b227f89b3b97d79",
+    "observedAt": "2026-11-28T14:01:21.215249+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-01/front3q/idle/atlas.png",
+      "sha256": "bf550fc7d2e37bd19c20c2f443596fab1e434eec65192bf2ccc7e6125d66c249"
+    },
+    "reviewedSequenceSha256": "81f78b3b59832e950113cb61d3a7f3ed8f21fc486567180f5505ca29d9aea749",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "acceptanceScope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity",
+  "warningsRecordedBeforeUserApproval": true
 }
