@@ -246,6 +246,16 @@
 - 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/warmgold style and material finish; no UI
 - 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded chibi proportions and hand-painted finish; no UI
 
+## art/characters/collectible-f03-minion-11-master-v3.png
+
+来源：`art/characters/collectible-f03-minion-11-master-v3.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f03-minion-11-master-v3.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f03-minion-11-master-v1.png` — actual edit target: preserve standing body, laughing identity, hair ornament/ribbons, robe, belt, boots and camera; this v1 candidate is unaccepted
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f03-minion-11.png` — accepted original card identity; authoritative viewer-left gourd and viewer-right jade cup hand ownership
+- 参考 3：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted same-project chubby alchemy elder proportions, robe anatomy and hand-painted material consistency only; not identity or hand placement
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold color and material direction, no UI
+- 参考 5：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded hand-painted ornament and edge finish, no UI
+
 ## art/characters/collectible-f03-minion-12-master-v1.png
 
 来源：`art/characters/collectible-f03-minion-12-master-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f03-minion-12-master-v1.txt`。
@@ -263,6 +273,16 @@
 - 参考 2：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f03-minion-01\master.png` — accepted same-faction compact full-body chibi proportions and HD hand-painted finish only
 - 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/warmgold style and material finish; no UI
 - 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded chibi proportions and hand-painted finish; no UI
+
+## art/characters/collectible-f03-minion-13-master-v3.png
+
+来源：`art/characters/collectible-f03-minion-13-master-v3.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f03-minion-13-master-v3.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f03-minion-13-master-v1.png` — actual edit target: preserve cauldron-spirit face, asymmetric taiji, helmet, armor, materials, boots and standing pose; this v1 candidate is unaccepted
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-f03-minion-13.png` — accepted original card identity; authoritative viewer-left staff and viewer-right presenting palm hand ownership
+- 参考 3：`E:\work\lingfu-duiyi-art\delivery\characters\collectible-f03-minion-05\master.png` — accepted same-project personified ceramic alchemy spirit; coherent rounded spirit anatomy and jade/gold material finish only
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold palette and material direction, no UI
+- 参考 5：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded hand-painted ornament and edge finish, no UI
 
 ## art/characters/collectible-f03-minion-14-master-v1.png
 
@@ -1298,6 +1318,24 @@
 - 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero-02 identity, stable stance, body scale, equipment hand ownership and camera; not a hurt candidate
 - 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi hand-painted palette/style only
 - 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi hand-painted palette/style only
+
+## animations/hero-02/front3q/enter/source/frame-01-v1.png
+
+来源：`animations/hero-02/front3q/enter/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-enter/frame-01-approach-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero02 identity, exact asymmetric talisman hand and costume
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\idle\source\frame-01-v1.png` — accepted hero02 full-body idle camera, physical scale and feet baseline
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — binding project Daoist chibi jade/ivory/gold painted palette and material finish
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — binding rounded Daoist chibi cloth, jade and ornament finish
+
+## animations/hero-02/front3q/enter/source/frame-02-v1.png
+
+来源：`animations/hero-02/front3q/enter/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-enter/frame-02-land-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero02 identity, exact asymmetric talisman hand and costume
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\idle\source\frame-01-v1.png` — accepted hero02 full-body idle camera, physical scale and feet baseline
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — binding project Daoist chibi jade/ivory/gold painted palette and material finish
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — binding rounded Daoist chibi cloth, jade and ornament finish
 
 ## animations/hero-02/front3q/hurt/source/frame-01-v1.png
 
