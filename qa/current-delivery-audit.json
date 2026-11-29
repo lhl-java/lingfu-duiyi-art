@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-11-28T13:29:11.348313+00:00",
+  "checkedAt": "2026-11-29T06:05:02.809907+00:00",
   "projectName": "灵符对弈",
   "projectDirectory": "E:\\work\\lingfu-duiyi-art",
   "summary": {
     "resourceRows": 478,
     "requiredVariantOutputs": 754,
-    "acceptedRows": 394,
-    "acceptedVariants": 618,
-    "unacceptedRows": 84,
-    "unacceptedVariants": 136,
+    "acceptedRows": 424,
+    "acceptedVariants": 648,
+    "unacceptedRows": 54,
+    "unacceptedVariants": 106,
     "byCategory": {
       "branding": 12,
       "ui-screen": 53,
@@ -35,8 +35,8 @@
     "cardArtAccepted": 121,
     "cardArtNeedsRevision": 0,
     "characterMastersRequired": 81,
-    "characterMastersAccepted": 79,
-    "characterMastersUnaccepted": 2,
+    "characterMastersAccepted": 81,
+    "characterMastersUnaccepted": 0,
     "heroMastersAccepted": 3,
     "uiRequiredSystems": 53,
     "uiRequiredStates": 248,
@@ -48,16 +48,16 @@
     "cardFrameStateFilesAccepted": 15,
     "staticCardUIPortraitsAccepted": 84,
     "cardPortraitAttackDerivativeAccepted": true,
-    "acceptedActionNativePoses": 10,
-    "acceptedActionFrameOutputFiles": 16,
+    "acceptedActionNativePoses": 56,
+    "acceptedActionFrameOutputFiles": 62,
     "backgroundPlatesGenerated": 6,
     "completeBoardPackagesAccepted": 0,
     "requiredActions": 411,
-    "completeActionsAccepted": 2,
-    "completeActionsProduced": 2,
-    "remainingUnacceptedActions": 409,
+    "completeActionsAccepted": 11,
+    "completeActionsProduced": 11,
+    "remainingUnacceptedActions": 400,
     "requiredFXSequences": 30,
-    "acceptedFXSequences": 2,
+    "acceptedFXSequences": 30,
     "wholeGameArtComplete": false,
     "readyForFinalSubmission": false,
     "countingNote": "用途变体包含复用/派生/适配与静态UI，不等于模型生成原画数；84个卡内肖像与动作帧另外列出，不重复增补清单行。"
@@ -101,8 +101,8 @@
     "character-master": {
       "rows": 81,
       "requiredVariants": 81,
-      "acceptedRows": 79,
-      "acceptedVariants": 79,
+      "acceptedRows": 81,
+      "acceptedVariants": 81,
       "observedVariantFiles": 81
     },
     "portrait": {
@@ -164,8 +164,8 @@
     "fx-sequence": {
       "rows": 30,
       "requiredVariants": 30,
-      "acceptedRows": 2,
-      "acceptedVariants": 2,
+      "acceptedRows": 30,
+      "acceptedVariants": 30,
       "observedVariantFiles": 30
     },
     "font-support": {
@@ -182,7 +182,16 @@
   "uiReview": "qa/ui/state-layout-acceptance.json",
   "animationReview": "qa/hero01-attack-art-acceptance.json",
   "animationReviews": [
+    "qa/continuation-20261127/hero-01-idle-candidate.json",
+    "qa/continuation-20261127/hero-01-enter-candidate.json",
+    "qa/continuation-20261127/hero-01-cast-candidate.json",
     "qa/resumed-art/hero01-hurt-acceptance.json",
+    "qa/continuation-20261127/hero-01-victory-candidate.json",
+    "qa/continuation-20261127/hero-01-defeat-candidate.json",
+    "qa/continuation-20261127/hero-02-idle-candidate.json",
+    "qa/continuation-20261127/hero-02-cast-candidate.json",
+    "qa/continuation-20261127/hero-02-hurt-candidate.json",
+    "qa/continuation-20261127/collectible-f01-minion-02-idle-candidate.json",
     "qa/hero01-attack-art-acceptance.json"
   ],
   "animationPortraitDerivativeReview": "qa/hero01-attack-portrait-acceptance.json",
@@ -856,7 +865,7 @@
       "production": "processed",
       "artAcceptance": "in_review",
       "expectedFile": "delivery/ui/screens/shop--list.png",
-      "actualFile": "delivery/ui/screens/shop--list.png",
+      "actualFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-029--list.png",
       "gaps": [
         "待独立原画/场景补齐并替换当前设计中使用的图标/背景板：pack-01",
         "待Unity实际布局、输入、文字和业务接入验证"
@@ -871,7 +880,7 @@
       "production": "processed",
       "artAcceptance": "in_review",
       "expectedFile": "delivery/ui/screens/shop--selected.png",
-      "actualFile": "delivery/ui/screens/shop--selected.png",
+      "actualFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-029--selected.png",
       "gaps": [
         "待独立原画/场景补齐并替换当前设计中使用的图标/背景板：pack-01",
         "待Unity实际布局、输入、文字和业务接入验证"
@@ -886,7 +895,7 @@
       "production": "processed",
       "artAcceptance": "in_review",
       "expectedFile": "delivery/ui/screens/shop--sold_out.png",
-      "actualFile": "delivery/ui/screens/shop--sold_out.png",
+      "actualFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-029--sold_out.png",
       "gaps": [
         "待独立原画/场景补齐并替换当前设计中使用的图标/背景板：pack-01",
         "待Unity实际布局、输入、文字和业务接入验证"
@@ -901,7 +910,7 @@
       "production": "processed",
       "artAcceptance": "in_review",
       "expectedFile": "delivery/ui/screens/product_detail--available.png",
-      "actualFile": "delivery/ui/screens/product_detail--available.png",
+      "actualFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-030--available.png",
       "gaps": [
         "待独立原画/场景补齐并替换当前设计中使用的图标/背景板：pack-01",
         "待Unity实际布局、输入、文字和业务接入验证"
@@ -916,7 +925,7 @@
       "production": "processed",
       "artAcceptance": "in_review",
       "expectedFile": "delivery/ui/screens/product_detail--limited.png",
-      "actualFile": "delivery/ui/screens/product_detail--limited.png",
+      "actualFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-030--limited.png",
       "gaps": [
         "待独立原画/场景补齐并替换当前设计中使用的图标/背景板：pack-01",
         "待Unity实际布局、输入、文字和业务接入验证"
@@ -931,7 +940,7 @@
       "production": "processed",
       "artAcceptance": "in_review",
       "expectedFile": "delivery/ui/screens/product_detail--owned.png",
-      "actualFile": "delivery/ui/screens/product_detail--owned.png",
+      "actualFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-030--owned.png",
       "gaps": [
         "待独立原画/场景补齐并替换当前设计中使用的图标/背景板：pack-01",
         "待Unity实际布局、输入、文字和业务接入验证"
@@ -946,7 +955,7 @@
       "production": "processed",
       "artAcceptance": "in_review",
       "expectedFile": "delivery/ui/screens/product_detail--insufficient.png",
-      "actualFile": "delivery/ui/screens/product_detail--insufficient.png",
+      "actualFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-030--insufficient.png",
       "gaps": [
         "待独立原画/场景补齐并替换当前设计中使用的图标/背景板：pack-01",
         "待Unity实际布局、输入、文字和业务接入验证"
@@ -961,7 +970,7 @@
       "production": "processed",
       "artAcceptance": "in_review",
       "expectedFile": "delivery/ui/screens/purchase--confirm.png",
-      "actualFile": "delivery/ui/screens/purchase--confirm.png",
+      "actualFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--confirm.png",
       "gaps": [
         "待独立原画/场景补齐并替换当前设计中使用的图标/背景板：pack-01",
         "待Unity实际布局、输入、文字和业务接入验证"
@@ -976,7 +985,7 @@
       "production": "processed",
       "artAcceptance": "in_review",
       "expectedFile": "delivery/ui/screens/purchase--insufficient.png",
-      "actualFile": "delivery/ui/screens/purchase--insufficient.png",
+      "actualFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--insufficient.png",
       "gaps": [
         "待独立原画/场景补齐并替换当前设计中使用的图标/背景板：pack-01",
         "待Unity实际布局、输入、文字和业务接入验证"
@@ -991,7 +1000,7 @@
       "production": "processed",
       "artAcceptance": "in_review",
       "expectedFile": "delivery/ui/screens/purchase--pending.png",
-      "actualFile": "delivery/ui/screens/purchase--pending.png",
+      "actualFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--pending.png",
       "gaps": [
         "待独立原画/场景补齐并替换当前设计中使用的图标/背景板：pack-01",
         "待Unity实际布局、输入、文字和业务接入验证"
@@ -1006,7 +1015,7 @@
       "production": "processed",
       "artAcceptance": "in_review",
       "expectedFile": "delivery/ui/screens/purchase--success.png",
-      "actualFile": "delivery/ui/screens/purchase--success.png",
+      "actualFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--success.png",
       "gaps": [
         "待独立原画/场景补齐并替换当前设计中使用的图标/背景板：pack-01",
         "待Unity实际布局、输入、文字和业务接入验证"
@@ -1021,7 +1030,7 @@
       "production": "processed",
       "artAcceptance": "in_review",
       "expectedFile": "delivery/ui/screens/purchase--failure.png",
-      "actualFile": "delivery/ui/screens/purchase--failure.png",
+      "actualFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--failure.png",
       "gaps": [
         "待独立原画/场景补齐并替换当前设计中使用的图标/背景板：pack-01",
         "待Unity实际布局、输入、文字和业务接入验证"
@@ -1036,7 +1045,7 @@
       "production": "processed",
       "artAcceptance": "in_review",
       "expectedFile": "delivery/ui/screens/pack_inventory--list.png",
-      "actualFile": "delivery/ui/screens/pack_inventory--list.png",
+      "actualFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-032--list.png",
       "gaps": [
         "待独立原画/场景补齐并替换当前设计中使用的图标/背景板：pack-01",
         "待Unity实际布局、输入、文字和业务接入验证"
@@ -1051,7 +1060,7 @@
       "production": "processed",
       "artAcceptance": "in_review",
       "expectedFile": "delivery/ui/screens/pack_inventory--selected.png",
-      "actualFile": "delivery/ui/screens/pack_inventory--selected.png",
+      "actualFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-032--selected.png",
       "gaps": [
         "待独立原画/场景补齐并替换当前设计中使用的图标/背景板：pack-01",
         "待Unity实际布局、输入、文字和业务接入验证"
@@ -1827,693 +1836,13 @@
         "待逐项美术验收",
         "待Unity下一阶段接入验证"
       ]
-    },
-    {
-      "rowId": "fx-001",
-      "variantId": "fx-001::default",
-      "name": "抽牌云气",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/draw/atlas.png",
-      "actualFile": "delivery/fx/draw-v2/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Four independently painted cyclic phases are proposed; user review of all transitions including phase4-to-phase1 remains pending. No reversed or duplicated frames were added.",
-        "Loop geometry observation: visible-alpha envelope center span is 55.5px horizontally and 79.5px vertically at native-cell scale; original placement is preserved and phase4-to-phase1 motion remains pending user review.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-002",
-      "variantId": "fx-002::default",
-      "name": "灵侍入场",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/play_minion/atlas.png",
-      "actualFile": "delivery/fx/play_minion/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-003",
-      "variantId": "fx-003::default",
-      "name": "剑气命中",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/spell_sword/atlas.png",
-      "actualFile": "delivery/fx/spell_sword/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-004",
-      "variantId": "fx-004::default",
-      "name": "符雷命中",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/spell_talisman/atlas.png",
-      "actualFile": "delivery/fx/spell_talisman/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-005",
-      "variantId": "fx-005::default",
-      "name": "丹火命中",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/spell_alchemy/atlas.png",
-      "actualFile": "delivery/fx/spell_alchemy/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-007",
-      "variantId": "fx-007::default",
-      "name": "受击闪光",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/hurt/atlas.png",
-      "actualFile": "delivery/fx/hurt/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-009",
-      "variantId": "fx-009::default",
-      "name": "护身罩循环",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/shield/atlas.png",
-      "actualFile": "delivery/fx/shield/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Four independently painted cyclic phases are proposed; user review of all transitions including phase4-to-phase1 remains pending. No reversed or duplicated frames were added.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-010",
-      "variantId": "fx-010::default",
-      "name": "增益",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/buff/atlas.png",
-      "actualFile": "delivery/fx/buff/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-011",
-      "variantId": "fx-011::default",
-      "name": "减益",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/debuff/atlas.png",
-      "actualFile": "delivery/fx/debuff/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-012",
-      "variantId": "fx-012::default",
-      "name": "冰缚循环",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/freeze/atlas.png",
-      "actualFile": "delivery/fx/freeze/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Four independently painted cyclic phases are proposed; user review of all transitions including phase4-to-phase1 remains pending. No reversed or duplicated frames were added.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Loop geometry remains pending: visible-alpha envelope center span is 44.0px horizontally and 29.5px vertically at native-cell scale. Original phase placement is preserved; user must assess jitter, including phase4-to-phase1.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-013",
-      "variantId": "fx-013::default",
-      "name": "毒雾循环",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/poison/atlas.png",
-      "actualFile": "delivery/fx/poison/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Four independently painted cyclic phases are proposed; user review of all transitions including phase4-to-phase1 remains pending. No reversed or duplicated frames were added.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-014",
-      "variantId": "fx-014::default",
-      "name": "封术",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/silence/atlas.png",
-      "actualFile": "delivery/fx/silence/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-015",
-      "variantId": "fx-015::default",
-      "name": "灵侍退场",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/death/atlas.png",
-      "actualFile": "delivery/fx/death/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-016",
-      "variantId": "fx-016::default",
-      "name": "衍生召唤",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/summon/atlas.png",
-      "actualFile": "delivery/fx/summon/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-017",
-      "variantId": "fx-017::default",
-      "name": "英雄能力",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/hero_power/atlas.png",
-      "actualFile": "delivery/fx/hero_power/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-018",
-      "variantId": "fx-018::default",
-      "name": "灵气恢复",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/resource/atlas.png",
-      "actualFile": "delivery/fx/resource/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-019",
-      "variantId": "fx-019::default",
-      "name": "回合切换",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/turn/atlas.png",
-      "actualFile": "delivery/fx/turn/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-020",
-      "variantId": "fx-020::default",
-      "name": "回合倒计时",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/rope/atlas.png",
-      "actualFile": "delivery/fx/rope/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Four independently painted cyclic phases are proposed; user review of all transitions including phase4-to-phase1 remains pending. No reversed or duplicated frames were added.",
-        "Loop geometry observation: visible-alpha envelope center span is 29.0px horizontally and 31.0px vertically at native-cell scale; original placement is preserved and phase4-to-phase1 motion remains pending user review.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-021",
-      "variantId": "fx-021::default",
-      "name": "目标选中",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/target/atlas.png",
-      "actualFile": "delivery/fx/target/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Four independently painted cyclic phases are proposed; user review of all transitions including phase4-to-phase1 remains pending. No reversed or duplicated frames were added.",
-        "Loop geometry observation: visible-alpha envelope center span is 71.5px horizontally and 54.5px vertically at native-cell scale; original placement is preserved and phase4-to-phase1 motion remains pending user review.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-022",
-      "variantId": "fx-022::default",
-      "name": "稀有卡揭示",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/card_rare/atlas.png",
-      "actualFile": "delivery/fx/card_rare/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-023",
-      "variantId": "fx-023::default",
-      "name": "牌包开启",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/pack_open/atlas.png",
-      "actualFile": "delivery/fx/pack_open/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-024",
-      "variantId": "fx-024::default",
-      "name": "胜利玉光",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/victory/atlas.png",
-      "actualFile": "delivery/fx/victory/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-025",
-      "variantId": "fx-025::default",
-      "name": "落败云散",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/defeat/atlas.png",
-      "actualFile": "delivery/fx/defeat/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-026",
-      "variantId": "fx-026::default",
-      "name": "升段",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/rank_up/atlas.png",
-      "actualFile": "delivery/fx/rank_up/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-027",
-      "variantId": "fx-027::default",
-      "name": "奖励领取",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/reward/atlas.png",
-      "actualFile": "delivery/fx/reward/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-028",
-      "variantId": "fx-028::default",
-      "name": "按钮点击",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/button/atlas.png",
-      "actualFile": "delivery/fx/button/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-029",
-      "variantId": "fx-029::default",
-      "name": "加载云纹",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/loading/atlas.png",
-      "actualFile": "delivery/fx/loading/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Four independently painted cyclic phases are proposed; user review of all transitions including phase4-to-phase1 remains pending. No reversed or duplicated frames were added.",
-        "Loop geometry observation: visible-alpha envelope center span is 33.5px horizontally and 12.0px vertically at native-cell scale; original placement is preserved and phase4-to-phase1 motion remains pending user review.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "fx-030",
-      "variantId": "fx-030::default",
-      "name": "棋盘环境云气",
-      "category": "fx-sequence",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/fx/board_ambient/atlas.png",
-      "actualFile": "delivery/fx/board_ambient/atlas.png",
-      "gaps": [
-        "RGBA序列与图集候选已生成，待用户逐帧/明暗/实际速度审核",
-        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-        "Four independently painted cyclic phases are proposed; user review of all transitions including phase4-to-phase1 remains pending. No reversed or duplicated frames were added.",
-        "Loop geometry observation: visible-alpha envelope center span is 3.0px horizontally and 0.5px vertically at native-cell scale; original placement is preserved and phase4-to-phase1 motion remains pending user review.",
-        "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
-        "待Unity混合与触发时序验证"
-      ]
-    },
-    {
-      "rowId": "master-collectible-f03-minion-11",
-      "variantId": "master-collectible-f03-minion-11::default",
-      "name": "醉葫芦仙·完整角色母图",
-      "category": "character-master",
-      "state": "default",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
-      "expectedFile": "delivery/characters/collectible-f03-minion-11/master.png",
-      "actualFile": "delivery/characters/collectible-f03-minion-11/master.png",
-      "gaps": [
-        "尚未生成独立完整透明母图",
-        "生成前实际查看卡图，确定全身、脸部、服饰、法器和持械侧",
-        "母图验收后才能制作该角色动作",
-        "待Unity下一阶段接入"
-      ]
-    },
-    {
-      "rowId": "master-collectible-f03-minion-13",
-      "variantId": "master-collectible-f03-minion-13::default",
-      "name": "九转炉君·完整角色母图",
-      "category": "character-master",
-      "state": "default",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
-      "expectedFile": "delivery/characters/collectible-f03-minion-13/master.png",
-      "actualFile": "delivery/characters/collectible-f03-minion-13/master.png",
-      "gaps": [
-        "尚未生成独立完整透明母图",
-        "生成前实际查看卡图，确定全身、脸部、服饰、法器和持械侧",
-        "母图验收后才能制作该角色动作",
-        "待Unity下一阶段接入"
-      ]
     }
   ],
   "missingActions": [
     {
-      "id": "anim-hero-01-portrait-idle",
-      "entityId": "hero-01",
-      "action": "idle",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-hero-01-portrait-enter",
-      "entityId": "hero-01",
-      "action": "enter",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-hero-01-portrait-cast",
-      "entityId": "hero-01",
-      "action": "cast",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-hero-01-portrait-victory",
-      "entityId": "hero-01",
-      "action": "victory",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-hero-01-portrait-defeat",
-      "entityId": "hero-01",
-      "action": "defeat",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-hero-02-portrait-idle",
-      "entityId": "hero-02",
-      "action": "idle",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
       "id": "anim-hero-02-portrait-enter",
       "entityId": "hero-02",
       "action": "enter",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-hero-02-portrait-cast",
-      "entityId": "hero-02",
-      "action": "cast",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-hero-02-portrait-hurt",
-      "entityId": "hero-02",
-      "action": "hurt",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
         "direct_2d_keyframes_not_yet_generated"
@@ -2901,15 +2230,6 @@
       "id": "anim-collectible-f01-minion-01-portrait-exit",
       "entityId": "collectible-f01-minion-01",
       "action": "exit",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-02-portrait-idle",
-      "entityId": "collectible-f01-minion-02",
-      "action": "idle",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
         "direct_2d_keyframes_not_yet_generated"
@@ -4577,7 +3897,6 @@
       "action": "idle",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -4587,7 +3906,6 @@
       "action": "enter",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -4597,7 +3915,6 @@
       "action": "attack",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -4607,7 +3924,6 @@
       "action": "hurt",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -4617,7 +3933,6 @@
       "action": "exit",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -4672,7 +3987,6 @@
       "action": "idle",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -4682,7 +3996,6 @@
       "action": "enter",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -4692,7 +4005,6 @@
       "action": "attack",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -4702,7 +4014,6 @@
       "action": "hurt",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -4712,7 +4023,6 @@
       "action": "exit",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -6142,7 +5452,7 @@
     "pushed": null,
     "publishReady": false,
     "historicalBoundaryIncident": "logs/boundary-incident.json",
-    "currentHead": "17afe1b3c768d288b2e4226d4dfce7c30800a525",
+    "currentHead": "4806d3d59bb9b0a0f7a2effbfc2925d7e5b21eb7",
     "currentBranch": "main",
     "pushEvidence": "Not inferred by index refresh; consult explicit save/push receipt.",
     "partialSaveAuthorized": true

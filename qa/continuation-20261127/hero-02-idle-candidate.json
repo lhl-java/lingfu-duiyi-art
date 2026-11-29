@@ -5,10 +5,10 @@
   "id": "anim-hero-02-portrait-idle",
   "recordedAt": "2026-11-27T18:53:53.271356+00:00",
   "animation": "delivery/animations/hero-02/front3q/idle/animation.json",
-  "animationSha256": "e53f2e82a1a47c6902ea29637ccbfde48215a448cd091c92a5b2a2fa83dc272a",
-  "artAcceptance": "candidate_pending_user_review",
-  "status": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "animationSha256": "c563a4288231e0b9128daf967c38691ab360bbc8b0120f3e5c61ce67174597a0",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "status": "accepted",
+  "userReviewConfirmed": true,
   "internalChecksOnly": true,
   "sourceCount": 4,
   "frameCount": 4,
@@ -167,7 +167,11 @@
       "detail": "Four independent AI drawings can differ in face, cloth and accessory detail even with stable boots. Breathing subtlety and frame4-to1 loop seam have not been approved by a user or GUI playback review."
     }
   ],
-  "visualReview": "Internal static-file observations only; actual-speed playback and final art approval require user review. No GUI or browser automation was performed.",
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
   "remaining": [
     "User review of identity, breathing/blink pacing, feet/scale drift, alpha and actual1600ms loop seam",
     "Unity import and runtime behavior"
@@ -214,5 +218,22 @@
     "确认4帧和循环接缝的苏小铃身份、衣纹/符纸/饰带细节稳定。",
     "检查脚底接地、站距与体积，双符始终在右手、左手双指诀完整。",
     "检查512/128明暗底中的手指、符纸尖、发带、双靴与透明边。"
-  ]
+  ],
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261128/anim-hero-02-portrait-idle.json",
+    "evidenceSha256": "1fe0e319c99dfe16d2579b4dfb45b3f45be6fa1b8bdce4dac7a15e854e31cb92",
+    "observedAt": "2026-11-28T14:01:21.215249+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-02/front3q/idle/atlas.png",
+      "sha256": "55c78fbf9de868d7262882523853cc273945abc3add1786b1fa418629226a032"
+    },
+    "reviewedSequenceSha256": "519fda2a970305937e47a485e83a7a21282479631630d55425cabb480da75619",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": "Internal static-file observations only; actual-speed playback and final art approval require user review. No GUI or browser automation was performed.",
+  "warningsRecordedBeforeUserApproval": true
 }

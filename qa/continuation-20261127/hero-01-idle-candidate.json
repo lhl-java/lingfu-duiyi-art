@@ -5,10 +5,10 @@
   "id": "anim-hero-01-portrait-idle",
   "recordedAt": "2026-11-28T13:20:34.031227+00:00",
   "animation": "delivery/animations/hero-01/front3q/idle/animation.json",
-  "animationSha256": "0854ad09b1b9a0e92ccae37bc5f6b2b5f913bf0ab255589db6dd1f7a426f7c08",
-  "artAcceptance": "candidate_pending_user_review",
-  "status": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "animationSha256": "b5c9739b9aa2ab22b9099075a48f57e3338d3b54c9d1fc9c69836fddaddd7959",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "status": "accepted",
+  "userReviewConfirmed": true,
   "internalChecksOnly": true,
   "sourceCount": 4,
   "frameCount": 4,
@@ -167,7 +167,11 @@
       "detail": "Boot soles stay within roughly15px vertically and10px horizontally of the master support observations. Sleeve/hem, sword angle, face and ribbon details differ between independent drawings; loop seam and natural breathing/blink pacing await user review."
     }
   ],
-  "visualReview": "Internal static-file observations only; actual-speed playback and final art approval require user review. No GUI or browser automation was performed.",
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
   "remaining": [
     "User review of identity, breathing/blink pacing, feet/scale drift, alpha and actual1600ms loop seam",
     "Unity import and runtime behavior"
@@ -175,5 +179,22 @@
   "sharedInventoryModified": false,
   "actionContractModified": false,
   "unityValidation": "not_started",
-  "allGameArtComplete": false
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261128/anim-hero-01-portrait-idle.json",
+    "evidenceSha256": "2ff34cdd75152b28b3b8ae41f5bc9101be59ffe13d4799d01b227f89b3b97d79",
+    "observedAt": "2026-11-28T14:01:21.215249+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-01/front3q/idle/atlas.png",
+      "sha256": "bf550fc7d2e37bd19c20c2f443596fab1e434eec65192bf2ccc7e6125d66c249"
+    },
+    "reviewedSequenceSha256": "81f78b3b59832e950113cb61d3a7f3ed8f21fc486567180f5505ca29d9aea749",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": "Internal static-file observations only; actual-speed playback and final art approval require user review. No GUI or browser automation was performed.",
+  "warningsRecordedBeforeUserApproval": true
 }

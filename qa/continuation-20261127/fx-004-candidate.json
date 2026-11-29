@@ -8,11 +8,11 @@
   "sourceSha256": "6b95dd6410f976af5fc59895bf2b93f8feb9352165eeec8e758f8a2eb0844daf",
   "generationRecord": "art/fx/fx-004-sheet-v1.png.generation.json",
   "animation": "delivery/fx/spell_talisman/animation.json",
-  "animationSha256": "239306a63c1bc36317202322987bbe946cf3480bccbc93ab43c9971cd4d2e777",
+  "animationSha256": "538ef013696fe1c0813ecf04d415244cd954ad97c14a6b8839d4fedb1155a0af",
   "atlasMap": "delivery/fx/spell_talisman/atlas.json",
-  "artAcceptance": "candidate_pending_user_review",
-  "status": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "artAcceptance": "accepted",
+  "status": "accepted",
+  "userReviewConfirmed": true,
   "fileCompleteCandidatePackage": true,
   "wholeContractComplete": false,
   "quadrantSpill": [
@@ -290,11 +290,33 @@
   "actualModel": null,
   "actualQuality": null,
   "limits": [
-    "User visual and actual-speed review remain pending.",
-    "No Unity runtime/blend/trigger validation.",
-    "Automatic checks do not establish motion quality or artistic continuity."
+    "Unity runtime/blend/trigger validation remains separate.",
+    "Original source color profile remains unverified."
   ],
   "computerUseUsed": false,
   "sharedIndexesModified": false,
-  "allGameArtComplete": false
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "全部通过",
+    "evidence": "records/user-reviews/20261128/fx-004-sequence.json",
+    "evidenceSha256": "8482ca6bdd34529125b43f7447b5dfa7c31160598460c75ea42e0379f5180bea",
+    "observedAt": "2026-11-28T13:43:55.805388+00:00",
+    "candidate": {
+      "path": "delivery/fx/spell_talisman/atlas.png",
+      "sha256": "ba3df8c63be0663135337e9569f6014e865c25f8314fae2126d1a1aec6af5105"
+    },
+    "reviewedSequenceSha256": "dcb1abefdbcd1f6c3c17cc332d32576c6ffd5927a3e2ab0dad3144af1ad85a63",
+    "scope": "exact_rendered_FX_frames_order_timings_alpha_light_dark_and_loop_visuals_only_not_character_motion_UI_board_or_Unity"
+  },
+  "loopContractResolved": true,
+  "loopSeamUserReview": "not_applicable",
+  "warningsRecordedBeforeUserApproval": true,
+  "preUserReviewLimits": [
+    "User visual and actual-speed review remain pending.",
+    "No Unity runtime/blend/trigger validation.",
+    "Automatic checks do not establish motion quality or artistic continuity."
+  ]
 }

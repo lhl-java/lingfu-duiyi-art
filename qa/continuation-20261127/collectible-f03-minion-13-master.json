@@ -1,29 +1,67 @@
 {
-  "stagedAt": "2026-11-28T07:20:43.457629+00:00",
+  "stagedAt": "2026-11-28T18:04:16.473324+00:00",
   "entityId": "collectible-f03-minion-13",
   "assetId": "master-collectible-f03-minion-13",
-  "artAcceptance": "candidate_pending_user_review",
-  "visualReview": null,
+  "artAcceptance": "accepted",
+  "visualReview": {
+    "at": "2026-11-29T03:17:25.058158+00:00",
+    "method": "Human user's verbatim explicit approval is recorded for this exact candidate SHA256; file and source-chain checks are separate",
+    "note": "用户在本聊天实际审核两张持侧修正版页面后明确回复“通过”，只采用静态母图，动作另审。",
+    "scope": "static_character_master_identity_and_silhouette_only",
+    "humanReview": {
+      "status": "confirmed",
+      "reviewerType": "human_user",
+      "evidence": "records/user-reviews/20261128/collectible-f03-minion-13-master.json",
+      "evidenceSha256": "9e95d0788d8f0bf38daa00485b96a5f844e7af9ce57be75f30ffbd5663f41ea3",
+      "source": "user_message_in_current_chat",
+      "observedAt": "2026-11-29T03:17:24.072546+00:00",
+      "timestampEvidence": "recorded_observation_time_not_message_service_time",
+      "messageId": null,
+      "quote": "通过",
+      "candidate": {
+        "path": "delivery/characters/collectible-f03-minion-13/master-v3.png",
+        "sha256": "1c5ad9f1350ed656a9fefdc00b15d56da6c1d644377ba4509bdfc0d3feb65983"
+      }
+    },
+    "evidence": [
+      "qa/continuation-20261127/collectible-f03-minion-13-master.json",
+      "qa/continuation-20261127/collectible-f03-minion-13-master-v3-light-dark.png",
+      "qa/continuation-20261127/collectible-f03-minion-13-master-v3-256-light-dark.png"
+    ],
+    "animationAccepted": false,
+    "colorSpaceVerified": false,
+    "unityValidated": false
+  },
   "userReview": {
-    "status": "not_confirmed",
-    "reviewerType": null,
-    "evidence": null
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "evidence": "records/user-reviews/20261128/collectible-f03-minion-13-master.json",
+    "evidenceSha256": "9e95d0788d8f0bf38daa00485b96a5f844e7af9ce57be75f30ffbd5663f41ea3",
+    "source": "user_message_in_current_chat",
+    "observedAt": "2026-11-29T03:17:24.072546+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "messageId": null,
+    "quote": "通过",
+    "candidate": {
+      "path": "delivery/characters/collectible-f03-minion-13/master-v3.png",
+      "sha256": "1c5ad9f1350ed656a9fefdc00b15d56da6c1d644377ba4509bdfc0d3feb65983"
+    }
   },
   "candidate": {
     "schema": "lingfu-duiyi.character-master-stage.v1",
     "entityId": "collectible-f03-minion-13",
     "name": "九转炉君·完整角色母图",
-    "recordedAt": "2026-11-28T07:20:43.457629+00:00",
-    "file": "delivery/characters/collectible-f03-minion-13/master.png",
-    "sha256": "ef8af8af4ff2d68a67537c557ac0e3e5184d8fc6fafbf6e7c1fae6384d6492c8",
-    "source": "art/characters/collectible-f03-minion-13-master-v1.png",
-    "generationRecord": "art/characters/collectible-f03-minion-13-master-v1.png.generation.json",
+    "recordedAt": "2026-11-28T18:04:16.473324+00:00",
+    "file": "delivery/characters/collectible-f03-minion-13/master-v3.png",
+    "sha256": "1c5ad9f1350ed656a9fefdc00b15d56da6c1d644377ba4509bdfc0d3feb65983",
+    "source": "art/characters/collectible-f03-minion-13-master-v3.png",
+    "generationRecord": "art/characters/collectible-f03-minion-13-master-v3.png.generation.json",
     "derivedFrom": [
       {
-        "path": "art/characters/collectible-f03-minion-13-master-v1.png",
-        "sha256": "500bd182322d171cbe2c437d0fc9a6bcda83e0edfa00a1cbd1db4eff84a8d660",
-        "generationRecord": "art/characters/collectible-f03-minion-13-master-v1.png.generation.json",
-        "generationRecordSha256": "e76e782c43d92a8ca341453e6a0158abb1b05f24e117b7de8ae572eebd5d67a2"
+        "path": "art/characters/collectible-f03-minion-13-master-v3.png",
+        "sha256": "0f60d259cfffadc02d78f5263955dec0c4e8e39c205a0619502d1cf304235825",
+        "generationRecord": "art/characters/collectible-f03-minion-13-master-v3.png.generation.json",
+        "generationRecordSha256": "6cdb2118bf1a524391f3d3cb14eb561a370952750ae88e91e0eb30a0695f47ab"
       }
     ],
     "sourceNativeSize": [
@@ -57,20 +95,20 @@
         0,
         255
       ],
-      "fullyTransparentPixels": 1010832,
-      "fullyOpaquePixels": 574,
-      "partiallyTransparentPixels": 794930,
+      "fullyTransparentPixels": 1014547,
+      "fullyOpaquePixels": 757,
+      "partiallyTransparentPixels": 791032,
       "bboxLTRBExclusive": [
         45,
-        54,
-        1285,
-        1275
+        61,
+        1279,
+        1285
       ],
       "marginsLTRBPixels": [
         45,
-        54,
-        59,
-        69
+        61,
+        65,
+        59
       ]
     },
     "visibleAlphaAbove8": {
@@ -79,20 +117,20 @@
         0,
         255
       ],
-      "fullyTransparentPixels": 1010832,
-      "fullyOpaquePixels": 574,
-      "partiallyTransparentPixels": 794930,
+      "fullyTransparentPixels": 1014547,
+      "fullyOpaquePixels": 757,
+      "partiallyTransparentPixels": 791032,
       "bboxLTRBExclusive": [
-        162,
-        65,
-        1221,
-        1249
+        101,
+        64,
+        1240,
+        1250
       ],
       "marginsLTRBPixels": [
-        162,
-        65,
-        123,
-        95
+        101,
+        64,
+        104,
+        94
       ]
     },
     "sourceAlpha": {
@@ -101,20 +139,20 @@
         0,
         255
       ],
-      "fullyTransparentPixels": 777012,
-      "fullyOpaquePixels": 574,
-      "partiallyTransparentPixels": 794930,
+      "fullyTransparentPixels": 780727,
+      "fullyOpaquePixels": 757,
+      "partiallyTransparentPixels": 791032,
       "bboxLTRBExclusive": [
         0,
-        9,
-        1240,
-        1230
+        16,
+        1234,
+        1240
       ],
       "marginsLTRBPixels": [
         0,
-        9,
-        14,
-        24
+        16,
+        20,
+        14
       ]
     },
     "colorMetadata": {
@@ -135,41 +173,118 @@
     "pivotOrigin": "bottom-left; static master center only",
     "actionRoot": null,
     "actionRootTodo": "Measure this entity's torso and foot registration before animation; do not reuse another entity's root.",
-    "artAcceptance": "candidate_pending_user_review",
-    "visualReview": null,
+    "artAcceptance": "accepted",
+    "visualReview": {
+      "at": "2026-11-29T03:17:25.058158+00:00",
+      "method": "Human user's verbatim explicit approval is recorded for this exact candidate SHA256; file and source-chain checks are separate",
+      "note": "用户在本聊天实际审核两张持侧修正版页面后明确回复“通过”，只采用静态母图，动作另审。",
+      "scope": "static_character_master_identity_and_silhouette_only",
+      "humanReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/20261128/collectible-f03-minion-13-master.json",
+        "evidenceSha256": "9e95d0788d8f0bf38daa00485b96a5f844e7af9ce57be75f30ffbd5663f41ea3",
+        "source": "user_message_in_current_chat",
+        "observedAt": "2026-11-29T03:17:24.072546+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "messageId": null,
+        "quote": "通过",
+        "candidate": {
+          "path": "delivery/characters/collectible-f03-minion-13/master-v3.png",
+          "sha256": "1c5ad9f1350ed656a9fefdc00b15d56da6c1d644377ba4509bdfc0d3feb65983"
+        }
+      },
+      "evidence": [
+        "qa/continuation-20261127/collectible-f03-minion-13-master.json",
+        "qa/continuation-20261127/collectible-f03-minion-13-master-v3-light-dark.png",
+        "qa/continuation-20261127/collectible-f03-minion-13-master-v3-256-light-dark.png"
+      ],
+      "animationAccepted": false,
+      "colorSpaceVerified": false,
+      "unityValidated": false
+    },
     "userReview": {
-      "status": "not_confirmed",
-      "reviewerType": null,
-      "evidence": null
+      "status": "confirmed",
+      "reviewerType": "human_user",
+      "evidence": "records/user-reviews/20261128/collectible-f03-minion-13-master.json",
+      "evidenceSha256": "9e95d0788d8f0bf38daa00485b96a5f844e7af9ce57be75f30ffbd5663f41ea3",
+      "source": "user_message_in_current_chat",
+      "observedAt": "2026-11-29T03:17:24.072546+00:00",
+      "timestampEvidence": "recorded_observation_time_not_message_service_time",
+      "messageId": null,
+      "quote": "通过",
+      "candidate": {
+        "path": "delivery/characters/collectible-f03-minion-13/master-v3.png",
+        "sha256": "1c5ad9f1350ed656a9fefdc00b15d56da6c1d644377ba4509bdfc0d3feb65983"
+      }
     },
     "unityValidation": "not_started",
     "warnings": [
-      "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
-      "Alchemy scepter and open palm are on opposite viewer sides from the accepted card and saved prompt (candidate viewer-right scepter). Identity, preferred handedness and prop continuity need user review; no automated visual approval."
+      "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
     ],
     "qaRecord": "qa/continuation-20261127/collectible-f03-minion-13-master.json",
     "previews": [
-      "qa/continuation-20261127/collectible-f03-minion-13-master-light-dark.png",
-      "qa/continuation-20261127/collectible-f03-minion-13-master-256-light-dark.png"
+      "qa/continuation-20261127/collectible-f03-minion-13-master-v3-light-dark.png",
+      "qa/continuation-20261127/collectible-f03-minion-13-master-v3-256-light-dark.png"
     ],
     "inventoryReadOnlyEvidence": {
       "path": "records/art-inventory.json",
-      "sha256": "1bb1b64c5e37f23685f0ce9605c086453fb043217259dd8a3ff95c42b0e458e5"
+      "sha256": "11c7fcce6e90b24b6170b2025bcd601414590d0a6836ea5af0c645d72bca1594"
     },
-    "visualObservations": [
-      "Alchemy scepter and open palm are on opposite viewer sides from the accepted card and saved prompt (candidate viewer-right scepter). Identity, preferred handedness and prop continuity need user review; no automated visual approval."
-    ]
+    "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+    "limitations": [
+      "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+      "Static master review does not accept any action frames, motion or timing.",
+      "Animation torso/foot root has not been measured; static center pivot is not an action root.",
+      "Unity import and runtime display have not been validated."
+    ],
+    "actionRootMeasured": false,
+    "actualModel": null,
+    "actualQuality": null,
+    "userVisualReview": {
+      "status": "confirmed",
+      "reviewerType": "human_user",
+      "evidence": "records/user-reviews/20261128/collectible-f03-minion-13-master.json",
+      "evidenceSha256": "9e95d0788d8f0bf38daa00485b96a5f844e7af9ce57be75f30ffbd5663f41ea3",
+      "source": "user_message_in_current_chat",
+      "observedAt": "2026-11-29T03:17:24.072546+00:00",
+      "timestampEvidence": "recorded_observation_time_not_message_service_time",
+      "messageId": null,
+      "quote": "通过",
+      "candidate": {
+        "path": "delivery/characters/collectible-f03-minion-13/master-v3.png",
+        "sha256": "1c5ad9f1350ed656a9fefdc00b15d56da6c1d644377ba4509bdfc0d3feb65983"
+      }
+    },
+    "userVisualReviewPending": false
   },
-  "processingRecord": "delivery/characters/collectible-f03-minion-13/master.png.processing.json",
+  "processingRecord": "delivery/characters/collectible-f03-minion-13/master-v3.png.processing.json",
   "reviewChecklist": [
     "View native source and both light/dark previews",
     "Compare identity and hand ownership with approved card art",
     "Inspect anatomy, complete silhouette, alpha edges and 256px readability",
     "Measure a per-entity animation root separately"
   ],
-  "sharedIndexesModified": false,
+  "sharedIndexesModified": true,
   "allGameArtComplete": false,
-  "visualObservations": [
-    "Alchemy scepter and open palm are on opposite viewer sides from the accepted card and saved prompt (candidate viewer-right scepter). Identity, preferred handedness and prop continuity need user review; no automated visual approval."
-  ]
+  "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+  "userVisualReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "evidence": "records/user-reviews/20261128/collectible-f03-minion-13-master.json",
+    "evidenceSha256": "9e95d0788d8f0bf38daa00485b96a5f844e7af9ce57be75f30ffbd5663f41ea3",
+    "source": "user_message_in_current_chat",
+    "observedAt": "2026-11-29T03:17:24.072546+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "messageId": null,
+    "quote": "通过",
+    "candidate": {
+      "path": "delivery/characters/collectible-f03-minion-13/master-v3.png",
+      "sha256": "1c5ad9f1350ed656a9fefdc00b15d56da6c1d644377ba4509bdfc0d3feb65983"
+    }
+  },
+  "userVisualReviewPending": false,
+  "sharedIndexUpdateScope": "One inventory master row/default variant and one contract entity plus its five approvedMaster links; only the missing-master blocker removed",
+  "actionCompletionChanged": false,
+  "totalsRefreshed": false
 }

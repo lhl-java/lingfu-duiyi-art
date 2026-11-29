@@ -5,10 +5,10 @@
   "id": "anim-hero-02-portrait-cast",
   "recordedAt": "2026-11-27T21:00:36.782820+00:00",
   "animation": "delivery/animations/hero-02/front3q/cast/animation.json",
-  "animationSha256": "498b3046d8f3518b353cc21865e11ff5cd09fa4f9086a44d61692dd1388ab517",
-  "artAcceptance": "candidate_pending_user_review",
-  "status": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "animationSha256": "fbb551af86386f09ffe0e566a497c494b130b7d4a77ff4a77f34c8af5cd57f33",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "status": "accepted",
+  "userReviewConfirmed": true,
   "internalChecksOnly": true,
   "sourceCount": 6,
   "frameCount": 6,
@@ -207,7 +207,11 @@
       "detail": "Manual crop observation estimates viewer-left sole x405..465 across cast poses, compared with master x473, about60px source variation and up to70px from master; sole-height variation is about25px. No registration translation concealed this. User must review grounded-motion continuity and body-scale changes."
     }
   ],
-  "visualReview": "Internal static-file observations only; actual-speed playback and final art approval require user review. No GUI or browser automation was performed.",
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
   "remaining": [
     "User review of identity, pose progression, feet/scale drift, alpha and actual720ms playback",
     "Unity import and runtime behavior"
@@ -260,5 +264,22 @@
     "确认双符从始至终右手持握、左手指诀的手指完整且无换侧。",
     "重点检查强化/释放站距变化、最大约70px的左靴偏移、接地感和人物体积变化。",
     "逐帧检查深浅底的符纸尖、发髻、双手、双靴、飘带与透明边；角色动作不等于技能FX完成。"
-  ]
+  ],
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261128/anim-hero-02-portrait-cast.json",
+    "evidenceSha256": "7f12b9c7b3ee58264bc9c1729ba0c327fe96f4f8d86d86e128b5a72f7e2b8e59",
+    "observedAt": "2026-11-28T14:01:21.215249+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-02/front3q/cast/atlas.png",
+      "sha256": "28591e9a7ec64a2e9489030a381e238e506cb6b23122cdf04f0b95095bfb4e13"
+    },
+    "reviewedSequenceSha256": "4e4aafdc4c3c7bee1c73aec338b50f1c673e12621e7f536dd8a1bb631d563fff",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": "Internal static-file observations only; actual-speed playback and final art approval require user review. No GUI or browser automation was performed.",
+  "warningsRecordedBeforeUserApproval": true
 }

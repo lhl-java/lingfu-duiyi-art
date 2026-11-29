@@ -5,10 +5,10 @@
   "id": "anim-hero-01-portrait-enter",
   "recordedAt": "2026-11-28T13:20:38.821947+00:00",
   "animation": "delivery/animations/hero-01/front3q/enter/animation.json",
-  "animationSha256": "9e54a0d94b67cdc866edc0cce78c9e100e47e8ab1d6729fa5a6e0134dd2ddabf",
-  "artAcceptance": "candidate_pending_user_review",
-  "status": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "animationSha256": "41c94d20d10a752aa91ee72388b8db468ba6ccd05d9f893e91f358bde9ac9d5b",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "status": "accepted",
+  "userReviewConfirmed": true,
   "internalChecksOnly": true,
   "sourceCount": 6,
   "frameCount": 6,
@@ -195,7 +195,11 @@
       "detail": "An intentional lifted trailing boot appears in approach. Subsequent drawn landing/weight absorption also shifts source boot positions: viewer-left support spans approximately440..590px and viewer-right support approximately760..895px (including lifted foot), with a vertical lift to about1090px. These actual changes were preserved, not bbox-fitted or hidden by alignment. Foot skating/volume and560ms arrival pacing remain pending user review."
     }
   ],
-  "visualReview": "Internal static-file observations only; actual-speed playback and final art approval require user review. No GUI or browser automation was performed.",
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
   "remaining": [
     "User review of identity, pose progression, feet/scale drift, alpha and actual560ms playback",
     "Unity import and runtime behavior"
@@ -203,5 +207,22 @@
   "sharedInventoryModified": false,
   "actionContractModified": false,
   "unityValidation": "not_started",
-  "allGameArtComplete": false
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261128/anim-hero-01-portrait-enter.json",
+    "evidenceSha256": "483aea34ed26985bde9d1149ddb6cb3e74898d2c8204db53922be728d0d8511f",
+    "observedAt": "2026-11-28T14:01:21.215249+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-01/front3q/enter/atlas.png",
+      "sha256": "61a49f1a10d17885f4a7cabf9c0fa2d27ce7026454b277462342382945fc0a1f"
+    },
+    "reviewedSequenceSha256": "ea485f0ee37e9878fcaac4a42010733aaccb38eade29bbf36b54451ae4168974",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": "Internal static-file observations only; actual-speed playback and final art approval require user review. No GUI or browser automation was performed.",
+  "warningsRecordedBeforeUserApproval": true
 }

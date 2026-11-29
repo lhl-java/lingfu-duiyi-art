@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "entityId": "collectible-f01-minion-02",
+  "actionId": "idle",
+  "recordedAt": "2026-11-28T13:35:04.023815+00:00",
+  "masterFile": "delivery/characters/collectible-f01-minion-02/master.png",
+  "masterSha256": "bb5ad6629f07f1246de3aa21f5957686abc99558dfa7f830bd1a43457bfa6a2b",
+  "method": "Agent file observation of this approved native master and the four actual idle frames using the 1:1 source boot crops with50px absolute coordinate grid. No GUI or user review, no alpha-bbox baseline, and no root copied from another entity.",
+  "measurementImage": "qa/continuation-20261127/collectible-f01-minion-02-idle-feet-measurement.png",
+  "measurementImageSha256": "448bf5e351e61fd8566d319effc334ad22c79a688c48bf41c9527b589a96533e",
+  "measurementCropRect": [
+    200,
+    1030,
+    920,
+    224
+  ],
+  "measurementPixelScale": 1,
+  "coordinateOrigin": "top-left",
+  "units": "pixels",
+  "sourceCanvas": [
+    1254,
+    1254
+  ],
+  "sourceAnchorTopLeft": [
+    642,
+    1211
+  ],
+  "anchorTopLeft": [
+    687,
+    1256
+  ],
+  "anchorMeaning": "Suggested stance-center midpoint between this character own forward/back boot support points; perspective causes their different source Y coordinates.",
+  "sourceToOutputOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "perFrameRegistrationShift": [
+    0,
+    0
+  ],
+  "perFrameBboxFit": false,
+  "perFrameRescaling": false,
+  "approximateManualSolePoints": [
+    {
+      "image": "master",
+      "viewerLeftSole": [
+        335,
+        1241
+      ],
+      "viewerRightSole": [
+        950,
+        1181
+      ],
+      "measurementUncertaintyPixels": 8
+    },
+    {
+      "image": "frame-01",
+      "viewerLeftSole": [
+        336,
+        1242
+      ],
+      "viewerRightSole": [
+        950,
+        1183
+      ],
+      "measurementUncertaintyPixels": 8
+    },
+    {
+      "image": "frame-02",
+      "viewerLeftSole": [
+        336,
+        1242
+      ],
+      "viewerRightSole": [
+        950,
+        1181
+      ],
+      "measurementUncertaintyPixels": 8
+    },
+    {
+      "image": "frame-03",
+      "viewerLeftSole": [
+        336,
+        1242
+      ],
+      "viewerRightSole": [
+        950,
+        1183
+      ],
+      "measurementUncertaintyPixels": 8
+    },
+    {
+      "image": "frame-04",
+      "viewerLeftSole": [
+        338,
+        1241
+      ],
+      "viewerRightSole": [
+        952,
+        1183
+      ],
+      "measurementUncertaintyPixels": 8
+    }
+  ],
+  "internalOpinion": "Planted-boot support points remain within the8px observation uncertainty. Hair, cloth and face detail changes are kept exactly as generated; this is not a motion approval.",
+  "warnings": [
+    {
+      "id": "manual_root_pending_user_review",
+      "detail": "Root[687,1256] is a per-entity source-grid suggestion; user review and Unity remain pending."
+    },
+    {
+      "id": "idle_loop_continuity_pending_user_review",
+      "detail": "Four independently drawn breathing/blink phases, including hair rise in frame2, require actual1600ms loop/seam and identity review. No per-frame alignment or scaling conceals changes."
+    }
+  ],
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

@@ -8,14 +8,14 @@
   "sourceSha256": "5cb4f2939fc62d4c414a8fd4b60f64a9251833f6fbc463920789c0478d363193",
   "generationRecord": "art/fx/fx-021-sheet-v2.png.generation.json",
   "animation": "delivery/fx/target/animation.json",
-  "animationSha256": "aeea5c44665a460eb066e26936c494b553c1f73fee715f529201bf9334ce4a23",
+  "animationSha256": "0e15ccd77d2a2307b2976ed968a354cafc14dd473197995cddd4d89bd33aa776",
   "atlasMap": "delivery/fx/target/atlas.json",
-  "artAcceptance": "candidate_pending_user_review",
-  "status": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "artAcceptance": "accepted",
+  "status": "accepted",
+  "userReviewConfirmed": true,
   "loop": true,
   "designLoopRequired": true,
-  "loopSeamUserReview": "pending",
+  "loopSeamUserReview": "confirmed_by_user",
   "fileCompleteCandidatePackage": true,
   "wholeContractComplete": false,
   "quadrantSpill": [
@@ -333,9 +333,8 @@
   "actualModel": null,
   "actualQuality": null,
   "limits": [
-    "User visual and actual-speed review remain pending.",
-    "No Unity runtime/blend/trigger validation.",
-    "Automatic checks do not establish motion quality or artistic continuity."
+    "Unity runtime/blend/trigger validation remains separate.",
+    "Original source color profile remains unverified."
   ],
   "computerUseUsed": false,
   "sharedIndexesModified": false,
@@ -352,5 +351,27 @@
     "framesReversedOrDuplicated": false,
     "agentObservationOnly": true,
     "userReviewStatus": "pending"
-  }
+  },
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "全部通过",
+    "evidence": "records/user-reviews/20261128/fx-021-sequence.json",
+    "evidenceSha256": "ab8ae7287beed372b94b60c98d362d0bc312a4b12e4dabc99adf3a6a6aab3739",
+    "observedAt": "2026-11-28T13:43:55.805388+00:00",
+    "candidate": {
+      "path": "delivery/fx/target/atlas.png",
+      "sha256": "7bed0ca83cb5c077b91bea67d62142c6ec5ff6f9db9675e6fd9341374ec54ff2"
+    },
+    "reviewedSequenceSha256": "fbcf472b88f456465b1989df1bd4fe1dff86749f4bdaac09e89dbfa4dbbe0feb",
+    "scope": "exact_rendered_FX_frames_order_timings_alpha_light_dark_and_loop_visuals_only_not_character_motion_UI_board_or_Unity"
+  },
+  "loopContractResolved": true,
+  "warningsRecordedBeforeUserApproval": true,
+  "preUserReviewLimits": [
+    "User visual and actual-speed review remain pending.",
+    "No Unity runtime/blend/trigger validation.",
+    "Automatic checks do not establish motion quality or artistic continuity."
+  ]
 }
