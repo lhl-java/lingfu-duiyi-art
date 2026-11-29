@@ -86,6 +86,24 @@
     "returnedModelOrQuality": false
   },
   "unverifiedReason": "Host tool exposes no model/quality selector or disclosed model/quality metadata.",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false
+  "artAcceptance": "accepted_rendered_sequence_source_scope",
+  "userReviewConfirmed": false,
+  "acceptance": "source_for_user_accepted_FX_sequence",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "全部通过",
+    "evidence": "records/user-reviews/20261128/fx-015-sequence.json",
+    "evidenceSha256": "f603987b56effcd23606afa13470514d3c7b8a295b8a5298b10ec3cd96bf4f1a",
+    "observedAt": "2026-11-28T13:43:55.805388+00:00",
+    "candidate": {
+      "path": "delivery/fx/death/atlas.png",
+      "sha256": "9d8c6a7282a4625ad39ea88f35baaa9a73f455122de664aa5809ee158b57fc7e"
+    },
+    "reviewedSequenceSha256": "cd10a0ec0c02d7ef9dac96823d069f39003441745d0d50f35da6b51c07528f5d",
+    "scope": "exact_rendered_FX_frames_order_timings_alpha_light_dark_and_loop_visuals_only_not_character_motion_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false,
+  "acceptanceScope": "exact_rendered_FX_frames_order_timings_alpha_light_dark_and_loop_visuals_only_not_character_motion_UI_board_or_Unity"
 }

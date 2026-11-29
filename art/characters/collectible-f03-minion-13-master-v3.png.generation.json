@@ -1,0 +1,186 @@
+{
+  "file": "art/characters/collectible-f03-minion-13-master-v3.png",
+  "sha256": "0f60d259cfffadc02d78f5263955dec0c4e8e39c205a0619502d1cf304235825",
+  "width": 1254,
+  "height": 1254,
+  "format": "PNG",
+  "mode": "RGBA",
+  "imageMetadataKeys": [],
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "fullyTransparentPixels": 780727,
+    "bbox": [
+      0,
+      16,
+      1234,
+      1240
+    ]
+  },
+  "colorEncoding": {
+    "iccPresent": false,
+    "sRGBChunkPresent": false,
+    "verified": false
+  },
+  "generatedAt": "2026-11-28T14:03:13.932553+00:00",
+  "generatedAtEvidence": "host_file_creation_time_not_service_timestamp",
+  "recordedAt": "2026-11-28T18:04:15.259083+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "art_source": "host_image",
+  "callId": "exec-6c21f92b-161d-40e6-9f6a-61f83f5ab7b0",
+  "actualModel": null,
+  "actualQuality": null,
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "prompt": "prompts/continuation-20261127/collectible-f03-minion-13-master-v3.txt",
+  "promptSha256": "e55dfd74c2b97f9eff405b71e7373416c3daca3c8c4665c83aa4253cbb558dd6",
+  "references": [
+    {
+      "path": "art/characters/collectible-f03-minion-13-master-v1.png",
+      "role": "actual edit target: preserve cauldron-spirit face, asymmetric taiji, helmet, armor, materials, boots and standing pose; this v1 candidate is unaccepted",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f03-minion-13-master-v1.png",
+      "sha256": "500bd182322d171cbe2c437d0fc9a6bcda83e0edfa00a1cbd1db4eff84a8d660",
+      "inputImageIndex": 1
+    },
+    {
+      "path": "delivery/cards/art/collectible-f03-minion-13.png",
+      "role": "accepted original card identity; authoritative viewer-left staff and viewer-right presenting palm hand ownership",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\collectible-f03-minion-13.png",
+      "sha256": "92cc954f4856d89581a0b2f225fc70e0e7dfc8264f2ac68b6c8c42392f98445c",
+      "inputImageIndex": 2
+    },
+    {
+      "path": "delivery/characters/collectible-f03-minion-05/master.png",
+      "role": "accepted same-project personified ceramic alchemy spirit; coherent rounded spirit anatomy and jade/gold material finish only",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-f03-minion-05\\master.png",
+      "sha256": "b78f3ad703a3ea4bffad6da53ea643d59a96f49e96919b1a693e8bedc93ec587",
+      "inputImageIndex": 3
+    },
+    {
+      "path": "references/art/mail-ui.png",
+      "role": "primary Daoist jade/ivory/gold palette and material direction, no UI",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "inputImageIndex": 4
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "role": "primary rounded hand-painted ornament and edge finish, no UI",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "inputImageIndex": 5
+    }
+  ],
+  "submittedParameters": {
+    "prompt": "Use case: precise-object-edit. Repair ONE full-body Daoist chibi cauldron lord 九转炉君 collectible-f03-minion-13. Input1 is the current standing full-body candidate and is the actual edit target. Preserve the identical adorable round laughing cauldron-spirit face with white eyebrows, ornate jade/gold furnace helmet and central jade crest/crossbar/red tassels, broad rounded golden armor with jade green inlays and ivory cloud ornaments, the exact non-mirrored taiji chest medallion, white cloth sleeves, short plated legs and paired jade/gold boots. Input2 is the accepted original card and is the hand-ownership authority. Input3 is an accepted same-project ceramic alchemy spirit for coherent anthropomorphic round forms and jade/gold material finish only; never copy its identity. Inputs4/5 are the project's primary Daoist UI material/style references without any UI/text.\n\nCorrect ONLY the reversed arm functions by actually repainting the arms/hands and prop: the character's RIGHT hand on VIEWER-LEFT holds exactly ONE upright green/gold staff with a gold/jade lotus bowl head and one restrained golden orb, including its original jade pendant and red tassel, like the ownership in input2. The character's LEFT hand on VIEWER-RIGHT opens forward in a friendly presenting palm gesture. Completely remove the old viewer-right staff and old viewer-left presenting palm arrangement. Exactly two attached arms and hands, one staff total; believable rounded armored joints and natural sleeve connections. Do not horizontally mirror the whole figure or reverse the chest taiji, helmet, clothing, ornaments or boots. Keep the upright standing ready pose from input1 rather than the leaning card action. Preserve the original face and all body/material details.\n\nOutput one complete isolated native high-definition 1254x1254 RGBA full-body figure with genuine transparent background. Keep the entire helmet, both tassels, staff bowl/shaft/pendant, open hand, armor and both boots inside clear margins. No floor, shadow, detached particles, halo, smoke, white fog, blazing spell effects, background, UI, letters, numbers, grid, collage, multiple variants or watermark. This must be a true localized image redraw, never a programmatic mirror or pasted prop.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f03-minion-13-master-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\collectible-f03-minion-13.png",
+      "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-f03-minion-05\\master.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png"
+    ],
+    "transparent_background": true
+  },
+  "evidence": {
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a1ce02-2be3-75b3-8d63-064587a3876d\\exec-6c21f92b-161d-40e6-9f6a-61f83f5ab7b0.png",
+    "resultId": "exec-6c21f92b-161d-40e6-9f6a-61f83f5ab7b0",
+    "returnedFields": [
+      "image_url",
+      "output_hint"
+    ]
+  },
+  "nativePixelsUnscaled": true,
+  "acceptance": "accepted_static_master_visual_scope",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "evidence": "records/user-reviews/20261128/collectible-f03-minion-13-master.json",
+    "evidenceSha256": "9e95d0788d8f0bf38daa00485b96a5f844e7af9ce57be75f30ffbd5663f41ea3",
+    "source": "user_message_in_current_chat",
+    "observedAt": "2026-11-29T03:17:24.072546+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "messageId": null,
+    "quote": "通过",
+    "candidate": {
+      "path": "delivery/characters/collectible-f03-minion-13/master-v3.png",
+      "sha256": "1c5ad9f1350ed656a9fefdc00b15d56da6c1d644377ba4509bdfc0d3feb65983"
+    }
+  },
+  "unverifiedReason": "Host image tool exposes no model, quality or native-size selector; unknown fields are not inferred from prompt.",
+  "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+  "visualReview": {
+    "at": "2026-11-29T03:17:25.058158+00:00",
+    "method": "Human user's verbatim explicit approval is recorded for this exact candidate SHA256; file and source-chain checks are separate",
+    "note": "用户在本聊天实际审核两张持侧修正版页面后明确回复“通过”，只采用静态母图，动作另审。",
+    "scope": "static_character_master_identity_and_silhouette_only",
+    "humanReview": {
+      "status": "confirmed",
+      "reviewerType": "human_user",
+      "evidence": "records/user-reviews/20261128/collectible-f03-minion-13-master.json",
+      "evidenceSha256": "9e95d0788d8f0bf38daa00485b96a5f844e7af9ce57be75f30ffbd5663f41ea3",
+      "source": "user_message_in_current_chat",
+      "observedAt": "2026-11-29T03:17:24.072546+00:00",
+      "timestampEvidence": "recorded_observation_time_not_message_service_time",
+      "messageId": null,
+      "quote": "通过",
+      "candidate": {
+        "path": "delivery/characters/collectible-f03-minion-13/master-v3.png",
+        "sha256": "1c5ad9f1350ed656a9fefdc00b15d56da6c1d644377ba4509bdfc0d3feb65983"
+      }
+    },
+    "evidence": [
+      "qa/continuation-20261127/collectible-f03-minion-13-master.json",
+      "qa/continuation-20261127/collectible-f03-minion-13-master-v3-light-dark.png",
+      "qa/continuation-20261127/collectible-f03-minion-13-master-v3-256-light-dark.png"
+    ],
+    "animationAccepted": false,
+    "colorSpaceVerified": false,
+    "unityValidated": false
+  },
+  "limitations": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Static master review does not accept any action frames, motion or timing.",
+    "Animation torso/foot root has not been measured; static center pivot is not an action root.",
+    "Unity import and runtime display have not been validated."
+  ],
+  "userVisualReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "evidence": "records/user-reviews/20261128/collectible-f03-minion-13-master.json",
+    "evidenceSha256": "9e95d0788d8f0bf38daa00485b96a5f844e7af9ce57be75f30ffbd5663f41ea3",
+    "source": "user_message_in_current_chat",
+    "observedAt": "2026-11-29T03:17:24.072546+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "messageId": null,
+    "quote": "通过",
+    "candidate": {
+      "path": "delivery/characters/collectible-f03-minion-13/master-v3.png",
+      "sha256": "1c5ad9f1350ed656a9fefdc00b15d56da6c1d644377ba4509bdfc0d3feb65983"
+    }
+  },
+  "userVisualReviewPending": false
+}
