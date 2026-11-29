@@ -162,6 +162,21 @@ def discover_pending():
                 category = "fx" if record.get("category") == "fx-sequence" else "actions"
                 sources.append((path, {category: [record]}))
         for source, record in sources:
+            for raw in record.get('uiStates', []):
+                if not isinstance(raw,dict) or raw.get('id') in accepted_variants or not is_pending(raw):
+                    continue
+                row=rows.get(raw.get('id','').split('::')[0])
+                variant=next((v for v in row.get('variants',[]) if v['id']==raw.get('id')),None) if row else None
+                if not variant or not existing_paths(raw.get('file')): continue
+                digest=raw.get('sha256',raw.get('screenSha256'))
+                if sha(raw['file'])!=digest: raise ValueError('Explicit UI review bytes changed')
+                identity=(raw['id'],digest)
+                if identity in seen['uiStates']: continue
+                entry=dict(raw)
+                entry.update(sha256=digest,batchDate=date_from_path(source),status='candidate_pending_user_review',
+                    qaRecord=raw.get('qaRecord',rel(source)),
+                    previews=[dict(file=p,sha256=sha(p)) for p in existing_paths(raw.get('previews',[]))])
+                seen['uiStates'].add(identity);result['uiStates'].append(entry)
             for category in ("actions", "fx", "boards", "props"):
                 for raw in record.get(category, []):
                     if not isinstance(raw, dict) or not is_pending(raw):

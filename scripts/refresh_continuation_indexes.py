@@ -176,6 +176,12 @@ def main():
         acceptanceStatus=a["acceptanceStatus"], blockers=a.get("blockers", []))
         for a in contract["actions"] if a not in accepted_actions]
     accepted = read("delivery/accepted-assets.json")
+    accepted_action_outputs={path for action in accepted_actions for path in action.get('rgbaSequence',[])}
+    derivative_record=ROOT/'qa/hero01-attack-portrait-acceptance.json'
+    if derivative_record.is_file():
+        for frame in read('qa/hero01-attack-portrait-acceptance.json').get('acceptedDerivativeFrames',[]):
+            if sha(frame['file'])!=frame['sha256']: raise ValueError('Previously accepted portrait animation derivative changed')
+            accepted_action_outputs.add(frame['file'])
     fx_manifests = [r["animation"]["manifestPath"] for r in items
         if r["category"] == "fx-sequence" and r.get("artAcceptance") == "accepted"]
     summary = inventory.get("summary", {}).copy()
@@ -194,6 +200,7 @@ def main():
         uiRequiredSystems=len(ui_rows), uiRequiredStates=len(ui_variants), uiLayoutAcceptedStates=ui["layoutAcceptedStates"],
         uiFinalArtReadySystems=ui["finalArtReadyScreens"], uiFinalArtReadyStates=ui["finalArtReadyStates"],
         acceptedActionNativePoses=sum(a.get("actualFrames", 0) or 0 for a in accepted_actions),
+        acceptedActionFrameOutputFiles=len(accepted_action_outputs),
         requiredActions=len(contract["actions"]), completeActionsAccepted=len(accepted_actions), completeActionsProduced=len(accepted_actions),
         remainingUnacceptedActions=len(missing_actions), requiredFXSequences=categories["fx-sequence"]["rows"],
         acceptedFXSequences=categories["fx-sequence"]["acceptedRows"], wholeGameArtComplete=False, readyForFinalSubmission=False)

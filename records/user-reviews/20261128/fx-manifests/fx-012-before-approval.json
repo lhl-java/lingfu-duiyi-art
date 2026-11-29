@@ -1,0 +1,189 @@
+{
+  "assetId": "fx-012",
+  "name": "冰缚循环",
+  "category": "fx-sequence",
+  "artSource": "host_image",
+  "source": {
+    "path": "art/fx/fx-012-sheet-v1.png",
+    "sha256": "4ee2c3836b2a932c4e4339b13daec5d7d4b5b19a76aaf41d2183987e73250eb2",
+    "generationRecord": "art/fx/fx-012-sheet-v1.png.generation.json",
+    "generationRecordSha256": "1739895d64ea052f03799c1e74acee15617444b6dba410e0d1cebe03b2c38632"
+  },
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "nativeCellCanvas": [
+    627,
+    627
+  ],
+  "atlas": "delivery/fx/freeze/atlas.png",
+  "atlasSha256": "d1a2a6676c591d6cbbc64687ff70d8743b2504cf02aa01f7e9da0d0dcafe176f",
+  "atlasCanvas": [
+    1024,
+    1024
+  ],
+  "sliceMap": "delivery/fx/freeze/atlas.json",
+  "frameCanvas": [
+    500,
+    500
+  ],
+  "frameCount": 4,
+  "frames": [
+    {
+      "file": "delivery/fx/freeze/frames/frame-01.png",
+      "sha256": "b6fdc971dc693226408a4141f0f91ff5b6c9cec1f2bd850040ba0ab0e1488bec",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 0,
+      "phase": "freeze_glint_quarter0",
+      "durationMs": 260,
+      "atlasRectTopLeft": [
+        8,
+        8,
+        500,
+        500
+      ],
+      "sourceBox": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "sourceRectXYWH": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 63
+    },
+    {
+      "file": "delivery/fx/freeze/frames/frame-02.png",
+      "sha256": "98ab86a8be6f9fd6a7e1c7f10e84165a7bc9a30e78b75e7fea1e0f9d6731a026",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 1,
+      "phase": "freeze_glint_quarter1",
+      "durationMs": 260,
+      "atlasRectTopLeft": [
+        516,
+        8,
+        500,
+        500
+      ],
+      "sourceBox": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "sourceRectXYWH": [
+        627,
+        0,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 58
+    },
+    {
+      "file": "delivery/fx/freeze/frames/frame-03.png",
+      "sha256": "42e5fdbb743c2859d9cb6b45c874130d941222a6cabbc09932e547ae4c6431bb",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 2,
+      "phase": "freeze_glint_quarter2",
+      "durationMs": 260,
+      "atlasRectTopLeft": [
+        8,
+        516,
+        500,
+        500
+      ],
+      "sourceBox": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "sourceRectXYWH": [
+        0,
+        627,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 62
+    },
+    {
+      "file": "delivery/fx/freeze/frames/frame-04.png",
+      "sha256": "ad75669f2edbeb0a466093525506c789ad012dc895adf0cbeefca3247503897c",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 3,
+      "phase": "freeze_glint_quarter3",
+      "durationMs": 260,
+      "atlasRectTopLeft": [
+        516,
+        516,
+        500,
+        500
+      ],
+      "sourceBox": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "sourceRectXYWH": [
+        627,
+        627,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 56
+    }
+  ],
+  "durationsMs": [
+    260,
+    260,
+    260,
+    260
+  ],
+  "totalDurationMs": 1040,
+  "loop": true,
+  "designLoopRequired": true,
+  "loopDesignFlagMatched": true,
+  "loopContractResolved": false,
+  "loopSeamUserReview": "pending",
+  "blend": "alpha",
+  "pivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "coordinateOrigin": "top-left",
+  "preview": {
+    "light": "delivery/fx/freeze/previews/fx-012-light-256.gif",
+    "dark": "delivery/fx/freeze/previews/fx-012-dark-256.gif"
+  },
+  "contactSheet": "delivery/fx/freeze/previews/contact-light-dark.png",
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Four independently painted cyclic phases are proposed; user review of all transitions including phase4-to-phase1 remains pending. No reversed or duplicated frames were added.",
+    "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Loop geometry remains pending: visible-alpha envelope center span is 44.0px horizontally and 29.5px vertically at native-cell scale. Original phase placement is preserved; user must assess jitter, including phase4-to-phase1."
+  ],
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}
