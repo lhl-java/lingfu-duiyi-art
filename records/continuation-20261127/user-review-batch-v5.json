@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 2,
+  "preparedAt": "2026-11-28T14:05:49.028104+00:00",
+  "batchDate": "20261127",
+  "game": "灵符对弈",
+  "page": "previews/continuation-20261127/index-v5.html",
+  "pageSha256": "d4d9581a65bfa3ab78c5a6e731cbcb9427c6c5082204e6f7180a91e4f52d76f7",
+  "masters": [],
+  "uiStates": [
+    {
+      "id": "ui-028::unlocked",
+      "file": "delivery/ui/screens/lesson_detail--unlocked.png",
+      "sha256": "2147396dd607353ae57e778de41c6e3cef21880de1644515a37df206bf295439",
+      "nativeArtDependencies": [
+        "master-enemy-01"
+      ],
+      "qaRecord": "qa/continuation-20261111/ui-028-review.json",
+      "status": "candidate_pending_user_review",
+      "batchDate": "20261111"
+    },
+    {
+      "id": "ui-028::locked",
+      "file": "delivery/ui/screens/lesson_detail--locked.png",
+      "sha256": "e00e2ab471188cd76504a4ae73dce054c23f0c62fba5466c1585b1954bf2f7ce",
+      "nativeArtDependencies": [
+        "master-enemy-02"
+      ],
+      "qaRecord": "qa/continuation-20261111/ui-028-review.json",
+      "status": "candidate_pending_user_review",
+      "batchDate": "20261111"
+    },
+    {
+      "id": "ui-028::completed",
+      "file": "delivery/ui/screens/lesson_detail--completed.png",
+      "sha256": "da0696fd37e752c931a64253a6e4a543cb0eed4569432a434aaad58bc4f20185",
+      "nativeArtDependencies": [
+        "master-enemy-01"
+      ],
+      "qaRecord": "qa/continuation-20261111/ui-028-review.json",
+      "status": "candidate_pending_user_review",
+      "batchDate": "20261111"
+    },
+    {
+      "id": "ui-028::replay",
+      "file": "delivery/ui/screens/lesson_detail--replay.png",
+      "sha256": "da0696fd37e752c931a64253a6e4a543cb0eed4569432a434aaad58bc4f20185",
+      "nativeArtDependencies": [
+        "master-enemy-01"
+      ],
+      "qaRecord": "qa/continuation-20261111/ui-028-review.json",
+      "status": "candidate_pending_user_review",
+      "batchDate": "20261111"
+    }
+  ],
+  "actions": [],
+  "fx": [],
+  "boards": [
+    {
+      "id": "board-01-background-v2",
+      "category": "board-layer",
+      "file": "art/scenes/board-01-background-v2.png",
+      "qaRecord": "qa/continuation-20261127/board-01-background-v2-candidate.json",
+      "previews": [
+        {
+          "file": "art/scenes/board-01-background-v2.png",
+          "sha256": "97bc4d81e3e5534b7161aeb7f6fe35972a58eb4919c05ec09e2846ff20b271f3"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "scope": "Background draft only; native resolution too small; complete board count remains zero",
+      "warnings": [
+        "Native 1672x941 below required1920x1080",
+        "Other three board layers remain missing"
+      ],
+      "batchDate": "20261127"
+    }
+  ],
+  "props": [],
+  "userReviewStatus": "pending",
+  "computerUseUsed": false,
+  "allGameArtComplete": false,
+  "categoryCounts": {
+    "masters": 0,
+    "uiStates": 4,
+    "actions": 0,
+    "fx": 0,
+    "boards": 1,
+    "props": 0
+  },
+  "currentBatchCounts": {
+    "masters": 0,
+    "uiStates": 0,
+    "actions": 0,
+    "fx": 0,
+    "boards": 1,
+    "props": 0
+  },
+  "sourceRoute": "See per-image generation records; actual model and quality remain unknown when undisclosed."
+}

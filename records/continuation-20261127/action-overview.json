@@ -1,0 +1,795 @@
+{
+  "recordedAt": "2026-11-28T13:48:01.954286+00:00",
+  "page": "previews/continuation-20261127/action-overview.html",
+  "pageSha256": "83549612158ec039e9e2d13116d1c182955f698f26d5e322d56235a95239eda5",
+  "actions": [
+    {
+      "id": "anim-hero-02-portrait-hurt",
+      "entityId": "hero-02",
+      "entityName": "苏小铃",
+      "actionId": "hurt",
+      "animation": "delivery/animations/hero-02/front3q/hurt/animation.json",
+      "qaRecord": "qa/continuation-20261127/hero-02-hurt-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/animations/hero-02/front3q/hurt/previews/hurt-light-512.gif",
+          "sha256": "17173db1662085bf6214862c397978c92effd3b9c552a85208281580c569b409"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/hurt/previews/hurt-light-128.gif",
+          "sha256": "194f8029f694ecde26ce79db591704024838fa3814081859216fd66c3ffbe244"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/hurt/previews/hurt-dark-512.gif",
+          "sha256": "987447b4bd6a0967912c2cb5cbbeb3aeb65ce98456ed2035b4ea3592ce24ff63"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/hurt/previews/hurt-dark-128.gif",
+          "sha256": "d820fb7573ae373ff999099823d1224063cbf595f282751e6a7c4b13196ffc2d"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/hurt/previews/contact-light-dark.png",
+          "sha256": "9361298a73c418136d3d191459cb37c7d91eb7b0ef741e5732898379808481cb"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/hurt/previews/index.html",
+          "sha256": "4b714b457cb8c649f85d7e7f5038329f91935976077545b08605d460e2c51a84"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "warnings": [
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 1,
+          "file": "animations/hero-02/front3q/hurt/source/frame-01-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 1,
+          "file": "animations/hero-02/front3q/hurt/source/frame-01-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 2,
+          "file": "animations/hero-02/front3q/hurt/source/frame-02-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 2,
+          "file": "animations/hero-02/front3q/hurt/source/frame-02-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 3,
+          "file": "animations/hero-02/front3q/hurt/source/frame-03-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 3,
+          "file": "animations/hero-02/front3q/hurt/source/frame-03-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 4,
+          "file": "animations/hero-02/front3q/hurt/source/frame-04-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 4,
+          "file": "animations/hero-02/front3q/hurt/source/frame-04-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "manual_root_pending_user_review",
+          "detail": "Root[690,1250] is a project-specific manual suggestion from hero-02 stance observations; user motion review and Unity verification are still required."
+        },
+        {
+          "id": "native_foot_placement_drift",
+          "detail": "Manual crop observation estimates recoil viewer-left boot about60px left of contact/recovery, with roughly10px sole-height change. Uniform source offset preserves this native change; user must judge grounded-motion continuity."
+        }
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "8e9c1eb9012490637e4586f4a2398a3c56076bf025405ac8273df4d1d4f4076d",
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "loop": false
+    },
+    {
+      "id": "anim-hero-02-portrait-idle",
+      "entityId": "hero-02",
+      "entityName": "苏小铃",
+      "actionId": "idle",
+      "animation": "delivery/animations/hero-02/front3q/idle/animation.json",
+      "qaRecord": "qa/continuation-20261127/hero-02-idle-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/animations/hero-02/front3q/idle/previews/idle-light-512.gif",
+          "sha256": "77c9c822c492fe817f101800c4d6da898c5258f4ca596d80caca7c141ec13fd5"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/idle/previews/idle-light-128.gif",
+          "sha256": "a99e7d8dd8436cdc0d9499b9f35b770611baa46505e211ada3280bc4ca17228f"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/idle/previews/idle-dark-512.gif",
+          "sha256": "14be9a04ccf797e2ff68f5716689cccd616012b4aba718c5875057e0038b3803"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/idle/previews/idle-dark-128.gif",
+          "sha256": "852b3b845f8b9cdf0c1c055fa2aaeb2734b62dd6ae5ae0a35d332756977f655b"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/idle/previews/contact-light-dark.png",
+          "sha256": "c1b3c6aaa1c2015ce6dd88c172acd53135fd2415009b5ab2d0980ff42c0d9067"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/idle/previews/index.html",
+          "sha256": "1ba00738ae55ca86416552309ddf4b988d218628d917c05f8f33a65b727cd836"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "loop": true,
+      "warnings": [
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 1,
+          "file": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 1,
+          "file": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 2,
+          "file": "animations/hero-02/front3q/idle/source/frame-02-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 3,
+          "file": "animations/hero-02/front3q/idle/source/frame-03-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 3,
+          "file": "animations/hero-02/front3q/idle/source/frame-03-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 4,
+          "file": "animations/hero-02/front3q/idle/source/frame-04-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 4,
+          "file": "animations/hero-02/front3q/idle/source/frame-04-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "manual_root_pending_user_review",
+          "detail": "Root[690,1250] is a manual hero02 stance suggestion from accepted master and current idle drawings; user loop review and Unity verification remain required."
+        },
+        {
+          "id": "idle_loop_continuity_pending_user_review",
+          "detail": "Four independent AI drawings can differ in face, cloth and accessory detail even with stable boots. Breathing subtlety and frame4-to1 loop seam have not been approved by a user or GUI playback review."
+        }
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "e53f2e82a1a47c6902ea29637ccbfde48215a448cd091c92a5b2a2fa83dc272a",
+      "exportCanvasSize": [
+        1344,
+        1344
+      ]
+    },
+    {
+      "id": "anim-hero-02-portrait-cast",
+      "entityId": "hero-02",
+      "entityName": "苏小铃",
+      "actionId": "cast",
+      "animation": "delivery/animations/hero-02/front3q/cast/animation.json",
+      "qaRecord": "qa/continuation-20261127/hero-02-cast-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/animations/hero-02/front3q/cast/previews/cast-light-512.gif",
+          "sha256": "34228fb1537431606ce00bb2627964cfb84e8e74190dfa860bbda21264f13f12"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/cast/previews/cast-light-128.gif",
+          "sha256": "9f12d38bb2d5b64605beb8902dccd6e6c9a3b8fe633d4ac129a83aff9a680bc0"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/cast/previews/cast-dark-512.gif",
+          "sha256": "0430e889ff557f8d164866c047fd7e690581f4d68127426186205f9f5fabcdff"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/cast/previews/cast-dark-128.gif",
+          "sha256": "a4a143d6939c07c41abc0bb2166d4df15461cb146e974eb8465cd0c2843dcdcd"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/cast/previews/contact-light-dark.png",
+          "sha256": "f9d8f02ef80716ce75307b3456af41aee809049e0e8b92981af0bea09d76b869"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/cast/previews/index.html",
+          "sha256": "9cb6ede840bc4e3cddce1582adfecf9cdc1609d285ceb1ba287928a517221d07"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        120,
+        100,
+        90,
+        140,
+        170
+      ],
+      "totalDurationMs": 720,
+      "loop": false,
+      "warnings": [
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 1,
+          "file": "animations/hero-02/front3q/cast/source/frame-01-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 1,
+          "file": "animations/hero-02/front3q/cast/source/frame-01-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 2,
+          "file": "animations/hero-02/front3q/cast/source/frame-02-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 2,
+          "file": "animations/hero-02/front3q/cast/source/frame-02-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 3,
+          "file": "animations/hero-02/front3q/cast/source/frame-03-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 3,
+          "file": "animations/hero-02/front3q/cast/source/frame-03-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 4,
+          "file": "animations/hero-02/front3q/cast/source/frame-04-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 4,
+          "file": "animations/hero-02/front3q/cast/source/frame-04-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 5,
+          "file": "animations/hero-02/front3q/cast/source/frame-05-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 5,
+          "file": "animations/hero-02/front3q/cast/source/frame-05-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 6,
+          "file": "animations/hero-02/front3q/cast/source/frame-06-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 6,
+          "file": "animations/hero-02/front3q/cast/source/frame-06-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "manual_root_pending_user_review",
+          "detail": "Root[690,1250] is a manual hero02 stance suggestion from the accepted master and current cast-file observations; user motion review and Unity verification remain required."
+        },
+        {
+          "id": "cast_native_foot_drift",
+          "detail": "Manual crop observation estimates viewer-left sole x405..465 across cast poses, compared with master x473, about60px source variation and up to70px from master; sole-height variation is about25px. No registration translation concealed this. User must review grounded-motion continuity and body-scale changes."
+        }
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "498b3046d8f3518b353cc21865e11ff5cd09fa4f9086a44d61692dd1388ab517",
+      "exportCanvasSize": [
+        1344,
+        1344
+      ]
+    },
+    {
+      "id": "anim-hero-01-portrait-idle",
+      "name": "沈青岚 idle",
+      "entityId": "hero-01",
+      "actionId": "idle",
+      "animation": "delivery/animations/hero-01/front3q/idle/animation.json",
+      "qaRecord": "qa/continuation-20261127/hero-01-idle-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/animations/hero-01/front3q/idle/previews/idle-light-512.gif",
+          "sha256": "75be8d510c944e10eee7cc9c7a4e86ce878d4d233e8eff3e63669192e20ff0dd"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/idle/previews/idle-light-128.gif",
+          "sha256": "743d652b195a4cc3ed3ca88ee70ebf13c37c5060336bd322262e05113d7fa073"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/idle/previews/idle-dark-512.gif",
+          "sha256": "ad448f6d9417b70922080088704b1566843020a7d7997557ccd32ac7727382a8"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/idle/previews/idle-dark-128.gif",
+          "sha256": "04afa121413843ae326b3ac2d92c3331ebe221b93c2bc153dc92c4c9ede8d69d"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/idle/previews/contact-light-dark.png",
+          "sha256": "57eb91a829010637cdccd27e3878943e2f7208bbadd5b2ef142cbb6120d38d8e"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/idle/previews/index.html",
+          "sha256": "60a7a793b738874728aa86015dbec1e5120aa80344978429060cfb24b54110a5"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "frameCount": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "loop": true,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+        "Root[755,1235] is suggested from this hero01 master/current sources only; user visual and cross-action/Unity alignment review remain required.",
+        "Boot soles stay within roughly15px vertically and10px horizontally of the master support observations. Sleeve/hem, sword angle, face and ribbon details differ between independent drawings; loop seam and natural breathing/blink pacing await user review."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "0854ad09b1b9a0e92ccae37bc5f6b2b5f913bf0ab255589db6dd1f7a426f7c08",
+      "exportCanvasSize": [
+        1344,
+        1344
+      ]
+    },
+    {
+      "id": "anim-hero-01-portrait-cast",
+      "name": "沈青岚 cast",
+      "entityId": "hero-01",
+      "actionId": "cast",
+      "animation": "delivery/animations/hero-01/front3q/cast/animation.json",
+      "qaRecord": "qa/continuation-20261127/hero-01-cast-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/animations/hero-01/front3q/cast/previews/cast-light-512.gif",
+          "sha256": "6cd58cff72dbfddf9c1d9c83ed37d896718bde5196a628a0d354d62165ec3a74"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/cast/previews/cast-light-128.gif",
+          "sha256": "251b2df76c225cbc77c7d001686789a2df8cd0c6273bf32769f9f86e06d0cfaa"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/cast/previews/cast-dark-512.gif",
+          "sha256": "a71b0c573740b4150fa0d1a2f7659311cf09ecf317be5a0fe0a70bf6a4f73fd4"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/cast/previews/cast-dark-128.gif",
+          "sha256": "dc32c60dcb6ee19c873b4741154f120288d0e647c5ce339be2a60b3e59180a30"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/cast/previews/contact-light-dark.png",
+          "sha256": "e03ff367645b91bac9913f9d2c5ae53945a60e0a501f9e8e7cd5f0fa25c82a50"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/cast/previews/index.html",
+          "sha256": "523ba25dcb4d50fc1eae33152b7baf2c6093fb8cefee10257e900f353bcbde9d"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        120,
+        100,
+        90,
+        140,
+        170
+      ],
+      "totalDurationMs": 720,
+      "loop": false,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Root[755,1235] is suggested from this hero01 master/current sources only; user visual and cross-action/Unity alignment review remain required.",
+        "The intensify/release drawings broaden the stance: viewer-left support spans approximately330..525px, about195px laterally; release support also lowers to about1233px. Raised sword size/angle, cloth, face and torso differ across redraws. All original movement remains unaligned; user must review foot skating, body volume, weapon perspective and the720ms release/recovery sequence."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "9872a7fc70fa6e589228f4a643131bf0c5bdcbda36530b02f17519583203d96d",
+      "exportCanvasSize": [
+        1344,
+        1344
+      ]
+    },
+    {
+      "id": "anim-hero-01-portrait-enter",
+      "name": "沈青岚 enter",
+      "entityId": "hero-01",
+      "actionId": "enter",
+      "animation": "delivery/animations/hero-01/front3q/enter/animation.json",
+      "qaRecord": "qa/continuation-20261127/hero-01-enter-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/animations/hero-01/front3q/enter/previews/enter-light-512.gif",
+          "sha256": "46122c80f9887e984f870acf35492e59409f3accf88e4e4491c7574b989675aa"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/enter/previews/enter-light-128.gif",
+          "sha256": "0fa9674700b130843fb95fc8328c791938fafce33a5a989aa1cd05bab33bf0ba"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/enter/previews/enter-dark-512.gif",
+          "sha256": "b6a828414de521b74ae3d255c7aefbfd2a91a213742111628444d3c69c56853a"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/enter/previews/enter-dark-128.gif",
+          "sha256": "c3c1759896f2ce5dee388dccd58a2e366178e237f3ec2fe71953ab587122c4a7"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/enter/previews/contact-light-dark.png",
+          "sha256": "5dba4a9d058183730f866ad8434ab1b5b9627a55a10cf5796084ff594dd1318f"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/enter/previews/index.html",
+          "sha256": "c96116f52f993a81f8826f939455facfc8dce2971ffb38a75a04262764aaf736"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        90,
+        100,
+        100,
+        110
+      ],
+      "totalDurationMs": 560,
+      "loop": false,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+        "Root[755,1235] is suggested from this hero01 master/current sources only; user visual and cross-action/Unity alignment review remain required.",
+        "An intentional lifted trailing boot appears in approach. Subsequent drawn landing/weight absorption also shifts source boot positions: viewer-left support spans approximately440..590px and viewer-right support approximately760..895px (including lifted foot), with a vertical lift to about1090px. These actual changes were preserved, not bbox-fitted or hidden by alignment. Foot skating/volume and560ms arrival pacing remain pending user review."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "9e54a0d94b67cdc866edc0cce78c9e100e47e8ab1d6729fa5a6e0134dd2ddabf",
+      "exportCanvasSize": [
+        1344,
+        1344
+      ]
+    },
+    {
+      "id": "anim-hero-01-portrait-victory",
+      "name": "沈青岚 victory",
+      "entityId": "hero-01",
+      "actionId": "victory",
+      "animation": "delivery/animations/hero-01/front3q/victory/animation.json",
+      "qaRecord": "qa/continuation-20261127/hero-01-victory-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/animations/hero-01/front3q/victory/previews/victory-light-512.gif",
+          "sha256": "dd5d5b7fe94c2c296d61477964dbd45b094a098d974e2365b771f15dbfa44c24"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/victory/previews/victory-light-128.gif",
+          "sha256": "0429feb625087557b4ab431e693318935e837bc7c10df64476594f55e0e68426"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/victory/previews/victory-dark-512.gif",
+          "sha256": "cc77bf19a376501c43c8ca8420997eae7a22e32975798801bda399e2df45eb77"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/victory/previews/victory-dark-128.gif",
+          "sha256": "e0b1a07d66b7d22a6a119896a0102e0d8f92380e26d7120822fb5c152221dfe5"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/victory/previews/contact-light-dark.png",
+          "sha256": "4c707cdbe59120bc08d33977c1fcd3965ede2d37f9f9e20928fccde81f59ec92"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/victory/previews/index.html",
+          "sha256": "62c8001742ec82e6e4c4f6935bcb19d6e8ab578d5e38abeb6bcbf0c5b10421bc"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "frameCount": 6,
+      "durationsMs": [
+        120,
+        140,
+        160,
+        160,
+        170,
+        210
+      ],
+      "totalDurationMs": 960,
+      "loop": false,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+        "Root[755,1235] is suggested from this hero01 master/current sources only; user visual and cross-action/Unity alignment review remain required.",
+        "Celebratory drawings shift viewer-left boot support about70px laterally (455..525px), with about15px vertical variation. The raised sword tip in phase2 retains about15px visible source margin, less than the requested24px but no visible clipping. Right-hand sword, left fist/thumbs-up, complete silhouette and underlying pixels are retained. User review of gesture continuity, weapon/body scale, feet and960ms pacing remains pending."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "b0a7d2f36b0e774babfbc197a52c6e94b3529fd5b2782a1cb857ea6b99390469",
+      "exportCanvasSize": [
+        1344,
+        1344
+      ]
+    },
+    {
+      "id": "anim-hero-01-portrait-defeat",
+      "name": "沈青岚 defeat",
+      "entityId": "hero-01",
+      "actionId": "defeat",
+      "animation": "delivery/animations/hero-01/front3q/defeat/animation.json",
+      "qaRecord": "qa/continuation-20261127/hero-01-defeat-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/animations/hero-01/front3q/defeat/previews/defeat-light-512.gif",
+          "sha256": "5281811293b3dfc88ed1380676f7ceabbeae9c4bb08526b5ad42a8618777ab2d"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/defeat/previews/defeat-light-128.gif",
+          "sha256": "38d6e16c809e8b54abda4b5baf81e7a7fd08caafdf896b111c5a9fbf4d459b31"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/defeat/previews/defeat-dark-512.gif",
+          "sha256": "cdcc41f20b35db327419057e26e1922ab7b9e9ee9fd5f492a47d4cede9f952d3"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/defeat/previews/defeat-dark-128.gif",
+          "sha256": "5b38a751b3f09a331508ed2922122f70ea87fca02a3e29238fefd27071429d09"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/defeat/previews/contact-light-dark.png",
+          "sha256": "b5d3c7fad0e98222935cd14c67b6f0be5902209482b507002056150d6a241990"
+        },
+        {
+          "file": "delivery/animations/hero-01/front3q/defeat/previews/index.html",
+          "sha256": "2182a5dc027e2213f7d582bb74395aeba40aee8deaa210c0703a3b4a972a3c56"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "frameCount": 6,
+      "durationsMs": [
+        90,
+        100,
+        110,
+        120,
+        130,
+        170
+      ],
+      "totalDurationMs": 720,
+      "loop": false,
+      "warnings": [
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+        "Root[755,1235] is suggested from this hero01 master/current sources only; user visual and cross-action/Unity alignment review remain required.",
+        "The final four drawings lower to one knee. Rear folded boot is visible/occluded at changing orientations, so its edge is not recorded as a ground-support sole point (null). Front planted boot support varies roughly35..50px vertically from the standing reference. Actual kneeling/body movement remains unaligned and unscaled; user must review rear-leg anatomy, ground contact, sword/body scale and720ms defeat pacing."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "46e66aee28a69414ae52fbe8d6a57f910e3bd46fdf009ce41883d255baf6eb29",
+      "exportCanvasSize": [
+        1344,
+        1344
+      ]
+    },
+    {
+      "id": "anim-collectible-f01-minion-02-portrait-idle",
+      "entityId": "collectible-f01-minion-02",
+      "name": "青竹剑客 idle",
+      "actionId": "idle",
+      "animation": "delivery/animations/collectible-f01-minion-02/front3q/idle/animation.json",
+      "qaRecord": "qa/continuation-20261127/collectible-f01-minion-02-idle-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/animations/collectible-f01-minion-02/front3q/idle/previews/idle-light-512.gif",
+          "sha256": "d5128bfa313412125a93389a6ff243d1919bd8e075476a357d5f90457b3ff5b2"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-02/front3q/idle/previews/idle-light-128.gif",
+          "sha256": "0a22d3a4fef540f374a6c8b15f27c2c8e4099469906b673b42ccaa98460f4c16"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-02/front3q/idle/previews/idle-dark-512.gif",
+          "sha256": "143e88e3accbbada7366c582e7b7a3d7682605744b80174870d0255a8eae3e9c"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-02/front3q/idle/previews/idle-dark-128.gif",
+          "sha256": "2eda5289eec3e7f4bba8e4096e5e5d128db5fd9f2aa35afe54237e1d023d0d4d"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-02/front3q/idle/previews/contact-light-dark.png",
+          "sha256": "be596acce1a20e8af0130a4c5c5218bfe0dbbab9c5326f6f21f0323833f0a10a"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-02/front3q/idle/previews/index.html",
+          "sha256": "b5e61de1177fd69093363d5b61c6a3f230c8783ecb7595242c7c92d089c77cef"
+        }
+      ],
+      "warnings": [
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 1,
+          "file": "animations/collectible-f01-minion-02/front3q/idle/source/frame-01-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 1,
+          "file": "animations/collectible-f01-minion-02/front3q/idle/source/frame-01-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 2,
+          "file": "animations/collectible-f01-minion-02/front3q/idle/source/frame-02-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 2,
+          "file": "animations/collectible-f01-minion-02/front3q/idle/source/frame-02-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 3,
+          "file": "animations/collectible-f01-minion-02/front3q/idle/source/frame-03-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 3,
+          "file": "animations/collectible-f01-minion-02/front3q/idle/source/frame-03-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 4,
+          "file": "animations/collectible-f01-minion-02/front3q/idle/source/frame-04-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 4,
+          "file": "animations/collectible-f01-minion-02/front3q/idle/source/frame-04-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "manual_root_pending_user_review",
+          "detail": "Root[687,1256] is a per-entity source-grid suggestion; user review and Unity remain pending."
+        },
+        {
+          "id": "idle_loop_continuity_pending_user_review",
+          "detail": "Four independently drawn breathing/blink phases, including hair rise in frame2, require actual1600ms loop/seam and identity review. No per-frame alignment or scaling conceals changes."
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "batchDate": "20261127",
+      "animationSha256": "4b5734b857b2f0403ca90e6af2181da894006b7f322548d6618faf4f0397f82d",
+      "frameCount": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "loop": true
+    }
+  ],
+  "count": 9,
+  "userReviewStatus": "pending",
+  "scope": "Only these complete character-motion packages, no board/UI/Unity acceptance.",
+  "allGameArtComplete": false
+}
