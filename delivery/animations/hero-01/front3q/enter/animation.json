@@ -61,7 +61,7 @@
         "path": "animations/hero-01/front3q/enter/source/frame-01-v1.png",
         "sha256": "a5a8a01cb5c96541e4c3e0f7d0f41e9a7f727e4331fb8cecbd474d41f4c00d0f",
         "generationRecord": "animations/hero-01/front3q/enter/source/frame-01-v1.png.generation.json",
-        "generationRecordSha256": "d66b9136f08d0d8a794077fe197681d6a07a2b77a55236abb34ea01e8a0cd409",
+        "generationRecordSha256": "7fb4a8a4481c4672af173f29c4292961178b6cd6a17b88cf232042cb78a8c777",
         "phase": "approach",
         "visibleAlphaAbove8BBox": [
           63,
@@ -120,7 +120,7 @@
         "path": "animations/hero-01/front3q/enter/source/frame-02-v1.png",
         "sha256": "2cf5cdc4a3a5d4a0a1f60126dffa7d7bb67afaa48d935960235e53ef79fd6620",
         "generationRecord": "animations/hero-01/front3q/enter/source/frame-02-v1.png.generation.json",
-        "generationRecordSha256": "47eb74e3a936f8cc04411abfc2c3327266517accfa374881583c6b7c1624683a",
+        "generationRecordSha256": "57942c50350fb337961bcfacfa518854968c5f58f7141610df2f2521a6e5cf53",
         "phase": "land",
         "visibleAlphaAbove8BBox": [
           44,
@@ -179,7 +179,7 @@
         "path": "animations/hero-01/front3q/enter/source/frame-03-v1.png",
         "sha256": "95453f009d89f34e7479486f84b319d2c1c3240f8be7c7fe00d4506ddf44d263",
         "generationRecord": "animations/hero-01/front3q/enter/source/frame-03-v1.png.generation.json",
-        "generationRecordSha256": "5b650531d652c94c9b0cd677c1c1f7c1f21405154797201a0f0854c1ae0f18b1",
+        "generationRecordSha256": "2cd4fc4696233dcfbafef1d4c96d6e6af3286f708b6b835c5345e90c6c9ba4c7",
         "phase": "compress",
         "visibleAlphaAbove8BBox": [
           29,
@@ -238,7 +238,7 @@
         "path": "animations/hero-01/front3q/enter/source/frame-04-v1.png",
         "sha256": "7b04ef6ede9025ad65312c2cbe5dcaa8df1948493be8273d6d742a36de1f1c0d",
         "generationRecord": "animations/hero-01/front3q/enter/source/frame-04-v1.png.generation.json",
-        "generationRecordSha256": "24da65754bb2dad7c48ec1c698746c5a0d169220ae06e748b65af93e297179c9",
+        "generationRecordSha256": "87a8a355724b13e97ce40771ba4b0b1aab7b6ae2140cee38efcbaa3b8defcc45",
         "phase": "rise",
         "visibleAlphaAbove8BBox": [
           104,
@@ -297,7 +297,7 @@
         "path": "animations/hero-01/front3q/enter/source/frame-05-v1.png",
         "sha256": "42446a01603a94f616b639a73725ba5dc3921e8138403362e63b1d7c1dedd82a",
         "generationRecord": "animations/hero-01/front3q/enter/source/frame-05-v1.png.generation.json",
-        "generationRecordSha256": "5f5c2309b5f23210f867cdb34a8a933c9a60a46f447116b2e9b13f9078c4f09f",
+        "generationRecordSha256": "6e60856e36ac5a35d12b26a13afd7bf4646f49f6820706454964a49ed94ef4e4",
         "phase": "ready",
         "visibleAlphaAbove8BBox": [
           102,
@@ -356,7 +356,7 @@
         "path": "animations/hero-01/front3q/enter/source/frame-06-v1.png",
         "sha256": "8772e2858e8e6051c128b7260d34592084ad4f6c176b3ab01620c30816208a95",
         "generationRecord": "animations/hero-01/front3q/enter/source/frame-06-v1.png.generation.json",
-        "generationRecordSha256": "39cb7c2ce5f6fd8e4c217844e759b11c28abe396914728b3c2aa65a8f53411e1",
+        "generationRecordSha256": "d4ae95055e1c1be46a3f59b9fe2c8af5b3b233190cc5fea6baac574cfd89a4b8",
         "phase": "settle",
         "visibleAlphaAbove8BBox": [
           98,
@@ -399,8 +399,8 @@
     "file": "delivery/characters/hero-01/master.png",
     "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39"
   },
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "warnings": [
     {
@@ -472,5 +472,22 @@
       "detail": "An intentional lifted trailing boot appears in approach. Subsequent drawn landing/weight absorption also shifts source boot positions: viewer-left support spans approximately440..590px and viewer-right support approximately760..895px (including lifted foot), with a vertical lift to about1090px. These actual changes were preserved, not bbox-fitted or hidden by alignment. Foot skating/volume and560ms arrival pacing remain pending user review."
     }
   ],
-  "qaRecord": "qa/continuation-20261127/hero-01-enter-candidate.json"
+  "qaRecord": "qa/continuation-20261127/hero-01-enter-candidate.json",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261128/anim-hero-01-portrait-enter.json",
+    "evidenceSha256": "483aea34ed26985bde9d1149ddb6cb3e74898d2c8204db53922be728d0d8511f",
+    "observedAt": "2026-11-28T14:01:21.215249+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-01/front3q/enter/atlas.png",
+      "sha256": "61a49f1a10d17885f4a7cabf9c0fa2d27ce7026454b277462342382945fc0a1f"
+    },
+    "reviewedSequenceSha256": "ea485f0ee37e9878fcaac4a42010733aaccb38eade29bbf36b54451ae4168974",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "acceptanceScope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity",
+  "warningsRecordedBeforeUserApproval": true
 }

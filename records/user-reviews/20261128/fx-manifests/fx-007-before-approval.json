@@ -1,0 +1,185 @@
+{
+  "assetId": "fx-007",
+  "name": "受击闪光",
+  "category": "fx-sequence",
+  "artSource": "host_image",
+  "source": {
+    "path": "art/fx/fx-007-sheet-v1.png",
+    "sha256": "233cdffaa85a0a94787e711e401f625cc548026cc04d182d245added7c6e05a0",
+    "generationRecord": "art/fx/fx-007-sheet-v1.png.generation.json",
+    "generationRecordSha256": "a603ba55affa22ab4ec6d57771f74200c2da11833b42100f1160c716e715ceb8"
+  },
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "nativeCellCanvas": [
+    627,
+    627
+  ],
+  "atlas": "delivery/fx/hurt/atlas.png",
+  "atlasSha256": "e3a8fdcabee6201d364f21851ecaf0425885ae2c236a9451e4e8fd049632769e",
+  "atlasCanvas": [
+    1024,
+    1024
+  ],
+  "sliceMap": "delivery/fx/hurt/atlas.json",
+  "frameCanvas": [
+    500,
+    500
+  ],
+  "frameCount": 4,
+  "frames": [
+    {
+      "file": "delivery/fx/hurt/frames/frame-01.png",
+      "sha256": "b94ca2e5e502eafd08ae9c1e1d88017b06c454eba4bdfc701b461a50e3dd791e",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 0,
+      "phase": "hurt_contact_point",
+      "durationMs": 40,
+      "atlasRectTopLeft": [
+        8,
+        8,
+        500,
+        500
+      ],
+      "sourceBox": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "sourceRectXYWH": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 233
+    },
+    {
+      "file": "delivery/fx/hurt/frames/frame-02.png",
+      "sha256": "be640f0d866e47d93cfbb8b4d69d93d568e3ac0195ca84c2eb4b3ff5e41890e9",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 1,
+      "phase": "localized_hurt_flash",
+      "durationMs": 60,
+      "atlasRectTopLeft": [
+        516,
+        8,
+        500,
+        500
+      ],
+      "sourceBox": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "sourceRectXYWH": [
+        627,
+        0,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 142
+    },
+    {
+      "file": "delivery/fx/hurt/frames/frame-03.png",
+      "sha256": "e0ba596e18c5e2718861bc2509a952acdce673da4a465b39bb02936bf7e33f31",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 2,
+      "phase": "broken_afterglow_ring",
+      "durationMs": 80,
+      "atlasRectTopLeft": [
+        8,
+        516,
+        500,
+        500
+      ],
+      "sourceBox": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "sourceRectXYWH": [
+        0,
+        627,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 162
+    },
+    {
+      "file": "delivery/fx/hurt/frames/frame-04.png",
+      "sha256": "ffcc82247d67619d61a30c7e2a05b78edead03398b88ef07ded848c44c7e89cd",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 3,
+      "phase": "fading_hurt_specks",
+      "durationMs": 120,
+      "atlasRectTopLeft": [
+        516,
+        516,
+        500,
+        500
+      ],
+      "sourceBox": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "sourceRectXYWH": [
+        627,
+        627,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 237
+    }
+  ],
+  "durationsMs": [
+    40,
+    60,
+    80,
+    120
+  ],
+  "totalDurationMs": 300,
+  "loop": false,
+  "designLoopRequired": false,
+  "loopContractResolved": true,
+  "blend": "alpha",
+  "pivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "coordinateOrigin": "top-left",
+  "preview": {
+    "light": "delivery/fx/hurt/previews/fx-007-light-256.gif",
+    "dark": "delivery/fx/hurt/previews/fx-007-dark-256.gif"
+  },
+  "contactSheet": "delivery/fx/hurt/previews/contact-light-dark.png",
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+  ],
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

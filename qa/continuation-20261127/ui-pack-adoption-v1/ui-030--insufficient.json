@@ -1,0 +1,84 @@
+{
+  "id": "ui-030::insufficient",
+  "file": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-030--insufficient.png",
+  "sha256": "59d65a9d419695dfd3c38504bcc94f3c12f3dcc8a8ffe3d49a43fb26b7b6c36d",
+  "recordedAt": "2026-11-29T02:42:22.763707+00:00",
+  "canvas": [
+    1920,
+    1080
+  ],
+  "mode": "RGB",
+  "checks": {
+    "originalComposerMatchesPreviousImagePixels": true,
+    "businessTextExact": true,
+    "businessActionsExact": true,
+    "unreplacedLayersExact": true,
+    "allChangesInsideOriginalPackSlots": true,
+    "acceptedPackHashMatches": true,
+    "newImageGeneration": false,
+    "packImagesNotUpscaled": true
+  },
+  "replacedImageSlotCount": 1,
+  "replacementTransforms": [
+    {
+      "oldFile": "delivery/ui/icons/icon-003.png",
+      "newFile": "delivery/packs/pack-01--sealed.png",
+      "assetVariantId": "pack-01::sealed",
+      "originalSlotRect": [
+        350,
+        330,
+        256,
+        256
+      ],
+      "actualPlacedRect": [
+        368,
+        330,
+        219,
+        256
+      ],
+      "sourceCanvas": [
+        768,
+        896
+      ],
+      "scaleXY": [
+        0.28515625,
+        0.2857142857142857
+      ],
+      "translationTopLeft": [
+        368,
+        330
+      ],
+      "resampling": "PIL LANCZOS downsample",
+      "aspectPreserved": true,
+      "cropped": false,
+      "upscaled": false,
+      "alphaOperation": "existing Screen.pic RGBA alpha_composite; no recolour or paint"
+    }
+  ],
+  "references": [
+    {
+      "path": "delivery/ui/screens/product_detail--insufficient.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\product_detail--insufficient.png",
+      "sha256": "85001d5fc69a150879951e57cbe4bd5109d748eddd285b962338318fb0dde139",
+      "purpose": "实际打开的原状态全屏布局参考；文字、按钮、业务状态和图片槽位保留"
+    },
+    {
+      "path": "delivery/packs/pack-01--sealed.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\packs\\pack-01--sealed.png",
+      "sha256": "924cf8fcce56abacfcf9b9826261d53436dabd89b81eff58bfb4314b6a27d1f3",
+      "purpose": "已获用户通过的基础云台牌包封装图；实际直接RGBA图片输入，替换旧icon-003"
+    },
+    {
+      "path": "art/props/pack-01-sealed-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\props\\pack-01-sealed-v1.png",
+      "sha256": "300824804c37060b0c4a64cbdf88871d578c9a4808b964bfa84d3a13e5eb801f",
+      "purpose": "已打开的牌包原生生成源图；仅追溯和核对，不额外重新绘制"
+    }
+  ],
+  "beforeAfterPreview": "qa/continuation-20261127/ui-pack-adoption-v1/ui-030--insufficient-before-after.png",
+  "fullScreenPreview": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-030--insufficient.png",
+  "technicalStatus": "checks_passed",
+  "artAcceptance": "candidate_pending_full_screen_user_review",
+  "userVisualReviewStatus": "pending",
+  "unityValidation": "not_started"
+}

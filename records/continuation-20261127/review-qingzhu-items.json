@@ -1,0 +1,79 @@
+{
+  "actions": [
+    {
+      "id": "anim-collectible-f01-minion-02-portrait-idle",
+      "entityId": "collectible-f01-minion-02",
+      "name": "青竹剑客 idle",
+      "actionId": "idle",
+      "animation": "delivery/animations/collectible-f01-minion-02/front3q/idle/animation.json",
+      "qaRecord": "qa/continuation-20261127/collectible-f01-minion-02-idle-candidate.json",
+      "previews": [
+        "delivery/animations/collectible-f01-minion-02/front3q/idle/previews/idle-light-512.gif",
+        "delivery/animations/collectible-f01-minion-02/front3q/idle/previews/idle-light-128.gif",
+        "delivery/animations/collectible-f01-minion-02/front3q/idle/previews/idle-dark-512.gif",
+        "delivery/animations/collectible-f01-minion-02/front3q/idle/previews/idle-dark-128.gif",
+        "delivery/animations/collectible-f01-minion-02/front3q/idle/previews/contact-light-dark.png",
+        "delivery/animations/collectible-f01-minion-02/front3q/idle/previews/index.html"
+      ],
+      "warnings": [
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 1,
+          "file": "animations/collectible-f01-minion-02/front3q/idle/source/frame-01-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 1,
+          "file": "animations/collectible-f01-minion-02/front3q/idle/source/frame-01-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 2,
+          "file": "animations/collectible-f01-minion-02/front3q/idle/source/frame-02-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 2,
+          "file": "animations/collectible-f01-minion-02/front3q/idle/source/frame-02-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 3,
+          "file": "animations/collectible-f01-minion-02/front3q/idle/source/frame-03-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 3,
+          "file": "animations/collectible-f01-minion-02/front3q/idle/source/frame-03-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 4,
+          "file": "animations/collectible-f01-minion-02/front3q/idle/source/frame-04-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 4,
+          "file": "animations/collectible-f01-minion-02/front3q/idle/source/frame-04-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "manual_root_pending_user_review",
+          "detail": "Root[687,1256] is a per-entity source-grid suggestion; user review and Unity remain pending."
+        },
+        {
+          "id": "idle_loop_continuity_pending_user_review",
+          "detail": "Four independently drawn breathing/blink phases, including hair rise in frame2, require actual1600ms loop/seam and identity review. No per-frame alignment or scaling conceals changes."
+        }
+      ],
+      "status": "candidate_pending_user_review"
+    }
+  ]
+}

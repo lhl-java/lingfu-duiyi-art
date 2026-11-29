@@ -29,5 +29,22 @@
   "clipLoop": false,
   "previewRepeats": true,
   "formalAsset": false,
-  "artAcceptance": "candidate_pending_user_review"
+  "artAcceptance": "accepted",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "全部通过",
+    "evidence": "records/user-reviews/20261128/fx-010-sequence.json",
+    "evidenceSha256": "d89a646801fa7f8f4a259bbd94a9f871874d00a5342c79778f632f7950e24acb",
+    "observedAt": "2026-11-28T13:43:55.805388+00:00",
+    "candidate": {
+      "path": "delivery/fx/buff/atlas.png",
+      "sha256": "6100ebbe143e72563ff632a9d1d637dbb1240f496bb6f5c9fc4110a2c199d261"
+    },
+    "reviewedSequenceSha256": "53b412586f69557c9d7c1bed6436b9573ee0bc399ea1d104370fe266ba8112ff",
+    "scope": "exact_rendered_FX_frames_order_timings_alpha_light_dark_and_loop_visuals_only_not_character_motion_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false,
+  "acceptanceScope": "exact_rendered_FX_frames_order_timings_alpha_light_dark_and_loop_visuals_only_not_character_motion_UI_board_or_Unity"
 }

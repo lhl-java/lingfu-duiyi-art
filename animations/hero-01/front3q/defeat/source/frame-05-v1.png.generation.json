@@ -139,5 +139,22 @@
   "hostReceipt": "records/continuation-20261127/hero01-host-receipts/defeat-05.json",
   "hostReceiptSha256": "c32201e68ffaa0b1f837f517bae20d5302c1c28a446ce74a633e4809c5e66fa2",
   "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false
+  "userReviewConfirmed": false,
+  "acceptance": "source_frame_for_user_accepted_2D_action_art",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261128/anim-hero-01-portrait-defeat.json",
+    "evidenceSha256": "6b22cb1499468e6788ed8fe145bef36bdbfd83cde9aefd09ca729dfb11af67bc",
+    "observedAt": "2026-11-28T14:01:21.215249+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-01/front3q/defeat/atlas.png",
+      "sha256": "2249a4db9a063ba1f0ee638ca497354f486b1b8bc254da7e7c5c32fc1c43c08c"
+    },
+    "reviewedSequenceSha256": "8475c200c933b2121b868c793187c88fddc746f17dcddafecd8bbd1fae04de71",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

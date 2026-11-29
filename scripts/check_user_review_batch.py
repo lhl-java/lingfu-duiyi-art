@@ -8,6 +8,7 @@ from PIL import Image
 from stage_character_master import prepare_image
 from review_batch_utils import (ROOT, DEFAULT_BATCH_DATE, batch_date, latest_batch_record,
     read, sha, stamp, fresh_path, write, within, rel)
+from motion_review_utils import sequence_digest
 
 
 def at_head(path):
@@ -175,13 +176,34 @@ def main():
             if evidence['candidate'] != {'path':variant['actualOutputPath'], 'sha256':variant['sha256']}:
                 raise ValueError(f"User approval does not bind the exact current variant: {variant['id']}")
     old_actions = {a["id"]: a for a in baseline_contract["actions"]}
+    newly_human_approved_actions=[]
     if len(contract["actions"]) != len(old_actions):
         raise ValueError("Action contract scope changed")
     for action in contract["actions"]:
         prior = old_actions[action["id"]]
-        for key in ("acceptanceStatus", "actualFrames", "actualDurationMs", "actualAnchor"):
-            if action.get(key) != prior.get(key):
-                raise ValueError(f"Historical completion property changed: {action['id']} {key}")
+        completion_keys=('acceptanceStatus','actualFrames','actualDurationMs','actualAnchor')
+        changed=any(action.get(key)!=prior.get(key) for key in completion_keys)
+        if str(prior.get('acceptanceStatus','')).startswith('passed_'):
+            if changed: raise ValueError(f"Historical accepted action completion changed: {action['id']}")
+            continue
+        if str(action.get('acceptanceStatus','')).startswith('passed_'):
+            review=action.get('userReview',{})
+            if review.get('status')!='confirmed' or review.get('reviewerType')!='human_user':
+                raise ValueError('New action acceptance lacks actual human evidence')
+            evidence=read(review['evidence'])
+            if sha(review['evidence'])!=review['evidenceSha256'] or evidence.get('decision')!='approved' or evidence.get('source')!='user_message_in_current_chat' or evidence.get('actionId')!=action['id']:
+                raise ValueError('New action approval evidence changed or belongs to another action')
+            package=action['acceptedPackage'];manifest=read(package['animation'])
+            if sha(package['animation'])!=package['sha256'] or sequence_digest(package['animation'],manifest)!=evidence['reviewedSequenceSha256']:
+                raise ValueError('New action no longer matches the exact user-reviewed rendered sequence')
+            if action['actualFrames']!=manifest['frameCount'] or action['actualDurationMs']!=manifest['totalDurationMs'] or action['actualAnchor']!=manifest['anchorTopLeft']:
+                raise ValueError('New action completion fields differ from actual package')
+            if sha(evidence['candidate']['path'])!=evidence['candidate']['sha256']:
+                raise ValueError('User-reviewed action atlas changed')
+            check_animation(dict(id=action['id'],animation=package['animation'],animationSha256=package['sha256'],previews=[dict(file=p) for p in package['previews']]))
+            newly_human_approved_actions.append(action['id'])
+        elif changed:
+            raise ValueError(f"Unapproved action completion changed: {action['id']}")
     batch_path = within(args.batch_record) if args.batch_record else latest_batch_record(args.batch_date)
     batch = read(batch_path)
     if sha(batch["page"]) != batch["pageSha256"]:
@@ -246,7 +268,9 @@ def main():
         candidateMastersChecked=checked, uiStateFilesChecked=len(batch.get("uiStates", [])), mediaChecks=media_checks,
         errors=[], warnings=warnings, historicalAcceptedVariantIdsPreserved=len(historical), newlyUserApprovedVariantIds=newly_user_approved,
         totalAcceptedVariants=len(accepted), actionContractCount=len(contract["actions"]),
-        actionCompletionPropertiesUnchanged=True, computerUseUsed=False, userVisualReviewStatus="pending", allGameArtComplete=False))
+        actionCompletionPropertiesUnchanged=not newly_human_approved_actions, historicalAcceptedActionCompletionPreserved=True,
+        newlyHumanApprovedActions=newly_human_approved_actions,
+        computerUseUsed=False, userVisualReviewStatus="pending", allGameArtComplete=False))
     print(dict(report=rel(output), candidateMastersChecked=len(checked), uiStatesChecked=len(batch.get("uiStates", [])),
         mediaCounts={key: len(value) for key, value in media_checks.items()}, technicalErrors=0, warnings=len(warnings), userVisualReviewStatus="pending"))
 

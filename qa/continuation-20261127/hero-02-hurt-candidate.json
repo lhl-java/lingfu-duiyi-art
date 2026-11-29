@@ -5,10 +5,10 @@
   "id": "anim-hero-02-portrait-hurt",
   "recordedAt": "2026-11-27T18:24:12.582941+00:00",
   "animation": "delivery/animations/hero-02/front3q/hurt/animation.json",
-  "animationSha256": "8e9c1eb9012490637e4586f4a2398a3c56076bf025405ac8273df4d1d4f4076d",
-  "artAcceptance": "candidate_pending_user_review",
-  "status": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "animationSha256": "bc4b57d9d925cbaa915b541e7bd1d518d49e80e892a20e797c9a4c7074a22d27",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "status": "accepted",
+  "userReviewConfirmed": true,
   "internalChecksOnly": true,
   "sourceCount": 4,
   "frameCount": 4,
@@ -173,7 +173,11 @@
       "detail": "Manual crop observation estimates recoil viewer-left boot about60px left of contact/recovery, with roughly10px sole-height change. Uniform source offset preserves this native change; user must judge grounded-motion continuity."
     }
   ],
-  "visualReview": "Internal static-file observations only; actual-speed playback and final art approval require user review. No GUI or browser automation was performed.",
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
   "remaining": [
     "User review of identity, pose progression, feet/scale drift, alpha and actual400ms playback",
     "Unity import and runtime behavior"
@@ -220,5 +224,22 @@
     "确认苏小铃双髻/玉环金花/衣装身份与两张符纸始终在右手。",
     "重点判断后挫靴子约60px位移、脚底接地感与体积变化是否可接受。",
     "逐帧检查手指、符纸、双靴、发带完整性和深浅底透明边。"
-  ]
+  ],
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261128/anim-hero-02-portrait-hurt.json",
+    "evidenceSha256": "e869621e7903ffe5af7b9acf33fb475397cad294b9b7dd3bc901f1f47570a60f",
+    "observedAt": "2026-11-28T14:01:21.215249+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-02/front3q/hurt/atlas.png",
+      "sha256": "ee12ab7e9e153659721bdcb177a1ebb4f256111f71fd12d0f25a2cb956394f01"
+    },
+    "reviewedSequenceSha256": "24e9843bff74d5a1bc0b4e2ed44c2654f95a4b0b9fef874ebc0deb612e1ac7a1",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": "Internal static-file observations only; actual-speed playback and final art approval require user review. No GUI or browser automation was performed.",
+  "warningsRecordedBeforeUserApproval": true
 }

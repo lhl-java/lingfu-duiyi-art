@@ -139,5 +139,22 @@
   "hostReceipt": "records/continuation-20261127/hero01-host-receipts/cast-02.json",
   "hostReceiptSha256": "2dbdf2e0138a904770a1bf02731eb3d2f21919e401d4a476d156b4063d7e1a22",
   "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false
+  "userReviewConfirmed": false,
+  "acceptance": "source_frame_for_user_accepted_2D_action_art",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261128/anim-hero-01-portrait-cast.json",
+    "evidenceSha256": "d87e5d3d57ec94d3e38ed39ef2bcddf3734c5fee47eb04a704ee921036cee1f1",
+    "observedAt": "2026-11-28T14:01:21.215249+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-01/front3q/cast/atlas.png",
+      "sha256": "0d0910fd61ac02686a22ef72ed30d54e06ee3a3786f0c3cc445ea6e3c7e1ce7a"
+    },
+    "reviewedSequenceSha256": "240fa7504fe8fddb328a35087e79a4a9ca14e65ab2a739a3ea29a8c7111a1a9c",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

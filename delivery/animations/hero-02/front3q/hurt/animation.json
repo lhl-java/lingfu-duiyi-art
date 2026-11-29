@@ -68,7 +68,7 @@
         "path": "animations/hero-02/front3q/hurt/source/frame-01-v1.png",
         "sha256": "03f949ae03319dc3ba256de7c3f0e4252a9a7beee96e144be59d6226573da977",
         "generationRecord": "animations/hero-02/front3q/hurt/source/frame-01-v1.png.generation.json",
-        "generationRecordSha256": "807bdf2615ff7888bc18a33579c6588d3d1384f78ebc6050953687014412c0b8",
+        "generationRecordSha256": "100e16de163601af023e6c24a36f50daa797767bf74ce3cf279ea87eebae1a97",
         "phase": "contact",
         "visibleAlphaAbove8BBox": [
           163,
@@ -127,7 +127,7 @@
         "path": "animations/hero-02/front3q/hurt/source/frame-02-v1.png",
         "sha256": "d5ba6fcf6f71f8fe85ba7af92c080d6fad188f3946791e5383998848aad2fc30",
         "generationRecord": "animations/hero-02/front3q/hurt/source/frame-02-v1.png.generation.json",
-        "generationRecordSha256": "e4e42e49eedf1785b93b446da7151b37f81af01ae50d3c05372b0601085efe66",
+        "generationRecordSha256": "4360300aa843d0600da637218ddd41c862de1c368f8e0ee651628bb8ed1cf4e8",
         "phase": "recoil",
         "visibleAlphaAbove8BBox": [
           140,
@@ -186,7 +186,7 @@
         "path": "animations/hero-02/front3q/hurt/source/frame-03-v1.png",
         "sha256": "f63179ba9944b49d9934198dc14d5f6c4dcb22fb8a340c7b8f875c9d16d75001",
         "generationRecord": "animations/hero-02/front3q/hurt/source/frame-03-v1.png.generation.json",
-        "generationRecordSha256": "3695438d12efe4e27cda0d4e9e4a956e3bf1f141ff89a5a4d42498773c20a1b8",
+        "generationRecordSha256": "4aeae9111fcbba78bb6b915e153ca45eb514e6cf5e77fcc85ff209bd90195186",
         "phase": "brace",
         "visibleAlphaAbove8BBox": [
           202,
@@ -245,7 +245,7 @@
         "path": "animations/hero-02/front3q/hurt/source/frame-04-v1.png",
         "sha256": "a1910300f4dd6bc1a29145bafe203934ac39d97f3ebab58b85702b39259b3ab2",
         "generationRecord": "animations/hero-02/front3q/hurt/source/frame-04-v1.png.generation.json",
-        "generationRecordSha256": "99f817756660eaa88502d20708356e141aeb4c416b1a649fd3f9c6c4e524f6e1",
+        "generationRecordSha256": "ba329daa866519e4c35fc14b92adddcd2c521adaed0adeb28e371b7712019dba",
         "phase": "regain_guard",
         "visibleAlphaAbove8BBox": [
           138,
@@ -288,8 +288,8 @@
     "file": "delivery/characters/hero-02/master.png",
     "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d"
   },
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "warnings": [
     {
@@ -349,5 +349,22 @@
       "detail": "Manual crop observation estimates recoil viewer-left boot about60px left of contact/recovery, with roughly10px sole-height change. Uniform source offset preserves this native change; user must judge grounded-motion continuity."
     }
   ],
-  "qaRecord": "qa/continuation-20261127/hero-02-hurt-candidate.json"
+  "qaRecord": "qa/continuation-20261127/hero-02-hurt-candidate.json",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261128/anim-hero-02-portrait-hurt.json",
+    "evidenceSha256": "e869621e7903ffe5af7b9acf33fb475397cad294b9b7dd3bc901f1f47570a60f",
+    "observedAt": "2026-11-28T14:01:21.215249+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-02/front3q/hurt/atlas.png",
+      "sha256": "ee12ab7e9e153659721bdcb177a1ebb4f256111f71fd12d0f25a2cb956394f01"
+    },
+    "reviewedSequenceSha256": "24e9843bff74d5a1bc0b4e2ed44c2654f95a4b0b9fef874ebc0deb612e1ac7a1",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "acceptanceScope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity",
+  "warningsRecordedBeforeUserApproval": true
 }

@@ -199,6 +199,24 @@ def main():
                             variant.get("actualOutputPath"), variant.get("outputPath"),
                             variant.get("generationRecord"), variant.get("processingRecord")]
                         candidates.update(value for value in relevant if value in files)
+        contract_name='animations/action-contract.json'
+        if contract_name in indexed:
+            contract=read_json(contract_name)
+            for action in contract['actions']:
+                if not str(action.get('acceptanceStatus','')).startswith('passed_'):
+                    continue
+                package=action.get('acceptedPackage',{})
+                outputs=[*action.get('rgbaSequence',[]),action.get('atlas'),action.get('sliceMap'),action.get('playbackPreview'),
+                    package.get('animation'),*package.get('previews',[])]
+                accepted_outputs.update(path for path in outputs if isinstance(path,str) and path in files)
+                records=action.get('generationRecord',[])
+                records=[records] if isinstance(records,str) else records
+                for source_record in records:
+                    if source_record in files:
+                        accepted_support.add(source_record)
+                        source=read_json(source_record)
+                        if source.get('file') in files: accepted_support.add(source['file'])
+                accepted_support.update(path+'.processing.json' for path in outputs if isinstance(path,str) and path+'.processing.json' in files)
 
         # Read only changed JSON records plus their staged sidecars. Existing
         # unchanged media and evidence records need no blob-byte reinspection.

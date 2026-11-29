@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<title>沈青岚·胜利候选</title><style>body{margin:24px;font:18px system-ui;background:#eee6d4;color:#123c36}img{max-width:100%}.row{display:flex;gap:12px;flex-wrap:wrap}.cell{padding:10px}.cell img{width:min(512px,42vw)}button{font:inherit;margin:8px;padding:8px}#single{width:512px;background:#123c36}</style>
+<h1>沈青岚 · 胜利候选，待用户审核</h1><p>6张独立重绘姿势，120/140/160/160/170/210ms，总960ms，交付单次触发。GIF以原速重复展示。没有GUI代审、没有Unity验证。</p>
+<div class="row"><div class="cell"><img src="victory-light-512.gif" alt="浅底960ms原速GIF"></div><div class="cell"><img src="victory-dark-512.gif" alt="深底960ms原速GIF"></div></div>
+<p>128像素实际显示大小：</p><img src="victory-light-128.gif" width="128" alt="浅底128"><img src="victory-dark-128.gif" width="128" alt="深底128">
+<p><button id="play">播放单次960ms</button><button id="stop">暂停并回第一帧</button><span id="readout"></span></p><img id="single" src="../frames/frame-00.png" alt="单次动作播放器">
+<p>请检查木剑持手侧、姿势连贯、脚底/体积漂移、透明边与960ms节奏；内部自检不代表用户通过。</p>
+<img src="contact-light-dark.png" alt="六帧明暗联系表"><script>
+const durations=[120,140,160,160,170,210],paths=[0,1,2,3,4,5].map(i=>'../frames/frame-0'+i+'.png');paths.forEach(p=>{const i=new Image();i.src=p});let token=0;
+document.querySelector('#play').onclick=()=>{const t=++token,start=performance.now();function tick(now){if(t!==token)return;const elapsed=now-start;let acc=0,index=5;for(let i=0;i<6;i++){acc+=durations[i];if(elapsed<acc){index=i;break}}document.querySelector('#single').src=paths[index];document.querySelector('#readout').textContent='帧'+(index+1)+' · '+Math.min(960,Math.round(elapsed))+'ms';if(elapsed<960)requestAnimationFrame(tick)}requestAnimationFrame(tick)};
+document.querySelector('#stop').onclick=()=>{token++;document.querySelector('#single').src=paths[0];document.querySelector('#readout').textContent='已暂停'};
+</script></html>

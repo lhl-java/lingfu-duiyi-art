@@ -134,7 +134,7 @@ def preview(image, size, entity_id):
     return contact
 
 
-def stage(entity_id, source_value, clean_alpha_le8=False, qa_dir=None):
+def stage(entity_id, source_value, clean_alpha_le8=False, qa_dir=None, candidate_version=1):
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", entity_id):
         raise ValueError("entityId must be a lowercase hyphenated project ID")
     inventory_path = ROOT / "records/art-inventory.json"
@@ -157,11 +157,16 @@ def stage(entity_id, source_value, clean_alpha_le8=False, qa_dir=None):
     expected_path = ROOT / f"delivery/characters/{entity_id}/master.png"
     if formal_path != expected_path.resolve():
         raise ValueError("Inventory formal output does not match this entity's master path")
+    if not isinstance(candidate_version,int) or candidate_version < 1:
+        raise ValueError('Candidate version must be a positive integer')
+    if candidate_version > 1:
+        formal_path = within(expected_path.with_name(f'master-v{candidate_version}.png'))
     processing_path = Path(str(formal_path) + ".processing.json")
     batch_qa_dir = within(qa_dir) if qa_dir is not None else QA_DIR
     report_path = within(batch_qa_dir / f"{entity_id}-master.json")
-    contact_path = within(batch_qa_dir / f"{entity_id}-master-light-dark.png")
-    small_path = within(batch_qa_dir / f"{entity_id}-master-256-light-dark.png")
+    preview_stem = f'{entity_id}-master' + (f'-v{candidate_version}' if candidate_version > 1 else '')
+    contact_path = within(batch_qa_dir / f"{preview_stem}-light-dark.png")
+    small_path = within(batch_qa_dir / f"{preview_stem}-256-light-dark.png")
     destinations = [formal_path, processing_path, report_path, contact_path, small_path]
     destinations += [Path(str(path) + ".processing.json") for path in (contact_path, small_path)]
     if any(path.exists() for path in destinations):
@@ -242,9 +247,10 @@ def main():
     parser.add_argument("--clean-alpha-le8", action="store_true", help="Explicitly set source alpha values <= 8 to 0; default preserves alpha")
     from review_batch_utils import batch_date
     parser.add_argument("--batch-date", default="20261111", type=batch_date)
+    parser.add_argument('--candidate-version', type=int, default=1, help='Preserve older candidate pixels and allocate a versioned formal filename')
     args = parser.parse_args()
     try:
-        result = stage(args.entityId, args.source, args.clean_alpha_le8, ROOT / f"qa/continuation-{args.batch_date}")
+        result = stage(args.entityId, args.source, args.clean_alpha_le8, ROOT / f"qa/continuation-{args.batch_date}", args.candidate_version)
     except (ValueError, OSError, KeyError, json.JSONDecodeError) as error:
         parser.exit(1, f"error: {error}\n")
     print(json.dumps(result, ensure_ascii=False))

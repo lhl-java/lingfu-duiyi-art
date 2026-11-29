@@ -1,0 +1,28 @@
+"""Link exact composed UI candidates without claiming any human acceptance."""
+from review_batch_utils import ROOT,read,write,sha,stamp
+
+inventory=read('records/art-inventory.json');rows={r['id']:r for r in inventory['items']}
+patches=read('records/continuation-20261127/ui-pack-adoption-unapplied-inventory-patch.json')['patches']
+assert len(patches)==14
+for patch in patches:
+    row=rows[patch['rowId']];variant=next(v for v in row['variants'] if v['id']==patch['variantId'])
+    if variant['artAcceptance']=='accepted':
+        assert variant['actualOutputPath']==patch['candidateFile'] and variant['sha256']==patch['candidateSha256']
+        continue
+    assert sha(patch['previousFile'])==patch['previousSha256']
+    assert sha(patch['candidateFile'])==patch['candidateSha256']
+    assert variant['sha256'] in (patch['previousSha256'],patch['candidateSha256'])
+    for variant_id,digest in patch['dependencyHashes'].items():
+        dependency=next(v for r in inventory['items'] for v in r['variants'] if v['id']==variant_id)
+        assert dependency['artAcceptance']=='accepted' and dependency['sha256']==digest
+    process=read(patch['processingRecord']);assert process['sha256']==patch['candidateSha256']
+    variant.setdefault('previousStaticComposition',dict(file=patch['previousFile'],sha256=patch['previousSha256'],layoutRecord=variant.get('layoutRecord')))
+    variant.update(actualOutputPath=patch['candidateFile'],sha256=patch['candidateSha256'],actualCanvas=[1920,1080],mode='RGBA',
+        production='processed',artAcceptance='in_review',layoutRecord=patch['layout'],processingRecord=patch['processingRecord'],
+        nativeArtDependencies=patch['nativeArtDependencies'],nativeArtVariantDependencies=patch['nativeArtVariantDependencies'],
+        uncompletedNativeArtDependencies=[],unadoptedNativeArtDependencies=[],nativeReplacementVisualReviewPending=True,
+        userVisualReviewPending=True,qaEvidence=[patch['qaRecord']],candidateBatchDate='20261127',
+        scopeNote='Accepted pack pixels adopted into an unchanged-business full-screen composition; whole-screen user approval still pending.')
+    row.update(production='processed',artAcceptance='in_review',userVisualReviewPending=True)
+inventory['updatedAt']=stamp();write('records/art-inventory.json',inventory)
+print({'UIStateCandidatesLinked':len(patches),'newAcceptances':0})

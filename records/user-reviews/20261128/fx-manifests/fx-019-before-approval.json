@@ -1,0 +1,188 @@
+{
+  "assetId": "fx-019",
+  "name": "回合切换",
+  "category": "fx-sequence",
+  "artSource": "host_image",
+  "source": {
+    "path": "art/fx/fx-019-sheet-v1.png",
+    "sha256": "12f7560dd98e526373393d9e2aaea08c28837d5714d5abea7fadb671bd329125",
+    "generationRecord": "art/fx/fx-019-sheet-v1.png.generation.json",
+    "generationRecordSha256": "cf5e633614b2fa288c00810d23cceb76e41080097606d5b1b509a2f268cc0cfd"
+  },
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "nativeCellCanvas": [
+    627,
+    627
+  ],
+  "atlas": "delivery/fx/turn/atlas.png",
+  "atlasSha256": "8288809bd415afc7732bb51a01b79a0eb67c91e7b7e9ba845d7f9c207d28c457",
+  "atlasCanvas": [
+    1024,
+    1024
+  ],
+  "sliceMap": "delivery/fx/turn/atlas.json",
+  "frameCanvas": [
+    500,
+    500
+  ],
+  "frameCount": 4,
+  "frames": [
+    {
+      "file": "delivery/fx/turn/frames/frame-01.png",
+      "sha256": "a8d6ff1ece42da127ed351c0663895ac24a316299a899bba3bc79b66025c0548",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 0,
+      "phase": "turn_cloud_lead",
+      "durationMs": 70,
+      "atlasRectTopLeft": [
+        8,
+        8,
+        500,
+        500
+      ],
+      "sourceBox": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "sourceRectXYWH": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 206
+    },
+    {
+      "file": "delivery/fx/turn/frames/frame-02.png",
+      "sha256": "b17f6d5671f640f01a3cbb27ace5275665b902697b2e7e80b8cc0771a0a51a4b",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 1,
+      "phase": "turn_sweep_cross",
+      "durationMs": 90,
+      "atlasRectTopLeft": [
+        516,
+        8,
+        500,
+        500
+      ],
+      "sourceBox": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "sourceRectXYWH": [
+        627,
+        0,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 83
+    },
+    {
+      "file": "delivery/fx/turn/frames/frame-03.png",
+      "sha256": "bef15e6bbb4bce4209fb0c234e7661a362e3bb05736be2c351289051c3193e0b",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 2,
+      "phase": "turn_open_ripple",
+      "durationMs": 110,
+      "atlasRectTopLeft": [
+        8,
+        516,
+        500,
+        500
+      ],
+      "sourceBox": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "sourceRectXYWH": [
+        0,
+        627,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 59
+    },
+    {
+      "file": "delivery/fx/turn/frames/frame-04.png",
+      "sha256": "9988eb2cc598684b2fc81298df00b5c8fa49ef5c2e2d0bca05d0b9ad914a0e23",
+      "canvas": [
+        500,
+        500
+      ],
+      "frameIndex": 3,
+      "phase": "turn_trailing_wisps",
+      "durationMs": 150,
+      "atlasRectTopLeft": [
+        516,
+        516,
+        500,
+        500
+      ],
+      "sourceBox": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "sourceRectXYWH": [
+        627,
+        627,
+        627,
+        627
+      ],
+      "minimumNativeClearancePx": 116
+    }
+  ],
+  "durationsMs": [
+    70,
+    90,
+    110,
+    150
+  ],
+  "totalDurationMs": 420,
+  "loop": false,
+  "designLoopRequired": false,
+  "loopDesignFlagMatched": true,
+  "loopContractResolved": true,
+  "loopSeamUserReview": "not_applicable",
+  "loopGeometryObservation": null,
+  "blend": "alpha",
+  "pivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "coordinateOrigin": "top-left",
+  "preview": {
+    "light": "delivery/fx/turn/previews/fx-019-light-256.gif",
+    "dark": "delivery/fx/turn/previews/fx-019-dark-256.gif"
+  },
+  "contactSheet": "delivery/fx/turn/previews/contact-light-dark.png",
+  "warnings": [
+    "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Frame1: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame2: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
+    "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
+  ],
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

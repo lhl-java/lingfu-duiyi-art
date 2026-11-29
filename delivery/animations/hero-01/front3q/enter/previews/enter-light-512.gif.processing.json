@@ -44,6 +44,22 @@
       "sha256": "d04b0bb97680a8e2d009edaf37fdc199e1a7c87cb3638ccfd16c99927e4cc199"
     }
   ],
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261128/anim-hero-01-portrait-enter.json",
+    "evidenceSha256": "483aea34ed26985bde9d1149ddb6cb3e74898d2c8204db53922be728d0d8511f",
+    "observedAt": "2026-11-28T14:01:21.215249+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-01/front3q/enter/atlas.png",
+      "sha256": "61a49f1a10d17885f4a7cabf9c0fa2d27ce7026454b277462342382945fc0a1f"
+    },
+    "reviewedSequenceSha256": "ea485f0ee37e9878fcaac4a42010733aaccb38eade29bbf36b54451ae4168974",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

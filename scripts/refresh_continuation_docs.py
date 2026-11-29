@@ -272,7 +272,7 @@ def main():
 
 {remaining_text('docs/production-progress.md')}
 
-用户已授权在 [private 成果仓库]({repository}) 正常 commit/push 及补全 pull，保存当前在制和部分成果；整款美术、动作和 Unity 验收继续分别记录。实际 Git 结果见具体回执。
+用户已授权在 [{publication['visibility']} 成果仓库]({repository}) 正常 commit/push 及补全 pull，保存当前在制和部分成果；整款美术、动作和 Unity 验收继续分别记录。实际 Git 结果见具体回执。
 
 [当前状态](current-delivery-status.md) · [总机器表](../records/art-inventory.json) · [文件审计](../qa/delivery-file-audit.json) · [总审计](../qa/current-delivery-audit.json) · [动作合同](action-production.md) · [来源及历史关联](image-reference-associations.md)。
 """

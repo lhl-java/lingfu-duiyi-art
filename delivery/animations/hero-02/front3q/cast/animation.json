@@ -66,7 +66,7 @@
         "path": "animations/hero-02/front3q/cast/source/frame-01-v1.png",
         "sha256": "c9fbf87108659126fa535f62d9bcb5e0c51b8d53f684e4cf745ae410d5db6e7a",
         "generationRecord": "animations/hero-02/front3q/cast/source/frame-01-v1.png.generation.json",
-        "generationRecordSha256": "2217cb67549bcba4b0722866aa66844207870a26105a7aedc9d8db7dd8e6a7a7",
+        "generationRecordSha256": "1177ccce34ed99b4b884b07c9f4c1bc083baffc4fcb8e9ec272fa2d5f1df62f7",
         "phase": "prepare",
         "visibleAlphaAbove8BBox": [
           276,
@@ -125,7 +125,7 @@
         "path": "animations/hero-02/front3q/cast/source/frame-02-v1.png",
         "sha256": "dbc83c994976c9e1e79e90834ab7d9824853786cf44e416994e3e4e2f7f1a943",
         "generationRecord": "animations/hero-02/front3q/cast/source/frame-02-v1.png.generation.json",
-        "generationRecordSha256": "978a5120c1ee4c36d005deff9b2e2d968e65580aba64eb3fa5ace6c1b2996273",
+        "generationRecordSha256": "595085dcfc2255349e924061390f92f304b56e7ea497f6c3b31f09f9c8ac4bcf",
         "phase": "gather",
         "visibleAlphaAbove8BBox": [
           274,
@@ -184,7 +184,7 @@
         "path": "animations/hero-02/front3q/cast/source/frame-03-v1.png",
         "sha256": "83b72cb8067c6fd190126d05078ad3f62d02aac5add7103cebcef144d17680cf",
         "generationRecord": "animations/hero-02/front3q/cast/source/frame-03-v1.png.generation.json",
-        "generationRecordSha256": "5ae38d20d267368fe23afc59f8ee773bca10c1345a28dae4ef14d4a29bd0f15c",
+        "generationRecordSha256": "f297b590644498bd93d7ad463a775722a18209adea6f3481009061acabf3745c",
         "phase": "intensify",
         "visibleAlphaAbove8BBox": [
           225,
@@ -243,7 +243,7 @@
         "path": "animations/hero-02/front3q/cast/source/frame-04-v1.png",
         "sha256": "536b2a2be5d17933fd989fe9aac718bc7822215728b28db861a29bd0313d668e",
         "generationRecord": "animations/hero-02/front3q/cast/source/frame-04-v1.png.generation.json",
-        "generationRecordSha256": "bc77651053b7d37b6aed59f5221f05ccad47aec7697963041238f6f46dc88bd9",
+        "generationRecordSha256": "3434be9bfb44cd3e4748a08e0241fa62a708493d838c67bb92ce5a57165e6cd7",
         "phase": "release",
         "visibleAlphaAbove8BBox": [
           62,
@@ -302,7 +302,7 @@
         "path": "animations/hero-02/front3q/cast/source/frame-05-v1.png",
         "sha256": "3b75519dfb389795af4e1438aab6183f68a1f0a23cfb78dcd32c1da0621ea95b",
         "generationRecord": "animations/hero-02/front3q/cast/source/frame-05-v1.png.generation.json",
-        "generationRecordSha256": "e4f1f045c252b160e85c7a871c8b9d049f8495d48739eb27b9a39d5bd492798c",
+        "generationRecordSha256": "616609580da29ef33a76f139402bb228d84488c3581764c301422a11afb9af0a",
         "phase": "follow",
         "visibleAlphaAbove8BBox": [
           199,
@@ -361,7 +361,7 @@
         "path": "animations/hero-02/front3q/cast/source/frame-06-v1.png",
         "sha256": "b664d3b6a95ceab0d3311964b4df35ddc37b4aa799704315c504621873a70ccd",
         "generationRecord": "animations/hero-02/front3q/cast/source/frame-06-v1.png.generation.json",
-        "generationRecordSha256": "8c77a2a63bed338e3a6fbdd01c5a3c9b97f8185bf29a8271612d2b9b295e2bdc",
+        "generationRecordSha256": "6dd8460a8f3bfd2e861af5cc632554f0926c9d99618e9983cef1251f225c6700",
         "phase": "settle",
         "visibleAlphaAbove8BBox": [
           188,
@@ -404,8 +404,8 @@
     "file": "delivery/characters/hero-02/master.png",
     "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d"
   },
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "warnings": [
     {
@@ -489,5 +489,22 @@
       "detail": "Manual crop observation estimates viewer-left sole x405..465 across cast poses, compared with master x473, about60px source variation and up to70px from master; sole-height variation is about25px. No registration translation concealed this. User must review grounded-motion continuity and body-scale changes."
     }
   ],
-  "qaRecord": "qa/continuation-20261127/hero-02-cast-candidate.json"
+  "qaRecord": "qa/continuation-20261127/hero-02-cast-candidate.json",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261128/anim-hero-02-portrait-cast.json",
+    "evidenceSha256": "7f12b9c7b3ee58264bc9c1729ba0c327fe96f4f8d86d86e128b5a72f7e2b8e59",
+    "observedAt": "2026-11-28T14:01:21.215249+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-02/front3q/cast/atlas.png",
+      "sha256": "28591e9a7ec64a2e9489030a381e238e506cb6b23122cdf04f0b95095bfb4e13"
+    },
+    "reviewedSequenceSha256": "4e4aafdc4c3c7bee1c73aec338b50f1c673e12621e7f536dd8a1bb631d563fff",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "acceptanceScope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity",
+  "warningsRecordedBeforeUserApproval": true
 }
