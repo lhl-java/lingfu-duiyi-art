@@ -86,8 +86,8 @@
     "tokenMinions": 12,
     "viewsPerEntity": 1,
     "actions": 411,
-    "completed": 2,
-    "accepted": 2,
+    "completed": 11,
+    "accepted": 11,
     "heroActions": 21,
     "tutorialEnemyActions": 30,
     "minionAndTokenActions": 360
@@ -2635,7 +2635,7 @@
       "id": "collectible-f03-minion-11",
       "name": "醉葫芦仙",
       "role": "minion",
-      "identity": "以关联卡图中的身份为参考，独立完整透明母图尚未制作；全身细节须在母图阶段确认。",
+      "identity": "用户在本聊天实际审核两张持侧修正版页面后明确回复“通过”，只采用静态母图，动作另审。",
       "actions": [
         "idle",
         "enter",
@@ -2646,8 +2646,40 @@
       "viewIds": [
         "portrait-front-three-quarter"
       ],
-      "masterStatus": "pending_master_review",
-      "approvedMaster": null,
+      "masterStatus": "accepted_master_identity",
+      "approvedMaster": {
+        "file": "delivery/characters/collectible-f03-minion-11/master-v3.png",
+        "sha256": "9290136664e17583397ae6b07e3926dedd867f4a6e87514d28c36f80cd6cb53b",
+        "generationRecord": "art/characters/collectible-f03-minion-11-master-v3.png.generation.json",
+        "generationRecordSha256": "35e201983ba20b7270159c004bef2ac5294f3d6f3528859141b15af50d357f0c",
+        "canvas": [
+          1344,
+          1344
+        ],
+        "sourceNativeSize": [
+          1254,
+          1254
+        ],
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "pivotScope": "static_master_center_only",
+        "actionRoot": null,
+        "actionRootMeasured": false,
+        "actionRootTodo": "Measure this entity's torso and foot registration before animation; do not reuse another entity's root.",
+        "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+        "qaRecord": "qa/continuation-20261127/collectible-f03-minion-11-master.json",
+        "warnings": [
+          "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        ],
+        "unityValidation": "not_started"
+      },
       "mirrorAllowed": false,
       "masterAssetId": "master-collectible-f03-minion-11",
       "requiredMasterFile": "delivery/characters/collectible-f03-minion-11/master.png",
@@ -2656,7 +2688,9 @@
         "file": "delivery/cards/art/collectible-f03-minion-11.png",
         "sha256": "84c6601a7f608860b4526fa105c7b76edff4d5cf1f911d351a38624ad0b1eb61",
         "relation": "identity_reference_only_not_character_master"
-      }
+      },
+      "internalIdentityObservations": "以关联卡图中的身份为参考，独立完整透明母图尚未制作；全身细节须在母图阶段确认。",
+      "identityEvidence": "qa/continuation-20261127/collectible-f03-minion-11-master.json"
     },
     {
       "id": "collectible-f03-minion-12",
@@ -2723,7 +2757,7 @@
       "id": "collectible-f03-minion-13",
       "name": "九转炉君",
       "role": "minion",
-      "identity": "以关联卡图中的身份为参考，独立完整透明母图尚未制作；全身细节须在母图阶段确认。",
+      "identity": "用户在本聊天实际审核两张持侧修正版页面后明确回复“通过”，只采用静态母图，动作另审。",
       "actions": [
         "idle",
         "enter",
@@ -2734,8 +2768,40 @@
       "viewIds": [
         "portrait-front-three-quarter"
       ],
-      "masterStatus": "pending_master_review",
-      "approvedMaster": null,
+      "masterStatus": "accepted_master_identity",
+      "approvedMaster": {
+        "file": "delivery/characters/collectible-f03-minion-13/master-v3.png",
+        "sha256": "1c5ad9f1350ed656a9fefdc00b15d56da6c1d644377ba4509bdfc0d3feb65983",
+        "generationRecord": "art/characters/collectible-f03-minion-13-master-v3.png.generation.json",
+        "generationRecordSha256": "6cdb2118bf1a524391f3d3cb14eb561a370952750ae88e91e0eb30a0695f47ab",
+        "canvas": [
+          1344,
+          1344
+        ],
+        "sourceNativeSize": [
+          1254,
+          1254
+        ],
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "pivotScope": "static_master_center_only",
+        "actionRoot": null,
+        "actionRootMeasured": false,
+        "actionRootTodo": "Measure this entity's torso and foot registration before animation; do not reuse another entity's root.",
+        "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+        "qaRecord": "qa/continuation-20261127/collectible-f03-minion-13-master.json",
+        "warnings": [
+          "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        ],
+        "unityValidation": "not_started"
+      },
       "mirrorAllowed": false,
       "masterAssetId": "master-collectible-f03-minion-13",
       "requiredMasterFile": "delivery/characters/collectible-f03-minion-13/master.png",
@@ -2744,7 +2810,9 @@
         "file": "delivery/cards/art/collectible-f03-minion-13.png",
         "sha256": "92cc954f4856d89581a0b2f225fc70e0e7dfc8264f2ac68b6c8c42392f98445c",
         "relation": "identity_reference_only_not_character_master"
-      }
+      },
+      "internalIdentityObservations": "以关联卡图中的身份为参考，独立完整透明母图尚未制作；全身细节须在母图阶段确认。",
+      "identityEvidence": "qa/continuation-20261127/collectible-f03-minion-13-master.json"
     },
     {
       "id": "collectible-f03-minion-14",
@@ -4634,8 +4702,8 @@
       "entityId": "hero-01",
       "viewId": "portrait-front-three-quarter",
       "actionId": "idle",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "designSpecification": {
         "kind": "cycle",
         "targetDurationMs": 1600,
@@ -4643,33 +4711,51 @@
         "events": [],
         "motion": "直接绘制4个有区别的呼吸/眨眼关键姿势，形成前向闭合循环；头脸、法器及比例稳定，禁止整体静图平移代替动作"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 4,
+      "actualDurationMs": 1600,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        755,
+        1235
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "delivery/characters/hero-01/master.png",
         "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39"
       },
       "generatedClip": null,
-      "outputDirectory": "delivery/animations/hero-01/portrait/idle",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "outputDirectory": "delivery/animations/hero-01/front3q/idle",
+      "rgbaSequence": [
+        "delivery/animations/hero-01/front3q/idle/frames/frame-00.png",
+        "delivery/animations/hero-01/front3q/idle/frames/frame-01.png",
+        "delivery/animations/hero-01/front3q/idle/frames/frame-02.png",
+        "delivery/animations/hero-01/front3q/idle/frames/frame-03.png"
+      ],
+      "atlas": "delivery/animations/hero-01/front3q/idle/atlas.png",
+      "sliceMap": "delivery/animations/hero-01/front3q/idle/atlas.json",
+      "playbackPreview": "delivery/animations/hero-01/front3q/idle/previews/idle-light-512.gif",
+      "generationRecord": [
+        "animations/hero-01/front3q/idle/source/frame-01-v1.png.generation.json",
+        "animations/hero-01/front3q/idle/source/frame-02-v1.png.generation.json",
+        "animations/hero-01/front3q/idle/source/frame-03-v1.png.generation.json",
+        "animations/hero-01/front3q/idle/source/frame-04-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "沈青岚",
       "masterAssetId": "master-hero-01",
-      "candidatePackage": {
+      "candidateProduction": "art_accepted",
+      "reviewedCandidatePackage": {
         "animation": "delivery/animations/hero-01/front3q/idle/animation.json",
         "sha256": "0854ad09b1b9a0e92ccae37bc5f6b2b5f913bf0ab255589db6dd1f7a426f7c08",
         "qaRecord": "qa/continuation-20261127/hero-01-idle-candidate.json",
@@ -4690,15 +4776,52 @@
         "completedActionCount": 0,
         "batchDate": "20261127"
       },
-      "candidateProduction": "packaged_pending_user_review"
+      "frameDurationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/hero-01-idle-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "通过",
+        "evidence": "records/user-reviews/20261128/anim-hero-01-portrait-idle.json",
+        "evidenceSha256": "2ff34cdd75152b28b3b8ae41f5bc9101be59ffe13d4799d01b227f89b3b97d79",
+        "observedAt": "2026-11-28T14:01:21.215249+00:00",
+        "candidate": {
+          "path": "delivery/animations/hero-01/front3q/idle/atlas.png",
+          "sha256": "bf550fc7d2e37bd19c20c2f443596fab1e434eec65192bf2ccc7e6125d66c249"
+        },
+        "reviewedSequenceSha256": "81f78b3b59832e950113cb61d3a7f3ed8f21fc486567180f5505ca29d9aea749",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "acceptedPackage": {
+        "animation": "delivery/animations/hero-01/front3q/idle/animation.json",
+        "sha256": "b5c9739b9aa2ab22b9099075a48f57e3338d3b54c9d1fc9c69836fddaddd7959",
+        "reviewedSequenceSha256": "81f78b3b59832e950113cb61d3a7f3ed8f21fc486567180f5505ca29d9aea749",
+        "previews": [
+          "delivery/animations/hero-01/front3q/idle/previews/idle-light-512.gif",
+          "delivery/animations/hero-01/front3q/idle/previews/idle-light-128.gif",
+          "delivery/animations/hero-01/front3q/idle/previews/idle-dark-512.gif",
+          "delivery/animations/hero-01/front3q/idle/previews/idle-dark-128.gif",
+          "delivery/animations/hero-01/front3q/idle/previews/contact-light-dark.png",
+          "delivery/animations/hero-01/front3q/idle/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-hero-01-portrait-enter",
       "entityId": "hero-01",
       "viewId": "portrait-front-three-quarter",
       "actionId": "enter",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "designSpecification": {
         "kind": "oneshot",
         "targetDurationMs": 560,
@@ -4711,33 +4834,55 @@
         ],
         "motion": "直接绘制蓄势、亮相、展法器和收势等关键姿势；召唤光效另交付"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 6,
+      "actualDurationMs": 560,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        755,
+        1235
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "delivery/characters/hero-01/master.png",
         "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39"
       },
       "generatedClip": null,
-      "outputDirectory": "delivery/animations/hero-01/portrait/enter",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "outputDirectory": "delivery/animations/hero-01/front3q/enter",
+      "rgbaSequence": [
+        "delivery/animations/hero-01/front3q/enter/frames/frame-00.png",
+        "delivery/animations/hero-01/front3q/enter/frames/frame-01.png",
+        "delivery/animations/hero-01/front3q/enter/frames/frame-02.png",
+        "delivery/animations/hero-01/front3q/enter/frames/frame-03.png",
+        "delivery/animations/hero-01/front3q/enter/frames/frame-04.png",
+        "delivery/animations/hero-01/front3q/enter/frames/frame-05.png"
+      ],
+      "atlas": "delivery/animations/hero-01/front3q/enter/atlas.png",
+      "sliceMap": "delivery/animations/hero-01/front3q/enter/atlas.json",
+      "playbackPreview": "delivery/animations/hero-01/front3q/enter/previews/enter-light-512.gif",
+      "generationRecord": [
+        "animations/hero-01/front3q/enter/source/frame-01-v1.png.generation.json",
+        "animations/hero-01/front3q/enter/source/frame-02-v1.png.generation.json",
+        "animations/hero-01/front3q/enter/source/frame-03-v1.png.generation.json",
+        "animations/hero-01/front3q/enter/source/frame-04-v1.png.generation.json",
+        "animations/hero-01/front3q/enter/source/frame-05-v1.png.generation.json",
+        "animations/hero-01/front3q/enter/source/frame-06-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "沈青岚",
       "masterAssetId": "master-hero-01",
-      "candidatePackage": {
+      "candidateProduction": "art_accepted",
+      "reviewedCandidatePackage": {
         "animation": "delivery/animations/hero-01/front3q/enter/animation.json",
         "sha256": "9e54a0d94b67cdc866edc0cce78c9e100e47e8ab1d6729fa5a6e0134dd2ddabf",
         "qaRecord": "qa/continuation-20261127/hero-01-enter-candidate.json",
@@ -4760,15 +4905,54 @@
         "completedActionCount": 0,
         "batchDate": "20261127"
       },
-      "candidateProduction": "packaged_pending_user_review"
+      "frameDurationsMs": [
+        80,
+        80,
+        90,
+        100,
+        100,
+        110
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/hero-01-enter-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "通过",
+        "evidence": "records/user-reviews/20261128/anim-hero-01-portrait-enter.json",
+        "evidenceSha256": "483aea34ed26985bde9d1149ddb6cb3e74898d2c8204db53922be728d0d8511f",
+        "observedAt": "2026-11-28T14:01:21.215249+00:00",
+        "candidate": {
+          "path": "delivery/animations/hero-01/front3q/enter/atlas.png",
+          "sha256": "61a49f1a10d17885f4a7cabf9c0fa2d27ce7026454b277462342382945fc0a1f"
+        },
+        "reviewedSequenceSha256": "ea485f0ee37e9878fcaac4a42010733aaccb38eade29bbf36b54451ae4168974",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "acceptedPackage": {
+        "animation": "delivery/animations/hero-01/front3q/enter/animation.json",
+        "sha256": "41c94d20d10a752aa91ee72388b8db468ba6ccd05d9f893e91f358bde9ac9d5b",
+        "reviewedSequenceSha256": "ea485f0ee37e9878fcaac4a42010733aaccb38eade29bbf36b54451ae4168974",
+        "previews": [
+          "delivery/animations/hero-01/front3q/enter/previews/enter-light-512.gif",
+          "delivery/animations/hero-01/front3q/enter/previews/enter-light-128.gif",
+          "delivery/animations/hero-01/front3q/enter/previews/enter-dark-512.gif",
+          "delivery/animations/hero-01/front3q/enter/previews/enter-dark-128.gif",
+          "delivery/animations/hero-01/front3q/enter/previews/contact-light-dark.png",
+          "delivery/animations/hero-01/front3q/enter/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-hero-01-portrait-cast",
       "entityId": "hero-01",
       "viewId": "portrait-front-three-quarter",
       "actionId": "cast",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "designSpecification": {
         "kind": "oneshot",
         "targetDurationMs": 720,
@@ -4781,32 +4965,94 @@
         ],
         "motion": "直接绘制6帧准备、聚气、释放、收势；粒子另交付"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 6,
+      "actualDurationMs": 720,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        755,
+        1235
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "delivery/characters/hero-01/master.png",
         "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39"
       },
       "generatedClip": null,
-      "outputDirectory": "delivery/animations/hero-01/portrait/cast",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "outputDirectory": "delivery/animations/hero-01/front3q/cast",
+      "rgbaSequence": [
+        "delivery/animations/hero-01/front3q/cast/frames/frame-00.png",
+        "delivery/animations/hero-01/front3q/cast/frames/frame-01.png",
+        "delivery/animations/hero-01/front3q/cast/frames/frame-02.png",
+        "delivery/animations/hero-01/front3q/cast/frames/frame-03.png",
+        "delivery/animations/hero-01/front3q/cast/frames/frame-04.png",
+        "delivery/animations/hero-01/front3q/cast/frames/frame-05.png"
+      ],
+      "atlas": "delivery/animations/hero-01/front3q/cast/atlas.png",
+      "sliceMap": "delivery/animations/hero-01/front3q/cast/atlas.json",
+      "playbackPreview": "delivery/animations/hero-01/front3q/cast/previews/cast-light-512.gif",
+      "generationRecord": [
+        "animations/hero-01/front3q/cast/source/frame-01-v1.png.generation.json",
+        "animations/hero-01/front3q/cast/source/frame-02-v1.png.generation.json",
+        "animations/hero-01/front3q/cast/source/frame-03-v1.png.generation.json",
+        "animations/hero-01/front3q/cast/source/frame-04-v1.png.generation.json",
+        "animations/hero-01/front3q/cast/source/frame-05-v1.png.generation.json",
+        "animations/hero-01/front3q/cast/source/frame-06-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "沈青岚",
-      "masterAssetId": "master-hero-01"
+      "masterAssetId": "master-hero-01",
+      "frameDurationsMs": [
+        100,
+        120,
+        100,
+        90,
+        140,
+        170
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/hero-01-cast-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "通过",
+        "evidence": "records/user-reviews/20261128/anim-hero-01-portrait-cast.json",
+        "evidenceSha256": "d87e5d3d57ec94d3e38ed39ef2bcddf3734c5fee47eb04a704ee921036cee1f1",
+        "observedAt": "2026-11-28T14:01:21.215249+00:00",
+        "candidate": {
+          "path": "delivery/animations/hero-01/front3q/cast/atlas.png",
+          "sha256": "0d0910fd61ac02686a22ef72ed30d54e06ee3a3786f0c3cc445ea6e3c7e1ce7a"
+        },
+        "reviewedSequenceSha256": "240fa7504fe8fddb328a35087e79a4a9ca14e65ab2a739a3ea29a8c7111a1a9c",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "candidateProduction": "art_accepted",
+      "acceptedPackage": {
+        "animation": "delivery/animations/hero-01/front3q/cast/animation.json",
+        "sha256": "c627f2d5d271007a86466037230470c03d9cf2d11643c25745bc8ec371e0936d",
+        "reviewedSequenceSha256": "240fa7504fe8fddb328a35087e79a4a9ca14e65ab2a739a3ea29a8c7111a1a9c",
+        "previews": [
+          "delivery/animations/hero-01/front3q/cast/previews/cast-light-512.gif",
+          "delivery/animations/hero-01/front3q/cast/previews/cast-light-128.gif",
+          "delivery/animations/hero-01/front3q/cast/previews/cast-dark-512.gif",
+          "delivery/animations/hero-01/front3q/cast/previews/cast-dark-128.gif",
+          "delivery/animations/hero-01/front3q/cast/previews/contact-light-dark.png",
+          "delivery/animations/hero-01/front3q/cast/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-hero-01-portrait-hurt",
@@ -4886,8 +5132,8 @@
       "entityId": "hero-01",
       "viewId": "portrait-front-three-quarter",
       "actionId": "victory",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "designSpecification": {
         "kind": "oneshot",
         "targetDurationMs": 960,
@@ -4900,40 +5146,102 @@
         ],
         "motion": "直接绘制符合身份的笑容、手势与终止姿态；禁止倒放攻击帧"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 6,
+      "actualDurationMs": 960,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        755,
+        1235
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "delivery/characters/hero-01/master.png",
         "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39"
       },
       "generatedClip": null,
-      "outputDirectory": "delivery/animations/hero-01/portrait/victory",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "outputDirectory": "delivery/animations/hero-01/front3q/victory",
+      "rgbaSequence": [
+        "delivery/animations/hero-01/front3q/victory/frames/frame-00.png",
+        "delivery/animations/hero-01/front3q/victory/frames/frame-01.png",
+        "delivery/animations/hero-01/front3q/victory/frames/frame-02.png",
+        "delivery/animations/hero-01/front3q/victory/frames/frame-03.png",
+        "delivery/animations/hero-01/front3q/victory/frames/frame-04.png",
+        "delivery/animations/hero-01/front3q/victory/frames/frame-05.png"
+      ],
+      "atlas": "delivery/animations/hero-01/front3q/victory/atlas.png",
+      "sliceMap": "delivery/animations/hero-01/front3q/victory/atlas.json",
+      "playbackPreview": "delivery/animations/hero-01/front3q/victory/previews/victory-light-512.gif",
+      "generationRecord": [
+        "animations/hero-01/front3q/victory/source/frame-01-v1.png.generation.json",
+        "animations/hero-01/front3q/victory/source/frame-02-v1.png.generation.json",
+        "animations/hero-01/front3q/victory/source/frame-03-v1.png.generation.json",
+        "animations/hero-01/front3q/victory/source/frame-04-v1.png.generation.json",
+        "animations/hero-01/front3q/victory/source/frame-05-v1.png.generation.json",
+        "animations/hero-01/front3q/victory/source/frame-06-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "沈青岚",
-      "masterAssetId": "master-hero-01"
+      "masterAssetId": "master-hero-01",
+      "frameDurationsMs": [
+        120,
+        140,
+        160,
+        160,
+        170,
+        210
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/hero-01-victory-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "通过",
+        "evidence": "records/user-reviews/20261128/anim-hero-01-portrait-victory.json",
+        "evidenceSha256": "c8451dd42808a5d84aca0cc81e2f4eb905148a32ecfed06593d760d43ef01c78",
+        "observedAt": "2026-11-28T14:01:21.215249+00:00",
+        "candidate": {
+          "path": "delivery/animations/hero-01/front3q/victory/atlas.png",
+          "sha256": "927778d0f12c8ff152c976d4e9505587680e536462e976416ef476d25065f9ca"
+        },
+        "reviewedSequenceSha256": "f766e5217e6c5273bef5f3ac0a127b29bcb0054a0e2a6c4ad21da9686b4b058b",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "candidateProduction": "art_accepted",
+      "acceptedPackage": {
+        "animation": "delivery/animations/hero-01/front3q/victory/animation.json",
+        "sha256": "43e24c9026e3ff307abe821407dd2b10660f6784da188f540d1c250773798362",
+        "reviewedSequenceSha256": "f766e5217e6c5273bef5f3ac0a127b29bcb0054a0e2a6c4ad21da9686b4b058b",
+        "previews": [
+          "delivery/animations/hero-01/front3q/victory/previews/victory-light-512.gif",
+          "delivery/animations/hero-01/front3q/victory/previews/victory-light-128.gif",
+          "delivery/animations/hero-01/front3q/victory/previews/victory-dark-512.gif",
+          "delivery/animations/hero-01/front3q/victory/previews/victory-dark-128.gif",
+          "delivery/animations/hero-01/front3q/victory/previews/contact-light-dark.png",
+          "delivery/animations/hero-01/front3q/victory/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-hero-01-portrait-defeat",
       "entityId": "hero-01",
       "viewId": "portrait-front-three-quarter",
       "actionId": "defeat",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "designSpecification": {
         "kind": "oneshot",
         "targetDurationMs": 720,
@@ -4946,40 +5254,102 @@
         ],
         "motion": "直接绘制失落、法器下垂和终止姿态，亲切无血腥；消散特效另交付"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 6,
+      "actualDurationMs": 720,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        755,
+        1235
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "delivery/characters/hero-01/master.png",
         "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39"
       },
       "generatedClip": null,
-      "outputDirectory": "delivery/animations/hero-01/portrait/defeat",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "outputDirectory": "delivery/animations/hero-01/front3q/defeat",
+      "rgbaSequence": [
+        "delivery/animations/hero-01/front3q/defeat/frames/frame-00.png",
+        "delivery/animations/hero-01/front3q/defeat/frames/frame-01.png",
+        "delivery/animations/hero-01/front3q/defeat/frames/frame-02.png",
+        "delivery/animations/hero-01/front3q/defeat/frames/frame-03.png",
+        "delivery/animations/hero-01/front3q/defeat/frames/frame-04.png",
+        "delivery/animations/hero-01/front3q/defeat/frames/frame-05.png"
+      ],
+      "atlas": "delivery/animations/hero-01/front3q/defeat/atlas.png",
+      "sliceMap": "delivery/animations/hero-01/front3q/defeat/atlas.json",
+      "playbackPreview": "delivery/animations/hero-01/front3q/defeat/previews/defeat-light-512.gif",
+      "generationRecord": [
+        "animations/hero-01/front3q/defeat/source/frame-01-v1.png.generation.json",
+        "animations/hero-01/front3q/defeat/source/frame-02-v1.png.generation.json",
+        "animations/hero-01/front3q/defeat/source/frame-03-v1.png.generation.json",
+        "animations/hero-01/front3q/defeat/source/frame-04-v1.png.generation.json",
+        "animations/hero-01/front3q/defeat/source/frame-05-v1.png.generation.json",
+        "animations/hero-01/front3q/defeat/source/frame-06-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "沈青岚",
-      "masterAssetId": "master-hero-01"
+      "masterAssetId": "master-hero-01",
+      "frameDurationsMs": [
+        90,
+        100,
+        110,
+        120,
+        130,
+        170
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/hero-01-defeat-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "通过",
+        "evidence": "records/user-reviews/20261128/anim-hero-01-portrait-defeat.json",
+        "evidenceSha256": "6b22cb1499468e6788ed8fe145bef36bdbfd83cde9aefd09ca729dfb11af67bc",
+        "observedAt": "2026-11-28T14:01:21.215249+00:00",
+        "candidate": {
+          "path": "delivery/animations/hero-01/front3q/defeat/atlas.png",
+          "sha256": "2249a4db9a063ba1f0ee638ca497354f486b1b8bc254da7e7c5c32fc1c43c08c"
+        },
+        "reviewedSequenceSha256": "8475c200c933b2121b868c793187c88fddc746f17dcddafecd8bbd1fae04de71",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "candidateProduction": "art_accepted",
+      "acceptedPackage": {
+        "animation": "delivery/animations/hero-01/front3q/defeat/animation.json",
+        "sha256": "bd308f8a9f1e3c8632f880c8f6cb9f55b9f3d3878c496405639ef3b8b62a6079",
+        "reviewedSequenceSha256": "8475c200c933b2121b868c793187c88fddc746f17dcddafecd8bbd1fae04de71",
+        "previews": [
+          "delivery/animations/hero-01/front3q/defeat/previews/defeat-light-512.gif",
+          "delivery/animations/hero-01/front3q/defeat/previews/defeat-light-128.gif",
+          "delivery/animations/hero-01/front3q/defeat/previews/defeat-dark-512.gif",
+          "delivery/animations/hero-01/front3q/defeat/previews/defeat-dark-128.gif",
+          "delivery/animations/hero-01/front3q/defeat/previews/contact-light-dark.png",
+          "delivery/animations/hero-01/front3q/defeat/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-hero-02-portrait-idle",
       "entityId": "hero-02",
       "viewId": "portrait-front-three-quarter",
       "actionId": "idle",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "designSpecification": {
         "kind": "cycle",
         "targetDurationMs": 1600,
@@ -4987,33 +5357,51 @@
         "events": [],
         "motion": "直接绘制4个有区别的呼吸/眨眼关键姿势，形成前向闭合循环；头脸、法器及比例稳定，禁止整体静图平移代替动作"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 4,
+      "actualDurationMs": 1600,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        690,
+        1250
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "delivery/characters/hero-02/master.png",
         "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d"
       },
       "generatedClip": null,
-      "outputDirectory": "delivery/animations/hero-02/portrait/idle",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "outputDirectory": "delivery/animations/hero-02/front3q/idle",
+      "rgbaSequence": [
+        "delivery/animations/hero-02/front3q/idle/frames/frame-00.png",
+        "delivery/animations/hero-02/front3q/idle/frames/frame-01.png",
+        "delivery/animations/hero-02/front3q/idle/frames/frame-02.png",
+        "delivery/animations/hero-02/front3q/idle/frames/frame-03.png"
+      ],
+      "atlas": "delivery/animations/hero-02/front3q/idle/atlas.png",
+      "sliceMap": "delivery/animations/hero-02/front3q/idle/atlas.json",
+      "playbackPreview": "delivery/animations/hero-02/front3q/idle/previews/idle-light-512.gif",
+      "generationRecord": [
+        "animations/hero-02/front3q/idle/source/frame-01-v1.png.generation.json",
+        "animations/hero-02/front3q/idle/source/frame-02-v1.png.generation.json",
+        "animations/hero-02/front3q/idle/source/frame-03-v1.png.generation.json",
+        "animations/hero-02/front3q/idle/source/frame-04-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "苏小铃",
       "masterAssetId": "master-hero-02",
-      "candidatePackage": {
+      "candidateProduction": "art_accepted",
+      "reviewedCandidatePackage": {
         "animation": "delivery/animations/hero-02/front3q/idle/animation.json",
         "sha256": "e53f2e82a1a47c6902ea29637ccbfde48215a448cd091c92a5b2a2fa83dc272a",
         "qaRecord": "qa/continuation-20261127/hero-02-idle-candidate.json",
@@ -5034,7 +5422,44 @@
         "completedActionCount": 0,
         "batchDate": "20261127"
       },
-      "candidateProduction": "packaged_pending_user_review"
+      "frameDurationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/hero-02-idle-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "通过",
+        "evidence": "records/user-reviews/20261128/anim-hero-02-portrait-idle.json",
+        "evidenceSha256": "1fe0e319c99dfe16d2579b4dfb45b3f45be6fa1b8bdce4dac7a15e854e31cb92",
+        "observedAt": "2026-11-28T14:01:21.215249+00:00",
+        "candidate": {
+          "path": "delivery/animations/hero-02/front3q/idle/atlas.png",
+          "sha256": "55c78fbf9de868d7262882523853cc273945abc3add1786b1fa418629226a032"
+        },
+        "reviewedSequenceSha256": "519fda2a970305937e47a485e83a7a21282479631630d55425cabb480da75619",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "acceptedPackage": {
+        "animation": "delivery/animations/hero-02/front3q/idle/animation.json",
+        "sha256": "c563a4288231e0b9128daf967c38691ab360bbc8b0120f3e5c61ce67174597a0",
+        "reviewedSequenceSha256": "519fda2a970305937e47a485e83a7a21282479631630d55425cabb480da75619",
+        "previews": [
+          "delivery/animations/hero-02/front3q/idle/previews/idle-light-512.gif",
+          "delivery/animations/hero-02/front3q/idle/previews/idle-light-128.gif",
+          "delivery/animations/hero-02/front3q/idle/previews/idle-dark-512.gif",
+          "delivery/animations/hero-02/front3q/idle/previews/idle-dark-128.gif",
+          "delivery/animations/hero-02/front3q/idle/previews/contact-light-dark.png",
+          "delivery/animations/hero-02/front3q/idle/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-hero-02-portrait-enter",
@@ -5087,8 +5512,8 @@
       "entityId": "hero-02",
       "viewId": "portrait-front-three-quarter",
       "actionId": "cast",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "designSpecification": {
         "kind": "oneshot",
         "targetDurationMs": 720,
@@ -5101,33 +5526,55 @@
         ],
         "motion": "直接绘制6帧准备、聚气、释放、收势；粒子另交付"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 6,
+      "actualDurationMs": 720,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        690,
+        1250
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "delivery/characters/hero-02/master.png",
         "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d"
       },
       "generatedClip": null,
-      "outputDirectory": "delivery/animations/hero-02/portrait/cast",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "outputDirectory": "delivery/animations/hero-02/front3q/cast",
+      "rgbaSequence": [
+        "delivery/animations/hero-02/front3q/cast/frames/frame-00.png",
+        "delivery/animations/hero-02/front3q/cast/frames/frame-01.png",
+        "delivery/animations/hero-02/front3q/cast/frames/frame-02.png",
+        "delivery/animations/hero-02/front3q/cast/frames/frame-03.png",
+        "delivery/animations/hero-02/front3q/cast/frames/frame-04.png",
+        "delivery/animations/hero-02/front3q/cast/frames/frame-05.png"
+      ],
+      "atlas": "delivery/animations/hero-02/front3q/cast/atlas.png",
+      "sliceMap": "delivery/animations/hero-02/front3q/cast/atlas.json",
+      "playbackPreview": "delivery/animations/hero-02/front3q/cast/previews/cast-light-512.gif",
+      "generationRecord": [
+        "animations/hero-02/front3q/cast/source/frame-01-v1.png.generation.json",
+        "animations/hero-02/front3q/cast/source/frame-02-v1.png.generation.json",
+        "animations/hero-02/front3q/cast/source/frame-03-v1.png.generation.json",
+        "animations/hero-02/front3q/cast/source/frame-04-v1.png.generation.json",
+        "animations/hero-02/front3q/cast/source/frame-05-v1.png.generation.json",
+        "animations/hero-02/front3q/cast/source/frame-06-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "苏小铃",
       "masterAssetId": "master-hero-02",
-      "candidatePackage": {
+      "candidateProduction": "art_accepted",
+      "reviewedCandidatePackage": {
         "animation": "delivery/animations/hero-02/front3q/cast/animation.json",
         "sha256": "498b3046d8f3518b353cc21865e11ff5cd09fa4f9086a44d61692dd1388ab517",
         "qaRecord": "qa/continuation-20261127/hero-02-cast-candidate.json",
@@ -5150,15 +5597,54 @@
         "completedActionCount": 0,
         "batchDate": "20261127"
       },
-      "candidateProduction": "packaged_pending_user_review"
+      "frameDurationsMs": [
+        100,
+        120,
+        100,
+        90,
+        140,
+        170
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/hero-02-cast-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "通过",
+        "evidence": "records/user-reviews/20261128/anim-hero-02-portrait-cast.json",
+        "evidenceSha256": "7f12b9c7b3ee58264bc9c1729ba0c327fe96f4f8d86d86e128b5a72f7e2b8e59",
+        "observedAt": "2026-11-28T14:01:21.215249+00:00",
+        "candidate": {
+          "path": "delivery/animations/hero-02/front3q/cast/atlas.png",
+          "sha256": "28591e9a7ec64a2e9489030a381e238e506cb6b23122cdf04f0b95095bfb4e13"
+        },
+        "reviewedSequenceSha256": "4e4aafdc4c3c7bee1c73aec338b50f1c673e12621e7f536dd8a1bb631d563fff",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "acceptedPackage": {
+        "animation": "delivery/animations/hero-02/front3q/cast/animation.json",
+        "sha256": "fbb551af86386f09ffe0e566a497c494b130b7d4a77ff4a77f34c8af5cd57f33",
+        "reviewedSequenceSha256": "4e4aafdc4c3c7bee1c73aec338b50f1c673e12621e7f536dd8a1bb631d563fff",
+        "previews": [
+          "delivery/animations/hero-02/front3q/cast/previews/cast-light-512.gif",
+          "delivery/animations/hero-02/front3q/cast/previews/cast-light-128.gif",
+          "delivery/animations/hero-02/front3q/cast/previews/cast-dark-512.gif",
+          "delivery/animations/hero-02/front3q/cast/previews/cast-dark-128.gif",
+          "delivery/animations/hero-02/front3q/cast/previews/contact-light-dark.png",
+          "delivery/animations/hero-02/front3q/cast/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-hero-02-portrait-hurt",
       "entityId": "hero-02",
       "viewId": "portrait-front-three-quarter",
       "actionId": "hurt",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "designSpecification": {
         "kind": "oneshot",
         "targetDurationMs": 400,
@@ -5171,33 +5657,51 @@
         ],
         "motion": "直接绘制4帧受击、后挫、缓和、恢复，不只闪烁整张卡图"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 4,
+      "actualDurationMs": 400,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        690,
+        1250
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "delivery/characters/hero-02/master.png",
         "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d"
       },
       "generatedClip": null,
-      "outputDirectory": "delivery/animations/hero-02/portrait/hurt",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "outputDirectory": "delivery/animations/hero-02/front3q/hurt",
+      "rgbaSequence": [
+        "delivery/animations/hero-02/front3q/hurt/frames/frame-00.png",
+        "delivery/animations/hero-02/front3q/hurt/frames/frame-01.png",
+        "delivery/animations/hero-02/front3q/hurt/frames/frame-02.png",
+        "delivery/animations/hero-02/front3q/hurt/frames/frame-03.png"
+      ],
+      "atlas": "delivery/animations/hero-02/front3q/hurt/atlas.png",
+      "sliceMap": "delivery/animations/hero-02/front3q/hurt/atlas.json",
+      "playbackPreview": "delivery/animations/hero-02/front3q/hurt/previews/hurt-light-512.gif",
+      "generationRecord": [
+        "animations/hero-02/front3q/hurt/source/frame-01-v1.png.generation.json",
+        "animations/hero-02/front3q/hurt/source/frame-02-v1.png.generation.json",
+        "animations/hero-02/front3q/hurt/source/frame-03-v1.png.generation.json",
+        "animations/hero-02/front3q/hurt/source/frame-04-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "苏小铃",
       "masterAssetId": "master-hero-02",
-      "candidatePackage": {
+      "candidateProduction": "art_accepted",
+      "reviewedCandidatePackage": {
         "animation": "delivery/animations/hero-02/front3q/hurt/animation.json",
         "sha256": "8e9c1eb9012490637e4586f4a2398a3c56076bf025405ac8273df4d1d4f4076d",
         "qaRecord": "qa/continuation-20261127/hero-02-hurt-candidate.json",
@@ -5218,7 +5722,44 @@
         "completedActionCount": 0,
         "batchDate": "20261127"
       },
-      "candidateProduction": "packaged_pending_user_review"
+      "frameDurationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/hero-02-hurt-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "通过",
+        "evidence": "records/user-reviews/20261128/anim-hero-02-portrait-hurt.json",
+        "evidenceSha256": "e869621e7903ffe5af7b9acf33fb475397cad294b9b7dd3bc901f1f47570a60f",
+        "observedAt": "2026-11-28T14:01:21.215249+00:00",
+        "candidate": {
+          "path": "delivery/animations/hero-02/front3q/hurt/atlas.png",
+          "sha256": "ee12ab7e9e153659721bdcb177a1ebb4f256111f71fd12d0f25a2cb956394f01"
+        },
+        "reviewedSequenceSha256": "24e9843bff74d5a1bc0b4e2ed44c2654f95a4b0b9fef874ebc0deb612e1ac7a1",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "acceptedPackage": {
+        "animation": "delivery/animations/hero-02/front3q/hurt/animation.json",
+        "sha256": "bc4b57d9d925cbaa915b541e7bd1d518d49e80e892a20e797c9a4c7074a22d27",
+        "reviewedSequenceSha256": "24e9843bff74d5a1bc0b4e2ed44c2654f95a4b0b9fef874ebc0deb612e1ac7a1",
+        "previews": [
+          "delivery/animations/hero-02/front3q/hurt/previews/hurt-light-512.gif",
+          "delivery/animations/hero-02/front3q/hurt/previews/hurt-light-128.gif",
+          "delivery/animations/hero-02/front3q/hurt/previews/hurt-dark-512.gif",
+          "delivery/animations/hero-02/front3q/hurt/previews/hurt-dark-128.gif",
+          "delivery/animations/hero-02/front3q/hurt/previews/contact-light-dark.png",
+          "delivery/animations/hero-02/front3q/hurt/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-hero-02-portrait-victory",
@@ -7513,8 +8054,8 @@
       "entityId": "collectible-f01-minion-02",
       "viewId": "portrait-front-three-quarter",
       "actionId": "idle",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "designSpecification": {
         "kind": "cycle",
         "targetDurationMs": 1600,
@@ -7522,11 +8063,20 @@
         "events": [],
         "motion": "直接绘制4个有区别的呼吸/眨眼关键姿势，形成前向闭合循环；头脸、法器及比例稳定，禁止整体静图平移代替动作"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 4,
+      "actualDurationMs": 1600,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        687,
+        1256
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "delivery/characters/collectible-f01-minion-02/master.png",
@@ -7562,21 +8112,68 @@
         "unityValidation": "not_started"
       },
       "generatedClip": null,
-      "outputDirectory": "delivery/animations/collectible-f01-minion-02/portrait/idle",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "outputDirectory": "delivery/animations/collectible-f01-minion-02/front3q/idle",
+      "rgbaSequence": [
+        "delivery/animations/collectible-f01-minion-02/front3q/idle/frames/frame-00.png",
+        "delivery/animations/collectible-f01-minion-02/front3q/idle/frames/frame-01.png",
+        "delivery/animations/collectible-f01-minion-02/front3q/idle/frames/frame-02.png",
+        "delivery/animations/collectible-f01-minion-02/front3q/idle/frames/frame-03.png"
+      ],
+      "atlas": "delivery/animations/collectible-f01-minion-02/front3q/idle/atlas.png",
+      "sliceMap": "delivery/animations/collectible-f01-minion-02/front3q/idle/atlas.json",
+      "playbackPreview": "delivery/animations/collectible-f01-minion-02/front3q/idle/previews/idle-light-512.gif",
+      "generationRecord": [
+        "animations/collectible-f01-minion-02/front3q/idle/source/frame-01-v1.png.generation.json",
+        "animations/collectible-f01-minion-02/front3q/idle/source/frame-02-v1.png.generation.json",
+        "animations/collectible-f01-minion-02/front3q/idle/source/frame-03-v1.png.generation.json",
+        "animations/collectible-f01-minion-02/front3q/idle/source/frame-04-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "青竹剑客",
-      "masterAssetId": "master-collectible-f01-minion-02"
+      "masterAssetId": "master-collectible-f01-minion-02",
+      "frameDurationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/collectible-f01-minion-02-idle-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "通过",
+        "evidence": "records/user-reviews/20261128/anim-collectible-f01-minion-02-portrait-idle.json",
+        "evidenceSha256": "1234317db6601507f69fb1f78d758c0cfc16abcf6ab1014359d317cc72be6db3",
+        "observedAt": "2026-11-28T14:01:21.215249+00:00",
+        "candidate": {
+          "path": "delivery/animations/collectible-f01-minion-02/front3q/idle/atlas.png",
+          "sha256": "d3433a1d62bf99d544baebbcfc931a60657da37ec6a060b632a849a7768256d5"
+        },
+        "reviewedSequenceSha256": "6d360c8f9be300596af447a1f06c0af92e2759c32c5735b90e3b72f758313cfa",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "candidateProduction": "art_accepted",
+      "acceptedPackage": {
+        "animation": "delivery/animations/collectible-f01-minion-02/front3q/idle/animation.json",
+        "sha256": "f9b6ca41f4017767db615622db246ac1b1e902ed75f3cdd69a0b770c0b2448a5",
+        "reviewedSequenceSha256": "6d360c8f9be300596af447a1f06c0af92e2759c32c5735b90e3b72f758313cfa",
+        "previews": [
+          "delivery/animations/collectible-f01-minion-02/front3q/idle/previews/idle-light-512.gif",
+          "delivery/animations/collectible-f01-minion-02/front3q/idle/previews/idle-light-128.gif",
+          "delivery/animations/collectible-f01-minion-02/front3q/idle/previews/idle-dark-512.gif",
+          "delivery/animations/collectible-f01-minion-02/front3q/idle/previews/idle-dark-128.gif",
+          "delivery/animations/collectible-f01-minion-02/front3q/idle/previews/contact-light-dark.png",
+          "delivery/animations/collectible-f01-minion-02/front3q/idle/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-collectible-f01-minion-02-portrait-enter",
@@ -21033,7 +21630,39 @@
       "actualOutputCanvas": null,
       "actualAnchor": null,
       "actualFps": null,
-      "approvedMaster": null,
+      "approvedMaster": {
+        "file": "delivery/characters/collectible-f03-minion-11/master-v3.png",
+        "sha256": "9290136664e17583397ae6b07e3926dedd867f4a6e87514d28c36f80cd6cb53b",
+        "generationRecord": "art/characters/collectible-f03-minion-11-master-v3.png.generation.json",
+        "generationRecordSha256": "35e201983ba20b7270159c004bef2ac5294f3d6f3528859141b15af50d357f0c",
+        "canvas": [
+          1344,
+          1344
+        ],
+        "sourceNativeSize": [
+          1254,
+          1254
+        ],
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "pivotScope": "static_master_center_only",
+        "actionRoot": null,
+        "actionRootMeasured": false,
+        "actionRootTodo": "Measure this entity's torso and foot registration before animation; do not reuse another entity's root.",
+        "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+        "qaRecord": "qa/continuation-20261127/collectible-f03-minion-11-master.json",
+        "warnings": [
+          "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        ],
+        "unityValidation": "not_started"
+      },
       "generatedClip": null,
       "outputDirectory": "delivery/animations/collectible-f03-minion-11/portrait/idle",
       "rgbaSequence": null,
@@ -21044,7 +21673,6 @@
       "model": null,
       "quality": null,
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ],
       "unityValidation": "not_started",
@@ -21077,7 +21705,39 @@
       "actualOutputCanvas": null,
       "actualAnchor": null,
       "actualFps": null,
-      "approvedMaster": null,
+      "approvedMaster": {
+        "file": "delivery/characters/collectible-f03-minion-11/master-v3.png",
+        "sha256": "9290136664e17583397ae6b07e3926dedd867f4a6e87514d28c36f80cd6cb53b",
+        "generationRecord": "art/characters/collectible-f03-minion-11-master-v3.png.generation.json",
+        "generationRecordSha256": "35e201983ba20b7270159c004bef2ac5294f3d6f3528859141b15af50d357f0c",
+        "canvas": [
+          1344,
+          1344
+        ],
+        "sourceNativeSize": [
+          1254,
+          1254
+        ],
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "pivotScope": "static_master_center_only",
+        "actionRoot": null,
+        "actionRootMeasured": false,
+        "actionRootTodo": "Measure this entity's torso and foot registration before animation; do not reuse another entity's root.",
+        "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+        "qaRecord": "qa/continuation-20261127/collectible-f03-minion-11-master.json",
+        "warnings": [
+          "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        ],
+        "unityValidation": "not_started"
+      },
       "generatedClip": null,
       "outputDirectory": "delivery/animations/collectible-f03-minion-11/portrait/enter",
       "rgbaSequence": null,
@@ -21088,7 +21748,6 @@
       "model": null,
       "quality": null,
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ],
       "unityValidation": "not_started",
@@ -21121,7 +21780,39 @@
       "actualOutputCanvas": null,
       "actualAnchor": null,
       "actualFps": null,
-      "approvedMaster": null,
+      "approvedMaster": {
+        "file": "delivery/characters/collectible-f03-minion-11/master-v3.png",
+        "sha256": "9290136664e17583397ae6b07e3926dedd867f4a6e87514d28c36f80cd6cb53b",
+        "generationRecord": "art/characters/collectible-f03-minion-11-master-v3.png.generation.json",
+        "generationRecordSha256": "35e201983ba20b7270159c004bef2ac5294f3d6f3528859141b15af50d357f0c",
+        "canvas": [
+          1344,
+          1344
+        ],
+        "sourceNativeSize": [
+          1254,
+          1254
+        ],
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "pivotScope": "static_master_center_only",
+        "actionRoot": null,
+        "actionRootMeasured": false,
+        "actionRootTodo": "Measure this entity's torso and foot registration before animation; do not reuse another entity's root.",
+        "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+        "qaRecord": "qa/continuation-20261127/collectible-f03-minion-11-master.json",
+        "warnings": [
+          "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        ],
+        "unityValidation": "not_started"
+      },
       "generatedClip": null,
       "outputDirectory": "delivery/animations/collectible-f03-minion-11/portrait/attack",
       "rgbaSequence": null,
@@ -21132,7 +21823,6 @@
       "model": null,
       "quality": null,
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ],
       "unityValidation": "not_started",
@@ -21165,7 +21855,39 @@
       "actualOutputCanvas": null,
       "actualAnchor": null,
       "actualFps": null,
-      "approvedMaster": null,
+      "approvedMaster": {
+        "file": "delivery/characters/collectible-f03-minion-11/master-v3.png",
+        "sha256": "9290136664e17583397ae6b07e3926dedd867f4a6e87514d28c36f80cd6cb53b",
+        "generationRecord": "art/characters/collectible-f03-minion-11-master-v3.png.generation.json",
+        "generationRecordSha256": "35e201983ba20b7270159c004bef2ac5294f3d6f3528859141b15af50d357f0c",
+        "canvas": [
+          1344,
+          1344
+        ],
+        "sourceNativeSize": [
+          1254,
+          1254
+        ],
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "pivotScope": "static_master_center_only",
+        "actionRoot": null,
+        "actionRootMeasured": false,
+        "actionRootTodo": "Measure this entity's torso and foot registration before animation; do not reuse another entity's root.",
+        "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+        "qaRecord": "qa/continuation-20261127/collectible-f03-minion-11-master.json",
+        "warnings": [
+          "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        ],
+        "unityValidation": "not_started"
+      },
       "generatedClip": null,
       "outputDirectory": "delivery/animations/collectible-f03-minion-11/portrait/hurt",
       "rgbaSequence": null,
@@ -21176,7 +21898,6 @@
       "model": null,
       "quality": null,
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ],
       "unityValidation": "not_started",
@@ -21209,7 +21930,39 @@
       "actualOutputCanvas": null,
       "actualAnchor": null,
       "actualFps": null,
-      "approvedMaster": null,
+      "approvedMaster": {
+        "file": "delivery/characters/collectible-f03-minion-11/master-v3.png",
+        "sha256": "9290136664e17583397ae6b07e3926dedd867f4a6e87514d28c36f80cd6cb53b",
+        "generationRecord": "art/characters/collectible-f03-minion-11-master-v3.png.generation.json",
+        "generationRecordSha256": "35e201983ba20b7270159c004bef2ac5294f3d6f3528859141b15af50d357f0c",
+        "canvas": [
+          1344,
+          1344
+        ],
+        "sourceNativeSize": [
+          1254,
+          1254
+        ],
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "pivotScope": "static_master_center_only",
+        "actionRoot": null,
+        "actionRootMeasured": false,
+        "actionRootTodo": "Measure this entity's torso and foot registration before animation; do not reuse another entity's root.",
+        "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+        "qaRecord": "qa/continuation-20261127/collectible-f03-minion-11-master.json",
+        "warnings": [
+          "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        ],
+        "unityValidation": "not_started"
+      },
       "generatedClip": null,
       "outputDirectory": "delivery/animations/collectible-f03-minion-11/portrait/exit",
       "rgbaSequence": null,
@@ -21220,7 +21973,6 @@
       "model": null,
       "quality": null,
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ],
       "unityValidation": "not_started",
@@ -21618,7 +22370,39 @@
       "actualOutputCanvas": null,
       "actualAnchor": null,
       "actualFps": null,
-      "approvedMaster": null,
+      "approvedMaster": {
+        "file": "delivery/characters/collectible-f03-minion-13/master-v3.png",
+        "sha256": "1c5ad9f1350ed656a9fefdc00b15d56da6c1d644377ba4509bdfc0d3feb65983",
+        "generationRecord": "art/characters/collectible-f03-minion-13-master-v3.png.generation.json",
+        "generationRecordSha256": "6cdb2118bf1a524391f3d3cb14eb561a370952750ae88e91e0eb30a0695f47ab",
+        "canvas": [
+          1344,
+          1344
+        ],
+        "sourceNativeSize": [
+          1254,
+          1254
+        ],
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "pivotScope": "static_master_center_only",
+        "actionRoot": null,
+        "actionRootMeasured": false,
+        "actionRootTodo": "Measure this entity's torso and foot registration before animation; do not reuse another entity's root.",
+        "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+        "qaRecord": "qa/continuation-20261127/collectible-f03-minion-13-master.json",
+        "warnings": [
+          "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        ],
+        "unityValidation": "not_started"
+      },
       "generatedClip": null,
       "outputDirectory": "delivery/animations/collectible-f03-minion-13/portrait/idle",
       "rgbaSequence": null,
@@ -21629,7 +22413,6 @@
       "model": null,
       "quality": null,
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ],
       "unityValidation": "not_started",
@@ -21662,7 +22445,39 @@
       "actualOutputCanvas": null,
       "actualAnchor": null,
       "actualFps": null,
-      "approvedMaster": null,
+      "approvedMaster": {
+        "file": "delivery/characters/collectible-f03-minion-13/master-v3.png",
+        "sha256": "1c5ad9f1350ed656a9fefdc00b15d56da6c1d644377ba4509bdfc0d3feb65983",
+        "generationRecord": "art/characters/collectible-f03-minion-13-master-v3.png.generation.json",
+        "generationRecordSha256": "6cdb2118bf1a524391f3d3cb14eb561a370952750ae88e91e0eb30a0695f47ab",
+        "canvas": [
+          1344,
+          1344
+        ],
+        "sourceNativeSize": [
+          1254,
+          1254
+        ],
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "pivotScope": "static_master_center_only",
+        "actionRoot": null,
+        "actionRootMeasured": false,
+        "actionRootTodo": "Measure this entity's torso and foot registration before animation; do not reuse another entity's root.",
+        "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+        "qaRecord": "qa/continuation-20261127/collectible-f03-minion-13-master.json",
+        "warnings": [
+          "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        ],
+        "unityValidation": "not_started"
+      },
       "generatedClip": null,
       "outputDirectory": "delivery/animations/collectible-f03-minion-13/portrait/enter",
       "rgbaSequence": null,
@@ -21673,7 +22488,6 @@
       "model": null,
       "quality": null,
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ],
       "unityValidation": "not_started",
@@ -21706,7 +22520,39 @@
       "actualOutputCanvas": null,
       "actualAnchor": null,
       "actualFps": null,
-      "approvedMaster": null,
+      "approvedMaster": {
+        "file": "delivery/characters/collectible-f03-minion-13/master-v3.png",
+        "sha256": "1c5ad9f1350ed656a9fefdc00b15d56da6c1d644377ba4509bdfc0d3feb65983",
+        "generationRecord": "art/characters/collectible-f03-minion-13-master-v3.png.generation.json",
+        "generationRecordSha256": "6cdb2118bf1a524391f3d3cb14eb561a370952750ae88e91e0eb30a0695f47ab",
+        "canvas": [
+          1344,
+          1344
+        ],
+        "sourceNativeSize": [
+          1254,
+          1254
+        ],
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "pivotScope": "static_master_center_only",
+        "actionRoot": null,
+        "actionRootMeasured": false,
+        "actionRootTodo": "Measure this entity's torso and foot registration before animation; do not reuse another entity's root.",
+        "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+        "qaRecord": "qa/continuation-20261127/collectible-f03-minion-13-master.json",
+        "warnings": [
+          "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        ],
+        "unityValidation": "not_started"
+      },
       "generatedClip": null,
       "outputDirectory": "delivery/animations/collectible-f03-minion-13/portrait/attack",
       "rgbaSequence": null,
@@ -21717,7 +22563,6 @@
       "model": null,
       "quality": null,
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ],
       "unityValidation": "not_started",
@@ -21750,7 +22595,39 @@
       "actualOutputCanvas": null,
       "actualAnchor": null,
       "actualFps": null,
-      "approvedMaster": null,
+      "approvedMaster": {
+        "file": "delivery/characters/collectible-f03-minion-13/master-v3.png",
+        "sha256": "1c5ad9f1350ed656a9fefdc00b15d56da6c1d644377ba4509bdfc0d3feb65983",
+        "generationRecord": "art/characters/collectible-f03-minion-13-master-v3.png.generation.json",
+        "generationRecordSha256": "6cdb2118bf1a524391f3d3cb14eb561a370952750ae88e91e0eb30a0695f47ab",
+        "canvas": [
+          1344,
+          1344
+        ],
+        "sourceNativeSize": [
+          1254,
+          1254
+        ],
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "pivotScope": "static_master_center_only",
+        "actionRoot": null,
+        "actionRootMeasured": false,
+        "actionRootTodo": "Measure this entity's torso and foot registration before animation; do not reuse another entity's root.",
+        "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+        "qaRecord": "qa/continuation-20261127/collectible-f03-minion-13-master.json",
+        "warnings": [
+          "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        ],
+        "unityValidation": "not_started"
+      },
       "generatedClip": null,
       "outputDirectory": "delivery/animations/collectible-f03-minion-13/portrait/hurt",
       "rgbaSequence": null,
@@ -21761,7 +22638,6 @@
       "model": null,
       "quality": null,
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ],
       "unityValidation": "not_started",
@@ -21794,7 +22670,39 @@
       "actualOutputCanvas": null,
       "actualAnchor": null,
       "actualFps": null,
-      "approvedMaster": null,
+      "approvedMaster": {
+        "file": "delivery/characters/collectible-f03-minion-13/master-v3.png",
+        "sha256": "1c5ad9f1350ed656a9fefdc00b15d56da6c1d644377ba4509bdfc0d3feb65983",
+        "generationRecord": "art/characters/collectible-f03-minion-13-master-v3.png.generation.json",
+        "generationRecordSha256": "6cdb2118bf1a524391f3d3cb14eb561a370952750ae88e91e0eb30a0695f47ab",
+        "canvas": [
+          1344,
+          1344
+        ],
+        "sourceNativeSize": [
+          1254,
+          1254
+        ],
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "pivotScope": "static_master_center_only",
+        "actionRoot": null,
+        "actionRootMeasured": false,
+        "actionRootTodo": "Measure this entity's torso and foot registration before animation; do not reuse another entity's root.",
+        "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+        "qaRecord": "qa/continuation-20261127/collectible-f03-minion-13-master.json",
+        "warnings": [
+          "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        ],
+        "unityValidation": "not_started"
+      },
       "generatedClip": null,
       "outputDirectory": "delivery/animations/collectible-f03-minion-13/portrait/exit",
       "rgbaSequence": null,
@@ -21805,7 +22713,6 @@
       "model": null,
       "quality": null,
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ],
       "unityValidation": "not_started",
@@ -33433,7 +34340,7 @@
       "masterAssetId": "master-hero-03"
     }
   ],
-  "updatedAt": "2026-11-28T13:29:11.093020+00:00",
+  "updatedAt": "2026-11-29T03:17:25.058158+00:00",
   "motionSource": "direct_ai_drawn_2d_keyframes",
   "videoRequired": false,
   "historicalVideoRoute": {
