@@ -59,7 +59,7 @@
         "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
         "sha256": "47062cf459fb7638b1d5d4bf499b15bf34ce9b497355ddbb35d21621a61cf907",
         "generationRecord": "animations/hero-02/front3q/idle/source/frame-01-v1.png.generation.json",
-        "generationRecordSha256": "c4cf7fe3e39ee9bec12d1685c5848cc9a5658518f926db89f473fa454ae64ccf",
+        "generationRecordSha256": "05bcfef76d6a562178869cac346fcedc93f96b66e01228f78c8d7d9d3180e0a5",
         "phase": "neutral",
         "visibleAlphaAbove8BBox": [
           143,
@@ -118,7 +118,7 @@
         "path": "animations/hero-02/front3q/idle/source/frame-02-v1.png",
         "sha256": "ebda372684b51b924404e36c33a8fee4b68022ce65706838bbce2b046e225e6c",
         "generationRecord": "animations/hero-02/front3q/idle/source/frame-02-v1.png.generation.json",
-        "generationRecordSha256": "fbaa6f284dff4b4ae3033490ac63f8d82432ad1487a13924f17377e7529f2e77",
+        "generationRecordSha256": "277bbf5fc58a0703d8bda2addb5363515884ebf5cc812c80911c9c728b4c2528",
         "phase": "inhale",
         "visibleAlphaAbove8BBox": [
           139,
@@ -177,7 +177,7 @@
         "path": "animations/hero-02/front3q/idle/source/frame-03-v1.png",
         "sha256": "a5f284da79940c3a232ae6495dffd4f0693a040ae8af79b6280461b0512dd204",
         "generationRecord": "animations/hero-02/front3q/idle/source/frame-03-v1.png.generation.json",
-        "generationRecordSha256": "b777b4e9a854109a61f005299cd30affd0315709256c6f151498a739e2b0a4fe",
+        "generationRecordSha256": "a767e85c7ecbabdad9e4b720574f41e6ce5297938bd346dd1a21767f66988461",
         "phase": "blink",
         "visibleAlphaAbove8BBox": [
           144,
@@ -236,7 +236,7 @@
         "path": "animations/hero-02/front3q/idle/source/frame-04-v1.png",
         "sha256": "7f00cd0df3bc844d86ee7b968a35b52458b632e462004a5fd4b7f22da582303c",
         "generationRecord": "animations/hero-02/front3q/idle/source/frame-04-v1.png.generation.json",
-        "generationRecordSha256": "7e65d913e644d9b395a4c728eb0167a39e3c6c01e9cb5080dca25a726d9c995e",
+        "generationRecordSha256": "a500edf2c58ba006529fe86d07f60d55e87e06519a748c314ea4608851c4360a",
         "phase": "settle",
         "visibleAlphaAbove8BBox": [
           143,
@@ -279,8 +279,8 @@
     "file": "delivery/characters/hero-02/master.png",
     "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d"
   },
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "warnings": [
     {
@@ -334,5 +334,22 @@
       "detail": "Four independent AI drawings can differ in face, cloth and accessory detail even with stable boots. Breathing subtlety and frame4-to1 loop seam have not been approved by a user or GUI playback review."
     }
   ],
-  "qaRecord": "qa/continuation-20261127/hero-02-idle-candidate.json"
+  "qaRecord": "qa/continuation-20261127/hero-02-idle-candidate.json",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261128/anim-hero-02-portrait-idle.json",
+    "evidenceSha256": "1fe0e319c99dfe16d2579b4dfb45b3f45be6fa1b8bdce4dac7a15e854e31cb92",
+    "observedAt": "2026-11-28T14:01:21.215249+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-02/front3q/idle/atlas.png",
+      "sha256": "55c78fbf9de868d7262882523853cc273945abc3add1786b1fa418629226a032"
+    },
+    "reviewedSequenceSha256": "519fda2a970305937e47a485e83a7a21282479631630d55425cabb480da75619",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "acceptanceScope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity",
+  "warningsRecordedBeforeUserApproval": true
 }

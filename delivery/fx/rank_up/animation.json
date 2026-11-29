@@ -7,7 +7,7 @@
     "path": "art/fx/fx-026-sheet-v1.png",
     "sha256": "3f90c9feaa5dc7b0e042b08dffeee6a62d10057163e1209d68a68566f3160b69",
     "generationRecord": "art/fx/fx-026-sheet-v1.png.generation.json",
-    "generationRecordSha256": "cf3f8aab4b9973c2198656b2a37bfd4d265bd5f5abda9c97103b2c6ac38795e0"
+    "generationRecordSha256": "0d126a0d283058f543fdb00eac6dfc5034e455f1b7eb3e179b23fc4e94fef187"
   },
   "sourceNativeCanvas": [
     1254,
@@ -182,7 +182,24 @@
     "Frame3: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering.",
     "Frame4: alpha<=8 residue has less than6px quadrant margin; raw alpha retained without filtering."
   ],
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
-  "unityValidation": "not_started"
+  "artAcceptance": "accepted",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "全部通过",
+    "evidence": "records/user-reviews/20261128/fx-026-sequence.json",
+    "evidenceSha256": "c34f58da6cad668f63520f554257ac256e458211d757410d9d9ce33be235f47c",
+    "observedAt": "2026-11-28T13:43:55.805388+00:00",
+    "candidate": {
+      "path": "delivery/fx/rank_up/atlas.png",
+      "sha256": "57331d0b0edab66479b7d686d64abe71aa099ad0c070fe02f3de00cf02764adf"
+    },
+    "reviewedSequenceSha256": "ecd4b71810ec89a89c0a064d52b9dde0becdd4b0bae40ea7cb459d8ac43a9b11",
+    "scope": "exact_rendered_FX_frames_order_timings_alpha_light_dark_and_loop_visuals_only_not_character_motion_UI_board_or_Unity"
+  },
+  "acceptanceScope": "exact_rendered_FX_frames_order_timings_alpha_light_dark_and_loop_visuals_only_not_character_motion_UI_board_or_Unity",
+  "warningsRecordedBeforeUserApproval": true
 }
