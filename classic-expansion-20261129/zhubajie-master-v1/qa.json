@@ -1,0 +1,160 @@
+{
+  "entityId": "classic-xiyou-zhubajie",
+  "name": "猪八戒",
+  "recordedAt": "2026-11-30T05:02:32.835263+00:00",
+  "status": "pending_user_review",
+  "artAcceptance": "pending_user_review",
+  "allGameArtComplete": false,
+  "technicalChecks": {
+    "sourcePngDecodable": true,
+    "nativeSize": [
+      1254,
+      1254
+    ],
+    "sourceMode": "RGBA",
+    "trueVariableAlpha": true,
+    "sourceByteIdenticalToToolCache": true,
+    "masterSize": [
+      1344,
+      1344
+    ],
+    "paddingPixelsPerEdge": 45,
+    "masterCenterPixelsIdentical": true,
+    "sourceScale": 1,
+    "upscaled": false,
+    "alphaCleanupApplied": false,
+    "alpha": {
+      "thresholdExclusive": 0,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 836449,
+      "fullyOpaquePixels": 987,
+      "partiallyTransparentPixels": 735080,
+      "bboxLTRBExclusive": [
+        0,
+        23,
+        1226,
+        1254
+      ],
+      "marginsLTRBPixels": [
+        0,
+        23,
+        28,
+        0
+      ]
+    },
+    "masterAlpha": {
+      "thresholdExclusive": 0,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1070269,
+      "fullyOpaquePixels": 987,
+      "partiallyTransparentPixels": 735080,
+      "bboxLTRBExclusive": [
+        45,
+        68,
+        1271,
+        1299
+      ],
+      "marginsLTRBPixels": [
+        45,
+        68,
+        73,
+        45
+      ]
+    },
+    "masterVisibleAlphaAbove8": {
+      "thresholdExclusive": 8,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1070269,
+      "fullyOpaquePixels": 987,
+      "partiallyTransparentPixels": 735080,
+      "bboxLTRBExclusive": [
+        156,
+        157,
+        1166,
+        1244
+      ],
+      "marginsLTRBPixels": [
+        156,
+        157,
+        178,
+        100
+      ]
+    }
+  },
+  "referencesActuallyViewedAndSubmitted": [
+    {
+      "path": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-neutral-minion-11\\master.png",
+      "purpose": "已验收太极小熊：圆头圆肚、厚实短肢、柔软拟人动物轮廓与布料玉金材质；不复制熊猫斑纹、竹子、太极挂饰或身份。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the imagegen call.",
+      "sha256": "760e6df0f465a7b4c7976f70885da88ca3d0315b7222f2d5783d4ede5dff0677"
+    },
+    {
+      "path": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-f01-minion-11\\master.png",
+      "purpose": "已验收藏锋老道：宽袍圆肚与短靴体量、柔软衣料、暖金点缀；不复制老者人脸、白须、背篓、茶杯、葫芦或拐杖。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the imagegen call.",
+      "sha256": "2ee5e6d94f205c71a8559d86e25055b42c4abd5d5e06ca4a6d5f97d2490cdedd"
+    }
+  ],
+  "assistantVisualObservations": {
+    "recordedAt": "2026-11-30T05:05:06.281240+00:00",
+    "reviewerType": "assistant_observations_only",
+    "method": "Actually viewed each built-in generated native presentation, each padded native 1344px master and its 512px and 256px light/dark composites with view_image; source pixel identity verified independently.",
+    "observed": [
+      "Pink two-nostril pig snout, large floppy pig ears, short bristles, round belly and small pig tail retain a clearly pig-like classical pilgrim identity.",
+      "Complete rake head with separately spaced curved tines, continuous wooden handle and bottom cap is visible; hand grip, belly hand and both shoes are readable.",
+      "Charcoal-moss loose robe, ivory cuffs, brown sash and restrained gold/jade finish match project material rendering without copying panda markings or old-man identity.",
+      "512px and 256px light/dark previews keep the pig snout/ears, broad belly and rake silhouette distinguishable."
+    ],
+    "limitations": [
+      "Native low-alpha edge pixels are preserved without cleanup. Nonzero-alpha and alpha>8 visible-contour bounds are separately measured.",
+      "No declared ICC or sRGB chunk; color space remains unverified. Actual tool model/quality are unknown.",
+      "No user visual acceptance, engine preview, portrait crop, animation, atlas or action registration has been completed."
+    ],
+    "grantsVisualAcceptance": false
+  },
+  "userVisualAcceptance": null,
+  "reviewChecklist": [
+    "Read source at native scale",
+    "Inspect light and dark previews at 512 and 256 pixels",
+    "Check floppy pig ears, broad two-nostril snout, round belly, loose pilgrim robe and complete rake",
+    "Check fingers, shaft connection, boots and all edge margins",
+    "Compare material/proportions against approved input references"
+  ],
+  "warnings": [
+    "Source contains neither declared sRGB chunk nor ICC; sRGB encoding remains unverified.",
+    "Native nonzero alpha touches an outer edge; inspect faint residue. No alpha cleanup was applied."
+  ],
+  "sharedIndexesModified": false,
+  "animationCreated": false,
+  "remaining": "User visual review, any requested revisions, separate portrait/action production and engine validation.",
+  "scopeGroupId": "classic-literature-01",
+  "sourceChain": {
+    "source.png": "a5fda772f0960cd2dc0bcda427fea2a5a9320a22c57a85fe2a61af1e4fce5055",
+    "source.png.generation.json": "bfe80e0280bc9f19daabdd11f207947e33ad302e12d3a6fac9ddbdc66fa92ad5",
+    "master.png": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40",
+    "master.png.processing.json": "a96d36f830e0efb0e75a8bf43046473fd8eac970a56828f12acd56cfc45bb3af",
+    "prompt.txt": "421a15bf19d3405269d2e427713f51be76ff38bf8152b76bfac05e273501fdba",
+    "invocation.json": "6002116d63f3adc141daa08f1d0f125f2d3eeeb8b2d8d0d510e984a9fde68c21",
+    "generation-receipt.json": "2752e113d99234c7a25bfabcae908839ce4301f42bfa5a04be11dc236eaf30c5",
+    "character-brief.json": "d21f4228c57c00120927528809093a51202af88ea9be12a9cfa28b517b6f900f",
+    "references.json": "ff66a9f076cad7c1fa05517755e4f594119b4b3eff5af453faa5192162a7a73a",
+    "references.md": "e98574cd904e286b95a4d944ef0d2881b91078b718baeee0422db0222bfb11d9",
+    "light-dark-512.png": "79edffe7312768f21c58c0142fb2a37ea767fb18bf289873be3adad71130676c",
+    "light-dark-256.png": "d76df71cc8df5dada1c95076af64f92f8cf11e52734fd0b1a1827fa98af76a64"
+  }
+}

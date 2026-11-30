@@ -1,0 +1,193 @@
+{
+  "entityId": "hero-02",
+  "master": "delivery/characters/hero-02/master.png",
+  "nativeIdentityMaster": "art/characters/hero-02-master-v1.png",
+  "preparedAt": "2026-11-30T05:31:36.432203+00:00",
+  "actions": {
+    "attack": {
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "events": [
+        {
+          "name": "hit",
+          "atMs": 240
+        }
+      ],
+      "frames": [
+        {
+          "frame": 1,
+          "phase": "ready",
+          "source": "animations/hero-02/front3q/attack/source/frame-01-v1.png",
+          "prompt": "prompts/continuation-20261127/hero-02-attack/frame-01-ready-v1.txt",
+          "references": [
+            {
+              "path": "delivery/characters/hero-02/master.png",
+              "role": "accepted hero02 identity, exact asymmetric talisman hand and costume"
+            },
+            {
+              "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+              "role": "accepted hero02 full-body idle camera, physical scale and feet baseline"
+            },
+            {
+              "path": "references/art/mail-ui.png",
+              "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish"
+            },
+            {
+              "path": "references/art/team-ui.png",
+              "role": "binding rounded Daoist chibi cloth, jade and ornament finish"
+            },
+            {
+              "path": "delivery/cards/art/collectible-neutral-relic-02.png",
+              "role": "accepted neutral weapon 桃木如意 equipment design; physical melee weapon, not cast FX"
+            }
+          ],
+          "immutableExistingSourceSha256": "dd316c537360043cd9863471d2d7928f3575411d79178004b94f9bc8d607f16b"
+        },
+        {
+          "frame": 2,
+          "phase": "windup",
+          "source": "animations/hero-02/front3q/attack/source/frame-02-v1.png",
+          "prompt": "prompts/continuation-20261127/hero-02-attack/frame-02-windup-v1.txt",
+          "references": [
+            {
+              "path": "delivery/characters/hero-02/master.png",
+              "role": "accepted hero02 identity, exact asymmetric talisman hand and costume"
+            },
+            {
+              "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+              "role": "accepted hero02 full-body idle camera, physical scale and feet baseline"
+            },
+            {
+              "path": "references/art/mail-ui.png",
+              "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish"
+            },
+            {
+              "path": "references/art/team-ui.png",
+              "role": "binding rounded Daoist chibi cloth, jade and ornament finish"
+            },
+            {
+              "path": "delivery/cards/art/collectible-neutral-relic-02.png",
+              "role": "accepted neutral weapon 桃木如意 equipment design; physical melee weapon, not cast FX"
+            }
+          ],
+          "immutableExistingSourceSha256": "636503b6b678b35fa8c2e74bc69d33a68e0ba16deb315e4b60bc5ce8701641b2"
+        },
+        {
+          "frame": 3,
+          "phase": "impact",
+          "source": "animations/hero-02/front3q/attack/source/frame-03-v1.png",
+          "prompt": "prompts/continuation-20261127/hero-02-attack/frame-03-impact-v2.txt",
+          "references": [
+            {
+              "path": "art/characters/hero-02-master-v1.png",
+              "role": "approved native hero02 identity, asymmetrical talisman hand, Daoist chibi anatomy and material authority"
+            },
+            {
+              "path": "animations/hero-02/front3q/attack/source/frame-01-v1.png",
+              "role": "actual attack ready pose; equipped ruyi shape/scale, two-talisman ownership and whole-canvas registration continuity"
+            },
+            {
+              "path": "animations/hero-02/front3q/attack/source/frame-02-v1.png",
+              "role": "actual attack windup pose; equipped same-hand ruyi and two-talisman continuity with real anatomical action"
+            },
+            {
+              "path": "delivery/cards/art/collectible-neutral-relic-02.png",
+              "role": "accepted peach-wood ruyi object shape/material only; ignore all scene clouds, rays and background"
+            }
+          ],
+          "previousUnproducedPrompt": "prompts/continuation-20261127/hero-02-attack/frame-03-impact-v1.txt"
+        },
+        {
+          "frame": 4,
+          "phase": "followthrough",
+          "source": "animations/hero-02/front3q/attack/source/frame-04-v1.png",
+          "prompt": "prompts/continuation-20261127/hero-02-attack/frame-04-followthrough-v2.txt",
+          "references": [
+            {
+              "path": "art/characters/hero-02-master-v1.png",
+              "role": "approved native hero02 identity, asymmetrical talisman hand, Daoist chibi anatomy and material authority"
+            },
+            {
+              "path": "animations/hero-02/front3q/attack/source/frame-01-v1.png",
+              "role": "actual attack ready pose; equipped ruyi shape/scale, two-talisman ownership and whole-canvas registration continuity"
+            },
+            {
+              "path": "animations/hero-02/front3q/attack/source/frame-02-v1.png",
+              "role": "actual attack windup pose; equipped same-hand ruyi and two-talisman continuity with real anatomical action"
+            },
+            {
+              "path": "delivery/cards/art/collectible-neutral-relic-02.png",
+              "role": "accepted peach-wood ruyi object shape/material only; ignore all scene clouds, rays and background"
+            }
+          ],
+          "previousUnproducedPrompt": "prompts/continuation-20261127/hero-02-attack/frame-04-followthrough-v1.txt"
+        },
+        {
+          "frame": 5,
+          "phase": "recover",
+          "source": "animations/hero-02/front3q/attack/source/frame-05-v1.png",
+          "prompt": "prompts/continuation-20261127/hero-02-attack/frame-05-recover-v2.txt",
+          "references": [
+            {
+              "path": "art/characters/hero-02-master-v1.png",
+              "role": "approved native hero02 identity, asymmetrical talisman hand, Daoist chibi anatomy and material authority"
+            },
+            {
+              "path": "animations/hero-02/front3q/attack/source/frame-01-v1.png",
+              "role": "actual attack ready pose; equipped ruyi shape/scale, two-talisman ownership and whole-canvas registration continuity"
+            },
+            {
+              "path": "animations/hero-02/front3q/attack/source/frame-02-v1.png",
+              "role": "actual attack windup pose; equipped same-hand ruyi and two-talisman continuity with real anatomical action"
+            },
+            {
+              "path": "delivery/cards/art/collectible-neutral-relic-02.png",
+              "role": "accepted peach-wood ruyi object shape/material only; ignore all scene clouds, rays and background"
+            }
+          ],
+          "previousUnproducedPrompt": "prompts/continuation-20261127/hero-02-attack/frame-05-recover-v1.txt"
+        },
+        {
+          "frame": 6,
+          "phase": "guard",
+          "source": "animations/hero-02/front3q/attack/source/frame-06-v1.png",
+          "prompt": "prompts/continuation-20261127/hero-02-attack/frame-06-guard-v2.txt",
+          "references": [
+            {
+              "path": "art/characters/hero-02-master-v1.png",
+              "role": "approved native hero02 identity, asymmetrical talisman hand, Daoist chibi anatomy and material authority"
+            },
+            {
+              "path": "animations/hero-02/front3q/attack/source/frame-01-v1.png",
+              "role": "actual attack ready pose; equipped ruyi shape/scale, two-talisman ownership and whole-canvas registration continuity"
+            },
+            {
+              "path": "animations/hero-02/front3q/attack/source/frame-02-v1.png",
+              "role": "actual attack windup pose; equipped same-hand ruyi and two-talisman continuity with real anatomical action"
+            },
+            {
+              "path": "delivery/cards/art/collectible-neutral-relic-02.png",
+              "role": "accepted peach-wood ruyi object shape/material only; ignore all scene clouds, rays and background"
+            }
+          ],
+          "previousUnproducedPrompt": "prompts/continuation-20261127/hero-02-attack/frame-06-guard-v1.txt"
+        }
+      ]
+    }
+  },
+  "scope": "Only ordinary equipped-weapon attack; no victory/defeat creation.",
+  "previousPlan": "records/continuation-20261127/hero02-extra-generation-plan.json",
+  "previousPlanSha256": "02303e20bcbbd6909a3bf618d6263130d3fbd01aa830e7ee35ba976b2a095ad8",
+  "previousProgressJson": "records/continuation-20261127/hero02-extra-progress.json",
+  "previousProgressSha256": "9ab7da498736832265af37cb6006b060199d4fcd8657cc9d08b5df2677e79368",
+  "previousFailureRecord": "records/continuation-20261127/hero02-extra-generation-failures.json",
+  "previousFailureSha256": "d9498cc0055327c0fe6fd9e069fae37c06bd31cbd53ee10d04316f59ea7e0d94",
+  "oldSources01And02Preserved": true,
+  "artAcceptance": "candidate_pending_user_review"
+}

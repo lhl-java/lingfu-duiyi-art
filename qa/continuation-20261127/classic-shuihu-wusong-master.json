@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "assetId": "master-classic-shuihu-wusong",
+  "entityId": "classic-shuihu-wusong",
+  "name": "武松",
+  "scopeGroupId": "classic-literature-01",
+  "recordedAt": "2026-11-30T05:23:02.378021+00:00",
+  "status": "technical_checked_candidate_pending_user_review",
+  "artAcceptance": "in_review",
+  "userVisualReviewStatus": "pending",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-wusong-processing.json",
+  "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-wusong-source-link.json",
+  "originalPackageManifest": "classic-expansion-20261129/wusong-master-v1/package-manifest.json",
+  "originalPackageManifestSha256": "f0c906c8e361e76a660e8ebda1ab385125691d882e9d4db794f49ee0cfac163f",
+  "originalQaRecord": "classic-expansion-20261129/wusong-master-v1/qa.json",
+  "originalQaRecordSha256": "27fd995cc5128046b3c88f03bed6b8b9efb5a96f3914e6dc47fc1f3d3be31f93",
+  "candidate": {
+    "file": "classic-expansion-20261129/wusong-master-v1/master.png",
+    "sha256": "bbdaf45487e90c26dbf2650168796f02a3397c31e17cb73f656c22acef1dd091",
+    "source": "classic-expansion-20261129/wusong-master-v1/source.png",
+    "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-wusong-source-link.json",
+    "sourceNativeSize": [
+      1254,
+      1254
+    ],
+    "canvas": [
+      1344,
+      1344
+    ]
+  },
+  "technicalChecks": {
+    "packageManifestFilesChecked": 19,
+    "sourceMode": "RGBA",
+    "sourceNativeSize": [
+      1254,
+      1254
+    ],
+    "canvas": [
+      1344,
+      1344
+    ],
+    "sourceOffset": [
+      45,
+      45
+    ],
+    "sourceScale": 1,
+    "upscaled": false,
+    "alphaCleanupApplied": false,
+    "nativePixelsPreserved": true,
+    "rgbaTransparentPaddingVerified": true,
+    "promptInvocationReferenceChainChecked": true,
+    "generationInvocationCount": 1,
+    "previewsChecked": 2
+  },
+  "warnings": [
+    "Source has no declared ICC or sRGB chunk; color-space encoding remains unverified.",
+    "Native nonzero alpha touches an edge; faint residue is retained, no alpha cleanup.",
+    "Native visible-alpha margins do not meet every requested 6% margin; full art retained and master only adds 45px transparent padding per side."
+  ],
+  "inheritedAssistantVisualObservations": {
+    "recordedAt": "2026-11-30T05:02:07.730Z",
+    "reviewerType": "assistant_observations_only",
+    "method": "Actually opened the saved native source.png, padded 1344px master.png and both 512px and 256px light/dark composites using tools.view_image; source-to-master pixel preservation separately verified.",
+    "observed": [
+      "Strong young pilgrim identity is readable through shoulder-length black hair, headband, wooden prayer beads and open-arm martial vest.",
+      "Exactly two broad sabers have visible guards, connected handles and ring pommels, one held in each hand; blades angle outward away from the legs.",
+      "Both boots and both blade tips are complete. Short strong limbs and rounded head match the referenced Q proportions and material finish.",
+      "512px and 256px light/dark composites retain the distinct twin-saber silhouette, face and pilgrim costume without baked scenery."
+    ],
+    "limitations": [
+      "Actual model and quality are not disclosed by the built-in tool and remain null.",
+      "No ICC or sRGB declaration exists in the source. Source bytes and all alpha, including faint residue, were retained without cleanup.",
+      "Actual visible-alpha margins are recorded; some native sides are tighter than requested 6%, though the complete visible character and weapons are inside the canvas.",
+      "No user visual acceptance, engine validation, portrait crop, animation or atlas is complete."
+    ],
+    "grantsVisualAcceptance": false,
+    "userVisualAcceptance": null
+  },
+  "inheritedObservationScope": "Copied from original package QA; not a new visual review or acceptance.",
+  "noNewGeneration": true,
+  "computerUseUsed": false,
+  "scope": "Technical file/hash/padding/provenance checks only; no new visual opinion or user art acceptance.",
+  "allGameArtComplete": false
+}

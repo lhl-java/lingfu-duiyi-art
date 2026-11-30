@@ -1,0 +1,162 @@
+{
+  "entityId": "hero-03",
+  "entityName": "胡百草",
+  "actionId": "cast",
+  "id": "anim-hero-03-portrait-cast",
+  "recordedAt": "2026-11-29T15:03:26.316841+00:00",
+  "animation": "delivery/animations/hero-03/front3q/cast/animation.json",
+  "animationSha256": "56f70ad98dc65ed166f2cf7183a790f0042fbd17bfc1a9f12dcd10659c2d0363",
+  "artAcceptance": "candidate_pending_user_review",
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "internalChecksOnly": true,
+  "sourceCount": 6,
+  "frameCount": 6,
+  "durationsMs": [
+    100,
+    120,
+    100,
+    90,
+    140,
+    170
+  ],
+  "totalDurationMs": 720,
+  "loop": false,
+  "contactSheet": "delivery/animations/hero-03/front3q/cast/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/hero-03/front3q/cast/previews/cast-light-512.gif",
+  "previews": [
+    "delivery/animations/hero-03/front3q/cast/previews/cast-light-512.gif",
+    "delivery/animations/hero-03/front3q/cast/previews/cast-light-128.gif",
+    "delivery/animations/hero-03/front3q/cast/previews/cast-dark-512.gif",
+    "delivery/animations/hero-03/front3q/cast/previews/cast-dark-128.gif",
+    "delivery/animations/hero-03/front3q/cast/previews/contact-light-dark.png",
+    "delivery/animations/hero-03/front3q/cast/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/hero-03/front3q/cast/previews/cast-light-512.gif",
+      "sha256": "0c50d2d94c3f0f1d6db21fb3a9494ddf2a638d24d63ce8cf39bd958fbc8818c3",
+      "canvas": [
+        512,
+        512
+      ],
+      "frames": 6,
+      "durationsMs": [
+        100,
+        120,
+        100,
+        90,
+        140,
+        170
+      ],
+      "totalDurationMs": 720,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/hero-03/front3q/cast/previews/cast-light-128.gif",
+      "sha256": "89d75483f421ea394b158cb89d03044d0f47be8e643bf5f86368d44007885191",
+      "canvas": [
+        128,
+        128
+      ],
+      "frames": 6,
+      "durationsMs": [
+        100,
+        120,
+        100,
+        90,
+        140,
+        170
+      ],
+      "totalDurationMs": 720,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/hero-03/front3q/cast/previews/cast-dark-512.gif",
+      "sha256": "15cc8f4c935534bf99960c6e8ff5f75ee4c48054bed26f16b52beb301d0efa98",
+      "canvas": [
+        512,
+        512
+      ],
+      "frames": 6,
+      "durationsMs": [
+        100,
+        120,
+        100,
+        90,
+        140,
+        170
+      ],
+      "totalDurationMs": 720,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/hero-03/front3q/cast/previews/cast-dark-128.gif",
+      "sha256": "242bcc56d5a9d1529eaccb372512ba55e03e0872594e681cea80ded8a145c783",
+      "canvas": [
+        128,
+        128
+      ],
+      "frames": 6,
+      "durationsMs": [
+        100,
+        120,
+        100,
+        90,
+        140,
+        170
+      ],
+      "totalDurationMs": 720,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "registrationObservation": "qa/continuation-20261127/hero-03-cast-registration.json",
+  "technicalChecks": {
+    "distinctActualGeneratedSources": true,
+    "allReferenceAndPromptHashesVerified": true,
+    "native1254RGBA": true,
+    "uniform45pxPaddingNoScale": true,
+    "atlasSlicesByteIdentical": true,
+    "exactGifTiming": true,
+    "visibleSourceMarginsAtLeast4px": true
+  },
+  "warnings": [
+    "Frame1: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Frame1: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+    "Frame2: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Frame2: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+    "Frame3: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Frame3: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+    "Frame4: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Frame4: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+    "Frame5: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Frame5: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+    "Frame6: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    {
+      "id": "manual_root_pending_user_review",
+      "detail": "Root[645,1250] is a manual hero03 support suggestion; native sole locations vary between independently drawn frames. User actual-speed review and Unity validation remain pending."
+    },
+    {
+      "id": "independent_drawing_detail_and_loop_pending",
+      "detail": "Face, hair, prop ornament and cloth can vary between independently drawn poses. Inspect loop seam and the recorded unaligned foot differences at actual speed before adopting."
+    },
+    {
+      "id": "native_cast_stance_spread_visible",
+      "detail": "Observed intensify/release viewer-left sole near x340/335 versus master410; viewer-right near815/805 versus master785. Native stance expands around65-75px on the left during the generated coiling/release. No per-frame alignment hides this change; inspect support sliding and stance continuity at actual speed before adopting."
+    },
+    {
+      "id": "cast_expression_variation_visible",
+      "detail": "Gather/intensify/release/follow drawings use an open-mouth smile despite the written closed/firm mouth target. Identity and hand ownership are retained; expression continuity remains a visual-review item."
+    },
+    "Atlas uses fixed untrimmed frames and16px gaps without edge extrusion; Unity filtering/compression remains unverified."
+  ],
+  "visualReview": "File observations only; user actual-speed and visual review pending. No GUI automation used.",
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "unityValidation": "not_started",
+  "allGameArtComplete": false
+}

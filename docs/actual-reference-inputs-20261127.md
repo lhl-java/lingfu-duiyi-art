@@ -1018,6 +1018,143 @@
 - 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted finish only; no UI or night lighting
 - 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary round forms and controlled material/edge finish; no source UI/text
 
+## art/scenes/lesson-props/lesson-prop-01--available-v1.png
+
+来源：`art/scenes/lesson-props/lesson-prop-01--available-v1.png.generation.json`；提示词：`prompts/continuation-20261127/lesson-props/lesson-prop-01--available-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\ui\screens\lesson_map--available.png` — accepted same-game lesson selection layout: intended small-map gameplay context and material hierarchy only; its native prop dependencies remain incomplete
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary user-mandated Daoist chibi jade/ivory/warm-gold hand-painted palette, soft sculpted material and cloud finish; do not copy UI or text
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary user-mandated rounded cloud/ruyi ornament, material hierarchy and refined hand-painted finish; do not copy UI or text
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\world-map-style.png` — user-mandated Q-style map painting: soft rounded shapes, bright clean environmental palette and prop-scale coherence; no landscape or labels copied
+
+## art/scenes/lesson-props/lesson-prop-01--completed-v1.png
+
+来源：`art/scenes/lesson-props/lesson-prop-01--completed-v1.png.generation.json`；提示词：`prompts/continuation-20261127/lesson-props/lesson-prop-01--completed-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\scenes\lesson-props\lesson-prop-01--available-v1.png` — candidate available-node identity/geometry/scale anchor for the four-state family; not yet accepted
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\ui\screens\lesson_map--available.png` — accepted same-game lesson selection layout: intended small-map gameplay context and material hierarchy only; its native prop dependencies remain incomplete
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary user-mandated Daoist chibi jade/ivory/warm-gold hand-painted palette, soft sculpted material and cloud finish; do not copy UI or text
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary user-mandated rounded cloud/ruyi ornament, material hierarchy and refined hand-painted finish; do not copy UI or text
+- 参考 5：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\world-map-style.png` — user-mandated Q-style map painting: soft rounded shapes, bright clean environmental palette and prop-scale coherence; no landscape or labels copied
+
+## art/scenes/lesson-props/lesson-prop-01--locked-v1.png
+
+来源：`art/scenes/lesson-props/lesson-prop-01--locked-v1.png.generation.json`；提示词：`prompts/continuation-20261127/lesson-props/lesson-prop-01--locked-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\ui\icons\icon-046.png` — accepted same-game jade/gold Daoist lock identity: shackle, keyhole, cloud silhouette and material
+- 参考 2：`E:\work\lingfu-duiyi-art\art\scenes\lesson-props\lesson-prop-01--available-v1.png` — candidate available-node identity/geometry/scale anchor for the four-state family; not yet accepted
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary user-mandated Daoist chibi jade/ivory/warm-gold hand-painted palette, soft sculpted material and cloud finish; do not copy UI or text
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary user-mandated rounded cloud/ruyi ornament, material hierarchy and refined hand-painted finish; do not copy UI or text
+- 参考 5：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\world-map-style.png` — user-mandated Q-style map painting: soft rounded shapes, bright clean environmental palette and prop-scale coherence; no landscape or labels copied
+
+## art/scenes/lesson-props/lesson-prop-01--selected-v1.png
+
+来源：`art/scenes/lesson-props/lesson-prop-01--selected-v1.png.generation.json`；提示词：`prompts/continuation-20261127/lesson-props/lesson-prop-01--selected-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\scenes\lesson-props\lesson-prop-01--available-v1.png` — candidate available-node identity/geometry/scale anchor for the four-state family; not yet accepted
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\ui\screens\lesson_map--available.png` — accepted same-game lesson selection layout: intended small-map gameplay context and material hierarchy only; its native prop dependencies remain incomplete
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary user-mandated Daoist chibi jade/ivory/warm-gold hand-painted palette, soft sculpted material and cloud finish; do not copy UI or text
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary user-mandated rounded cloud/ruyi ornament, material hierarchy and refined hand-painted finish; do not copy UI or text
+- 参考 5：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\world-map-style.png` — user-mandated Q-style map painting: soft rounded shapes, bright clean environmental palette and prop-scale coherence; no landscape or labels copied
+
+## art/scenes/lesson-props/lesson-prop-02--default-v1.png
+
+来源：`art/scenes/lesson-props/lesson-prop-02--default-v1.png.generation.json`；提示词：`prompts/continuation-20261127/lesson-props/lesson-prop-02--default-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\ui\screens\lesson_map--available.png` — accepted same-game lesson selection layout: intended small-map gameplay context and material hierarchy only; its native prop dependencies remain incomplete
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary user-mandated Daoist chibi jade/ivory/warm-gold hand-painted palette, soft sculpted material and cloud finish; do not copy UI or text
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary user-mandated rounded cloud/ruyi ornament, material hierarchy and refined hand-painted finish; do not copy UI or text
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\world-map-style.png` — user-mandated Q-style map painting: soft rounded shapes, bright clean environmental palette and prop-scale coherence; no landscape or labels copied
+
+## art/scenes/lesson-props/lesson-prop-03--default-v1.png
+
+来源：`art/scenes/lesson-props/lesson-prop-03--default-v1.png.generation.json`；提示词：`prompts/continuation-20261127/lesson-props/lesson-prop-03--default-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\ui\icons\icon-046.png` — accepted same-game jade/gold Daoist lock identity: shackle, keyhole, cloud silhouette and material
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\ui\screens\lesson_map--available.png` — accepted same-game lesson selection layout: intended small-map gameplay context and material hierarchy only; its native prop dependencies remain incomplete
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary user-mandated Daoist chibi jade/ivory/warm-gold hand-painted palette, soft sculpted material and cloud finish; do not copy UI or text
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary user-mandated rounded cloud/ruyi ornament, material hierarchy and refined hand-painted finish; do not copy UI or text
+- 参考 5：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\world-map-style.png` — user-mandated Q-style map painting: soft rounded shapes, bright clean environmental palette and prop-scale coherence; no landscape or labels copied
+
+## art/scenes/lesson-props/lesson-prop-04--default-v1.png
+
+来源：`art/scenes/lesson-props/lesson-prop-04--default-v1.png.generation.json`；提示词：`prompts/continuation-20261127/lesson-props/lesson-prop-04--default-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\props\pack-01-sealed-v1.png` — user-accepted same-game rounded jade/ivory/warm-gold/red-cord prop material and hand-painted detail density only; do not copy packet silhouette
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\ui\screens\lesson_map--available.png` — accepted same-game lesson selection layout: intended small-map gameplay context and material hierarchy only; its native prop dependencies remain incomplete
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary user-mandated Daoist chibi jade/ivory/warm-gold hand-painted palette, soft sculpted material and cloud finish; do not copy UI or text
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary user-mandated rounded cloud/ruyi ornament, material hierarchy and refined hand-painted finish; do not copy UI or text
+- 参考 5：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\world-map-style.png` — user-mandated Q-style map painting: soft rounded shapes, bright clean environmental palette and prop-scale coherence; no landscape or labels copied
+
+## art/scenes/lesson-props/lesson-prop-05--default-v1.png
+
+来源：`art/scenes/lesson-props/lesson-prop-05--default-v1.png.generation.json`；提示词：`prompts/continuation-20261127/lesson-props/lesson-prop-05--default-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\ui\screens\lesson_map--available.png` — accepted same-game lesson selection layout: intended small-map gameplay context and material hierarchy only; its native prop dependencies remain incomplete
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary user-mandated Daoist chibi jade/ivory/warm-gold hand-painted palette, soft sculpted material and cloud finish; do not copy UI or text
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary user-mandated rounded cloud/ruyi ornament, material hierarchy and refined hand-painted finish; do not copy UI or text
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\world-map-style.png` — user-mandated Q-style map painting: soft rounded shapes, bright clean environmental palette and prop-scale coherence; no landscape or labels copied
+
+## art/scenes/lesson-props/lesson-prop-06--default-v1.png
+
+来源：`art/scenes/lesson-props/lesson-prop-06--default-v1.png.generation.json`；提示词：`prompts/continuation-20261127/lesson-props/lesson-prop-06--default-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\props\pack-01-sealed-v1.png` — user-accepted same-game rounded jade/ivory/warm-gold/red-cord prop material and hand-painted detail density only; do not copy packet silhouette
+- 参考 2：`E:\work\lingfu-duiyi-art\delivery\ui\screens\lesson_map--available.png` — accepted same-game lesson selection layout: intended small-map gameplay context and material hierarchy only; its native prop dependencies remain incomplete
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary user-mandated Daoist chibi jade/ivory/warm-gold hand-painted palette, soft sculpted material and cloud finish; do not copy UI or text
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary user-mandated rounded cloud/ruyi ornament, material hierarchy and refined hand-painted finish; do not copy UI or text
+- 参考 5：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\world-map-style.png` — user-mandated Q-style map painting: soft rounded shapes, bright clean environmental palette and prop-scale coherence; no landscape or labels copied
+
+## art/scenes/lesson-props/lesson-prop-06--default-v2.png
+
+来源：`art/scenes/lesson-props/lesson-prop-06--default-v2.png.generation.json`；提示词：`prompts/continuation-20261127/lesson-props/lesson-prop-06--default-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\scenes\lesson-props\lesson-prop-06--default-v1.png` — EDIT TARGET: preserve this exact chest geometry, jade lid, ivory lacquer body, gold taiji clasp, gold curls, red tassel, camera, scale and position; remove ONLY external pale haze/aura
+- 参考 2：`E:\work\lingfu-duiyi-art\art\props\pack-01-sealed-v1.png` — user-accepted same-game prop material reference: isolated crisp jade/ivory/gold/red craft finish, no external glow
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — user-mandated primary Daoist Q-version hand-painted color/material and rounded cloud finish only
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — user-mandated primary Daoist Q-version refined gold/jade/ivory rendering only
+
+## animations/collectible-f01-minion-02/front3q/hurt/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/hurt/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f01-minion-02-hurt-frame-01-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — exact user-approved native identity master; Daoist chibi proportions, clothing, one sword, hand ownership and camera
+
+## animations/collectible-f01-minion-02/front3q/hurt/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/hurt/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f01-minion-02-hurt-frame-02-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — exact user-approved native identity master; Daoist chibi proportions, clothing, one sword, hand ownership and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\hurt\source\frame-01-v1.png` — actual hurt frame1 candidate for registration and anatomy continuity; approved native master remains identity authority
+
+## animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f01-minion-02-hurt-frame-03-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — exact user-approved native identity master; Daoist chibi proportions, clothing, one sword, hand ownership and camera
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\hurt\source\frame-01-v1.png` — actual hurt frame1 candidate for registration and anatomy continuity; approved native master remains identity authority
+
+## animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v2.png
+
+来源：`animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v2.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f01-minion-02-hurt-frame-03-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\hurt\source\frame-03-v1.png` — actual unaccepted haze-bearing frame3 edit target
+- 参考 2：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — exact user-approved native identity and clean material/transparency reference
+
+## animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v3.png
+
+来源：`animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v3.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f01-minion-02-hurt-frame-03-v3.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — exact approved native identity master; clean transparency and material authority
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\hurt\source\frame-01-v1.png` — actual clean hurt frame01; whole-canvas anatomy and registration continuity
+
+## animations/collectible-f01-minion-02/front3q/hurt/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/hurt/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f01-minion-02-hurt-frame-04-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — exact approved native identity master; clean transparency and material authority
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\hurt\source\frame-01-v1.png` — actual clean hurt frame01; whole-canvas anatomy and registration continuity
+
 ## animations/collectible-f01-minion-02/front3q/idle/source/frame-01-v1.png
 
 来源：`animations/collectible-f01-minion-02/front3q/idle/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f01-minion-02-idle-frame-01-v1.txt`。
@@ -1271,6 +1408,62 @@
 - 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted palette and finish only
 - 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary rounded Daoist chibi materials and edge finish only
 
+## animations/hero-02/front3q/attack/source/frame-01-v1.png
+
+来源：`animations/hero-02/front3q/attack/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-attack/frame-01-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero02 identity, exact asymmetric talisman hand and costume
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\idle\source\frame-01-v1.png` — accepted hero02 full-body idle camera, physical scale and feet baseline
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — binding project Daoist chibi jade/ivory/gold painted palette and material finish
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — binding rounded Daoist chibi cloth, jade and ornament finish
+- 参考 5：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-relic-02.png` — accepted neutral weapon 桃木如意 equipment design; physical melee weapon, not cast FX
+
+## animations/hero-02/front3q/attack/source/frame-02-v1.png
+
+来源：`animations/hero-02/front3q/attack/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-attack/frame-02-windup-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero02 identity, exact asymmetric talisman hand and costume
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\idle\source\frame-01-v1.png` — accepted hero02 full-body idle camera, physical scale and feet baseline
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — binding project Daoist chibi jade/ivory/gold painted palette and material finish
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — binding rounded Daoist chibi cloth, jade and ornament finish
+- 参考 5：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-relic-02.png` — accepted neutral weapon 桃木如意 equipment design; physical melee weapon, not cast FX
+
+## animations/hero-02/front3q/attack/source/frame-03-v1.png
+
+来源：`animations/hero-02/front3q/attack/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-attack/frame-03-impact-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-02-master-v1.png` — approved native hero02 identity, asymmetrical talisman hand, Daoist chibi anatomy and material authority
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\attack\source\frame-01-v1.png` — actual attack ready pose; equipped ruyi shape/scale, two-talisman ownership and whole-canvas registration continuity
+- 参考 3：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\attack\source\frame-02-v1.png` — actual attack windup pose; equipped same-hand ruyi and two-talisman continuity with real anatomical action
+- 参考 4：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-relic-02.png` — accepted peach-wood ruyi object shape/material only; ignore all scene clouds, rays and background
+
+## animations/hero-02/front3q/attack/source/frame-04-v1.png
+
+来源：`animations/hero-02/front3q/attack/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-attack/frame-04-followthrough-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-02-master-v1.png` — approved native hero02 identity, asymmetrical talisman hand, Daoist chibi anatomy and material authority
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\attack\source\frame-01-v1.png` — actual attack ready pose; equipped ruyi shape/scale, two-talisman ownership and whole-canvas registration continuity
+- 参考 3：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\attack\source\frame-02-v1.png` — actual attack windup pose; equipped same-hand ruyi and two-talisman continuity with real anatomical action
+- 参考 4：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-relic-02.png` — accepted peach-wood ruyi object shape/material only; ignore all scene clouds, rays and background
+
+## animations/hero-02/front3q/attack/source/frame-05-v1.png
+
+来源：`animations/hero-02/front3q/attack/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-attack/frame-05-recover-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-02-master-v1.png` — approved native hero02 identity, asymmetrical talisman hand, Daoist chibi anatomy and material authority
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\attack\source\frame-01-v1.png` — actual attack ready pose; equipped ruyi shape/scale, two-talisman ownership and whole-canvas registration continuity
+- 参考 3：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\attack\source\frame-02-v1.png` — actual attack windup pose; equipped same-hand ruyi and two-talisman continuity with real anatomical action
+- 参考 4：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-relic-02.png` — accepted peach-wood ruyi object shape/material only; ignore all scene clouds, rays and background
+
+## animations/hero-02/front3q/attack/source/frame-06-v1.png
+
+来源：`animations/hero-02/front3q/attack/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-attack/frame-06-guard-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-02-master-v1.png` — approved native hero02 identity, asymmetrical talisman hand, Daoist chibi anatomy and material authority
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\attack\source\frame-01-v1.png` — actual attack ready pose; equipped ruyi shape/scale, two-talisman ownership and whole-canvas registration continuity
+- 参考 3：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\attack\source\frame-02-v1.png` — actual attack windup pose; equipped same-hand ruyi and two-talisman continuity with real anatomical action
+- 参考 4：`E:\work\lingfu-duiyi-art\delivery\cards\art\collectible-neutral-relic-02.png` — accepted peach-wood ruyi object shape/material only; ignore all scene clouds, rays and background
+
 ## animations/hero-02/front3q/cast/source/frame-01-v1.png
 
 来源：`animations/hero-02/front3q/cast/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-cast/frame-01-prepare-v1.txt`。
@@ -1331,6 +1524,42 @@
 ## animations/hero-02/front3q/enter/source/frame-02-v1.png
 
 来源：`animations/hero-02/front3q/enter/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-enter/frame-02-land-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero02 identity, exact asymmetric talisman hand and costume
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\idle\source\frame-01-v1.png` — accepted hero02 full-body idle camera, physical scale and feet baseline
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — binding project Daoist chibi jade/ivory/gold painted palette and material finish
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — binding rounded Daoist chibi cloth, jade and ornament finish
+
+## animations/hero-02/front3q/enter/source/frame-03-v1.png
+
+来源：`animations/hero-02/front3q/enter/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-enter/frame-03-rise-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero02 identity, exact asymmetric talisman hand and costume
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\idle\source\frame-01-v1.png` — accepted hero02 full-body idle camera, physical scale and feet baseline
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — binding project Daoist chibi jade/ivory/gold painted palette and material finish
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — binding rounded Daoist chibi cloth, jade and ornament finish
+
+## animations/hero-02/front3q/enter/source/frame-04-v1.png
+
+来源：`animations/hero-02/front3q/enter/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-enter/frame-04-reveal-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero02 identity, exact asymmetric talisman hand and costume
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\idle\source\frame-01-v1.png` — accepted hero02 full-body idle camera, physical scale and feet baseline
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — binding project Daoist chibi jade/ivory/gold painted palette and material finish
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — binding rounded Daoist chibi cloth, jade and ornament finish
+
+## animations/hero-02/front3q/enter/source/frame-05-v1.png
+
+来源：`animations/hero-02/front3q/enter/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-enter/frame-05-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero02 identity, exact asymmetric talisman hand and costume
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\idle\source\frame-01-v1.png` — accepted hero02 full-body idle camera, physical scale and feet baseline
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — binding project Daoist chibi jade/ivory/gold painted palette and material finish
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — binding rounded Daoist chibi cloth, jade and ornament finish
+
+## animations/hero-02/front3q/enter/source/frame-06-v1.png
+
+来源：`animations/hero-02/front3q/enter/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-enter/frame-06-settle-v1.txt`。
 
 - 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero02 identity, exact asymmetric talisman hand and costume
 - 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\idle\source\frame-01-v1.png` — accepted hero02 full-body idle camera, physical scale and feet baseline
@@ -1409,6 +1638,51 @@
 - 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
 - 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
 
+## animations/hero-03/front3q/cast/source/frame-02-v1.png
+
+来源：`animations/hero-03/front3q/cast/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-cast/frame-02-gather-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted hero03 identity, equipment hand ownership, camera and fixed body scale
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-03\front3q\cast\source\frame-01-v1.png` — previous independently redrawn frame CANDIDATE for pose progression and scale continuity only; not accepted
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+
+## animations/hero-03/front3q/cast/source/frame-03-v1.png
+
+来源：`animations/hero-03/front3q/cast/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-cast/frame-03-intensify-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted hero03 identity, equipment hand ownership, camera and fixed body scale
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-03\front3q\cast\source\frame-02-v1.png` — previous independently redrawn frame CANDIDATE for pose progression and scale continuity only; not accepted
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+
+## animations/hero-03/front3q/cast/source/frame-04-v1.png
+
+来源：`animations/hero-03/front3q/cast/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-cast/frame-04-release-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted hero03 identity, equipment hand ownership, camera and fixed body scale
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-03\front3q\cast\source\frame-03-v1.png` — previous independently redrawn frame CANDIDATE for pose progression and scale continuity only; not accepted
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+
+## animations/hero-03/front3q/cast/source/frame-05-v1.png
+
+来源：`animations/hero-03/front3q/cast/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-cast/frame-05-follow-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted hero03 identity, equipment hand ownership, camera and fixed body scale
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-03\front3q\cast\source\frame-04-v1.png` — previous independently redrawn frame CANDIDATE for pose progression and scale continuity only; not accepted
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+
+## animations/hero-03/front3q/cast/source/frame-06-v1.png
+
+来源：`animations/hero-03/front3q/cast/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-cast/frame-06-settle-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted hero03 identity, equipment hand ownership, camera and fixed body scale
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-03\front3q\cast\source\frame-05-v1.png` — previous independently redrawn frame CANDIDATE for pose progression and scale continuity only; not accepted
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+
 ## animations/hero-03/front3q/hurt/source/frame-01-v1.png
 
 来源：`animations/hero-03/front3q/hurt/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-hurt/frame-01-contact-v1.txt`。
@@ -1426,6 +1700,24 @@
 - 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
 - 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
 
+## animations/hero-03/front3q/hurt/source/frame-03-v1.png
+
+来源：`animations/hero-03/front3q/hurt/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-hurt/frame-03-brace-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted hero03 identity, equipment hand ownership, camera and fixed body scale
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-03\front3q\hurt\source\frame-02-v1.png` — previous independently redrawn frame CANDIDATE for pose progression and scale continuity only; not accepted
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+
+## animations/hero-03/front3q/hurt/source/frame-04-v1.png
+
+来源：`animations/hero-03/front3q/hurt/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-hurt/frame-04-regain_guard-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted hero03 identity, equipment hand ownership, camera and fixed body scale
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-03\front3q\hurt\source\frame-03-v1.png` — previous independently redrawn frame CANDIDATE for pose progression and scale continuity only; not accepted
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+
 ## animations/hero-03/front3q/idle/source/frame-01-v1.png
 
 来源：`animations/hero-03/front3q/idle/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-idle/frame-01-neutral-v1.txt`。
@@ -1440,5 +1732,23 @@
 
 - 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted hero03 identity, equipment hand ownership, camera and fixed body scale
 - 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-03\front3q\idle\source\frame-01-v1.png` — previous independently redrawn frame CANDIDATE for pose progression and scale continuity only; not accepted
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+
+## animations/hero-03/front3q/idle/source/frame-03-v1.png
+
+来源：`animations/hero-03/front3q/idle/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-idle/frame-03-blink-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted hero03 identity, equipment hand ownership, camera and fixed body scale
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-03\front3q\idle\source\frame-02-v1.png` — previous independently redrawn frame CANDIDATE for pose progression and scale continuity only; not accepted
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+
+## animations/hero-03/front3q/idle/source/frame-04-v1.png
+
+来源：`animations/hero-03/front3q/idle/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-idle/frame-04-settle-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted hero03 identity, equipment hand ownership, camera and fixed body scale
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-03\front3q\idle\source\frame-03-v1.png` — previous independently redrawn frame CANDIDATE for pose progression and scale continuity only; not accepted
 - 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
 - 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying

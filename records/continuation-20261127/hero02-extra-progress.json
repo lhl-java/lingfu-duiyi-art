@@ -1,0 +1,874 @@
+{
+  "recordedAt": "2026-11-29T13:27:25.525065+00:00",
+  "entityId": "hero-02",
+  "scope": "Four assigned missing actions; actual saved images only; no shared acceptance changed",
+  "plannedSourceFrames": 24,
+  "savedSourceFrames": 8,
+  "remainingSourceFrames": 16,
+  "completePendingActionPackages": 1,
+  "failedBuiltinRequests": 7,
+  "networkStatus": "connection_failures_recurred_after_one_retry_per_affected_frame",
+  "nextAction": "Resume attack03/04 only after network state changes; both exhausted the current single retry. Then finish attack05/06, victory01..06 and defeat01..06.",
+  "actions": [
+    {
+      "action": "enter",
+      "sourceFramesSaved": 6,
+      "requiredFrames": 6,
+      "completeCandidatePackageExists": true,
+      "manifest": "delivery/animations/hero-02/front3q/enter/animation.json",
+      "artAcceptance": "candidate_pending_user_review"
+    },
+    {
+      "action": "attack",
+      "sourceFramesSaved": 2,
+      "requiredFrames": 6,
+      "completeCandidatePackageExists": false,
+      "manifest": null,
+      "artAcceptance": "incomplete_not_an_animation_delivery"
+    },
+    {
+      "action": "victory",
+      "sourceFramesSaved": 0,
+      "requiredFrames": 6,
+      "completeCandidatePackageExists": false,
+      "manifest": null,
+      "artAcceptance": "incomplete_not_an_animation_delivery"
+    },
+    {
+      "action": "defeat",
+      "sourceFramesSaved": 0,
+      "requiredFrames": 6,
+      "completeCandidatePackageExists": false,
+      "manifest": null,
+      "artAcceptance": "incomplete_not_an_animation_delivery"
+    }
+  ],
+  "actualSavedImages": [
+    {
+      "action": "enter",
+      "frame": 1,
+      "phase": "approach",
+      "source": "animations/hero-02/front3q/enter/source/frame-01-v1.png",
+      "absoluteSourcePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\enter\\source\\frame-01-v1.png",
+      "sha256": "af21f5bca86915ead503e5b3a4dfbaf8fe7d39ebc41f67df5a8675f5d549c9ea",
+      "generationRecord": "animations/hero-02/front3q/enter/source/frame-01-v1.png.generation.json",
+      "prompt": "prompts/continuation-20261127/hero-02-enter/frame-01-approach-v1.txt",
+      "references": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-02\\master.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "sha256": "47062cf459fb7638b1d5d4bf499b15bf34ce9b497355ddbb35d21621a61cf907",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ]
+    },
+    {
+      "action": "enter",
+      "frame": 2,
+      "phase": "land",
+      "source": "animations/hero-02/front3q/enter/source/frame-02-v1.png",
+      "absoluteSourcePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\enter\\source\\frame-02-v1.png",
+      "sha256": "f4530b0b5f244932586396580e1445ef821a024206f7ea84736bec11369de85e",
+      "generationRecord": "animations/hero-02/front3q/enter/source/frame-02-v1.png.generation.json",
+      "prompt": "prompts/continuation-20261127/hero-02-enter/frame-02-land-v1.txt",
+      "references": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-02\\master.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "sha256": "47062cf459fb7638b1d5d4bf499b15bf34ce9b497355ddbb35d21621a61cf907",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ]
+    },
+    {
+      "action": "enter",
+      "frame": 3,
+      "phase": "rise",
+      "source": "animations/hero-02/front3q/enter/source/frame-03-v1.png",
+      "absoluteSourcePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\enter\\source\\frame-03-v1.png",
+      "sha256": "ef5c5b7849b07b876c84814956caafbe078c5be6f0feb0753524712171bd91a1",
+      "generationRecord": "animations/hero-02/front3q/enter/source/frame-03-v1.png.generation.json",
+      "prompt": "prompts/continuation-20261127/hero-02-enter/frame-03-rise-v1.txt",
+      "references": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-02\\master.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "sha256": "47062cf459fb7638b1d5d4bf499b15bf34ce9b497355ddbb35d21621a61cf907",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ]
+    },
+    {
+      "action": "enter",
+      "frame": 4,
+      "phase": "reveal",
+      "source": "animations/hero-02/front3q/enter/source/frame-04-v1.png",
+      "absoluteSourcePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\enter\\source\\frame-04-v1.png",
+      "sha256": "c94e297149d862e1147636bdce7f335875f3c3ec2a067ce795660e94ab8f6509",
+      "generationRecord": "animations/hero-02/front3q/enter/source/frame-04-v1.png.generation.json",
+      "prompt": "prompts/continuation-20261127/hero-02-enter/frame-04-reveal-v1.txt",
+      "references": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-02\\master.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "sha256": "47062cf459fb7638b1d5d4bf499b15bf34ce9b497355ddbb35d21621a61cf907",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ]
+    },
+    {
+      "action": "enter",
+      "frame": 5,
+      "phase": "ready",
+      "source": "animations/hero-02/front3q/enter/source/frame-05-v1.png",
+      "absoluteSourcePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\enter\\source\\frame-05-v1.png",
+      "sha256": "0df3e136e1260a77f966d41280fd1c54e8f39fe3ff904cd9b1c87ef384de317b",
+      "generationRecord": "animations/hero-02/front3q/enter/source/frame-05-v1.png.generation.json",
+      "prompt": "prompts/continuation-20261127/hero-02-enter/frame-05-ready-v1.txt",
+      "references": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-02\\master.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "sha256": "47062cf459fb7638b1d5d4bf499b15bf34ce9b497355ddbb35d21621a61cf907",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ]
+    },
+    {
+      "action": "enter",
+      "frame": 6,
+      "phase": "settle",
+      "source": "animations/hero-02/front3q/enter/source/frame-06-v1.png",
+      "absoluteSourcePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\enter\\source\\frame-06-v1.png",
+      "sha256": "26548de8efd2826c6a9c05bc5855b1671a4061b1cf135817dec06d7c6b868a19",
+      "generationRecord": "animations/hero-02/front3q/enter/source/frame-06-v1.png.generation.json",
+      "prompt": "prompts/continuation-20261127/hero-02-enter/frame-06-settle-v1.txt",
+      "references": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-02\\master.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "sha256": "47062cf459fb7638b1d5d4bf499b15bf34ce9b497355ddbb35d21621a61cf907",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ]
+    },
+    {
+      "action": "attack",
+      "frame": 1,
+      "phase": "ready",
+      "source": "animations/hero-02/front3q/attack/source/frame-01-v1.png",
+      "absoluteSourcePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\attack\\source\\frame-01-v1.png",
+      "sha256": "dd316c537360043cd9863471d2d7928f3575411d79178004b94f9bc8d607f16b",
+      "generationRecord": "animations/hero-02/front3q/attack/source/frame-01-v1.png.generation.json",
+      "prompt": "prompts/continuation-20261127/hero-02-attack/frame-01-ready-v1.txt",
+      "references": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-02\\master.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "sha256": "47062cf459fb7638b1d5d4bf499b15bf34ce9b497355ddbb35d21621a61cf907",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "delivery/cards/art/collectible-neutral-relic-02.png",
+          "role": "accepted neutral weapon 桃木如意 equipment design; physical melee weapon, not cast FX",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\collectible-neutral-relic-02.png",
+          "sha256": "ad670ee75c0f40c82eeb7c060ccc79f42b77b537f26a62df708adb140ed0dfc6",
+          "inputImageIndex": 5,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ]
+    },
+    {
+      "action": "attack",
+      "frame": 2,
+      "phase": "windup",
+      "source": "animations/hero-02/front3q/attack/source/frame-02-v1.png",
+      "absoluteSourcePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\attack\\source\\frame-02-v1.png",
+      "sha256": "636503b6b678b35fa8c2e74bc69d33a68e0ba16deb315e4b60bc5ce8701641b2",
+      "generationRecord": "animations/hero-02/front3q/attack/source/frame-02-v1.png.generation.json",
+      "prompt": "prompts/continuation-20261127/hero-02-attack/frame-02-windup-v1.txt",
+      "references": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-02\\master.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "sha256": "47062cf459fb7638b1d5d4bf499b15bf34ce9b497355ddbb35d21621a61cf907",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "delivery/cards/art/collectible-neutral-relic-02.png",
+          "role": "accepted neutral weapon 桃木如意 equipment design; physical melee weapon, not cast FX",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\collectible-neutral-relic-02.png",
+          "sha256": "ad670ee75c0f40c82eeb7c060ccc79f42b77b537f26a62df708adb140ed0dfc6",
+          "inputImageIndex": 5,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ]
+    }
+  ],
+  "remaining": [
+    {
+      "action": "attack",
+      "frame": 3,
+      "phase": "impact",
+      "sourceTarget": "animations/hero-02/front3q/attack/source/frame-03-v1.png",
+      "prompt": "prompts/continuation-20261127/hero-02-attack/frame-03-impact-v1.txt",
+      "suggestedReferenceInputsNotActuallySubmittedSuccessfully": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume"
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline"
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish"
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish"
+        },
+        {
+          "path": "delivery/cards/art/collectible-neutral-relic-02.png",
+          "role": "accepted neutral weapon 桃木如意 equipment design; physical melee weapon, not cast FX"
+        }
+      ]
+    },
+    {
+      "action": "attack",
+      "frame": 4,
+      "phase": "followthrough",
+      "sourceTarget": "animations/hero-02/front3q/attack/source/frame-04-v1.png",
+      "prompt": "prompts/continuation-20261127/hero-02-attack/frame-04-followthrough-v1.txt",
+      "suggestedReferenceInputsNotActuallySubmittedSuccessfully": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume"
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline"
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish"
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish"
+        },
+        {
+          "path": "delivery/cards/art/collectible-neutral-relic-02.png",
+          "role": "accepted neutral weapon 桃木如意 equipment design; physical melee weapon, not cast FX"
+        }
+      ]
+    },
+    {
+      "action": "attack",
+      "frame": 5,
+      "phase": "recover",
+      "sourceTarget": "animations/hero-02/front3q/attack/source/frame-05-v1.png",
+      "prompt": "prompts/continuation-20261127/hero-02-attack/frame-05-recover-v1.txt",
+      "suggestedReferenceInputsNotActuallySubmittedSuccessfully": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume"
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline"
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish"
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish"
+        },
+        {
+          "path": "delivery/cards/art/collectible-neutral-relic-02.png",
+          "role": "accepted neutral weapon 桃木如意 equipment design; physical melee weapon, not cast FX"
+        }
+      ]
+    },
+    {
+      "action": "attack",
+      "frame": 6,
+      "phase": "guard",
+      "sourceTarget": "animations/hero-02/front3q/attack/source/frame-06-v1.png",
+      "prompt": "prompts/continuation-20261127/hero-02-attack/frame-06-guard-v1.txt",
+      "suggestedReferenceInputsNotActuallySubmittedSuccessfully": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume"
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline"
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish"
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish"
+        },
+        {
+          "path": "delivery/cards/art/collectible-neutral-relic-02.png",
+          "role": "accepted neutral weapon 桃木如意 equipment design; physical melee weapon, not cast FX"
+        }
+      ]
+    },
+    {
+      "action": "victory",
+      "frame": 1,
+      "phase": "realize",
+      "sourceTarget": "animations/hero-02/front3q/victory/source/frame-01-v1.png",
+      "prompt": "prompts/continuation-20261127/hero-02-victory/frame-01-realize-v1.txt",
+      "suggestedReferenceInputsNotActuallySubmittedSuccessfully": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume"
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline"
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish"
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish"
+        }
+      ]
+    },
+    {
+      "action": "victory",
+      "frame": 2,
+      "phase": "smile",
+      "sourceTarget": "animations/hero-02/front3q/victory/source/frame-02-v1.png",
+      "prompt": "prompts/continuation-20261127/hero-02-victory/frame-02-smile-v1.txt",
+      "suggestedReferenceInputsNotActuallySubmittedSuccessfully": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume"
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline"
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish"
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish"
+        }
+      ]
+    },
+    {
+      "action": "victory",
+      "frame": 3,
+      "phase": "lift",
+      "sourceTarget": "animations/hero-02/front3q/victory/source/frame-03-v1.png",
+      "prompt": "prompts/continuation-20261127/hero-02-victory/frame-03-lift-v1.txt",
+      "suggestedReferenceInputsNotActuallySubmittedSuccessfully": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume"
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline"
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish"
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish"
+        }
+      ]
+    },
+    {
+      "action": "victory",
+      "frame": 4,
+      "phase": "cheer",
+      "sourceTarget": "animations/hero-02/front3q/victory/source/frame-04-v1.png",
+      "prompt": "prompts/continuation-20261127/hero-02-victory/frame-04-cheer-v1.txt",
+      "suggestedReferenceInputsNotActuallySubmittedSuccessfully": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume"
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline"
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish"
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish"
+        }
+      ]
+    },
+    {
+      "action": "victory",
+      "frame": 5,
+      "phase": "salute",
+      "sourceTarget": "animations/hero-02/front3q/victory/source/frame-05-v1.png",
+      "prompt": "prompts/continuation-20261127/hero-02-victory/frame-05-salute-v1.txt",
+      "suggestedReferenceInputsNotActuallySubmittedSuccessfully": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume"
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline"
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish"
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish"
+        }
+      ]
+    },
+    {
+      "action": "victory",
+      "frame": 6,
+      "phase": "happy_hold",
+      "sourceTarget": "animations/hero-02/front3q/victory/source/frame-06-v1.png",
+      "prompt": "prompts/continuation-20261127/hero-02-victory/frame-06-happy_hold-v1.txt",
+      "suggestedReferenceInputsNotActuallySubmittedSuccessfully": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume"
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline"
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish"
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish"
+        }
+      ]
+    },
+    {
+      "action": "defeat",
+      "frame": 1,
+      "phase": "startle",
+      "sourceTarget": "animations/hero-02/front3q/defeat/source/frame-01-v1.png",
+      "prompt": "prompts/continuation-20261127/hero-02-defeat/frame-01-startle-v1.txt",
+      "suggestedReferenceInputsNotActuallySubmittedSuccessfully": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume"
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline"
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish"
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish"
+        }
+      ]
+    },
+    {
+      "action": "defeat",
+      "frame": 2,
+      "phase": "droop",
+      "sourceTarget": "animations/hero-02/front3q/defeat/source/frame-02-v1.png",
+      "prompt": "prompts/continuation-20261127/hero-02-defeat/frame-02-droop-v1.txt",
+      "suggestedReferenceInputsNotActuallySubmittedSuccessfully": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume"
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline"
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish"
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish"
+        }
+      ]
+    },
+    {
+      "action": "defeat",
+      "frame": 3,
+      "phase": "sink",
+      "sourceTarget": "animations/hero-02/front3q/defeat/source/frame-03-v1.png",
+      "prompt": "prompts/continuation-20261127/hero-02-defeat/frame-03-sink-v1.txt",
+      "suggestedReferenceInputsNotActuallySubmittedSuccessfully": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume"
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline"
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish"
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish"
+        }
+      ]
+    },
+    {
+      "action": "defeat",
+      "frame": 4,
+      "phase": "crouch",
+      "sourceTarget": "animations/hero-02/front3q/defeat/source/frame-04-v1.png",
+      "prompt": "prompts/continuation-20261127/hero-02-defeat/frame-04-crouch-v1.txt",
+      "suggestedReferenceInputsNotActuallySubmittedSuccessfully": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume"
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline"
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish"
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish"
+        }
+      ]
+    },
+    {
+      "action": "defeat",
+      "frame": 5,
+      "phase": "bow",
+      "sourceTarget": "animations/hero-02/front3q/defeat/source/frame-05-v1.png",
+      "prompt": "prompts/continuation-20261127/hero-02-defeat/frame-05-bow-v1.txt",
+      "suggestedReferenceInputsNotActuallySubmittedSuccessfully": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume"
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline"
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish"
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish"
+        }
+      ]
+    },
+    {
+      "action": "defeat",
+      "frame": 6,
+      "phase": "sad_hold",
+      "sourceTarget": "animations/hero-02/front3q/defeat/source/frame-06-v1.png",
+      "prompt": "prompts/continuation-20261127/hero-02-defeat/frame-06-sad_hold-v1.txt",
+      "suggestedReferenceInputsNotActuallySubmittedSuccessfully": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume"
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline"
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish"
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish"
+        }
+      ]
+    }
+  ],
+  "failureRecord": "records/continuation-20261127/hero02-extra-generation-failures.json",
+  "apiFallbackUsed": false,
+  "reviewItems": "records/continuation-20261127/review-hero02-extra-items.json",
+  "sharedInventoryModified": false,
+  "userVisualReviewStatus": "pending",
+  "unityValidation": "not_started"
+}

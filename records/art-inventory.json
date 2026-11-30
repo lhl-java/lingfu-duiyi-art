@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "projectName": "灵符对弈",
   "projectId": "lingfu-duiyi",
-  "updatedAt": "2026-11-29T06:05:02.809907+00:00",
+  "updatedAt": "2026-11-30T06:08:24.143883+00:00",
   "scopeStatus": "original_first_release_assumptions_no_game_source",
   "gameSourceRepository": null,
   "implementedFunctionStatus": "not_verified_no_source",
@@ -38,19 +38,19 @@
     "pending_native_resolution_and_layers": "背景存在；原生尺寸及完整分层/叠放未通过"
   },
   "summary": {
-    "resourceRows": 478,
-    "requiredVariantOutputs": 754,
+    "resourceRows": 487,
+    "requiredVariantOutputs": 763,
     "acceptedRows": 424,
     "acceptedVariants": 648,
-    "unacceptedRows": 54,
-    "unacceptedVariants": 106,
+    "unacceptedRows": 63,
+    "unacceptedVariants": 115,
     "byCategory": {
       "branding": 12,
       "ui-screen": 53,
       "ui-control": 33,
       "card-art": 121,
       "card-component": 27,
-      "character-master": 81,
+      "character-master": 90,
       "portrait": 13,
       "icon": 53,
       "board-layer": 24,
@@ -62,16 +62,16 @@
       "fx-sequence": 30,
       "font-support": 1
     },
-    "rowsWithAnyObservedOutput": 448,
-    "observedUseCaseVariants": 721,
+    "rowsWithAnyObservedOutput": 463,
+    "observedUseCaseVariants": 739,
     "unityValidatedRows": 0,
     "cardArtRequired": 121,
     "cardArtGenerated": 121,
     "cardArtAccepted": 121,
     "cardArtNeedsRevision": 0,
-    "characterMastersRequired": 81,
+    "characterMastersRequired": 90,
     "characterMastersAccepted": 81,
-    "characterMastersUnaccepted": 0,
+    "characterMastersUnaccepted": 9,
     "heroMastersAccepted": 3,
     "uiRequiredSystems": 53,
     "uiRequiredStates": 248,
@@ -83,19 +83,21 @@
     "cardFrameStateFilesAccepted": 15,
     "staticCardUIPortraitsAccepted": 84,
     "cardPortraitAttackDerivativeAccepted": true,
-    "acceptedActionNativePoses": 56,
-    "acceptedActionFrameOutputFiles": 62,
+    "acceptedActionNativePoses": 66,
+    "acceptedActionFrameOutputFiles": 72,
     "backgroundPlatesGenerated": 6,
     "completeBoardPackagesAccepted": 0,
-    "requiredActions": 411,
-    "completeActionsAccepted": 11,
-    "completeActionsProduced": 11,
-    "remainingUnacceptedActions": 400,
+    "requiredActions": 456,
+    "completeActionsAccepted": 13,
+    "completeActionsProduced": 13,
+    "remainingUnacceptedActions": 443,
     "requiredFXSequences": 30,
     "acceptedFXSequences": 30,
     "wholeGameArtComplete": false,
     "readyForFinalSubmission": false,
-    "countingNote": "用途变体包含复用/派生/适配与静态UI，不等于模型生成原画数；84个卡内肖像与动作帧另外列出，不重复增补清单行。"
+    "countingNote": "用途变体包含复用/派生/适配与静态UI，不等于模型生成原画数；84个卡内肖像与动作帧另外列出，不重复增补清单行。",
+    "completeActionCandidatesProduced": 4,
+    "fullActionPackagesOnDisk": 17
   },
   "notApplicable": [
     {
@@ -7083,7 +7085,7 @@
           "layoutAcceptance": "accepted",
           "actualOutputPath": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-029--list.png",
           "formalFileExists": true,
-          "mode": "RGBA",
+          "mode": "RGB",
           "processingRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-029--list.png.processing.json",
           "layoutRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-029--list.layout.json",
           "qaEvidence": [
@@ -7123,7 +7125,7 @@
           "layoutAcceptance": "accepted",
           "actualOutputPath": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-029--selected.png",
           "formalFileExists": true,
-          "mode": "RGBA",
+          "mode": "RGB",
           "processingRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-029--selected.png.processing.json",
           "layoutRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-029--selected.layout.json",
           "qaEvidence": [
@@ -7163,7 +7165,7 @@
           "layoutAcceptance": "accepted",
           "actualOutputPath": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-029--sold_out.png",
           "formalFileExists": true,
-          "mode": "RGBA",
+          "mode": "RGB",
           "processingRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-029--sold_out.png.processing.json",
           "layoutRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-029--sold_out.layout.json",
           "qaEvidence": [
@@ -7326,7 +7328,7 @@
           "layoutAcceptance": "accepted",
           "actualOutputPath": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-030--available.png",
           "formalFileExists": true,
-          "mode": "RGBA",
+          "mode": "RGB",
           "processingRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-030--available.png.processing.json",
           "layoutRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-030--available.layout.json",
           "qaEvidence": [
@@ -7366,7 +7368,7 @@
           "layoutAcceptance": "accepted",
           "actualOutputPath": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-030--limited.png",
           "formalFileExists": true,
-          "mode": "RGBA",
+          "mode": "RGB",
           "processingRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-030--limited.png.processing.json",
           "layoutRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-030--limited.layout.json",
           "qaEvidence": [
@@ -7406,7 +7408,7 @@
           "layoutAcceptance": "accepted",
           "actualOutputPath": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-030--owned.png",
           "formalFileExists": true,
-          "mode": "RGBA",
+          "mode": "RGB",
           "processingRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-030--owned.png.processing.json",
           "layoutRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-030--owned.layout.json",
           "qaEvidence": [
@@ -7446,7 +7448,7 @@
           "layoutAcceptance": "accepted",
           "actualOutputPath": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-030--insufficient.png",
           "formalFileExists": true,
-          "mode": "RGBA",
+          "mode": "RGB",
           "processingRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-030--insufficient.png.processing.json",
           "layoutRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-030--insufficient.layout.json",
           "qaEvidence": [
@@ -7551,7 +7553,7 @@
           "layoutAcceptance": "accepted",
           "actualOutputPath": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--confirm.png",
           "formalFileExists": true,
-          "mode": "RGBA",
+          "mode": "RGB",
           "processingRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--confirm.png.processing.json",
           "layoutRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--confirm.layout.json",
           "qaEvidence": [
@@ -7591,7 +7593,7 @@
           "layoutAcceptance": "accepted",
           "actualOutputPath": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--insufficient.png",
           "formalFileExists": true,
-          "mode": "RGBA",
+          "mode": "RGB",
           "processingRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--insufficient.png.processing.json",
           "layoutRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--insufficient.layout.json",
           "qaEvidence": [
@@ -7631,7 +7633,7 @@
           "layoutAcceptance": "accepted",
           "actualOutputPath": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--pending.png",
           "formalFileExists": true,
-          "mode": "RGBA",
+          "mode": "RGB",
           "processingRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--pending.png.processing.json",
           "layoutRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--pending.layout.json",
           "qaEvidence": [
@@ -7671,7 +7673,7 @@
           "layoutAcceptance": "accepted",
           "actualOutputPath": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--success.png",
           "formalFileExists": true,
-          "mode": "RGBA",
+          "mode": "RGB",
           "processingRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--success.png.processing.json",
           "layoutRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--success.layout.json",
           "qaEvidence": [
@@ -7711,7 +7713,7 @@
           "layoutAcceptance": "accepted",
           "actualOutputPath": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--failure.png",
           "formalFileExists": true,
-          "mode": "RGBA",
+          "mode": "RGB",
           "processingRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--failure.png.processing.json",
           "layoutRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--failure.layout.json",
           "qaEvidence": [
@@ -7816,7 +7818,7 @@
           "layoutAcceptance": "accepted",
           "actualOutputPath": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-032--list.png",
           "formalFileExists": true,
-          "mode": "RGBA",
+          "mode": "RGB",
           "processingRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-032--list.png.processing.json",
           "layoutRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-032--list.layout.json",
           "qaEvidence": [
@@ -7884,7 +7886,7 @@
           "layoutAcceptance": "accepted",
           "actualOutputPath": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-032--selected.png",
           "formalFileExists": true,
-          "mode": "RGBA",
+          "mode": "RGB",
           "processingRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-032--selected.png.processing.json",
           "layoutRecord": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-032--selected.layout.json",
           "qaEvidence": [
@@ -38890,65 +38892,140 @@
         "mipmapsSuggested": false,
         "nineSliceBorderLBRTPixels": null
       },
-      "sourceDesignPath": null,
+      "sourceDesignPath": "art/scenes/lesson-props/lesson-prop-01--available-v1.png",
       "formalOutputPath": "delivery/scenes/lesson_map/prop-01.png",
       "previewPath": "previews/map-prop/lesson-prop-01.png",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "lesson-prop-01::available",
           "state": "available",
           "outputPath": "delivery/scenes/lesson_map/prop-01--available.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            256,
+            256
+          ],
+          "sha256": "696f0c7d297014c29b9fc0215c8c3e17aba8a3e29a5a3b759e837e8b4eba7777",
+          "generationRecord": "art/scenes/lesson-props/lesson-prop-01--available-v1.png.generation.json",
+          "actualOutputPath": "delivery/scenes/lesson_map/prop-01--available.png",
+          "mode": "RGBA",
+          "formalFileExists": true,
+          "processingRecord": "delivery/scenes/lesson_map/prop-01--available.png.processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261127/lesson-props/lesson-prop-01--available-candidate.json",
+            "delivery/scenes/lesson_map/prop-01--available.png",
+            "qa/continuation-20261127/lesson-props/lesson-prop-01--available-light-dark.png",
+            "previews/continuation-20261127/lesson-props.html"
+          ],
+          "userVisualReviewPending": true,
+          "candidateBatchDate": "20261127"
         },
         {
           "id": "lesson-prop-01::selected",
           "state": "selected",
           "outputPath": "delivery/scenes/lesson_map/prop-01--selected.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            256,
+            256
+          ],
+          "sha256": "b52b29eebaedf076c007014a0b1c76df721b97e0a4a7b8a48443375f9e8c6ede",
+          "generationRecord": "art/scenes/lesson-props/lesson-prop-01--selected-v1.png.generation.json",
+          "actualOutputPath": "delivery/scenes/lesson_map/prop-01--selected.png",
+          "mode": "RGBA",
+          "formalFileExists": true,
+          "processingRecord": "delivery/scenes/lesson_map/prop-01--selected.png.processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261127/lesson-props/lesson-prop-01--selected-candidate.json",
+            "delivery/scenes/lesson_map/prop-01--selected.png",
+            "qa/continuation-20261127/lesson-props/lesson-prop-01--selected-light-dark.png",
+            "previews/continuation-20261127/lesson-props.html"
+          ],
+          "userVisualReviewPending": true,
+          "candidateBatchDate": "20261127"
         },
         {
           "id": "lesson-prop-01::locked",
           "state": "locked",
           "outputPath": "delivery/scenes/lesson_map/prop-01--locked.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            256,
+            256
+          ],
+          "sha256": "469276aa3032e8416a5a816a53aaa95de88967dbcf4464031f647296b4c7ec9b",
+          "generationRecord": "art/scenes/lesson-props/lesson-prop-01--locked-v1.png.generation.json",
+          "actualOutputPath": "delivery/scenes/lesson_map/prop-01--locked.png",
+          "mode": "RGBA",
+          "formalFileExists": true,
+          "processingRecord": "delivery/scenes/lesson_map/prop-01--locked.png.processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261127/lesson-props/lesson-prop-01--locked-candidate.json",
+            "delivery/scenes/lesson_map/prop-01--locked.png",
+            "qa/continuation-20261127/lesson-props/lesson-prop-01--locked-light-dark.png",
+            "previews/continuation-20261127/lesson-props.html"
+          ],
+          "userVisualReviewPending": true,
+          "candidateBatchDate": "20261127"
         },
         {
           "id": "lesson-prop-01::completed",
           "state": "completed",
           "outputPath": "delivery/scenes/lesson_map/prop-01--completed.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            256,
+            256
+          ],
+          "sha256": "159952e99cc42aef9c60031a1e59f77cef6172bc243e044d35580588c9aa7a76",
+          "generationRecord": "art/scenes/lesson-props/lesson-prop-01--completed-v1.png.generation.json",
+          "actualOutputPath": "delivery/scenes/lesson_map/prop-01--completed.png",
+          "mode": "RGBA",
+          "formalFileExists": true,
+          "processingRecord": "delivery/scenes/lesson_map/prop-01--completed.png.processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261127/lesson-props/lesson-prop-01--completed-candidate.json",
+            "delivery/scenes/lesson_map/prop-01--completed.png",
+            "qa/continuation-20261127/lesson-props/lesson-prop-01--completed-light-dark.png",
+            "previews/continuation-20261127/lesson-props.html"
+          ],
+          "userVisualReviewPending": true,
+          "candidateBatchDate": "20261127"
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
-      ]
+        "静态用途状态候选待用户审核",
+        "待Unity接入验证"
+      ],
+      "generationRecord": "art/scenes/lesson-props/lesson-prop-01--available-v1.png.generation.json",
+      "processingRecord": "delivery/scenes/lesson_map/prop-01--available.png.processing.json",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        256,
+        256
+      ],
+      "acceptanceScope": "candidate_only",
+      "qaEvidence": [
+        "qa/continuation-20261127/lesson-props/lesson-prop-01--completed-candidate.json"
+      ],
+      "userVisualReviewPending": true,
+      "warnings": []
     },
     {
       "id": "lesson-prop-02",
@@ -38984,32 +39061,62 @@
         "mipmapsSuggested": false,
         "nineSliceBorderLBRTPixels": null
       },
-      "sourceDesignPath": null,
+      "sourceDesignPath": "art/scenes/lesson-props/lesson-prop-02--default-v1.png",
       "formalOutputPath": "delivery/scenes/lesson_map/prop-02.png",
       "previewPath": "previews/map-prop/lesson-prop-02.png",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "lesson-prop-02::default",
           "state": "default",
           "outputPath": "delivery/scenes/lesson_map/prop-02.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            256,
+            256
+          ],
+          "sha256": "7780a66e866d4f591b96759b89f09878c7b7dd60e36e646a3ff2cdfe86cf4fcc",
+          "generationRecord": "art/scenes/lesson-props/lesson-prop-02--default-v1.png.generation.json",
+          "actualOutputPath": "delivery/scenes/lesson_map/prop-02.png",
+          "mode": "RGBA",
+          "formalFileExists": true,
+          "processingRecord": "delivery/scenes/lesson_map/prop-02.png.processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261127/lesson-props/lesson-prop-02--default-candidate.json",
+            "delivery/scenes/lesson_map/prop-02.png",
+            "qa/continuation-20261127/lesson-props/lesson-prop-02--default-light-dark.png",
+            "previews/continuation-20261127/lesson-props.html"
+          ],
+          "userVisualReviewPending": true,
+          "candidateBatchDate": "20261127"
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
-      ]
+        "静态用途状态候选待用户审核",
+        "待Unity接入验证"
+      ],
+      "generationRecord": "art/scenes/lesson-props/lesson-prop-02--default-v1.png.generation.json",
+      "processingRecord": "delivery/scenes/lesson_map/prop-02.png.processing.json",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        256,
+        256
+      ],
+      "acceptanceScope": "candidate_only",
+      "qaEvidence": [
+        "qa/continuation-20261127/lesson-props/lesson-prop-02--default-candidate.json"
+      ],
+      "userVisualReviewPending": true,
+      "warnings": []
     },
     {
       "id": "lesson-prop-03",
@@ -39045,32 +39152,62 @@
         "mipmapsSuggested": false,
         "nineSliceBorderLBRTPixels": null
       },
-      "sourceDesignPath": null,
+      "sourceDesignPath": "art/scenes/lesson-props/lesson-prop-03--default-v1.png",
       "formalOutputPath": "delivery/scenes/lesson_map/prop-03.png",
       "previewPath": "previews/map-prop/lesson-prop-03.png",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "lesson-prop-03::default",
           "state": "default",
           "outputPath": "delivery/scenes/lesson_map/prop-03.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            256,
+            256
+          ],
+          "sha256": "c7492ff3b009a0462862302af6e4e8601e13c112a91d890fd5a32a13f74d3be6",
+          "generationRecord": "art/scenes/lesson-props/lesson-prop-03--default-v1.png.generation.json",
+          "actualOutputPath": "delivery/scenes/lesson_map/prop-03.png",
+          "mode": "RGBA",
+          "formalFileExists": true,
+          "processingRecord": "delivery/scenes/lesson_map/prop-03.png.processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261127/lesson-props/lesson-prop-03--default-candidate.json",
+            "delivery/scenes/lesson_map/prop-03.png",
+            "qa/continuation-20261127/lesson-props/lesson-prop-03--default-light-dark.png",
+            "previews/continuation-20261127/lesson-props.html"
+          ],
+          "userVisualReviewPending": true,
+          "candidateBatchDate": "20261127"
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
-      ]
+        "静态用途状态候选待用户审核",
+        "待Unity接入验证"
+      ],
+      "generationRecord": "art/scenes/lesson-props/lesson-prop-03--default-v1.png.generation.json",
+      "processingRecord": "delivery/scenes/lesson_map/prop-03.png.processing.json",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        256,
+        256
+      ],
+      "acceptanceScope": "candidate_only",
+      "qaEvidence": [
+        "qa/continuation-20261127/lesson-props/lesson-prop-03--default-candidate.json"
+      ],
+      "userVisualReviewPending": true,
+      "warnings": []
     },
     {
       "id": "lesson-prop-04",
@@ -39106,32 +39243,62 @@
         "mipmapsSuggested": false,
         "nineSliceBorderLBRTPixels": null
       },
-      "sourceDesignPath": null,
+      "sourceDesignPath": "art/scenes/lesson-props/lesson-prop-04--default-v1.png",
       "formalOutputPath": "delivery/scenes/lesson_map/prop-04.png",
       "previewPath": "previews/map-prop/lesson-prop-04.png",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "lesson-prop-04::default",
           "state": "default",
           "outputPath": "delivery/scenes/lesson_map/prop-04.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            256,
+            256
+          ],
+          "sha256": "8ad37d4d4427f26a22109c30416804d3d41c0030e29384dee25adee46529f91a",
+          "generationRecord": "art/scenes/lesson-props/lesson-prop-04--default-v1.png.generation.json",
+          "actualOutputPath": "delivery/scenes/lesson_map/prop-04.png",
+          "mode": "RGBA",
+          "formalFileExists": true,
+          "processingRecord": "delivery/scenes/lesson_map/prop-04.png.processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261127/lesson-props/lesson-prop-04--default-candidate.json",
+            "delivery/scenes/lesson_map/prop-04.png",
+            "qa/continuation-20261127/lesson-props/lesson-prop-04--default-light-dark.png",
+            "previews/continuation-20261127/lesson-props.html"
+          ],
+          "userVisualReviewPending": true,
+          "candidateBatchDate": "20261127"
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
-      ]
+        "静态用途状态候选待用户审核",
+        "待Unity接入验证"
+      ],
+      "generationRecord": "art/scenes/lesson-props/lesson-prop-04--default-v1.png.generation.json",
+      "processingRecord": "delivery/scenes/lesson_map/prop-04.png.processing.json",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        256,
+        256
+      ],
+      "acceptanceScope": "candidate_only",
+      "qaEvidence": [
+        "qa/continuation-20261127/lesson-props/lesson-prop-04--default-candidate.json"
+      ],
+      "userVisualReviewPending": true,
+      "warnings": []
     },
     {
       "id": "lesson-prop-05",
@@ -39167,32 +39334,62 @@
         "mipmapsSuggested": false,
         "nineSliceBorderLBRTPixels": null
       },
-      "sourceDesignPath": null,
+      "sourceDesignPath": "art/scenes/lesson-props/lesson-prop-05--default-v1.png",
       "formalOutputPath": "delivery/scenes/lesson_map/prop-05.png",
       "previewPath": "previews/map-prop/lesson-prop-05.png",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "lesson-prop-05::default",
           "state": "default",
           "outputPath": "delivery/scenes/lesson_map/prop-05.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            256,
+            256
+          ],
+          "sha256": "623f3325f8cc413544c16200151f2adbf6dc8ac807a5edb35e54fdc8724e88a1",
+          "generationRecord": "art/scenes/lesson-props/lesson-prop-05--default-v1.png.generation.json",
+          "actualOutputPath": "delivery/scenes/lesson_map/prop-05.png",
+          "mode": "RGBA",
+          "formalFileExists": true,
+          "processingRecord": "delivery/scenes/lesson_map/prop-05.png.processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261127/lesson-props/lesson-prop-05--default-candidate.json",
+            "delivery/scenes/lesson_map/prop-05.png",
+            "qa/continuation-20261127/lesson-props/lesson-prop-05--default-light-dark.png",
+            "previews/continuation-20261127/lesson-props.html"
+          ],
+          "userVisualReviewPending": true,
+          "candidateBatchDate": "20261127"
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
-      ]
+        "静态用途状态候选待用户审核",
+        "待Unity接入验证"
+      ],
+      "generationRecord": "art/scenes/lesson-props/lesson-prop-05--default-v1.png.generation.json",
+      "processingRecord": "delivery/scenes/lesson_map/prop-05.png.processing.json",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        256,
+        256
+      ],
+      "acceptanceScope": "candidate_only",
+      "qaEvidence": [
+        "qa/continuation-20261127/lesson-props/lesson-prop-05--default-candidate.json"
+      ],
+      "userVisualReviewPending": true,
+      "warnings": []
     },
     {
       "id": "lesson-prop-06",
@@ -39228,32 +39425,62 @@
         "mipmapsSuggested": false,
         "nineSliceBorderLBRTPixels": null
       },
-      "sourceDesignPath": null,
+      "sourceDesignPath": "art/scenes/lesson-props/lesson-prop-06--default-v2.png",
       "formalOutputPath": "delivery/scenes/lesson_map/prop-06.png",
       "previewPath": "previews/map-prop/lesson-prop-06.png",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "lesson-prop-06::default",
           "state": "default",
           "outputPath": "delivery/scenes/lesson_map/prop-06.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            256,
+            256
+          ],
+          "sha256": "3a9d2a8970dc30e57a47b57b3245bde16833ab1dbd235a03000595741db48735",
+          "generationRecord": "art/scenes/lesson-props/lesson-prop-06--default-v2.png.generation.json",
+          "actualOutputPath": "delivery/scenes/lesson_map/prop-06.png",
+          "mode": "RGBA",
+          "formalFileExists": true,
+          "processingRecord": "delivery/scenes/lesson_map/prop-06.png.processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261127/lesson-props/lesson-prop-06--default-candidate.json",
+            "delivery/scenes/lesson_map/prop-06.png",
+            "qa/continuation-20261127/lesson-props/lesson-prop-06--default-light-dark.png",
+            "previews/continuation-20261127/lesson-props.html"
+          ],
+          "userVisualReviewPending": true,
+          "candidateBatchDate": "20261127"
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
-      ]
+        "静态用途状态候选待用户审核",
+        "待Unity接入验证"
+      ],
+      "generationRecord": "art/scenes/lesson-props/lesson-prop-06--default-v2.png.generation.json",
+      "processingRecord": "delivery/scenes/lesson_map/prop-06.png.processing.json",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        256,
+        256
+      ],
+      "acceptanceScope": "candidate_only",
+      "qaEvidence": [
+        "qa/continuation-20261127/lesson-props/lesson-prop-06--default-candidate.json"
+      ],
+      "userVisualReviewPending": true,
+      "warnings": []
     },
     {
       "id": "icon-001",
@@ -69541,6 +69768,1194 @@
           "sha256": "ba24a725029dd7bfa1288bb0da691a701f28ec81ecf41dce120481ea888fe816"
         }
       }
+    },
+    {
+      "id": "master-classic-sanguo-guanyu",
+      "name": "关羽·经典人物扩展母图",
+      "system": "characters/classic-literature",
+      "category": "character-master",
+      "entityId": "classic-sanguo-guanyu",
+      "scopeGroupId": "classic-literature-01",
+      "sourceGroup": "三国",
+      "basis": "authorized_append_independent_character_art_group",
+      "evidence": [
+        "records/user-reviews/20261129/classic-character-roster-append.json",
+        "records/continuation-20261127/classic-character-expansion-proposal.json",
+        "records/continuation-20261127/classic-expansion-contract-patch.json"
+      ],
+      "quantity": 1,
+      "usage": "独立完整透明角色母图；统一项目道家Q版画风，保留经典人物身份。卡面和动作另行制作验收。",
+      "identityMotifs": "青龙刀、长须、绿色战袍",
+      "specification": {
+        "requestedCanvas": [
+          1344,
+          1344
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
+        "nativeSourceMinimum": [
+          1024,
+          1024
+        ],
+        "format": "PNG",
+        "colorSpace": "sRGB",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "exportCanvasMayUsePaddingWithoutUpscale": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null,
+        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "colorSpaceVerified": false,
+        "actualColorMetadata": {
+          "sRGBChunkPresent": false,
+          "iccProfilePresent": false,
+          "colorSpaceVerified": false,
+          "metadataPreservedInSource": true,
+          "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
+        }
+      },
+      "sourceDesignPath": "classic-expansion-20261129/guanyu-master-v1/source.png",
+      "formalOutputPath": "delivery/characters/classic-sanguo-guanyu/master.png",
+      "previewPath": "classic-expansion-20261129/guanyu-master-v1/light-dark-512.png",
+      "production": "processed",
+      "artAcceptance": "in_review",
+      "unityValidation": "not_started",
+      "variants": [
+        {
+          "id": "master-classic-sanguo-guanyu::default",
+          "state": "default",
+          "outputPath": "delivery/characters/classic-sanguo-guanyu/master.png",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "unityValidation": "not_started",
+          "actualCanvas": [
+            1344,
+            1344
+          ],
+          "sha256": "3a2a5956bb7a0385e836c1ada72660de7fba2dd00541944dfd0136a1a57608bc",
+          "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-guanyu-source-link.json",
+          "formalFileExists": false,
+          "actualOutputPath": "classic-expansion-20261129/guanyu-master-v1/master.png",
+          "mode": "RGBA",
+          "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-guanyu-processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261127/classic-sanguo-guanyu-master.json",
+            "classic-expansion-20261129/guanyu-master-v1/qa.json"
+          ],
+          "actualFileExists": true,
+          "candidateStatus": "candidate_pending_user_review",
+          "userVisualReviewPending": true,
+          "candidateBatchDate": "20261127"
+        }
+      ],
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "actions": [
+        "enter",
+        "idle",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "gaps": [
+        "9位经典母图已有候选，等待用户逐图视觉验收",
+        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+        "卡面与玩法定义未纳入本角色美术扩展",
+        "待Unity下一阶段接入验证"
+      ],
+      "plannedSourceDesignPath": "art/characters/classic-sanguo-guanyu-master-v1.png",
+      "actualReferenceInputRecord": "records/continuation-20261127/classic-master-actual-reference-inputs.json",
+      "isProducedByBattlefieldPortraitCrop": false,
+      "gameplayCardStatus": "not_defined_by_character_art_authorization",
+      "actualOutputPath": "classic-expansion-20261129/guanyu-master-v1/master.png",
+      "sha256": "3a2a5956bb7a0385e836c1ada72660de7fba2dd00541944dfd0136a1a57608bc",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-guanyu-source-link.json",
+      "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-guanyu-processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261127/classic-sanguo-guanyu-master.json",
+        "classic-expansion-20261129/guanyu-master-v1/qa.json"
+      ],
+      "candidateStatus": "candidate_pending_user_review",
+      "userVisualReviewPending": true
+    },
+    {
+      "id": "master-classic-sanguo-zhangfei",
+      "name": "张飞·经典人物扩展母图",
+      "system": "characters/classic-literature",
+      "category": "character-master",
+      "entityId": "classic-sanguo-zhangfei",
+      "scopeGroupId": "classic-literature-01",
+      "sourceGroup": "三国",
+      "basis": "authorized_append_independent_character_art_group",
+      "evidence": [
+        "records/user-reviews/20261129/classic-character-roster-append.json",
+        "records/continuation-20261127/classic-character-expansion-proposal.json",
+        "records/continuation-20261127/classic-expansion-contract-patch.json"
+      ],
+      "quantity": 1,
+      "usage": "独立完整透明角色母图；统一项目道家Q版画风，保留经典人物身份。卡面和动作另行制作验收。",
+      "identityMotifs": "丈八蛇矛、浓须、威猛圆眼",
+      "specification": {
+        "requestedCanvas": [
+          1344,
+          1344
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
+        "nativeSourceMinimum": [
+          1024,
+          1024
+        ],
+        "format": "PNG",
+        "colorSpace": "sRGB",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "exportCanvasMayUsePaddingWithoutUpscale": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null,
+        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "colorSpaceVerified": false,
+        "actualColorMetadata": {
+          "sRGBChunkPresent": false,
+          "iccProfilePresent": false,
+          "colorSpaceVerified": false,
+          "metadataPreservedInSource": true,
+          "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
+        }
+      },
+      "sourceDesignPath": "classic-expansion-20261129/zhangfei-master-v1/source.png",
+      "formalOutputPath": "delivery/characters/classic-sanguo-zhangfei/master.png",
+      "previewPath": "classic-expansion-20261129/zhangfei-master-v1/light-dark-512.png",
+      "production": "processed",
+      "artAcceptance": "in_review",
+      "unityValidation": "not_started",
+      "variants": [
+        {
+          "id": "master-classic-sanguo-zhangfei::default",
+          "state": "default",
+          "outputPath": "delivery/characters/classic-sanguo-zhangfei/master.png",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "unityValidation": "not_started",
+          "actualCanvas": [
+            1344,
+            1344
+          ],
+          "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403",
+          "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhangfei-source-link.json",
+          "formalFileExists": false,
+          "actualOutputPath": "classic-expansion-20261129/zhangfei-master-v1/master.png",
+          "mode": "RGBA",
+          "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhangfei-processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261127/classic-sanguo-zhangfei-master.json",
+            "classic-expansion-20261129/zhangfei-master-v1/qa.json"
+          ],
+          "actualFileExists": true,
+          "candidateStatus": "candidate_pending_user_review",
+          "userVisualReviewPending": true,
+          "candidateBatchDate": "20261127"
+        }
+      ],
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "actions": [
+        "enter",
+        "idle",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "gaps": [
+        "9位经典母图已有候选，等待用户逐图视觉验收",
+        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+        "卡面与玩法定义未纳入本角色美术扩展",
+        "待Unity下一阶段接入验证"
+      ],
+      "plannedSourceDesignPath": "art/characters/classic-sanguo-zhangfei-master-v1.png",
+      "actualReferenceInputRecord": "records/continuation-20261127/classic-master-actual-reference-inputs.json",
+      "isProducedByBattlefieldPortraitCrop": false,
+      "gameplayCardStatus": "not_defined_by_character_art_authorization",
+      "actualOutputPath": "classic-expansion-20261129/zhangfei-master-v1/master.png",
+      "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhangfei-source-link.json",
+      "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhangfei-processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261127/classic-sanguo-zhangfei-master.json",
+        "classic-expansion-20261129/zhangfei-master-v1/qa.json"
+      ],
+      "candidateStatus": "candidate_pending_user_review",
+      "userVisualReviewPending": true
+    },
+    {
+      "id": "master-classic-sanguo-zhugeliang",
+      "name": "诸葛亮·经典人物扩展母图",
+      "system": "characters/classic-literature",
+      "category": "character-master",
+      "entityId": "classic-sanguo-zhugeliang",
+      "scopeGroupId": "classic-literature-01",
+      "sourceGroup": "三国",
+      "basis": "authorized_append_independent_character_art_group",
+      "evidence": [
+        "records/user-reviews/20261129/classic-character-roster-append.json",
+        "records/continuation-20261127/classic-character-expansion-proposal.json",
+        "records/continuation-20261127/classic-expansion-contract-patch.json"
+      ],
+      "quantity": 1,
+      "usage": "独立完整透明角色母图；统一项目道家Q版画风，保留经典人物身份。卡面和动作另行制作验收。",
+      "identityMotifs": "羽扇、纶巾、宽袖",
+      "specification": {
+        "requestedCanvas": [
+          1344,
+          1344
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
+        "nativeSourceMinimum": [
+          1024,
+          1024
+        ],
+        "format": "PNG",
+        "colorSpace": "sRGB",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "exportCanvasMayUsePaddingWithoutUpscale": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null,
+        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "colorSpaceVerified": false,
+        "actualColorMetadata": {
+          "sRGBChunkPresent": false,
+          "iccProfilePresent": false,
+          "colorSpaceVerified": false,
+          "metadataPreservedInSource": true,
+          "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
+        }
+      },
+      "sourceDesignPath": "classic-expansion-20261129/zhugeliang-master-v1/source.png",
+      "formalOutputPath": "delivery/characters/classic-sanguo-zhugeliang/master.png",
+      "previewPath": "classic-expansion-20261129/zhugeliang-master-v1/light-dark-512.png",
+      "production": "processed",
+      "artAcceptance": "in_review",
+      "unityValidation": "not_started",
+      "variants": [
+        {
+          "id": "master-classic-sanguo-zhugeliang::default",
+          "state": "default",
+          "outputPath": "delivery/characters/classic-sanguo-zhugeliang/master.png",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "unityValidation": "not_started",
+          "actualCanvas": [
+            1344,
+            1344
+          ],
+          "sha256": "ce107268f063d8761b7f3a291548f53cbf54b310de61ccab5d77fb1a3edd34f4",
+          "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhugeliang-source-link.json",
+          "formalFileExists": false,
+          "actualOutputPath": "classic-expansion-20261129/zhugeliang-master-v1/master.png",
+          "mode": "RGBA",
+          "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhugeliang-processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261127/classic-sanguo-zhugeliang-master.json",
+            "classic-expansion-20261129/zhugeliang-master-v1/qa.json"
+          ],
+          "actualFileExists": true,
+          "candidateStatus": "candidate_pending_user_review",
+          "userVisualReviewPending": true,
+          "candidateBatchDate": "20261127"
+        }
+      ],
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "actions": [
+        "enter",
+        "idle",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "gaps": [
+        "9位经典母图已有候选，等待用户逐图视觉验收",
+        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+        "卡面与玩法定义未纳入本角色美术扩展",
+        "待Unity下一阶段接入验证"
+      ],
+      "plannedSourceDesignPath": "art/characters/classic-sanguo-zhugeliang-master-v1.png",
+      "actualReferenceInputRecord": "records/continuation-20261127/classic-master-actual-reference-inputs.json",
+      "isProducedByBattlefieldPortraitCrop": false,
+      "gameplayCardStatus": "not_defined_by_character_art_authorization",
+      "actualOutputPath": "classic-expansion-20261129/zhugeliang-master-v1/master.png",
+      "sha256": "ce107268f063d8761b7f3a291548f53cbf54b310de61ccab5d77fb1a3edd34f4",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhugeliang-source-link.json",
+      "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhugeliang-processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261127/classic-sanguo-zhugeliang-master.json",
+        "classic-expansion-20261129/zhugeliang-master-v1/qa.json"
+      ],
+      "candidateStatus": "candidate_pending_user_review",
+      "userVisualReviewPending": true
+    },
+    {
+      "id": "master-classic-shuihu-linchong",
+      "name": "林冲·经典人物扩展母图",
+      "system": "characters/classic-literature",
+      "category": "character-master",
+      "entityId": "classic-shuihu-linchong",
+      "scopeGroupId": "classic-literature-01",
+      "sourceGroup": "水浒",
+      "basis": "authorized_append_independent_character_art_group",
+      "evidence": [
+        "records/user-reviews/20261129/classic-character-roster-append.json",
+        "records/continuation-20261127/classic-character-expansion-proposal.json",
+        "records/continuation-20261127/classic-expansion-contract-patch.json"
+      ],
+      "quantity": 1,
+      "usage": "独立完整透明角色母图；统一项目道家Q版画风，保留经典人物身份。卡面和动作另行制作验收。",
+      "identityMotifs": "长枪、武士巾、披风",
+      "specification": {
+        "requestedCanvas": [
+          1344,
+          1344
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
+        "nativeSourceMinimum": [
+          1024,
+          1024
+        ],
+        "format": "PNG",
+        "colorSpace": "sRGB",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "exportCanvasMayUsePaddingWithoutUpscale": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null,
+        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "colorSpaceVerified": false,
+        "actualColorMetadata": {
+          "sRGBChunkPresent": false,
+          "iccProfilePresent": false,
+          "colorSpaceVerified": false,
+          "metadataPreservedInSource": true,
+          "colorConversionPerformed": false
+        }
+      },
+      "sourceDesignPath": "classic-expansion-20261129/linchong-master-v1/source.png",
+      "formalOutputPath": "delivery/characters/classic-shuihu-linchong/master.png",
+      "previewPath": "classic-expansion-20261129/linchong-master-v1/light-dark-512.png",
+      "production": "processed",
+      "artAcceptance": "in_review",
+      "unityValidation": "not_started",
+      "variants": [
+        {
+          "id": "master-classic-shuihu-linchong::default",
+          "state": "default",
+          "outputPath": "delivery/characters/classic-shuihu-linchong/master.png",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "unityValidation": "not_started",
+          "actualCanvas": [
+            1344,
+            1344
+          ],
+          "sha256": "e88c8c53dff8f118b8aff26eac510ef9fc86762cee915cf67fde610e2ee7aebf",
+          "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-linchong-source-link.json",
+          "formalFileExists": false,
+          "actualOutputPath": "classic-expansion-20261129/linchong-master-v1/master.png",
+          "mode": "RGBA",
+          "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-linchong-processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261127/classic-shuihu-linchong-master.json",
+            "classic-expansion-20261129/linchong-master-v1/qa.json"
+          ],
+          "actualFileExists": true,
+          "candidateStatus": "candidate_pending_user_review",
+          "userVisualReviewPending": true,
+          "candidateBatchDate": "20261127"
+        }
+      ],
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "actions": [
+        "enter",
+        "idle",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "gaps": [
+        "9位经典母图已有候选，等待用户逐图视觉验收",
+        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+        "卡面与玩法定义未纳入本角色美术扩展",
+        "待Unity下一阶段接入验证"
+      ],
+      "plannedSourceDesignPath": "art/characters/classic-shuihu-linchong-master-v1.png",
+      "actualReferenceInputRecord": "records/continuation-20261127/classic-master-actual-reference-inputs.json",
+      "isProducedByBattlefieldPortraitCrop": false,
+      "gameplayCardStatus": "not_defined_by_character_art_authorization",
+      "actualOutputPath": "classic-expansion-20261129/linchong-master-v1/master.png",
+      "sha256": "e88c8c53dff8f118b8aff26eac510ef9fc86762cee915cf67fde610e2ee7aebf",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-linchong-source-link.json",
+      "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-linchong-processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261127/classic-shuihu-linchong-master.json",
+        "classic-expansion-20261129/linchong-master-v1/qa.json"
+      ],
+      "candidateStatus": "candidate_pending_user_review",
+      "userVisualReviewPending": true
+    },
+    {
+      "id": "master-classic-shuihu-wusong",
+      "name": "武松·经典人物扩展母图",
+      "system": "characters/classic-literature",
+      "category": "character-master",
+      "entityId": "classic-shuihu-wusong",
+      "scopeGroupId": "classic-literature-01",
+      "sourceGroup": "水浒",
+      "basis": "authorized_append_independent_character_art_group",
+      "evidence": [
+        "records/user-reviews/20261129/classic-character-roster-append.json",
+        "records/continuation-20261127/classic-character-expansion-proposal.json",
+        "records/continuation-20261127/classic-expansion-contract-patch.json"
+      ],
+      "quantity": 1,
+      "usage": "独立完整透明角色母图；统一项目道家Q版画风，保留经典人物身份。卡面和动作另行制作验收。",
+      "identityMotifs": "行者装束、双戒刀",
+      "specification": {
+        "requestedCanvas": [
+          1344,
+          1344
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
+        "nativeSourceMinimum": [
+          1024,
+          1024
+        ],
+        "format": "PNG",
+        "colorSpace": "sRGB",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "exportCanvasMayUsePaddingWithoutUpscale": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null,
+        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "colorSpaceVerified": false,
+        "actualColorMetadata": {
+          "sRGBChunkPresent": false,
+          "iccProfilePresent": false,
+          "colorSpaceVerified": false,
+          "metadataPreservedInSource": true,
+          "colorConversionPerformed": false
+        }
+      },
+      "sourceDesignPath": "classic-expansion-20261129/wusong-master-v1/source.png",
+      "formalOutputPath": "delivery/characters/classic-shuihu-wusong/master.png",
+      "previewPath": "classic-expansion-20261129/wusong-master-v1/light-dark-512.png",
+      "production": "processed",
+      "artAcceptance": "in_review",
+      "unityValidation": "not_started",
+      "variants": [
+        {
+          "id": "master-classic-shuihu-wusong::default",
+          "state": "default",
+          "outputPath": "delivery/characters/classic-shuihu-wusong/master.png",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "unityValidation": "not_started",
+          "actualCanvas": [
+            1344,
+            1344
+          ],
+          "sha256": "bbdaf45487e90c26dbf2650168796f02a3397c31e17cb73f656c22acef1dd091",
+          "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-wusong-source-link.json",
+          "formalFileExists": false,
+          "actualOutputPath": "classic-expansion-20261129/wusong-master-v1/master.png",
+          "mode": "RGBA",
+          "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-wusong-processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261127/classic-shuihu-wusong-master.json",
+            "classic-expansion-20261129/wusong-master-v1/qa.json"
+          ],
+          "actualFileExists": true,
+          "candidateStatus": "candidate_pending_user_review",
+          "userVisualReviewPending": true,
+          "candidateBatchDate": "20261127"
+        }
+      ],
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "actions": [
+        "enter",
+        "idle",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "gaps": [
+        "9位经典母图已有候选，等待用户逐图视觉验收",
+        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+        "卡面与玩法定义未纳入本角色美术扩展",
+        "待Unity下一阶段接入验证"
+      ],
+      "plannedSourceDesignPath": "art/characters/classic-shuihu-wusong-master-v1.png",
+      "actualReferenceInputRecord": "records/continuation-20261127/classic-master-actual-reference-inputs.json",
+      "isProducedByBattlefieldPortraitCrop": false,
+      "gameplayCardStatus": "not_defined_by_character_art_authorization",
+      "actualOutputPath": "classic-expansion-20261129/wusong-master-v1/master.png",
+      "sha256": "bbdaf45487e90c26dbf2650168796f02a3397c31e17cb73f656c22acef1dd091",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-wusong-source-link.json",
+      "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-wusong-processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261127/classic-shuihu-wusong-master.json",
+        "classic-expansion-20261129/wusong-master-v1/qa.json"
+      ],
+      "candidateStatus": "candidate_pending_user_review",
+      "userVisualReviewPending": true
+    },
+    {
+      "id": "master-classic-shuihu-luzhishen",
+      "name": "鲁智深·经典人物扩展母图",
+      "system": "characters/classic-literature",
+      "category": "character-master",
+      "entityId": "classic-shuihu-luzhishen",
+      "scopeGroupId": "classic-literature-01",
+      "sourceGroup": "水浒",
+      "basis": "authorized_append_independent_character_art_group",
+      "evidence": [
+        "records/user-reviews/20261129/classic-character-roster-append.json",
+        "records/continuation-20261127/classic-character-expansion-proposal.json",
+        "records/continuation-20261127/classic-expansion-contract-patch.json"
+      ],
+      "quantity": 1,
+      "usage": "独立完整透明角色母图；统一项目道家Q版画风，保留经典人物身份。卡面和动作另行制作验收。",
+      "identityMotifs": "禅杖、光头、壮实体型",
+      "specification": {
+        "requestedCanvas": [
+          1344,
+          1344
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
+        "nativeSourceMinimum": [
+          1024,
+          1024
+        ],
+        "format": "PNG",
+        "colorSpace": "sRGB",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "exportCanvasMayUsePaddingWithoutUpscale": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null,
+        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "colorSpaceVerified": false,
+        "actualColorMetadata": {
+          "sRGBChunkPresent": false,
+          "iccProfilePresent": false,
+          "colorSpaceVerified": false,
+          "metadataPreservedInSource": true,
+          "colorConversionPerformed": false
+        }
+      },
+      "sourceDesignPath": "classic-expansion-20261129/luzhishen-master-v1/source.png",
+      "formalOutputPath": "delivery/characters/classic-shuihu-luzhishen/master.png",
+      "previewPath": "classic-expansion-20261129/luzhishen-master-v1/light-dark-512.png",
+      "production": "processed",
+      "artAcceptance": "in_review",
+      "unityValidation": "not_started",
+      "variants": [
+        {
+          "id": "master-classic-shuihu-luzhishen::default",
+          "state": "default",
+          "outputPath": "delivery/characters/classic-shuihu-luzhishen/master.png",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "unityValidation": "not_started",
+          "actualCanvas": [
+            1344,
+            1344
+          ],
+          "sha256": "d1a13a758b90bb5222bb24728b60b389ad9d58f6128a6a00cae29b169c6672a9",
+          "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-luzhishen-source-link.json",
+          "formalFileExists": false,
+          "actualOutputPath": "classic-expansion-20261129/luzhishen-master-v1/master.png",
+          "mode": "RGBA",
+          "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-luzhishen-processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261127/classic-shuihu-luzhishen-master.json",
+            "classic-expansion-20261129/luzhishen-master-v1/qa.json"
+          ],
+          "actualFileExists": true,
+          "candidateStatus": "candidate_pending_user_review",
+          "userVisualReviewPending": true,
+          "candidateBatchDate": "20261127"
+        }
+      ],
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "actions": [
+        "enter",
+        "idle",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "gaps": [
+        "9位经典母图已有候选，等待用户逐图视觉验收",
+        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+        "卡面与玩法定义未纳入本角色美术扩展",
+        "待Unity下一阶段接入验证"
+      ],
+      "plannedSourceDesignPath": "art/characters/classic-shuihu-luzhishen-master-v1.png",
+      "actualReferenceInputRecord": "records/continuation-20261127/classic-master-actual-reference-inputs.json",
+      "isProducedByBattlefieldPortraitCrop": false,
+      "gameplayCardStatus": "not_defined_by_character_art_authorization",
+      "actualOutputPath": "classic-expansion-20261129/luzhishen-master-v1/master.png",
+      "sha256": "d1a13a758b90bb5222bb24728b60b389ad9d58f6128a6a00cae29b169c6672a9",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-luzhishen-source-link.json",
+      "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-luzhishen-processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261127/classic-shuihu-luzhishen-master.json",
+        "classic-expansion-20261129/luzhishen-master-v1/qa.json"
+      ],
+      "candidateStatus": "candidate_pending_user_review",
+      "userVisualReviewPending": true
+    },
+    {
+      "id": "master-classic-xiyou-sunwukong",
+      "name": "孙悟空·经典人物扩展母图",
+      "system": "characters/classic-literature",
+      "category": "character-master",
+      "entityId": "classic-xiyou-sunwukong",
+      "scopeGroupId": "classic-literature-01",
+      "sourceGroup": "西游",
+      "basis": "authorized_append_independent_character_art_group",
+      "evidence": [
+        "records/user-reviews/20261129/classic-character-roster-append.json",
+        "records/continuation-20261127/classic-character-expansion-proposal.json",
+        "records/continuation-20261127/classic-expansion-contract-patch.json"
+      ],
+      "quantity": 1,
+      "usage": "独立完整透明角色母图；统一项目道家Q版画风，保留经典人物身份。卡面和动作另行制作验收。",
+      "identityMotifs": "金箍、金箍棒、灵猴特征",
+      "specification": {
+        "requestedCanvas": [
+          1344,
+          1344
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
+        "nativeSourceMinimum": [
+          1024,
+          1024
+        ],
+        "format": "PNG",
+        "colorSpace": "sRGB",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "exportCanvasMayUsePaddingWithoutUpscale": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null,
+        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "colorSpaceVerified": false,
+        "actualColorMetadata": {
+          "sRGBChunkPresent": false,
+          "iccProfilePresent": false,
+          "colorSpaceVerified": false,
+          "metadataPreservedInSource": true,
+          "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
+        }
+      },
+      "sourceDesignPath": "classic-expansion-20261129/sunwukong-master-v1/source.png",
+      "formalOutputPath": "delivery/characters/classic-xiyou-sunwukong/master.png",
+      "previewPath": "classic-expansion-20261129/sunwukong-master-v1/light-dark-512.png",
+      "production": "processed",
+      "artAcceptance": "in_review",
+      "unityValidation": "not_started",
+      "variants": [
+        {
+          "id": "master-classic-xiyou-sunwukong::default",
+          "state": "default",
+          "outputPath": "delivery/characters/classic-xiyou-sunwukong/master.png",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "unityValidation": "not_started",
+          "actualCanvas": [
+            1344,
+            1344
+          ],
+          "sha256": "46da1647e507694db863140be42c19bdd11e1d93f907a7ca1efdfccae17ac5be",
+          "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-sunwukong-source-link.json",
+          "formalFileExists": false,
+          "actualOutputPath": "classic-expansion-20261129/sunwukong-master-v1/master.png",
+          "mode": "RGBA",
+          "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-sunwukong-processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261127/classic-xiyou-sunwukong-master.json",
+            "classic-expansion-20261129/sunwukong-master-v1/qa.json"
+          ],
+          "actualFileExists": true,
+          "candidateStatus": "candidate_pending_user_review",
+          "userVisualReviewPending": true,
+          "candidateBatchDate": "20261127"
+        }
+      ],
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "actions": [
+        "enter",
+        "idle",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "gaps": [
+        "9位经典母图已有候选，等待用户逐图视觉验收",
+        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+        "卡面与玩法定义未纳入本角色美术扩展",
+        "待Unity下一阶段接入验证"
+      ],
+      "plannedSourceDesignPath": "art/characters/classic-xiyou-sunwukong-master-v1.png",
+      "actualReferenceInputRecord": "records/continuation-20261127/classic-master-actual-reference-inputs.json",
+      "isProducedByBattlefieldPortraitCrop": false,
+      "gameplayCardStatus": "not_defined_by_character_art_authorization",
+      "actualOutputPath": "classic-expansion-20261129/sunwukong-master-v1/master.png",
+      "sha256": "46da1647e507694db863140be42c19bdd11e1d93f907a7ca1efdfccae17ac5be",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-sunwukong-source-link.json",
+      "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-sunwukong-processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261127/classic-xiyou-sunwukong-master.json",
+        "classic-expansion-20261129/sunwukong-master-v1/qa.json"
+      ],
+      "candidateStatus": "candidate_pending_user_review",
+      "userVisualReviewPending": true
+    },
+    {
+      "id": "master-classic-xiyou-zhubajie",
+      "name": "猪八戒·经典人物扩展母图",
+      "system": "characters/classic-literature",
+      "category": "character-master",
+      "entityId": "classic-xiyou-zhubajie",
+      "scopeGroupId": "classic-literature-01",
+      "sourceGroup": "西游",
+      "basis": "authorized_append_independent_character_art_group",
+      "evidence": [
+        "records/user-reviews/20261129/classic-character-roster-append.json",
+        "records/continuation-20261127/classic-character-expansion-proposal.json",
+        "records/continuation-20261127/classic-expansion-contract-patch.json"
+      ],
+      "quantity": 1,
+      "usage": "独立完整透明角色母图；统一项目道家Q版画风，保留经典人物身份。卡面和动作另行制作验收。",
+      "identityMotifs": "钉耙、猪耳猪鼻、宽袍",
+      "specification": {
+        "requestedCanvas": [
+          1344,
+          1344
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
+        "nativeSourceMinimum": [
+          1024,
+          1024
+        ],
+        "format": "PNG",
+        "colorSpace": "sRGB",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "exportCanvasMayUsePaddingWithoutUpscale": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null,
+        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "colorSpaceVerified": false,
+        "actualColorMetadata": {
+          "sRGBChunkPresent": false,
+          "iccProfilePresent": false,
+          "colorSpaceVerified": false,
+          "metadataPreservedInSource": true,
+          "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
+        }
+      },
+      "sourceDesignPath": "classic-expansion-20261129/zhubajie-master-v1/source.png",
+      "formalOutputPath": "delivery/characters/classic-xiyou-zhubajie/master.png",
+      "previewPath": "classic-expansion-20261129/zhubajie-master-v1/light-dark-512.png",
+      "production": "processed",
+      "artAcceptance": "in_review",
+      "unityValidation": "not_started",
+      "variants": [
+        {
+          "id": "master-classic-xiyou-zhubajie::default",
+          "state": "default",
+          "outputPath": "delivery/characters/classic-xiyou-zhubajie/master.png",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "unityValidation": "not_started",
+          "actualCanvas": [
+            1344,
+            1344
+          ],
+          "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40",
+          "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-source-link.json",
+          "formalFileExists": false,
+          "actualOutputPath": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+          "mode": "RGBA",
+          "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261127/classic-xiyou-zhubajie-master.json",
+            "classic-expansion-20261129/zhubajie-master-v1/qa.json"
+          ],
+          "actualFileExists": true,
+          "candidateStatus": "candidate_pending_user_review",
+          "userVisualReviewPending": true,
+          "candidateBatchDate": "20261127"
+        }
+      ],
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "actions": [
+        "enter",
+        "idle",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "gaps": [
+        "9位经典母图已有候选，等待用户逐图视觉验收",
+        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+        "卡面与玩法定义未纳入本角色美术扩展",
+        "待Unity下一阶段接入验证"
+      ],
+      "plannedSourceDesignPath": "art/characters/classic-xiyou-zhubajie-master-v1.png",
+      "actualReferenceInputRecord": "records/continuation-20261127/classic-master-actual-reference-inputs.json",
+      "isProducedByBattlefieldPortraitCrop": false,
+      "gameplayCardStatus": "not_defined_by_character_art_authorization",
+      "actualOutputPath": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+      "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-source-link.json",
+      "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261127/classic-xiyou-zhubajie-master.json",
+        "classic-expansion-20261129/zhubajie-master-v1/qa.json"
+      ],
+      "candidateStatus": "candidate_pending_user_review",
+      "userVisualReviewPending": true
+    },
+    {
+      "id": "master-classic-xiyou-tangsanzang",
+      "name": "唐僧·经典人物扩展母图",
+      "system": "characters/classic-literature",
+      "category": "character-master",
+      "entityId": "classic-xiyou-tangsanzang",
+      "scopeGroupId": "classic-literature-01",
+      "sourceGroup": "西游",
+      "basis": "authorized_append_independent_character_art_group",
+      "evidence": [
+        "records/user-reviews/20261129/classic-character-roster-append.json",
+        "records/continuation-20261127/classic-character-expansion-proposal.json",
+        "records/continuation-20261127/classic-expansion-contract-patch.json"
+      ],
+      "quantity": 1,
+      "usage": "独立完整透明角色母图；统一项目道家Q版画风，保留经典人物身份。卡面和动作另行制作验收。",
+      "identityMotifs": "袈裟、法冠、锡杖",
+      "specification": {
+        "requestedCanvas": [
+          1344,
+          1344
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
+        "nativeSourceMinimum": [
+          1024,
+          1024
+        ],
+        "format": "PNG",
+        "colorSpace": "sRGB",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "exportCanvasMayUsePaddingWithoutUpscale": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null,
+        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "colorSpaceVerified": false,
+        "actualColorMetadata": {
+          "sRGBChunkPresent": false,
+          "iccProfilePresent": false,
+          "colorSpaceVerified": false,
+          "metadataPreservedInSource": true,
+          "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
+        }
+      },
+      "sourceDesignPath": "classic-expansion-20261129/tangsanzang-master-v1/source.png",
+      "formalOutputPath": "delivery/characters/classic-xiyou-tangsanzang/master.png",
+      "previewPath": "classic-expansion-20261129/tangsanzang-master-v1/light-dark-512.png",
+      "production": "processed",
+      "artAcceptance": "in_review",
+      "unityValidation": "not_started",
+      "variants": [
+        {
+          "id": "master-classic-xiyou-tangsanzang::default",
+          "state": "default",
+          "outputPath": "delivery/characters/classic-xiyou-tangsanzang/master.png",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "unityValidation": "not_started",
+          "actualCanvas": [
+            1344,
+            1344
+          ],
+          "sha256": "0b944a82e0c1d7658d5c4c873d084f69bd774d1d9630d2f01070d2ad04ab72df",
+          "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-tangsanzang-source-link.json",
+          "formalFileExists": false,
+          "actualOutputPath": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
+          "mode": "RGBA",
+          "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-tangsanzang-processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261127/classic-xiyou-tangsanzang-master.json",
+            "classic-expansion-20261129/tangsanzang-master-v1/qa.json"
+          ],
+          "actualFileExists": true,
+          "candidateStatus": "candidate_pending_user_review",
+          "userVisualReviewPending": true,
+          "candidateBatchDate": "20261127"
+        }
+      ],
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "actions": [
+        "enter",
+        "idle",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "gaps": [
+        "9位经典母图已有候选，等待用户逐图视觉验收",
+        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+        "卡面与玩法定义未纳入本角色美术扩展",
+        "待Unity下一阶段接入验证"
+      ],
+      "plannedSourceDesignPath": "art/characters/classic-xiyou-tangsanzang-master-v1.png",
+      "actualReferenceInputRecord": "records/continuation-20261127/classic-master-actual-reference-inputs.json",
+      "isProducedByBattlefieldPortraitCrop": false,
+      "gameplayCardStatus": "not_defined_by_character_art_authorization",
+      "actualOutputPath": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
+      "sha256": "0b944a82e0c1d7658d5c4c873d084f69bd774d1d9630d2f01070d2ad04ab72df",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-tangsanzang-source-link.json",
+      "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-tangsanzang-processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261127/classic-xiyou-tangsanzang-master.json",
+        "classic-expansion-20261129/tangsanzang-master-v1/qa.json"
+      ],
+      "candidateStatus": "candidate_pending_user_review",
+      "userVisualReviewPending": true
     }
   ],
   "reconciliation": {
@@ -69631,6 +71046,121 @@
       "acceptance": "qa/hero01-attack-art-acceptance.json",
       "approvedActionCount": 1,
       "totalRequiredActions": 411
+    }
+  },
+  "contentScopeGroups": {
+    "original": {
+      "entityIds": [
+        "hero-01",
+        "hero-02",
+        "hero-03",
+        "enemy-01",
+        "enemy-02",
+        "enemy-03",
+        "enemy-04",
+        "enemy-05",
+        "enemy-06",
+        "collectible-f01-minion-01",
+        "collectible-f01-minion-02",
+        "collectible-f01-minion-03",
+        "collectible-f01-minion-04",
+        "collectible-f01-minion-05",
+        "collectible-f01-minion-06",
+        "collectible-f01-minion-07",
+        "collectible-f01-minion-08",
+        "collectible-f01-minion-09",
+        "collectible-f01-minion-10",
+        "collectible-f01-minion-11",
+        "collectible-f01-minion-12",
+        "collectible-f01-minion-13",
+        "collectible-f01-minion-14",
+        "collectible-f02-minion-01",
+        "collectible-f02-minion-02",
+        "collectible-f02-minion-03",
+        "collectible-f02-minion-04",
+        "collectible-f02-minion-05",
+        "collectible-f02-minion-06",
+        "collectible-f02-minion-07",
+        "collectible-f02-minion-08",
+        "collectible-f02-minion-09",
+        "collectible-f02-minion-10",
+        "collectible-f02-minion-11",
+        "collectible-f02-minion-12",
+        "collectible-f02-minion-13",
+        "collectible-f02-minion-14",
+        "collectible-f03-minion-01",
+        "collectible-f03-minion-02",
+        "collectible-f03-minion-03",
+        "collectible-f03-minion-04",
+        "collectible-f03-minion-05",
+        "collectible-f03-minion-06",
+        "collectible-f03-minion-07",
+        "collectible-f03-minion-08",
+        "collectible-f03-minion-09",
+        "collectible-f03-minion-10",
+        "collectible-f03-minion-11",
+        "collectible-f03-minion-12",
+        "collectible-f03-minion-13",
+        "collectible-f03-minion-14",
+        "collectible-neutral-minion-01",
+        "collectible-neutral-minion-02",
+        "collectible-neutral-minion-03",
+        "collectible-neutral-minion-04",
+        "collectible-neutral-minion-05",
+        "collectible-neutral-minion-06",
+        "collectible-neutral-minion-07",
+        "collectible-neutral-minion-08",
+        "collectible-neutral-minion-09",
+        "collectible-neutral-minion-10",
+        "collectible-neutral-minion-11",
+        "collectible-neutral-minion-12",
+        "collectible-neutral-minion-13",
+        "collectible-neutral-minion-14",
+        "collectible-neutral-minion-15",
+        "collectible-neutral-minion-16",
+        "collectible-neutral-minion-17",
+        "collectible-neutral-minion-18",
+        "token-01",
+        "token-02",
+        "token-03",
+        "token-04",
+        "token-05",
+        "token-06",
+        "token-07",
+        "token-08",
+        "token-09",
+        "token-10",
+        "token-11",
+        "token-12"
+      ],
+      "characterMastersRequired": 81,
+      "characterMastersAccepted": 81,
+      "requiredActions": 411,
+      "acceptedActions": 13,
+      "characterMastersProduced": 81,
+      "characterMastersPendingUserReview": 0
+    },
+    "classic-literature-01": {
+      "label": "经典人物独立扩展首组",
+      "entityIds": [
+        "classic-sanguo-guanyu",
+        "classic-sanguo-zhangfei",
+        "classic-sanguo-zhugeliang",
+        "classic-shuihu-linchong",
+        "classic-shuihu-wusong",
+        "classic-shuihu-luzhishen",
+        "classic-xiyou-sunwukong",
+        "classic-xiyou-zhubajie",
+        "classic-xiyou-tangsanzang"
+      ],
+      "characterMastersRequired": 9,
+      "characterMastersAccepted": 0,
+      "requiredActions": 45,
+      "acceptedActions": 0,
+      "suggestedKeyframes": 234,
+      "cardArtRowsIncluded": 0,
+      "characterMastersProduced": 9,
+      "characterMastersPendingUserReview": 9
     }
   }
 }

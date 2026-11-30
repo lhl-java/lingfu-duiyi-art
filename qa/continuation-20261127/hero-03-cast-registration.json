@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "entityId": "hero-03",
+  "actionId": "cast",
+  "recordedAt": "2026-11-29T15:03:18.623765+00:00",
+  "masterFile": "delivery/characters/hero-03/master.png",
+  "masterSha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+  "method": "Manual view_image observation of this accepted hero03 master and this action native1:1 foot crops with50px source-coordinate grid. Sole centers were observed visually, never inferred from alpha bbox or another entity.",
+  "measurementImage": "qa/continuation-20261127/hero-03-cast-foot-observation.png",
+  "measurementImageSha256": "f83107e40fb35bcf120a7559feb6b659744f7c9c8e52289f7ccdccb04aa920fc",
+  "measurementCropRect": [
+    200,
+    1000,
+    800,
+    254
+  ],
+  "measurementPixelScale": 1,
+  "coordinateOrigin": "top-left",
+  "units": "pixels",
+  "sourceCanvas": [
+    1254,
+    1254
+  ],
+  "sourceAnchorTopLeft": [
+    600,
+    1205
+  ],
+  "anchorTopLeft": [
+    645,
+    1250
+  ],
+  "anchorMeaning": "Candidate stance center from the hero03 accepted master support midpoint around x600 y1205. Identical root for all current hero03 drawings; native articulated displacement is retained.",
+  "sourceToOutputOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "perFrameRegistrationShift": [
+    0,
+    0
+  ],
+  "perFrameBboxFit": false,
+  "perFrameRescaling": false,
+  "approximateManualSolePoints": [
+    {
+      "image": "master",
+      "viewerLeftSole": [
+        410,
+        1205
+      ],
+      "viewerRightSole": [
+        785,
+        1205
+      ],
+      "measurementUncertaintyPixels": 12
+    },
+    {
+      "image": "frame-01",
+      "viewerLeftSole": [
+        385,
+        1220
+      ],
+      "viewerRightSole": [
+        780,
+        1220
+      ],
+      "measurementUncertaintyPixels": 12
+    },
+    {
+      "image": "frame-02",
+      "viewerLeftSole": [
+        400,
+        1212
+      ],
+      "viewerRightSole": [
+        790,
+        1212
+      ],
+      "measurementUncertaintyPixels": 12
+    },
+    {
+      "image": "frame-03",
+      "viewerLeftSole": [
+        340,
+        1213
+      ],
+      "viewerRightSole": [
+        815,
+        1212
+      ],
+      "measurementUncertaintyPixels": 12
+    },
+    {
+      "image": "frame-04",
+      "viewerLeftSole": [
+        335,
+        1218
+      ],
+      "viewerRightSole": [
+        805,
+        1212
+      ],
+      "measurementUncertaintyPixels": 12
+    },
+    {
+      "image": "frame-05",
+      "viewerLeftSole": [
+        380,
+        1215
+      ],
+      "viewerRightSole": [
+        785,
+        1215
+      ],
+      "measurementUncertaintyPixels": 12
+    },
+    {
+      "image": "frame-06",
+      "viewerLeftSole": [
+        415,
+        1215
+      ],
+      "viewerRightSole": [
+        785,
+        1215
+      ],
+      "measurementUncertaintyPixels": 12
+    }
+  ],
+  "sourceFiles": [
+    {
+      "file": "animations/hero-03/front3q/cast/source/frame-01-v1.png",
+      "sha256": "183e87dc4ff82f2842815564dd29498f55b82e7ccd21534cd8edd6c58993a7c0"
+    },
+    {
+      "file": "animations/hero-03/front3q/cast/source/frame-02-v1.png",
+      "sha256": "00a6a22854c996c35212413691b0e4778ba424b5f76bdf66a2b54e7a555fad02"
+    },
+    {
+      "file": "animations/hero-03/front3q/cast/source/frame-03-v1.png",
+      "sha256": "c9b845ebdfb689151407b4694f4516d8088c492d3aa9e4bf6d20f4866583aa8a"
+    },
+    {
+      "file": "animations/hero-03/front3q/cast/source/frame-04-v1.png",
+      "sha256": "3e034ecb27b9ed40b8ca0ca077087c4f0ea27e9420e2e1d68aa834d107746a8b"
+    },
+    {
+      "file": "animations/hero-03/front3q/cast/source/frame-05-v1.png",
+      "sha256": "7bf90f82c8f12746716a58b88ae788a852f0aab72a1d6783bb822c5051a30e43"
+    },
+    {
+      "file": "animations/hero-03/front3q/cast/source/frame-06-v1.png",
+      "sha256": "f25780d0b591e8de45860dc2a516feb08b05c53d603ad57db9677a8290feb871"
+    }
+  ],
+  "internalOpinion": "Both props retain hand ownership. Native boot positions and anatomy differences remain visible; no pixel translation, scaling or snapping was applied. This is an observation record, not an art pass.",
+  "warnings": [
+    {
+      "id": "manual_root_pending_user_review",
+      "detail": "Root[645,1250] is a manual hero03 support suggestion; native sole locations vary between independently drawn frames. User actual-speed review and Unity validation remain pending."
+    },
+    {
+      "id": "independent_drawing_detail_and_loop_pending",
+      "detail": "Face, hair, prop ornament and cloth can vary between independently drawn poses. Inspect loop seam and the recorded unaligned foot differences at actual speed before adopting."
+    },
+    {
+      "id": "native_cast_stance_spread_visible",
+      "detail": "Observed intensify/release viewer-left sole near x340/335 versus master410; viewer-right near815/805 versus master785. Native stance expands around65-75px on the left during the generated coiling/release. No per-frame alignment hides this change; inspect support sliding and stance continuity at actual speed before adopting."
+    },
+    {
+      "id": "cast_expression_variation_visible",
+      "detail": "Gather/intensify/release/follow drawings use an open-mouth smile despite the written closed/firm mouth target. Identity and hand ownership are retained; expression continuity remains a visual-review item."
+    }
+  ],
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

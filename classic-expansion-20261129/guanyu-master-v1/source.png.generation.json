@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "entityId": "classic-sanguo-guanyu",
+  "name": "关羽",
+  "file": "source.png",
+  "sha256": "53291fe8b3a49a31d49c4771a4347318b173aa89edd49069eba10ee8dabcb717",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityReason": "Host-managed; no actual model or quality disclosed",
+  "recordedAt": "2026-11-30T04:41:08.568773+00:00",
+  "exactGenerationTimeDisclosed": false,
+  "attempts": [
+    {
+      "attempt": 1,
+      "startedAt": "2026-11-30T04:37:34.428Z",
+      "completedAt": "2026-11-30T04:38:46.681Z",
+      "status": "succeeded",
+      "tool": "image_gen.imagegen",
+      "resultKeys": [
+        "image_url",
+        "output_hint"
+      ],
+      "route": "builtin",
+      "actualModel": null,
+      "actualQuality": null,
+      "disclosure": "The built-in tool did not expose actual model or quality.",
+      "output_hint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22abb-73c8-7973-b435-78397e909286 as C:\\Users\\luyua\\.codex\\generated_images\\01a22abb-73c8-7973-b435-78397e909286\\exec-3d50fe5e-b237-4e08-9d1d-ab595b79eeda.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22abb-73c8-7973-b435-78397e909286\\exec-3d50fe5e-b237-4e08-9d1d-ab595b79eeda.png",
+      "sourceCopy": "source.png",
+      "imageUrlEmbedded": false,
+      "fallbackUsed": false
+    }
+  ],
+  "submittedParameters": {
+    "prompt": "Use-case: stylized-concept.\nROLE/PURPOSE: Generate ONE original full-body static character master for the existing Chinese Daoist chibi fantasy card game. This is a new character Guan Yu (关羽) from classical Three Kingdoms literature, adapted into the project's rounded Daoist Q-version visual world.\nREFERENCE INPUT ROLES: Image 1 (hero-01/master.png) is the approved project style reference: rounded large-head chibi anatomy, softly painted silk, warm-gold trims, jade ornaments, clean cutout edges, polished illustration. Image 2 (collectible-f02-minion-01/master.png) is the approved companion reference for expressive Q proportions, jade-green / ivory / red accent balance, compact clothing detail and the same painted finish. Use these only for the project's proportions and rendering/material language; do not copy either reference character's identity, pose, hairstyle, sword, brush or paper.\nSUBJECT/IDENTITY: One heroic but adorable adult Guan Yu with a broad warm copper-red face, distinct arched black brows and calm almond eyes, a long lustrous flowing black beard with clear separate moustache, black hair mostly under an original soft emerald scholar-warrior headwrap. His face and long beard must remain immediately recognizable, while retaining a huge rounded head and short stocky body. Gentle dignified expression, compact strong stance.\nCOSTUME / DAOIST ADAPTATION: Emerald/jade green layered Daoist warrior robe over an ivory inner layer, restrained warm-gold cloud-scroll trim, a small asymmetric shoulder guard and simple bronze-gold wrist guards, jade disc belt buckle, a single muted red tassel, sturdy dark-green rounded boots. Original tailored cloud-pattern cloth design, soft tactile brush-painted silk and warm softly shaded metal, no highly realistic battle armor, no excessively complicated ornaments.\nSIGNATURE PROP: ONE original Green Dragon Crescent Blade / 青龙偃月刀, a polearm with a broad curved cool-jade steel blade, a simple sculpted dragon-head socket, one continuous dark teal wooden shaft and a small gold end cap. The character's right hand grips the shaft securely with anatomically coherent fingers. Hold the polearm mostly vertical at his side with its complete blade and entire shaft visible and ample separation from the beard; the other hand rests calmly on the belt. Blade socket and shaft must connect naturally. Scale the complete weapon to fit safely within the canvas.\nVIEW / COMPOSITION: Full body, front three-quarter view, face toward viewer, both boots visible, planted feet, centered and balanced. Match the rounded 2.8-head-tall chibi body system of the references; favor large simple facial shapes and an immediately readable silhouette at 256px. Headwrap, beard tip, sleeves, hands, both boots and all polearm parts must fit entirely inside the image with generous transparent margins on all four edges (at least 6%).\nLIGHT / FINISH: Same warm upper-left soft illumination and refined hand-painted 2D game illustration finish as the references. Deep green, ivory, warm gold, jade and restrained red; clean confident fine contour, softly modeled rounded forms, clear cloth folds, controlled small details.\nTECHNICAL OUTPUT: One single isolated character master on a genuinely transparent RGBA background, square canvas, ideally native 1254 x 1254. No background fill, no checkerboard baked into the pixels, no scene, no ground, no cast shadow plate, no pedestal, no base or disc. No collage or character sheet.\nEXCLUDE: text, labels, lettering, logos, watermarks, UI, border, cropped tips, duplicated limbs, extra fingers, floating weapon parts, companions, extra weapons, realistic adult proportions, photographic rendering, hard plastic 3D. Do not use any illustration, design, costume, face or reference from the video game Romance of the Three Kingdoms XI / 三国志11. The character design must be an original classical-literature Daoist chibi interpretation.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-01\\master.png",
+      "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-f02-minion-01\\master.png"
+    ],
+    "transparent_background": true
+  },
+  "promptFile": "prompt.txt",
+  "referencesFile": "references.json",
+  "references": [
+    {
+      "path": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-01\\master.png",
+      "purpose": "已验收项目英雄：圆润Q版比例、柔和笔触、玉绿/象牙白/暖金材质、衣褶与边缘；不复制身份/姿势/武器。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the imagegen call.",
+      "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39"
+    },
+    {
+      "path": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-f02-minion-01\\master.png",
+      "purpose": "已验收同类灵侍：Q版表情、配色平衡、玉石/丝绸/金属质感及细节密度；不复制笔、纸或人物身份。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the imagegen call.",
+      "sha256": "6710ce46b3f334dbd5352b45dbc28901f9899e97974d6f9e22ea6b3a2ea7f3ee"
+    }
+  ],
+  "originalNativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "pngMetadataKeys": [],
+  "pngChunkNames": [
+    "IHDR",
+    "caBX",
+    "IDAT",
+    "IEND"
+  ],
+  "sourceByteIdenticalToToolOutput": true,
+  "embeddedProvenance": "Native source is kept byte-identical, including original PNG chunks. Padded derivative does not claim original credentials.",
+  "outputKind": "generated_original_static_character_master_candidate",
+  "artAcceptance": "pending_user_review",
+  "userReview": null,
+  "unityValidation": "not_started",
+  "inputRecordHashes": {
+    "prompt.txt": "6dc14d28e393fe0eb07b509ae23378ea0f92979664a7009ede3db546e93ae917",
+    "invocation.json": "ff5a6e784ca5e7d1b0b0ff207400f75eda65059ece342871cbfe43bafa974425",
+    "references.json": "78633f5dea037709b6129f68febab9c4f8bed9500719fbfd20531a29091c2e6b",
+    "references.md": "9a25aff9624def8c14dc95f378c43dddd8a406086ced5e3a9f0362bfdc6e5739",
+    "generation-receipt.json": "6d6920709560406e2b03de35be0ee287e571da50b238566ce6dc0b2b9423b0fb"
+  }
+}

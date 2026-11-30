@@ -1,0 +1,57 @@
+{
+  "actions": [
+    {
+      "id": "anim-hero-02-portrait-attack",
+      "entityId": "hero-02",
+      "actionId": "attack",
+      "manifest": "delivery/animations/hero-02/front3q/attack/animation.json",
+      "animation": "delivery/animations/hero-02/front3q/attack/animation.json",
+      "animationSha256": "53f52580793a0d32a31af8ea1707fcda4f5220e55d9a5871446ee951b230eabb",
+      "file": "delivery/animations/hero-02/front3q/attack/atlas.png",
+      "sha256": "db65e2c65f0233d9048c4c5cf283f0ff216a7866e01ccc693b5e8d0d4f20e2a2",
+      "qaRecord": "qa/continuation-20261127/hero-02-attack-candidate.json",
+      "previews": [
+        "delivery/animations/hero-02/front3q/attack/previews/attack-light-512.gif",
+        "delivery/animations/hero-02/front3q/attack/previews/attack-light-128.gif",
+        "delivery/animations/hero-02/front3q/attack/previews/attack-dark-512.gif",
+        "delivery/animations/hero-02/front3q/attack/previews/attack-dark-128.gif",
+        "delivery/animations/hero-02/front3q/attack/previews/contact-light-dark.png",
+        "delivery/animations/hero-02/front3q/attack/previews/index.html"
+      ],
+      "playbackPreview": "delivery/animations/hero-02/front3q/attack/previews/attack-light-512.gif",
+      "contactSheet": "delivery/animations/hero-02/front3q/attack/previews/contact-light-dark.png",
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "events": [
+        {
+          "name": "hit",
+          "atMs": 240
+        }
+      ],
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "loop": false,
+      "unityValidation": "not_started"
+    }
+  ],
+  "recordedAt": "2026-11-30T05:43:56.840052+00:00",
+  "entityId": "hero-02",
+  "artAcceptance": "candidate_pending_user_review",
+  "scope": "Only hero02 ordinary-weapon attack candidate; independent list, no shared acceptance mutation",
+  "newImagesGeneratedByPackager": 0,
+  "sharedInventoryModified": false,
+  "actionContractModified": false
+}

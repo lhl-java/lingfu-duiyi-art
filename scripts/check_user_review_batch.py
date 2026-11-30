@@ -177,10 +177,29 @@ def main():
                 raise ValueError(f"User approval does not bind the exact current variant: {variant['id']}")
     old_actions = {a["id"]: a for a in baseline_contract["actions"]}
     newly_human_approved_actions=[]
-    if len(contract["actions"]) != len(old_actions):
-        raise ValueError("Action contract scope changed")
+    scope_additions = {}
+    current_action_ids = {a['id'] for a in contract['actions']}
+    if len(current_action_ids) != len(contract['actions']):
+        raise ValueError('Duplicate action contract IDs')
+    if current_action_ids != set(old_actions):
+        application = read('records/continuation-20261127/classic-expansion-contract-application.json')
+        if sha(application['patch']) != application['patchSha256']:
+            raise ValueError('Authorized scope patch changed')
+        patch = read(application['patch'])
+        authorization = read(patch['authority']['authorizationRecord'])
+        if (patch['scopeGroupId'] != 'classic-literature-01'
+                or authorization.get('userQuote') != '追加独立角色组，保留已通过的81位'
+                or authorization.get('source') != 'actual_user_reply_in_current_chat'
+                or authorization.get('artApprovalGranted') is not False):
+            raise ValueError('New action scope lacks the exact real user roster authorization')
+        appended = {op['value']['id']: op['value'] for document in patch['documents']
+            if document['path'] == 'animations/action-contract.json'
+            for op in document['operations'] if op['op'] == 'add' and op['path'] == '/actions/-'}
+        scope_additions = {key: value for key, value in appended.items() if key not in old_actions}
+        if len(appended) != 45 or current_action_ids != set(old_actions) | set(scope_additions):
+            raise ValueError('Action contract differs from the exact authorized appended scope')
     for action in contract["actions"]:
-        prior = old_actions[action["id"]]
+        prior = old_actions.get(action["id"], scope_additions.get(action["id"]))
         completion_keys=('acceptanceStatus','actualFrames','actualDurationMs','actualAnchor')
         changed=any(action.get(key)!=prior.get(key) for key in completion_keys)
         if str(prior.get('acceptanceStatus','')).startswith('passed_'):
@@ -257,7 +276,20 @@ def main():
         if sha(entry["file"]) != entry["sha256"] or variant["artAcceptance"] == "accepted":
             raise ValueError("Pending UI hash/status mismatch")
         with Image.open(within(entry["file"])) as image:
-            image.verify()
+            image.load()
+            if variant.get('mode') and variant['mode']!=image.mode:
+                raise ValueError('UI inventory mode differs from actual full-screen pixels')
+            if variant.get('actualCanvas') and variant['actualCanvas']!=list(image.size):
+                raise ValueError('UI inventory canvas differs from actual full-screen pixels')
+        processing_name=entry.get('processingRecord')
+        if processing_name:
+            process=read(processing_name)
+            if process['sha256']!=entry['sha256'] or process['file']!=entry['file']:
+                raise ValueError('UI composition processing record changed')
+            for reference in [*process.get('derivedFrom',[]),*process.get('references',[])]:
+                if sha(reference['path'])!=reference['sha256']: raise ValueError('UI composition input changed')
+            if process.get('layoutSha256') and sha(process['layout'])!=process['layoutSha256']:
+                raise ValueError('UI composition layout changed')
     media_checks = {key: [check_animation(entry) for entry in batch.get(key, [])] for key in ("actions", "fx", "boards", "props")}
     for category in ('actions', 'fx', 'boards', 'props'):
         for entry in batch.get(category, []):
@@ -268,6 +300,7 @@ def main():
         candidateMastersChecked=checked, uiStateFilesChecked=len(batch.get("uiStates", [])), mediaChecks=media_checks,
         errors=[], warnings=warnings, historicalAcceptedVariantIdsPreserved=len(historical), newlyUserApprovedVariantIds=newly_user_approved,
         totalAcceptedVariants=len(accepted), actionContractCount=len(contract["actions"]),
+        authorizedAppendedActionIds=sorted(scope_additions),
         actionCompletionPropertiesUnchanged=not newly_human_approved_actions, historicalAcceptedActionCompletionPreserved=True,
         newlyHumanApprovedActions=newly_human_approved_actions,
         computerUseUsed=False, userVisualReviewStatus="pending", allGameArtComplete=False))

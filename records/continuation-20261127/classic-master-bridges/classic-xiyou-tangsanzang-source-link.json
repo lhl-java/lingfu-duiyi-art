@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "entityId": "classic-xiyou-tangsanzang",
+  "scopeGroupId": "classic-literature-01",
+  "operation": "original_generation_metadata_path_normalization_only",
+  "file": "classic-expansion-20261129/tangsanzang-master-v1/source.png",
+  "sha256": "8a47a66aefd1746a3dac772b04216c97f5c1889a76eb46a7b798245c75cdec58",
+  "prompt": "classic-expansion-20261129/tangsanzang-master-v1/prompt.txt",
+  "promptFile": "classic-expansion-20261129/tangsanzang-master-v1/prompt.txt",
+  "promptSha256": "52897f51444b9174718d34f7e58b26ca037c28e12d6479b7b56d40ef37a4693c",
+  "references": [
+    {
+      "path": "classic-expansion-20261129/tangsanzang-master-v1/source-v1.png",
+      "purpose": "本角色未验收v1编辑目标：保留慈和青年面部、佛门法冠、袈裟、锡杖、手势与祈祷珠；仅用AI编辑移除头后不需要的光晕，不把v1当已通过参考。",
+      "role": "edit_target",
+      "acceptanceStatus": "unaccepted_superseded_initial_candidate",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the targeted imagegen edit call.",
+      "sha256": "6713790068446f6d9b56c62b124cd122eb66b0bcab51c890c1c5bc0bc200e227",
+      "generationRecord": "classic-expansion-20261129/tangsanzang-master-v1/source-v1.png.generation.json",
+      "generationRecordSha256": "55d87716d329ac8db5175c1c94c838caad0705ed378fe7d98ef4bebb142cf1e9",
+      "approvedProjectMasterVerified": false
+    },
+    {
+      "path": "delivery/characters/hero-01/master.png",
+      "purpose": "已验收项目英雄：透明切边、软绘材质及Q版比例支持；不复制人脸、发型、道袍、剑或道士职业。",
+      "role": "approved_style_reference",
+      "acceptanceStatus": "accepted",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the targeted imagegen edit call.",
+      "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39",
+      "approvedProjectMasterVerified": true
+    }
+  ],
+  "originalGenerationRecord": "classic-expansion-20261129/tangsanzang-master-v1/source.png.generation.json",
+  "originalGenerationRecordSha256": "6131620809bdd1f61f3ede79c5919d545c78dab51a4f4a306a4410925e8f9d6f",
+  "originalPackageManifest": "classic-expansion-20261129/tangsanzang-master-v1/package-manifest.json",
+  "originalPackageManifestSha256": "ab44cf4268f73be1d6791b04d5856db4d18ebce051a367e05ead86e9be7ac56a",
+  "originalReferencesRecord": "classic-expansion-20261129/tangsanzang-master-v1/references.json",
+  "originalReferencesRecordSha256": "d6d3176ab79cb44adfd78787ed7d813f7fcf626c66e534f5398eae809cbff9f0",
+  "originalInvocation": "classic-expansion-20261129/tangsanzang-master-v1/invocation.json",
+  "originalInvocationSha256": "a1fc5fa11f33b81ea0261d2d2b73b6ee1e0710a8683af90452c189ec09b5e4ff",
+  "originalReceipt": "classic-expansion-20261129/tangsanzang-master-v1/generation-receipt.json",
+  "originalReceiptSha256": "3db9714b9ac1d00c3af848d14b6579a9abea3e098a4a36b906f02904ded80ff4",
+  "originalNativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityReason": "Host-managed; no actual model or quality disclosed",
+  "generationRecordedAt": "2026-11-30T05:02:34.666508+00:00",
+  "normalizedAt": "2026-11-30T05:23:02.388260+00:00",
+  "artAcceptance": "pending_user_review",
+  "userVisualReviewStatus": "pending",
+  "unityValidation": "not_started",
+  "note": "A path bridge to original metadata, not another generation. Submitted parameters and complete edit history remain bound by original-record SHA.",
+  "priorGenerationRecords": [
+    {
+      "path": "classic-expansion-20261129/tangsanzang-master-v1/source-v1.png.generation.json",
+      "sha256": "55d87716d329ac8db5175c1c94c838caad0705ed378fe7d98ef4bebb142cf1e9",
+      "source": "classic-expansion-20261129/tangsanzang-master-v1/source-v1.png",
+      "sourceSha256": "6713790068446f6d9b56c62b124cd122eb66b0bcab51c890c1c5bc0bc200e227",
+      "status": "unaccepted_superseded_initial_candidate"
+    }
+  ]
+}

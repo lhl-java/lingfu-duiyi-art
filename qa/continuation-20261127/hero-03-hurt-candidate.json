@@ -1,0 +1,145 @@
+{
+  "entityId": "hero-03",
+  "entityName": "胡百草",
+  "actionId": "hurt",
+  "id": "anim-hero-03-portrait-hurt",
+  "recordedAt": "2026-11-29T14:50:41.269620+00:00",
+  "animation": "delivery/animations/hero-03/front3q/hurt/animation.json",
+  "animationSha256": "7cc839edef4202e3a9f97c674205a2236e3d19a77a7cd62a5a130b4d7520a029",
+  "artAcceptance": "candidate_pending_user_review",
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "internalChecksOnly": true,
+  "sourceCount": 4,
+  "frameCount": 4,
+  "durationsMs": [
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 400,
+  "loop": false,
+  "contactSheet": "delivery/animations/hero-03/front3q/hurt/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/hero-03/front3q/hurt/previews/hurt-light-512.gif",
+  "previews": [
+    "delivery/animations/hero-03/front3q/hurt/previews/hurt-light-512.gif",
+    "delivery/animations/hero-03/front3q/hurt/previews/hurt-light-128.gif",
+    "delivery/animations/hero-03/front3q/hurt/previews/hurt-dark-512.gif",
+    "delivery/animations/hero-03/front3q/hurt/previews/hurt-dark-128.gif",
+    "delivery/animations/hero-03/front3q/hurt/previews/contact-light-dark.png",
+    "delivery/animations/hero-03/front3q/hurt/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/hero-03/front3q/hurt/previews/hurt-light-512.gif",
+      "sha256": "a79f676e434c9b69d76f0bf0852651007f91c1588cafb0f87840c4c8fc7b9b69",
+      "canvas": [
+        512,
+        512
+      ],
+      "frames": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/hero-03/front3q/hurt/previews/hurt-light-128.gif",
+      "sha256": "9624cb82328e6e68aa019976941e6e7bc95e42c1bf03481459fd125b855a3dce",
+      "canvas": [
+        128,
+        128
+      ],
+      "frames": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/hero-03/front3q/hurt/previews/hurt-dark-512.gif",
+      "sha256": "44e366d7cd67929e6272c4d193b94277a7fcc14350da779c27b547292648b870",
+      "canvas": [
+        512,
+        512
+      ],
+      "frames": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/hero-03/front3q/hurt/previews/hurt-dark-128.gif",
+      "sha256": "142cf4976198bf59035083a18ecbe27eebe15c08ceb7811e772a62e12a17128f",
+      "canvas": [
+        128,
+        128
+      ],
+      "frames": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "registrationObservation": "qa/continuation-20261127/hero-03-hurt-registration.json",
+  "technicalChecks": {
+    "distinctActualGeneratedSources": true,
+    "allReferenceAndPromptHashesVerified": true,
+    "native1254RGBA": true,
+    "uniform45pxPaddingNoScale": true,
+    "atlasSlicesByteIdentical": true,
+    "exactGifTiming": true,
+    "visibleSourceMarginsAtLeast4px": true
+  },
+  "warnings": [
+    "Frame1: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Frame1: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+    "Frame2: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Frame2: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+    "Frame3: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Frame3: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+    "Frame4: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Frame4: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+    {
+      "id": "manual_root_pending_user_review",
+      "detail": "Root[645,1250] is a manual hero03 support suggestion; native sole locations vary between independently drawn frames. User actual-speed review and Unity validation remain pending."
+    },
+    {
+      "id": "independent_drawing_detail_and_loop_pending",
+      "detail": "Face, hair, prop ornament and cloth can vary between independently drawn poses. Inspect loop seam and the recorded unaligned foot differences at actual speed before adopting."
+    },
+    {
+      "id": "native_hurt_support_drift_visible",
+      "detail": "Observed recoil soles are around x360 and745 versus master410 and785; brace left sole around365,y1225. These approximate40-50px native support differences are retained, not aligned or concealed. User must inspect foot sliding during actual-speed hurt playback."
+    },
+    "Atlas uses fixed untrimmed frames and16px gaps without edge extrusion; Unity filtering/compression remains unverified."
+  ],
+  "visualReview": "File observations only; user actual-speed and visual review pending. No GUI automation used.",
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "unityValidation": "not_started",
+  "allGameArtComplete": false
+}

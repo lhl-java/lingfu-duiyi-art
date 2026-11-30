@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 1,
+  "entityId": "hero-02",
+  "actionId": "attack",
+  "recordedAt": "2026-11-30T05:43:50.729Z",
+  "masterFile": "delivery/characters/hero-02/master.png",
+  "masterSha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+  "nativeIdentityMaster": "art/characters/hero-02-master-v1.png",
+  "method": "Assistant actually opened the native identity master and all six attack source PNGs, plus a native1:1 boot crop with absolute50px coordinate grid using tools.view_image. Sole and waist-clasp proxy points below are manual approximate observations; no alpha bbox was used as a foot or body-center detector.",
+  "measurementImage": "qa/continuation-20261127/hero-02-attack-feet-measurement.png",
+  "measurementImageSha256": "1527df530d48e85761cc0e279a636b4568fa585462f2a8ef5aacf9b83a14e2fc",
+  "measurementCropRect": [
+    0,
+    1000,
+    1254,
+    254
+  ],
+  "measurementPixelScale": 1,
+  "coordinateOrigin": "top-left",
+  "units": "pixels",
+  "sourceCanvas": [
+    1254,
+    1254
+  ],
+  "sourceAnchorTopLeft": [
+    605,
+    1210
+  ],
+  "sourceRootSuggested": [
+    605,
+    1210
+  ],
+  "anchorTopLeft": [
+    650,
+    1255
+  ],
+  "anchorMeaning": "Suggested support-center root from the current attack ready/recover/guard manual sole observations, near source x600..610/y1205..1215. Same-entity idle/enter roots are comparison references only; this root records the actual current stance and applies no image alignment.",
+  "sourceToOutputOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "perFrameRegistrationShift": [
+    0,
+    0
+  ],
+  "perFrameBboxFit": false,
+  "perFrameRescaling": false,
+  "sameEntityRootReferences": [
+    {
+      "file": "qa/continuation-20261127/hero-02-idle-registration.json",
+      "sourceRoot": [
+        645,
+        1205
+      ],
+      "outputRoot": [
+        690,
+        1250
+      ],
+      "chosenOutputRootDelta": [
+        -40,
+        5
+      ]
+    },
+    {
+      "file": "qa/continuation-20261127/hero-02-enter-registration.json",
+      "sourceRoot": [
+        645,
+        1215
+      ],
+      "outputRoot": [
+        690,
+        1260
+      ],
+      "chosenOutputRootDelta": [
+        -40,
+        -5
+      ]
+    }
+  ],
+  "approximateManualSolePoints": [
+    {
+      "image": "native master",
+      "viewerLeftSole": [
+        473,
+        1210
+      ],
+      "viewerRightSole": [
+        825,
+        1198
+      ],
+      "measurementUncertaintyPixels": 12
+    },
+    {
+      "image": "attack frame-01 ready",
+      "viewerLeftSole": [
+        410,
+        1215
+      ],
+      "viewerRightSole": [
+        805,
+        1203
+      ],
+      "measurementUncertaintyPixels": 12
+    },
+    {
+      "image": "attack frame-02 windup",
+      "viewerLeftSole": [
+        350,
+        1218
+      ],
+      "viewerRightSole": [
+        840,
+        1210
+      ],
+      "measurementUncertaintyPixels": 12
+    },
+    {
+      "image": "attack frame-03 impact",
+      "viewerLeftSole": [
+        180,
+        1190
+      ],
+      "viewerRightSole": [
+        785,
+        1207
+      ],
+      "measurementUncertaintyPixels": 12
+    },
+    {
+      "image": "attack frame-04 followthrough",
+      "viewerLeftSole": [
+        225,
+        1217
+      ],
+      "viewerRightSole": [
+        780,
+        1218
+      ],
+      "measurementUncertaintyPixels": 12
+    },
+    {
+      "image": "attack frame-05 recover",
+      "viewerLeftSole": [
+        400,
+        1208
+      ],
+      "viewerRightSole": [
+        785,
+        1198
+      ],
+      "measurementUncertaintyPixels": 12
+    },
+    {
+      "image": "attack frame-06 guard",
+      "viewerLeftSole": [
+        400,
+        1212
+      ],
+      "viewerRightSole": [
+        805,
+        1202
+      ],
+      "measurementUncertaintyPixels": 12
+    }
+  ],
+  "approximateManualBodyCenters": {
+    "landmark": "Visible jade waist-clasp center as an explicit torso-center proxy, not a silhouette bounding-box center or physical center-of-mass measurement.",
+    "measurementUncertaintyPixels": 20,
+    "points": [
+      {
+        "image": "native master",
+        "sourceXY": [
+          705,
+          718
+        ]
+      },
+      {
+        "image": "attack frame-01 ready",
+        "sourceXY": [
+          678,
+          721
+        ]
+      },
+      {
+        "image": "attack frame-02 windup",
+        "sourceXY": [
+          785,
+          760
+        ]
+      },
+      {
+        "image": "attack frame-03 impact",
+        "sourceXY": [
+          500,
+          763
+        ]
+      },
+      {
+        "image": "attack frame-04 followthrough",
+        "sourceXY": [
+          537,
+          747
+        ]
+      },
+      {
+        "image": "attack frame-05 recover",
+        "sourceXY": [
+          675,
+          715
+        ]
+      },
+      {
+        "image": "attack frame-06 guard",
+        "sourceXY": [
+          690,
+          718
+        ]
+      }
+    ]
+  },
+  "observations": [
+    "Current ready/recover/guard boot-support midpoint lies near source x600..610, left of the accepted master/idle support midpoint near645; the suggested root records this difference rather than moving the images.",
+    "Windup widens the stance moderately. Impact/followthrough spread the viewer-left boot to approximately x180/x225 versus ready x410, while the viewer-right boot stays nearer x780..840. These are actual generated pose changes, not a computed alignment.",
+    "Impact and followthrough also place the visible jade waist-clasp proxy around x500/x537 versus ready x678, so torso travel and body-volume continuity require whole-action human review.",
+    "All six sources visibly retain the screen-right/anatomical-left physical peach-wood ruyi and screen-left/anatomical-right pair of yellow talismans. No frame is a two-finger casting gesture.",
+    "Feet, wood ruyi, ribbons, sleeves and head remain complete in the inspected source images. Frame03 has alpha>8 margins[22,62,17,39] and frame04[36,44,23,28], narrower than the requested24px on some sides but inside the native canvas.",
+    "All images will retain sourceScale1, identical45px padding and perFrameTranslation[0,0]. The root is metadata only; no foot snapping, per-frame fitting, automatic baseline detection or body-center correction is applied."
+  ],
+  "warnings": [
+    {
+      "id": "manual_attack_root_pending_user_review",
+      "detail": "Suggested root source[605,1210]/output[650,1255] comes from current attack ready/recover/guard support observations; compared with same-entity idle/enter only, not copied or applied as an image snap. Manual sole uncertainty12px; Unity unverified."
+    },
+    {
+      "id": "attack_wide_stance_and_foot_travel_pending_user_review",
+      "frames": [
+        2,
+        3,
+        4
+      ],
+      "detail": "Manual viewer-left sole estimates move from ready x410 to windup350, impact180 and followthrough225; impact/followthrough are about230/185px left of ready. All displacement is preserved and requires actual640ms weight-transfer/foot-drift judgment."
+    },
+    {
+      "id": "attack_torso_travel_pending_user_review",
+      "frames": [
+        2,
+        3,
+        4
+      ],
+      "detail": "Manual jade-waist-clasp torso proxy goes from ready(678,721) to windup(785,760), impact(500,763), followthrough(537,747); large horizontal travel may read as a strike or unwanted body drift. No scale/translation conceals this."
+    },
+    {
+      "id": "attack_requested24px_clearance_not_fully_met",
+      "frames": [
+        3,
+        4
+      ],
+      "detail": "Native alpha>8 margins are frame03[22,62,17,39] and frame04[36,44,23,28]; some lateral margins are below requested24px. Complete artwork remains inside and is neither cropped nor shrunk."
+    },
+    {
+      "id": "attack_six_keypose_playback_pending_user_review",
+      "detail": "Six independent drawings with100/140/70/90/100/140ms and hit@240ms remain a candidate. Static observations and technical checks do not grant user art acceptance or runtime correctness."
+    }
+  ],
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}
+

@@ -1,0 +1,89 @@
+{
+  "actions": [
+    {
+      "id": "anim-collectible-f01-minion-02-portrait-hurt",
+      "entityId": "collectible-f01-minion-02",
+      "name": "青竹剑客 hurt",
+      "actionId": "hurt",
+      "animation": "delivery/animations/collectible-f01-minion-02/front3q/hurt/animation.json",
+      "qaRecord": "qa/continuation-20261127/collectible-f01-minion-02-hurt-candidate.json",
+      "previews": [
+        "delivery/animations/collectible-f01-minion-02/front3q/hurt/previews/hurt-light-512.gif",
+        "delivery/animations/collectible-f01-minion-02/front3q/hurt/previews/hurt-light-128.gif",
+        "delivery/animations/collectible-f01-minion-02/front3q/hurt/previews/hurt-dark-512.gif",
+        "delivery/animations/collectible-f01-minion-02/front3q/hurt/previews/hurt-dark-128.gif",
+        "delivery/animations/collectible-f01-minion-02/front3q/hurt/previews/contact-light-dark.png",
+        "delivery/animations/collectible-f01-minion-02/front3q/hurt/previews/index.html",
+        "delivery/animations/collectible-f01-minion-02/front3q/hurt/previews/contact-light-dark-128.png"
+      ],
+      "warnings": [
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 1,
+          "file": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-01-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 1,
+          "file": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-01-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 2,
+          "file": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-02-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 2,
+          "file": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-02-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 3,
+          "file": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v3.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 3,
+          "file": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v3.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 4,
+          "file": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-04-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 4,
+          "file": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-04-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+        },
+        {
+          "id": "manual_root_pending_user_review",
+          "detail": "Root[687,1256] is a manually observed same-entity suggestion checked against native boot-grid and idle; no per-frame snapping or correction."
+        },
+        {
+          "id": "peak_recoil_boot_drift_pending_user_review",
+          "frame": 2,
+          "detail": "Manual boot-grid shows viewer-right sole about50px left and13px lower than neutral; actual anatomy retained with zero per-frame translation/scale. Judge the400ms weight shift in playback."
+        },
+        {
+          "id": "hurt_pose_continuity_pending_user_review",
+          "detail": "Four independent key poses need human review at400ms and128px; unchanged generation pixels do not establish motion acceptance."
+        }
+      ],
+      "status": "candidate_pending_user_review"
+    }
+  ],
+  "sharedRegistrationRequiredByRoot": true,
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "userReviewConfirmed": false
+}

@@ -1,0 +1,307 @@
+{
+  "recordedAt": "2026-11-29T16:21:31.229216+00:00",
+  "page": "previews/continuation-20261127/action-overview-v2.html",
+  "pageSha256": "f26725cd335ff4cfae8850b117f32ec752f4450eac65a5a34cbf5dbef6dbb34f",
+  "actions": [
+    {
+      "id": "anim-hero-02-portrait-enter",
+      "entityId": "hero-02",
+      "actionId": "enter",
+      "manifest": "delivery/animations/hero-02/front3q/enter/animation.json",
+      "animation": "delivery/animations/hero-02/front3q/enter/animation.json",
+      "animationSha256": "0c6bbc0a6c813f0758545edd89530706f96ba20f8ace94b717ea903428bb8ea5",
+      "file": "delivery/animations/hero-02/front3q/enter/atlas.png",
+      "sha256": "2009c4296f6f0593b201e8ec8aa2b4ddeafbafca14e9e027a2ea4c96b3e00edf",
+      "qaRecord": "qa/continuation-20261127/hero-02-enter-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/animations/hero-02/front3q/enter/atlas.png",
+          "sha256": "2009c4296f6f0593b201e8ec8aa2b4ddeafbafca14e9e027a2ea4c96b3e00edf"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/enter/previews/enter-light-512.gif",
+          "sha256": "3105e333c2bcdce209ef93cba0eac7175853fb6b4aacd9bde414363a54349dd1"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/enter/previews/enter-light-128.gif",
+          "sha256": "4c5e2b7a8507a877210515b15849dab2ebe7d62d3ea3c14878e151321a8a6a7d"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/enter/previews/enter-dark-512.gif",
+          "sha256": "d3f6699b55252e735583681fd6ce2ab9aac85a06095e5f7e3aed69736e274090"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/enter/previews/enter-dark-128.gif",
+          "sha256": "472d58b9dc46e02ec940beb3921c545604fbf5c2eee44fb9e3c19764c8a89aef"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/enter/previews/contact-light-dark.png",
+          "sha256": "d7ff9fcf1c800771420512d08d20ebdf5e7450e5d9e6792dc3847bcbbe3e32d4"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/enter/previews/index.html",
+          "sha256": "d5fd1d16d453ad13b748a3f19b8ebfea13cc40368c6aa57b9c3aca7dc3a6b54e"
+        }
+      ],
+      "playbackPreview": "delivery/animations/hero-02/front3q/enter/previews/enter-light-512.gif",
+      "contactSheet": "delivery/animations/hero-02/front3q/enter/previews/contact-light-dark.png",
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        90,
+        100,
+        100,
+        110
+      ],
+      "totalDurationMs": 560,
+      "events": [
+        {
+          "name": "custom:reveal",
+          "atMs": 240
+        }
+      ],
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "loop": false,
+      "unityValidation": "not_started",
+      "batchDate": "20261127"
+    },
+    {
+      "id": "anim-hero-03-portrait-idle",
+      "name": "胡百草 待机",
+      "entityId": "hero-03",
+      "actionId": "idle",
+      "category": "character-action",
+      "animation": "delivery/animations/hero-03/front3q/idle/animation.json",
+      "qaRecord": "qa/continuation-20261127/hero-03-idle-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/animations/hero-03/front3q/idle/previews/idle-light-512.gif",
+          "sha256": "7ecfefd7f0910dcb43c66d9a1acabb76dac37ac61a297fb32444d2780a2d3e6b"
+        },
+        {
+          "file": "delivery/animations/hero-03/front3q/idle/previews/idle-light-128.gif",
+          "sha256": "560e59eaecd7761c3f65f23db07a590077db2583705cdd430499c3347fd5fd8b"
+        },
+        {
+          "file": "delivery/animations/hero-03/front3q/idle/previews/idle-dark-512.gif",
+          "sha256": "fe18341483a822aff94a93573b219d64fd5ffbbdb7393f4de0c9ae51766cf9fb"
+        },
+        {
+          "file": "delivery/animations/hero-03/front3q/idle/previews/idle-dark-128.gif",
+          "sha256": "79ad8b8247f0adc8afdb554802b34fa1bb06639b8ff8633992ca625671f4ba58"
+        },
+        {
+          "file": "delivery/animations/hero-03/front3q/idle/previews/contact-light-dark.png",
+          "sha256": "8e45739c051a90e6954c2032d050aed56f41e378e4474ab0daf88495adbc0730"
+        },
+        {
+          "file": "delivery/animations/hero-03/front3q/idle/previews/index.html",
+          "sha256": "5a130b377d4f0151f8a4e4a6beff33ccf370eed2df7507e6149db8bc2e75ee24"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "frameCount": 4,
+      "totalDurationMs": 1600,
+      "warnings": [
+        "Frame1: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame1: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+        "Frame2: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame2: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+        "Frame3: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame3: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+        "Frame4: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame4: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+        {
+          "id": "manual_root_pending_user_review",
+          "detail": "Root[645,1250] is a manual hero03 support suggestion; native sole locations vary between independently drawn frames. User actual-speed review and Unity validation remain pending."
+        },
+        {
+          "id": "independent_drawing_detail_and_loop_pending",
+          "detail": "Face, hair, prop ornament and cloth can vary between independently drawn poses. Inspect loop seam and the recorded unaligned foot differences at actual speed before adopting."
+        },
+        "Atlas uses fixed untrimmed frames and16px gaps without edge extrusion; Unity filtering/compression remains unverified."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "221b5a4e58c5895d7b500bac48a72241e396f9d0aec78056e1a846b3011cf225",
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "loop": true
+    },
+    {
+      "id": "anim-hero-03-portrait-hurt",
+      "name": "胡百草 受击",
+      "entityId": "hero-03",
+      "actionId": "hurt",
+      "category": "character-action",
+      "animation": "delivery/animations/hero-03/front3q/hurt/animation.json",
+      "qaRecord": "qa/continuation-20261127/hero-03-hurt-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/animations/hero-03/front3q/hurt/previews/hurt-light-512.gif",
+          "sha256": "a79f676e434c9b69d76f0bf0852651007f91c1588cafb0f87840c4c8fc7b9b69"
+        },
+        {
+          "file": "delivery/animations/hero-03/front3q/hurt/previews/hurt-light-128.gif",
+          "sha256": "9624cb82328e6e68aa019976941e6e7bc95e42c1bf03481459fd125b855a3dce"
+        },
+        {
+          "file": "delivery/animations/hero-03/front3q/hurt/previews/hurt-dark-512.gif",
+          "sha256": "44e366d7cd67929e6272c4d193b94277a7fcc14350da779c27b547292648b870"
+        },
+        {
+          "file": "delivery/animations/hero-03/front3q/hurt/previews/hurt-dark-128.gif",
+          "sha256": "142cf4976198bf59035083a18ecbe27eebe15c08ceb7811e772a62e12a17128f"
+        },
+        {
+          "file": "delivery/animations/hero-03/front3q/hurt/previews/contact-light-dark.png",
+          "sha256": "f5e3338c244f14b6418fa463e5c2a3b91da0d3cd507503e23d31927484e94701"
+        },
+        {
+          "file": "delivery/animations/hero-03/front3q/hurt/previews/index.html",
+          "sha256": "430c2e2ddf15f755a0debad2bed057f5b79c2805eb5ccf85310ff3a858a5435e"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "frameCount": 4,
+      "totalDurationMs": 400,
+      "warnings": [
+        "Frame1: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame1: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+        "Frame2: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame2: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+        "Frame3: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame3: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+        "Frame4: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame4: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+        {
+          "id": "manual_root_pending_user_review",
+          "detail": "Root[645,1250] is a manual hero03 support suggestion; native sole locations vary between independently drawn frames. User actual-speed review and Unity validation remain pending."
+        },
+        {
+          "id": "independent_drawing_detail_and_loop_pending",
+          "detail": "Face, hair, prop ornament and cloth can vary between independently drawn poses. Inspect loop seam and the recorded unaligned foot differences at actual speed before adopting."
+        },
+        {
+          "id": "native_hurt_support_drift_visible",
+          "detail": "Observed recoil soles are around x360 and745 versus master410 and785; brace left sole around365,y1225. These approximate40-50px native support differences are retained, not aligned or concealed. User must inspect foot sliding during actual-speed hurt playback."
+        },
+        "Atlas uses fixed untrimmed frames and16px gaps without edge extrusion; Unity filtering/compression remains unverified."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "7cc839edef4202e3a9f97c674205a2236e3d19a77a7cd62a5a130b4d7520a029",
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "loop": false
+    },
+    {
+      "id": "anim-hero-03-portrait-cast",
+      "name": "胡百草 施法",
+      "entityId": "hero-03",
+      "actionId": "cast",
+      "category": "character-action",
+      "animation": "delivery/animations/hero-03/front3q/cast/animation.json",
+      "qaRecord": "qa/continuation-20261127/hero-03-cast-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/animations/hero-03/front3q/cast/previews/cast-light-512.gif",
+          "sha256": "0c50d2d94c3f0f1d6db21fb3a9494ddf2a638d24d63ce8cf39bd958fbc8818c3"
+        },
+        {
+          "file": "delivery/animations/hero-03/front3q/cast/previews/cast-light-128.gif",
+          "sha256": "89d75483f421ea394b158cb89d03044d0f47be8e643bf5f86368d44007885191"
+        },
+        {
+          "file": "delivery/animations/hero-03/front3q/cast/previews/cast-dark-512.gif",
+          "sha256": "15cc8f4c935534bf99960c6e8ff5f75ee4c48054bed26f16b52beb301d0efa98"
+        },
+        {
+          "file": "delivery/animations/hero-03/front3q/cast/previews/cast-dark-128.gif",
+          "sha256": "242bcc56d5a9d1529eaccb372512ba55e03e0872594e681cea80ded8a145c783"
+        },
+        {
+          "file": "delivery/animations/hero-03/front3q/cast/previews/contact-light-dark.png",
+          "sha256": "28e0e8e3c84c1a3b0c64d06e8d7bd0a8a25d2b512932f9b81027d31b87b0bd86"
+        },
+        {
+          "file": "delivery/animations/hero-03/front3q/cast/previews/index.html",
+          "sha256": "bdd89053e174b8e54431616e1e4db37e2401713105a09be2f02ec3293be6114f"
+        }
+      ],
+      "status": "candidate_pending_user_review",
+      "frameCount": 6,
+      "totalDurationMs": 720,
+      "warnings": [
+        "Frame1: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame1: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+        "Frame2: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame2: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+        "Frame3: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame3: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+        "Frame4: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame4: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+        "Frame5: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        "Frame5: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+        "Frame6: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+        {
+          "id": "manual_root_pending_user_review",
+          "detail": "Root[645,1250] is a manual hero03 support suggestion; native sole locations vary between independently drawn frames. User actual-speed review and Unity validation remain pending."
+        },
+        {
+          "id": "independent_drawing_detail_and_loop_pending",
+          "detail": "Face, hair, prop ornament and cloth can vary between independently drawn poses. Inspect loop seam and the recorded unaligned foot differences at actual speed before adopting."
+        },
+        {
+          "id": "native_cast_stance_spread_visible",
+          "detail": "Observed intensify/release viewer-left sole near x340/335 versus master410; viewer-right near815/805 versus master785. Native stance expands around65-75px on the left during the generated coiling/release. No per-frame alignment hides this change; inspect support sliding and stance continuity at actual speed before adopting."
+        },
+        {
+          "id": "cast_expression_variation_visible",
+          "detail": "Gather/intensify/release/follow drawings use an open-mouth smile despite the written closed/firm mouth target. Identity and hand ownership are retained; expression continuity remains a visual-review item."
+        },
+        "Atlas uses fixed untrimmed frames and16px gaps without edge extrusion; Unity filtering/compression remains unverified."
+      ],
+      "batchDate": "20261127",
+      "animationSha256": "56f70ad98dc65ed166f2cf7183a790f0042fbd17bfc1a9f12dcd10659c2d0363",
+      "durationsMs": [
+        100,
+        120,
+        100,
+        90,
+        140,
+        170
+      ],
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "loop": false
+    }
+  ],
+  "count": 4,
+  "userReviewStatus": "pending",
+  "scope": "Only these complete character-motion packages, no board/UI/Unity acceptance.",
+  "allGameArtComplete": false
+}

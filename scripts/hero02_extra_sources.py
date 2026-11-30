@@ -138,6 +138,16 @@ def adopt(args):
     print(json.dumps({"adopted": frame["source"], "nativeCanvas": canvas, "sha256": data["sha256"], "visibleMargins": data["visibleMarginsLTRBPixels"]}, ensure_ascii=False))
 
 
+def failure(args):
+    path = f"{BASE}/hero02-extra-generation-failures.json"
+    record = read(path) if (ROOT / path).exists() else {"scope": "Built-in calls returning no image; never counted as generated", "failures": [], "fallbackApiUsed": False}
+    record["failures"].append({"job": args.job, "attempt": args.attempt, "requestObservedAt": args.started,
+                               "responseObservedAt": stamp(), "error": args.error, "returnedImage": False,
+                               "serviceCallId": None, "serviceCallIdEvidence": "No service call ID returned with connection error"})
+    write(path, record)
+    print(json.dumps({"recordedFailure": args.job, "attempt": args.attempt}))
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     subs = parser.add_subparsers(dest="command", required=True)
@@ -147,5 +157,10 @@ if __name__ == "__main__":
     adopter.add_argument("--returned", required=True)
     adopter.add_argument("--started", required=True)
     adopter.add_argument("--call-id", default=None)
+    failed = subs.add_parser("failure")
+    failed.add_argument("--job", required=True)
+    failed.add_argument("--attempt", type=int, required=True)
+    failed.add_argument("--started", required=True)
+    failed.add_argument("--error", required=True)
     args = parser.parse_args()
-    prepare() if args.command == "prepare" else adopt(args)
+    prepare() if args.command == "prepare" else adopt(args) if args.command == "adopt" else failure(args)

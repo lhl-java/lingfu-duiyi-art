@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "entityId": "classic-xiyou-tangsanzang",
+  "scopeGroupId": "classic-literature-01",
+  "outputFiles": [
+    "source.png",
+    "master.png"
+  ],
+  "referenceCollage": null,
+  "references": [
+    {
+      "path": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\tangsanzang-master-v1\\source-v1.png",
+      "purpose": "本角色未验收v1编辑目标：保留慈和青年面部、佛门法冠、袈裟、锡杖、手势与祈祷珠；仅用AI编辑移除头后不需要的光晕，不把v1当已通过参考。",
+      "role": "edit_target",
+      "acceptanceStatus": "unaccepted_superseded_initial_candidate",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the targeted imagegen edit call.",
+      "sha256": "6713790068446f6d9b56c62b124cd122eb66b0bcab51c890c1c5bc0bc200e227",
+      "generationRecord": "source-v1.png.generation.json",
+      "generationRecordSha256": "55d87716d329ac8db5175c1c94c838caad0705ed378fe7d98ef4bebb142cf1e9"
+    },
+    {
+      "path": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-01\\master.png",
+      "purpose": "已验收项目英雄：透明切边、软绘材质及Q版比例支持；不复制人脸、发型、道袍、剑或道士职业。",
+      "role": "approved_style_reference",
+      "acceptanceStatus": "accepted",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the targeted imagegen edit call.",
+      "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39"
+    }
+  ],
+  "originalIdentity": "古典西游唐僧：慈和青年僧人、袈裟、佛门法冠、锡杖；保持佛门身份，仅统一项目Q版比例与绘画材质。",
+  "excludedSource": "No 三国志11 / Romance of the Three Kingdoms XI or other modern game-exclusive image/design was used.",
+  "initialGenerationReferenceFile": "references-v1.json"
+}

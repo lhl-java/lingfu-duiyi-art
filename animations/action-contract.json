@@ -79,18 +79,20 @@
     "Unity import suggestions, not engine approval"
   ],
   "summary": {
-    "entities": 81,
+    "entities": 90,
     "heroes": 3,
     "tutorialEnemies": 6,
     "collectibleMinions": 60,
     "tokenMinions": 12,
     "viewsPerEntity": 1,
-    "actions": 411,
-    "completed": 11,
-    "accepted": 11,
+    "actions": 456,
+    "completed": 13,
+    "accepted": 13,
     "heroActions": 21,
     "tutorialEnemyActions": 30,
-    "minionAndTokenActions": 360
+    "minionAndTokenActions": 360,
+    "classicCharacters": 9,
+    "classicCharacterActions": 45
   },
   "entities": [
     {
@@ -4694,6 +4696,447 @@
       },
       "internalIdentityObservations": "以关联卡图中的身份为参考，独立完整透明母图尚未制作；全身细节须在母图阶段确认。",
       "identityEvidence": "qa/continuation-20261127/token-12-master.json"
+    },
+    {
+      "id": "classic-sanguo-guanyu",
+      "name": "关羽",
+      "role": "classic_character",
+      "scopeGroupId": "classic-literature-01",
+      "sourceGroup": "三国",
+      "identity": "青龙刀、长须、绿色战袍",
+      "actions": [
+        "enter",
+        "idle",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "viewIds": [
+        "portrait-front-three-quarter"
+      ],
+      "masterStatus": "candidate_pending_user_review",
+      "approvedMaster": null,
+      "mirrorAllowed": false,
+      "masterAssetId": "master-classic-sanguo-guanyu",
+      "requiredMasterFile": "delivery/characters/classic-sanguo-guanyu/master.png",
+      "actionTemplateBasis": "existing_collectible_minion_art_contract_only",
+      "gameplayRole": null,
+      "factionId": null,
+      "collectible": null,
+      "gameplayDefinitionStatus": "not_specified_by_user",
+      "candidateMaster": {
+        "file": "classic-expansion-20261129/guanyu-master-v1/master.png",
+        "sha256": "3a2a5956bb7a0385e836c1ada72660de7fba2dd00541944dfd0136a1a57608bc",
+        "source": "classic-expansion-20261129/guanyu-master-v1/source.png",
+        "sourceSha256": "53291fe8b3a49a31d49c4771a4347318b173aa89edd49069eba10ee8dabcb717",
+        "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-guanyu-source-link.json",
+        "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-guanyu-processing.json",
+        "qaRecord": "qa/continuation-20261127/classic-sanguo-guanyu-master.json",
+        "originalPackageManifest": "classic-expansion-20261129/guanyu-master-v1/package-manifest.json",
+        "originalPackageManifestSha256": "dd4f3845146f0dbc8a75f2c65e7d8eb9375de962bc28ab5a99579703a83ad561",
+        "artAcceptance": "pending_user_review",
+        "canvas": [
+          1344,
+          1344
+        ],
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1
+      }
+    },
+    {
+      "id": "classic-sanguo-zhangfei",
+      "name": "张飞",
+      "role": "classic_character",
+      "scopeGroupId": "classic-literature-01",
+      "sourceGroup": "三国",
+      "identity": "丈八蛇矛、浓须、威猛圆眼",
+      "actions": [
+        "enter",
+        "idle",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "viewIds": [
+        "portrait-front-three-quarter"
+      ],
+      "masterStatus": "candidate_pending_user_review",
+      "approvedMaster": null,
+      "mirrorAllowed": false,
+      "masterAssetId": "master-classic-sanguo-zhangfei",
+      "requiredMasterFile": "delivery/characters/classic-sanguo-zhangfei/master.png",
+      "actionTemplateBasis": "existing_collectible_minion_art_contract_only",
+      "gameplayRole": null,
+      "factionId": null,
+      "collectible": null,
+      "gameplayDefinitionStatus": "not_specified_by_user",
+      "candidateMaster": {
+        "file": "classic-expansion-20261129/zhangfei-master-v1/master.png",
+        "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403",
+        "source": "classic-expansion-20261129/zhangfei-master-v1/source.png",
+        "sourceSha256": "6f459e03c5dabb880bbfb784f1e0d344f92f39ffd95324626bcc71fa850d96ac",
+        "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhangfei-source-link.json",
+        "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhangfei-processing.json",
+        "qaRecord": "qa/continuation-20261127/classic-sanguo-zhangfei-master.json",
+        "originalPackageManifest": "classic-expansion-20261129/zhangfei-master-v1/package-manifest.json",
+        "originalPackageManifestSha256": "4fdc74c8b8f47d537ef7ebc3ae2f7fc25e907db7944c2554a01d7476574e3917",
+        "artAcceptance": "pending_user_review",
+        "canvas": [
+          1344,
+          1344
+        ],
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1
+      }
+    },
+    {
+      "id": "classic-sanguo-zhugeliang",
+      "name": "诸葛亮",
+      "role": "classic_character",
+      "scopeGroupId": "classic-literature-01",
+      "sourceGroup": "三国",
+      "identity": "羽扇、纶巾、宽袖",
+      "actions": [
+        "enter",
+        "idle",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "viewIds": [
+        "portrait-front-three-quarter"
+      ],
+      "masterStatus": "candidate_pending_user_review",
+      "approvedMaster": null,
+      "mirrorAllowed": false,
+      "masterAssetId": "master-classic-sanguo-zhugeliang",
+      "requiredMasterFile": "delivery/characters/classic-sanguo-zhugeliang/master.png",
+      "actionTemplateBasis": "existing_collectible_minion_art_contract_only",
+      "gameplayRole": null,
+      "factionId": null,
+      "collectible": null,
+      "gameplayDefinitionStatus": "not_specified_by_user",
+      "candidateMaster": {
+        "file": "classic-expansion-20261129/zhugeliang-master-v1/master.png",
+        "sha256": "ce107268f063d8761b7f3a291548f53cbf54b310de61ccab5d77fb1a3edd34f4",
+        "source": "classic-expansion-20261129/zhugeliang-master-v1/source.png",
+        "sourceSha256": "b8bc999cdce593c2c233d06af069e8efa92e87adb672a703e9fea995da417052",
+        "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhugeliang-source-link.json",
+        "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhugeliang-processing.json",
+        "qaRecord": "qa/continuation-20261127/classic-sanguo-zhugeliang-master.json",
+        "originalPackageManifest": "classic-expansion-20261129/zhugeliang-master-v1/package-manifest.json",
+        "originalPackageManifestSha256": "08b888d382f5c7cdb0f96a4a83b8ae4de1d847046c119a8fe8fbe17ac54db1e3",
+        "artAcceptance": "pending_user_review",
+        "canvas": [
+          1344,
+          1344
+        ],
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1
+      }
+    },
+    {
+      "id": "classic-shuihu-linchong",
+      "name": "林冲",
+      "role": "classic_character",
+      "scopeGroupId": "classic-literature-01",
+      "sourceGroup": "水浒",
+      "identity": "长枪、武士巾、披风",
+      "actions": [
+        "enter",
+        "idle",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "viewIds": [
+        "portrait-front-three-quarter"
+      ],
+      "masterStatus": "candidate_pending_user_review",
+      "approvedMaster": null,
+      "mirrorAllowed": false,
+      "masterAssetId": "master-classic-shuihu-linchong",
+      "requiredMasterFile": "delivery/characters/classic-shuihu-linchong/master.png",
+      "actionTemplateBasis": "existing_collectible_minion_art_contract_only",
+      "gameplayRole": null,
+      "factionId": null,
+      "collectible": null,
+      "gameplayDefinitionStatus": "not_specified_by_user",
+      "candidateMaster": {
+        "file": "classic-expansion-20261129/linchong-master-v1/master.png",
+        "sha256": "e88c8c53dff8f118b8aff26eac510ef9fc86762cee915cf67fde610e2ee7aebf",
+        "source": "classic-expansion-20261129/linchong-master-v1/source.png",
+        "sourceSha256": "98f34d62dc9a2a4eb331183e9ebaabc2f3a80d587f751382dc2f5f3f8b9aa6b4",
+        "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-linchong-source-link.json",
+        "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-linchong-processing.json",
+        "qaRecord": "qa/continuation-20261127/classic-shuihu-linchong-master.json",
+        "originalPackageManifest": "classic-expansion-20261129/linchong-master-v1/package-manifest.json",
+        "originalPackageManifestSha256": "5e0367a32a791c0774187755f3315f9b864e6c34e6ea10a9cbc1543830af5ffa",
+        "artAcceptance": "pending_user_review",
+        "canvas": [
+          1344,
+          1344
+        ],
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1
+      }
+    },
+    {
+      "id": "classic-shuihu-wusong",
+      "name": "武松",
+      "role": "classic_character",
+      "scopeGroupId": "classic-literature-01",
+      "sourceGroup": "水浒",
+      "identity": "行者装束、双戒刀",
+      "actions": [
+        "enter",
+        "idle",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "viewIds": [
+        "portrait-front-three-quarter"
+      ],
+      "masterStatus": "candidate_pending_user_review",
+      "approvedMaster": null,
+      "mirrorAllowed": false,
+      "masterAssetId": "master-classic-shuihu-wusong",
+      "requiredMasterFile": "delivery/characters/classic-shuihu-wusong/master.png",
+      "actionTemplateBasis": "existing_collectible_minion_art_contract_only",
+      "gameplayRole": null,
+      "factionId": null,
+      "collectible": null,
+      "gameplayDefinitionStatus": "not_specified_by_user",
+      "candidateMaster": {
+        "file": "classic-expansion-20261129/wusong-master-v1/master.png",
+        "sha256": "bbdaf45487e90c26dbf2650168796f02a3397c31e17cb73f656c22acef1dd091",
+        "source": "classic-expansion-20261129/wusong-master-v1/source.png",
+        "sourceSha256": "a4170ec838d07c51404961a875c64c5b5af7c0f7be1b4bcc6a293bf9d9c33b3f",
+        "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-wusong-source-link.json",
+        "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-wusong-processing.json",
+        "qaRecord": "qa/continuation-20261127/classic-shuihu-wusong-master.json",
+        "originalPackageManifest": "classic-expansion-20261129/wusong-master-v1/package-manifest.json",
+        "originalPackageManifestSha256": "f0c906c8e361e76a660e8ebda1ab385125691d882e9d4db794f49ee0cfac163f",
+        "artAcceptance": "pending_user_review",
+        "canvas": [
+          1344,
+          1344
+        ],
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1
+      }
+    },
+    {
+      "id": "classic-shuihu-luzhishen",
+      "name": "鲁智深",
+      "role": "classic_character",
+      "scopeGroupId": "classic-literature-01",
+      "sourceGroup": "水浒",
+      "identity": "禅杖、光头、壮实体型",
+      "actions": [
+        "enter",
+        "idle",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "viewIds": [
+        "portrait-front-three-quarter"
+      ],
+      "masterStatus": "candidate_pending_user_review",
+      "approvedMaster": null,
+      "mirrorAllowed": false,
+      "masterAssetId": "master-classic-shuihu-luzhishen",
+      "requiredMasterFile": "delivery/characters/classic-shuihu-luzhishen/master.png",
+      "actionTemplateBasis": "existing_collectible_minion_art_contract_only",
+      "gameplayRole": null,
+      "factionId": null,
+      "collectible": null,
+      "gameplayDefinitionStatus": "not_specified_by_user",
+      "candidateMaster": {
+        "file": "classic-expansion-20261129/luzhishen-master-v1/master.png",
+        "sha256": "d1a13a758b90bb5222bb24728b60b389ad9d58f6128a6a00cae29b169c6672a9",
+        "source": "classic-expansion-20261129/luzhishen-master-v1/source.png",
+        "sourceSha256": "78e0cf95852a00298a05a7c3928e4a6b64eb5c7036d5ba630520e8648c740abd",
+        "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-luzhishen-source-link.json",
+        "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-luzhishen-processing.json",
+        "qaRecord": "qa/continuation-20261127/classic-shuihu-luzhishen-master.json",
+        "originalPackageManifest": "classic-expansion-20261129/luzhishen-master-v1/package-manifest.json",
+        "originalPackageManifestSha256": "6f1854e80edb551322156761a150fd281e5b05f93520223419c4c5594a71930f",
+        "artAcceptance": "pending_user_review",
+        "canvas": [
+          1344,
+          1344
+        ],
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1
+      }
+    },
+    {
+      "id": "classic-xiyou-sunwukong",
+      "name": "孙悟空",
+      "role": "classic_character",
+      "scopeGroupId": "classic-literature-01",
+      "sourceGroup": "西游",
+      "identity": "金箍、金箍棒、灵猴特征",
+      "actions": [
+        "enter",
+        "idle",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "viewIds": [
+        "portrait-front-three-quarter"
+      ],
+      "masterStatus": "candidate_pending_user_review",
+      "approvedMaster": null,
+      "mirrorAllowed": false,
+      "masterAssetId": "master-classic-xiyou-sunwukong",
+      "requiredMasterFile": "delivery/characters/classic-xiyou-sunwukong/master.png",
+      "actionTemplateBasis": "existing_collectible_minion_art_contract_only",
+      "gameplayRole": null,
+      "factionId": null,
+      "collectible": null,
+      "gameplayDefinitionStatus": "not_specified_by_user",
+      "candidateMaster": {
+        "file": "classic-expansion-20261129/sunwukong-master-v1/master.png",
+        "sha256": "46da1647e507694db863140be42c19bdd11e1d93f907a7ca1efdfccae17ac5be",
+        "source": "classic-expansion-20261129/sunwukong-master-v1/source.png",
+        "sourceSha256": "7aae99891cb8922abda03de2c6b9876fdf7fd48d6f587e29a7870fe285d4f31a",
+        "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-sunwukong-source-link.json",
+        "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-sunwukong-processing.json",
+        "qaRecord": "qa/continuation-20261127/classic-xiyou-sunwukong-master.json",
+        "originalPackageManifest": "classic-expansion-20261129/sunwukong-master-v1/package-manifest.json",
+        "originalPackageManifestSha256": "8ba6940472e8b930beb9be8eeb4dd9c229f05293e94528d7878341c29fdac4b6",
+        "artAcceptance": "pending_user_review",
+        "canvas": [
+          1344,
+          1344
+        ],
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1
+      }
+    },
+    {
+      "id": "classic-xiyou-zhubajie",
+      "name": "猪八戒",
+      "role": "classic_character",
+      "scopeGroupId": "classic-literature-01",
+      "sourceGroup": "西游",
+      "identity": "钉耙、猪耳猪鼻、宽袍",
+      "actions": [
+        "enter",
+        "idle",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "viewIds": [
+        "portrait-front-three-quarter"
+      ],
+      "masterStatus": "candidate_pending_user_review",
+      "approvedMaster": null,
+      "mirrorAllowed": false,
+      "masterAssetId": "master-classic-xiyou-zhubajie",
+      "requiredMasterFile": "delivery/characters/classic-xiyou-zhubajie/master.png",
+      "actionTemplateBasis": "existing_collectible_minion_art_contract_only",
+      "gameplayRole": null,
+      "factionId": null,
+      "collectible": null,
+      "gameplayDefinitionStatus": "not_specified_by_user",
+      "candidateMaster": {
+        "file": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+        "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40",
+        "source": "classic-expansion-20261129/zhubajie-master-v1/source.png",
+        "sourceSha256": "a5fda772f0960cd2dc0bcda427fea2a5a9320a22c57a85fe2a61af1e4fce5055",
+        "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-source-link.json",
+        "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-processing.json",
+        "qaRecord": "qa/continuation-20261127/classic-xiyou-zhubajie-master.json",
+        "originalPackageManifest": "classic-expansion-20261129/zhubajie-master-v1/package-manifest.json",
+        "originalPackageManifestSha256": "24e2f5c82eb7307b6ae155b9e36b93abaa62d8e188dcde28e82654b9f8646793",
+        "artAcceptance": "pending_user_review",
+        "canvas": [
+          1344,
+          1344
+        ],
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1
+      }
+    },
+    {
+      "id": "classic-xiyou-tangsanzang",
+      "name": "唐僧",
+      "role": "classic_character",
+      "scopeGroupId": "classic-literature-01",
+      "sourceGroup": "西游",
+      "identity": "袈裟、法冠、锡杖",
+      "actions": [
+        "enter",
+        "idle",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "viewIds": [
+        "portrait-front-three-quarter"
+      ],
+      "masterStatus": "candidate_pending_user_review",
+      "approvedMaster": null,
+      "mirrorAllowed": false,
+      "masterAssetId": "master-classic-xiyou-tangsanzang",
+      "requiredMasterFile": "delivery/characters/classic-xiyou-tangsanzang/master.png",
+      "actionTemplateBasis": "existing_collectible_minion_art_contract_only",
+      "gameplayRole": null,
+      "factionId": null,
+      "collectible": null,
+      "gameplayDefinitionStatus": "not_specified_by_user",
+      "candidateMaster": {
+        "file": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
+        "sha256": "0b944a82e0c1d7658d5c4c873d084f69bd774d1d9630d2f01070d2ad04ab72df",
+        "source": "classic-expansion-20261129/tangsanzang-master-v1/source.png",
+        "sourceSha256": "8a47a66aefd1746a3dac772b04216c97f5c1889a76eb46a7b798245c75cdec58",
+        "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-tangsanzang-source-link.json",
+        "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-tangsanzang-processing.json",
+        "qaRecord": "qa/continuation-20261127/classic-xiyou-tangsanzang-master.json",
+        "originalPackageManifest": "classic-expansion-20261129/tangsanzang-master-v1/package-manifest.json",
+        "originalPackageManifestSha256": "ab44cf4268f73be1d6791b04d5856db4d18ebce051a367e05ead86e9be7ac56a",
+        "artAcceptance": "pending_user_review",
+        "canvas": [
+          1344,
+          1344
+        ],
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1
+      }
     }
   ],
   "actions": [
@@ -5505,7 +5948,31 @@
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "苏小铃",
-      "masterAssetId": "master-hero-02"
+      "masterAssetId": "master-hero-02",
+      "candidatePackage": {
+        "animation": "delivery/animations/hero-02/front3q/enter/animation.json",
+        "sha256": "0c6bbc0a6c813f0758545edd89530706f96ba20f8ace94b717ea903428bb8ea5",
+        "qaRecord": "qa/continuation-20261127/hero-02-enter-candidate.json",
+        "frameCount": 6,
+        "durationsMs": [
+          80,
+          80,
+          90,
+          100,
+          100,
+          110
+        ],
+        "totalDurationMs": 560,
+        "loop": false,
+        "canvas": [
+          1344,
+          1344
+        ],
+        "userReviewStatus": "pending",
+        "completedActionCount": 0,
+        "batchDate": "20261127"
+      },
+      "candidateProduction": "packaged_pending_user_review"
     },
     {
       "id": "anim-hero-02-portrait-cast",
@@ -5892,7 +6359,29 @@
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "胡百草",
-      "masterAssetId": "master-hero-03"
+      "masterAssetId": "master-hero-03",
+      "candidatePackage": {
+        "animation": "delivery/animations/hero-03/front3q/idle/animation.json",
+        "sha256": "221b5a4e58c5895d7b500bac48a72241e396f9d0aec78056e1a846b3011cf225",
+        "qaRecord": "qa/continuation-20261127/hero-03-idle-candidate.json",
+        "frameCount": 4,
+        "durationsMs": [
+          500,
+          420,
+          180,
+          500
+        ],
+        "totalDurationMs": 1600,
+        "loop": true,
+        "canvas": [
+          1344,
+          1344
+        ],
+        "userReviewStatus": "pending",
+        "completedActionCount": 0,
+        "batchDate": "20261127"
+      },
+      "candidateProduction": "packaged_pending_user_review"
     },
     {
       "id": "anim-hero-03-portrait-enter",
@@ -5984,7 +6473,31 @@
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "胡百草",
-      "masterAssetId": "master-hero-03"
+      "masterAssetId": "master-hero-03",
+      "candidatePackage": {
+        "animation": "delivery/animations/hero-03/front3q/cast/animation.json",
+        "sha256": "56f70ad98dc65ed166f2cf7183a790f0042fbd17bfc1a9f12dcd10659c2d0363",
+        "qaRecord": "qa/continuation-20261127/hero-03-cast-candidate.json",
+        "frameCount": 6,
+        "durationsMs": [
+          100,
+          120,
+          100,
+          90,
+          140,
+          170
+        ],
+        "totalDurationMs": 720,
+        "loop": false,
+        "canvas": [
+          1344,
+          1344
+        ],
+        "userReviewStatus": "pending",
+        "completedActionCount": 0,
+        "batchDate": "20261127"
+      },
+      "candidateProduction": "packaged_pending_user_review"
     },
     {
       "id": "anim-hero-03-portrait-hurt",
@@ -6030,7 +6543,29 @@
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "胡百草",
-      "masterAssetId": "master-hero-03"
+      "masterAssetId": "master-hero-03",
+      "candidatePackage": {
+        "animation": "delivery/animations/hero-03/front3q/hurt/animation.json",
+        "sha256": "7cc839edef4202e3a9f97c674205a2236e3d19a77a7cd62a5a130b4d7520a029",
+        "qaRecord": "qa/continuation-20261127/hero-03-hurt-candidate.json",
+        "frameCount": 4,
+        "durationsMs": [
+          70,
+          90,
+          100,
+          140
+        ],
+        "totalDurationMs": 400,
+        "loop": false,
+        "canvas": [
+          1344,
+          1344
+        ],
+        "userReviewStatus": "pending",
+        "completedActionCount": 0,
+        "batchDate": "20261127"
+      },
+      "candidateProduction": "packaged_pending_user_review"
     },
     {
       "id": "anim-hero-03-portrait-victory",
@@ -8330,8 +8865,8 @@
       "entityId": "collectible-f01-minion-02",
       "viewId": "portrait-front-three-quarter",
       "actionId": "hurt",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "designSpecification": {
         "kind": "oneshot",
         "targetDurationMs": 400,
@@ -8344,11 +8879,20 @@
         ],
         "motion": "直接绘制4帧受击、后挫、缓和、恢复，不只闪烁整张卡图"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 4,
+      "actualDurationMs": 400,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        687,
+        1256
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "delivery/characters/collectible-f01-minion-02/master.png",
@@ -8384,21 +8928,90 @@
         "unityValidation": "not_started"
       },
       "generatedClip": null,
-      "outputDirectory": "delivery/animations/collectible-f01-minion-02/portrait/hurt",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "outputDirectory": "delivery/animations/collectible-f01-minion-02/front3q/hurt",
+      "rgbaSequence": [
+        "delivery/animations/collectible-f01-minion-02/front3q/hurt/frames/frame-00.png",
+        "delivery/animations/collectible-f01-minion-02/front3q/hurt/frames/frame-01.png",
+        "delivery/animations/collectible-f01-minion-02/front3q/hurt/frames/frame-02.png",
+        "delivery/animations/collectible-f01-minion-02/front3q/hurt/frames/frame-03.png"
+      ],
+      "atlas": "delivery/animations/collectible-f01-minion-02/front3q/hurt/atlas.png",
+      "sliceMap": "delivery/animations/collectible-f01-minion-02/front3q/hurt/atlas.json",
+      "playbackPreview": "delivery/animations/collectible-f01-minion-02/front3q/hurt/previews/hurt-light-512.gif",
+      "generationRecord": [
+        "animations/collectible-f01-minion-02/front3q/hurt/source/frame-01-v1.png.generation.json",
+        "animations/collectible-f01-minion-02/front3q/hurt/source/frame-02-v1.png.generation.json",
+        "animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v3.png.generation.json",
+        "animations/collectible-f01-minion-02/front3q/hurt/source/frame-04-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "青竹剑客",
-      "masterAssetId": "master-collectible-f01-minion-02"
+      "masterAssetId": "master-collectible-f01-minion-02",
+      "candidateProduction": "art_accepted",
+      "reviewedCandidatePackage": {
+        "animation": "delivery/animations/collectible-f01-minion-02/front3q/hurt/animation.json",
+        "sha256": "dd68f7f07744921131b3016d526ba48e383a96720667046e36c79d39f71bfea8",
+        "qaRecord": "qa/continuation-20261127/collectible-f01-minion-02-hurt-candidate.json",
+        "frameCount": 4,
+        "durationsMs": [
+          70,
+          90,
+          100,
+          140
+        ],
+        "totalDurationMs": 400,
+        "loop": false,
+        "canvas": [
+          1344,
+          1344
+        ],
+        "userReviewStatus": "pending",
+        "completedActionCount": 0,
+        "batchDate": "20261127"
+      },
+      "frameDurationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/collectible-f01-minion-02-hurt-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "都通过",
+        "evidence": "records/user-reviews/20261130/anim-collectible-f01-minion-02-portrait-hurt.json",
+        "evidenceSha256": "87b8df62d21b9c550788518dba53a4f5ab7748281be086acdde4fe28b97f1cd0",
+        "observedAt": "2026-11-30T06:07:12.637300+00:00",
+        "candidate": {
+          "path": "delivery/animations/collectible-f01-minion-02/front3q/hurt/atlas.png",
+          "sha256": "10472adf806812f8a94c14c8d79d38189b7e494a80338cc73fbaa27001e75aca"
+        },
+        "reviewedSequenceSha256": "36e0d30ed14ffb50e73624108bdf95bd7bceb3e82cd2c53c5c5e22985f8aa7c0",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "acceptedPackage": {
+        "animation": "delivery/animations/collectible-f01-minion-02/front3q/hurt/animation.json",
+        "sha256": "af641f42d0cadb8e081d7b9ed98960d0463f32f13e0203e04fa24c9fcc57ed8e",
+        "reviewedSequenceSha256": "36e0d30ed14ffb50e73624108bdf95bd7bceb3e82cd2c53c5c5e22985f8aa7c0",
+        "previews": [
+          "delivery/animations/collectible-f01-minion-02/front3q/hurt/previews/hurt-light-512.gif",
+          "delivery/animations/collectible-f01-minion-02/front3q/hurt/previews/hurt-light-128.gif",
+          "delivery/animations/collectible-f01-minion-02/front3q/hurt/previews/hurt-dark-512.gif",
+          "delivery/animations/collectible-f01-minion-02/front3q/hurt/previews/hurt-dark-128.gif",
+          "delivery/animations/collectible-f01-minion-02/front3q/hurt/previews/contact-light-dark.png",
+          "delivery/animations/collectible-f01-minion-02/front3q/hurt/previews/index.html",
+          "delivery/animations/collectible-f01-minion-02/front3q/hurt/previews/contact-light-dark-128.png"
+        ]
+      }
     },
     {
       "id": "anim-collectible-f01-minion-02-portrait-exit",
@@ -34252,8 +34865,8 @@
       "entityId": "hero-02",
       "viewId": "portrait-front-three-quarter",
       "actionId": "attack",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "designSpecification": {
         "kind": "oneshot",
         "targetDurationMs": 640,
@@ -34266,32 +34879,118 @@
         ],
         "motion": "直接绘制6帧准备、蓄力、攻击发力、跟随、回收、归位，保持镜头和持械侧；飞行弹道另交付"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 6,
+      "actualDurationMs": 640,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        650,
+        1255
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "delivery/characters/hero-02/master.png",
         "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d"
       },
       "generatedClip": null,
-      "outputDirectory": "delivery/animations/hero-02/portrait/attack",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "outputDirectory": "delivery/animations/hero-02/front3q/attack",
+      "rgbaSequence": [
+        "delivery/animations/hero-02/front3q/attack/frames/frame-00.png",
+        "delivery/animations/hero-02/front3q/attack/frames/frame-01.png",
+        "delivery/animations/hero-02/front3q/attack/frames/frame-02.png",
+        "delivery/animations/hero-02/front3q/attack/frames/frame-03.png",
+        "delivery/animations/hero-02/front3q/attack/frames/frame-04.png",
+        "delivery/animations/hero-02/front3q/attack/frames/frame-05.png"
+      ],
+      "atlas": "delivery/animations/hero-02/front3q/attack/atlas.png",
+      "sliceMap": "delivery/animations/hero-02/front3q/attack/atlas.json",
+      "playbackPreview": "delivery/animations/hero-02/front3q/attack/previews/attack-light-512.gif",
+      "generationRecord": [
+        "animations/hero-02/front3q/attack/source/frame-01-v1.png.generation.json",
+        "animations/hero-02/front3q/attack/source/frame-02-v1.png.generation.json",
+        "animations/hero-02/front3q/attack/source/frame-03-v1.png.generation.json",
+        "animations/hero-02/front3q/attack/source/frame-04-v1.png.generation.json",
+        "animations/hero-02/front3q/attack/source/frame-05-v1.png.generation.json",
+        "animations/hero-02/front3q/attack/source/frame-06-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "苏小铃",
-      "masterAssetId": "master-hero-02"
+      "masterAssetId": "master-hero-02",
+      "candidateProduction": "art_accepted",
+      "reviewedCandidatePackage": {
+        "animation": "delivery/animations/hero-02/front3q/attack/animation.json",
+        "sha256": "53f52580793a0d32a31af8ea1707fcda4f5220e55d9a5871446ee951b230eabb",
+        "qaRecord": "qa/continuation-20261127/hero-02-attack-candidate.json",
+        "frameCount": 6,
+        "durationsMs": [
+          100,
+          140,
+          70,
+          90,
+          100,
+          140
+        ],
+        "totalDurationMs": 640,
+        "loop": false,
+        "canvas": [
+          1344,
+          1344
+        ],
+        "userReviewStatus": "pending",
+        "completedActionCount": 0,
+        "batchDate": "20261127"
+      },
+      "frameDurationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/hero-02-attack-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "都通过",
+        "evidence": "records/user-reviews/20261130/anim-hero-02-portrait-attack.json",
+        "evidenceSha256": "23888b2bbc9af8f0779627e794b9a6b5ff178bc5de70595a9e656de4f61752c4",
+        "observedAt": "2026-11-30T06:07:12.637300+00:00",
+        "candidate": {
+          "path": "delivery/animations/hero-02/front3q/attack/atlas.png",
+          "sha256": "db65e2c65f0233d9048c4c5cf283f0ff216a7866e01ccc693b5e8d0d4f20e2a2"
+        },
+        "reviewedSequenceSha256": "f8b61a91b678a7b9da35f511fd60d90d18cc56b00097b4c80a5c3639600c15ca",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "acceptedPackage": {
+        "animation": "delivery/animations/hero-02/front3q/attack/animation.json",
+        "sha256": "9bf9d5a2a67d42186351c0079e29c485bf8535ab45dcc16f34a40f2c036315fd",
+        "reviewedSequenceSha256": "f8b61a91b678a7b9da35f511fd60d90d18cc56b00097b4c80a5c3639600c15ca",
+        "previews": [
+          "delivery/animations/hero-02/front3q/attack/atlas.png",
+          "delivery/animations/hero-02/front3q/attack/previews/attack-light-512.gif",
+          "delivery/animations/hero-02/front3q/attack/previews/attack-light-128.gif",
+          "delivery/animations/hero-02/front3q/attack/previews/attack-dark-512.gif",
+          "delivery/animations/hero-02/front3q/attack/previews/attack-dark-128.gif",
+          "delivery/animations/hero-02/front3q/attack/previews/contact-light-dark.png",
+          "delivery/animations/hero-02/front3q/attack/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-hero-03-portrait-attack",
@@ -34338,9 +35037,2124 @@
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "胡百草",
       "masterAssetId": "master-hero-03"
+    },
+    {
+      "id": "anim-classic-sanguo-guanyu-portrait-enter",
+      "entityId": "classic-sanguo-guanyu",
+      "entityName": "关羽",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "enter",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 560,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "custom:reveal",
+            "atMs": 240
+          }
+        ],
+        "motion": "直接绘制蓄势、亮相、展法器和收势等关键姿势；召唤光效另交付"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-sanguo-guanyu",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-sanguo-guanyu/front3q/enter",
+      "workingSourceDirectory": "animations/classic-sanguo-guanyu/front3q/enter/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-sanguo-guanyu-portrait-idle",
+      "entityId": "classic-sanguo-guanyu",
+      "entityName": "关羽",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "idle",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "cycle",
+        "targetDurationMs": 1600,
+        "targetFrames": 4,
+        "events": [],
+        "motion": "直接绘制4个有区别的呼吸/眨眼关键姿势，形成前向闭合循环；头脸、法器及比例稳定，禁止整体静图平移代替动作"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-sanguo-guanyu",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-sanguo-guanyu/front3q/idle",
+      "workingSourceDirectory": "animations/classic-sanguo-guanyu/front3q/idle/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-sanguo-guanyu-portrait-attack",
+      "entityId": "classic-sanguo-guanyu",
+      "entityName": "关羽",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "attack",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 640,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "hit",
+            "atMs": 240
+          }
+        ],
+        "motion": "直接绘制6帧准备、蓄力、攻击发力、跟随、回收、归位，保持镜头和持械侧；飞行弹道另交付"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-sanguo-guanyu",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-sanguo-guanyu/front3q/attack",
+      "workingSourceDirectory": "animations/classic-sanguo-guanyu/front3q/attack/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-sanguo-guanyu-portrait-hurt",
+      "entityId": "classic-sanguo-guanyu",
+      "entityName": "关羽",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "hurt",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 400,
+        "targetFrames": 4,
+        "events": [
+          {
+            "name": "custom:recoil",
+            "atMs": 160
+          }
+        ],
+        "motion": "直接绘制4帧受击、后挫、缓和、恢复，不只闪烁整张卡图"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-sanguo-guanyu",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-sanguo-guanyu/front3q/hurt",
+      "workingSourceDirectory": "animations/classic-sanguo-guanyu/front3q/hurt/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-sanguo-guanyu-portrait-exit",
+      "entityId": "classic-sanguo-guanyu",
+      "entityName": "关羽",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "exit",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 560,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "custom:leave",
+            "atMs": 400
+          }
+        ],
+        "motion": "直接绘制6帧角色收势退场，与独立烟云配合；非整张静图缩小淡出"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-sanguo-guanyu",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-sanguo-guanyu/front3q/exit",
+      "workingSourceDirectory": "animations/classic-sanguo-guanyu/front3q/exit/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-sanguo-zhangfei-portrait-enter",
+      "entityId": "classic-sanguo-zhangfei",
+      "entityName": "张飞",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "enter",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 560,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "custom:reveal",
+            "atMs": 240
+          }
+        ],
+        "motion": "直接绘制蓄势、亮相、展法器和收势等关键姿势；召唤光效另交付"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-sanguo-zhangfei",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-sanguo-zhangfei/front3q/enter",
+      "workingSourceDirectory": "animations/classic-sanguo-zhangfei/front3q/enter/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-sanguo-zhangfei-portrait-idle",
+      "entityId": "classic-sanguo-zhangfei",
+      "entityName": "张飞",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "idle",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "cycle",
+        "targetDurationMs": 1600,
+        "targetFrames": 4,
+        "events": [],
+        "motion": "直接绘制4个有区别的呼吸/眨眼关键姿势，形成前向闭合循环；头脸、法器及比例稳定，禁止整体静图平移代替动作"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-sanguo-zhangfei",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-sanguo-zhangfei/front3q/idle",
+      "workingSourceDirectory": "animations/classic-sanguo-zhangfei/front3q/idle/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-sanguo-zhangfei-portrait-attack",
+      "entityId": "classic-sanguo-zhangfei",
+      "entityName": "张飞",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "attack",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 640,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "hit",
+            "atMs": 240
+          }
+        ],
+        "motion": "直接绘制6帧准备、蓄力、攻击发力、跟随、回收、归位，保持镜头和持械侧；飞行弹道另交付"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-sanguo-zhangfei",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-sanguo-zhangfei/front3q/attack",
+      "workingSourceDirectory": "animations/classic-sanguo-zhangfei/front3q/attack/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-sanguo-zhangfei-portrait-hurt",
+      "entityId": "classic-sanguo-zhangfei",
+      "entityName": "张飞",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "hurt",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 400,
+        "targetFrames": 4,
+        "events": [
+          {
+            "name": "custom:recoil",
+            "atMs": 160
+          }
+        ],
+        "motion": "直接绘制4帧受击、后挫、缓和、恢复，不只闪烁整张卡图"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-sanguo-zhangfei",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-sanguo-zhangfei/front3q/hurt",
+      "workingSourceDirectory": "animations/classic-sanguo-zhangfei/front3q/hurt/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-sanguo-zhangfei-portrait-exit",
+      "entityId": "classic-sanguo-zhangfei",
+      "entityName": "张飞",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "exit",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 560,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "custom:leave",
+            "atMs": 400
+          }
+        ],
+        "motion": "直接绘制6帧角色收势退场，与独立烟云配合；非整张静图缩小淡出"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-sanguo-zhangfei",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-sanguo-zhangfei/front3q/exit",
+      "workingSourceDirectory": "animations/classic-sanguo-zhangfei/front3q/exit/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-sanguo-zhugeliang-portrait-enter",
+      "entityId": "classic-sanguo-zhugeliang",
+      "entityName": "诸葛亮",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "enter",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 560,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "custom:reveal",
+            "atMs": 240
+          }
+        ],
+        "motion": "直接绘制蓄势、亮相、展法器和收势等关键姿势；召唤光效另交付"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-sanguo-zhugeliang",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-sanguo-zhugeliang/front3q/enter",
+      "workingSourceDirectory": "animations/classic-sanguo-zhugeliang/front3q/enter/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-sanguo-zhugeliang-portrait-idle",
+      "entityId": "classic-sanguo-zhugeliang",
+      "entityName": "诸葛亮",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "idle",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "cycle",
+        "targetDurationMs": 1600,
+        "targetFrames": 4,
+        "events": [],
+        "motion": "直接绘制4个有区别的呼吸/眨眼关键姿势，形成前向闭合循环；头脸、法器及比例稳定，禁止整体静图平移代替动作"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-sanguo-zhugeliang",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-sanguo-zhugeliang/front3q/idle",
+      "workingSourceDirectory": "animations/classic-sanguo-zhugeliang/front3q/idle/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-sanguo-zhugeliang-portrait-attack",
+      "entityId": "classic-sanguo-zhugeliang",
+      "entityName": "诸葛亮",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "attack",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 640,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "hit",
+            "atMs": 240
+          }
+        ],
+        "motion": "直接绘制6帧准备、蓄力、攻击发力、跟随、回收、归位，保持镜头和持械侧；飞行弹道另交付"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-sanguo-zhugeliang",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-sanguo-zhugeliang/front3q/attack",
+      "workingSourceDirectory": "animations/classic-sanguo-zhugeliang/front3q/attack/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-sanguo-zhugeliang-portrait-hurt",
+      "entityId": "classic-sanguo-zhugeliang",
+      "entityName": "诸葛亮",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "hurt",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 400,
+        "targetFrames": 4,
+        "events": [
+          {
+            "name": "custom:recoil",
+            "atMs": 160
+          }
+        ],
+        "motion": "直接绘制4帧受击、后挫、缓和、恢复，不只闪烁整张卡图"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-sanguo-zhugeliang",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-sanguo-zhugeliang/front3q/hurt",
+      "workingSourceDirectory": "animations/classic-sanguo-zhugeliang/front3q/hurt/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-sanguo-zhugeliang-portrait-exit",
+      "entityId": "classic-sanguo-zhugeliang",
+      "entityName": "诸葛亮",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "exit",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 560,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "custom:leave",
+            "atMs": 400
+          }
+        ],
+        "motion": "直接绘制6帧角色收势退场，与独立烟云配合；非整张静图缩小淡出"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-sanguo-zhugeliang",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-sanguo-zhugeliang/front3q/exit",
+      "workingSourceDirectory": "animations/classic-sanguo-zhugeliang/front3q/exit/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-shuihu-linchong-portrait-enter",
+      "entityId": "classic-shuihu-linchong",
+      "entityName": "林冲",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "enter",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 560,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "custom:reveal",
+            "atMs": 240
+          }
+        ],
+        "motion": "直接绘制蓄势、亮相、展法器和收势等关键姿势；召唤光效另交付"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-shuihu-linchong",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-shuihu-linchong/front3q/enter",
+      "workingSourceDirectory": "animations/classic-shuihu-linchong/front3q/enter/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-shuihu-linchong-portrait-idle",
+      "entityId": "classic-shuihu-linchong",
+      "entityName": "林冲",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "idle",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "cycle",
+        "targetDurationMs": 1600,
+        "targetFrames": 4,
+        "events": [],
+        "motion": "直接绘制4个有区别的呼吸/眨眼关键姿势，形成前向闭合循环；头脸、法器及比例稳定，禁止整体静图平移代替动作"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-shuihu-linchong",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-shuihu-linchong/front3q/idle",
+      "workingSourceDirectory": "animations/classic-shuihu-linchong/front3q/idle/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-shuihu-linchong-portrait-attack",
+      "entityId": "classic-shuihu-linchong",
+      "entityName": "林冲",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "attack",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 640,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "hit",
+            "atMs": 240
+          }
+        ],
+        "motion": "直接绘制6帧准备、蓄力、攻击发力、跟随、回收、归位，保持镜头和持械侧；飞行弹道另交付"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-shuihu-linchong",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-shuihu-linchong/front3q/attack",
+      "workingSourceDirectory": "animations/classic-shuihu-linchong/front3q/attack/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-shuihu-linchong-portrait-hurt",
+      "entityId": "classic-shuihu-linchong",
+      "entityName": "林冲",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "hurt",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 400,
+        "targetFrames": 4,
+        "events": [
+          {
+            "name": "custom:recoil",
+            "atMs": 160
+          }
+        ],
+        "motion": "直接绘制4帧受击、后挫、缓和、恢复，不只闪烁整张卡图"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-shuihu-linchong",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-shuihu-linchong/front3q/hurt",
+      "workingSourceDirectory": "animations/classic-shuihu-linchong/front3q/hurt/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-shuihu-linchong-portrait-exit",
+      "entityId": "classic-shuihu-linchong",
+      "entityName": "林冲",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "exit",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 560,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "custom:leave",
+            "atMs": 400
+          }
+        ],
+        "motion": "直接绘制6帧角色收势退场，与独立烟云配合；非整张静图缩小淡出"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-shuihu-linchong",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-shuihu-linchong/front3q/exit",
+      "workingSourceDirectory": "animations/classic-shuihu-linchong/front3q/exit/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-shuihu-wusong-portrait-enter",
+      "entityId": "classic-shuihu-wusong",
+      "entityName": "武松",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "enter",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 560,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "custom:reveal",
+            "atMs": 240
+          }
+        ],
+        "motion": "直接绘制蓄势、亮相、展法器和收势等关键姿势；召唤光效另交付"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-shuihu-wusong",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-shuihu-wusong/front3q/enter",
+      "workingSourceDirectory": "animations/classic-shuihu-wusong/front3q/enter/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-shuihu-wusong-portrait-idle",
+      "entityId": "classic-shuihu-wusong",
+      "entityName": "武松",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "idle",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "cycle",
+        "targetDurationMs": 1600,
+        "targetFrames": 4,
+        "events": [],
+        "motion": "直接绘制4个有区别的呼吸/眨眼关键姿势，形成前向闭合循环；头脸、法器及比例稳定，禁止整体静图平移代替动作"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-shuihu-wusong",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-shuihu-wusong/front3q/idle",
+      "workingSourceDirectory": "animations/classic-shuihu-wusong/front3q/idle/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-shuihu-wusong-portrait-attack",
+      "entityId": "classic-shuihu-wusong",
+      "entityName": "武松",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "attack",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 640,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "hit",
+            "atMs": 240
+          }
+        ],
+        "motion": "直接绘制6帧准备、蓄力、攻击发力、跟随、回收、归位，保持镜头和持械侧；飞行弹道另交付"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-shuihu-wusong",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-shuihu-wusong/front3q/attack",
+      "workingSourceDirectory": "animations/classic-shuihu-wusong/front3q/attack/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-shuihu-wusong-portrait-hurt",
+      "entityId": "classic-shuihu-wusong",
+      "entityName": "武松",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "hurt",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 400,
+        "targetFrames": 4,
+        "events": [
+          {
+            "name": "custom:recoil",
+            "atMs": 160
+          }
+        ],
+        "motion": "直接绘制4帧受击、后挫、缓和、恢复，不只闪烁整张卡图"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-shuihu-wusong",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-shuihu-wusong/front3q/hurt",
+      "workingSourceDirectory": "animations/classic-shuihu-wusong/front3q/hurt/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-shuihu-wusong-portrait-exit",
+      "entityId": "classic-shuihu-wusong",
+      "entityName": "武松",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "exit",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 560,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "custom:leave",
+            "atMs": 400
+          }
+        ],
+        "motion": "直接绘制6帧角色收势退场，与独立烟云配合；非整张静图缩小淡出"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-shuihu-wusong",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-shuihu-wusong/front3q/exit",
+      "workingSourceDirectory": "animations/classic-shuihu-wusong/front3q/exit/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-shuihu-luzhishen-portrait-enter",
+      "entityId": "classic-shuihu-luzhishen",
+      "entityName": "鲁智深",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "enter",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 560,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "custom:reveal",
+            "atMs": 240
+          }
+        ],
+        "motion": "直接绘制蓄势、亮相、展法器和收势等关键姿势；召唤光效另交付"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-shuihu-luzhishen",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-shuihu-luzhishen/front3q/enter",
+      "workingSourceDirectory": "animations/classic-shuihu-luzhishen/front3q/enter/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-shuihu-luzhishen-portrait-idle",
+      "entityId": "classic-shuihu-luzhishen",
+      "entityName": "鲁智深",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "idle",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "cycle",
+        "targetDurationMs": 1600,
+        "targetFrames": 4,
+        "events": [],
+        "motion": "直接绘制4个有区别的呼吸/眨眼关键姿势，形成前向闭合循环；头脸、法器及比例稳定，禁止整体静图平移代替动作"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-shuihu-luzhishen",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-shuihu-luzhishen/front3q/idle",
+      "workingSourceDirectory": "animations/classic-shuihu-luzhishen/front3q/idle/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-shuihu-luzhishen-portrait-attack",
+      "entityId": "classic-shuihu-luzhishen",
+      "entityName": "鲁智深",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "attack",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 640,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "hit",
+            "atMs": 240
+          }
+        ],
+        "motion": "直接绘制6帧准备、蓄力、攻击发力、跟随、回收、归位，保持镜头和持械侧；飞行弹道另交付"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-shuihu-luzhishen",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-shuihu-luzhishen/front3q/attack",
+      "workingSourceDirectory": "animations/classic-shuihu-luzhishen/front3q/attack/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-shuihu-luzhishen-portrait-hurt",
+      "entityId": "classic-shuihu-luzhishen",
+      "entityName": "鲁智深",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "hurt",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 400,
+        "targetFrames": 4,
+        "events": [
+          {
+            "name": "custom:recoil",
+            "atMs": 160
+          }
+        ],
+        "motion": "直接绘制4帧受击、后挫、缓和、恢复，不只闪烁整张卡图"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-shuihu-luzhishen",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-shuihu-luzhishen/front3q/hurt",
+      "workingSourceDirectory": "animations/classic-shuihu-luzhishen/front3q/hurt/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-shuihu-luzhishen-portrait-exit",
+      "entityId": "classic-shuihu-luzhishen",
+      "entityName": "鲁智深",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "exit",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 560,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "custom:leave",
+            "atMs": 400
+          }
+        ],
+        "motion": "直接绘制6帧角色收势退场，与独立烟云配合；非整张静图缩小淡出"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-shuihu-luzhishen",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-shuihu-luzhishen/front3q/exit",
+      "workingSourceDirectory": "animations/classic-shuihu-luzhishen/front3q/exit/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-xiyou-sunwukong-portrait-enter",
+      "entityId": "classic-xiyou-sunwukong",
+      "entityName": "孙悟空",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "enter",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 560,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "custom:reveal",
+            "atMs": 240
+          }
+        ],
+        "motion": "直接绘制蓄势、亮相、展法器和收势等关键姿势；召唤光效另交付"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-xiyou-sunwukong",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-xiyou-sunwukong/front3q/enter",
+      "workingSourceDirectory": "animations/classic-xiyou-sunwukong/front3q/enter/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-xiyou-sunwukong-portrait-idle",
+      "entityId": "classic-xiyou-sunwukong",
+      "entityName": "孙悟空",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "idle",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "cycle",
+        "targetDurationMs": 1600,
+        "targetFrames": 4,
+        "events": [],
+        "motion": "直接绘制4个有区别的呼吸/眨眼关键姿势，形成前向闭合循环；头脸、法器及比例稳定，禁止整体静图平移代替动作"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-xiyou-sunwukong",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-xiyou-sunwukong/front3q/idle",
+      "workingSourceDirectory": "animations/classic-xiyou-sunwukong/front3q/idle/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-xiyou-sunwukong-portrait-attack",
+      "entityId": "classic-xiyou-sunwukong",
+      "entityName": "孙悟空",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "attack",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 640,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "hit",
+            "atMs": 240
+          }
+        ],
+        "motion": "直接绘制6帧准备、蓄力、攻击发力、跟随、回收、归位，保持镜头和持械侧；飞行弹道另交付"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-xiyou-sunwukong",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-xiyou-sunwukong/front3q/attack",
+      "workingSourceDirectory": "animations/classic-xiyou-sunwukong/front3q/attack/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-xiyou-sunwukong-portrait-hurt",
+      "entityId": "classic-xiyou-sunwukong",
+      "entityName": "孙悟空",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "hurt",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 400,
+        "targetFrames": 4,
+        "events": [
+          {
+            "name": "custom:recoil",
+            "atMs": 160
+          }
+        ],
+        "motion": "直接绘制4帧受击、后挫、缓和、恢复，不只闪烁整张卡图"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-xiyou-sunwukong",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-xiyou-sunwukong/front3q/hurt",
+      "workingSourceDirectory": "animations/classic-xiyou-sunwukong/front3q/hurt/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-xiyou-sunwukong-portrait-exit",
+      "entityId": "classic-xiyou-sunwukong",
+      "entityName": "孙悟空",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "exit",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 560,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "custom:leave",
+            "atMs": 400
+          }
+        ],
+        "motion": "直接绘制6帧角色收势退场，与独立烟云配合；非整张静图缩小淡出"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-xiyou-sunwukong",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-xiyou-sunwukong/front3q/exit",
+      "workingSourceDirectory": "animations/classic-xiyou-sunwukong/front3q/exit/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-xiyou-zhubajie-portrait-enter",
+      "entityId": "classic-xiyou-zhubajie",
+      "entityName": "猪八戒",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "enter",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 560,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "custom:reveal",
+            "atMs": 240
+          }
+        ],
+        "motion": "直接绘制蓄势、亮相、展法器和收势等关键姿势；召唤光效另交付"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-xiyou-zhubajie",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-xiyou-zhubajie/front3q/enter",
+      "workingSourceDirectory": "animations/classic-xiyou-zhubajie/front3q/enter/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-xiyou-zhubajie-portrait-idle",
+      "entityId": "classic-xiyou-zhubajie",
+      "entityName": "猪八戒",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "idle",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "cycle",
+        "targetDurationMs": 1600,
+        "targetFrames": 4,
+        "events": [],
+        "motion": "直接绘制4个有区别的呼吸/眨眼关键姿势，形成前向闭合循环；头脸、法器及比例稳定，禁止整体静图平移代替动作"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-xiyou-zhubajie",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-xiyou-zhubajie/front3q/idle",
+      "workingSourceDirectory": "animations/classic-xiyou-zhubajie/front3q/idle/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-xiyou-zhubajie-portrait-attack",
+      "entityId": "classic-xiyou-zhubajie",
+      "entityName": "猪八戒",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "attack",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 640,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "hit",
+            "atMs": 240
+          }
+        ],
+        "motion": "直接绘制6帧准备、蓄力、攻击发力、跟随、回收、归位，保持镜头和持械侧；飞行弹道另交付"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-xiyou-zhubajie",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-xiyou-zhubajie/front3q/attack",
+      "workingSourceDirectory": "animations/classic-xiyou-zhubajie/front3q/attack/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-xiyou-zhubajie-portrait-hurt",
+      "entityId": "classic-xiyou-zhubajie",
+      "entityName": "猪八戒",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "hurt",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 400,
+        "targetFrames": 4,
+        "events": [
+          {
+            "name": "custom:recoil",
+            "atMs": 160
+          }
+        ],
+        "motion": "直接绘制4帧受击、后挫、缓和、恢复，不只闪烁整张卡图"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-xiyou-zhubajie",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-xiyou-zhubajie/front3q/hurt",
+      "workingSourceDirectory": "animations/classic-xiyou-zhubajie/front3q/hurt/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-xiyou-zhubajie-portrait-exit",
+      "entityId": "classic-xiyou-zhubajie",
+      "entityName": "猪八戒",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "exit",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 560,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "custom:leave",
+            "atMs": 400
+          }
+        ],
+        "motion": "直接绘制6帧角色收势退场，与独立烟云配合；非整张静图缩小淡出"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-xiyou-zhubajie",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-xiyou-zhubajie/front3q/exit",
+      "workingSourceDirectory": "animations/classic-xiyou-zhubajie/front3q/exit/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-xiyou-tangsanzang-portrait-enter",
+      "entityId": "classic-xiyou-tangsanzang",
+      "entityName": "唐僧",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "enter",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 560,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "custom:reveal",
+            "atMs": 240
+          }
+        ],
+        "motion": "直接绘制蓄势、亮相、展法器和收势等关键姿势；召唤光效另交付"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-xiyou-tangsanzang",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-xiyou-tangsanzang/front3q/enter",
+      "workingSourceDirectory": "animations/classic-xiyou-tangsanzang/front3q/enter/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-xiyou-tangsanzang-portrait-idle",
+      "entityId": "classic-xiyou-tangsanzang",
+      "entityName": "唐僧",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "idle",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "cycle",
+        "targetDurationMs": 1600,
+        "targetFrames": 4,
+        "events": [],
+        "motion": "直接绘制4个有区别的呼吸/眨眼关键姿势，形成前向闭合循环；头脸、法器及比例稳定，禁止整体静图平移代替动作"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-xiyou-tangsanzang",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-xiyou-tangsanzang/front3q/idle",
+      "workingSourceDirectory": "animations/classic-xiyou-tangsanzang/front3q/idle/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-xiyou-tangsanzang-portrait-attack",
+      "entityId": "classic-xiyou-tangsanzang",
+      "entityName": "唐僧",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "attack",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 640,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "hit",
+            "atMs": 240
+          }
+        ],
+        "motion": "直接绘制6帧准备、蓄力、攻击发力、跟随、回收、归位，保持镜头和持械侧；飞行弹道另交付"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-xiyou-tangsanzang",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-xiyou-tangsanzang/front3q/attack",
+      "workingSourceDirectory": "animations/classic-xiyou-tangsanzang/front3q/attack/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-xiyou-tangsanzang-portrait-hurt",
+      "entityId": "classic-xiyou-tangsanzang",
+      "entityName": "唐僧",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "hurt",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 400,
+        "targetFrames": 4,
+        "events": [
+          {
+            "name": "custom:recoil",
+            "atMs": 160
+          }
+        ],
+        "motion": "直接绘制4帧受击、后挫、缓和、恢复，不只闪烁整张卡图"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-xiyou-tangsanzang",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt",
+      "workingSourceDirectory": "animations/classic-xiyou-tangsanzang/front3q/hurt/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+    },
+    {
+      "id": "anim-classic-xiyou-tangsanzang-portrait-exit",
+      "entityId": "classic-xiyou-tangsanzang",
+      "entityName": "唐僧",
+      "scopeGroupId": "classic-literature-01",
+      "viewId": "portrait-front-three-quarter",
+      "actionId": "exit",
+      "status": "pending_direct_2d_keyframes",
+      "acceptanceStatus": "not_reviewed",
+      "motionSource": "direct_ai_drawn_2d_keyframes",
+      "designSpecification": {
+        "kind": "oneshot",
+        "targetDurationMs": 560,
+        "targetFrames": 6,
+        "events": [
+          {
+            "name": "custom:leave",
+            "atMs": 400
+          }
+        ],
+        "motion": "直接绘制6帧角色收势退场，与独立烟云配合；非整张静图缩小淡出"
+      },
+      "actualFrames": null,
+      "actualDurationMs": null,
+      "actualSourceCanvas": null,
+      "actualOutputCanvas": null,
+      "actualAnchor": null,
+      "actualFps": null,
+      "approvedMaster": null,
+      "masterAssetId": "master-classic-xiyou-tangsanzang",
+      "generatedClip": null,
+      "outputDirectory": "delivery/animations/classic-xiyou-tangsanzang/front3q/exit",
+      "workingSourceDirectory": "animations/classic-xiyou-tangsanzang/front3q/exit/source",
+      "rgbaSequence": null,
+      "atlas": null,
+      "sliceMap": null,
+      "playbackPreview": null,
+      "generationRecord": null,
+      "model": null,
+      "quality": null,
+      "blockers": [
+        "approved_character_master_missing",
+        "direct_2d_keyframes_not_yet_generated"
+      ],
+      "unityValidation": "not_started",
+      "actualReferenceInputRecord": null,
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
     }
   ],
-  "updatedAt": "2026-11-29T03:17:25.058158+00:00",
+  "updatedAt": "2026-11-30T06:07:15.145469+00:00",
   "motionSource": "direct_ai_drawn_2d_keyframes",
   "videoRequired": false,
   "historicalVideoRoute": {
@@ -34357,5 +37171,120 @@
     "firstActionStatus": "in_progress_not_accepted"
   },
   "masterInventoryCoverage": "records/character-master-coverage.json",
-  "viewContractNote": "稳定viewId中的portrait沿用历史标识；当前标准2D路线仍须独立完整透明母图。卡框内肖像不能代替角色母图或动作。"
+  "viewContractNote": "稳定viewId中的portrait沿用历史标识；当前标准2D路线仍须独立完整透明母图。卡框内肖像不能代替角色母图或动作。",
+  "contentScopeGroups": {
+    "original": {
+      "entityIds": [
+        "hero-01",
+        "hero-02",
+        "hero-03",
+        "enemy-01",
+        "enemy-02",
+        "enemy-03",
+        "enemy-04",
+        "enemy-05",
+        "enemy-06",
+        "collectible-f01-minion-01",
+        "collectible-f01-minion-02",
+        "collectible-f01-minion-03",
+        "collectible-f01-minion-04",
+        "collectible-f01-minion-05",
+        "collectible-f01-minion-06",
+        "collectible-f01-minion-07",
+        "collectible-f01-minion-08",
+        "collectible-f01-minion-09",
+        "collectible-f01-minion-10",
+        "collectible-f01-minion-11",
+        "collectible-f01-minion-12",
+        "collectible-f01-minion-13",
+        "collectible-f01-minion-14",
+        "collectible-f02-minion-01",
+        "collectible-f02-minion-02",
+        "collectible-f02-minion-03",
+        "collectible-f02-minion-04",
+        "collectible-f02-minion-05",
+        "collectible-f02-minion-06",
+        "collectible-f02-minion-07",
+        "collectible-f02-minion-08",
+        "collectible-f02-minion-09",
+        "collectible-f02-minion-10",
+        "collectible-f02-minion-11",
+        "collectible-f02-minion-12",
+        "collectible-f02-minion-13",
+        "collectible-f02-minion-14",
+        "collectible-f03-minion-01",
+        "collectible-f03-minion-02",
+        "collectible-f03-minion-03",
+        "collectible-f03-minion-04",
+        "collectible-f03-minion-05",
+        "collectible-f03-minion-06",
+        "collectible-f03-minion-07",
+        "collectible-f03-minion-08",
+        "collectible-f03-minion-09",
+        "collectible-f03-minion-10",
+        "collectible-f03-minion-11",
+        "collectible-f03-minion-12",
+        "collectible-f03-minion-13",
+        "collectible-f03-minion-14",
+        "collectible-neutral-minion-01",
+        "collectible-neutral-minion-02",
+        "collectible-neutral-minion-03",
+        "collectible-neutral-minion-04",
+        "collectible-neutral-minion-05",
+        "collectible-neutral-minion-06",
+        "collectible-neutral-minion-07",
+        "collectible-neutral-minion-08",
+        "collectible-neutral-minion-09",
+        "collectible-neutral-minion-10",
+        "collectible-neutral-minion-11",
+        "collectible-neutral-minion-12",
+        "collectible-neutral-minion-13",
+        "collectible-neutral-minion-14",
+        "collectible-neutral-minion-15",
+        "collectible-neutral-minion-16",
+        "collectible-neutral-minion-17",
+        "collectible-neutral-minion-18",
+        "token-01",
+        "token-02",
+        "token-03",
+        "token-04",
+        "token-05",
+        "token-06",
+        "token-07",
+        "token-08",
+        "token-09",
+        "token-10",
+        "token-11",
+        "token-12"
+      ],
+      "characterMastersRequired": 81,
+      "characterMastersAccepted": 81,
+      "requiredActions": 411,
+      "acceptedActions": 13,
+      "characterMastersProduced": 81,
+      "characterMastersPendingUserReview": 0
+    },
+    "classic-literature-01": {
+      "label": "经典人物独立扩展首组",
+      "entityIds": [
+        "classic-sanguo-guanyu",
+        "classic-sanguo-zhangfei",
+        "classic-sanguo-zhugeliang",
+        "classic-shuihu-linchong",
+        "classic-shuihu-wusong",
+        "classic-shuihu-luzhishen",
+        "classic-xiyou-sunwukong",
+        "classic-xiyou-zhubajie",
+        "classic-xiyou-tangsanzang"
+      ],
+      "characterMastersRequired": 9,
+      "characterMastersAccepted": 0,
+      "requiredActions": 45,
+      "acceptedActions": 0,
+      "suggestedKeyframes": 234,
+      "cardArtRowsIncluded": 0,
+      "characterMastersProduced": 9,
+      "characterMastersPendingUserReview": 9
+    }
+  }
 }

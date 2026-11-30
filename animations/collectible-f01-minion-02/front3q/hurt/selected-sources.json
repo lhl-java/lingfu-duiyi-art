@@ -1,0 +1,53 @@
+{
+  "entityId": "collectible-f01-minion-02",
+  "actionId": "hurt",
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "contact",
+      "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-01-v1.png",
+      "sha256": "8f7305577417561ab264ce1b51a74a618b756205ce6af95ab6090b7e202a0605",
+      "generationRecord": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-01-v1.png.generation.json"
+    },
+    {
+      "frame": 2,
+      "phase": "recoil",
+      "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-02-v1.png",
+      "sha256": "c00c30a5613612db7a51be460f91dd4d9d4e14e7c72fbf51bf81af76a9be7317",
+      "generationRecord": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-02-v1.png.generation.json"
+    },
+    {
+      "frame": 3,
+      "phase": "brace",
+      "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v3.png",
+      "sha256": "954f224ecda02567de2002fd81a0e6010b089c834bd03c0e15b5cc4bdf75fd78",
+      "generationRecord": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v3.png.generation.json"
+    },
+    {
+      "frame": 4,
+      "phase": "regain_guard",
+      "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-04-v1.png",
+      "sha256": "0517fb0094219eaefd161dbbaffedcd1fc09c513c25565d7fda001857820f1ee",
+      "generationRecord": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-04-v1.png.generation.json"
+    }
+  ],
+  "rejectedPreservedSources": [
+    {
+      "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v1.png",
+      "sha256": "c34a608e3cc7fbb7067e41b04af0fe50fb070c26cc1b61138856daf38dd9020c",
+      "generationRecord": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v1.png.generation.json",
+      "status": "needs_revision",
+      "reason": "Visible white/gray haze behind the figure violates transparent background requirement; must be removed by real image edit, not alpha-threshold cleanup.",
+      "selected": false
+    },
+    {
+      "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v2.png",
+      "sha256": "081e37b130a1ccdf329ca747ef9efd25a7bb4f3a38f8546464a70a8e87a0407b",
+      "generationRecord": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v2.png.generation.json",
+      "status": "needs_revision",
+      "reason": "Actual AI edit returned but visible pale background haze remains; not selected for action package.",
+      "selected": false
+    }
+  ],
+  "status": "candidate_pending_user_review"
+}

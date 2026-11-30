@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "assetId": "master-classic-sanguo-zhugeliang",
+  "entityId": "classic-sanguo-zhugeliang",
+  "name": "诸葛亮",
+  "scopeGroupId": "classic-literature-01",
+  "recordedAt": "2026-11-30T05:23:02.371803+00:00",
+  "status": "technical_checked_candidate_pending_user_review",
+  "artAcceptance": "in_review",
+  "userVisualReviewStatus": "pending",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhugeliang-processing.json",
+  "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhugeliang-source-link.json",
+  "originalPackageManifest": "classic-expansion-20261129/zhugeliang-master-v1/package-manifest.json",
+  "originalPackageManifestSha256": "08b888d382f5c7cdb0f96a4a83b8ae4de1d847046c119a8fe8fbe17ac54db1e3",
+  "originalQaRecord": "classic-expansion-20261129/zhugeliang-master-v1/qa.json",
+  "originalQaRecordSha256": "f3f346db88540a66941507c3097b11ded82d898aeb12d86658d77ce0ffe16272",
+  "candidate": {
+    "file": "classic-expansion-20261129/zhugeliang-master-v1/master.png",
+    "sha256": "ce107268f063d8761b7f3a291548f53cbf54b310de61ccab5d77fb1a3edd34f4",
+    "source": "classic-expansion-20261129/zhugeliang-master-v1/source.png",
+    "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhugeliang-source-link.json",
+    "sourceNativeSize": [
+      1254,
+      1254
+    ],
+    "canvas": [
+      1344,
+      1344
+    ]
+  },
+  "technicalChecks": {
+    "packageManifestFilesChecked": 18,
+    "sourceMode": "RGBA",
+    "sourceNativeSize": [
+      1254,
+      1254
+    ],
+    "canvas": [
+      1344,
+      1344
+    ],
+    "sourceOffset": [
+      45,
+      45
+    ],
+    "sourceScale": 1,
+    "upscaled": false,
+    "alphaCleanupApplied": false,
+    "nativePixelsPreserved": true,
+    "rgbaTransparentPaddingVerified": true,
+    "promptInvocationReferenceChainChecked": true,
+    "generationInvocationCount": 1,
+    "previewsChecked": 2
+  },
+  "warnings": [
+    "Source contains neither declared sRGB chunk nor ICC; sRGB encoding remains unverified.",
+    "Native nonzero alpha touches an outer edge; inspect faint residue. No alpha cleanup was applied."
+  ],
+  "inheritedAssistantVisualObservations": {
+    "recordedAt": "2026-11-30T04:52:08.910762+00:00",
+    "reviewerType": "assistant_observations_only",
+    "method": "Actually viewed built-in generated native source presentation, padded native 1344px master and both 512px and 256px light/dark composites with view_image; source pixel identity verified independently.",
+    "observed": [
+      "Folded blue lun-jin headwrap, neat moustache and tapered chin beard, pale-blue/ivory broad sleeves and feather fan identify Zhuge Liang.",
+      "Single white-to-blue feather fan has a continuous handle and coherent grip; the face and beard remain visible. No copied official winged hat or seal.",
+      "Both pale-blue shoes and all cloth ties remain inside the padded canvas. Soft silk, restrained warm-gold cloud trim and jade belt fit the approved family.",
+      "512px and 256px light/dark previews preserve the headwrap and fan outlines and a calm scholarly identity distinct from armored warriors."
+    ],
+    "limitations": [
+      "Low-alpha edge pixels are preserved without cleanup; their nonzero bounding box is separate from the alpha>8 visible contour measurement.",
+      "No declared ICC or sRGB chunk; color space remains unverified. Actual tool model/quality are unknown.",
+      "No user visual acceptance, engine preview, portrait crop, animation, atlas or action registration has been completed."
+    ],
+    "grantsVisualAcceptance": false
+  },
+  "inheritedObservationScope": "Copied from original package QA; not a new visual review or acceptance.",
+  "noNewGeneration": true,
+  "computerUseUsed": false,
+  "scope": "Technical file/hash/padding/provenance checks only; no new visual opinion or user art acceptance.",
+  "allGameArtComplete": false
+}

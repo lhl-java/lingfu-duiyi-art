@@ -17,7 +17,7 @@ for patch in patches:
         assert dependency['artAcceptance']=='accepted' and dependency['sha256']==digest
     process=read(patch['processingRecord']);assert process['sha256']==patch['candidateSha256']
     variant.setdefault('previousStaticComposition',dict(file=patch['previousFile'],sha256=patch['previousSha256'],layoutRecord=variant.get('layoutRecord')))
-    variant.update(actualOutputPath=patch['candidateFile'],sha256=patch['candidateSha256'],actualCanvas=[1920,1080],mode='RGBA',
+    variant.update(actualOutputPath=patch['candidateFile'],sha256=patch['candidateSha256'],actualCanvas=process['canvas'],mode=process['mode'],
         production='processed',artAcceptance='in_review',layoutRecord=patch['layout'],processingRecord=patch['processingRecord'],
         nativeArtDependencies=patch['nativeArtDependencies'],nativeArtVariantDependencies=patch['nativeArtVariantDependencies'],
         uncompletedNativeArtDependencies=[],unadoptedNativeArtDependencies=[],nativeReplacementVisualReviewPending=True,

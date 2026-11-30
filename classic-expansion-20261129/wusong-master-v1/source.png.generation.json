@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "entityId": "classic-shuihu-wusong",
+  "name": "武松",
+  "file": "source.png",
+  "sha256": "a4170ec838d07c51404961a875c64c5b5af7c0f7be1b4bcc6a293bf9d9c33b3f",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityReason": "Host-managed; actual model and quality not disclosed.",
+  "recordedAt": "2026-11-30T05:00:16.717599+00:00",
+  "exactGenerationTimeDisclosed": false,
+  "attempts": [
+    {
+      "attempt": 1,
+      "startedAt": "2026-11-30T04:54:26.902Z",
+      "completedAt": "2026-11-30T04:55:14.288Z",
+      "status": "succeeded",
+      "tool": "image_gen.imagegen",
+      "resultKeys": [
+        "image_url",
+        "output_hint"
+      ],
+      "route": "builtin",
+      "actualModel": null,
+      "actualQuality": null,
+      "disclosure": "The built-in tool did not expose actual model or quality.",
+      "output_hint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22ac6-d466-7d60-94a4-8cbcc6236d42 as C:\\Users\\luyua\\.codex\\generated_images\\01a22ac6-d466-7d60-94a4-8cbcc6236d42\\exec-06bd9cc8-e04e-4d6c-a2b4-e1101eb30541.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "sourceCopy": "source.png",
+      "imageUrlEmbedded": false,
+      "fallbackUsed": false,
+      "referencesViewedImmediatelyBefore": true,
+      "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22ac6-d466-7d60-94a4-8cbcc6236d42\\exec-06bd9cc8-e04e-4d6c-a2b4-e1101eb30541.png"
+    }
+  ],
+  "submittedParameters": {
+    "prompt": "Use-case: stylized-concept.\nROLE/PURPOSE: Generate ONE original full-body static character master for an existing Chinese Daoist chibi fantasy card game, using a classical Water Margin character reinterpreted in the project's visual family.\nART DIRECTION: Match the input references' rounded large-head short-body Q proportions, polished softly hand-painted 2D illustration, upper-left warm light, tactile cloth, jade ornaments and warm-gold fittings. Not photorealistic, not a 3D render. Keep an immediately readable silhouette and clear face at 256px.\nVIEW / COMPOSITION: Full body front three-quarter view with face toward viewer. Centered single subject; all clothing, both feet, every weapon tip and all ornaments fully visible. Fit the entire character plus weapons within a square with generous transparent breathing room on all four edges, minimum 6% clear margin. No part crosses an edge.\nTECHNICAL OUTPUT: One native square illustration ideally 1254x1254 pixels, genuine transparent RGBA background with no baked fill or checkerboard. Do not upscale. Isolated full-body static character candidate. No environment, pedestal, ground, cast ground shadow, logo, text, label, border, panel, card frame, watermark, magic FX or floating particles.\nSOURCE EXCLUSION: Original character redesign from classical literary identity and the supplied approved project style references only. Do not use or imitate any 三国志11 / Romance of the Three Kingdoms XI game character art, costume, portrait, pose or design. Do not copy the reference characters' identity, props, hairstyles or exact costume.\nREFERENCE INPUT ROLES: Image 1 hero-01/master.png defines youthful large-head/short-body chibi proportions, expression, tactile soft painting and jade/ivory/warm-gold family. Image 2 enemy-02/master.png defines compact martial garment layers, forearm guards, boots and clean weapon-bearing silhouette. Use only painting/proportions/materials.\nSUBJECT/IDENTITY: 武松 / Wu Song from Water Margin. One sturdy athletic young-adult male martial pilgrim, broad rounded shoulders and short strong limbs in a cute large-head Q silhouette, warm tan face, strong black brows, confident focused eyes and a closed-mouth determined half-smile. Medium-long thick black hair reaches shoulders, restrained simple dark-jade pilgrim headband with warm-gold central round ornament; no helmet, no Taoist crown. Clean youthful face with a very light neat moustache.\nCOSTUME: Sleeveless or short-sleeved jade-green wandering pilgrim martial vest over an ivory wrap tunic, ivory scarf collar, broad dark teal sash, simple brown wooden prayer beads clearly draped around neck, warm-gold cloud-scroll edging limited to hems, cloth forearm wraps and small bronze wrist guards, ivory trousers gathered at calves, dark-jade cloth boots. Compact athletic build, clear pilgrim identity, not identical to project Daoist robe.\nSIGNATURE PROPS AND POSE: Exactly TWO matching ring-hilt sabers / 双戒刀, one short broad single-edged slightly curved steel saber in each hand, clear dark-teal wrapped hilts, a simple round metal ring at each pommel, gold guards. Each hand grips its own visible connected hilt naturally; both blades angled downward and outward away from the body, tips fully inside canvas, separated from trousers. No third weapon, no blades crossing face or limbs. Stable wide-legged compact heroic stance, both complete boots visible.\n",
+    "referenced_image_paths": [
+      "E:/work/lingfu-duiyi-art/delivery/characters/hero-01/master.png",
+      "E:/work/lingfu-duiyi-art/delivery/characters/enemy-02/master.png"
+    ],
+    "transparent_background": true
+  },
+  "promptFile": "prompt.txt",
+  "referencesFile": "references.json",
+  "references": [
+    {
+      "path": "E:/work/lingfu-duiyi-art/delivery/characters/hero-01/master.png",
+      "purpose": "已验收项目英雄：青年大头短身Q版、表情、玉绿米白暖金和柔和手绘材质；不复制束发、道袍或桃木剑。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened using tools.view_image immediately before this character imagegen call in the same exec.",
+      "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39"
+    },
+    {
+      "path": "E:/work/lingfu-duiyi-art/delivery/characters/enemy-02/master.png",
+      "purpose": "已验收竹影剑客：近身武者服装层次、护腕/靴、双手持物和完整武器剪影的画法；不复制女性身份、长辫或竹剑。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened using tools.view_image immediately before this character imagegen call in the same exec.",
+      "sha256": "75a4cd6341b66ede6698f5f99abc556266c1182ae34cba1f13dc33dbdbadabd2"
+    }
+  ],
+  "originalNativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "pngMetadataKeys": [],
+  "pngChunkNames": [
+    "IHDR",
+    "caBX",
+    "IDAT",
+    "IEND"
+  ],
+  "sourceByteIdenticalToToolOutput": true,
+  "embeddedProvenance": "Native source retained byte-identical including PNG chunks; derivative does not claim original credentials.",
+  "outputKind": "generated_original_static_character_master_candidate",
+  "artAcceptance": "pending_user_review",
+  "userReview": null,
+  "unityValidation": "not_started"
+}

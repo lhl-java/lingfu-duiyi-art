@@ -1,0 +1,51 @@
+{
+  "recordedAt": "2026-11-30T05:16:36.760198+00:00",
+  "previousAttemptsRecord": "records/continuation-20261127/qingzhu-hurt-generation-attempts.json",
+  "previousAttemptsSha256": "9c62f42e76602a893a4c6544fb99fb438cc0da36e2db9219027b37c114f6cc59",
+  "newAttempts": [
+    {
+      "frame": 3,
+      "version": 3,
+      "source": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v3.png",
+      "sha256": "954f224ecda02567de2002fd81a0e6010b089c834bd03c0e15b5cc4bdf75fd78",
+      "generationRecord": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v3.png.generation.json",
+      "receiptRecord": "records/continuation-20261127/collectible-f01-minion-02-hurt-frame-03-v3-receipt.json",
+      "status": "succeeded",
+      "actualModel": null,
+      "actualQuality": null
+    },
+    {
+      "frame": 4,
+      "version": 1,
+      "source": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-04-v1.png",
+      "sha256": "0517fb0094219eaefd161dbbaffedcd1fc09c513c25565d7fda001857820f1ee",
+      "generationRecord": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-04-v1.png.generation.json",
+      "receiptRecord": "records/continuation-20261127/collectible-f01-minion-02-hurt-frame-04-v1-receipt.json",
+      "status": "succeeded",
+      "actualModel": null,
+      "actualQuality": null
+    }
+  ],
+  "rejectedPreservedSources": [
+    {
+      "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v1.png",
+      "sha256": "c34a608e3cc7fbb7067e41b04af0fe50fb070c26cc1b61138856daf38dd9020c",
+      "generationRecord": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v1.png.generation.json",
+      "status": "needs_revision",
+      "reason": "Visible white/gray haze behind the figure violates transparent background requirement; must be removed by real image edit, not alpha-threshold cleanup.",
+      "selected": false
+    },
+    {
+      "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v2.png",
+      "sha256": "081e37b130a1ccdf329ca747ef9efd25a7bb4f3a38f8546464a70a8e87a0407b",
+      "generationRecord": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v2.png.generation.json",
+      "status": "needs_revision",
+      "reason": "Actual AI edit returned but visible pale background haze remains; not selected for action package.",
+      "selected": false
+    }
+  ],
+  "selectedSources": "animations/collectible-f01-minion-02/front3q/hurt/selected-sources.json",
+  "networkAttemptCountPerNewImage": 1,
+  "paidFallbackUsed": false,
+  "completeActionApproval": false
+}

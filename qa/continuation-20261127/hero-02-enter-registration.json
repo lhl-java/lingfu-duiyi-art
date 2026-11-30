@@ -1,0 +1,35 @@
+{
+  "entityId": "hero-02",
+  "actionId": "enter",
+  "recordedAt": "2026-11-29T08:36:35.403997+00:00",
+  "masterSha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+  "sourceToOutputOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "anchorTopLeft": [
+    690,
+    1260
+  ],
+  "sourceFloorObservedY": 1215,
+  "sourceRootSuggested": [
+    645,
+    1215
+  ],
+  "observationMethod": "Actual generated full frames plus fixed boot crop contact opened with functions.view_image; no bbox fitting or per-frame translation.",
+  "observations": [
+    "Frame01 raises the viewer-right boot during the small step; the viewer-left sole remains near source1215.",
+    "Frame02 plants both boots in a visibly wider bent-knee landing. Frames03..06 rise and settle without changing export translation.",
+    "Foot-only high-alpha bottom diagnostics: source1217,1218,1215,1215,1214,1214. A single observed floor source1215 / output1260 is used; no sole was snapped to this line.",
+    "The body centre remains approximately source645; the wider landing, sleeve travel and talisman extension are intended pose changes, retained at scale1.",
+    "Right hand stays viewer-left and holds two yellow talismans; left hand viewer-right keeps the two-finger greeting."
+  ],
+  "warnings": [
+    "Foot baseline varies by several native pixels and the landing widens the stance; identity/body volume, foot drift and actual560ms rhythm remain pending user review.",
+    "Anchor is an observed full-body foot root, not the historical card-portrait chest anchor."
+  ],
+  "preview": "qa/continuation-20261127/hero-02-enter-foot-observation.png",
+  "userReviewConfirmed": false,
+  "artAcceptance": "candidate_pending_user_review"
+}

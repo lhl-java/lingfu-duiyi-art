@@ -1,0 +1,97 @@
+{
+  "file": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-02-v1.png",
+  "sha256": "c00c30a5613612db7a51be460f91dd4d9d4e14e7c72fbf51bf81af76a9be7317",
+  "width": 1254,
+  "height": 1254,
+  "format": "PNG",
+  "mode": "RGBA",
+  "imageMetadataKeys": [],
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "fullyTransparentPixels": 798785,
+    "bbox": [
+      0,
+      0,
+      1238,
+      1254
+    ],
+    "visibleAbove8BBox": [
+      96,
+      8,
+      1180,
+      1247
+    ]
+  },
+  "colorEncoding": {
+    "iccPresent": false,
+    "sRGBChunkPresent": false,
+    "verified": false
+  },
+  "recordedAt": "2026-11-30T04:56:38.443817+00:00",
+  "generatedAt": "2026-11-30T04:52:07.237971+00:00",
+  "generatedAtEvidence": "host_file_creation_time_not_service_timestamp",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "art_source": "host_image",
+  "callId": "exec-c2aa5232-aeed-4153-8719-3e6abe2f531f",
+  "actualModel": null,
+  "actualQuality": null,
+  "prompt": "prompts/continuation-20261127/collectible-f01-minion-02-hurt-frame-02-v1.txt",
+  "promptSha256": "e8a774cbeaefa850651a6311df8566e2f385bba8cb2cfe5b9d46d9ac24aa31f9",
+  "references": [
+    {
+      "path": "art/characters/collectible-f01-minion-02-master-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+      "sha256": "5b7ebb92755cebaf6bbe7a7bd38fe6daed5bb1e5c752e0ec069f3f30c94024f0",
+      "role": "exact user-approved native identity master; Daoist chibi proportions, clothing, one sword, hand ownership and camera",
+      "inputImageIndex": 1,
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "observationEvidence": "Actual root view_image in current turn preceded the successful built-in imagegen call; no service timestamp is inferred."
+    },
+    {
+      "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-01-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-01-v1.png",
+      "sha256": "8f7305577417561ab264ce1b51a74a618b756205ce6af95ab6090b7e202a0605",
+      "role": "actual hurt frame1 candidate for registration and anatomy continuity; approved native master remains identity authority",
+      "inputImageIndex": 2,
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "observationEvidence": "Root explicitly supplied the observed inputs flag after the real view_image and imagegen calls."
+    }
+  ],
+  "submittedParameters": {
+    "prompt": "Use case: identity-preserve. ONE independently drawn full-body 2D animation key pose for 灵符对弈 青竹剑客 collectible-f01-minion-02 hurt. Input1 is the exact user-approved native master and fixes identity, camera, anatomy, outfit and hand ownership. Preserve the youthful male chibi proportions, amber eyes, dark-brown long high ponytail with jade/green hair tie, green bamboo-patterned ivory/gold robe and split skirt, gold/jade belt ornaments, paired green boots, round woven bamboo travelling hat strapped behind him, and ONE straight silver blade with green/gold hilt and red tassel. Both hands grip the same hilt on viewer-right, blade points diagonally across the torso toward viewer-left. No additional weapon, blade, hand, fingers or leg. No mirroring.\nInput2 is the actual hurt frame1 candidate for stable registration and anatomy continuity; the accepted identity master input1 remains authoritative.\nFrame2 peak recoil: upper torso and head lean back slightly, knees compress asymmetrically and shoulders draw back; eyes squint naturally in pain without changing face identity. Both hands still firmly grip the one same hilt on viewer-right, blade across torso toward viewer-left, no weapon side swap. Robe ribbons and red tassel lag forward; two boots remain complete inside canvas. Keep original overall scale; draw actual anatomy motion, not a rigid image shift.\nTechnical: native square1254x1254 real transparent RGBA, one complete isolated figure. Preserve input1 whole-canvas subject position and scale; foot/face coordinates should stay consistent, no zoom/reframe. All ponytail tips, sword tip, tassel, robe and boots fully inside the image with visible clear margin. No floor, shadow, particles, aura, background haze, UI, text, numbers, grid, sheet, watermark or multiple variants. Fully redraw the requested pose with subtle actual anatomical and cloth motion, not a static-image shift or scale. High-definition Daoist hand-painted chibi rendering matching the inputs.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-01-v1.png"
+    ],
+    "transparent_background": true
+  },
+  "originalGeneratedFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a1ce02-2be3-75b3-8d63-064587a3876d\\exec-c2aa5232-aeed-4153-8719-3e6abe2f531f.png",
+  "frame": 2,
+  "phase": "recoil",
+  "entityId": "collectible-f01-minion-02",
+  "actionId": "hurt",
+  "acceptance": "source_frame_for_user_accepted_2D_action_art",
+  "userVisualReviewRequired": true,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "都通过",
+    "evidence": "records/user-reviews/20261130/anim-collectible-f01-minion-02-portrait-hurt.json",
+    "evidenceSha256": "87b8df62d21b9c550788518dba53a4f5ab7748281be086acdde4fe28b97f1cd0",
+    "observedAt": "2026-11-30T06:07:12.637300+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-02/front3q/hurt/atlas.png",
+      "sha256": "10472adf806812f8a94c14c8d79d38189b7e494a80338cc73fbaa27001e75aca"
+    },
+    "reviewedSequenceSha256": "36e0d30ed14ffb50e73624108bdf95bd7bceb3e82cd2c53c5c5e22985f8aa7c0",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
+}

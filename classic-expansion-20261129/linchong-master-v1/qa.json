@@ -1,0 +1,182 @@
+{
+  "entityId": "classic-shuihu-linchong",
+  "name": "林冲",
+  "recordedAt": "2026-11-30T05:00:16.707804+00:00",
+  "status": "pending_user_review",
+  "artAcceptance": "pending_user_review",
+  "allGameArtComplete": false,
+  "technicalChecks": {
+    "sourcePngDecodable": true,
+    "nativeSize": [
+      1254,
+      1254
+    ],
+    "sourceMode": "RGBA",
+    "trueVariableAlpha": true,
+    "sourceByteIdenticalToToolCache": true,
+    "masterSize": [
+      1344,
+      1344
+    ],
+    "paddingPixelsPerEdge": 45,
+    "masterCenterPixelsIdentical": true,
+    "sourceScale": 1,
+    "upscaled": false,
+    "alphaCleanupApplied": false,
+    "alpha": {
+      "thresholdExclusive": 0,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1107808,
+      "fullyOpaquePixels": 1351,
+      "partiallyTransparentPixels": 463357,
+      "bboxLTRBExclusive": [
+        31,
+        16,
+        1224,
+        1204
+      ],
+      "marginsLTRBPixels": [
+        31,
+        16,
+        30,
+        50
+      ]
+    },
+    "visibleAlphaAbove8": {
+      "thresholdExclusive": 8,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1107808,
+      "fullyOpaquePixels": 1351,
+      "partiallyTransparentPixels": 463357,
+      "bboxLTRBExclusive": [
+        283,
+        18,
+        1007,
+        1195
+      ],
+      "marginsLTRBPixels": [
+        283,
+        18,
+        247,
+        59
+      ]
+    },
+    "masterAlpha": {
+      "thresholdExclusive": 0,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1341628,
+      "fullyOpaquePixels": 1351,
+      "partiallyTransparentPixels": 463357,
+      "bboxLTRBExclusive": [
+        76,
+        61,
+        1269,
+        1249
+      ],
+      "marginsLTRBPixels": [
+        76,
+        61,
+        75,
+        95
+      ]
+    },
+    "masterVisibleAlphaAbove8": {
+      "thresholdExclusive": 8,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1341628,
+      "fullyOpaquePixels": 1351,
+      "partiallyTransparentPixels": 463357,
+      "bboxLTRBExclusive": [
+        328,
+        63,
+        1052,
+        1240
+      ],
+      "marginsLTRBPixels": [
+        328,
+        63,
+        292,
+        104
+      ]
+    }
+  },
+  "referencesActuallyViewedAndSubmitted": [
+    {
+      "path": "E:/work/lingfu-duiyi-art/delivery/characters/hero-01/master.png",
+      "purpose": "已验收项目英雄：俊朗青年Q版比例、圆润脸部、玉绿米白暖金、丝绸和玉石金属绘画质感；不复制身份、束发或桃木剑。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened using tools.view_image immediately before this character imagegen call in the same exec.",
+      "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39"
+    },
+    {
+      "path": "E:/work/lingfu-duiyi-art/delivery/characters/enemy-02/master.png",
+      "purpose": "已验收竹影剑客：武者短身比例、短披风/护腕/靴与武器握持的完整剪影和绘画密度；不复制女性脸部、长辫或竹剑。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened using tools.view_image immediately before this character imagegen call in the same exec.",
+      "sha256": "75a4cd6341b66ede6698f5f99abc556266c1182ae34cba1f13dc33dbdbadabd2"
+    }
+  ],
+  "assistantVisualObservations": {
+    "recordedAt": "2026-11-30T05:02:06.972Z",
+    "reviewerType": "assistant_observations_only",
+    "method": "Actually opened the saved native source.png, padded 1344px master.png and both 512px and 256px light/dark composites using tools.view_image; source-to-master pixel preservation separately verified.",
+    "observed": [
+      "Calm youthful masculine face, neat moustache/chin beard, jade warrior headwrap and short cape remain clear.",
+      "Exactly one long spear is complete with leaf blade, connected socket, one continuous shaft and butt cap; the grip is readable.",
+      "Both boots are complete. Large head, short limbs, ivory cloth, jade textiles and warm-gold trim match the supplied project family.",
+      "512px and 256px light/dark composites retain a readable face, headwrap, cape and spear silhouette without baked scenery or ground."
+    ],
+    "limitations": [
+      "Actual model and quality are not disclosed by the built-in tool and remain null.",
+      "No ICC or sRGB declaration exists in the source. Source bytes and all alpha, including faint residue, were retained without cleanup.",
+      "Actual visible-alpha margins are recorded; some native sides are tighter than requested 6%, though the complete visible character and weapons are inside the canvas.",
+      "No user visual acceptance, engine validation, portrait crop, animation or atlas is complete."
+    ],
+    "grantsVisualAcceptance": false,
+    "userVisualAcceptance": null
+  },
+  "userVisualAcceptance": null,
+  "reviewChecklist": [
+    "handsome calm young-adult face, warrior headwrap, cape",
+    "single continuous long spear and clear hand grip",
+    "both boots, complete spearhead and butt cap, generous margins"
+  ],
+  "warnings": [
+    "Source has no declared ICC or sRGB chunk; color-space encoding remains unverified.",
+    "Native visible-alpha margins do not meet every requested 6% margin; full art retained and master only adds 45px transparent padding per side."
+  ],
+  "sharedIndexesModified": false,
+  "animationCreated": false,
+  "remaining": "User visual review and any revisions; separate portrait/action production and engine validation.",
+  "sourceChain": {
+    "source.png": "98f34d62dc9a2a4eb331183e9ebaabc2f3a80d587f751382dc2f5f3f8b9aa6b4",
+    "source.png.generation.json": "ed675b21421402ea3a23dcf8730a02b2b3319ec3d6b487dc353cc9d010fbb9e4",
+    "master.png": "e88c8c53dff8f118b8aff26eac510ef9fc86762cee915cf67fde610e2ee7aebf",
+    "master.png.processing.json": "9e7ba915c3a1e228d2a0fd7099cc98046a5c3a4e08fd8ae40d3c1423108d0559",
+    "prompt.txt": "421f2bea183b42b741eff3f5e76851bb88c424e21897c661e29c77a668bececb",
+    "invocation.json": "9b6467feb931eb95b4825e2145e442b0f8f92580e08e2a88287db3389c3d35a4",
+    "generation-receipt.json": "264e46ca090ec3a25558aa2ae6cf3563d08877ac4a82396e1a0dae26f4e3cf84",
+    "character-brief.json": "c5841b7f8da6cfbe7255189588013f6c506389a07ec763ab435a80f3eb3a49e7",
+    "references.json": "f8a99efcab24e45105649bd3518b13623810bcc4c78ccf7937e05b3b49173168",
+    "references.md": "dae168dfee3a85dfba5caaf17e00b5e25269b04ae4e8ba94b3b38a727c7b41e8",
+    "light-dark-512.png": "27df5a47a221b5a26a049b87799f0a52d7a67923a0df7dc7b78e1ba3926bf0b1",
+    "light-dark-256.png": "2150153683f3506cbefdfdb6a2f1a57f503fe08bd3fc2b7162dee05f15f1f848",
+    "visual-review.json": "079d17e65c7c087a8f71ee639610511ca50c7dd38c9810890fd6083a42ff9261"
+  }
+}

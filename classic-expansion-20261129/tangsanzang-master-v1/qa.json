@@ -1,0 +1,178 @@
+{
+  "entityId": "classic-xiyou-tangsanzang",
+  "name": "唐僧",
+  "recordedAt": "2026-11-30T05:02:34.666508+00:00",
+  "status": "pending_user_review",
+  "artAcceptance": "pending_user_review",
+  "allGameArtComplete": false,
+  "technicalChecks": {
+    "sourcePngDecodable": true,
+    "nativeSize": [
+      1254,
+      1254
+    ],
+    "sourceMode": "RGBA",
+    "trueVariableAlpha": true,
+    "sourceByteIdenticalToToolCache": true,
+    "masterSize": [
+      1344,
+      1344
+    ],
+    "paddingPixelsPerEdge": 45,
+    "masterCenterPixelsIdentical": true,
+    "sourceScale": 1,
+    "upscaled": false,
+    "alphaCleanupApplied": false,
+    "alpha": {
+      "thresholdExclusive": 0,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 939492,
+      "fullyOpaquePixels": 1040,
+      "partiallyTransparentPixels": 631984,
+      "bboxLTRBExclusive": [
+        0,
+        17,
+        1234,
+        1222
+      ],
+      "marginsLTRBPixels": [
+        0,
+        17,
+        20,
+        32
+      ]
+    },
+    "masterAlpha": {
+      "thresholdExclusive": 0,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1173312,
+      "fullyOpaquePixels": 1040,
+      "partiallyTransparentPixels": 631984,
+      "bboxLTRBExclusive": [
+        45,
+        62,
+        1279,
+        1267
+      ],
+      "marginsLTRBPixels": [
+        45,
+        62,
+        65,
+        77
+      ]
+    },
+    "masterVisibleAlphaAbove8": {
+      "thresholdExclusive": 8,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1173312,
+      "fullyOpaquePixels": 1040,
+      "partiallyTransparentPixels": 631984,
+      "bboxLTRBExclusive": [
+        253,
+        71,
+        1055,
+        1251
+      ],
+      "marginsLTRBPixels": [
+        253,
+        71,
+        289,
+        93
+      ]
+    }
+  },
+  "referencesActuallyViewedAndSubmitted": [
+    {
+      "path": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\tangsanzang-master-v1\\source-v1.png",
+      "purpose": "本角色未验收v1编辑目标：保留慈和青年面部、佛门法冠、袈裟、锡杖、手势与祈祷珠；仅用AI编辑移除头后不需要的光晕，不把v1当已通过参考。",
+      "role": "edit_target",
+      "acceptanceStatus": "unaccepted_superseded_initial_candidate",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the targeted imagegen edit call.",
+      "sha256": "6713790068446f6d9b56c62b124cd122eb66b0bcab51c890c1c5bc0bc200e227"
+    },
+    {
+      "path": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-01\\master.png",
+      "purpose": "已验收项目英雄：透明切边、软绘材质及Q版比例支持；不复制人脸、发型、道袍、剑或道士职业。",
+      "role": "approved_style_reference",
+      "acceptanceStatus": "accepted",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the targeted imagegen edit call.",
+      "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39"
+    }
+  ],
+  "assistantVisualObservations": {
+    "recordedAt": "2026-11-30T05:05:06.303663+00:00",
+    "reviewerType": "assistant_observations_only",
+    "method": "Actually viewed each built-in generated native presentation, each padded native 1344px master and its 512px and 256px light/dark composites with view_image; source pixel identity verified independently.",
+    "observed": [
+      "Gentle clean-shaven youthful face, five-panel Buddhist lotus crown, diagonally draped red-gold kashaya, ivory monastic robe and ringed staff preserve Buddhist identity.",
+      "One targeted AI edit removed the broad pale halo behind the head; initial source-v1.png, prompt, references and full receipt are retained separately.",
+      "Staff shaft/head/rings, both shoes, crown ties, greeting hand and prayer beads remain present; 512px and 256px light/dark previews retain the clean scholarly monk silhouette.",
+      "At native scale small pale areas near the left crown tie/shoulder still need user close review; do not treat technical alpha measurements as visual acceptance or final cutout approval."
+    ],
+    "limitations": [
+      "Native low-alpha edge pixels are preserved without cleanup. Nonzero-alpha and alpha>8 visible-contour bounds are separately measured.",
+      "No declared ICC or sRGB chunk; color space remains unverified. Actual tool model/quality are unknown.",
+      "No user visual acceptance, engine preview, portrait crop, animation, atlas or action registration has been completed."
+    ],
+    "grantsVisualAcceptance": false
+  },
+  "userVisualAcceptance": null,
+  "reviewChecklist": [
+    "Read source at native scale",
+    "Inspect light and dark previews at 512 and 256 pixels",
+    "Check gentle clean-shaven young face, Buddhist crown, kashaya, complete ringed monk staff and no backdrop halo",
+    "Check fingers, shaft connection, boots and all edge margins",
+    "Compare material/proportions against approved input references"
+  ],
+  "warnings": [
+    "Source contains neither declared sRGB chunk nor ICC; sRGB encoding remains unverified.",
+    "Native nonzero alpha touches an outer edge; inspect faint residue. No alpha cleanup was applied."
+  ],
+  "sharedIndexesModified": false,
+  "animationCreated": false,
+  "remaining": "User visual review, any requested revisions, separate portrait/action production and engine validation.",
+  "scopeGroupId": "classic-literature-01",
+  "backgroundIsolationReview": {
+    "broadInitialHaloRemovedByAIEdit": true,
+    "remainingCloseReviewConcern": "Small pale islands near left crown tie / shoulder; no final cutout approval.",
+    "initialUnacceptedSource": "source-v1.png",
+    "selectedSource": "source.png",
+    "programmaticMattingApplied": false
+  },
+  "sourceChain": {
+    "source.png": "8a47a66aefd1746a3dac772b04216c97f5c1889a76eb46a7b798245c75cdec58",
+    "source.png.generation.json": "6131620809bdd1f61f3ede79c5919d545c78dab51a4f4a306a4410925e8f9d6f",
+    "master.png": "0b944a82e0c1d7658d5c4c873d084f69bd774d1d9630d2f01070d2ad04ab72df",
+    "master.png.processing.json": "5387c200efd99872db8e7fbdf3d0f4d149e59667070cbdedf15970bcf9a23490",
+    "prompt.txt": "52897f51444b9174718d34f7e58b26ca037c28e12d6479b7b56d40ef37a4693c",
+    "invocation.json": "a1fc5fa11f33b81ea0261d2d2b73b6ee1e0710a8683af90452c189ec09b5e4ff",
+    "generation-receipt.json": "3db9714b9ac1d00c3af848d14b6579a9abea3e098a4a36b906f02904ded80ff4",
+    "character-brief.json": "b008dabda5bcd62604535d17550b9a56f16a3d5062a8c154f012812f1af7c300",
+    "references.json": "d6d3176ab79cb44adfd78787ed7d813f7fcf626c66e534f5398eae809cbff9f0",
+    "references.md": "3cf1c74ac9835ed6d910144dc9a47693cdf77abb535538a862014104ce71907b",
+    "light-dark-512.png": "8209caf06942ba2355baf9d468e4a8d2b0b534d798c8808943837a6f35e2cf1d",
+    "light-dark-256.png": "6b4faa868760bc73ba51154954caf846da5e1d3dbe0509fef3565336596a5efb",
+    "source-v1.png": "6713790068446f6d9b56c62b124cd122eb66b0bcab51c890c1c5bc0bc200e227",
+    "source-v1.png.generation.json": "55d87716d329ac8db5175c1c94c838caad0705ed378fe7d98ef4bebb142cf1e9",
+    "prompt-v1.txt": "45e346c74f475943070c7d409a59f1c3835417cbd5c18ddeac4bb6b2d2dfa6a5",
+    "invocation-v1.json": "01ff46bdd060aa41193a990a4340c1d7800007384b521b9f57d4a67862fd910c",
+    "generation-receipt-v1.json": "b26e1167370c6acd1d28cb24a93c0fefb1cd9f57768193b8e1fc90472ec4c4aa",
+    "references-v1.json": "43491eee8302b42dabcd70fe0065d56c678c7cb0a87c809ad9a0e63ed64d3938",
+    "references-v1.md": "857de2a822cead08cbdc2dd9adb3ac532f05fd6b808082edcc4490d5249f330b"
+  }
+}

@@ -172,6 +172,10 @@ def main():
         finalArtReadyStates=sum(v.get("artAcceptance") == "accepted" for v in ui_variants.values()))
 
     accepted_actions = [a for a in contract["actions"] if a.get("acceptanceStatus", "").startswith("passed_")]
+    candidate_actions = [a for a in contract['actions'] if a not in accepted_actions
+        and a.get('candidatePackage', {}).get('animation')
+        and within(a['candidatePackage']['animation']).is_file()
+        and sha(a['candidatePackage']['animation']) == a['candidatePackage']['sha256']]
     missing_actions = [dict(id=a["id"], entityId=a["entityId"], action=a["actionId"],
         acceptanceStatus=a["acceptanceStatus"], blockers=a.get("blockers", []))
         for a in contract["actions"] if a not in accepted_actions]
@@ -182,7 +186,7 @@ def main():
         for frame in read('qa/hero01-attack-portrait-acceptance.json').get('acceptedDerivativeFrames',[]):
             if sha(frame['file'])!=frame['sha256']: raise ValueError('Previously accepted portrait animation derivative changed')
             accepted_action_outputs.add(frame['file'])
-    fx_manifests = [r["animation"]["manifestPath"] for r in items
+    fx_manifests = [r["animation"].get("acceptedPackage", {}).get("manifestPath", r["animation"]["manifestPath"]) for r in items
         if r["category"] == "fx-sequence" and r.get("artAcceptance") == "accepted"]
     summary = inventory.get("summary", {}).copy()
     summary.update(resourceRows=len(items), requiredVariantOutputs=len(variants),
@@ -202,10 +206,26 @@ def main():
         acceptedActionNativePoses=sum(a.get("actualFrames", 0) or 0 for a in accepted_actions),
         acceptedActionFrameOutputFiles=len(accepted_action_outputs),
         requiredActions=len(contract["actions"]), completeActionsAccepted=len(accepted_actions), completeActionsProduced=len(accepted_actions),
+        completeActionCandidatesProduced=len(candidate_actions), fullActionPackagesOnDisk=len(accepted_actions)+len(candidate_actions),
         remainingUnacceptedActions=len(missing_actions), requiredFXSequences=categories["fx-sequence"]["rows"],
         acceptedFXSequences=categories["fx-sequence"]["acceptedRows"], wholeGameArtComplete=False, readyForFinalSubmission=False)
     inventory.update(summary=summary, updatedAt=now)
     masters = {r["entityId"]: r for r in items if r["category"] == "character-master"}
+    scope_groups = {}
+    for group_id, previous in inventory.get('contentScopeGroups', {}).items():
+        group = dict(previous)
+        entity_ids = set(group['entityIds'])
+        group_masters = [masters[key] for key in entity_ids]
+        group_actions = [a for a in contract['actions'] if a['entityId'] in entity_ids]
+        group.update(characterMastersRequired=len(group_masters),
+            characterMastersAccepted=sum(r.get('artAcceptance') == 'accepted' for r in group_masters),
+            characterMastersProduced=sum(bool(r.get('sourceDesignPath')) and within(r['sourceDesignPath']).is_file() for r in group_masters),
+            characterMastersPendingUserReview=sum(r.get('artAcceptance') != 'accepted' and bool(r.get('sourceDesignPath')) and within(r['sourceDesignPath']).is_file() for r in group_masters),
+            requiredActions=len(group_actions),
+            acceptedActions=sum(a.get('acceptanceStatus', '').startswith('passed_') for a in group_actions))
+        scope_groups[group_id] = group
+    inventory['contentScopeGroups'] = scope_groups
+    contract['contentScopeGroups'] = scope_groups
     coverage = read("records/character-master-coverage.json")
     coverage_entities = []
     for entity in contract["entities"]:
@@ -358,6 +378,7 @@ def main():
         acceptanceStatus=a["acceptanceStatus"], generationRecord=a["generationRecord"], blockers=a["blockers"], unityValidation="not_started")
         for a in contract["actions"]]
     outputs = {
+        "animations/action-contract.json": contract,
         "records/art-inventory.json": inventory, "records/character-master-coverage.json": coverage,
         "qa/delivery-file-audit.json": audit, "qa/ui/state-layout-acceptance.json": ui,
         "delivery/ui/screen-manifest.json": ui_manifest, "delivery/accepted-assets.json": accepted,

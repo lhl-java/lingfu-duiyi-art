@@ -1,0 +1,141 @@
+{
+  "entityId": "hero-03",
+  "entityName": "胡百草",
+  "actionId": "idle",
+  "id": "anim-hero-03-portrait-idle",
+  "recordedAt": "2026-11-29T14:47:11.502272+00:00",
+  "animation": "delivery/animations/hero-03/front3q/idle/animation.json",
+  "animationSha256": "221b5a4e58c5895d7b500bac48a72241e396f9d0aec78056e1a846b3011cf225",
+  "artAcceptance": "candidate_pending_user_review",
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "internalChecksOnly": true,
+  "sourceCount": 4,
+  "frameCount": 4,
+  "durationsMs": [
+    500,
+    420,
+    180,
+    500
+  ],
+  "totalDurationMs": 1600,
+  "loop": true,
+  "contactSheet": "delivery/animations/hero-03/front3q/idle/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/hero-03/front3q/idle/previews/idle-light-512.gif",
+  "previews": [
+    "delivery/animations/hero-03/front3q/idle/previews/idle-light-512.gif",
+    "delivery/animations/hero-03/front3q/idle/previews/idle-light-128.gif",
+    "delivery/animations/hero-03/front3q/idle/previews/idle-dark-512.gif",
+    "delivery/animations/hero-03/front3q/idle/previews/idle-dark-128.gif",
+    "delivery/animations/hero-03/front3q/idle/previews/contact-light-dark.png",
+    "delivery/animations/hero-03/front3q/idle/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/hero-03/front3q/idle/previews/idle-light-512.gif",
+      "sha256": "7ecfefd7f0910dcb43c66d9a1acabb76dac37ac61a297fb32444d2780a2d3e6b",
+      "canvas": [
+        512,
+        512
+      ],
+      "frames": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "previewRepeats": true,
+      "clipLoop": true
+    },
+    {
+      "file": "delivery/animations/hero-03/front3q/idle/previews/idle-light-128.gif",
+      "sha256": "560e59eaecd7761c3f65f23db07a590077db2583705cdd430499c3347fd5fd8b",
+      "canvas": [
+        128,
+        128
+      ],
+      "frames": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "previewRepeats": true,
+      "clipLoop": true
+    },
+    {
+      "file": "delivery/animations/hero-03/front3q/idle/previews/idle-dark-512.gif",
+      "sha256": "fe18341483a822aff94a93573b219d64fd5ffbbdb7393f4de0c9ae51766cf9fb",
+      "canvas": [
+        512,
+        512
+      ],
+      "frames": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "previewRepeats": true,
+      "clipLoop": true
+    },
+    {
+      "file": "delivery/animations/hero-03/front3q/idle/previews/idle-dark-128.gif",
+      "sha256": "79ad8b8247f0adc8afdb554802b34fa1bb06639b8ff8633992ca625671f4ba58",
+      "canvas": [
+        128,
+        128
+      ],
+      "frames": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "previewRepeats": true,
+      "clipLoop": true
+    }
+  ],
+  "registrationObservation": "qa/continuation-20261127/hero-03-idle-registration.json",
+  "technicalChecks": {
+    "distinctActualGeneratedSources": true,
+    "allReferenceAndPromptHashesVerified": true,
+    "native1254RGBA": true,
+    "uniform45pxPaddingNoScale": true,
+    "atlasSlicesByteIdentical": true,
+    "exactGifTiming": true,
+    "visibleSourceMarginsAtLeast4px": true
+  },
+  "warnings": [
+    "Frame1: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Frame1: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+    "Frame2: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Frame2: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+    "Frame3: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Frame3: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+    "Frame4: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Frame4: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+    {
+      "id": "manual_root_pending_user_review",
+      "detail": "Root[645,1250] is a manual hero03 support suggestion; native sole locations vary between independently drawn frames. User actual-speed review and Unity validation remain pending."
+    },
+    {
+      "id": "independent_drawing_detail_and_loop_pending",
+      "detail": "Face, hair, prop ornament and cloth can vary between independently drawn poses. Inspect loop seam and the recorded unaligned foot differences at actual speed before adopting."
+    },
+    "Atlas uses fixed untrimmed frames and16px gaps without edge extrusion; Unity filtering/compression remains unverified."
+  ],
+  "visualReview": "File observations only; user actual-speed and visual review pending. No GUI automation used.",
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "unityValidation": "not_started",
+  "allGameArtComplete": false
+}

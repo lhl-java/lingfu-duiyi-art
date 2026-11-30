@@ -174,6 +174,9 @@ def main():
         ref_report = f'docs/actual-reference-inputs-{args.batch_date}.md'
         if within(ref_report).is_file():
             lines += ['', link(document, '每张成图实际参考的绝对路径与用途', ref_report)]
+        classic_ref_report = 'docs/classic-character-references-20261129.md'
+        if within(classic_ref_report).is_file():
+            lines += ['', link(document, '新增经典人物逐图实际参考（含真实编辑链）', classic_ref_report)]
         registry_path = within('records/pending-review-index.json')
         review_page = f'previews/continuation-{args.batch_date}/index.html'
         if registry_path.is_file():
@@ -201,7 +204,7 @@ def main():
             lines += ["", f"下一缺源母图：`{next_missing['entityId']}` {next_missing['name']}。"]
         lines += ["", f"完整逐项缺口见 {link(document, '未完成清单', 'delivery/uncompleted-assets.json')}、"
             f"{link(document, '角色母图覆盖', 'records/character-master-coverage.json')} 和 "
-            f"{link(document, '411 动作清单', 'records/character-actions.csv')}。批次保存是继续制作的断点。"]
+            f"{link(document, str(len(contract['actions'])) + ' 动作清单', 'records/character-actions.csv')}。批次保存是继续制作的断点。"]
         return "\n".join(lines)
 
     readme = f"""# 灵符对弈 · 独立美术制作
@@ -260,7 +263,7 @@ def main():
 
 [总预览入口](../previews/index.html) · [UI状态预览](../previews/ui/index.html) · [正式资源入口](../delivery/README.md) · [资源规格](resource-specifications.md) · [Unity下一阶段](unity-handoff.md)。
 
-[来源和历史关联](image-reference-associations.md)、[规则快照](../records/reference-rule-snapshot.json)、[历史边界事件](../logs/boundary-incident.json) 保留当时证据；[发布约定](PUBLICATION_STATUS.json) 记录当前私有仓库范围。成果保存和整款验收分别管理。
+[来源和历史关联](image-reference-associations.md)、[规则快照](../records/reference-rule-snapshot.json)、[历史边界事件](../logs/boundary-incident.json) 保留当时证据；[发布约定](PUBLICATION_STATUS.json) 记录当前仓库可见性与发布授权。成果保存和整款验收分别管理。
 """
     progress = f"""# 制作进度与接续
 

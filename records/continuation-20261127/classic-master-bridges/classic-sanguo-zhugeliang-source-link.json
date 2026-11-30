@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "entityId": "classic-sanguo-zhugeliang",
+  "scopeGroupId": "classic-literature-01",
+  "operation": "original_generation_metadata_path_normalization_only",
+  "file": "classic-expansion-20261129/zhugeliang-master-v1/source.png",
+  "sha256": "b8bc999cdce593c2c233d06af069e8efa92e87adb672a703e9fea995da417052",
+  "prompt": "classic-expansion-20261129/zhugeliang-master-v1/prompt.txt",
+  "promptFile": "classic-expansion-20261129/zhugeliang-master-v1/prompt.txt",
+  "promptSha256": "284a27155876e7c44ca48e30b88d85b2b93de8d2db8179b4ce2638a59a38ce9a",
+  "references": [
+    {
+      "path": "delivery/characters/collectible-f02-minion-06/master.png",
+      "purpose": "已验收墨眉判官：文士Q版眉眼、宽袖、软绘丝绸、玉饰与暖金细节；不复制官帽、印章、毛笔、面孔或身份。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the imagegen call.",
+      "sha256": "a02e7cb42a83c19fd0b5668090ee31fa11fc52ed62e092259382ab063afb9b16",
+      "approvedProjectMasterVerified": true
+    },
+    {
+      "path": "delivery/characters/hero-01/master.png",
+      "purpose": "已验收英雄：大头短身、玉绿象牙白材料、柔和衣褶和干净透明边；不复制脸、发式、剑或姿势。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the imagegen call.",
+      "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39",
+      "approvedProjectMasterVerified": true
+    }
+  ],
+  "originalGenerationRecord": "classic-expansion-20261129/zhugeliang-master-v1/source.png.generation.json",
+  "originalGenerationRecordSha256": "90e9b019fd27c1d9886f9e525f3b3afa7a78c55b556f13793fcaa50e5f4014cd",
+  "originalPackageManifest": "classic-expansion-20261129/zhugeliang-master-v1/package-manifest.json",
+  "originalPackageManifestSha256": "08b888d382f5c7cdb0f96a4a83b8ae4de1d847046c119a8fe8fbe17ac54db1e3",
+  "originalReferencesRecord": "classic-expansion-20261129/zhugeliang-master-v1/references.json",
+  "originalReferencesRecordSha256": "f1f565a1a42af6d348f240622a8769975e55927b389f0d80f252bda0e0087a0c",
+  "originalInvocation": "classic-expansion-20261129/zhugeliang-master-v1/invocation.json",
+  "originalInvocationSha256": "6bbd629861bc8b6a59c909b13e7bb19739a0a69da259310d0962f0f95e92a931",
+  "originalReceipt": "classic-expansion-20261129/zhugeliang-master-v1/generation-receipt.json",
+  "originalReceiptSha256": "d248da554edd78d093323be1c2d7568c8e8954d132016d0edd30f57a5032ffad",
+  "originalNativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityReason": "Host-managed; no actual model or quality disclosed",
+  "generationRecordedAt": "2026-11-30T04:51:02.863818+00:00",
+  "normalizedAt": "2026-11-30T05:23:02.364624+00:00",
+  "artAcceptance": "pending_user_review",
+  "userVisualReviewStatus": "pending",
+  "unityValidation": "not_started",
+  "note": "A path bridge to original metadata, not another generation. Submitted parameters and complete edit history remain bound by original-record SHA."
+}
