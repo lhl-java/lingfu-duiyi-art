@@ -1,0 +1,588 @@
+{
+  "entityId": "hero-02",
+  "entityName": "苏小铃",
+  "actionId": "attack",
+  "contractActionId": "anim-hero-02-portrait-attack",
+  "view": "front3q",
+  "presentation": "full_body_direct_2d_keyframe_candidate",
+  "motionSource": "direct_ai_drawn_2d_keyframes",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "exportCanvasSize": [
+    1344,
+    1344
+  ],
+  "anchorTopLeft": [
+    650,
+    1255
+  ],
+  "pivotNormalizedBottomLeft": [
+    0.4836309523809524,
+    0.06622023809523814
+  ],
+  "registrationObservation": "qa/continuation-20261127/hero-02-attack-registration.json",
+  "frameCount": 6,
+  "durationsMs": [
+    100,
+    140,
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 640,
+  "loop": false,
+  "timingMode": "variable_integer_frame_durations",
+  "events": [
+    {
+      "name": "hit",
+      "atMs": 240
+    }
+  ],
+  "eventNote": "Action-specific planned event markers are retained; gameplay triggers and Unity integration remain unverified.",
+  "frames": [
+    {
+      "frameIndex": 0,
+      "file": "frames/frame-00.png",
+      "sha256": "812e196947874fe854e3085e6f6f135a757d9cfca2e617a4b09dfbd2045c2b86",
+      "phase": "ready",
+      "durationMs": 100,
+      "startMs": 0,
+      "atlasRectTopLeft": [
+        8,
+        8,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        8,
+        1384,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-02/front3q/attack/source/frame-01-v1.png",
+        "sha256": "dd316c537360043cd9863471d2d7928f3575411d79178004b94f9bc8d607f16b",
+        "generationRecord": "animations/hero-02/front3q/attack/source/frame-01-v1.png.generation.json",
+        "generationRecordSha256": "fec07ad6b774941cac93c2bf59399348aac1986ed2cfdcee4cb7408fb6359ebd",
+        "phase": "ready",
+        "sourcePixelSha256": "49c4931917071770967934f103434310a47e961bf136311b29956ded91d60622",
+        "cleanedSourcePixelSha256": "7f15d988059b02a2a2d629404a7733f6c36fc603e46671601e41dc0acf6dc294",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          236,
+          67,
+          1162,
+          1217
+        ],
+        "visibleMarginsLTRBPixels": [
+          236,
+          67,
+          92,
+          37
+        ],
+        "alphaCleanupChangedPixelCount": 32556,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "anchorTopLeft": [
+          650,
+          1255
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.4836309523809524,
+          0.06622023809523814
+        ]
+      }
+    },
+    {
+      "frameIndex": 1,
+      "file": "frames/frame-01.png",
+      "sha256": "5bc33ec2cd6f806a57209b3257a00b6331018b9985560167abf5db0911b62376",
+      "phase": "windup",
+      "durationMs": 140,
+      "startMs": 100,
+      "atlasRectTopLeft": [
+        1368,
+        8,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        1368,
+        1384,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-02/front3q/attack/source/frame-02-v1.png",
+        "sha256": "636503b6b678b35fa8c2e74bc69d33a68e0ba16deb315e4b60bc5ce8701641b2",
+        "generationRecord": "animations/hero-02/front3q/attack/source/frame-02-v1.png.generation.json",
+        "generationRecordSha256": "569b1e744472f94999ca030687f830dbceff26d5806940c197cf281247e11154",
+        "phase": "windup",
+        "sourcePixelSha256": "f6adebf4a63fb7cdf21015a1da5bd07bdf304dac4cc74b8d5f0fde8497603b9e",
+        "cleanedSourcePixelSha256": "4ab8d68f8ebdf00a09cacfad5681acfda05bfe254b3bc24123717157a37092d8",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          96,
+          68,
+          1163,
+          1224
+        ],
+        "visibleMarginsLTRBPixels": [
+          96,
+          68,
+          91,
+          30
+        ],
+        "alphaCleanupChangedPixelCount": 47195,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "anchorTopLeft": [
+          650,
+          1255
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.4836309523809524,
+          0.06622023809523814
+        ]
+      }
+    },
+    {
+      "frameIndex": 2,
+      "file": "frames/frame-02.png",
+      "sha256": "472d36ca3a6ae4d3842dbf19a29197d7e32c37f3dba46f080dcf315a9cf490cd",
+      "phase": "impact",
+      "durationMs": 70,
+      "startMs": 240,
+      "atlasRectTopLeft": [
+        2728,
+        8,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        2728,
+        1384,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-02/front3q/attack/source/frame-03-v1.png",
+        "sha256": "2620ad60e7f3e48d81111f225706b0a29991340d4a00076dee6bdaa2b1f95d65",
+        "generationRecord": "animations/hero-02/front3q/attack/source/frame-03-v1.png.generation.json",
+        "generationRecordSha256": "cc82b1a2b8b939b3375c02749b65fa543d775f22d72472d6a96ad766aeb1fddb",
+        "phase": "impact",
+        "sourcePixelSha256": "c76dc09c94a565b17886fc7898f87f37494aae407186f0ded6cef37d0daae009",
+        "cleanedSourcePixelSha256": "d8bcdd3bb1f90167b1343e5867fca42aec42be20de06414ac9e7e31143dac0cb",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          22,
+          62,
+          1237,
+          1215
+        ],
+        "visibleMarginsLTRBPixels": [
+          22,
+          62,
+          17,
+          39
+        ],
+        "alphaCleanupChangedPixelCount": 39384,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "anchorTopLeft": [
+          650,
+          1255
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.4836309523809524,
+          0.06622023809523814
+        ]
+      }
+    },
+    {
+      "frameIndex": 3,
+      "file": "frames/frame-03.png",
+      "sha256": "89ab13a61cf4b0964a601361e7cdff7babfda69f358ec843c179b04928d9303d",
+      "phase": "followthrough",
+      "durationMs": 90,
+      "startMs": 310,
+      "atlasRectTopLeft": [
+        8,
+        1368,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        8,
+        24,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-02/front3q/attack/source/frame-04-v1.png",
+        "sha256": "684df01c6746d1c7834b2fdfa31f235b263f0bfbd760cb314bc68aad648fafbe",
+        "generationRecord": "animations/hero-02/front3q/attack/source/frame-04-v1.png.generation.json",
+        "generationRecordSha256": "632e36894e68f64d2cd3d02ba6cf71110ac92ab4118570545207b83a96c7fcd3",
+        "phase": "followthrough",
+        "sourcePixelSha256": "7f6790662c607d6269ddf94abef760f2064dc336c2c5ac63a830354a78f1e6b3",
+        "cleanedSourcePixelSha256": "32c1506dba66ab58678eb1f9a9f27648285e5c5ee630dbc479c5c0c2ce377149",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          36,
+          44,
+          1231,
+          1226
+        ],
+        "visibleMarginsLTRBPixels": [
+          36,
+          44,
+          23,
+          28
+        ],
+        "alphaCleanupChangedPixelCount": 33744,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "anchorTopLeft": [
+          650,
+          1255
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.4836309523809524,
+          0.06622023809523814
+        ]
+      }
+    },
+    {
+      "frameIndex": 4,
+      "file": "frames/frame-04.png",
+      "sha256": "23c8d0d3acc0e1d42af514529f8033cacc077390eb148014cd88213cfa77466a",
+      "phase": "recover",
+      "durationMs": 100,
+      "startMs": 400,
+      "atlasRectTopLeft": [
+        1368,
+        1368,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        1368,
+        24,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-02/front3q/attack/source/frame-05-v1.png",
+        "sha256": "2a8a209159c20f166c8353b786a46b75aca82f5a53e2fa2a6a27459913330706",
+        "generationRecord": "animations/hero-02/front3q/attack/source/frame-05-v1.png.generation.json",
+        "generationRecordSha256": "695439a0d289216779b081386a6a0be793204c84b8a6dbfccc03922b62096691",
+        "phase": "recover",
+        "sourcePixelSha256": "b3c05c8c9b08575d138b31aea38eac21ca264ef190a529c10405f2c08e98bc3f",
+        "cleanedSourcePixelSha256": "fc912bb6dc9453309fe6f263e39245854de20675ad4568a8c06564edf5c556db",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          182,
+          66,
+          1131,
+          1217
+        ],
+        "visibleMarginsLTRBPixels": [
+          182,
+          66,
+          123,
+          37
+        ],
+        "alphaCleanupChangedPixelCount": 45230,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "anchorTopLeft": [
+          650,
+          1255
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.4836309523809524,
+          0.06622023809523814
+        ]
+      }
+    },
+    {
+      "frameIndex": 5,
+      "file": "frames/frame-05.png",
+      "sha256": "041a7427e898e0eb4e832f3b17424d820572fdf6f5b6989df3fdf2a334e4ae96",
+      "phase": "guard",
+      "durationMs": 140,
+      "startMs": 500,
+      "atlasRectTopLeft": [
+        2728,
+        1368,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        2728,
+        24,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-02/front3q/attack/source/frame-06-v1.png",
+        "sha256": "9464f16a11cfe46adf125504242c70e3075ed8a5d7c92ea1eafb20597d6e9977",
+        "generationRecord": "animations/hero-02/front3q/attack/source/frame-06-v1.png.generation.json",
+        "generationRecordSha256": "24113fdb9a99627e151310ea1fbb117c410e286b00536be1c5ca8f0810799dcf",
+        "phase": "guard",
+        "sourcePixelSha256": "9712527d8906dc5d9ce96313ebcbd2543c27d2518362ee599750fa57fd775dc4",
+        "cleanedSourcePixelSha256": "fc3caa48484e3b580cfbb9100b4c508c280b022f8621bd498ae051c8a3cf888d",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          148,
+          52,
+          1133,
+          1219
+        ],
+        "visibleMarginsLTRBPixels": [
+          148,
+          52,
+          121,
+          35
+        ],
+        "alphaCleanupChangedPixelCount": 43107,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "anchorTopLeft": [
+          650,
+          1255
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.4836309523809524,
+          0.06622023809523814
+        ]
+      }
+    }
+  ],
+  "atlas": "atlas.png",
+  "sliceMap": "atlas.json",
+  "approvedMaster": {
+    "file": "delivery/characters/hero-02/master.png",
+    "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d"
+  },
+  "generationPlan": "records/continuation-20261127/hero02-attack-continuation-plan.json",
+  "generationPlanSha256": "2a0df7cb589e501a396339c04c6a7d43c55f316d14200eaefcfa906fda39821d",
+  "actualModel": null,
+  "actualQuality": null,
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "warnings": [
+    {
+      "id": "source_color_profile_unverified",
+      "frame": 1,
+      "file": "animations/hero-02/front3q/attack/source/frame-01-v1.png",
+      "detail": "Source has no recorded ICC or sRGB chunk; color encoding remains unverified."
+    },
+    {
+      "id": "faint_native_edge_alpha",
+      "frame": 1,
+      "file": "animations/hero-02/front3q/attack/source/frame-01-v1.png",
+      "detail": "Raw alpha touches a native edge; source remains unchanged and delivered alpha<=8 is cleared."
+    },
+    {
+      "id": "source_color_profile_unverified",
+      "frame": 2,
+      "file": "animations/hero-02/front3q/attack/source/frame-02-v1.png",
+      "detail": "Source has no recorded ICC or sRGB chunk; color encoding remains unverified."
+    },
+    {
+      "id": "faint_native_edge_alpha",
+      "frame": 2,
+      "file": "animations/hero-02/front3q/attack/source/frame-02-v1.png",
+      "detail": "Raw alpha touches a native edge; source remains unchanged and delivered alpha<=8 is cleared."
+    },
+    {
+      "id": "source_color_profile_unverified",
+      "frame": 3,
+      "file": "animations/hero-02/front3q/attack/source/frame-03-v1.png",
+      "detail": "Source has no recorded ICC or sRGB chunk; color encoding remains unverified."
+    },
+    {
+      "id": "source_color_profile_unverified",
+      "frame": 4,
+      "file": "animations/hero-02/front3q/attack/source/frame-04-v1.png",
+      "detail": "Source has no recorded ICC or sRGB chunk; color encoding remains unverified."
+    },
+    {
+      "id": "faint_native_edge_alpha",
+      "frame": 4,
+      "file": "animations/hero-02/front3q/attack/source/frame-04-v1.png",
+      "detail": "Raw alpha touches a native edge; source remains unchanged and delivered alpha<=8 is cleared."
+    },
+    {
+      "id": "source_color_profile_unverified",
+      "frame": 5,
+      "file": "animations/hero-02/front3q/attack/source/frame-05-v1.png",
+      "detail": "Source has no recorded ICC or sRGB chunk; color encoding remains unverified."
+    },
+    {
+      "id": "faint_native_edge_alpha",
+      "frame": 5,
+      "file": "animations/hero-02/front3q/attack/source/frame-05-v1.png",
+      "detail": "Raw alpha touches a native edge; source remains unchanged and delivered alpha<=8 is cleared."
+    },
+    {
+      "id": "source_color_profile_unverified",
+      "frame": 6,
+      "file": "animations/hero-02/front3q/attack/source/frame-06-v1.png",
+      "detail": "Source has no recorded ICC or sRGB chunk; color encoding remains unverified."
+    },
+    {
+      "id": "faint_native_edge_alpha",
+      "frame": 6,
+      "file": "animations/hero-02/front3q/attack/source/frame-06-v1.png",
+      "detail": "Raw alpha touches a native edge; source remains unchanged and delivered alpha<=8 is cleared."
+    },
+    {
+      "id": "manual_attack_root_pending_user_review",
+      "detail": "Suggested root source[605,1210]/output[650,1255] comes from current attack ready/recover/guard support observations; compared with same-entity idle/enter only, not copied or applied as an image snap. Manual sole uncertainty12px; Unity unverified."
+    },
+    {
+      "id": "attack_wide_stance_and_foot_travel_pending_user_review",
+      "frames": [
+        2,
+        3,
+        4
+      ],
+      "detail": "Manual viewer-left sole estimates move from ready x410 to windup350, impact180 and followthrough225; impact/followthrough are about230/185px left of ready. All displacement is preserved and requires actual640ms weight-transfer/foot-drift judgment."
+    },
+    {
+      "id": "attack_torso_travel_pending_user_review",
+      "frames": [
+        2,
+        3,
+        4
+      ],
+      "detail": "Manual jade-waist-clasp torso proxy goes from ready(678,721) to windup(785,760), impact(500,763), followthrough(537,747); large horizontal travel may read as a strike or unwanted body drift. No scale/translation conceals this."
+    },
+    {
+      "id": "attack_requested24px_clearance_not_fully_met",
+      "frames": [
+        3,
+        4
+      ],
+      "detail": "Native alpha>8 margins are frame03[22,62,17,39] and frame04[36,44,23,28]; some lateral margins are below requested24px. Complete artwork remains inside and is neither cropped nor shrunk."
+    },
+    {
+      "id": "attack_six_keypose_playback_pending_user_review",
+      "detail": "Six independent drawings with100/140/70/90/100/140ms and hit@240ms remain a candidate. Static observations and technical checks do not grant user art acceptance or runtime correctness."
+    }
+  ],
+  "qaRecord": "qa/continuation-20261127/hero-02-attack-candidate.json",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "都通过",
+    "evidence": "records/user-reviews/20261130/anim-hero-02-portrait-attack.json",
+    "evidenceSha256": "23888b2bbc9af8f0779627e794b9a6b5ff178bc5de70595a9e656de4f61752c4",
+    "observedAt": "2026-11-30T06:07:12.637300+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-02/front3q/attack/atlas.png",
+      "sha256": "db65e2c65f0233d9048c4c5cf283f0ff216a7866e01ccc693b5e8d0d4f20e2a2"
+    },
+    "reviewedSequenceSha256": "f8b61a91b678a7b9da35f511fd60d90d18cc56b00097b4c80a5c3639600c15ca",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "acceptanceScope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity",
+  "warningsRecordedBeforeUserApproval": true
+}
