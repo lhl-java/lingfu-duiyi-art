@@ -1,0 +1,29 @@
+{
+  "schema": "lingfu-duiyi.spring-ui-exception-layout-task.v1",
+  "scope": "Read-only audit of 83 UI placement exceptions; no UI pixels, acceptance, registry or Git mutations.",
+  "status": "completed",
+  "inputPreflight": "qa/continuation-20261127/spring-ui-placement-preflight-v1.json",
+  "proposedSlotXYWH": [
+    330,
+    24,
+    110,
+    126
+  ],
+  "requirements": [
+    "Actually inspect representative modal and battle images with tools.view_image.",
+    "Inspect actual layout and compositor source to prove mask ordering and opacity treatment.",
+    "List each exception state and layout SHA with a ready or blocked placement decision.",
+    "Do not grant human art approval or claim runtime validation."
+  ],
+  "outputs": [
+    "qa/continuation-20261127/spring-ui-exception-layout-audit-v1.json",
+    "qa/continuation-20261127/spring-ui-exception-layout-audit-v1.md",
+    "records/continuation-20261127/spring-ui-exception-placement-plan-v1.json"
+  ],
+  "noGUI": true,
+  "noGeneration": true,
+  "noGit": true,
+  "newArtAcceptances": 0,
+  "completedAtUTC": "2026-11-30T11:21:09.127101+00:00",
+  "result": "qa/continuation-20261127/spring-ui-exception-layout-audit-v1.json"
+}

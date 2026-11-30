@@ -1,0 +1,30 @@
+{
+  "schema": "lingfu-duiyi.spring-ui-ornament-visual-observation.v1",
+  "observedAt": "2026-11-30T10:59:17Z",
+  "observer": "assistant visual inspection, not user acceptance",
+  "tool": "tools.view_image",
+  "actuallyViewed": [
+    "E:/work/lingfu-duiyi-art/art/ui/spring-ornaments/lantern-knot-v1.png",
+    "E:/work/lingfu-duiyi-art/delivery/ui/candidates/continuation-20261127/spring-ornaments/lantern-knot-v1-512.png",
+    "E:/work/lingfu-duiyi-art/delivery/ui/candidates/continuation-20261127/spring-ornaments/lantern-knot-v1-scale-contact.png"
+  ],
+  "observations": [
+    "一只圆胖朱红灯笼，金色云盖和正面小云纹、细金肋、玉绿珠、中国结和短红穗；原画无文字、人物或场景。",
+    "纸笔纹理、厚金云头和温润玉珠与实际输入的纸玉金UI家族相容。暖金与玉珠有受光高光，无发光粒子、霓虹边或外发光。",
+    "512预览轮廓完整。明暗128/256预览中红灯体、金盖、玉珠、结绳和短穗均可辨。110×126最终盒内主体较瘦，灯体/金盖与底部结穗仍可分开辨认，需继续整屏实际放置审查。",
+    "首次技术contact把110×126预览叠到256暗底预览上；本次已仅调整技术contact布局，最后实际查看的版本各预览互不重叠，原画及各独立图像不因此改变。",
+    "宿主返回1131×1391而非1254方图。保留实际原始画布；清理仅将alpha≤8置0，再按明确cropBox裁透明边、等比缩小及透明衬边，未对插画重绘或非等比拉伸。"
+  ],
+  "placementAdvice": {
+    "proposedBox": [330, 24, 110, 126],
+    "placementStatus": "root preflight proposal; not visually accepted here",
+    "readySizedCandidate": "delivery/ui/candidates/continuation-20261127/spring-ornaments/lantern-knot-v1-display-110x126.png",
+    "trimmedNative": "delivery/ui/candidates/continuation-20261127/spring-ornaments/lantern-knot-v1-trimmed.png",
+    "visibleShapeAtDisplayApprox": [64, 121],
+    "doNotStretch": true
+  },
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "wholeScreenOverlapValidation": "not_performed_by_this_subtask",
+  "unityValidation": "not_started"
+}

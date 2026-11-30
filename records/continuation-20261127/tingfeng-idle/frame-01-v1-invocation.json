@@ -1,0 +1,41 @@
+{
+  "schema": "lingfu-duiyi.tingfeng-idle-invocation.v1",
+  "preparedAt": "2026-11-30T08:43:41.515484+00:00",
+  "entityId": "collectible-f01-minion-01",
+  "actionId": "idle",
+  "frame": 1,
+  "phase": "neutral",
+  "prompt": "prompts/continuation-20261127/tingfeng-idle/frame-01-neutral-v1.txt",
+  "promptSha256": "286fea3f3d3ed555ba936e8d4aaef21ab8e8743c1ca35e9cbb70d69b4b0dcb74",
+  "submittedParameters": {
+    "prompt": "Use case: stylized-concept\nPurpose: original Daoist Q-version card game 灵符对弈, 听风剑童 full-body IDLE animation, independent keypose 1/4 (neutral). One1254x1254 RGBA illustration only, truly transparent background.\nReference roles: Image1 is the USER-ACCEPTED native full-body identity master. There are no other input images.\nIDENTITY LOCK: youthful happy Daoist Q sword-child, large rounded head with brown hair high messy bun, golden cloud headband and two long golden trailing ribbons to image-right, jade-green and ivory robe with warm gold cloud embroidery, ivory puffed trousers, jade/gold boots. Exactly one short PEACHWOOD SWORD, warm honey-brown carved wood with gold cloud guard and a red tassel at the hilt, both hands on the same grip. No silver/metal blade, no bamboo hat or basket from other characters, no new equipment. Preserve all original left/right orientation, anatomy, head/body ratio, viewpoint, colors and painted materials.\nPOSE: Frame1 NEUTRAL: redraw the accepted stance as a relaxed attentive idle keypose. Both eyes open, friendly small open-mouth smile. Knees remain bent, both hands clasp the single wooden sword grip at lower-right, blade points down-right. Keep breathing at its low/rest phase; full head/sword/boots visible.\nREGISTRATION: preserve the1254 square native composition. Do not enlarge or center-fit the character; keep the complete full-body silhouette at the same coordinates and scale as Image1. Keep the wider bent-knee stance and the differing perspective of its two boots, rather than flattening them onto a fake equal baseline. Only local breathing/eyelid/cloth drawing changes, not whole-image movement. Maintain generous clear space around the sword tip, ribbons, hair and boots; no clipping.\nSTYLE: cohesive polished hand-painted Daoist chibi fantasy, warm ivory/jade/gold, soft expressive face, readable clean folds. Match the accepted original, not any modern game or Three Kingdoms11 costume. Original full-body drawing, not portrait/card art.\nEXCLUDE: any background, floor, ground shadow, fog, haze, glow cloud, particles, skill effect, checkerboard, panel, frame, contact sheet, duplicate character, second weapon, text, numbers, logo, watermark. Keep native transparency. Do not animate by transforming/reversing/repeating a still; draw this keypose independently.\nTECHNICAL: request1254x1254 native transparent RGBA PNG. Actual host size/model/quality will be recorded honestly; no upscaling or per-frame fitting after generation.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-01-master-v1.png"
+    ],
+    "transparent_background": true
+  },
+  "references": [
+    {
+      "path": "art/characters/collectible-f01-minion-01-master-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-01-master-v1.png",
+      "sha256": "cd4b12cd9807f0d21f671e70bef58f611cde825f7e32467a72c90a0d6088be11",
+      "role": "Accepted same-character native full-body master: identity, Daoist Q proportions, costume and single wooden sword/handedness; primary authority.",
+      "inputImageIndex": 1,
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "approval": "user_accepted_master"
+    }
+  ],
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "art_source": "host_image",
+  "requestedNativeSize": [
+    1254,
+    1254
+  ],
+  "actualModel": null,
+  "actualQuality": null,
+  "sourceScale": 1,
+  "status": "prepared_not_generated",
+  "userReviewConfirmed": false
+}
