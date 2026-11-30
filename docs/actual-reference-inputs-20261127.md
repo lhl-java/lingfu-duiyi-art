@@ -1218,6 +1218,80 @@
 - 参考 4：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\world-map-style.png` — User world map reference: calm environment greens, rounded architecture, hand-painted light and coherent map brushwork only; no map geometry, labels or symbols.
   原始指定来源：`F:\work\image\designs\world-map-original-20260925\world-map-original.png`（本项目副本作为实际图像输入）。
 
+## art/ui/spring-ornaments/lantern-knot-v1.png
+
+来源：`art/ui/spring-ornaments/lantern-knot-v1.png.generation.json`；提示词：`prompts/continuation-20261127/spring-ui-ornament/lantern-knot-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\ui\controls\panel_main.png` — Accepted same-project UI panel; ivory paper, jade and warm gold material family, hand-painted soft thick cloud trim. This reference is not a lantern silhouette.
+  原始指定来源：`E:\work\lingfu-duiyi-art\delivery\ui\controls\panel_main.png`（本项目副本作为实际图像输入）。
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\spring-ui\team-ui-v2.png` — User-provided UI style: rounded jade/gold/ivory cloud trim, soft painted volume and small red tassels; material and finish only, not claimed as Spring Festival motif.
+  原始指定来源：`F:/work/image/designs/team-ui-v2/team-ui-v2.png`（本项目副本作为实际图像输入）。
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\spring-ui\client-19003-spring.png` — Shared original Spring Festival reference: plump round vermilion lanterns, gold cloud caps, jade beads, red Chinese knots and short tassels. The source README explicitly defines spring as 春节. Use lantern/knot form only, not scene layout, text, food or stage.
+  原始指定来源：`F:/work/image/designs/client-19003-festivals-20261123-v001/spring.png`（本项目副本作为实际图像输入）。
+
+## animations/collectible-f01-minion-01/front3q/enter/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/enter/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-enter/native-frame-01-gather-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale
+
+## animations/collectible-f01-minion-01/front3q/enter/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/enter/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-enter/native-frame-02-straighten-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale
+
+## animations/collectible-f01-minion-01/front3q/hurt/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/hurt/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-hurt/native-frame-01-impact-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale
+
+## animations/collectible-f01-minion-01/front3q/hurt/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/hurt/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-hurt/native-frame-02-recoil-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale
+
+## animations/collectible-f01-minion-01/front3q/hurt/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/hurt/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-hurt/native-frame-03-soften-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale
+
+## animations/collectible-f01-minion-01/front3q/hurt/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/hurt/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-hurt/native-frame-04-recover-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale
+
+## animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-idle/frame-01-neutral-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — Accepted same-character native full-body master: identity, Daoist Q proportions, costume and single wooden sword/handedness; primary authority.
+
+## animations/collectible-f01-minion-01/front3q/idle/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/idle/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-idle/frame-02-inhale-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — Accepted same-character native full-body master: identity, Daoist Q proportions, costume and single wooden sword/handedness; primary authority.
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-01\front3q\idle\source\frame-01-v1.png` — Actual unapproved idle frame1 candidate, secondary pose/camera/native registration continuity only. Not a passed master.
+
+## animations/collectible-f01-minion-01/front3q/idle/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/idle/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-idle/frame-03-blink-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — Accepted same-character native full-body master: identity, Daoist Q proportions, costume and single wooden sword/handedness; primary authority.
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-01\front3q\idle\source\frame-01-v1.png` — Actual unapproved idle frame1 candidate, secondary pose/camera/native registration continuity only. Not a passed master.
+
+## animations/collectible-f01-minion-01/front3q/idle/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/idle/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-idle/frame-04-settle-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — Accepted same-character native full-body master: identity, Daoist Q proportions, costume and single wooden sword/handedness; primary authority.
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-01\front3q\idle\source\frame-01-v1.png` — Actual unapproved idle frame1 candidate, secondary pose/camera/native registration continuity only. Not a passed master.
+
 ## animations/collectible-f01-minion-02/front3q/attack/source/frame-01-v1.png
 
 来源：`animations/collectible-f01-minion-02/front3q/attack/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/qingzhu-attack/frame-01-prepare-v1.txt`。
@@ -1265,6 +1339,83 @@
 - 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — 用户已验收原生母图；身份、道家Q版比例、青绿竹纹玉白金饰服装、双手握剑次序、剑与竹帽的权威
 - 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\idle\source\frame-01-v1.png` — 用户已验收待机动作的真实第1帧；同角色脸部、全身尺寸、基准站姿和画布机位连续性
 - 参考 3：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\hurt\source\frame-04-v1.png` — 用户已验收受击动作的真实归位帧；同角色恢复架势、普通银剑材质与持剑侧连续性
+
+## animations/collectible-f01-minion-02/front3q/enter/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/enter/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/qingzhu-enter/frame-01-load-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — 用户已验收原生母图；道家Q版身份、体型、竹纹青绿玉白金饰服装、背负竹帽侧、双手握剑次序与单银剑的权威
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\attack\source\frame-06-v1.png` — 用户已验收普通攻击动作的真实归位帧；同角色镜头、全身比例、画布位置、普通剑材质及稳定双手架势连续性
+
+## animations/collectible-f01-minion-02/front3q/enter/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/enter/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/qingzhu-enter/frame-02-step_in-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — 用户已验收原生母图；道家Q版身份、体型、竹纹青绿玉白金饰服装、背负竹帽侧、双手握剑次序与单银剑的权威
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\attack\source\frame-06-v1.png` — 用户已验收普通攻击动作的真实归位帧；同角色镜头、全身比例、画布位置、普通剑材质及稳定双手架势连续性
+
+## animations/collectible-f01-minion-02/front3q/enter/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/enter/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/qingzhu-enter/frame-03-plant-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — 用户已验收原生母图；道家Q版身份、体型、竹纹青绿玉白金饰服装、背负竹帽侧、双手握剑次序与单银剑的权威
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\attack\source\frame-06-v1.png` — 用户已验收普通攻击动作的真实归位帧；同角色镜头、全身比例、画布位置、普通剑材质及稳定双手架势连续性
+
+## animations/collectible-f01-minion-02/front3q/enter/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/enter/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/qingzhu-enter/frame-04-reveal-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — 用户已验收原生母图；道家Q版身份、体型、竹纹青绿玉白金饰服装、背负竹帽侧、双手握剑次序与单银剑的权威
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\attack\source\frame-06-v1.png` — 用户已验收普通攻击动作的真实归位帧；同角色镜头、全身比例、画布位置、普通剑材质及稳定双手架势连续性
+
+## animations/collectible-f01-minion-02/front3q/enter/source/frame-05-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/enter/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/qingzhu-enter/frame-05-settle-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — 用户已验收原生母图；道家Q版身份、体型、竹纹青绿玉白金饰服装、背负竹帽侧、双手握剑次序与单银剑的权威
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\attack\source\frame-06-v1.png` — 用户已验收普通攻击动作的真实归位帧；同角色镜头、全身比例、画布位置、普通剑材质及稳定双手架势连续性
+
+## animations/collectible-f01-minion-02/front3q/enter/source/frame-06-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/enter/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/qingzhu-enter/frame-06-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — 用户已验收原生母图；道家Q版身份、体型、竹纹青绿玉白金饰服装、背负竹帽侧、双手握剑次序与单银剑的权威
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\attack\source\frame-06-v1.png` — 用户已验收普通攻击动作的真实归位帧；同角色镜头、全身比例、画布位置、普通剑材质及稳定双手架势连续性
+
+## animations/collectible-f01-minion-02/front3q/exit/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/exit/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/qingzhu-exit/frame-01-lower_guard-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — 用户已验收原生母图；道家Q版身份、体型、竹纹青绿玉白金饰服装、背负竹帽侧、双手握剑次序与单银剑的权威
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\attack\source\frame-06-v1.png` — 用户已验收普通攻击动作的真实归位帧；同角色镜头、全身比例、画布位置、普通剑材质及稳定双手架势连续性
+
+## animations/collectible-f01-minion-02/front3q/exit/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/exit/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/qingzhu-exit/frame-02-turn_intent-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — 用户已验收原生母图；道家Q版身份、体型、竹纹青绿玉白金饰服装、背负竹帽侧、双手握剑次序与单银剑的权威
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\attack\source\frame-06-v1.png` — 用户已验收普通攻击动作的真实归位帧；同角色镜头、全身比例、画布位置、普通剑材质及稳定双手架势连续性
+
+## animations/collectible-f01-minion-02/front3q/exit/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/exit/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/qingzhu-exit/frame-03-side_step-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — 用户已验收原生母图；道家Q版身份、体型、竹纹青绿玉白金饰服装、背负竹帽侧、双手握剑次序与单银剑的权威
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\attack\source\frame-06-v1.png` — 用户已验收普通攻击动作的真实归位帧；同角色镜头、全身比例、画布位置、普通剑材质及稳定双手架势连续性
+
+## animations/collectible-f01-minion-02/front3q/exit/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/exit/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/qingzhu-exit/frame-04-look_back-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — 用户已验收原生母图；道家Q版身份、体型、竹纹青绿玉白金饰服装、背负竹帽侧、双手握剑次序与单银剑的权威
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\attack\source\frame-06-v1.png` — 用户已验收普通攻击动作的真实归位帧；同角色镜头、全身比例、画布位置、普通剑材质及稳定双手架势连续性
+
+## animations/collectible-f01-minion-02/front3q/exit/source/frame-05-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/exit/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/qingzhu-exit/frame-05-retreat-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — 用户已验收原生母图；道家Q版身份、体型、竹纹青绿玉白金饰服装、背负竹帽侧、双手握剑次序与单银剑的权威
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\attack\source\frame-06-v1.png` — 用户已验收普通攻击动作的真实归位帧；同角色镜头、全身比例、画布位置、普通剑材质及稳定双手架势连续性
 
 ## animations/collectible-f01-minion-02/front3q/hurt/source/frame-01-v1.png
 
@@ -1953,6 +2104,50 @@
 - 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
 - 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
 
+## animations/hero-03/front3q/defeat/source/frame-01-native-v1.png
+
+来源：`animations/hero-03/front3q/defeat/source/frame-01-native-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-defeat/native-frame-01-stunned-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted Hu Baicao full-body native identity, head/body volume, equipment ownership, robe, Daoist chibi 2D finish, fixed camera and scale
+
+## animations/hero-03/front3q/defeat/source/frame-02-native-v1.png
+
+来源：`animations/hero-03/front3q/defeat/source/frame-02-native-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-defeat/native-frame-02-droop-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted Hu Baicao full-body native identity, head/body volume, equipment ownership, robe, Daoist chibi 2D finish, fixed camera and scale
+
+## animations/hero-03/front3q/defeat/source/frame-03-native-v1.png
+
+来源：`animations/hero-03/front3q/defeat/source/frame-03-native-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-defeat/native-frame-03-sink-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted Hu Baicao full-body native identity, head/body volume, equipment ownership, robe, Daoist chibi 2D finish, fixed camera and scale
+
+## animations/hero-03/front3q/defeat/source/frame-04-native-v1.png
+
+来源：`animations/hero-03/front3q/defeat/source/frame-04-native-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-defeat/native-frame-04-crouch-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted Hu Baicao full-body native identity, head/body volume, equipment ownership, robe, Daoist chibi 2D finish, fixed camera and scale
+
+## animations/hero-03/front3q/defeat/source/frame-05-native-v1.png
+
+来源：`animations/hero-03/front3q/defeat/source/frame-05-native-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-defeat/native-frame-05-defeated-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted Hu Baicao full-body native identity, head/body volume, equipment ownership, robe, Daoist chibi 2D finish, fixed camera and scale
+
+## animations/hero-03/front3q/defeat/source/frame-05-native-v2.png
+
+来源：`animations/hero-03/front3q/defeat/source/frame-05-native-v2.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-defeat/native-frame-05-defeated-continuity-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted Hu Baicao full-body native identity, head/body volume, equipment ownership, robe, Daoist chibi 2D finish, fixed camera and scale
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-03\front3q\defeat\source\frame-04-native-v1.png` — unapproved candidate low-crouch frame4 pose continuity only: head volume and lowered height, boot registration, drooping gourd and lap censer positions; never identity acceptance
+
+## animations/hero-03/front3q/defeat/source/frame-06-native-v1.png
+
+来源：`animations/hero-03/front3q/defeat/source/frame-06-native-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-defeat/native-frame-06-settle-continuity-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted Hu Baicao full-body native identity, head/body volume, equipment ownership, robe, Daoist chibi 2D finish, fixed camera and scale
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-03\front3q\defeat\source\frame-04-native-v1.png` — unapproved candidate low-crouch frame4 pose continuity only: head volume and lowered height, boot registration, drooping gourd and lap censer positions; never identity acceptance
+
 ## animations/hero-03/front3q/enter/source/frame-01-v1.png
 
 来源：`animations/hero-03/front3q/enter/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-enter/frame-01-gather_stance-resume2.txt`。
@@ -2070,3 +2265,39 @@
 - 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-03\front3q\idle\source\frame-03-v1.png` — previous independently redrawn frame CANDIDATE for pose progression and scale continuity only; not accepted
 - 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
 - 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+
+## animations/hero-03/front3q/victory/source/frame-01-native-v1.png
+
+来源：`animations/hero-03/front3q/victory/source/frame-01-native-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-victory/native-frame-01-delight-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale
+
+## animations/hero-03/front3q/victory/source/frame-02-native-v1.png
+
+来源：`animations/hero-03/front3q/victory/source/frame-02-native-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-victory/native-frame-02-gather-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale
+
+## animations/hero-03/front3q/victory/source/frame-03-native-v1.png
+
+来源：`animations/hero-03/front3q/victory/source/frame-03-native-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-victory/native-frame-03-raise-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale
+
+## animations/hero-03/front3q/victory/source/frame-04-native-v1.png
+
+来源：`animations/hero-03/front3q/victory/source/frame-04-native-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-victory/native-frame-04-heel_lift-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale
+
+## animations/hero-03/front3q/victory/source/frame-05-native-v1.png
+
+来源：`animations/hero-03/front3q/victory/source/frame-05-native-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-victory/native-frame-05-offer-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale
+
+## animations/hero-03/front3q/victory/source/frame-06-native-v1.png
+
+来源：`animations/hero-03/front3q/victory/source/frame-06-native-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-victory/native-frame-06-hold-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale
