@@ -1,0 +1,193 @@
+{
+  "entityId": "hero-03",
+  "entityName": "胡百草",
+  "actionId": "enter",
+  "id": "anim-hero-03-portrait-enter",
+  "recordedAt": "2026-11-30T07:58:46.799606+00:00",
+  "animation": "delivery/animations/hero-03/front3q/enter/animation.json",
+  "animationSha256": "c86960a6693999ec430e53e75a515bdc06782ddf717dda0458c78fec112cec0f",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "status": "accepted",
+  "userReviewConfirmed": true,
+  "internalChecksOnly": true,
+  "sourceCount": 6,
+  "rawSourceCountIncludingRejected": 7,
+  "frameCount": 6,
+  "durationsMs": [
+    70,
+    80,
+    90,
+    90,
+    100,
+    130
+  ],
+  "totalDurationMs": 560,
+  "events": [
+    {
+      "name": "custom:reveal",
+      "atMs": 240
+    }
+  ],
+  "loop": false,
+  "contactSheet": "delivery/animations/hero-03/front3q/enter/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/hero-03/front3q/enter/previews/enter-light-512.gif",
+  "previews": [
+    "delivery/animations/hero-03/front3q/enter/previews/enter-light-512.gif",
+    "delivery/animations/hero-03/front3q/enter/previews/enter-light-128.gif",
+    "delivery/animations/hero-03/front3q/enter/previews/enter-dark-512.gif",
+    "delivery/animations/hero-03/front3q/enter/previews/enter-dark-128.gif",
+    "delivery/animations/hero-03/front3q/enter/previews/contact-light-dark.png",
+    "delivery/animations/hero-03/front3q/enter/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/hero-03/front3q/enter/previews/enter-light-512.gif",
+      "sha256": "fc5f72abe30268187f2dc5c6160dfa8e5b7944feebc9bf2cb7b7cc698287f3c2",
+      "canvas": [
+        512,
+        512
+      ],
+      "frameCount": 6,
+      "durationsMs": [
+        70,
+        80,
+        90,
+        90,
+        100,
+        130
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/hero-03/front3q/enter/previews/enter-light-128.gif",
+      "sha256": "bd6a21bd52765a98f2b3c7406ea6cac6e3dab4611a3861b2f0290e8b16cc166b",
+      "canvas": [
+        128,
+        128
+      ],
+      "frameCount": 6,
+      "durationsMs": [
+        70,
+        80,
+        90,
+        90,
+        100,
+        130
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/hero-03/front3q/enter/previews/enter-dark-512.gif",
+      "sha256": "208fd245081a948d9d055914305194e008147a5e1149d45a7369895f31d154d1",
+      "canvas": [
+        512,
+        512
+      ],
+      "frameCount": 6,
+      "durationsMs": [
+        70,
+        80,
+        90,
+        90,
+        100,
+        130
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/hero-03/front3q/enter/previews/enter-dark-128.gif",
+      "sha256": "9b00c28772df302c6f6f0a0daf776ee3b768acb13eb4c775507b8c1f1aa54c88",
+      "canvas": [
+        128,
+        128
+      ],
+      "frameCount": 6,
+      "durationsMs": [
+        70,
+        80,
+        90,
+        90,
+        100,
+        130
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "registrationObservation": "qa/continuation-20261127/hero-03-enter-registration.json",
+  "technicalChecks": {
+    "distinctActualGeneratedSources": true,
+    "allReferenceAndPromptHashesVerified": true,
+    "native1254RGBA": true,
+    "uniform45pxPaddingNoScale": true,
+    "atlasSlicesByteIdentical": true,
+    "exactGifTiming": true,
+    "visibleSourceMarginsAtLeast4px": true,
+    "noPerFrameBboxFit": true
+  },
+  "warnings": [
+    {
+      "id": "native_enter_step_and_stance_displacement_retained",
+      "detail": "Arrival uses a raised viewer-left boot in frame2 and rolled viewer-right heel in frame3. Frame1 support and frame4 wide reveal stance differ visibly from final ready. These native positions are retained without registration; review actual-speed step continuity and foot sliding."
+    },
+    {
+      "id": "manual_action_root_pending_user_review",
+      "detail": "This action root is a manual final-stance suggestion from its own boot-grid; Unity pivot and visual review pending."
+    },
+    {
+      "id": "independent_drawing_detail_variation",
+      "detail": "Independent drawings vary in face, beard, robe ornament, prop angle and hand detail. Identity and hand ownership remain; inspect silhouette and volume continuity at512 and128 before adoption."
+    },
+    "Frame1: source sRGB/ICC encoding not disclosed or verified.",
+    "Frame1: native alpha1..8 noise can touch canvas edge. Original preserved; delivery clears alpha<=8 only.",
+    "Frame2: source sRGB/ICC encoding not disclosed or verified.",
+    "Frame2: native alpha1..8 noise can touch canvas edge. Original preserved; delivery clears alpha<=8 only.",
+    "Frame3: source sRGB/ICC encoding not disclosed or verified.",
+    "Frame3: native alpha1..8 noise can touch canvas edge. Original preserved; delivery clears alpha<=8 only.",
+    "Frame4: source sRGB/ICC encoding not disclosed or verified.",
+    "Frame4: native alpha1..8 noise can touch canvas edge. Original preserved; delivery clears alpha<=8 only.",
+    "Frame5: source sRGB/ICC encoding not disclosed or verified.",
+    "Frame5: native alpha1..8 noise can touch canvas edge. Original preserved; delivery clears alpha<=8 only.",
+    "Frame6: source sRGB/ICC encoding not disclosed or verified.",
+    "Frame6: native alpha1..8 noise can touch canvas edge. Original preserved; delivery clears alpha<=8 only.",
+    "Atlas uses fixed untrimmed frames and16px gaps without extrusion. Unity filtering/compression and in-engine playback are not verified."
+  ],
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "4套全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "referenceList": "records/continuation-20261127/hero-03-enter-reference-list.json",
+  "generationCalls": 7,
+  "networkFailures": 0,
+  "rejectedSource": "animations/hero-03/front3q/enter/source/frame-05-v1.png",
+  "rejectionRecord": "records/continuation-20261127/hero03-enter-frame05-v1-rejection.json",
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "unityValidation": "not_started",
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "4套全部通过",
+    "evidence": "records/user-reviews/20261130/anim-hero-03-portrait-enter.json",
+    "evidenceSha256": "eee77349e62af2f0bcf8f03ac0df60e648bb39c9f7319f4dbaeb63b65c714b28",
+    "observedAt": "2026-11-30T08:30:42.966839+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-03/front3q/enter/atlas.png",
+      "sha256": "73ee7db08e4c0b88f29b5cae26d9a03e547da62555e0a73b9aeb474484c9af4a"
+    },
+    "reviewedSequenceSha256": "c83832c0ab8005cd8aac250f02214189307c70c26bd64af386afe1bb947f9e2e",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": "Native sources and boot grids opened using view_image; actual-speed previews supplied for user review. No GUI acceptance or Unity validation.",
+  "warningsRecordedBeforeUserApproval": true
+}

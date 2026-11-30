@@ -1,0 +1,26 @@
+{
+  "recordedAt": "2026-11-30T08:24:56.741410+00:00",
+  "entityId": "collectible-f01-minion-02",
+  "actionId": "attack",
+  "auditorTask": "/root/hero02_defeat_resume2/qingzhu_attack_audit",
+  "auditMode": "independent_read_only_subagent",
+  "sourceOfEvidence": "Actual final response from read-only technical audit subagent; auditor made no file changes or Git operations.",
+  "manifest": "delivery/animations/collectible-f01-minion-02/front3q/attack/animation.json",
+  "manifestSHA256": "bd89134879785f3a86b5af83cbd9ff46bb31619b1e987ee6e8464f29f4e2913d",
+  "result": "technical_checks_passed",
+  "checks": {
+    "contractAndActionIDCorrect": true,
+    "sixFrames640msHit240ms": true,
+    "native1254RGBA": true,
+    "uniform45Padding1344AlphaLE8OnlyNoPerFrameTransform": true,
+    "atlasExactPixelReconstruction": true,
+    "threeActualReferencesPromptsParametersSHAsValid": true,
+    "fourGifsExactDurations": true,
+    "reviewHTML24LinksAndPlayerTimingValid": true,
+    "noWrongEntityDefeatVictoryTemplateResidue": true
+  },
+  "contactLabelNote": "Contact labels repaired by primary production agent after root review; auditor did not freeze that changing file hash. Separate label-repair record verifies all12 labels stay within512px cells and animation payload bytes did not change.",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}
