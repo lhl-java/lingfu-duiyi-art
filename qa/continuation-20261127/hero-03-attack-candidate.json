@@ -1,0 +1,644 @@
+{
+  "id": "anim-hero-03-portrait-attack",
+  "entityId": "hero-03",
+  "entityName": "胡百草",
+  "actionId": "attack",
+  "recordedAt": "2026-11-30T08:10:17.172511+00:00",
+  "animation": "delivery/animations/hero-03/front3q/attack/animation.json",
+  "animationSha256": "107976a65c6902b3b760feb75994fde764bc8044da1dd8946b921236c3aaaa8f",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "status": "accepted",
+  "userReviewConfirmed": true,
+  "internalChecksOnly": true,
+  "sourceCount": 6,
+  "frameCount": 6,
+  "durationsMs": [
+    100,
+    140,
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 640,
+  "events": [
+    {
+      "name": "hit",
+      "atMs": 240
+    }
+  ],
+  "loop": false,
+  "contactSheet": "delivery/animations/hero-03/front3q/attack/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/hero-03/front3q/attack/previews/attack-light-512.gif",
+  "previews": [
+    "delivery/animations/hero-03/front3q/attack/previews/attack-light-512.gif",
+    "delivery/animations/hero-03/front3q/attack/previews/attack-light-128.gif",
+    "delivery/animations/hero-03/front3q/attack/previews/attack-dark-512.gif",
+    "delivery/animations/hero-03/front3q/attack/previews/attack-dark-128.gif",
+    "delivery/animations/hero-03/front3q/attack/previews/contact-light-dark.png",
+    "delivery/animations/hero-03/front3q/attack/previews/contact-128-light-dark.png",
+    "delivery/animations/hero-03/front3q/attack/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/hero-03/front3q/attack/previews/attack-light-512.gif",
+      "sha256": "0736612c194554846d68776aa236e495b59777c3031e6f673e2bcce5bfada389",
+      "canvas": [
+        512,
+        512
+      ],
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/hero-03/front3q/attack/previews/attack-light-128.gif",
+      "sha256": "53129efed5dcf4054c41a5cdbefe3044a15bcaea996fe2aa1935453679227e10",
+      "canvas": [
+        128,
+        128
+      ],
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/hero-03/front3q/attack/previews/attack-dark-512.gif",
+      "sha256": "449dbbb5d443624b07baffd8e929e87701af884fec73d0641783941de646198a",
+      "canvas": [
+        512,
+        512
+      ],
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/hero-03/front3q/attack/previews/attack-dark-128.gif",
+      "sha256": "586d86fce26bef9c1830784f6c3634c470df81c78fce092f43cc7b7c36a31c47",
+      "canvas": [
+        128,
+        128
+      ],
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "footMeasurement": "qa/continuation-20261127/hero-03-attack-observed-measurements.json",
+  "manualObservation": "qa/continuation-20261127/hero-03-attack-manual-observation.json",
+  "perFrameActualReferences": [
+    {
+      "frame": 1,
+      "phase": "ready",
+      "outputSource": "animations/hero-03/front3q/attack/source/frame-01-native-v1.png",
+      "outputSourceAbsolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\attack\\source\\frame-01-native-v1.png",
+      "outputSourceSha256": "b952517969b552262e976e3dcc02daaa01721a132e5313b840eca82be5c14e11",
+      "actualPrompt": "prompts/continuation-20261127/hero-03-attack/native-frame-01-ready-v1.txt",
+      "actualPromptAbsolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-attack\\native-frame-01-ready-v1.txt",
+      "promptSha256": "b2788f4c5bf758e8673dba1c2293e2c5edda903575945ce1b83eb5f0700a1027",
+      "references": [
+        {
+          "path": "delivery/characters/hero-03/master.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "role": "accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T07:55:18.792153+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "submittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+        ]
+      },
+      "generationRecord": "animations/hero-03/front3q/attack/source/frame-01-native-v1.png.generation.json",
+      "receipt": "records/continuation-20261127/hero-03-attack-native-frame-01-imagegen-receipt.json",
+      "referenceComposite": null
+    },
+    {
+      "frame": 2,
+      "phase": "windup",
+      "outputSource": "animations/hero-03/front3q/attack/source/frame-02-native-v1.png",
+      "outputSourceAbsolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\attack\\source\\frame-02-native-v1.png",
+      "outputSourceSha256": "77ecda468a972dbe1d2c237c002c0ecffc61e6c14fb6bcd3159b4484fd0bee2e",
+      "actualPrompt": "prompts/continuation-20261127/hero-03-attack/native-frame-02-windup-v1.txt",
+      "actualPromptAbsolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-attack\\native-frame-02-windup-v1.txt",
+      "promptSha256": "b653981a808600bfb9573a7806945c8100887dc1a5d276328857333b40c6610f",
+      "references": [
+        {
+          "path": "delivery/characters/hero-03/master.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "role": "accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T07:57:34.882667+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "submittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+        ]
+      },
+      "generationRecord": "animations/hero-03/front3q/attack/source/frame-02-native-v1.png.generation.json",
+      "receipt": "records/continuation-20261127/hero-03-attack-native-frame-02-imagegen-receipt.json",
+      "referenceComposite": null
+    },
+    {
+      "frame": 3,
+      "phase": "strike",
+      "outputSource": "animations/hero-03/front3q/attack/source/frame-03-native-v1.png",
+      "outputSourceAbsolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\attack\\source\\frame-03-native-v1.png",
+      "outputSourceSha256": "0ad8c4be899c62c84d58c313ca30f794454975638560fe76963288175c7481a8",
+      "actualPrompt": "prompts/continuation-20261127/hero-03-attack/native-frame-03-strike-v1.txt",
+      "actualPromptAbsolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-attack\\native-frame-03-strike-v1.txt",
+      "promptSha256": "7b22df89c1d3ca84631403d0360bbe0ba85303704371228b354a98121aa3a214",
+      "references": [
+        {
+          "path": "delivery/characters/hero-03/master.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "role": "accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T07:59:30.649651+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "submittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+        ]
+      },
+      "generationRecord": "animations/hero-03/front3q/attack/source/frame-03-native-v1.png.generation.json",
+      "receipt": "records/continuation-20261127/hero-03-attack-native-frame-03-imagegen-receipt.json",
+      "referenceComposite": null
+    },
+    {
+      "frame": 4,
+      "phase": "follow",
+      "outputSource": "animations/hero-03/front3q/attack/source/frame-04-native-v1.png",
+      "outputSourceAbsolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\attack\\source\\frame-04-native-v1.png",
+      "outputSourceSha256": "17c6a01787e052eb607391402214f6c162e018a876a465b6dbc50596145762be",
+      "actualPrompt": "prompts/continuation-20261127/hero-03-attack/native-frame-04-follow-v1.txt",
+      "actualPromptAbsolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-attack\\native-frame-04-follow-v1.txt",
+      "promptSha256": "bb7083b66b69ef63a7fbfce752da6c19e794d29726332de3532c44b7b68c50ea",
+      "references": [
+        {
+          "path": "delivery/characters/hero-03/master.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "role": "accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T08:00:56.709104+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "submittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+        ]
+      },
+      "generationRecord": "animations/hero-03/front3q/attack/source/frame-04-native-v1.png.generation.json",
+      "receipt": "records/continuation-20261127/hero-03-attack-native-frame-04-imagegen-receipt.json",
+      "referenceComposite": null
+    },
+    {
+      "frame": 5,
+      "phase": "recover",
+      "outputSource": "animations/hero-03/front3q/attack/source/frame-05-native-v1.png",
+      "outputSourceAbsolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\attack\\source\\frame-05-native-v1.png",
+      "outputSourceSha256": "0e604a3794688484a66e33fc88026186fa0838ae7cfe86c8771ed4873014e6d6",
+      "actualPrompt": "prompts/continuation-20261127/hero-03-attack/native-frame-05-recover-v1.txt",
+      "actualPromptAbsolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-attack\\native-frame-05-recover-v1.txt",
+      "promptSha256": "a146e0d18c98e7cf46d76c9598f7c0c3f347eaf67984c905680e80e2153ec46e",
+      "references": [
+        {
+          "path": "delivery/characters/hero-03/master.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "role": "accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T08:02:26.172221+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "submittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+        ]
+      },
+      "generationRecord": "animations/hero-03/front3q/attack/source/frame-05-native-v1.png.generation.json",
+      "receipt": "records/continuation-20261127/hero-03-attack-native-frame-05-imagegen-receipt.json",
+      "referenceComposite": null
+    },
+    {
+      "frame": 6,
+      "phase": "guard",
+      "outputSource": "animations/hero-03/front3q/attack/source/frame-06-native-v1.png",
+      "outputSourceAbsolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\attack\\source\\frame-06-native-v1.png",
+      "outputSourceSha256": "15243355ec0a47667d35bfcd3d292aad1cc8a2c321a2faf76d01d4a788adf9a1",
+      "actualPrompt": "prompts/continuation-20261127/hero-03-attack/native-frame-06-guard-v1.txt",
+      "actualPromptAbsolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-attack\\native-frame-06-guard-v1.txt",
+      "promptSha256": "3ede978bdde87318efb88c7d800bb7ce541a54230afd7b8ecc04d3cf4a789b20",
+      "references": [
+        {
+          "path": "delivery/characters/hero-03/master.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "role": "accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T08:04:08.393940+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "submittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+        ]
+      },
+      "generationRecord": "animations/hero-03/front3q/attack/source/frame-06-native-v1.png.generation.json",
+      "receipt": "records/continuation-20261127/hero-03-attack-native-frame-06-imagegen-receipt.json",
+      "referenceComposite": null
+    }
+  ],
+  "referenceList": "records/continuation-20261127/hero-03-attack-native-reference-list.json",
+  "technicalChecks": {
+    "sixRealOriginalGenerations": true,
+    "sixDistinctNativeHashesAndDecodedPixels": true,
+    "promptsAndActualReferencesHashVerified": true,
+    "source1254RGBAOutput1344RGBA": true,
+    "sourcePixelsByteIdenticalInsidePadding": true,
+    "uniformPadding45Only": true,
+    "sourceScaleOne": true,
+    "noPerFrameTranslationOrFit": true,
+    "noAlphaCleanup": true,
+    "atlasSlicesByteIdentical": true,
+    "allFourGIFsExactDurations": true,
+    "minimumVisibleSourceMarginAtLeast4px": true,
+    "allHTMLLinksExist": true
+  },
+  "htmlLinkCount": 25,
+  "warnings": [
+    {
+      "id": "viewer_left_foot_support_drift",
+      "value": {
+        "supportXProxyRangeNativePx": [
+          340.5,
+          395.5
+        ],
+        "xSpanNativePx": 55,
+        "soleBottomYExclusiveRangeNativePx": [
+          1215,
+          1230
+        ],
+        "ySpanNativePx": 15,
+        "largestAbsXDeltaFromMasterNativePx": 52,
+        "largestAbsYDeltaFromMasterNativePx": 13
+      },
+      "threshold": "Intended fixed planted contact has0px drift; support proxies are advisory and do not establish an anatomy pass/fail.",
+      "files": [
+        "animations/hero-03/front3q/attack/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/attack/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/attack/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/attack/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/attack/source/frame-05-native-v1.png",
+        "animations/hero-03/front3q/attack/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "viewer_right_foot_support_drift",
+      "value": {
+        "supportXProxyRangeNativePx": [
+          816,
+          845.5
+        ],
+        "xSpanNativePx": 29.5,
+        "soleBottomYExclusiveRangeNativePx": [
+          1212,
+          1225
+        ],
+        "ySpanNativePx": 13,
+        "largestAbsXDeltaFromMasterNativePx": 32,
+        "largestAbsYDeltaFromMasterNativePx": 9
+      },
+      "threshold": "Intended fixed planted contact has0px drift; support proxies are advisory and do not establish an anatomy pass/fail.",
+      "files": [
+        "animations/hero-03/front3q/attack/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/attack/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/attack/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/attack/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/attack/source/frame-05-native-v1.png",
+        "animations/hero-03/front3q/attack/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "head_volume_and_prop_continuity_pending",
+      "value": "Visible lateral head sway, costume/prop redraw and apparent body/prop size variation; not measured as rigid-volume equality.",
+      "threshold": "User whole-action visual acceptance pending; no numerical volume approval claimed.",
+      "files": [
+        "qa/continuation-20261127/hero-03-attack-native-contact.png"
+      ]
+    },
+    {
+      "id": "expression_continuity_pending",
+      "value": "Focused open eyes in ready/strike alternate with narrowed smiling eyes in windup/follow/recovery.",
+      "threshold": "User original-speed review required to judge expression flicker.",
+      "files": [
+        "animations/hero-03/front3q/attack/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/attack/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/attack/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/attack/source/frame-04-native-v1.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 1,
+      "value": "no sRGB chunk or ICC profile",
+      "threshold": "source color encoding should be documented",
+      "files": [
+        "animations/hero-03/front3q/attack/source/frame-01-native-v1.png"
+      ]
+    },
+    {
+      "id": "low_alpha_edge_pixels_retained",
+      "frame": 1,
+      "value": {
+        "nonzeroAlphaBBox": [
+          0,
+          19,
+          1253,
+          1238
+        ],
+        "visibleMargins": [
+          138,
+          21,
+          197,
+          24
+        ],
+        "alpha1To8Pixels": 26362
+      },
+      "threshold": "no visible alpha>8 within4px of edge; raw lower alpha is preserved",
+      "files": [
+        "animations/hero-03/front3q/attack/source/frame-01-native-v1.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 2,
+      "value": "no sRGB chunk or ICC profile",
+      "threshold": "source color encoding should be documented",
+      "files": [
+        "animations/hero-03/front3q/attack/source/frame-02-native-v1.png"
+      ]
+    },
+    {
+      "id": "low_alpha_edge_pixels_retained",
+      "frame": 2,
+      "value": {
+        "nonzeroAlphaBBox": [
+          0,
+          18,
+          1206,
+          1229
+        ],
+        "visibleMargins": [
+          107,
+          27,
+          140,
+          30
+        ],
+        "alpha1To8Pixels": 25418
+      },
+      "threshold": "no visible alpha>8 within4px of edge; raw lower alpha is preserved",
+      "files": [
+        "animations/hero-03/front3q/attack/source/frame-02-native-v1.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 3,
+      "value": "no sRGB chunk or ICC profile",
+      "threshold": "source color encoding should be documented",
+      "files": [
+        "animations/hero-03/front3q/attack/source/frame-03-native-v1.png"
+      ]
+    },
+    {
+      "id": "low_alpha_edge_pixels_retained",
+      "frame": 3,
+      "value": {
+        "nonzeroAlphaBBox": [
+          0,
+          18,
+          1238,
+          1222
+        ],
+        "visibleMargins": [
+          69,
+          26,
+          123,
+          37
+        ],
+        "alpha1To8Pixels": 29416
+      },
+      "threshold": "no visible alpha>8 within4px of edge; raw lower alpha is preserved",
+      "files": [
+        "animations/hero-03/front3q/attack/source/frame-03-native-v1.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 4,
+      "value": "no sRGB chunk or ICC profile",
+      "threshold": "source color encoding should be documented",
+      "files": [
+        "animations/hero-03/front3q/attack/source/frame-04-native-v1.png"
+      ]
+    },
+    {
+      "id": "low_alpha_edge_pixels_retained",
+      "frame": 4,
+      "value": {
+        "nonzeroAlphaBBox": [
+          0,
+          19,
+          1190,
+          1236
+        ],
+        "visibleMargins": [
+          97,
+          24,
+          85,
+          27
+        ],
+        "alpha1To8Pixels": 29497
+      },
+      "threshold": "no visible alpha>8 within4px of edge; raw lower alpha is preserved",
+      "files": [
+        "animations/hero-03/front3q/attack/source/frame-04-native-v1.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 5,
+      "value": "no sRGB chunk or ICC profile",
+      "threshold": "source color encoding should be documented",
+      "files": [
+        "animations/hero-03/front3q/attack/source/frame-05-native-v1.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 6,
+      "value": "no sRGB chunk or ICC profile",
+      "threshold": "source color encoding should be documented",
+      "files": [
+        "animations/hero-03/front3q/attack/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "low_alpha_edge_pixels_retained",
+      "frame": 6,
+      "value": {
+        "nonzeroAlphaBBox": [
+          0,
+          16,
+          1236,
+          1223
+        ],
+        "visibleMargins": [
+          223,
+          18,
+          201,
+          36
+        ],
+        "alpha1To8Pixels": 25161
+      },
+      "threshold": "no visible alpha>8 within4px of edge; raw lower alpha is preserved",
+      "files": [
+        "animations/hero-03/front3q/attack/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "atlas_filtering_unverified",
+      "value": "16px gaps and8px outer padding; no extrusion",
+      "threshold": "Unity filtering/compression and runtime import verification pending",
+      "files": [
+        "delivery/animations/hero-03/front3q/attack/atlas.png"
+      ]
+    }
+  ],
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "4套全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unityValidation": "not_started",
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "remaining": [
+    "User complete-action visual approval",
+    "Potential true AI fixes for foot/head/volume continuity after review",
+    "Unity import/runtime verification"
+  ],
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "4套全部通过",
+    "evidence": "records/user-reviews/20261130/anim-hero-03-portrait-attack.json",
+    "evidenceSha256": "efdb70918261bfb3b3e173566a1f26335c4ff603e21363e0bace6179f583353a",
+    "observedAt": "2026-11-30T08:30:08.289371+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-03/front3q/attack/atlas.png",
+      "sha256": "5a49db42903f097b3319c1c2d7dccc163af37010e6170d007e0ce584ee8fdb1c"
+    },
+    "reviewedSequenceSha256": "9dbf972d1f0c896f70ba3f14d7bff1db4e465719a9b23edfecef0fcd2941e33e",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": "Actual master+sixframe contact and foot-grid inspection recorded; identity and motion observations are advisory, user whole-action original-speed approval remains pending. No GUI/browser automation used.",
+  "warningsRecordedBeforeUserApproval": true
+}

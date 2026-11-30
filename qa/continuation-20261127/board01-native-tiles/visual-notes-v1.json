@@ -1,0 +1,53 @@
+{
+  "schema": "lingfu-duiyi.board01-native-tile-visual-notes.v1",
+  "recordedAt": "2026-11-30T07:42:20.289364+00:00",
+  "reviewMethod": "Actual built-in returned paintings plus tools.view_image of raw left and right. No GUI or joined-layout render performed.",
+  "sourceViews": [
+    "art/scenes/board-01-native-tiles/left-v1.png",
+    "art/scenes/board-01-native-tiles/right-v1.png"
+  ],
+  "observations": [
+    "Both candidates use round jade-roof Daoist mountain architecture, pale cloud forms, jade environment colors and broad warm ivory court ground, matching the submitted style references.",
+    "No people, cards, text, UI, tabletop frame or ornate board rim observed in either painting.",
+    "Left complex environment is concentrated on the left edge; right complex environment is concentrated on the right edge. Floor remains broadly unobstructed.",
+    "The right composition resembles a reflected counterpart of the left in roof, trees and mountain-pavilion placement. This is a possible repeated-landmark concern; byte-level mirroring was not performed by project code.",
+    "The two center cloud/mountain silhouettes and stone texture are independent generated pixels. Continuous horizon/material/texture at the joining crop edge has not been accepted."
+  ],
+  "seamReadOnlyMeasurement": {
+    "leftSourceX": 1106,
+    "rightSourceX": 147,
+    "yHalfOpen": [
+      87,
+      1167
+    ],
+    "allRowsMeanAbsoluteRgbDifference": 4.433641975308642,
+    "maximumRow": {
+      "sourceY": 125,
+      "meanAbsoluteRgbDifference": 51.666666666666664
+    },
+    "upperBandY87to300Mean": 8.347417840375586,
+    "lowerStoneBandY300to1167Mean": 3.4721261053440986,
+    "threshold": null,
+    "meaning": "Read-only diagnostic; no visual acceptance inferred."
+  },
+  "status": "candidate_pending_user_review",
+  "seamContinuityAccepted": false,
+  "userReviewConfirmed": false,
+  "full1920NativeScaleJoinedReview": "not_rendered_in_this_subtask",
+  "clientIntegration": "not_tested",
+  "nativeSingle1920Painting": false,
+  "sourcePixelEdits": "none",
+  "formalBackgroundChanges": "none",
+  "generationAttempts": {
+    "left": 1,
+    "right": 1
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "remainingReview": [
+    "Review the two native crop windows together at 1:1, especially upper clouds/mountains and the floor seam.",
+    "Assess repeated outer environment landmarks.",
+    "Integrate with independent table/props/foreground only after the root workflow decides the composition route.",
+    "User acceptance and runtime color/camera/slots review remain pending."
+  ]
+}

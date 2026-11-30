@@ -1,0 +1,60 @@
+{
+  "entityId": "hero-03",
+  "entityName": "胡百草",
+  "actionId": "attack",
+  "reviewer": "Codex direct image inspection; not user approval or human signoff",
+  "actuallyInspectedContactAndFootGrid": true,
+  "inspectionTool": "tools.view_image",
+  "inspectedImages": [
+    "qa/continuation-20261127/hero-03-attack-native-contact.png",
+    "qa/continuation-20261127/hero-03-attack-foot-observation.png"
+  ],
+  "masterSha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+  "sourceAnchorTopLeft": [603, 1217],
+  "anchorTopLeft": [648, 1262],
+  "anchorBasis": "Observed accepted master lower boot sole support proxies are viewer-left x392.5 at y1217 and viewer-right x813.5 at y1216. Their x midpoint603 with a common native baseline1217 is an observational fixed anchor; uniform padding adds45. It does not move any pose or correct drifting feet and is not a Unity-verified root.",
+  "sourceToOutputOffset": [45, 45],
+  "sourceScale": 1,
+  "perFrameTranslation": [0, 0],
+  "observations": [
+    "Actual contact inspection shows the same elderly large-headed Daoist alchemist family: white bun, circular jade/gold hair ornament, cloud-trim jade/ivory robe, white brows/moustache/tied beard, jade belt and boots.",
+    "All six poses keep the jade gourd in anatomical right hand on viewer-left and the bronze lidded tripod censer in anatomical left hand on viewer-right. No extra weapon, thrown gourd, magic projectile or duplicated body observed.",
+    "Ready lowers the gourd and bends knees; windup lifts gourd beside shoulder; strike extends arm viewer-left; follow lowers extended gourd; recover retracts gourd; guard lifts gourd closer to master stance. These are visibly independently redrawn poses.",
+    "Six complete silhouettes are present without visible clipping. The alpha>8 minimum source margin is18px on frame6; every frame retains original low-alpha edge pixels without cleanup.",
+    "Foot grid clearly shows the viewer-left boot shifting horizontally during ready/strike/follow then returning on recover/guard. The viewer-right boot angle and support centre also vary. This contradicts the intended fully planted boots and remains a visual warning.",
+    "Head and shoulder positions change laterally in the follow-through. Some change is consistent with torso action, but whether head size and body volume are sufficiently stable needs user review at original speed.",
+    "Facial expression changes from open focused eyes on ready/strike to smiling narrowed eyes on windup/follow/recovery. The abruptness may flicker in a640ms clip.",
+    "Gourd/censer apparent dimensions, robe folds and cloud motifs are redrawn with each pose; exact prop volume/detail continuity has not been accepted.",
+    "The last pose is a new drawing near the master stance, not a reused master image. This is a one-shot, so there is no fabricated loop seam or reverse sequence.",
+    "The generated full-body master was used as actual input on every call. The project portrait crop was not used as a substitute for animation. No modern game or Romance of Three Kingdoms XI reference was used."
+  ],
+  "warnings": [
+    {
+      "id": "viewer_left_foot_support_drift",
+      "value": {"supportXProxyRangeNativePx": [340.5, 395.5], "xSpanNativePx": 55, "soleBottomYExclusiveRangeNativePx": [1215, 1230], "ySpanNativePx": 15, "largestAbsXDeltaFromMasterNativePx": 52, "largestAbsYDeltaFromMasterNativePx": 13},
+      "threshold": "Intended fixed planted contact has0px drift; support proxies are advisory and do not establish an anatomy pass/fail.",
+      "files": ["animations/hero-03/front3q/attack/source/frame-01-native-v1.png", "animations/hero-03/front3q/attack/source/frame-02-native-v1.png", "animations/hero-03/front3q/attack/source/frame-03-native-v1.png", "animations/hero-03/front3q/attack/source/frame-04-native-v1.png", "animations/hero-03/front3q/attack/source/frame-05-native-v1.png", "animations/hero-03/front3q/attack/source/frame-06-native-v1.png"]
+    },
+    {
+      "id": "viewer_right_foot_support_drift",
+      "value": {"supportXProxyRangeNativePx": [816, 845.5], "xSpanNativePx": 29.5, "soleBottomYExclusiveRangeNativePx": [1212, 1225], "ySpanNativePx": 13, "largestAbsXDeltaFromMasterNativePx": 32, "largestAbsYDeltaFromMasterNativePx": 9},
+      "threshold": "Intended fixed planted contact has0px drift; support proxies are advisory and do not establish an anatomy pass/fail.",
+      "files": ["animations/hero-03/front3q/attack/source/frame-01-native-v1.png", "animations/hero-03/front3q/attack/source/frame-02-native-v1.png", "animations/hero-03/front3q/attack/source/frame-03-native-v1.png", "animations/hero-03/front3q/attack/source/frame-04-native-v1.png", "animations/hero-03/front3q/attack/source/frame-05-native-v1.png", "animations/hero-03/front3q/attack/source/frame-06-native-v1.png"]
+    },
+    {
+      "id": "head_volume_and_prop_continuity_pending",
+      "value": "Visible lateral head sway, costume/prop redraw and apparent body/prop size variation; not measured as rigid-volume equality.",
+      "threshold": "User whole-action visual acceptance pending; no numerical volume approval claimed.",
+      "files": ["qa/continuation-20261127/hero-03-attack-native-contact.png"]
+    },
+    {
+      "id": "expression_continuity_pending",
+      "value": "Focused open eyes in ready/strike alternate with narrowed smiling eyes in windup/follow/recovery.",
+      "threshold": "User original-speed review required to judge expression flicker.",
+      "files": ["animations/hero-03/front3q/attack/source/frame-01-native-v1.png", "animations/hero-03/front3q/attack/source/frame-02-native-v1.png", "animations/hero-03/front3q/attack/source/frame-03-native-v1.png", "animations/hero-03/front3q/attack/source/frame-04-native-v1.png"]
+    }
+  ],
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}
