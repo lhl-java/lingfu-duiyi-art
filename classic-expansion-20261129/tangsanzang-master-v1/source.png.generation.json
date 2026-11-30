@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "entityId": "classic-xiyou-tangsanzang",
+  "name": "唐僧",
+  "file": "source.png",
+  "sha256": "8a47a66aefd1746a3dac772b04216c97f5c1889a76eb46a7b798245c75cdec58",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityReason": "Host-managed; no actual model or quality disclosed",
+  "recordedAt": "2026-11-30T05:02:34.666508+00:00",
+  "exactGenerationTimeDisclosed": false,
+  "attempts": [
+    {
+      "attempt": 1,
+      "operation": "targeted_background_edit",
+      "startedAt": "2026-11-30T05:00:38.273Z",
+      "completedAt": "2026-11-30T05:01:39.892Z",
+      "status": "succeeded",
+      "tool": "image_gen.imagegen",
+      "resultKeys": [
+        "image_url",
+        "output_hint"
+      ],
+      "route": "builtin",
+      "actualModel": null,
+      "actualQuality": null,
+      "disclosure": "Built-in tool did not expose actual model or quality.",
+      "output_hint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22abb-73c8-7973-b435-78397e909286 as C:\\Users\\luyua\\.codex\\generated_images\\01a22abb-73c8-7973-b435-78397e909286\\exec-c4ce9f03-e9fb-4ae4-9710-50e842841c99.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22abb-73c8-7973-b435-78397e909286\\exec-c4ce9f03-e9fb-4ae4-9710-50e842841c99.png",
+      "sourceCopy": "source.png",
+      "imageUrlEmbedded": false,
+      "fallbackUsed": false,
+      "previousVersion": "source-v1.png",
+      "targetedChange": "AI image edit removing unrequested pale halo/background; retained physical Buddhist character."
+    }
+  ],
+  "submittedParameters": {
+    "prompt": "Use-case: background-extraction / precise-object-edit.\nImage 1 is the ACTUAL EDIT TARGET: the just-generated, unaccepted Tang Sanzang / 唐僧 character. Image 2 is an approved project hero style/clean-cutout-edge reference only; never copy its human identity, hair, costume or sword.\nEDIT ONLY THE BACKGROUND: Remove the entire pale luminous halo / gray-white light column / colored haze BEHIND the Buddhist crown, head, robe and staff. Everything outside the physical character, crown ties, staff and prayer beads must be truly transparent. Remove the off-white glow reaching the top edge and all ghost background pixels; do not replace them with a fill, checkerboard or a different halo.\nKEEP THE PHYSICAL CHARACTER: preserve his exact gentle clean-shaven young face, warm eyes, Buddhist five-panel red/gold lotus crown, ivory crown cloth ties, red-gold diagonally draped kashaya, ivory monastic robe, hands and prayer beads, both shoes, and the complete continuous ringed wooden monk staff. Keep these objects' textures, colors, proportions, pose, hand ownership, framing and relative positions. The ivory crown ties are solid cloth and must stay intact; they are not part of the background halo.\nTransparent square RGBA output, ideally native 1254 x 1254. Full character and all staff parts in frame with safe transparent margins. No scene, base, cast-shadow plate, new lighting, extra prop, labels, text or watermarks. Preserve Tang Sanzang's BUDDHIST identity; do not change into a Daoist priest. No 三国志11 or modern-game-exclusive design. This edit only repairs the unwanted backdrop of this same original classical-literature chibi candidate.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\tangsanzang-master-v1\\source-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-01\\master.png"
+    ],
+    "transparent_background": true
+  },
+  "promptFile": "prompt.txt",
+  "referencesFile": "references.json",
+  "references": [
+    {
+      "path": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\tangsanzang-master-v1\\source-v1.png",
+      "purpose": "本角色未验收v1编辑目标：保留慈和青年面部、佛门法冠、袈裟、锡杖、手势与祈祷珠；仅用AI编辑移除头后不需要的光晕，不把v1当已通过参考。",
+      "role": "edit_target",
+      "acceptanceStatus": "unaccepted_superseded_initial_candidate",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the targeted imagegen edit call.",
+      "sha256": "6713790068446f6d9b56c62b124cd122eb66b0bcab51c890c1c5bc0bc200e227",
+      "generationRecord": "source-v1.png.generation.json",
+      "generationRecordSha256": "55d87716d329ac8db5175c1c94c838caad0705ed378fe7d98ef4bebb142cf1e9"
+    },
+    {
+      "path": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-01\\master.png",
+      "purpose": "已验收项目英雄：透明切边、软绘材质及Q版比例支持；不复制人脸、发型、道袍、剑或道士职业。",
+      "role": "approved_style_reference",
+      "acceptanceStatus": "accepted",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the targeted imagegen edit call.",
+      "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39"
+    }
+  ],
+  "originalNativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "pngMetadataKeys": [],
+  "pngChunkNames": [
+    "IHDR",
+    "caBX",
+    "IDAT",
+    "IEND"
+  ],
+  "sourceByteIdenticalToToolOutput": true,
+  "embeddedProvenance": "Native source is kept byte-identical, including original PNG chunks. Padded derivative does not claim original credentials.",
+  "outputKind": "ai_edited_original_static_character_master_candidate",
+  "artAcceptance": "pending_user_review",
+  "userReview": null,
+  "unityValidation": "not_started",
+  "derivedFrom": [
+    {
+      "path": "source-v1.png",
+      "sha256": "6713790068446f6d9b56c62b124cd122eb66b0bcab51c890c1c5bc0bc200e227",
+      "generationRecord": "source-v1.png.generation.json",
+      "generationRecordSha256": "55d87716d329ac8db5175c1c94c838caad0705ed378fe7d98ef4bebb142cf1e9",
+      "operation": "one_targeted_ai_background_edit"
+    }
+  ],
+  "generationHistory": [
+    {
+      "attempt": 1,
+      "startedAt": "2026-11-30T04:58:39.159Z",
+      "completedAt": "2026-11-30T04:59:27.327Z",
+      "status": "succeeded",
+      "tool": "image_gen.imagegen",
+      "resultKeys": [
+        "image_url",
+        "output_hint"
+      ],
+      "route": "builtin",
+      "actualModel": null,
+      "actualQuality": null,
+      "disclosure": "Built-in tool did not expose actual model or quality.",
+      "output_hint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22abb-73c8-7973-b435-78397e909286 as C:\\Users\\luyua\\.codex\\generated_images\\01a22abb-73c8-7973-b435-78397e909286\\exec-ac87e06a-6c06-42e9-aac8-99fe4f24138d.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22abb-73c8-7973-b435-78397e909286\\exec-ac87e06a-6c06-42e9-aac8-99fe4f24138d.png",
+      "sourceCopy": "source-v1.png",
+      "imageUrlEmbedded": false,
+      "fallbackUsed": false,
+      "visualIssue": "Unrequested pale halo/light column behind head touches top edge; retained as superseded initial candidate, not accepted."
+    },
+    {
+      "attempt": 1,
+      "operation": "targeted_background_edit",
+      "startedAt": "2026-11-30T05:00:38.273Z",
+      "completedAt": "2026-11-30T05:01:39.892Z",
+      "status": "succeeded",
+      "tool": "image_gen.imagegen",
+      "resultKeys": [
+        "image_url",
+        "output_hint"
+      ],
+      "route": "builtin",
+      "actualModel": null,
+      "actualQuality": null,
+      "disclosure": "Built-in tool did not expose actual model or quality.",
+      "output_hint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22abb-73c8-7973-b435-78397e909286 as C:\\Users\\luyua\\.codex\\generated_images\\01a22abb-73c8-7973-b435-78397e909286\\exec-c4ce9f03-e9fb-4ae4-9710-50e842841c99.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22abb-73c8-7973-b435-78397e909286\\exec-c4ce9f03-e9fb-4ae4-9710-50e842841c99.png",
+      "sourceCopy": "source.png",
+      "imageUrlEmbedded": false,
+      "fallbackUsed": false,
+      "previousVersion": "source-v1.png",
+      "targetedChange": "AI image edit removing unrequested pale halo/background; retained physical Buddhist character."
+    }
+  ],
+  "sourceVersion": "AI edit v2 selected; initial v1 retained with full lineage",
+  "scopeGroupId": "classic-literature-01",
+  "inputRecordHashes": {
+    "prompt.txt": "52897f51444b9174718d34f7e58b26ca037c28e12d6479b7b56d40ef37a4693c",
+    "invocation.json": "a1fc5fa11f33b81ea0261d2d2b73b6ee1e0710a8683af90452c189ec09b5e4ff",
+    "references.json": "d6d3176ab79cb44adfd78787ed7d813f7fcf626c66e534f5398eae809cbff9f0",
+    "references.md": "3cf1c74ac9835ed6d910144dc9a47693cdf77abb535538a862014104ce71907b",
+    "generation-receipt.json": "3db9714b9ac1d00c3af848d14b6579a9abea3e098a4a36b906f02904ded80ff4",
+    "character-brief.json": "b008dabda5bcd62604535d17550b9a56f16a3d5062a8c154f012812f1af7c300"
+  }
+}
