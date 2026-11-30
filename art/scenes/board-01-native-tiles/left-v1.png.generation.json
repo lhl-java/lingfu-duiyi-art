@@ -1,0 +1,102 @@
+{
+  "schema": "lingfu-duiyi.board01-native-tile-generation.v1",
+  "side": "left",
+  "preparedAt": "2026-11-30T07:32:43.224010+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "art_source": "host_image",
+  "prompt": "prompts/continuation-20261127/board01-native-tiles/left-v1.txt",
+  "promptFileSha256": "136dbf79e2ef955e9273b0b80ced9c7da9b32c95847455dc5678e39a5545bd83",
+  "submittedParameters": {
+    "prompt": "Use case: stylized-concept\nROLE/PURPOSE: original Daoist chibi card game 灵符对弈, board01 天游道院 BACKGROUND ENVIRONMENT ONLY. Generate one genuine native 1254 x 1254 square PNG painting. This is one LEFT-half tile candidate for a fixed 1920x1080 duel backdrop, NOT a whole centered square board and NOT a walking map.\nACTUAL INPUTS: Image1 is the user-selected world-map STYLE reference only. Image2 is the old unaccepted board01 CAMERA/ENVIRONMENT reference only. Preserve rounded miniature Chinese Daoist architecture, cloud shapes, painted natural materials and jade/ivory colors from these references. Do not copy source text, UI or world-map geography.\nCAMERA: same stable elevated near-orthographic fixed courtyard view as board01, looking toward a soft far environment band at the top. No camera tilt, fisheye or dramatic depth. The camera's principal center belongs to the completed two-half panorama, not the middle of this tile.\nSCENE: sunlit Daoist mountain courtyard environment. Upper roughly 17% is restrained pale mint/ivory cloud mist and distant soft jade mountains; the lower roughly 83% is one broad quiet continuous warm ivory limestone courtyard ground plane. Only subtle low-contrast painterly stone variation. Use rounded hand-painted Q-version shapes and clean soft contours; detailed but calm, no photorealism or plastic 3D.\nHALF COMPOSITION: LEFT half: place the only complex landmarks at the far LEFT edge: a partial rounded jade-tiled Daoist pavilion roof at upper-left, a small cluster of soft round jade foliage and pale mountain stone at the extreme left. These are distant environmental architecture, not a foreground overlay. Keep the RIGHT half of this source, especially x1000..1253, simple continuous warm ivory courtyard stone below and pale mint cloud/mist above. No object, decorative border, fence post, hard shadow or diagonal stone joint crosses the inner RIGHT join edge at x1107.\nNATIVE CROP LAYOUT: the central half-open source rectangle [147,87,1107,1167] will be used as exactly 960x1080 pixels at 1:1, without enlargement, to occupy the left half of the final wide viewport. Render natural scenery across the full square, no visible guide, border or crop line. Keep key outer landmarks inside this retained rectangle but away from the inner join. The shared center needs a simple uniform pale cloud/stone interface; no complex object should require reconstruction at the join.\nLAYER LOCKS: the ornate tabletop and every tabletop rim, gold rail, cloud-carved frame, interactive prop, standing lamp, pot, character and foreground branch are separate assets. This painting contains NONE of them. It is a broad natural court ground with distant environment only, not a table/board object, platform with an outline, framed arena, island map, MMO route, battleground path or level. Do not reproduce the old background's rectangular jade-gold rim or ornamental corner patterns.\nLIGHT/PALETTE: bright diffuse daylight from upper-left, warm ivory limestone, low saturation jade/teal greens, pale airy mint cloud shadows, restrained warm honey accents on far outer roofs only. Center stone remains evenly lit and pale. No cast tree shadow across the quiet central court or inner join.\nEXCLUDE: people, characters, cards, slots, UI, text, labels, logos, watermark, taiji mark, symbols, magic circles, board grid, modern game references, repeated panels, contact sheet, transparency, empty padded border, letterbox. No coding/drawn mockup. Generate the entire full-resolution opaque painting as AI art.\nTECHNICAL REQUEST: genuine native square 1254x1254, full bleed opaque PNG. Requested size is a request; the project records the actual tool-returned native size without upscaling or retouching.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+      "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-background-v2.png"
+    ],
+    "transparent_background": false
+  },
+  "references": [
+    {
+      "path": "references/art/continuation-20261127/world-map-style.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+      "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+      "role": "User-selected environment painting/color reference: rounded miniature Daoist roofs, jade/teal greenery, pale rock, soft cloud shapes. Do not copy map layout, UI or labels.",
+      "inputImageIndex": 1,
+      "actuallyViewedBeforeThisCall": true,
+      "viewEvidence": "tools.view_image opened this exact path in this subagent before preparation and generation",
+      "referenceApproval": "user_supplied_style_reference",
+      "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png",
+      "copyOperation": "pre-existing byte-identical project reference copy"
+    },
+    {
+      "path": "art/scenes/board-01-background-v2.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-background-v2.png",
+      "sha256": "97bc4d81e3e5534b7161aeb7f6fe35972a58eb4919c05ec09e2846ff20b271f3",
+      "role": "Unaccepted board01 draft only for fixed elevated camera, daylight and court/environment family. Do NOT reproduce its tabletop, ornamental rim, foreground, lamps, props or trees across center.",
+      "inputImageIndex": 2,
+      "actuallyViewedBeforeThisCall": true,
+      "viewEvidence": "tools.view_image opened this exact path in this subagent before preparation and generation",
+      "referenceApproval": "candidate_not_user_approved"
+    }
+  ],
+  "requestedNativeSize": [
+    1254,
+    1254
+  ],
+  "actualModel": null,
+  "actualQuality": null,
+  "hostSelectors": {
+    "nativeSizeAvailable": false,
+    "modelAvailable": false,
+    "qualityAvailable": false
+  },
+  "maxNetworkAttempts": 2,
+  "plannedCropHalfOpen": [
+    147,
+    87,
+    1107,
+    1167
+  ],
+  "plannedScale": [
+    1,
+    1
+  ],
+  "status": "candidate_pending_visual_and_user_review",
+  "userReviewConfirmed": false,
+  "noAcceptedSameCategoryReference": "Existing board backgrounds have no passed native-size/user acceptance. User style source plus unaccepted camera candidate used explicitly.",
+  "prohibitedRoutes": [
+    "paid_api",
+    "cli_generation",
+    "api_key_inspection",
+    "gui",
+    "computer_use",
+    "git"
+  ],
+  "file": "art/scenes/board-01-native-tiles/left-v1.png",
+  "sha256": "7c814bcd0b599d14a20cfc0b5f60d350ec35086cb48c7b7a6963e96a4c2e2296",
+  "recordedAt": "2026-11-30T07:35:56.387788+00:00",
+  "nativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "format": "PNG",
+  "imageMetadataKeys": [],
+  "alphaExtrema": null,
+  "isOpaque": true,
+  "requestedNativeSizeMet": true,
+  "plannedCropFitsActualNative": true,
+  "nativePixelsUnscaled": true,
+  "sourceByteCopy": true,
+  "sourceManipulation": "none; byte copy only; no resize, crop, paint, seam blend, blur, recolor or padding",
+  "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b5a-d2f0-7ff2-b554-ec8787d169f3\\exec-3d81c26c-7dfb-4f06-9117-cc60d0f619aa.png",
+  "resultId": "exec-3d81c26c-7dfb-4f06-9117-cc60d0f619aa",
+  "hostOriginalPreserved": true,
+  "receipt": "records/continuation-20261127/board01-native-tiles/left-v1-tool-receipt.json",
+  "colorEncoding": {
+    "verified": false,
+    "note": "No runtime color/display validation"
+  },
+  "whole1920SingleSourceNativeClaim": false,
+  "deliveryScope": "One raw tile candidate only; not a formal background replacement or a complete board package"
+}
