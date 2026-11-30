@@ -1018,6 +1018,23 @@
 - 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist jade/ivory/gold hand-painted finish only; no UI or night lighting
 - 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary round forms and controlled material/edge finish; no source UI/text
 
+## art/scenes/board-01-native-tiles/left-v1.png
+
+来源：`art/scenes/board-01-native-tiles/left-v1.png.generation.json`；提示词：`prompts/continuation-20261127/board01-native-tiles/left-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\world-map-style.png` — User-selected environment painting/color reference: rounded miniature Daoist roofs, jade/teal greenery, pale rock, soft cloud shapes. Do not copy map layout, UI or labels.
+  原始指定来源：`F:\work\image\designs\world-map-original-20260925\world-map-original.png`（本项目副本作为实际图像输入）。
+- 参考 2：`E:\work\lingfu-duiyi-art\art\scenes\board-01-background-v2.png` — Unaccepted board01 draft only for fixed elevated camera, daylight and court/environment family. Do NOT reproduce its tabletop, ornamental rim, foreground, lamps, props or trees across center.
+
+## art/scenes/board-01-native-tiles/right-v1.png
+
+来源：`art/scenes/board-01-native-tiles/right-v1.png.generation.json`；提示词：`prompts/continuation-20261127/board01-native-tiles/right-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\scenes\board-01-native-tiles\left-v1.png` — Actual generated LEFT tile candidate, not approved: match camera, natural material scale, daylight, warm ivory stone and pale jade mist at its inner RIGHT crop edge x1106, y87..1166. Generate its RIGHT continuation, do not duplicate its outer-left landmarks.
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\world-map-style.png` — User-selected environment painting/color reference: rounded miniature Daoist roofs, jade/teal greenery, pale rock, soft cloud shapes. Do not copy map layout, UI or labels.
+  原始指定来源：`F:\work\image\designs\world-map-original-20260925\world-map-original.png`（本项目副本作为实际图像输入）。
+- 参考 3：`E:\work\lingfu-duiyi-art\art\scenes\board-01-background-v2.png` — Unaccepted board01 draft only for courtyard/environment setting and fixed camera. Its table/rim/props/foreground are excluded from this new background-only painting.
+
 ## art/scenes/lesson-props/lesson-prop-01--available-v1.png
 
 来源：`art/scenes/lesson-props/lesson-prop-01--available-v1.png.generation.json`；提示词：`prompts/continuation-20261127/lesson-props/lesson-prop-01--available-v1.txt`。
@@ -1114,6 +1131,29 @@
 - 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — user-mandated primary Daoist Q-version hand-painted color/material and rounded cloud finish only
 - 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — user-mandated primary Daoist Q-version refined gold/jade/ivory rendering only
 
+## art/scenes/scene-03-native-tiles/left-v1.png
+
+来源：`art/scenes/scene-03-native-tiles/left-v1.png.generation.json`；提示词：`prompts/continuation-20261127/scene03-native-tiles/left-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\world-map-style.png` — User-selected Daoist Q-version environment style: softly rounded Chinese mountains and cloud shapes, jade/ivory/gold painterly materials. Do not reproduce its map geography, labels, border or UI.
+  原始指定来源：`F:\work\image\designs\world-map-original-20260925\world-map-original.png`（本项目副本作为实际图像输入）。
+
+## art/scenes/scene-03-native-tiles/right-v1.png
+
+来源：`art/scenes/scene-03-native-tiles/right-v1.png.generation.json`；提示词：`prompts/continuation-20261127/scene03-native-tiles/right-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\scenes\scene-03-native-tiles\left-v1.png` — Actual left tile candidate, not approved: continue its cloud/horizon colors and scale at its actual inner right crop edge x959, source y87..1166. The actual left crop starts x0 to preserve the complete crane. Do not duplicate its paper crane.
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\world-map-style.png` — User-selected Daoist Q-version environment style: softly rounded Chinese mountains and cloud shapes, jade/ivory/gold painterly materials. Do not reproduce its map geography, labels, border or UI.
+  原始指定来源：`F:\work\image\designs\world-map-original-20260925\world-map-original.png`（本项目副本作为实际图像输入）。
+
+## art/scenes/scene-03-native-tiles/right-v2.png
+
+来源：`art/scenes/scene-03-native-tiles/right-v2.png.generation.json`；提示词：`prompts/continuation-20261127/scene03-native-tiles/right-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\scenes\scene-03-native-tiles\right-v1.png` — Edit target: actual unapproved right-v1 source. Repair only its left-side cloud seam; preserve its calm Daoist Q-version environment direction and far-right composition.
+- 参考 2：`E:\work\lingfu-duiyi-art\art\scenes\scene-03-native-tiles\left-v1.png` — Actual left-v1 source. Fixed final left crop [0,87,960,1167]. Boundary is source x959 at y87..1166; do not duplicate its crane or left mountains.
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\scene03-seam-context-native-v2.png` — Exact native crop of left-v1 [704,87,1216,1167], no scaling. x256 is the panorama join. Right half x256..511 shows natural desired continuation beyond left source x959; transfer cloud tangents/value structure to edited right source x147..402 at y87..1166. Reference only, not output artwork.
+
 ## art/scenes/sources/board-01-foreground-v1-native.png
 
 来源：`art/scenes/sources/board-01-foreground-v1-native.png.generation.json`；提示词：`prompts/continuation-20261127/board-01-foreground-v2.txt`。
@@ -1177,6 +1217,54 @@
   原始指定来源：`F:\work\image\designs\team-ui-v2\team-ui-v2.png`（本项目副本作为实际图像输入）。
 - 参考 4：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\world-map-style.png` — User world map reference: calm environment greens, rounded architecture, hand-painted light and coherent map brushwork only; no map geometry, labels or symbols.
   原始指定来源：`F:\work\image\designs\world-map-original-20260925\world-map-original.png`（本项目副本作为实际图像输入）。
+
+## animations/collectible-f01-minion-02/front3q/attack/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/attack/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/qingzhu-attack/frame-01-prepare-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — 用户已验收原生母图；身份、道家Q版比例、青绿竹纹玉白金饰服装、双手握剑次序、剑与竹帽的权威
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\idle\source\frame-01-v1.png` — 用户已验收待机动作的真实第1帧；同角色脸部、全身尺寸、基准站姿和画布机位连续性
+- 参考 3：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\hurt\source\frame-04-v1.png` — 用户已验收受击动作的真实归位帧；同角色恢复架势、普通银剑材质与持剑侧连续性
+
+## animations/collectible-f01-minion-02/front3q/attack/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/attack/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/qingzhu-attack/frame-02-windup-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — 用户已验收原生母图；身份、道家Q版比例、青绿竹纹玉白金饰服装、双手握剑次序、剑与竹帽的权威
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\idle\source\frame-01-v1.png` — 用户已验收待机动作的真实第1帧；同角色脸部、全身尺寸、基准站姿和画布机位连续性
+- 参考 3：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\hurt\source\frame-04-v1.png` — 用户已验收受击动作的真实归位帧；同角色恢复架势、普通银剑材质与持剑侧连续性
+
+## animations/collectible-f01-minion-02/front3q/attack/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/attack/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/qingzhu-attack/frame-03-strike-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — 用户已验收原生母图；身份、道家Q版比例、青绿竹纹玉白金饰服装、双手握剑次序、剑与竹帽的权威
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\idle\source\frame-01-v1.png` — 用户已验收待机动作的真实第1帧；同角色脸部、全身尺寸、基准站姿和画布机位连续性
+- 参考 3：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\hurt\source\frame-04-v1.png` — 用户已验收受击动作的真实归位帧；同角色恢复架势、普通银剑材质与持剑侧连续性
+
+## animations/collectible-f01-minion-02/front3q/attack/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/attack/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/qingzhu-attack/frame-04-followthrough-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — 用户已验收原生母图；身份、道家Q版比例、青绿竹纹玉白金饰服装、双手握剑次序、剑与竹帽的权威
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\idle\source\frame-01-v1.png` — 用户已验收待机动作的真实第1帧；同角色脸部、全身尺寸、基准站姿和画布机位连续性
+- 参考 3：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\hurt\source\frame-04-v1.png` — 用户已验收受击动作的真实归位帧；同角色恢复架势、普通银剑材质与持剑侧连续性
+
+## animations/collectible-f01-minion-02/front3q/attack/source/frame-05-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/attack/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/qingzhu-attack/frame-05-recover-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — 用户已验收原生母图；身份、道家Q版比例、青绿竹纹玉白金饰服装、双手握剑次序、剑与竹帽的权威
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\idle\source\frame-01-v1.png` — 用户已验收待机动作的真实第1帧；同角色脸部、全身尺寸、基准站姿和画布机位连续性
+- 参考 3：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\hurt\source\frame-04-v1.png` — 用户已验收受击动作的真实归位帧；同角色恢复架势、普通银剑材质与持剑侧连续性
+
+## animations/collectible-f01-minion-02/front3q/attack/source/frame-06-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/attack/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/qingzhu-attack/frame-06-return_guard-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — 用户已验收原生母图；身份、道家Q版比例、青绿竹纹玉白金饰服装、双手握剑次序、剑与竹帽的权威
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\idle\source\frame-01-v1.png` — 用户已验收待机动作的真实第1帧；同角色脸部、全身尺寸、基准站姿和画布机位连续性
+- 参考 3：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\hurt\source\frame-04-v1.png` — 用户已验收受击动作的真实归位帧；同角色恢复架势、普通银剑材质与持剑侧连续性
 
 ## animations/collectible-f01-minion-02/front3q/hurt/source/frame-01-v1.png
 
@@ -1582,6 +1670,41 @@
 
 - 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-02-master-v1.png` — 已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧
 
+## animations/hero-02/front3q/defeat/source/frame-02-v2.png
+
+来源：`animations/hero-02/front3q/defeat/source/frame-02-v2.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-defeat/frame-02-droop-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-02-master-v1.png` — 已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\defeat\source\frame-01-v2.png` — 本次败退第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势
+
+## animations/hero-02/front3q/defeat/source/frame-03-v2.png
+
+来源：`animations/hero-02/front3q/defeat/source/frame-03-v2.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-defeat/frame-03-sink-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-02-master-v1.png` — 已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\defeat\source\frame-01-v2.png` — 本次败退第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势
+
+## animations/hero-02/front3q/defeat/source/frame-04-v2.png
+
+来源：`animations/hero-02/front3q/defeat/source/frame-04-v2.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-defeat/frame-04-crouch-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-02-master-v1.png` — 已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\defeat\source\frame-01-v2.png` — 本次败退第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势
+
+## animations/hero-02/front3q/defeat/source/frame-05-v2.png
+
+来源：`animations/hero-02/front3q/defeat/source/frame-05-v2.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-defeat/frame-05-bow-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-02-master-v1.png` — 已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\defeat\source\frame-01-v2.png` — 本次败退第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势
+
+## animations/hero-02/front3q/defeat/source/frame-06-v2.png
+
+来源：`animations/hero-02/front3q/defeat/source/frame-06-v2.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-defeat/frame-06-sad_hold-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-02-master-v1.png` — 已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\defeat\source\frame-01-v2.png` — 本次败退第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势
+
 ## animations/hero-02/front3q/enter/source/frame-01-v1.png
 
 来源：`animations/hero-02/front3q/enter/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-enter/frame-01-approach-v1.txt`。
@@ -1741,6 +1864,42 @@
 - 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-02-master-v1.png` — 已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧
 - 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\victory\source\frame-01-v2.png` — 本次胜利第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势
 
+## animations/hero-03/front3q/attack/source/frame-01-native-v1.png
+
+来源：`animations/hero-03/front3q/attack/source/frame-01-native-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-attack/native-frame-01-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale
+
+## animations/hero-03/front3q/attack/source/frame-02-native-v1.png
+
+来源：`animations/hero-03/front3q/attack/source/frame-02-native-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-attack/native-frame-02-windup-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale
+
+## animations/hero-03/front3q/attack/source/frame-03-native-v1.png
+
+来源：`animations/hero-03/front3q/attack/source/frame-03-native-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-attack/native-frame-03-strike-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale
+
+## animations/hero-03/front3q/attack/source/frame-04-native-v1.png
+
+来源：`animations/hero-03/front3q/attack/source/frame-04-native-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-attack/native-frame-04-follow-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale
+
+## animations/hero-03/front3q/attack/source/frame-05-native-v1.png
+
+来源：`animations/hero-03/front3q/attack/source/frame-05-native-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-attack/native-frame-05-recover-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale
+
+## animations/hero-03/front3q/attack/source/frame-06-native-v1.png
+
+来源：`animations/hero-03/front3q/attack/source/frame-06-native-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-attack/native-frame-06-guard-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-03\master.png` — accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale
+
 ## animations/hero-03/front3q/cast/source/frame-01-v1.png
 
 来源：`animations/hero-03/front3q/cast/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-cast/frame-01-prepare-v1.txt`。
@@ -1793,6 +1952,54 @@
 - 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-03\front3q\cast\source\frame-05-v1.png` — previous independently redrawn frame CANDIDATE for pose progression and scale continuity only; not accepted
 - 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
 - 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — actual primary Daoist jade ivory gold 2D painted finish only; no UI copying
+
+## animations/hero-03/front3q/enter/source/frame-01-v1.png
+
+来源：`animations/hero-03/front3q/enter/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-enter/frame-01-gather_stance-resume2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-03-master-v1.png` — 已验收原生胡百草母图：唯一身份、圆润体量、服饰配色、镜头、原持物手侧
+
+## animations/hero-03/front3q/enter/source/frame-02-v1.png
+
+来源：`animations/hero-03/front3q/enter/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-enter/frame-02-step_in-resume2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-03-master-v1.png` — 已验收原生胡百草母图：唯一身份、圆润体量、服饰配色、镜头、原持物手侧
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-03\front3q\enter\source\frame-01-v1.png` — 本动作真实出场第1帧候选：仅连续体量及镜头参考，非已验收身份
+
+## animations/hero-03/front3q/enter/source/frame-03-v1.png
+
+来源：`animations/hero-03/front3q/enter/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-enter/frame-03-turn_reveal-resume2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-03-master-v1.png` — 已验收原生胡百草母图：唯一身份、圆润体量、服饰配色、镜头、原持物手侧
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-03\front3q\enter\source\frame-01-v1.png` — 本动作真实出场第1帧候选：仅连续体量及镜头参考，非已验收身份
+
+## animations/hero-03/front3q/enter/source/frame-04-v1.png
+
+来源：`animations/hero-03/front3q/enter/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-enter/frame-04-open_gesture-resume2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-03-master-v1.png` — 已验收原生胡百草母图：唯一身份、圆润体量、服饰配色、镜头、原持物手侧
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-03\front3q\enter\source\frame-01-v1.png` — 本动作真实出场第1帧候选：仅连续体量及镜头参考，非已验收身份
+
+## animations/hero-03/front3q/enter/source/frame-05-v1.png
+
+来源：`animations/hero-03/front3q/enter/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-enter/frame-05-settle-resume2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-03-master-v1.png` — 已验收原生胡百草母图：唯一身份、圆润体量、服饰配色、镜头、原持物手侧
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-03\front3q\enter\source\frame-01-v1.png` — 本动作真实出场第1帧候选：仅连续体量及镜头参考，非已验收身份
+
+## animations/hero-03/front3q/enter/source/frame-05-v2.png
+
+来源：`animations/hero-03/front3q/enter/source/frame-05-v2.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-enter/frame-05-settle-resume2-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-03-master-v1.png` — 已验收原生胡百草母图：唯一身份、圆润体量、服饰配色、镜头、原持物手侧
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-03\front3q\enter\source\frame-05-v1.png` — 本动作真实收势第5帧未采用源：定向清理背景光晕，锁定原姿势，不作为已验收身份
+
+## animations/hero-03/front3q/enter/source/frame-06-v1.png
+
+来源：`animations/hero-03/front3q/enter/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-03-enter/frame-06-ready-resume2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-03-master-v1.png` — 已验收原生胡百草母图：唯一身份、圆润体量、服饰配色、镜头、原持物手侧
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-03\front3q\enter\source\frame-01-v1.png` — 本动作真实出场第1帧候选：仅连续体量及镜头参考，非已验收身份
 
 ## animations/hero-03/front3q/hurt/source/frame-01-v1.png
 
