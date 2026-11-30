@@ -1,0 +1,43 @@
+"""Plan four direct builtin-AI native Tingfeng hurt poses before generation."""
+import hashlib, json
+from datetime import datetime, timezone
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+EID='collectible-f01-minion-01'
+MASTER=f'art/characters/{EID}-master-v1.png'
+FORMAL=f'delivery/characters/{EID}/master.png'
+PLAN='records/continuation-20261127/tingfeng-hurt-native-plan.json'
+PHASES=['impact','recoil','soften','recover']
+DURATIONS=[70,90,100,140]
+POSES=[
+    'IMPACT / INITIAL FLINCH. Immediately react to a light hit from in front at viewer-right. Keep both boots grounded in the wide bent-knee stance. Hunch the shoulders, tuck the chin a little and bend both elbows inward so the two-handed wooden-sword grip draws nearer the lower abdomen. The single peachwood blade still points down toward viewer-right, never raised for an attack. Brows knit and mouth makes a small surprised wince; eyes half-close, no tears or injury. Redraw the head/neck response, shoulders, arms and compressed sleeve folds; do not slide the whole sprite.',
+    'RECOIL / DEEPEST SETBACK. A clear newly articulated recoil: bend both knees slightly deeper, draw the shoulders and upper chest back toward viewer-left while the hips remain supported between the original two boots. Head inclines back and a little away from the incoming hit, chin tucked; eyes gently squeezed shut, small tense mouth. Both hands stay together on the same peachwood sword grip near the abdomen; elbows bend more strongly and blade remains diagonal down-right. Robe sleeves bunch and gold ribbons lag subtly toward viewer-right. Keep the two grounded boot regions near their original native positions and preserve their natural perspective height difference. No stepping, falling, airborne body, thrown sword or rigid whole-image rotation.',
+    'SOFTEN / RECOIL RELEASE, custom:recoil cue at160ms. Begin easing out of the setback: knees remain flexed but shoulders move halfway toward the original stance and the upper torso is less leaned back than frame2. Both hands ease the same single wooden-sword grip slightly forward and down, still together at lower-right abdomen, blade still points down-right. One relaxed partly open eye expression with a small recovering exhale; brow and mouth tension soften. Hair tips, gold ribbons, sleeves and robe hem settle naturally. This is an independently drawn intermediate relief pose, not a repeated or reversed earlier frame.',
+    'RECOVER / END HOLD. Re-establish the accepted original wide grounded bent-knee stance and comfortable front3q chest angle, close to the master framing. Both hands return to the same familiar lower-right peachwood-sword grip and its blade points diagonally down-right. Eyes open, expression becomes a small reassuring closed-mouth smile rather than a broad victory laugh. Shoulders relax, head steadies, gold ribbons and robe folds finish settling. This is a new recovery drawing, not pasted master pixels, not frame1 reused. End balanced and ready for idle after this400ms one-shot.'
+]
+BASE='''Use case: identity-preserve
+Asset type: one original1254x1254 RGBA native hand-painted2D Daoist chibi hurt-animation keyframe for 灵符对弈 / 听风剑童 / collectible-f01-minion-01.
+Input image1 is the USER-ACCEPTED native1254 full-body master. It is the sole actual image reference and exact identity, proportions, equipment, costume, palette, painting finish, camera and composition authority. No other action candidate or external game character is an approved source.
+IDENTITY LOCK: the same youthful cheerful Daoist sword child, oversized rounded head and short Q-version body; brown messy hair with one high bun, golden cloud headband and long gold ribbon tails streaming to viewer-right; jade-green/ivory robe with warm gold cloud embroidery, ivory puffed trousers and jade/gold boots. Preserve exact face identity, short body ratio, sleeve design, belt/jade ornaments and softly shaded polished2D hand-painted material. No silver blade, bamboo hat, bamboo basket, new armor, new outfit, old man or female replacement.
+EQUIPMENT LOCK: exactly ONE complete short PEACHWOOD SWORD with warm honey-brown carved wooden blade, golden cloud guard and red tassel/beads. BOTH hands remain visibly together on the same grip, below the chest at viewer-right, blade points diagonally down-right. Never change it to metal, multiply it, detach either hand, hide a missing hand, swap grip ownership, mirror the character, swing in an attack or drop the weapon.
+FIXED CAMERA/SCALE: same front three-quarter camera, head/body size, focal distance and native1254 composition. Keep the original large bent-knee full-body stance and grounded boot regions near viewer-left sole centrex280,y1172 and viewer-rightx742,y1127. The two original boot soles intentionally have perspective height difference; do not flatten or snap them to a new common visual baseline. Local knee, hip, torso, shoulder, neck, elbow and cloth articulation creates the hurt response. No overall translation, rigid rotation, zoom, scale, alpha flicker or transform-only animation. Keep all bun, ribbons, wooden sword tip, tassels and boots at least20px inside every canvas edge.
+OUTPUT: exactly ONE complete character in exactly ONE square1254x1254 native RGBA PNG with truly transparent background. No grid, sheet, labels, text, border, floor, cast shadow, scenery, blood, cuts, bruises, tears, impact star, fog, glow, particles, slash or magic FX. The hurt response must read through actual newly drawn anatomy and expression only.
+POSE_REQUEST
+Preserve the accepted Daoist Q-version identity and the same wooden-sword ownership. Render only this one absolute native pose.
+'''
+def sha(p):return hashlib.sha256((ROOT/p).read_bytes()).hexdigest()
+def main():
+    contract=json.loads((ROOT/'animations/action-contract.json').read_text(encoding='utf-8'))
+    c=next(x for x in contract['actions'] if x['id']==f'anim-{EID}-portrait-hurt')
+    spec=c['designSpecification'];assert spec['kind']=='oneshot' and spec['targetFrames']==4 and spec['targetDurationMs']==400 and spec['events']==[dict(name='custom:recoil',atMs=160)]
+    assert c['approvedMaster']['sha256']==sha(FORMAL)
+    frames=[]
+    for i,(phase,pose,duration) in enumerate(zip(PHASES,POSES,DURATIONS),1):
+        prompt=f'prompts/continuation-20261127/tingfeng-hurt/native-frame-{i:02d}-{phase}-v1.txt'
+        p=ROOT/prompt;assert not p.exists();p.parent.mkdir(parents=True,exist_ok=True)
+        p.write_text(BASE.replace('POSE_REQUEST',f'Frame{i}/4, start{sum(DURATIONS[:i-1])}ms, duration{duration}ms: {pose}'),encoding='utf-8')
+        frames.append(dict(frame=i,phase=phase,durationMs=duration,startMs=sum(DURATIONS[:i-1]),prompt=prompt,promptSha256=sha(prompt),source=f'animations/{EID}/front3q/hurt/source/frame-{i:02d}-v1.png',referenceInputRecord=f'records/continuation-20261127/tingfeng-hurt-native-frame-{i:02d}-reference-inputs.json'))
+    data=dict(entityId=EID,entityName='听风剑童',actionId='hurt',contractActionId=c['id'],recordedAt=datetime.now(timezone.utc).isoformat(),artSource='host_image',route='builtin_image_gen',tool='image_gen.imagegen',actualModel=None,actualQuality=None,approvedMaster=dict(path=MASTER,absolutePath=str(ROOT/MASTER),sha256=sha(MASTER),approval='user_accepted_native_master'),formalApprovedMaster=dict(path=FORMAL,sha256=sha(FORMAL),processingRecord=FORMAL+'.processing.json'),sourceNativeCanvas=[1254,1254],deliveryCanvas=[1344,1344],sourceOffset=[45,45],sourceScale=1,sourceAnchorTopLeft=[511,1172],anchorTopLeft=[556,1217],perFrameTransformsForbidden=True,uniformAlphaCleanupThresholdInclusive=8,frames=frames,durationsMs=DURATIONS,totalDurationMs=400,loop=False,events=[dict(name='custom:recoil',atMs=160)],status='candidate_pending_user_review',artAcceptance='candidate_pending_user_review',userReviewConfirmed=False,unityValidation='not_started',notes=['Four distinct builtin-AI original poses; no reuse of idle, attack, reversed pose or whole-sprite transforms.','Every generation freshly views and attaches only the user-accepted native master; original native is primary authority.','Each result must be immediately copied byte-identically with generation sidecar and receipt, preserving the host cache.','Delivery may only clear alpha<=8 uniformly and pad45px; logical root is fixed metadata and does not correct the feet.'])
+    p=ROOT/PLAN;assert not p.exists();p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    print(json.dumps(dict(plan=PLAN,frames=4,totalDurationMs=400,events=data['events']),ensure_ascii=False))
+if __name__=='__main__':main()

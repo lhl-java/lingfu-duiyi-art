@@ -1,0 +1,144 @@
+{
+  "schema": "lingfu-duiyi.human-festive-ui-composition-review.v1",
+  "source": "user_message_in_current_chat",
+  "reviewerType": "human_user",
+  "decision": "approved_exact_eight_festive_UI_compositions",
+  "explicitUserConfirmation": true,
+  "userQuote": "这 8 张春节 UI 样例全部通过",
+  "userQuestion": "请审核这 8 张道家 Q 版春节 UI 样例：E:/work/lingfu-duiyi-art/previews/continuation-20261127/spring-ui-samples-v1/index.html。包含收藏、卡详情、卡组编辑、好友、邮件、设置、帮助、个人资料；新增灯笼／金云饰／玉珠／中国结，原界面文字和操作区保持。是否全部通过，或哪些需要修改？本次只审核这 8 张新增春节组合，不包含其余 240 状态、控件全状态或 Unity。逐图实际参考路径与用途：E:/work/lingfu-duiyi-art/records/continuation-20261127/spring-ui-samples-v1/reference-list-v1.md。",
+  "sourceQuestionCallId": "call_f352febd4687433c852583cb4302ae9f",
+  "questionItemId": "[\"request_user_input_async\",\"call_f352febd4687433c852583cb4302ae9f\",0]",
+  "observedAt": "2026-11-30T11:29:57.312519+00:00",
+  "timestampEvidence": "recorded_observation_time_not_message_service_time",
+  "reviewedRecord": "records/continuation-20261127/spring-ui-samples-v1/review-v1.json",
+  "reviewedRecordSha256": "c6813d678dc2e2f88c8799b96c62b3db727ce69e9d783c81bed2aa6c930867e5",
+  "reviewedPage": "previews/continuation-20261127/spring-ui-samples-v1/index.html",
+  "reviewedPageSha256": "55cf0e57410d8768b859bd59be4a64797199dbb6ce6939e67766349f2d5b3475",
+  "screens": [
+    {
+      "id": "ui-010::list",
+      "file": "delivery/ui/candidates/continuation-20261127/spring-samples-v1/collection--list.png",
+      "sha256": "db1a0c6756e025ac992363daaf734bfc84bffbf535cea9127998a890d2315b4f",
+      "base": "delivery/ui/screens/collection--list.png",
+      "baseSha256": "cf4634f0da5b15d8ba41b93040016af223be3b186d362afd71f66f4976263180",
+      "ornament": "delivery/ui/candidates/continuation-20261127/spring-ornaments/lantern-knot-v1-display-110x126.png",
+      "ornamentSha256": "edf4ecd5f0fd3aa9762164f2534feaa4cab9d565d5a4633c60949838fe58bbcf",
+      "slot": [
+        330,
+        24,
+        110,
+        126
+      ]
+    },
+    {
+      "id": "ui-011::owned",
+      "file": "delivery/ui/candidates/continuation-20261127/spring-samples-v1/card_detail--owned.png",
+      "sha256": "5bb3e0308e8cb52d075b43fd9fcf55517f19502aad8a33319785c8a93bb19108",
+      "base": "delivery/ui/screens/card_detail--owned.png",
+      "baseSha256": "12d1c3a80f2fa4edeca65572dff59ed46739472299a73d9b4576c6e9eb6ef215",
+      "ornament": "delivery/ui/candidates/continuation-20261127/spring-ornaments/lantern-knot-v1-display-110x126.png",
+      "ornamentSha256": "edf4ecd5f0fd3aa9762164f2534feaa4cab9d565d5a4633c60949838fe58bbcf",
+      "slot": [
+        330,
+        24,
+        110,
+        126
+      ]
+    },
+    {
+      "id": "ui-015::editing",
+      "file": "delivery/ui/candidates/continuation-20261127/spring-samples-v1/deck_editor--editing.png",
+      "sha256": "42805c43c9cc1fd92880ed42a52d26207c54232c9bc925347341245bc2692dee",
+      "base": "delivery/ui/screens/deck_editor--editing.png",
+      "baseSha256": "ec6301dd25d69e44efefae942c09362dcf36f3e776fc6c85d05461de56c01280",
+      "ornament": "delivery/ui/candidates/continuation-20261127/spring-ornaments/lantern-knot-v1-display-110x126.png",
+      "ornamentSha256": "edf4ecd5f0fd3aa9762164f2534feaa4cab9d565d5a4633c60949838fe58bbcf",
+      "slot": [
+        330,
+        24,
+        110,
+        126
+      ]
+    },
+    {
+      "id": "ui-040::online",
+      "file": "delivery/ui/candidates/continuation-20261127/spring-samples-v1/friends--online.png",
+      "sha256": "82d4bfcd3137984623db785b7a62c550463e82b2a9cd2f7fd55c565d22850aee",
+      "base": "delivery/ui/screens/friends--online.png",
+      "baseSha256": "7e53b89c9ec4e76528da6297759fb7545829e9fadcab1e58a6ca2d8a1b1e6de7",
+      "ornament": "delivery/ui/candidates/continuation-20261127/spring-ornaments/lantern-knot-v1-display-110x126.png",
+      "ornamentSha256": "edf4ecd5f0fd3aa9762164f2534feaa4cab9d565d5a4633c60949838fe58bbcf",
+      "slot": [
+        330,
+        24,
+        110,
+        126
+      ]
+    },
+    {
+      "id": "ui-045::attachment",
+      "file": "delivery/ui/candidates/continuation-20261127/spring-samples-v1/mail_detail--attachment.png",
+      "sha256": "9fc9a427986f9f50c49bd93265b9716d74c1a3d928c5fbba4757bd9dea2022fb",
+      "base": "delivery/ui/screens/mail_detail--attachment.png",
+      "baseSha256": "c2d65ff94e07a7c6692b0ffaad07de7d96d79ea9b231549469f40762a74d6c0c",
+      "ornament": "delivery/ui/candidates/continuation-20261127/spring-ornaments/lantern-knot-v1-display-110x126.png",
+      "ornamentSha256": "edf4ecd5f0fd3aa9762164f2534feaa4cab9d565d5a4633c60949838fe58bbcf",
+      "slot": [
+        330,
+        24,
+        110,
+        126
+      ]
+    },
+    {
+      "id": "ui-046::sound",
+      "file": "delivery/ui/candidates/continuation-20261127/spring-samples-v1/settings--sound.png",
+      "sha256": "f6c30ef04f2ce5a3d7c2de1be0178a97025232b212fbf50902408d2fb74f6b3a",
+      "base": "delivery/ui/screens/settings--sound.png",
+      "baseSha256": "e31413f174cdb49b864bb1c7d6b48871b3285677c256a94169f81b20af6874c2",
+      "ornament": "delivery/ui/candidates/continuation-20261127/spring-ornaments/lantern-knot-v1-display-110x126.png",
+      "ornamentSha256": "edf4ecd5f0fd3aa9762164f2534feaa4cab9d565d5a4633c60949838fe58bbcf",
+      "slot": [
+        330,
+        24,
+        110,
+        126
+      ]
+    },
+    {
+      "id": "ui-047::categories",
+      "file": "delivery/ui/candidates/continuation-20261127/spring-samples-v1/help--categories.png",
+      "sha256": "0d2734c5ab9042cfcb3e84f69984cc12ba4f5f830fcb9bdb09093db5cb74f1fc",
+      "base": "delivery/ui/screens/help--categories.png",
+      "baseSha256": "486e413ceb565a881d7f9c06df76c3ba7900f316938504ccb2d6404e43567f18",
+      "ornament": "delivery/ui/candidates/continuation-20261127/spring-ornaments/lantern-knot-v1-display-110x126.png",
+      "ornamentSha256": "edf4ecd5f0fd3aa9762164f2534feaa4cab9d565d5a4633c60949838fe58bbcf",
+      "slot": [
+        330,
+        24,
+        110,
+        126
+      ]
+    },
+    {
+      "id": "ui-007::default",
+      "file": "delivery/ui/candidates/continuation-20261127/spring-samples-v1/profile.png",
+      "sha256": "1cb2b5f4d8cf2e2852859eb2348b09232a4b1dd15c995a3c4785373ea73c59b9",
+      "base": "delivery/ui/screens/profile.png",
+      "baseSha256": "99ab9402ffce884dbe3c7351b7191c13a4723ce91ab23c15228a94ca3696b7f5",
+      "ornament": "delivery/ui/candidates/continuation-20261127/spring-ornaments/lantern-knot-v1-display-110x126.png",
+      "ornamentSha256": "edf4ecd5f0fd3aa9762164f2534feaa4cab9d565d5a4633c60949838fe58bbcf",
+      "slot": [
+        330,
+        24,
+        110,
+        126
+      ]
+    }
+  ],
+  "approvedThemeStates": 8,
+  "otherThemeStatesApproved": 0,
+  "allControlStatesApproved": false,
+  "unityValidation": "not_started",
+  "baseAcceptancesChanged": false
+}
