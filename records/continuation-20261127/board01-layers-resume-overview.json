@@ -1,0 +1,75 @@
+{
+  "recordedAt": "2026-11-30T06:42:05.551681+00:00",
+  "projectDirectory": "E:\\work\\lingfu-duiyi-art",
+  "boardId": "board-01",
+  "status": "three_layer_candidates_pending_review",
+  "imagesGenerated": 5,
+  "currentCandidateLayers": 3,
+  "candidates": [
+    {
+      "id": "board-01-table::default",
+      "file": "art/scenes/board-01-table-v1.png",
+      "sha256": "10e8bf18cef390c14640c1e6a39502d4d30650f87f487768c7b1a93654b30338",
+      "qaRecord": "qa/continuation-20261127/board-01-table-layers-review.json"
+    },
+    {
+      "id": "board-01-foreground::default",
+      "file": "art/scenes/board-01-foreground-v3.png",
+      "sha256": "22633eb123d3f70d8aa96637b83d6c98ae0813cc5511f9ee202d826187d6320a",
+      "qaRecord": "qa/continuation-20261127/board-01-foreground-layers-review.json"
+    },
+    {
+      "id": "board-01-props::default",
+      "file": "art/scenes/board-01-props-v1.png",
+      "sha256": "1b791bf726218d210211268c93d122c6c8c2d527b193a91cd528aa02c9109d91",
+      "qaRecord": "qa/continuation-20261127/board-01-props-layers-review.json"
+    }
+  ],
+  "reviewItems": "records/continuation-20261127/review-board01-layers-items.json",
+  "previewPage": "previews/continuation-20261127/board01-layers/index.html",
+  "referenceList": "records/continuation-20261127/board01-layers-reference-list-resume.md",
+  "qaPackage": "qa/continuation-20261127/board01-layers-package-review.json",
+  "sourceChainVerification": "qa/continuation-20261127/board01-layers-source-chain-verification.json",
+  "nativeResolutionRequirementMet": false,
+  "allSourceNativeCanvases": {
+    "board-01-table::default": [
+      1672,
+      941
+    ],
+    "board-01-foreground::default": [
+      1671,
+      941
+    ],
+    "board-01-props::default": [
+      1672,
+      941
+    ]
+  },
+  "exportCanvas": [
+    1920,
+    1080
+  ],
+  "nativePixelsResized": false,
+  "exportOffset": [
+    124,
+    69
+  ],
+  "weakAlphaCleanupOnly": "alpha1..8 -> 0; no RGB segmentation, no color-key, no reconstruction with code",
+  "newArtAcceptances": 0,
+  "completedBoards": 0,
+  "unresolved": [
+    "Native minimum unresolved for all3 transparent layers and separately for the opaque background.",
+    "Foreground mapped guide contains9 real nonzero-alpha pixels after one final AI local leaf repair (7 above32, max193; export x1592..1594,y878..881); full1920x1080 suggested guide also differs from padded native framing.",
+    "Table core alpha252..254 (median253), minor透底 remains.",
+    "Props height exceeds requested14% for bell20.8% and censer14.13%; client placement review pending.",
+    "Upper-left foreground overlaps censer in specified stack.",
+    "Dark-background edge tint, nested background/table rims, client slot/camera and color-encoding review pending.",
+    "Foreground local-edit host output1671x941 is one column narrower than source reference1672x941; no resizing, padding left124/top69/right125/bottom70."
+  ],
+  "sharedInventoryActionContractReadmeDocsEdited": false,
+  "computerUseUsed": false,
+  "gitCommandsRun": false,
+  "gitCheckpointOwnedBy": "root",
+  "capabilityDoctor": "qa/continuation-20261127/board01-layers-doctor-resume.json",
+  "foregroundIntrusionAudit": "qa/continuation-20261127/board-01-foreground-v3-intrusion-audit.json"
+}

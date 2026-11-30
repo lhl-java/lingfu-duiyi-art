@@ -1,0 +1,65 @@
+{
+  "actions": [
+    {
+      "id": "anim-hero-02-portrait-victory",
+      "entityId": "hero-02",
+      "actionId": "victory",
+      "manifest": "delivery/animations/hero-02/front3q/victory/animation.json",
+      "animation": "delivery/animations/hero-02/front3q/victory/animation.json",
+      "animationSha256": "11cf1a03ece51a478a9877713e83acfa96b749caaab7ce56084933294c85b603",
+      "file": "delivery/animations/hero-02/front3q/victory/atlas.png",
+      "sha256": "5de28a359d0445f810f227a6eab1b85402fbb9a6c2e89b7a4effd370c7f44dbd",
+      "qaRecord": "qa/continuation-20261127/hero-02-victory-candidate.json",
+      "previews": [
+        "delivery/animations/hero-02/front3q/victory/previews/victory-light-512.gif",
+        "delivery/animations/hero-02/front3q/victory/previews/victory-light-128.gif",
+        "delivery/animations/hero-02/front3q/victory/previews/victory-dark-512.gif",
+        "delivery/animations/hero-02/front3q/victory/previews/victory-dark-128.gif",
+        "delivery/animations/hero-02/front3q/victory/previews/contact-light-dark.png",
+        "delivery/animations/hero-02/front3q/victory/previews/index.html"
+      ],
+      "playbackPreview": "delivery/animations/hero-02/front3q/victory/previews/victory-light-512.gif",
+      "contactSheet": "delivery/animations/hero-02/front3q/victory/previews/contact-light-dark.png",
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 6,
+      "durationsMs": [
+        120,
+        140,
+        160,
+        180,
+        180,
+        180
+      ],
+      "totalDurationMs": 960,
+      "events": [
+        {
+          "name": "custom:victory_pose",
+          "atMs": 640
+        }
+      ],
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "loop": false,
+      "unityValidation": "not_started",
+      "candidatePackageComplete": true,
+      "sourceCount": 6,
+      "actualReferenceInputRecord": "records/continuation-20261127/hero-02-victory-actual-reference-inputs-v2.json",
+      "actualReferenceList": "records/continuation-20261127/hero-02-victory-actual-reference-inputs-v2.md",
+      "sourceChain": "records/continuation-20261127/hero02-victory-source-chain-v2.json"
+    }
+  ],
+  "recordedAt": "2026-11-30T06:41:15.091331+00:00",
+  "entityId": "hero-02",
+  "artAcceptance": "candidate_pending_user_review",
+  "scope": "Only hero02 victory candidate; independent list, no shared acceptance mutation",
+  "newImagesGeneratedByPackager": 0,
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "completeActionsOnly": true,
+  "completeCandidateActionCount": 1,
+  "allGameArtComplete": false
+}

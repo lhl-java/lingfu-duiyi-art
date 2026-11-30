@@ -1,0 +1,84 @@
+{
+  "layer": "foreground",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "art_source": "host_image",
+  "preparedAt": "2026-11-30T06:10:40.269818+00:00",
+  "prompt": "prompts/continuation-20261127/board-01-foreground-v2.txt",
+  "promptFileSha256": "923663be8878805c877daa6179d35f000055b83fda15930d28f9d5c50f1acada",
+  "submittedPromptSha256": "5ddd07085c98f5d638223f515c3d8f291255c99e4d42d7d82f5a57eb7378ce02",
+  "references": [
+    {
+      "path": "art/scenes/sources/board-01-table-v1-native.png",
+      "role": "Actual generated new board01 tabletop native1672x941 CANDIDATE before 1:1 export padding: exact same native framing/camera for registering the independent layer; not accepted.",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-table-v1-native.png",
+      "sha256": "961ad856055642d465ef81d7a349dc593f858ac8561f95097e090fc6f2e86d6b",
+      "inputImageIndex": 1,
+      "actuallyViewedBeforeThisCall": true,
+      "actuallyAttached": true,
+      "referenceObservationRecordedAt": "2026-11-30T06:10:40.258616+00:00",
+      "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation"
+    },
+    {
+      "path": "art/scenes/board-01-background-v2.png",
+      "role": "Existing board01 courtyard layout/camera/environment CANDIDATE only; native1672x941 RGB, NOT accepted and below requested1920x1080 background minimum.",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-background-v2.png",
+      "sha256": "97bc4d81e3e5534b7161aeb7f6fe35972a58eb4919c05ec09e2846ff20b271f3",
+      "inputImageIndex": 2,
+      "actuallyViewedBeforeThisCall": true,
+      "actuallyAttached": true,
+      "referenceObservationRecordedAt": "2026-11-30T06:10:40.261407+00:00",
+      "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation"
+    },
+    {
+      "path": "references/art/board01-layers-20261129/mail-ui.png",
+      "role": "Current user-specified mail UI: accepted Daoist jade green/ivory/warm gold color/material and hand-painted finish only; never copy UI, text, characters.",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\mail-ui.png",
+      "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+      "inputImageIndex": 3,
+      "actuallyViewedBeforeThisCall": true,
+      "actuallyAttached": true,
+      "referenceObservationRecordedAt": "2026-11-30T06:10:40.263748+00:00",
+      "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+      "originalAbsolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png"
+    },
+    {
+      "path": "references/art/board01-layers-20261129/team-ui.png",
+      "role": "Current user-specified team UI: rounded Daoist gold-cloud carving, jade/ivory materials and clean hand-painted edges only; no UI controls or text.",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\team-ui.png",
+      "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+      "inputImageIndex": 4,
+      "actuallyViewedBeforeThisCall": true,
+      "actuallyAttached": true,
+      "referenceObservationRecordedAt": "2026-11-30T06:10:40.265692+00:00",
+      "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+      "originalAbsolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png"
+    },
+    {
+      "path": "references/art/continuation-20261127/world-map-style.png",
+      "role": "User world map reference: calm environment greens, rounded architecture, hand-painted light and coherent map brushwork only; no map geometry, labels or symbols.",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+      "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+      "inputImageIndex": 5,
+      "actuallyViewedBeforeThisCall": true,
+      "actuallyAttached": true,
+      "referenceObservationRecordedAt": "2026-11-30T06:10:40.269588+00:00",
+      "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+      "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png"
+    }
+  ],
+  "submittedParameters": {
+    "prompt": "Use case: stylized-concept.\nAsset type: ONE transparent scene component of board-01 天游道院 in the original Daoist chibi card game 灵符对弈. Draw the requested component only, not a finished composite screenshot.\nVIEW/STYLE LOCK: same centered fixed elevated top-down near-orthographic tabletop camera and soft daylight as the courtyard draft reference. Refined rounded Chinese Daoist chibi hand-painted2D craft, jade/teal greens, pale ivory, restrained warm-gold cloud edges, pale warm wood; no plastic3D, photorealism or pixel art. Draft background is a camera/palette CANDIDATE, not accepted art and not resolution proof. Mail/team inputs guide color, materials and rounded craftsmanship only. World map guides environment hues and brushwork only. Never copy their text, controls, people, map layout or scenery.\nTECHNICAL OUTPUT: landscape16:9, requested native1920x1080 PNG. GENUINE RGBA transparency, alpha0 outside the requested objects and in all empty areas; never paint a checkerboard, white backdrop or black backdrop. Keep every object contour complete with clear margins. Do not add a large blank extension to pretend native detail, no upsampling. No border clipping. Camera and framing remain fixed across separate layers.\nGAMEPLAY LOCK: space for TWO rows of SEVEN independently rendered minion/card portraits, upper/lower hero, bottom hand fan and left/right relic/qi must remain clear. No baked cards, card slots, characters, hero disks, HUD, buttons, labels, text, numbers, runes, taiji stamp, central magic circle, grid or gameplay markers. No dramatic shadow, beam or FX across gameplay area. No floor, courtyard, sky or environmental background baked into this transparent component. No watermark/logo/signature.\nINPUT ORDER: image1=actual new table CANDIDATE for component registration, image2=board01 background layout draft, image3=mail materials, image4=team materials, image5=world map palette.\nPRIMARY REQUEST: FOREGROUND DECORATION ONLY, sparse separated wisps of pale soft cloud and a few rounded jade bamboo leaves at the far outside upper-left/lower-right corners. Tiny warm-gold cloud flourish may accompany one corner. NOT a table, not a frame/border, no platform, no floor, no new prop. These are quiet small corner accents over the other layers. All decoration stays outside x12%-88%,y19%-87% central gameplay rectangle, preferably confined to x0%-10% or x90%-100% and outer8% top/bottom; use clean margins so nothing clips. CENTER AND ALL GAMEPLAY/HERO/HAND/RELIC/QI SPACE MUST BE TRUE ALPHA0, no mist wash, no haze sheet, no invisible colored fill. Central field occupies at least80% of canvas and stays totally empty. Do not copy or redraw the table/background inputs; output only corner leaves/cloud accents as transparent cutouts.\nREGISTRATION CLARIFICATION: Image1 is the actual new tabletop NATIVE source (1672x941), not its later1920x1080 alpha-padded export. Match its landscape canvas, top-down camera, daylight and component placement. Do not reproduce any tabletop pixels. Keep the requested objects entirely in the far outside corner margins; no subject touches or crosses the quiet inner tabletop. If host returns1672x941, project will later add only fixed1:1 transparent padding x124,y69; do not pre-pad an image inside the generated canvas.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-table-v1-native.png",
+      "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-background-v2.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\mail-ui.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\team-ui.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png"
+    ],
+    "transparent_background": true
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "note": "Host exposes no model, quality or native-size selector. Requested dimensions in prompt are not actual output evidence."
+}

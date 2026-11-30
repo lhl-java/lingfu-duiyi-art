@@ -1,0 +1,94 @@
+{
+  "recordedAt": "2026-11-30T06:45:41.228608+00:00",
+  "page": "previews/continuation-20261127/action-overview-v4.html",
+  "pageSha256": "5290a327c7077c1209524536652eb7008f83c68665d1bdea64e4fce71914c09d",
+  "actions": [
+    {
+      "id": "anim-hero-02-portrait-victory",
+      "entityId": "hero-02",
+      "actionId": "victory",
+      "manifest": "delivery/animations/hero-02/front3q/victory/animation.json",
+      "animation": "delivery/animations/hero-02/front3q/victory/animation.json",
+      "animationSha256": "11cf1a03ece51a478a9877713e83acfa96b749caaab7ce56084933294c85b603",
+      "file": "delivery/animations/hero-02/front3q/victory/atlas.png",
+      "sha256": "5de28a359d0445f810f227a6eab1b85402fbb9a6c2e89b7a4effd370c7f44dbd",
+      "qaRecord": "qa/continuation-20261127/hero-02-victory-candidate.json",
+      "previews": [
+        {
+          "file": "delivery/animations/hero-02/front3q/victory/atlas.png",
+          "sha256": "5de28a359d0445f810f227a6eab1b85402fbb9a6c2e89b7a4effd370c7f44dbd"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/victory/previews/victory-light-512.gif",
+          "sha256": "31279a2ba9993635a4efde1dbbe80758a11b28515c69240c938f74fb2d85cb7d"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/victory/previews/victory-light-128.gif",
+          "sha256": "a9b7111d5c1737255aef5f51c91fdfef87451aff6bc97c09a29df193339f7fc8"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/victory/previews/victory-dark-512.gif",
+          "sha256": "a3669881077263b2f066347f7444d9b5ddadf5c0892f199c064bc915fc5167d6"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/victory/previews/victory-dark-128.gif",
+          "sha256": "aba0c8775f872b88930e0c3cd9df769bd96744fd9cacc67312f29c6ab835be4e"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/victory/previews/contact-light-dark.png",
+          "sha256": "0934bfa8dd636e571d0888fc7e3e993f59d57c27d3ff585ed0938b7a74023f48"
+        },
+        {
+          "file": "delivery/animations/hero-02/front3q/victory/previews/index.html",
+          "sha256": "14b228e960b01fe71069ccc4beea367d2385c950113092f9802474932afb1a3b"
+        }
+      ],
+      "playbackPreview": "delivery/animations/hero-02/front3q/victory/previews/victory-light-512.gif",
+      "contactSheet": "delivery/animations/hero-02/front3q/victory/previews/contact-light-dark.png",
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 6,
+      "durationsMs": [
+        120,
+        140,
+        160,
+        180,
+        180,
+        180
+      ],
+      "totalDurationMs": 960,
+      "events": [
+        {
+          "name": "custom:victory_pose",
+          "atMs": 640
+        }
+      ],
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "loop": false,
+      "unityValidation": "not_started",
+      "candidatePackageComplete": true,
+      "sourceCount": 6,
+      "actualReferenceInputRecord": "records/continuation-20261127/hero-02-victory-actual-reference-inputs-v2.json",
+      "actualReferenceList": "records/continuation-20261127/hero-02-victory-actual-reference-inputs-v2.md",
+      "sourceChain": "records/continuation-20261127/hero02-victory-source-chain-v2.json",
+      "batchDate": "20261127"
+    }
+  ],
+  "count": 1,
+  "excludedEarlierReviewRecords": [
+    "records/continuation-20261127/action-overview-v2.json"
+  ],
+  "excludedEarlierPendingIds": [
+    "anim-hero-02-portrait-enter",
+    "anim-hero-03-portrait-cast",
+    "anim-hero-03-portrait-hurt",
+    "anim-hero-03-portrait-idle"
+  ],
+  "userReviewStatus": "pending",
+  "scope": "Only these complete character-motion packages, no board/UI/Unity acceptance.",
+  "allGameArtComplete": false
+}

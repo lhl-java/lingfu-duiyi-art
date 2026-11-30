@@ -1,0 +1,193 @@
+{
+  "recordedAt": "2026-11-30T06:26:52.419156+00:00",
+  "entityId": "hero-02",
+  "master": "delivery/characters/hero-02/master.png",
+  "nativeIdentityMaster": "art/characters/hero-02-master-v1.png",
+  "scope": "Only hero02 victory; original v1 prompts and other actions retained",
+  "motionSource": "direct_ai_drawn_2d_keyframes",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "contractSnapshot": {
+    "id": "anim-hero-02-portrait-victory",
+    "targetFrames": 6,
+    "targetDurationMs": 960,
+    "events": [
+      {
+        "name": "custom:victory_pose",
+        "atMs": 640
+      }
+    ],
+    "motion": "直接绘制符合身份的笑容、手势与终止姿态；禁止倒放攻击帧"
+  },
+  "actions": {
+    "victory": {
+      "durationsMs": [
+        120,
+        140,
+        160,
+        180,
+        180,
+        180
+      ],
+      "events": [
+        {
+          "name": "custom:victory_pose",
+          "atMs": 640
+        }
+      ],
+      "frames": [
+        {
+          "frame": 1,
+          "phase": "realize",
+          "source": "animations/hero-02/front3q/victory/source/frame-01-v2.png",
+          "prompt": "prompts/continuation-20261127/hero-02-victory/frame-01-realize-v2.txt",
+          "references": [
+            {
+              "path": "art/characters/hero-02-master-v1.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+              "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+              "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+              "inputImageIndex": 1,
+              "actuallyViewedBeforeCall": true,
+              "actuallyAttached": true
+            }
+          ]
+        },
+        {
+          "frame": 2,
+          "phase": "smile",
+          "source": "animations/hero-02/front3q/victory/source/frame-02-v2.png",
+          "prompt": "prompts/continuation-20261127/hero-02-victory/frame-02-smile-v2.txt",
+          "references": [
+            {
+              "path": "art/characters/hero-02-master-v1.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+              "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+              "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+              "inputImageIndex": 1,
+              "actuallyViewedBeforeCall": true,
+              "actuallyAttached": true
+            },
+            {
+              "path": "animations/hero-02/front3q/victory/source/frame-01-v2.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-01-v2.png",
+              "sha256": "81d3fcf538b0e9ddd7e674c09d50092b17a3ae8ca31c636e9233d662e58d9035",
+              "role": "本次胜利第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+              "inputImageIndex": 2,
+              "actuallyViewedBeforeCall": true,
+              "actuallyAttached": true
+            }
+          ]
+        },
+        {
+          "frame": 3,
+          "phase": "lift",
+          "source": "animations/hero-02/front3q/victory/source/frame-03-v2.png",
+          "prompt": "prompts/continuation-20261127/hero-02-victory/frame-03-lift-v2.txt",
+          "references": [
+            {
+              "path": "art/characters/hero-02-master-v1.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+              "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+              "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+              "inputImageIndex": 1,
+              "actuallyViewedBeforeCall": true,
+              "actuallyAttached": true
+            },
+            {
+              "path": "animations/hero-02/front3q/victory/source/frame-01-v2.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-01-v2.png",
+              "sha256": "81d3fcf538b0e9ddd7e674c09d50092b17a3ae8ca31c636e9233d662e58d9035",
+              "role": "本次胜利第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+              "inputImageIndex": 2,
+              "actuallyViewedBeforeCall": true,
+              "actuallyAttached": true
+            }
+          ]
+        },
+        {
+          "frame": 4,
+          "phase": "cheer",
+          "source": "animations/hero-02/front3q/victory/source/frame-04-v2.png",
+          "prompt": "prompts/continuation-20261127/hero-02-victory/frame-04-cheer-v2.txt",
+          "references": [
+            {
+              "path": "art/characters/hero-02-master-v1.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+              "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+              "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+              "inputImageIndex": 1,
+              "actuallyViewedBeforeCall": true,
+              "actuallyAttached": true
+            },
+            {
+              "path": "animations/hero-02/front3q/victory/source/frame-01-v2.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-01-v2.png",
+              "sha256": "81d3fcf538b0e9ddd7e674c09d50092b17a3ae8ca31c636e9233d662e58d9035",
+              "role": "本次胜利第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+              "inputImageIndex": 2,
+              "actuallyViewedBeforeCall": true,
+              "actuallyAttached": true
+            }
+          ]
+        },
+        {
+          "frame": 5,
+          "phase": "salute",
+          "source": "animations/hero-02/front3q/victory/source/frame-05-v2.png",
+          "prompt": "prompts/continuation-20261127/hero-02-victory/frame-05-salute-v2.txt",
+          "references": [
+            {
+              "path": "art/characters/hero-02-master-v1.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+              "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+              "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+              "inputImageIndex": 1,
+              "actuallyViewedBeforeCall": true,
+              "actuallyAttached": true
+            },
+            {
+              "path": "animations/hero-02/front3q/victory/source/frame-01-v2.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-01-v2.png",
+              "sha256": "81d3fcf538b0e9ddd7e674c09d50092b17a3ae8ca31c636e9233d662e58d9035",
+              "role": "本次胜利第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+              "inputImageIndex": 2,
+              "actuallyViewedBeforeCall": true,
+              "actuallyAttached": true
+            }
+          ]
+        },
+        {
+          "frame": 6,
+          "phase": "happy_hold",
+          "source": "animations/hero-02/front3q/victory/source/frame-06-v2.png",
+          "prompt": "prompts/continuation-20261127/hero-02-victory/frame-06-happy_hold-v2.txt",
+          "references": [
+            {
+              "path": "art/characters/hero-02-master-v1.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+              "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+              "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+              "inputImageIndex": 1,
+              "actuallyViewedBeforeCall": true,
+              "actuallyAttached": true
+            },
+            {
+              "path": "animations/hero-02/front3q/victory/source/frame-01-v2.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-01-v2.png",
+              "sha256": "81d3fcf538b0e9ddd7e674c09d50092b17a3ae8ca31c636e9233d662e58d9035",
+              "role": "本次胜利第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+              "inputImageIndex": 2,
+              "actuallyViewedBeforeCall": true,
+              "actuallyAttached": true
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

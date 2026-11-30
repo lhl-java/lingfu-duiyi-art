@@ -1,0 +1,173 @@
+{
+  "recordedAt": "2026-11-30T06:50:09.106685+00:00",
+  "entityId": "hero-02",
+  "master": "delivery/characters/hero-02/master.png",
+  "nativeIdentityMaster": "art/characters/hero-02-master-v1.png",
+  "scope": "Only hero02 defeat; original v1 prompts and other actions retained",
+  "motionSource": "direct_ai_drawn_2d_keyframes",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "contractSnapshot": {
+    "id": "anim-hero-02-portrait-defeat",
+    "targetFrames": 6,
+    "targetDurationMs": 720,
+    "events": [
+      {
+        "name": "custom:defeated",
+        "atMs": 480
+      }
+    ],
+    "motion": "直接绘制失落、法器下垂和终止姿态，亲切无血腥；消散特效另交付"
+  },
+  "actions": {
+    "defeat": {
+      "durationsMs": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120
+      ],
+      "events": [
+        {
+          "name": "custom:defeated",
+          "atMs": 480
+        }
+      ],
+      "frames": [
+        {
+          "frame": 1,
+          "phase": "startle",
+          "source": "animations/hero-02/front3q/defeat/source/frame-01-v2.png",
+          "prompt": "prompts/continuation-20261127/hero-02-defeat/frame-01-startle-v2.txt",
+          "references": [
+            {
+              "path": "art/characters/hero-02-master-v1.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+              "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+              "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+              "inputImageIndex": 1,
+              "actuallyViewedBeforeCall": true,
+              "actuallyAttached": true
+            }
+          ]
+        },
+        {
+          "frame": 2,
+          "phase": "droop",
+          "source": "animations/hero-02/front3q/defeat/source/frame-02-v2.png",
+          "prompt": "prompts/continuation-20261127/hero-02-defeat/frame-02-droop-v2.txt",
+          "references": [
+            {
+              "path": "art/characters/hero-02-master-v1.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+              "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+              "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+              "inputImageIndex": 1
+            },
+            {
+              "path": "animations/hero-02/front3q/defeat/source/frame-01-v2.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\defeat\\source\\frame-01-v2.png",
+              "sha256": null,
+              "role": "本次败退第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+              "inputImageIndex": 2
+            }
+          ]
+        },
+        {
+          "frame": 3,
+          "phase": "sink",
+          "source": "animations/hero-02/front3q/defeat/source/frame-03-v2.png",
+          "prompt": "prompts/continuation-20261127/hero-02-defeat/frame-03-sink-v2.txt",
+          "references": [
+            {
+              "path": "art/characters/hero-02-master-v1.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+              "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+              "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+              "inputImageIndex": 1
+            },
+            {
+              "path": "animations/hero-02/front3q/defeat/source/frame-01-v2.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\defeat\\source\\frame-01-v2.png",
+              "sha256": null,
+              "role": "本次败退第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+              "inputImageIndex": 2
+            }
+          ]
+        },
+        {
+          "frame": 4,
+          "phase": "crouch",
+          "source": "animations/hero-02/front3q/defeat/source/frame-04-v2.png",
+          "prompt": "prompts/continuation-20261127/hero-02-defeat/frame-04-crouch-v2.txt",
+          "references": [
+            {
+              "path": "art/characters/hero-02-master-v1.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+              "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+              "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+              "inputImageIndex": 1
+            },
+            {
+              "path": "animations/hero-02/front3q/defeat/source/frame-01-v2.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\defeat\\source\\frame-01-v2.png",
+              "sha256": null,
+              "role": "本次败退第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+              "inputImageIndex": 2
+            }
+          ]
+        },
+        {
+          "frame": 5,
+          "phase": "bow",
+          "source": "animations/hero-02/front3q/defeat/source/frame-05-v2.png",
+          "prompt": "prompts/continuation-20261127/hero-02-defeat/frame-05-bow-v2.txt",
+          "references": [
+            {
+              "path": "art/characters/hero-02-master-v1.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+              "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+              "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+              "inputImageIndex": 1
+            },
+            {
+              "path": "animations/hero-02/front3q/defeat/source/frame-01-v2.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\defeat\\source\\frame-01-v2.png",
+              "sha256": null,
+              "role": "本次败退第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+              "inputImageIndex": 2
+            }
+          ]
+        },
+        {
+          "frame": 6,
+          "phase": "sad_hold",
+          "source": "animations/hero-02/front3q/defeat/source/frame-06-v2.png",
+          "prompt": "prompts/continuation-20261127/hero-02-defeat/frame-06-sad_hold-v2.txt",
+          "references": [
+            {
+              "path": "art/characters/hero-02-master-v1.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+              "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+              "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+              "inputImageIndex": 1
+            },
+            {
+              "path": "animations/hero-02/front3q/defeat/source/frame-01-v2.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\defeat\\source\\frame-01-v2.png",
+              "sha256": null,
+              "role": "本次败退第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+              "inputImageIndex": 2
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "projectName": "灵符对弈",
   "projectId": "lingfu-duiyi",
-  "updatedAt": "2026-11-30T06:08:24.143883+00:00",
+  "updatedAt": "2026-11-30T06:59:30.307270+00:00",
   "scopeStatus": "original_first_release_assumptions_no_game_source",
   "gameSourceRepository": null,
   "implementedFunctionStatus": "not_verified_no_source",
@@ -62,8 +62,8 @@
       "fx-sequence": 30,
       "font-support": 1
     },
-    "rowsWithAnyObservedOutput": 463,
-    "observedUseCaseVariants": 739,
+    "rowsWithAnyObservedOutput": 466,
+    "observedUseCaseVariants": 742,
     "unityValidatedRows": 0,
     "cardArtRequired": 121,
     "cardArtGenerated": 121,
@@ -83,21 +83,21 @@
     "cardFrameStateFilesAccepted": 15,
     "staticCardUIPortraitsAccepted": 84,
     "cardPortraitAttackDerivativeAccepted": true,
-    "acceptedActionNativePoses": 66,
-    "acceptedActionFrameOutputFiles": 72,
+    "acceptedActionNativePoses": 72,
+    "acceptedActionFrameOutputFiles": 78,
     "backgroundPlatesGenerated": 6,
     "completeBoardPackagesAccepted": 0,
     "requiredActions": 456,
-    "completeActionsAccepted": 13,
-    "completeActionsProduced": 13,
-    "remainingUnacceptedActions": 443,
+    "completeActionsAccepted": 14,
+    "completeActionsProduced": 14,
+    "remainingUnacceptedActions": 442,
     "requiredFXSequences": 30,
     "acceptedFXSequences": 30,
     "wholeGameArtComplete": false,
     "readyForFinalSubmission": false,
     "countingNote": "用途变体包含复用/派生/适配与静态UI，不等于模型生成原画数；84个卡内肖像与动作帧另外列出，不重复增补清单行。",
     "completeActionCandidatesProduced": 4,
-    "fullActionPackagesOnDisk": 17
+    "fullActionPackagesOnDisk": 18
   },
   "notApplicable": [
     {
@@ -36908,32 +36908,206 @@
         "mipmapsSuggested": false,
         "nineSliceBorderLBRTPixels": null
       },
-      "sourceDesignPath": null,
+      "sourceDesignPath": "art/scenes/sources/board-01-table-v1-native.png",
       "formalOutputPath": "delivery/scenes/board-01/table.png",
       "previewPath": "previews/board-layer/board-01-table.png",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "board-01-table::default",
           "state": "default",
           "outputPath": "delivery/scenes/board-01/table.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            1920,
+            1080
+          ],
+          "sha256": "10e8bf18cef390c14640c1e6a39502d4d30650f87f487768c7b1a93654b30338",
+          "generationRecord": "art/scenes/sources/board-01-table-v1-native.png.generation.json",
+          "acceptanceScope": "incomplete_static_board_layer_candidate_only",
+          "userVisualReviewPending": true,
+          "candidateBatchDate": "20261127",
+          "actualNativeCanvas": [
+            1672,
+            941
+          ],
+          "actualOutputCanvas": [
+            1920,
+            1080
+          ],
+          "processingRecord": "art/scenes/board-01-table-v1.png.processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261127/board-01-table-layers-review.json"
+          ],
+          "warnings": [
+            {
+              "id": "native_canvas",
+              "status": "FAIL",
+              "value": [
+                1672,
+                941
+              ],
+              "threshold": [
+                1920,
+                1080
+              ],
+              "files": [
+                "art/scenes/sources/board-01-table-v1-native.png"
+              ]
+            },
+            {
+              "id": "table_core_opaque",
+              "status": "WARN",
+              "value": {
+                "min": 252,
+                "median": 253.0,
+                "max": 254
+              },
+              "threshold": "all255 for fully opaque core",
+              "rectangle": [
+                350,
+                290,
+                1570,
+                800
+              ],
+              "files": [
+                "art/scenes/board-01-table-v1.png"
+              ]
+            },
+            {
+              "id": "native_edge_color_fringe_review",
+              "status": "WARN",
+              "value": "Visible warm/yellow-green edge tint on dark preview; only alpha<=8 residue cleanup was applied. No color-key extraction or repaint.",
+              "threshold": "art review of light/dark edge quality",
+              "files": [
+                "art/scenes/board-01-table-v1.png"
+              ]
+            },
+            {
+              "id": "client_slot_validation",
+              "status": "WARN",
+              "value": "not_started",
+              "threshold": "actual client two rows of seven, heroes, hand and relic/qi clearance validated",
+              "files": [
+                "art/scenes/board-01-table-v1.png"
+              ]
+            },
+            {
+              "id": "color_encoding_and_actual_model_quality",
+              "status": "WARN",
+              "value": {
+                "colorEncodingVerified": false,
+                "actualModel": null,
+                "actualQuality": null
+              },
+              "threshold": "client color rendering verified; actual host model/quality not disclosed",
+              "files": [
+                "art/scenes/sources/board-01-table-v1-native.png"
+              ]
+            }
+          ],
+          "nativeResolutionRequirementMet": false,
+          "actualOutputPath": "art/scenes/board-01-table-v1.png",
+          "mode": "RGBA",
+          "formalFileExists": true,
+          "sourceScale": 1
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
-      ]
+        "原生分层尺寸仍不足1920×1080；透明补边不是原生补足",
+        "前景净空、明暗色边、摆件比例和叠层仍需检查；具体FAIL保留在QA",
+        "完整棋盘、背景原生尺寸和Unity接入尚未验收"
+      ],
+      "acceptanceScope": "incomplete_static_board_layer_candidate_only",
+      "userVisualReviewPending": true,
+      "candidateBatchDate": "20261127",
+      "actualNativeCanvas": [
+        1672,
+        941
+      ],
+      "actualOutputCanvas": [
+        1920,
+        1080
+      ],
+      "generationRecord": "art/scenes/sources/board-01-table-v1-native.png.generation.json",
+      "processingRecord": "art/scenes/board-01-table-v1.png.processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261127/board-01-table-layers-review.json"
+      ],
+      "warnings": [
+        {
+          "id": "native_canvas",
+          "status": "FAIL",
+          "value": [
+            1672,
+            941
+          ],
+          "threshold": [
+            1920,
+            1080
+          ],
+          "files": [
+            "art/scenes/sources/board-01-table-v1-native.png"
+          ]
+        },
+        {
+          "id": "table_core_opaque",
+          "status": "WARN",
+          "value": {
+            "min": 252,
+            "median": 253.0,
+            "max": 254
+          },
+          "threshold": "all255 for fully opaque core",
+          "rectangle": [
+            350,
+            290,
+            1570,
+            800
+          ],
+          "files": [
+            "art/scenes/board-01-table-v1.png"
+          ]
+        },
+        {
+          "id": "native_edge_color_fringe_review",
+          "status": "WARN",
+          "value": "Visible warm/yellow-green edge tint on dark preview; only alpha<=8 residue cleanup was applied. No color-key extraction or repaint.",
+          "threshold": "art review of light/dark edge quality",
+          "files": [
+            "art/scenes/board-01-table-v1.png"
+          ]
+        },
+        {
+          "id": "client_slot_validation",
+          "status": "WARN",
+          "value": "not_started",
+          "threshold": "actual client two rows of seven, heroes, hand and relic/qi clearance validated",
+          "files": [
+            "art/scenes/board-01-table-v1.png"
+          ]
+        },
+        {
+          "id": "color_encoding_and_actual_model_quality",
+          "status": "WARN",
+          "value": {
+            "colorEncodingVerified": false,
+            "actualModel": null,
+            "actualQuality": null
+          },
+          "threshold": "client color rendering verified; actual host model/quality not disclosed",
+          "files": [
+            "art/scenes/sources/board-01-table-v1-native.png"
+          ]
+        }
+      ],
+      "nativeResolutionRequirementMet": false
     },
     {
       "id": "board-01-foreground",
@@ -36969,32 +37143,262 @@
         "mipmapsSuggested": false,
         "nineSliceBorderLBRTPixels": null
       },
-      "sourceDesignPath": null,
+      "sourceDesignPath": "art/scenes/sources/board-01-foreground-v3-native.png",
       "formalOutputPath": "delivery/scenes/board-01/foreground.png",
       "previewPath": "previews/board-layer/board-01-foreground.png",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "board-01-foreground::default",
           "state": "default",
           "outputPath": "delivery/scenes/board-01/foreground.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            1920,
+            1080
+          ],
+          "sha256": "22633eb123d3f70d8aa96637b83d6c98ae0813cc5511f9ee202d826187d6320a",
+          "generationRecord": "art/scenes/sources/board-01-foreground-v3-native.png.generation.json",
+          "acceptanceScope": "incomplete_static_board_layer_candidate_only",
+          "userVisualReviewPending": true,
+          "candidateBatchDate": "20261127",
+          "actualNativeCanvas": [
+            1671,
+            941
+          ],
+          "actualOutputCanvas": [
+            1920,
+            1080
+          ],
+          "processingRecord": "art/scenes/board-01-foreground-v3.png.processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261127/board-01-foreground-layers-review.json"
+          ],
+          "warnings": [
+            {
+              "id": "native_canvas",
+              "status": "FAIL",
+              "value": [
+                1671,
+                941
+              ],
+              "threshold": [
+                1920,
+                1080
+              ],
+              "files": [
+                "art/scenes/sources/board-01-foreground-v3-native.png"
+              ]
+            },
+            {
+              "id": "native_guide_mapped_clearance",
+              "status": "FAIL",
+              "value": 9,
+              "threshold": 0,
+              "rectangle": [
+                325,
+                248,
+                1595,
+                887
+              ],
+              "files": [
+                "art/scenes/board-01-foreground-v3.png"
+              ]
+            },
+            {
+              "id": "requested_viewport_gameplay_clearance",
+              "status": "WARN",
+              "value": 14448,
+              "threshold": 0,
+              "rectangle": [
+                230,
+                205,
+                1690,
+                940
+              ],
+              "note": "The smaller native source was padded, so its mapped guide differs from the originally requested full-viewport guide. Client slot validation is pending.",
+              "files": [
+                "art/scenes/board-01-foreground-v3.png"
+              ]
+            },
+            {
+              "id": "foreground_local_edit_native_canvas_lock",
+              "status": "WARN",
+              "value": [
+                1671,
+                941
+              ],
+              "threshold": [
+                1672,
+                941
+              ],
+              "note": "The host returned1671x941 for the local leaf repair, one native column narrower. No resizing was applied; left/top padding remains124/69 and right padding125.",
+              "files": [
+                "art/scenes/sources/board-01-foreground-v3-native.png"
+              ]
+            },
+            {
+              "id": "native_edge_color_fringe_review",
+              "status": "WARN",
+              "value": "Visible warm/yellow-green edge tint on dark preview; only alpha<=8 residue cleanup was applied. No color-key extraction or repaint.",
+              "threshold": "art review of light/dark edge quality",
+              "files": [
+                "art/scenes/board-01-foreground-v3.png"
+              ]
+            },
+            {
+              "id": "client_slot_validation",
+              "status": "WARN",
+              "value": "not_started",
+              "threshold": "actual client two rows of seven, heroes, hand and relic/qi clearance validated",
+              "files": [
+                "art/scenes/board-01-foreground-v3.png"
+              ]
+            },
+            {
+              "id": "color_encoding_and_actual_model_quality",
+              "status": "WARN",
+              "value": {
+                "colorEncodingVerified": false,
+                "actualModel": null,
+                "actualQuality": null
+              },
+              "threshold": "client color rendering verified; actual host model/quality not disclosed",
+              "files": [
+                "art/scenes/sources/board-01-foreground-v3-native.png"
+              ]
+            }
+          ],
+          "nativeResolutionRequirementMet": false,
+          "actualOutputPath": "art/scenes/board-01-foreground-v3.png",
+          "mode": "RGBA",
+          "formalFileExists": true,
+          "sourceScale": 1
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
-      ]
+        "原生分层尺寸仍不足1920×1080；透明补边不是原生补足",
+        "前景净空、明暗色边、摆件比例和叠层仍需检查；具体FAIL保留在QA",
+        "完整棋盘、背景原生尺寸和Unity接入尚未验收"
+      ],
+      "acceptanceScope": "incomplete_static_board_layer_candidate_only",
+      "userVisualReviewPending": true,
+      "candidateBatchDate": "20261127",
+      "actualNativeCanvas": [
+        1671,
+        941
+      ],
+      "actualOutputCanvas": [
+        1920,
+        1080
+      ],
+      "generationRecord": "art/scenes/sources/board-01-foreground-v3-native.png.generation.json",
+      "processingRecord": "art/scenes/board-01-foreground-v3.png.processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261127/board-01-foreground-layers-review.json"
+      ],
+      "warnings": [
+        {
+          "id": "native_canvas",
+          "status": "FAIL",
+          "value": [
+            1671,
+            941
+          ],
+          "threshold": [
+            1920,
+            1080
+          ],
+          "files": [
+            "art/scenes/sources/board-01-foreground-v3-native.png"
+          ]
+        },
+        {
+          "id": "native_guide_mapped_clearance",
+          "status": "FAIL",
+          "value": 9,
+          "threshold": 0,
+          "rectangle": [
+            325,
+            248,
+            1595,
+            887
+          ],
+          "files": [
+            "art/scenes/board-01-foreground-v3.png"
+          ]
+        },
+        {
+          "id": "requested_viewport_gameplay_clearance",
+          "status": "WARN",
+          "value": 14448,
+          "threshold": 0,
+          "rectangle": [
+            230,
+            205,
+            1690,
+            940
+          ],
+          "note": "The smaller native source was padded, so its mapped guide differs from the originally requested full-viewport guide. Client slot validation is pending.",
+          "files": [
+            "art/scenes/board-01-foreground-v3.png"
+          ]
+        },
+        {
+          "id": "foreground_local_edit_native_canvas_lock",
+          "status": "WARN",
+          "value": [
+            1671,
+            941
+          ],
+          "threshold": [
+            1672,
+            941
+          ],
+          "note": "The host returned1671x941 for the local leaf repair, one native column narrower. No resizing was applied; left/top padding remains124/69 and right padding125.",
+          "files": [
+            "art/scenes/sources/board-01-foreground-v3-native.png"
+          ]
+        },
+        {
+          "id": "native_edge_color_fringe_review",
+          "status": "WARN",
+          "value": "Visible warm/yellow-green edge tint on dark preview; only alpha<=8 residue cleanup was applied. No color-key extraction or repaint.",
+          "threshold": "art review of light/dark edge quality",
+          "files": [
+            "art/scenes/board-01-foreground-v3.png"
+          ]
+        },
+        {
+          "id": "client_slot_validation",
+          "status": "WARN",
+          "value": "not_started",
+          "threshold": "actual client two rows of seven, heroes, hand and relic/qi clearance validated",
+          "files": [
+            "art/scenes/board-01-foreground-v3.png"
+          ]
+        },
+        {
+          "id": "color_encoding_and_actual_model_quality",
+          "status": "WARN",
+          "value": {
+            "colorEncodingVerified": false,
+            "actualModel": null,
+            "actualQuality": null
+          },
+          "threshold": "client color rendering verified; actual host model/quality not disclosed",
+          "files": [
+            "art/scenes/sources/board-01-foreground-v3-native.png"
+          ]
+        }
+      ],
+      "nativeResolutionRequirementMet": false
     },
     {
       "id": "board-01-props",
@@ -37030,32 +37434,264 @@
         "mipmapsSuggested": false,
         "nineSliceBorderLBRTPixels": null
       },
-      "sourceDesignPath": null,
+      "sourceDesignPath": "art/scenes/sources/board-01-props-v1-native.png",
       "formalOutputPath": "delivery/scenes/board-01/props.png",
       "previewPath": "previews/board-layer/board-01-props.png",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "board-01-props::default",
           "state": "default",
           "outputPath": "delivery/scenes/board-01/props.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            1920,
+            1080
+          ],
+          "sha256": "1b791bf726218d210211268c93d122c6c8c2d527b193a91cd528aa02c9109d91",
+          "generationRecord": "art/scenes/sources/board-01-props-v1-native.png.generation.json",
+          "acceptanceScope": "incomplete_static_board_layer_candidate_only",
+          "userVisualReviewPending": true,
+          "candidateBatchDate": "20261127",
+          "actualNativeCanvas": [
+            1672,
+            941
+          ],
+          "actualOutputCanvas": [
+            1920,
+            1080
+          ],
+          "processingRecord": "art/scenes/board-01-props-v1.png.processing.json",
+          "qaEvidence": [
+            "qa/continuation-20261127/board-01-props-layers-review.json"
+          ],
+          "warnings": [
+            {
+              "id": "native_canvas",
+              "status": "FAIL",
+              "value": [
+                1672,
+                941
+              ],
+              "threshold": [
+                1920,
+                1080
+              ],
+              "files": [
+                "art/scenes/sources/board-01-props-v1-native.png"
+              ]
+            },
+            {
+              "id": "requested_viewport_gameplay_clearance",
+              "status": "WARN",
+              "value": 7870,
+              "threshold": 0,
+              "rectangle": [
+                230,
+                205,
+                1690,
+                940
+              ],
+              "note": "The smaller native source was padded, so its mapped guide differs from the originally requested full-viewport guide. Client slot validation is pending.",
+              "files": [
+                "art/scenes/board-01-props-v1.png"
+              ]
+            },
+            {
+              "id": "props_requested_max_size",
+              "status": "WARN",
+              "value": [
+                {
+                  "nativeBoundingBox": [
+                    1527,
+                    36,
+                    1626,
+                    232
+                  ],
+                  "pixels": 8010,
+                  "widthFraction": 0.05921052631578947,
+                  "heightFraction": 0.20828905419766205
+                },
+                {
+                  "nativeBoundingBox": [
+                    26,
+                    52,
+                    174,
+                    185
+                  ],
+                  "pixels": 10972,
+                  "widthFraction": 0.08851674641148326,
+                  "heightFraction": 0.14133900106269925
+                }
+              ],
+              "threshold": "each bounding box width<9% and height<14% of native canvas",
+              "files": [
+                "art/scenes/sources/board-01-props-v1-native.png"
+              ]
+            },
+            {
+              "id": "native_edge_color_fringe_review",
+              "status": "WARN",
+              "value": "Visible warm/yellow-green edge tint on dark preview; only alpha<=8 residue cleanup was applied. No color-key extraction or repaint.",
+              "threshold": "art review of light/dark edge quality",
+              "files": [
+                "art/scenes/board-01-props-v1.png"
+              ]
+            },
+            {
+              "id": "client_slot_validation",
+              "status": "WARN",
+              "value": "not_started",
+              "threshold": "actual client two rows of seven, heroes, hand and relic/qi clearance validated",
+              "files": [
+                "art/scenes/board-01-props-v1.png"
+              ]
+            },
+            {
+              "id": "color_encoding_and_actual_model_quality",
+              "status": "WARN",
+              "value": {
+                "colorEncodingVerified": false,
+                "actualModel": null,
+                "actualQuality": null
+              },
+              "threshold": "client color rendering verified; actual host model/quality not disclosed",
+              "files": [
+                "art/scenes/sources/board-01-props-v1-native.png"
+              ]
+            }
+          ],
+          "nativeResolutionRequirementMet": false,
+          "actualOutputPath": "art/scenes/board-01-props-v1.png",
+          "mode": "RGBA",
+          "formalFileExists": true,
+          "sourceScale": 1
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
-      ]
+        "原生分层尺寸仍不足1920×1080；透明补边不是原生补足",
+        "前景净空、明暗色边、摆件比例和叠层仍需检查；具体FAIL保留在QA",
+        "完整棋盘、背景原生尺寸和Unity接入尚未验收"
+      ],
+      "acceptanceScope": "incomplete_static_board_layer_candidate_only",
+      "userVisualReviewPending": true,
+      "candidateBatchDate": "20261127",
+      "actualNativeCanvas": [
+        1672,
+        941
+      ],
+      "actualOutputCanvas": [
+        1920,
+        1080
+      ],
+      "generationRecord": "art/scenes/sources/board-01-props-v1-native.png.generation.json",
+      "processingRecord": "art/scenes/board-01-props-v1.png.processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261127/board-01-props-layers-review.json"
+      ],
+      "warnings": [
+        {
+          "id": "native_canvas",
+          "status": "FAIL",
+          "value": [
+            1672,
+            941
+          ],
+          "threshold": [
+            1920,
+            1080
+          ],
+          "files": [
+            "art/scenes/sources/board-01-props-v1-native.png"
+          ]
+        },
+        {
+          "id": "requested_viewport_gameplay_clearance",
+          "status": "WARN",
+          "value": 7870,
+          "threshold": 0,
+          "rectangle": [
+            230,
+            205,
+            1690,
+            940
+          ],
+          "note": "The smaller native source was padded, so its mapped guide differs from the originally requested full-viewport guide. Client slot validation is pending.",
+          "files": [
+            "art/scenes/board-01-props-v1.png"
+          ]
+        },
+        {
+          "id": "props_requested_max_size",
+          "status": "WARN",
+          "value": [
+            {
+              "nativeBoundingBox": [
+                1527,
+                36,
+                1626,
+                232
+              ],
+              "pixels": 8010,
+              "widthFraction": 0.05921052631578947,
+              "heightFraction": 0.20828905419766205
+            },
+            {
+              "nativeBoundingBox": [
+                26,
+                52,
+                174,
+                185
+              ],
+              "pixels": 10972,
+              "widthFraction": 0.08851674641148326,
+              "heightFraction": 0.14133900106269925
+            }
+          ],
+          "threshold": "each bounding box width<9% and height<14% of native canvas",
+          "files": [
+            "art/scenes/sources/board-01-props-v1-native.png"
+          ]
+        },
+        {
+          "id": "native_edge_color_fringe_review",
+          "status": "WARN",
+          "value": "Visible warm/yellow-green edge tint on dark preview; only alpha<=8 residue cleanup was applied. No color-key extraction or repaint.",
+          "threshold": "art review of light/dark edge quality",
+          "files": [
+            "art/scenes/board-01-props-v1.png"
+          ]
+        },
+        {
+          "id": "client_slot_validation",
+          "status": "WARN",
+          "value": "not_started",
+          "threshold": "actual client two rows of seven, heroes, hand and relic/qi clearance validated",
+          "files": [
+            "art/scenes/board-01-props-v1.png"
+          ]
+        },
+        {
+          "id": "color_encoding_and_actual_model_quality",
+          "status": "WARN",
+          "value": {
+            "colorEncodingVerified": false,
+            "actualModel": null,
+            "actualQuality": null
+          },
+          "threshold": "client color rendering verified; actual host model/quality not disclosed",
+          "files": [
+            "art/scenes/sources/board-01-props-v1-native.png"
+          ]
+        }
+      ],
+      "nativeResolutionRequirementMet": false
     },
     {
       "id": "board-02-background",
@@ -71136,7 +71772,7 @@
       "characterMastersRequired": 81,
       "characterMastersAccepted": 81,
       "requiredActions": 411,
-      "acceptedActions": 13,
+      "acceptedActions": 14,
       "characterMastersProduced": 81,
       "characterMastersPendingUserReview": 0
     },
