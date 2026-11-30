@@ -1,5 +1,5 @@
 {
-  "indexedAt": "2026-11-30T06:59:30.307270+00:00",
+  "indexedAt": "2026-11-30T08:31:34.443994+00:00",
   "existingSourceRecords": [
     {
       "record": "art/cards/card-back-01-v1.png.generation.json",
@@ -31856,7 +31856,7 @@
     },
     {
       "record": "animations/hero-02/front3q/defeat/source/frame-01-v2.png.generation.json",
-      "recordSha256": "d605878ce144ea0d09869ee4bc144f89090516b563eb7def2e24129524ed7ef9",
+      "recordSha256": "903992dcc8c04a42f3e6a0d734c1f9b7792d9b364d32003687cfea7d22025c0a",
       "file": "animations/hero-02/front3q/defeat/source/frame-01-v2.png",
       "fileExists": true,
       "tool": "image_gen.imagegen",
@@ -32162,6 +32162,1500 @@
       "prompt": "prompts/continuation-20261127/hero-02-victory/frame-06-happy_hold-v2.txt",
       "historicalPromptHashCaptured": true,
       "sha256": "43b196509d3eb2632f5d75b44392108ad23ff763f4857ea74dc3c40a98ea82a8"
+    },
+    {
+      "record": "art/scenes/board-01-native-tiles/left-v1.png.generation.json",
+      "recordSha256": "ce6debbfcc6b27a9ee93503cc03d732fe83d9ce869ebeecaea61aa9dff2fb111",
+      "file": "art/scenes/board-01-native-tiles/left-v1.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: stylized-concept\nROLE/PURPOSE: original Daoist chibi card game 灵符对弈, board01 天游道院 BACKGROUND ENVIRONMENT ONLY. Generate one genuine native 1254 x 1254 square PNG painting. This is one LEFT-half tile candidate for a fixed 1920x1080 duel backdrop, NOT a whole centered square board and NOT a walking map.\nACTUAL INPUTS: Image1 is the user-selected world-map STYLE reference only. Image2 is the old unaccepted board01 CAMERA/ENVIRONMENT reference only. Preserve rounded miniature Chinese Daoist architecture, cloud shapes, painted natural materials and jade/ivory colors from these references. Do not copy source text, UI or world-map geography.\nCAMERA: same stable elevated near-orthographic fixed courtyard view as board01, looking toward a soft far environment band at the top. No camera tilt, fisheye or dramatic depth. The camera's principal center belongs to the completed two-half panorama, not the middle of this tile.\nSCENE: sunlit Daoist mountain courtyard environment. Upper roughly 17% is restrained pale mint/ivory cloud mist and distant soft jade mountains; the lower roughly 83% is one broad quiet continuous warm ivory limestone courtyard ground plane. Only subtle low-contrast painterly stone variation. Use rounded hand-painted Q-version shapes and clean soft contours; detailed but calm, no photorealism or plastic 3D.\nHALF COMPOSITION: LEFT half: place the only complex landmarks at the far LEFT edge: a partial rounded jade-tiled Daoist pavilion roof at upper-left, a small cluster of soft round jade foliage and pale mountain stone at the extreme left. These are distant environmental architecture, not a foreground overlay. Keep the RIGHT half of this source, especially x1000..1253, simple continuous warm ivory courtyard stone below and pale mint cloud/mist above. No object, decorative border, fence post, hard shadow or diagonal stone joint crosses the inner RIGHT join edge at x1107.\nNATIVE CROP LAYOUT: the central half-open source rectangle [147,87,1107,1167] will be used as exactly 960x1080 pixels at 1:1, without enlargement, to occupy the left half of the final wide viewport. Render natural scenery across the full square, no visible guide, border or crop line. Keep key outer landmarks inside this retained rectangle but away from the inner join. The shared center needs a simple uniform pale cloud/stone interface; no complex object should require reconstruction at the join.\nLAYER LOCKS: the ornate tabletop and every tabletop rim, gold rail, cloud-carved frame, interactive prop, standing lamp, pot, character and foreground branch are separate assets. This painting contains NONE of them. It is a broad natural court ground with distant environment only, not a table/board object, platform with an outline, framed arena, island map, MMO route, battleground path or level. Do not reproduce the old background's rectangular jade-gold rim or ornamental corner patterns.\nLIGHT/PALETTE: bright diffuse daylight from upper-left, warm ivory limestone, low saturation jade/teal greens, pale airy mint cloud shadows, restrained warm honey accents on far outer roofs only. Center stone remains evenly lit and pale. No cast tree shadow across the quiet central court or inner join.\nEXCLUDE: people, characters, cards, slots, UI, text, labels, logos, watermark, taiji mark, symbols, magic circles, board grid, modern game references, repeated panels, contact sheet, transparency, empty padded border, letterbox. No coding/drawn mockup. Generate the entire full-resolution opaque painting as AI art.\nTECHNICAL REQUEST: genuine native square 1254x1254, full bleed opaque PNG. Requested size is a request; the project records the actual tool-returned native size without upscaling or retouching.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+          "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-background-v2.png"
+        ],
+        "transparent_background": false
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T07:35:56.387788+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "references/art/continuation-20261127/world-map-style.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+          "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+          "role": "User-selected environment painting/color reference: rounded miniature Daoist roofs, jade/teal greenery, pale rock, soft cloud shapes. Do not copy map layout, UI or labels.",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeThisCall": true,
+          "viewEvidence": "tools.view_image opened this exact path in this subagent before preparation and generation",
+          "referenceApproval": "user_supplied_style_reference",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png",
+          "copyOperation": "pre-existing byte-identical project reference copy"
+        },
+        {
+          "path": "art/scenes/board-01-background-v2.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-background-v2.png",
+          "sha256": "97bc4d81e3e5534b7161aeb7f6fe35972a58eb4919c05ec09e2846ff20b271f3",
+          "role": "Unaccepted board01 draft only for fixed elevated camera, daylight and court/environment family. Do NOT reproduce its tabletop, ornamental rim, foreground, lamps, props or trees across center.",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeThisCall": true,
+          "viewEvidence": "tools.view_image opened this exact path in this subagent before preparation and generation",
+          "referenceApproval": "candidate_not_user_approved"
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/board01-native-tiles/left-v1.txt",
+      "historicalPromptHashCaptured": false,
+      "sha256": "7c814bcd0b599d14a20cfc0b5f60d350ec35086cb48c7b7a6963e96a4c2e2296"
+    },
+    {
+      "record": "art/scenes/board-01-native-tiles/right-v1.png.generation.json",
+      "recordSha256": "2ba64883cf40de8b73cf7cea8a4953134df9caa5d245aa00ab8c4815c88e2690",
+      "file": "art/scenes/board-01-native-tiles/right-v1.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: stylized-concept\nROLE/PURPOSE: original Daoist chibi card game 灵符对弈, board01 天游道院 BACKGROUND ENVIRONMENT ONLY. Generate one genuine native 1254 x 1254 square PNG painting. This is one RIGHT-half tile candidate for a fixed 1920x1080 duel backdrop, NOT a whole centered square board and NOT a walking map.\nACTUAL INPUTS: Image1 is the ACTUAL LEFT candidate, the primary continuity input. Image2 is user-selected world-map STYLE only. Image3 is the old unaccepted board01 CAMERA/ENVIRONMENT only. Preserve rounded miniature Chinese Daoist architecture, cloud shapes, painted natural materials and jade/ivory colors from these references. Do not copy source text, UI or world-map geography.\nCAMERA: same stable elevated near-orthographic fixed courtyard view as board01, looking toward a soft far environment band at the top. No camera tilt, fisheye or dramatic depth. The camera's principal center belongs to the completed two-half panorama, not the middle of this tile.\nSCENE: sunlit Daoist mountain courtyard environment. Upper roughly 17% is restrained pale mint/ivory cloud mist and distant soft jade mountains; the lower roughly 83% is one broad quiet continuous warm ivory limestone courtyard ground plane. Only subtle low-contrast painterly stone variation. Use rounded hand-painted Q-version shapes and clean soft contours; detailed but calm, no photorealism or plastic 3D.\nHALF COMPOSITION: RIGHT half, continuing Image1 to the RIGHT: match the exact elevation, scale, daylight, stone value and atmospheric colors. The LEFT inner edge at x147 must naturally continue the LEFT image's RIGHT inner edge at x1107, with the same height of the pale mist band and same quiet ivory stone below. Keep source x0..320 simple and low contrast. Move all unique architecture and foliage to the far RIGHT edge only: a restrained jade-roof pavilion corner and round jade foliage on pale distant rock. Do not mirror or repeat Image1's outer-left landmark. Use the left reference as continuity evidence, not as a square composition to reproduce.\nNATIVE CROP LAYOUT: the central half-open source rectangle [147,87,1107,1167] will be used as exactly 960x1080 pixels at 1:1, without enlargement, to occupy the right half of the final wide viewport. Render natural scenery across the full square, no visible guide, border or crop line. Keep key outer landmarks inside this retained rectangle but away from the inner join. The shared center needs a simple uniform pale cloud/stone interface; no complex object should require reconstruction at the join.\nLAYER LOCKS: the ornate tabletop and every tabletop rim, gold rail, cloud-carved frame, interactive prop, standing lamp, pot, character and foreground branch are separate assets. This painting contains NONE of them. It is a broad natural court ground with distant environment only, not a table/board object, platform with an outline, framed arena, island map, MMO route, battleground path or level. Do not reproduce the old background's rectangular jade-gold rim or ornamental corner patterns.\nLIGHT/PALETTE: bright diffuse daylight from upper-left, warm ivory limestone, low saturation jade/teal greens, pale airy mint cloud shadows, restrained warm honey accents on far outer roofs only. Center stone remains evenly lit and pale. No cast tree shadow across the quiet central court or inner join.\nEXCLUDE: people, characters, cards, slots, UI, text, labels, logos, watermark, taiji mark, symbols, magic circles, board grid, modern game references, repeated panels, contact sheet, transparency, empty padded border, letterbox. No coding/drawn mockup. Generate the entire full-resolution opaque painting as AI art.\nTECHNICAL REQUEST: genuine native square 1254x1254, full bleed opaque PNG. Requested size is a request; the project records the actual tool-returned native size without upscaling or retouching.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-native-tiles\\left-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+          "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-background-v2.png"
+        ],
+        "transparent_background": false
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T07:40:22.835126+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/scenes/board-01-native-tiles/left-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-native-tiles\\left-v1.png",
+          "sha256": "7c814bcd0b599d14a20cfc0b5f60d350ec35086cb48c7b7a6963e96a4c2e2296",
+          "role": "Actual generated LEFT tile candidate, not approved: match camera, natural material scale, daylight, warm ivory stone and pale jade mist at its inner RIGHT crop edge x1106, y87..1166. Generate its RIGHT continuation, do not duplicate its outer-left landmarks.",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeThisCall": true,
+          "viewEvidence": "tools.view_image opened this exact path in this subagent before preparation and generation",
+          "referenceApproval": "candidate_not_user_approved"
+        },
+        {
+          "path": "references/art/continuation-20261127/world-map-style.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+          "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+          "role": "User-selected environment painting/color reference: rounded miniature Daoist roofs, jade/teal greenery, pale rock, soft cloud shapes. Do not copy map layout, UI or labels.",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeThisCall": true,
+          "viewEvidence": "tools.view_image opened this exact path in this subagent before preparation and generation",
+          "referenceApproval": "user_supplied_style_reference",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png",
+          "copyOperation": "pre-existing byte-identical project reference copy"
+        },
+        {
+          "path": "art/scenes/board-01-background-v2.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-background-v2.png",
+          "sha256": "97bc4d81e3e5534b7161aeb7f6fe35972a58eb4919c05ec09e2846ff20b271f3",
+          "role": "Unaccepted board01 draft only for courtyard/environment setting and fixed camera. Its table/rim/props/foreground are excluded from this new background-only painting.",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeThisCall": true,
+          "viewEvidence": "tools.view_image opened this exact path in this subagent before preparation and generation",
+          "referenceApproval": "candidate_not_user_approved"
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/board01-native-tiles/right-v1.txt",
+      "historicalPromptHashCaptured": false,
+      "sha256": "0f319982f26edd0eb58ee1cafafa99b91c85924d1ce1d71ac4110cb10f6d27b7"
+    },
+    {
+      "record": "art/scenes/scene-03-native-tiles/left-v1.png.generation.json",
+      "recordSha256": "0983c6d70906363da21c7818b5f19a268a8fb94f4a22286b9f460e276e232352",
+      "file": "art/scenes/scene-03-native-tiles/left-v1.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: stylized-concept\nPURPOSE: original Daoist Q-version card game 灵符对弈, independent scene-03 loading / maintenance / opponent-introduction background. One genuine full-bleed opaque 1254x1254 PNG source painting, the LEFT tile of a planned1920x1080 backdrop.\nINPUT ROLES: Image1 is user-selected world-map STYLE only. Use its painterly rounded miniature world language and jade/ivory warm materials; do not copy map labels, world geography, frame, icons or logo.\nSCENE: airy cloud sea floating above softly rounded Daoist jade mountains. This is a calm soft hand-painted Q-version illustration, crisp and polished yet cute. Pale mint sky occupies the upper approximately45 percent, warm ivory clouds occupy the lower55 percent, with restrained pale jade shadows and subtle honey-gold sunlight from upper-left. Rounded cloud curls, gentle depth, no photorealism or dramatic dark sky. No tabletop or board decoration.\nCOMPOSITION: LEFT half: one charming ivory folded PAPER CRANE with a tiny warm gold folded beak and clean soft origami facets flying diagonally upward, placed at source x430 y430, wings inside x260..700 and y240..660. A few distant rounded jade mountain tops at the far left bottom edge. Keep the source right third simple quiet pale cloud mist with no crane, architecture or strong contour crossing x1107.\nLAYOUT: the source half-open rectangle [147,87,1107,1167] will be cropped as exactly960x1080 native pixels at1:1 for the left half. Render natural imagery across the full square, no visible crop marks, letterbox or guides. Shared center is soft low-detail mist for later UI text and progress overlays; lower central region remains calm. The crane belongs to the outer left of the complete panorama, not centered across a join.\nEXCLUDE: people, humanoid characters, modern game references, Three Kingdoms11 assets, cards, packs, tableau, stone courtyard floor, ornate border, paper panel, UI widgets, loading bar, circles, digits, letters, Chinese text, labels, logos, watermark, transparency, contact sheet, repeated panels. No code-generated art or blurred enlarged base. Entire native source is original AI painting.\nTECHNICAL: request1254x1254 native opaque PNG. Actual returned size will be recorded honestly; do not upscale or pad source pixels. The two-source assembly is a candidate and not claimed to be one native1920 image.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png"
+        ],
+        "transparent_background": false
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T07:56:58.771676+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "references/art/continuation-20261127/world-map-style.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+          "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+          "role": "User-selected Daoist Q-version environment style: softly rounded Chinese mountains and cloud shapes, jade/ivory/gold painterly materials. Do not reproduce its map geography, labels, border or UI.",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeThisCall": true,
+          "viewEvidence": "Root tools.view_image opened this exact file before this invocation",
+          "approval": "user_supplied_style_reference",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png",
+          "copyOperation": "pre-existing byte-identical project reference snapshot"
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/scene03-native-tiles/left-v1.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "37ebacce6da536d221796429af3f509b7bece3166f1ecab140a293ac7ad2a239"
+    },
+    {
+      "record": "art/scenes/scene-03-native-tiles/right-v1.png.generation.json",
+      "recordSha256": "20f5ca5618ad9fd3a56ba64649711d0d389ac6f825f51bc67d25403b698ab7d5",
+      "file": "art/scenes/scene-03-native-tiles/right-v1.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: stylized-concept\nPURPOSE: original Daoist Q-version card game 灵符对弈, independent scene-03 loading / maintenance / opponent-introduction background. One genuine full-bleed opaque 1254x1254 PNG source painting, the RIGHT tile of a planned1920x1080 backdrop.\nINPUT ROLES: Image1 is actual LEFT source for color/cloud continuation; Image2 is user-selected world-map STYLE only. Use its painterly rounded miniature world language and jade/ivory warm materials; do not copy map labels, world geography, frame, icons or logo.\nSCENE: airy cloud sea floating above softly rounded Daoist jade mountains. This is a calm soft hand-painted Q-version illustration, crisp and polished yet cute. Pale mint sky occupies the upper approximately45 percent, warm ivory clouds occupy the lower55 percent, with restrained pale jade shadows and subtle honey-gold sunlight from upper-left. Rounded cloud curls, gentle depth, no photorealism or dramatic dark sky. No tabletop or board decoration.\nCOMPOSITION: RIGHT continuation: match the actual left reference's colors at its x959 edge, y87..1166: pale mint sky above and warm ivory cloud sea below, keeping this new tile's inner left join at x147 low contrast and uninterrupted. The left original is actually cropped x0..959 to retain its full crane, so do NOT match its unused far-right x1107 edge. The source left third is simple cloud mist. Only at the outer right edge use a very small distant rounded jade mountain peak low in the image, with subtly different silhouette. NO second crane, no mirrored left composition.\nLAYOUT: the source half-open rectangle [147,87,1107,1167] will be cropped as exactly960x1080 native pixels at1:1 for the right half. Render natural imagery across the full square, no visible crop marks, letterbox or guides. Shared center is soft low-detail mist for later UI text and progress overlays; lower central region remains calm. The crane belongs to the outer left of the complete panorama, not centered across a join.\nEXCLUDE: people, humanoid characters, modern game references, Three Kingdoms11 assets, cards, packs, tableau, stone courtyard floor, ornate border, paper panel, UI widgets, loading bar, circles, digits, letters, Chinese text, labels, logos, watermark, transparency, contact sheet, repeated panels. No code-generated art or blurred enlarged base. Entire native source is original AI painting.\nTECHNICAL: request1254x1254 native opaque PNG. Actual returned size will be recorded honestly; do not upscale or pad source pixels. The two-source assembly is a candidate and not claimed to be one native1920 image.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\scenes\\scene-03-native-tiles\\left-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png"
+        ],
+        "transparent_background": false
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T07:59:52.388510+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/scenes/scene-03-native-tiles/left-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\scene-03-native-tiles\\left-v1.png",
+          "sha256": "37ebacce6da536d221796429af3f509b7bece3166f1ecab140a293ac7ad2a239",
+          "role": "Actual left tile candidate, not approved: continue its cloud/horizon colors and scale at its actual inner right crop edge x959, source y87..1166. The actual left crop starts x0 to preserve the complete crane. Do not duplicate its paper crane.",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeThisCall": true,
+          "viewEvidence": "Root tools.view_image opened this exact file before this invocation",
+          "approval": "candidate_not_user_approved"
+        },
+        {
+          "path": "references/art/continuation-20261127/world-map-style.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+          "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+          "role": "User-selected Daoist Q-version environment style: softly rounded Chinese mountains and cloud shapes, jade/ivory/gold painterly materials. Do not reproduce its map geography, labels, border or UI.",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeThisCall": true,
+          "viewEvidence": "Root tools.view_image opened this exact file before this invocation",
+          "approval": "user_supplied_style_reference",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png",
+          "copyOperation": "pre-existing byte-identical project reference snapshot"
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/scene03-native-tiles/right-v1.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "2dd4a76c468196e9152e4847d7ed20fa599c59cfceb950370d1309004473a79a"
+    },
+    {
+      "record": "animations/collectible-f01-minion-02/front3q/attack/source/frame-01-v1.png.generation.json",
+      "recordSha256": "312295e37c1784b52b3cbe0317d362c30b32486e76a3b95d3f3affda67b48005",
+      "file": "animations/collectible-f01-minion-02/front3q/attack/source/frame-01-v1.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: identity-preserve. Asset type: ONE independently AI-redrawn full-body 2D normal sword attack key pose for 灵符对弈 青竹剑客 collectible-f01-minion-02. Input1 is the USER-ACCEPTED NATIVE MASTER and absolute identity/costume/sword authority. Input2 is the USER-ACCEPTED IDLE first source for whole-canvas head/body scale, baseline stance and camera. Input3 is the USER-ACCEPTED HURT recovery source, supporting same-character guard and material continuity. All three depict the SAME character; draw only ONE person. Preserve youthful male Daoist Q-version chibi proportions, narrow rounded face and amber eyes, dark-brown long high ponytail with green/gold tie and green ribbons flowing viewer LEFT, round woven green bamboo travelling hat strapped behind his back, bamboo-patterned jade-green and ivory wide-sleeve robe with warm gold trim, gold/jade belt ornaments and paired green/gold boots. Preserve ONE straight long silver double-edged sword with green/gold hilt, gold guard, red tassel and jade/bamboo ornament. BOTH hands remain gripping the SAME hilt in the exact original order: anatomical right hand crossing from viewer LEFT remains nearest the guard; anatomical left hand from viewer RIGHT supports nearer the pommel. Never swap hand ownership, reverse grip, mirror the figure, change sword length or add another drawn blade; bamboo hat and sheathed travel fittings behind remain as in master. This is a physical ordinary weapon attack, no new magic implement. Keep front-three-quarter camera, facing, warm upper-left light, line weight, painterly jade/ivory/gold material treatment. Directly redraw articulated shoulders, hips, elbows, knees, face and cloth; no static image translation, deformation, cut-and-paste rotation, camera jump or zoom. Exact native1254x1254 transparent RGBA square PNG. Retain accepted head/body physical size and body root, foot floor approximately source y1215; do not shrink to fit or align every pose by its alpha bbox. Reserve the WHOLE sword, hair tips, ribbons, hat, tassel, fingers and both boots completely inside the canvas with24px clear visible margin; use the same physical scale for every phase. Detailed soft hand-painted Daoist Q-version, no photorealism or plastic3D. Real alpha transparent backdrop; no environment, floor, cast shadow, pedestal, smoke, fog, light haze, glow, slash trail, sparks, separate FX, blood, dismemberment, text, labels, watermark, grid, panel sheet or additional people.\nAction attack, keyframe1/6, phase prepare. Required pose: Preparation before a normal weapon attack. Slightly lower the hips and flex both knees, chin turns a little toward viewer LEFT and expression becomes focused. Keep both hands gripping the original hilt at the same order on viewer RIGHT but draw the hilt slightly inward toward the right ribs, elbows visibly flexed. The single blade still extends diagonally toward viewer LEFT at about waist level. This is a newly articulated preparation pose, not the accepted still duplicated.\nSINGLE complete full-body pose only,1254x1254 transparent RGBA. The sword is a real ordinary silver sword; no magic trail or backdrop.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-04-v1.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T07:57:41.687486+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/characters/collectible-f01-minion-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+          "sha256": "5b7ebb92755cebaf6bbe7a7bd38fe6daed5bb1e5c752e0ec069f3f30c94024f0",
+          "role": "用户已验收原生母图；身份、道家Q版比例、青绿竹纹玉白金饰服装、双手握剑次序、剑与竹帽的权威",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/idle/source/frame-01-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "sha256": "9f4d490c7bb5d91a4af1a4c8057bfb7741081e45f2686df0b5f0f3e89e19785e",
+          "role": "用户已验收待机动作的真实第1帧；同角色脸部、全身尺寸、基准站姿和画布机位连续性",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-04-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-04-v1.png",
+          "sha256": "0517fb0094219eaefd161dbbaffedcd1fc09c513c25565d7fda001857820f1ee",
+          "role": "用户已验收受击动作的真实归位帧；同角色恢复架势、普通银剑材质与持剑侧连续性",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/qingzhu-attack/frame-01-prepare-v1.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "15befd68da11e2dce57f32c9e823b41de149223a369006a0910ef66c2f50aab8"
+    },
+    {
+      "record": "animations/collectible-f01-minion-02/front3q/attack/source/frame-02-v1.png.generation.json",
+      "recordSha256": "5f9670aaf3f9fc13601887df8365e751a2dfddd42c8552b641ecad09196cec4b",
+      "file": "animations/collectible-f01-minion-02/front3q/attack/source/frame-02-v1.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: identity-preserve. Asset type: ONE independently AI-redrawn full-body 2D normal sword attack key pose for 灵符对弈 青竹剑客 collectible-f01-minion-02. Input1 is the USER-ACCEPTED NATIVE MASTER and absolute identity/costume/sword authority. Input2 is the USER-ACCEPTED IDLE first source for whole-canvas head/body scale, baseline stance and camera. Input3 is the USER-ACCEPTED HURT recovery source, supporting same-character guard and material continuity. All three depict the SAME character; draw only ONE person. Preserve youthful male Daoist Q-version chibi proportions, narrow rounded face and amber eyes, dark-brown long high ponytail with green/gold tie and green ribbons flowing viewer LEFT, round woven green bamboo travelling hat strapped behind his back, bamboo-patterned jade-green and ivory wide-sleeve robe with warm gold trim, gold/jade belt ornaments and paired green/gold boots. Preserve ONE straight long silver double-edged sword with green/gold hilt, gold guard, red tassel and jade/bamboo ornament. BOTH hands remain gripping the SAME hilt in the exact original order: anatomical right hand crossing from viewer LEFT remains nearest the guard; anatomical left hand from viewer RIGHT supports nearer the pommel. Never swap hand ownership, reverse grip, mirror the figure, change sword length or add another drawn blade; bamboo hat and sheathed travel fittings behind remain as in master. This is a physical ordinary weapon attack, no new magic implement. Keep front-three-quarter camera, facing, warm upper-left light, line weight, painterly jade/ivory/gold material treatment. Directly redraw articulated shoulders, hips, elbows, knees, face and cloth; no static image translation, deformation, cut-and-paste rotation, camera jump or zoom. Exact native1254x1254 transparent RGBA square PNG. Retain accepted head/body physical size and body root, foot floor approximately source y1215; do not shrink to fit or align every pose by its alpha bbox. Reserve the WHOLE sword, hair tips, ribbons, hat, tassel, fingers and both boots completely inside the canvas with24px clear visible margin; use the same physical scale for every phase. Detailed soft hand-painted Daoist Q-version, no photorealism or plastic3D. Real alpha transparent backdrop; no environment, floor, cast shadow, pedestal, smoke, fog, light haze, glow, slash trail, sparks, separate FX, blood, dismemberment, text, labels, watermark, grid, panel sheet or additional people.\nAction attack, keyframe2/6, phase windup. Required pose: Anticipation/wind-up. Twist chest gently toward viewer RIGHT while face still aims toward viewer LEFT. Both hands pull the same hilt higher beside the viewer-right shoulder; the blade points diagonally UP and LEFT, with its entire tip below the top margin. Bend the rear knee and load weight onto rear viewer-right boot, leading viewer-left boot remains planted. The sword has the same full physical length and original grip order. Sleeves compress and ponytail/ribbons lag. This is a clear distinct raised weapon silhouette before the slash.\nSINGLE complete full-body pose only,1254x1254 transparent RGBA. The sword is a real ordinary silver sword; no magic trail or backdrop.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-04-v1.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T08:01:07.536434+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/characters/collectible-f01-minion-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+          "sha256": "5b7ebb92755cebaf6bbe7a7bd38fe6daed5bb1e5c752e0ec069f3f30c94024f0",
+          "role": "用户已验收原生母图；身份、道家Q版比例、青绿竹纹玉白金饰服装、双手握剑次序、剑与竹帽的权威",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/idle/source/frame-01-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "sha256": "9f4d490c7bb5d91a4af1a4c8057bfb7741081e45f2686df0b5f0f3e89e19785e",
+          "role": "用户已验收待机动作的真实第1帧；同角色脸部、全身尺寸、基准站姿和画布机位连续性",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-04-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-04-v1.png",
+          "sha256": "0517fb0094219eaefd161dbbaffedcd1fc09c513c25565d7fda001857820f1ee",
+          "role": "用户已验收受击动作的真实归位帧；同角色恢复架势、普通银剑材质与持剑侧连续性",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/qingzhu-attack/frame-02-windup-v1.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "2b93ce77c5eb63df3f2f7c47556d78fae64b1adc629e3db20de37a407806f057"
+    },
+    {
+      "record": "animations/hero-02/front3q/defeat/source/frame-02-v2.png.generation.json",
+      "recordSha256": "d1942a401a5a13d90efdc889db24862fd4db97d9d6c7a9440e892731a5871938",
+      "file": "animations/hero-02/front3q/defeat/source/frame-02-v2.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: stylized-concept. Asset type: ONE independently AI-redrawn full-body 2D defeat animation key pose for hero-02 Su Xiaoling in Lingfu Duiyi. Input1 is the accepted native master and absolute identity/costume/handedness authority. Input2 is the actual defeat frame01 candidate, for camera, physical body/head volume, palette and canvas placement continuity only; independently redraw this new articulated phase, do not copy its pose. Identity invariants: same cute young girl, big amber eyes, dark brown twin round hair buns, straight bangs, jade rings and little gold flower hair ornaments, red hair tassels, two long jade-and-gold ribbons flowing to viewer RIGHT, ivory wide sleeves and trousers with gold cloud patterns, teal gold-trim sleeveless robe, round jade belt, red tassels, same two jade/gold boots. Her anatomical RIGHT hand remains on viewer LEFT holding exactly TWO yellow paper talismans with the existing abstract red decorative markings; never swap hands or mirror. Anatomical LEFT hand stays on viewer RIGHT. Directly redraw the actual articulated pose, changed hands/elbows/knees/face/cloth folds; no static-image translation, warping, duplicated body parts or mirrored frames. Keep front-three-quarter camera and illumination from upper left. Canvas: one1254x1254 native RGBA transparent PNG, all hair/boots/ribbons/fingers/talismans complete; no new weapon. Match the reference physical head/body size and original foot ground plane around source y1205; no per-frame recentering, no zooming or shrinking to fit. Keep at least24px visible clearance on every edge, use the same central body and floor plane. Real transparent alpha, no ground, cast shadow, backdrop, checkerboard, card frame, UI, labels, text, watermark, panel sheet, extra people, particles or separate FX. Detailed soft hand-painted Daoist Q-version, jade/ivory/warm gold/red accents, no photorealism or plastic3D. Action: defeat. Keyframe 2/6, phase droop. Required new pose: Lose heart: chin dips, eyebrows sad, mouth closes into a small unhappy curve. Torso bends slightly forward at hips with shoulders drooping. RIGHT hand viewer LEFT lowers exactly TWO talismans to waist; LEFT hand viewer RIGHT relaxes open with fingers naturally curved beside waist. Both knees bend visibly but both full boots remain planted. Same anatomy, outfit, ribbons and props.\n Request output exactly1254x1254 square with genuine transparent RGBA alpha. SINGLE full-body pose only. Do not introduce the neutral ruyi used in another action. No magic light, mist, glow, platform, ground line or ground shadow.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\defeat\\source\\frame-01-v2.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T07:30:42.558755+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/characters/hero-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-02/front3q/defeat/source/frame-01-v2.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\defeat\\source\\frame-01-v2.png",
+          "sha256": "a42a0e44ee9a27537bcaabf9f336f1af4fb68f7ede5c7520871daa1eb0157b3a",
+          "role": "本次败退第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-02-defeat/frame-02-droop-v2.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "dd16a1590f7d98a74efe269d6c60b6c7859299e97c7edd3e2b2d4bc8a012cb04"
+    },
+    {
+      "record": "animations/hero-02/front3q/defeat/source/frame-03-v2.png.generation.json",
+      "recordSha256": "3fc4d8541c2bb5f68a3eb5732daddd6ae2f2d561a74e2ba23c0c9dea7d513cef",
+      "file": "animations/hero-02/front3q/defeat/source/frame-03-v2.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: stylized-concept. Asset type: ONE independently AI-redrawn full-body 2D defeat animation key pose for hero-02 Su Xiaoling in Lingfu Duiyi. Input1 is the accepted native master and absolute identity/costume/handedness authority. Input2 is the actual defeat frame01 candidate, for camera, physical body/head volume, palette and canvas placement continuity only; independently redraw this new articulated phase, do not copy its pose. Identity invariants: same cute young girl, big amber eyes, dark brown twin round hair buns, straight bangs, jade rings and little gold flower hair ornaments, red hair tassels, two long jade-and-gold ribbons flowing to viewer RIGHT, ivory wide sleeves and trousers with gold cloud patterns, teal gold-trim sleeveless robe, round jade belt, red tassels, same two jade/gold boots. Her anatomical RIGHT hand remains on viewer LEFT holding exactly TWO yellow paper talismans with the existing abstract red decorative markings; never swap hands or mirror. Anatomical LEFT hand stays on viewer RIGHT. Directly redraw the actual articulated pose, changed hands/elbows/knees/face/cloth folds; no static-image translation, warping, duplicated body parts or mirrored frames. Keep front-three-quarter camera and illumination from upper left. Canvas: one1254x1254 native RGBA transparent PNG, all hair/boots/ribbons/fingers/talismans complete; no new weapon. Match the reference physical head/body size and original foot ground plane around source y1205; no per-frame recentering, no zooming or shrinking to fit. Keep at least24px visible clearance on every edge, use the same central body and floor plane. Real transparent alpha, no ground, cast shadow, backdrop, checkerboard, card frame, UI, labels, text, watermark, panel sheet, extra people, particles or separate FX. Detailed soft hand-painted Daoist Q-version, jade/ivory/warm gold/red accents, no photorealism or plastic3D. Action: defeat. Keyframe 3/6, phase sink. Required new pose: Begin sinking into a tired crouch: knees bend more and hips lower, torso inclines forward but both feet remain beneath her. RIGHT hand viewer LEFT holds exactly TWO paper talismans down beside right thigh; LEFT open hand viewer RIGHT hovers near left knee for balance. Sad downward gaze, closed mouth, shoulders rounded. Preserve head and limb physical size while posing downward; do not shrink the whole character.\n Request output exactly1254x1254 square with genuine transparent RGBA alpha. SINGLE full-body pose only. Do not introduce the neutral ruyi used in another action. No magic light, mist, glow, platform, ground line or ground shadow.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\defeat\\source\\frame-01-v2.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T07:34:20.126546+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/characters/hero-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-02/front3q/defeat/source/frame-01-v2.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\defeat\\source\\frame-01-v2.png",
+          "sha256": "a42a0e44ee9a27537bcaabf9f336f1af4fb68f7ede5c7520871daa1eb0157b3a",
+          "role": "本次败退第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-02-defeat/frame-03-sink-v2.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "0311bc3459a54a37fb94b80d92e8ddcfafec320f033a5f9d3d9c61b950bb38ee"
+    },
+    {
+      "record": "animations/hero-02/front3q/defeat/source/frame-04-v2.png.generation.json",
+      "recordSha256": "de2bf6de1a6df9158cb8c7b08da9f65fb7808d841e864acda8e4a20f02233b72",
+      "file": "animations/hero-02/front3q/defeat/source/frame-04-v2.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: stylized-concept. Asset type: ONE independently AI-redrawn full-body 2D defeat animation key pose for hero-02 Su Xiaoling in Lingfu Duiyi. Input1 is the accepted native master and absolute identity/costume/handedness authority. Input2 is the actual defeat frame01 candidate, for camera, physical body/head volume, palette and canvas placement continuity only; independently redraw this new articulated phase, do not copy its pose. Identity invariants: same cute young girl, big amber eyes, dark brown twin round hair buns, straight bangs, jade rings and little gold flower hair ornaments, red hair tassels, two long jade-and-gold ribbons flowing to viewer RIGHT, ivory wide sleeves and trousers with gold cloud patterns, teal gold-trim sleeveless robe, round jade belt, red tassels, same two jade/gold boots. Her anatomical RIGHT hand remains on viewer LEFT holding exactly TWO yellow paper talismans with the existing abstract red decorative markings; never swap hands or mirror. Anatomical LEFT hand stays on viewer RIGHT. Directly redraw the actual articulated pose, changed hands/elbows/knees/face/cloth folds; no static-image translation, warping, duplicated body parts or mirrored frames. Keep front-three-quarter camera and illumination from upper left. Canvas: one1254x1254 native RGBA transparent PNG, all hair/boots/ribbons/fingers/talismans complete; no new weapon. Match the reference physical head/body size and original foot ground plane around source y1205; no per-frame recentering, no zooming or shrinking to fit. Keep at least24px visible clearance on every edge, use the same central body and floor plane. Real transparent alpha, no ground, cast shadow, backdrop, checkerboard, card frame, UI, labels, text, watermark, panel sheet, extra people, particles or separate FX. Detailed soft hand-painted Daoist Q-version, jade/ivory/warm gold/red accents, no photorealism or plastic3D. Action: defeat. Keyframe 4/6, phase crouch. Required new pose: Low exhausted crouch after losing: hips lowered near heels, knees deeply bent, boots still visible and grounded at their original scale. RIGHT hand viewer LEFT keeps exactly TWO talismans hanging near the right knee, LEFT palm viewer RIGHT rests lightly on left knee. Torso slumps forward, head bowed some, eyes half lowered, no collapse or violence. Robe and trouser folds compress naturally; jade ribbons fall downward.\n Request output exactly1254x1254 square with genuine transparent RGBA alpha. SINGLE full-body pose only. Do not introduce the neutral ruyi used in another action. No magic light, mist, glow, platform, ground line or ground shadow.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\defeat\\source\\frame-01-v2.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T07:38:25.568352+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/characters/hero-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-02/front3q/defeat/source/frame-01-v2.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\defeat\\source\\frame-01-v2.png",
+          "sha256": "a42a0e44ee9a27537bcaabf9f336f1af4fb68f7ede5c7520871daa1eb0157b3a",
+          "role": "本次败退第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-02-defeat/frame-04-crouch-v2.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "37d55d9143b9e707343573b86b607134ef087bf0ac1a5599112a66c1eefea5db"
+    },
+    {
+      "record": "animations/hero-02/front3q/defeat/source/frame-05-v2.png.generation.json",
+      "recordSha256": "4b19bb58203fc04f20b20b21662aa0d459c333c63333b4fb9630fb40a7743943",
+      "file": "animations/hero-02/front3q/defeat/source/frame-05-v2.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: stylized-concept. Asset type: ONE independently AI-redrawn full-body 2D defeat animation key pose for hero-02 Su Xiaoling in Lingfu Duiyi. Input1 is the accepted native master and absolute identity/costume/handedness authority. Input2 is the actual defeat frame01 candidate, for camera, physical body/head volume, palette and canvas placement continuity only; independently redraw this new articulated phase, do not copy its pose. Identity invariants: same cute young girl, big amber eyes, dark brown twin round hair buns, straight bangs, jade rings and little gold flower hair ornaments, red hair tassels, two long jade-and-gold ribbons flowing to viewer RIGHT, ivory wide sleeves and trousers with gold cloud patterns, teal gold-trim sleeveless robe, round jade belt, red tassels, same two jade/gold boots. Her anatomical RIGHT hand remains on viewer LEFT holding exactly TWO yellow paper talismans with the existing abstract red decorative markings; never swap hands or mirror. Anatomical LEFT hand stays on viewer RIGHT. Directly redraw the actual articulated pose, changed hands/elbows/knees/face/cloth folds; no static-image translation, warping, duplicated body parts or mirrored frames. Keep front-three-quarter camera and illumination from upper left. Canvas: one1254x1254 native RGBA transparent PNG, all hair/boots/ribbons/fingers/talismans complete; no new weapon. Match the reference physical head/body size and original foot ground plane around source y1205; no per-frame recentering, no zooming or shrinking to fit. Keep at least24px visible clearance on every edge, use the same central body and floor plane. Real transparent alpha, no ground, cast shadow, backdrop, checkerboard, card frame, UI, labels, text, watermark, panel sheet, extra people, particles or separate FX. Detailed soft hand-painted Daoist Q-version, jade/ivory/warm gold/red accents, no photorealism or plastic3D. Action: defeat. Keyframe 5/6, phase bow. Required new pose: Settle the defeat: retain a stable low crouch with both whole boots visible; RIGHT hand viewer LEFT lets exactly TWO talismans hang toward lower shin, LEFT hand viewer RIGHT supports on her knee. Head bows deeper, eyelids nearly closed with a disappointed expression, shoulders drop further. Same full physical head size and outfit; no dissolve, alpha fade, smoke or effects.\n Request output exactly1254x1254 square with genuine transparent RGBA alpha. SINGLE full-body pose only. Do not introduce the neutral ruyi used in another action. No magic light, mist, glow, platform, ground line or ground shadow.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\defeat\\source\\frame-01-v2.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T07:40:29.084819+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/characters/hero-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-02/front3q/defeat/source/frame-01-v2.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\defeat\\source\\frame-01-v2.png",
+          "sha256": "a42a0e44ee9a27537bcaabf9f336f1af4fb68f7ede5c7520871daa1eb0157b3a",
+          "role": "本次败退第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-02-defeat/frame-05-bow-v2.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "f98fcd0f3e9887cadb25bb54644418542122b5b769929c7539e6a7acbf37e8f7"
+    },
+    {
+      "record": "animations/hero-02/front3q/defeat/source/frame-06-v2.png.generation.json",
+      "recordSha256": "84e735e0fb7e4978fa4571c5601b5b84c3e68f6aa77bcbafe3988569d5c6f333",
+      "file": "animations/hero-02/front3q/defeat/source/frame-06-v2.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: stylized-concept. Asset type: ONE independently AI-redrawn full-body 2D defeat animation key pose for hero-02 Su Xiaoling in Lingfu Duiyi. Input1 is the accepted native master and absolute identity/costume/handedness authority. Input2 is the actual defeat frame01 candidate, for camera, physical body/head volume, palette and canvas placement continuity only; independently redraw this new articulated phase, do not copy its pose. Identity invariants: same cute young girl, big amber eyes, dark brown twin round hair buns, straight bangs, jade rings and little gold flower hair ornaments, red hair tassels, two long jade-and-gold ribbons flowing to viewer RIGHT, ivory wide sleeves and trousers with gold cloud patterns, teal gold-trim sleeveless robe, round jade belt, red tassels, same two jade/gold boots. Her anatomical RIGHT hand remains on viewer LEFT holding exactly TWO yellow paper talismans with the existing abstract red decorative markings; never swap hands or mirror. Anatomical LEFT hand stays on viewer RIGHT. Directly redraw the actual articulated pose, changed hands/elbows/knees/face/cloth folds; no static-image translation, warping, duplicated body parts or mirrored frames. Keep front-three-quarter camera and illumination from upper left. Canvas: one1254x1254 native RGBA transparent PNG, all hair/boots/ribbons/fingers/talismans complete; no new weapon. Match the reference physical head/body size and original foot ground plane around source y1205; no per-frame recentering, no zooming or shrinking to fit. Keep at least24px visible clearance on every edge, use the same central body and floor plane. Real transparent alpha, no ground, cast shadow, backdrop, checkerboard, card frame, UI, labels, text, watermark, panel sheet, extra people, particles or separate FX. Detailed soft hand-painted Daoist Q-version, jade/ivory/warm gold/red accents, no photorealism or plastic3D. Action: defeat. Keyframe 6/6, phase sad_hold. Required new pose: Final nonviolent defeated hold: a quiet low crouch sitting near heels, both complete boots grounded, LEFT hand viewer RIGHT resting on left knee. RIGHT hand viewer LEFT holds exactly TWO drooping talismans beside her shin, never dropping or swapping them. Bowed head, eyes softly closed, small sad mouth, shoulders at rest. Jade ribbons hang with gravity, entire character still fully visible; no disappearance, no skeleton deformation or shrinking.\n Request output exactly1254x1254 square with genuine transparent RGBA alpha. SINGLE full-body pose only. Do not introduce the neutral ruyi used in another action. No magic light, mist, glow, platform, ground line or ground shadow.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\defeat\\source\\frame-01-v2.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T07:43:02.442846+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/characters/hero-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-02/front3q/defeat/source/frame-01-v2.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\defeat\\source\\frame-01-v2.png",
+          "sha256": "a42a0e44ee9a27537bcaabf9f336f1af4fb68f7ede5c7520871daa1eb0157b3a",
+          "role": "本次败退第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-02-defeat/frame-06-sad_hold-v2.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "342247a0d28df6840d8ea911171f5ce480fccd2d86d412730cbb6ada679648d5"
+    },
+    {
+      "record": "animations/hero-03/front3q/attack/source/frame-01-native-v1.png.generation.json",
+      "recordSha256": "990defd348b0e5cf2a9d99f0c0ad8ce0802022c4b83b345ab9af2ff993b080d1",
+      "file": "animations/hero-03/front3q/attack/source/frame-01-native-v1.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": "byte_identical_copy_of_native_returned_image",
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+        ]
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": "2026-11-30T07:57:32.057596+00:00",
+      "recordedAt": null,
+      "timeEvidence": null,
+      "evidence": {
+        "receipt": "records/continuation-20261127/hero-03-attack-native-frame-01-imagegen-receipt.json",
+        "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b70-e1f1-73a1-8eef-a61e17288793\\exec-c7aecce2-443c-4c07-9d95-6fd60e5f4ca0.png",
+        "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22b70-e1f1-73a1-8eef-a61e17288793 as C:\\Users\\luyua\\.codex\\generated_images\\01a22b70-e1f1-73a1-8eef-a61e17288793\\exec-c7aecce2-443c-4c07-9d95-6fd60e5f4ca0.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+        "toolReturnKeys": [
+          "image_url",
+          "output_hint"
+        ],
+        "pngMetadataKeys": []
+      },
+      "references": [
+        {
+          "path": "delivery/characters/hero-03/master.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "role": "accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T07:55:18.792153+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-03-attack/native-frame-01-ready-v1.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "b952517969b552262e976e3dcc02daaa01721a132e5313b840eca82be5c14e11"
+    },
+    {
+      "record": "animations/hero-03/front3q/attack/source/frame-02-native-v1.png.generation.json",
+      "recordSha256": "22dd9636e386a222f6c8ef472d0934f6a05b3734636c1c942d8b6b75a141bf19",
+      "file": "animations/hero-03/front3q/attack/source/frame-02-native-v1.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": "byte_identical_copy_of_native_returned_image",
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+        ]
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": "2026-11-30T07:59:14.647301+00:00",
+      "recordedAt": null,
+      "timeEvidence": null,
+      "evidence": {
+        "receipt": "records/continuation-20261127/hero-03-attack-native-frame-02-imagegen-receipt.json",
+        "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b70-e1f1-73a1-8eef-a61e17288793\\exec-3ee006b1-04a8-41f7-90f8-ab7ffd294d70.png",
+        "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22b70-e1f1-73a1-8eef-a61e17288793 as C:\\Users\\luyua\\.codex\\generated_images\\01a22b70-e1f1-73a1-8eef-a61e17288793\\exec-3ee006b1-04a8-41f7-90f8-ab7ffd294d70.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+        "toolReturnKeys": [
+          "image_url",
+          "output_hint"
+        ],
+        "pngMetadataKeys": []
+      },
+      "references": [
+        {
+          "path": "delivery/characters/hero-03/master.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "role": "accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T07:57:34.882667+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-03-attack/native-frame-02-windup-v1.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "77ecda468a972dbe1d2c237c002c0ecffc61e6c14fb6bcd3159b4484fd0bee2e"
+    },
+    {
+      "record": "animations/hero-03/front3q/attack/source/frame-03-native-v1.png.generation.json",
+      "recordSha256": "68e0130fae54e8a6c392f1597a9bd4980f1ab70ff0ef511b2f52a7a49d64e0d8",
+      "file": "animations/hero-03/front3q/attack/source/frame-03-native-v1.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": "byte_identical_copy_of_native_returned_image",
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+        ]
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": "2026-11-30T08:00:41.067902+00:00",
+      "recordedAt": null,
+      "timeEvidence": null,
+      "evidence": {
+        "receipt": "records/continuation-20261127/hero-03-attack-native-frame-03-imagegen-receipt.json",
+        "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b70-e1f1-73a1-8eef-a61e17288793\\exec-82db59e5-7c37-4067-84f5-972af8be3176.png",
+        "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22b70-e1f1-73a1-8eef-a61e17288793 as C:\\Users\\luyua\\.codex\\generated_images\\01a22b70-e1f1-73a1-8eef-a61e17288793\\exec-82db59e5-7c37-4067-84f5-972af8be3176.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+        "toolReturnKeys": [
+          "image_url",
+          "output_hint"
+        ],
+        "pngMetadataKeys": []
+      },
+      "references": [
+        {
+          "path": "delivery/characters/hero-03/master.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "role": "accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T07:59:30.649651+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-03-attack/native-frame-03-strike-v1.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "0ad8c4be899c62c84d58c313ca30f794454975638560fe76963288175c7481a8"
+    },
+    {
+      "record": "animations/hero-03/front3q/attack/source/frame-04-native-v1.png.generation.json",
+      "recordSha256": "473ba9466038355dd16a4033d880a4370013eccf60cb661f062543392d1a774a",
+      "file": "animations/hero-03/front3q/attack/source/frame-04-native-v1.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": "byte_identical_copy_of_native_returned_image",
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+        ]
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": "2026-11-30T08:02:04.030650+00:00",
+      "recordedAt": null,
+      "timeEvidence": null,
+      "evidence": {
+        "receipt": "records/continuation-20261127/hero-03-attack-native-frame-04-imagegen-receipt.json",
+        "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b70-e1f1-73a1-8eef-a61e17288793\\exec-01a5180b-a630-41b1-9da4-425e6d71e539.png",
+        "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22b70-e1f1-73a1-8eef-a61e17288793 as C:\\Users\\luyua\\.codex\\generated_images\\01a22b70-e1f1-73a1-8eef-a61e17288793\\exec-01a5180b-a630-41b1-9da4-425e6d71e539.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+        "toolReturnKeys": [
+          "image_url",
+          "output_hint"
+        ],
+        "pngMetadataKeys": []
+      },
+      "references": [
+        {
+          "path": "delivery/characters/hero-03/master.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "role": "accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T08:00:56.709104+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-03-attack/native-frame-04-follow-v1.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "17c6a01787e052eb607391402214f6c162e018a876a465b6dbc50596145762be"
+    },
+    {
+      "record": "animations/hero-03/front3q/enter/source/frame-01-v1.png.generation.json",
+      "recordSha256": "cb1306730170f9acac2979e991d408ced9688298cf0a32fd5c2a18310c367e04",
+      "file": "animations/hero-03/front3q/enter/source/frame-01-v1.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: identity-preserve.\r\nAsset type: ONE independently AI-redrawn full-body 2D animation key pose of 胡百草 hero-03, a round elderly Daoist alchemist, for 灵符对弈.\r\nInput image1 is the approved native identity master. Preserve this exact round plump body volume, very large head and friendly warm face, white fluffy topknot with green jade and gold hairpin, thick white brows, swept white mustache and pointed long white beard tied with jade; green-jade outer robe with gold cloud embroidery, ivory crossed inner robe and round ivory trousers, broad ivory sleeves, jade/gold belt clasp, jade and gold hanging ornaments, jade/ivory boots. Same three-quarter-front view, same linework, delicate hand-painted 2D shading, soft light and color palette.\r\nHis RIGHT hand on VIEWER-LEFT keeps the same carved green double-gourd medicine bottle, red cord and red tassel; his LEFT hand on VIEWER-RIGHT keeps the same small lidded gold-bronze tripod alchemy censer. Do not swap hands, omit either object, add new equipment or weapons, alter facial identity or make him slimmer or younger. Keep both whole props clearly readable.\r\nCanvas: native1254x1254 square, truly transparent RGBA including all gaps. One full character only; all hair, fingers, both props, tassels, robe hems and both whole boots inside the image, with at least24px visible clear margins. No background, floor, base, ground shadow, glow, aura, mist, magic effects, motion trail, text, grid or watermark. Keep the master body/head and prop magnification; do not shrink or bbox-fit the figure. Independently redraw articulated shoulder, elbow, knee and ankle motion: no rigid translate, scale, mirror, duplicate, or reversed pose. Slight arrival displacement is intentional and must be drawn naturally.\r\n\r\nRequested pose: Frame1/6, gather stance, 0-70ms. Start a gentle arrival from viewer-left: the round torso sits about35px left of the master rest position, knees visibly flexed in a small preparatory dip, upper body inclines forward8 degrees, both elbows tucked toward the belly. Lower the gourd beside viewer-left waist and support the censer close at viewer-right lower ribs, both safely above the knees. Viewer-right boot bears weight flat, viewer-left boot is slightly back with heel raised. Soft closed-mouth pleased smile and eyes open. This is a readable compressed preparing-to-step pose, not the master raised-arm pose.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-03-master-v1.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T07:32:27.324188+00:00",
+      "timeEvidence": null,
+      "evidence": {
+        "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b59-5d61-7070-abae-a957781135e3\\exec-23b0459c-1f0b-4966-87ce-c9043dcb3fa5.png",
+        "receipt": "records/continuation-20261127/hero03-enter-host-receipts/frame-01-v1.json",
+        "receiptSha256": "2e67fb6afe743591c4c7549efbc850dea6edca5c8c2787eaaf8b8416eb319a74"
+      },
+      "references": [
+        {
+          "path": "art/characters/hero-03-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-03-master-v1.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "inputImageIndex": 1,
+          "role": "已验收原生胡百草母图：唯一身份、圆润体量、服饰配色、镜头、原持物手侧",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-03-enter/frame-01-gather_stance-resume2.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "03de5b125a58b34d847d65e3de1c9ac576300adde5a35603bef4d9d38f2ac3e8"
+    },
+    {
+      "record": "animations/hero-03/front3q/enter/source/frame-02-v1.png.generation.json",
+      "recordSha256": "6ff586a1d981bf6c4ce35b92843a744ba8fb6a50e446c2d4169a149b3e7d6119",
+      "file": "animations/hero-03/front3q/enter/source/frame-02-v1.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: identity-preserve.\r\nAsset type: ONE independently AI-redrawn full-body 2D animation key pose of 胡百草 hero-03, a round elderly Daoist alchemist, for 灵符对弈.\r\nInput image1 is the approved native identity master. Preserve this exact round plump body volume, very large head and friendly warm face, white fluffy topknot with green jade and gold hairpin, thick white brows, swept white mustache and pointed long white beard tied with jade; green-jade outer robe with gold cloud embroidery, ivory crossed inner robe and round ivory trousers, broad ivory sleeves, jade/gold belt clasp, jade and gold hanging ornaments, jade/ivory boots. Same three-quarter-front view, same linework, delicate hand-painted 2D shading, soft light and color palette.\r\nHis RIGHT hand on VIEWER-LEFT keeps the same carved green double-gourd medicine bottle, red cord and red tassel; his LEFT hand on VIEWER-RIGHT keeps the same small lidded gold-bronze tripod alchemy censer. Do not swap hands, omit either object, add new equipment or weapons, alter facial identity or make him slimmer or younger. Keep both whole props clearly readable.\r\nCanvas: native1254x1254 square, truly transparent RGBA including all gaps. One full character only; all hair, fingers, both props, tassels, robe hems and both whole boots inside the image, with at least24px visible clear margins. No background, floor, base, ground shadow, glow, aura, mist, magic effects, motion trail, text, grid or watermark. Keep the master body/head and prop magnification; do not shrink or bbox-fit the figure. Independently redraw articulated shoulder, elbow, knee and ankle motion: no rigid translate, scale, mirror, duplicate, or reversed pose. Slight arrival displacement is intentional and must be drawn naturally.\r\n\r\nInput image2 is the actual generated enter frame1 candidate, used ONLY for body/prop volume and this arrival camera continuity. It is not an approved identity. Image1 remains the sole accepted identity.\r\n\r\nRequested pose: Frame2/6, step in, 70-150ms. Same round volume as image1 and image2. Mid-step toward the central mark: torso now only15px left of the master rest position and rising from the dip; viewer-left knee lifts forward modestly and that boot is clearly off the ground, angled toe down, while viewer-right leg straightens bearing weight. Gourd hand swings forward to lower chest height, elbow still bent; censer hand steadies near the belly with palm horizontal. Beard, sleeves and red tassel respond gently backward. Keep a warm closed smile and open eyes. A real distinct stride drawing with bent knee and opposite weight-bearing leg.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-03-master-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\enter\\source\\frame-01-v1.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T07:34:46.231053+00:00",
+      "timeEvidence": null,
+      "evidence": {
+        "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b59-5d61-7070-abae-a957781135e3\\exec-6e56aa4c-72f2-473f-b764-4ca631367002.png",
+        "receipt": "records/continuation-20261127/hero03-enter-host-receipts/frame-02-v1.json",
+        "receiptSha256": "084682c2c5b6a168324ee66caca642074db1df81afa04155c815c8c729d8ae2b"
+      },
+      "references": [
+        {
+          "path": "art/characters/hero-03-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-03-master-v1.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "inputImageIndex": 1,
+          "role": "已验收原生胡百草母图：唯一身份、圆润体量、服饰配色、镜头、原持物手侧",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-03/front3q/enter/source/frame-01-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\enter\\source\\frame-01-v1.png",
+          "sha256": "03de5b125a58b34d847d65e3de1c9ac576300adde5a35603bef4d9d38f2ac3e8",
+          "inputImageIndex": 2,
+          "role": "本动作真实出场第1帧候选：仅连续体量及镜头参考，非已验收身份",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-03-enter/frame-02-step_in-resume2.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "afc0e50ac466f7050196031b1b734a11d0bac78fc92831675a351279fc8fec9f"
+    },
+    {
+      "record": "animations/hero-03/front3q/enter/source/frame-03-v1.png.generation.json",
+      "recordSha256": "052ea75bda61af604bc0c91b8f23a56f49392c39f8d7cf9a0b511d0fcd6a98f1",
+      "file": "animations/hero-03/front3q/enter/source/frame-03-v1.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: identity-preserve.\r\nAsset type: ONE independently AI-redrawn full-body 2D animation key pose of 胡百草 hero-03, a round elderly Daoist alchemist, for 灵符对弈.\r\nInput image1 is the approved native identity master. Preserve this exact round plump body volume, very large head and friendly warm face, white fluffy topknot with green jade and gold hairpin, thick white brows, swept white mustache and pointed long white beard tied with jade; green-jade outer robe with gold cloud embroidery, ivory crossed inner robe and round ivory trousers, broad ivory sleeves, jade/gold belt clasp, jade and gold hanging ornaments, jade/ivory boots. Same three-quarter-front view, same linework, delicate hand-painted 2D shading, soft light and color palette.\r\nHis RIGHT hand on VIEWER-LEFT keeps the same carved green double-gourd medicine bottle, red cord and red tassel; his LEFT hand on VIEWER-RIGHT keeps the same small lidded gold-bronze tripod alchemy censer. Do not swap hands, omit either object, add new equipment or weapons, alter facial identity or make him slimmer or younger. Keep both whole props clearly readable.\r\nCanvas: native1254x1254 square, truly transparent RGBA including all gaps. One full character only; all hair, fingers, both props, tassels, robe hems and both whole boots inside the image, with at least24px visible clear margins. No background, floor, base, ground shadow, glow, aura, mist, magic effects, motion trail, text, grid or watermark. Keep the master body/head and prop magnification; do not shrink or bbox-fit the figure. Independently redraw articulated shoulder, elbow, knee and ankle motion: no rigid translate, scale, mirror, duplicate, or reversed pose. Slight arrival displacement is intentional and must be drawn naturally.\r\n\r\nInput image2 is the actual generated enter frame1 candidate, used ONLY for body/prop volume and this arrival camera continuity. It is not an approved identity. Image1 remains the sole accepted identity.\r\n\r\nRequested pose: Frame3/6, turn toward audience, 150-240ms. Forward boot has just planted near its final support spot, trailing viewer-right heel still raised as the body transfers weight and turns its shoulders toward the audience. Torso is near the master center and taller than the dip, preserving full belly. Gourd rises toward viewer-left shoulder, bent elbow opening outward; censer is presented forward at viewer-right mid-chest height with forearm horizontal. Friendly eyes brighten, mouth opens a little. Clearly draw the twist, trailing heel and asymmetrical elbows, preparing the reveal at240ms.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-03-master-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\enter\\source\\frame-01-v1.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T07:40:48.858170+00:00",
+      "timeEvidence": null,
+      "evidence": {
+        "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b59-5d61-7070-abae-a957781135e3\\exec-39ec7bdd-ab49-4672-946d-9d7e67debc72.png",
+        "receipt": "records/continuation-20261127/hero03-enter-host-receipts/frame-03-v1.json",
+        "receiptSha256": "36d1c3c940ebf0bd26b6909d341f40d798c1f53baa70161a7b68f1331cccfabe"
+      },
+      "references": [
+        {
+          "path": "art/characters/hero-03-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-03-master-v1.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "inputImageIndex": 1,
+          "role": "已验收原生胡百草母图：唯一身份、圆润体量、服饰配色、镜头、原持物手侧",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-03/front3q/enter/source/frame-01-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\enter\\source\\frame-01-v1.png",
+          "sha256": "03de5b125a58b34d847d65e3de1c9ac576300adde5a35603bef4d9d38f2ac3e8",
+          "inputImageIndex": 2,
+          "role": "本动作真实出场第1帧候选：仅连续体量及镜头参考，非已验收身份",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-03-enter/frame-03-turn_reveal-resume2.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "0a481339a935eede8dff9874f99035587260075d8edf18fc259cf45cb3ea6cac"
+    },
+    {
+      "record": "animations/hero-03/front3q/enter/source/frame-04-v1.png.generation.json",
+      "recordSha256": "cfff6db40ee296ebc522473af9dca31218844e0299f3ab899db20db9b0ad5612",
+      "file": "animations/hero-03/front3q/enter/source/frame-04-v1.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: identity-preserve.\r\nAsset type: ONE independently AI-redrawn full-body 2D animation key pose of 胡百草 hero-03, a round elderly Daoist alchemist, for 灵符对弈.\r\nInput image1 is the approved native identity master. Preserve this exact round plump body volume, very large head and friendly warm face, white fluffy topknot with green jade and gold hairpin, thick white brows, swept white mustache and pointed long white beard tied with jade; green-jade outer robe with gold cloud embroidery, ivory crossed inner robe and round ivory trousers, broad ivory sleeves, jade/gold belt clasp, jade and gold hanging ornaments, jade/ivory boots. Same three-quarter-front view, same linework, delicate hand-painted 2D shading, soft light and color palette.\r\nHis RIGHT hand on VIEWER-LEFT keeps the same carved green double-gourd medicine bottle, red cord and red tassel; his LEFT hand on VIEWER-RIGHT keeps the same small lidded gold-bronze tripod alchemy censer. Do not swap hands, omit either object, add new equipment or weapons, alter facial identity or make him slimmer or younger. Keep both whole props clearly readable.\r\nCanvas: native1254x1254 square, truly transparent RGBA including all gaps. One full character only; all hair, fingers, both props, tassels, robe hems and both whole boots inside the image, with at least24px visible clear margins. No background, floor, base, ground shadow, glow, aura, mist, magic effects, motion trail, text, grid or watermark. Keep the master body/head and prop magnification; do not shrink or bbox-fit the figure. Independently redraw articulated shoulder, elbow, knee and ankle motion: no rigid translate, scale, mirror, duplicate, or reversed pose. Slight arrival displacement is intentional and must be drawn naturally.\r\n\r\nInput image2 is the actual generated enter frame1 candidate, used ONLY for body/prop volume and this arrival camera continuity. It is not an approved identity. Image1 remains the sole accepted identity.\r\n\r\nRequested pose: Frame4/6, open gesture / reveal at240ms, 240-330ms. The arrival reaches its bright open presentation: both boots now plant, stance slightly wider than rest, knees softly extended, plump chest proud without changing head/body scale. Right arm opens viewer-left and holds the green gourd near shoulder height; left arm extends viewer-right to present the whole gold censer, palm up and elbow softly bent. Head lifts a little, broad joyful open smile. Sleeves, beard and red tassel swing outward slightly from the stop. This must be the widest inviting presentation pose, not an attack or spell; no effects.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-03-master-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\enter\\source\\frame-01-v1.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T07:43:13.883737+00:00",
+      "timeEvidence": null,
+      "evidence": {
+        "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b59-5d61-7070-abae-a957781135e3\\exec-8997f433-2105-4347-96b6-14aea1e0b3de.png",
+        "receipt": "records/continuation-20261127/hero03-enter-host-receipts/frame-04-v1.json",
+        "receiptSha256": "51ae0ab965cd2fc0f33dc162bbb6a72ab65b7430ee013e2692dce2a10acfe7a4"
+      },
+      "references": [
+        {
+          "path": "art/characters/hero-03-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-03-master-v1.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "inputImageIndex": 1,
+          "role": "已验收原生胡百草母图：唯一身份、圆润体量、服饰配色、镜头、原持物手侧",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-03/front3q/enter/source/frame-01-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\enter\\source\\frame-01-v1.png",
+          "sha256": "03de5b125a58b34d847d65e3de1c9ac576300adde5a35603bef4d9d38f2ac3e8",
+          "inputImageIndex": 2,
+          "role": "本动作真实出场第1帧候选：仅连续体量及镜头参考，非已验收身份",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-03-enter/frame-04-open_gesture-resume2.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "ece6034096adc71bb5ee9575cc50fa05fee214066ccc629a3c0b059d92d00021"
+    },
+    {
+      "record": "animations/hero-03/front3q/enter/source/frame-05-v1.png.generation.json",
+      "recordSha256": "e44476e3759a6527ff6cefcd012a6b4bf5628bd41d864cf97918deb3336441bf",
+      "file": "animations/hero-03/front3q/enter/source/frame-05-v1.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: identity-preserve.\r\nAsset type: ONE independently AI-redrawn full-body 2D animation key pose of 胡百草 hero-03, a round elderly Daoist alchemist, for 灵符对弈.\r\nInput image1 is the approved native identity master. Preserve this exact round plump body volume, very large head and friendly warm face, white fluffy topknot with green jade and gold hairpin, thick white brows, swept white mustache and pointed long white beard tied with jade; green-jade outer robe with gold cloud embroidery, ivory crossed inner robe and round ivory trousers, broad ivory sleeves, jade/gold belt clasp, jade and gold hanging ornaments, jade/ivory boots. Same three-quarter-front view, same linework, delicate hand-painted 2D shading, soft light and color palette.\r\nHis RIGHT hand on VIEWER-LEFT keeps the same carved green double-gourd medicine bottle, red cord and red tassel; his LEFT hand on VIEWER-RIGHT keeps the same small lidded gold-bronze tripod alchemy censer. Do not swap hands, omit either object, add new equipment or weapons, alter facial identity or make him slimmer or younger. Keep both whole props clearly readable.\r\nCanvas: native1254x1254 square, truly transparent RGBA including all gaps. One full character only; all hair, fingers, both props, tassels, robe hems and both whole boots inside the image, with at least24px visible clear margins. No background, floor, base, ground shadow, glow, aura, mist, magic effects, motion trail, text, grid or watermark. Keep the master body/head and prop magnification; do not shrink or bbox-fit the figure. Independently redraw articulated shoulder, elbow, knee and ankle motion: no rigid translate, scale, mirror, duplicate, or reversed pose. Slight arrival displacement is intentional and must be drawn naturally.\r\n\r\nInput image2 is the actual generated enter frame1 candidate, used ONLY for body/prop volume and this arrival camera continuity. It is not an approved identity. Image1 remains the sole accepted identity.\r\n\r\nRequested pose: Frame5/6, settle, 330-430ms. Absorb the arrival stop with a small knee flex and torso settling, both boots still grounded near the final stance. Draw arms retracting from the broad reveal: gourd moves inward to viewer-left upper chest, censer comes closer toward viewer-right ribs. Shoulders lower; head tips slightly forward and mouth returns toward a smaller happy smile. The beard and red tassel continue a small follow-through, robe hems relax. Clearly distinct joint angles and compression from frame4; maintain the same round body volume and both props.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-03-master-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\enter\\source\\frame-01-v1.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T07:46:17.154471+00:00",
+      "timeEvidence": null,
+      "evidence": {
+        "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b59-5d61-7070-abae-a957781135e3\\exec-1cba207d-f03a-4b8d-863b-cf6f2203e97b.png",
+        "receipt": "records/continuation-20261127/hero03-enter-host-receipts/frame-05-v1.json",
+        "receiptSha256": "1a373aa5b3be912af7d092cf6ca32efb4214a3948ce9c5550df9d752af186dd2"
+      },
+      "references": [
+        {
+          "path": "art/characters/hero-03-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-03-master-v1.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "inputImageIndex": 1,
+          "role": "已验收原生胡百草母图：唯一身份、圆润体量、服饰配色、镜头、原持物手侧",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-03/front3q/enter/source/frame-01-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\enter\\source\\frame-01-v1.png",
+          "sha256": "03de5b125a58b34d847d65e3de1c9ac576300adde5a35603bef4d9d38f2ac3e8",
+          "inputImageIndex": 2,
+          "role": "本动作真实出场第1帧候选：仅连续体量及镜头参考，非已验收身份",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-03-enter/frame-05-settle-resume2.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "51914f9668d0c905572b21db0cedfff75ab82373e9c5124e46cf76f41f930272"
+    },
+    {
+      "record": "animations/hero-03/front3q/enter/source/frame-05-v2.png.generation.json",
+      "recordSha256": "113ba8cd3b6661e32b77fe38907e652f3be64b876009e95a6684b378e82ca61f",
+      "file": "animations/hero-03/front3q/enter/source/frame-05-v2.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: background-extraction / identity-preserve.\\nImage1 is the sole approved native Hu Baicao identity. Image2 is the actual enter-frame5 settle drawing to fix. Edit ONLY image2 background alpha: completely remove the gray/white halo behind the topknot and all glow, mist, aura, floor or shadows. Make all empty exterior pixels truly transparent RGBA, including around and above the hair; keep clean fine hair antialiasing only. There must be no translucent cloud reaching any image edge. Preserve the exact image2 settle pose, plump belly, face, head and body scale, both boot positions, jade/ivory/gold costume details, green gourd in viewer-left hand and bronze censer in viewer-right hand. No new gestures or effects, no text. Single whole character on native1254-square transparent canvas, no crop, no rescale, no translation, at least20px clear visible margin.\\n",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-03-master-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\enter\\source\\frame-05-v1.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T07:50:37.786093+00:00",
+      "timeEvidence": null,
+      "evidence": {
+        "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b59-5d61-7070-abae-a957781135e3\\exec-5a9325f0-1d31-4ee3-be6b-acb1fb69c1ae.png",
+        "receipt": "records/continuation-20261127/hero03-enter-host-receipts/frame-05-v2.json",
+        "receiptSha256": "30ce8b9489e7e3a14bf8d6de2d7455cd244b9ff021982fa9120c7c7027be94ba"
+      },
+      "references": [
+        {
+          "path": "art/characters/hero-03-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-03-master-v1.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "inputImageIndex": 1,
+          "role": "已验收原生胡百草母图：唯一身份、圆润体量、服饰配色、镜头、原持物手侧",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-03/front3q/enter/source/frame-05-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\enter\\source\\frame-05-v1.png",
+          "sha256": "51914f9668d0c905572b21db0cedfff75ab82373e9c5124e46cf76f41f930272",
+          "inputImageIndex": 2,
+          "role": "本动作真实收势第5帧未采用源：定向清理背景光晕，锁定原姿势，不作为已验收身份",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-03-enter/frame-05-settle-resume2-v2.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "501d5c02f1b488de6e7e2ec22adbb4e97b0fe2e1f915acb2fa1d9decb8576ab2"
+    },
+    {
+      "record": "animations/hero-03/front3q/enter/source/frame-06-v1.png.generation.json",
+      "recordSha256": "3bb417be2d390782a90da03f2238a37c06f6f00de5bbd824ca72ec4c6d0432d7",
+      "file": "animations/hero-03/front3q/enter/source/frame-06-v1.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: identity-preserve.\r\nAsset type: ONE independently AI-redrawn full-body 2D animation key pose of 胡百草 hero-03, a round elderly Daoist alchemist, for 灵符对弈.\r\nInput image1 is the approved native identity master. Preserve this exact round plump body volume, very large head and friendly warm face, white fluffy topknot with green jade and gold hairpin, thick white brows, swept white mustache and pointed long white beard tied with jade; green-jade outer robe with gold cloud embroidery, ivory crossed inner robe and round ivory trousers, broad ivory sleeves, jade/gold belt clasp, jade and gold hanging ornaments, jade/ivory boots. Same three-quarter-front view, same linework, delicate hand-painted 2D shading, soft light and color palette.\r\nHis RIGHT hand on VIEWER-LEFT keeps the same carved green double-gourd medicine bottle, red cord and red tassel; his LEFT hand on VIEWER-RIGHT keeps the same small lidded gold-bronze tripod alchemy censer. Do not swap hands, omit either object, add new equipment or weapons, alter facial identity or make him slimmer or younger. Keep both whole props clearly readable.\r\nCanvas: native1254x1254 square, truly transparent RGBA including all gaps. One full character only; all hair, fingers, both props, tassels, robe hems and both whole boots inside the image, with at least24px visible clear margins. No background, floor, base, ground shadow, glow, aura, mist, magic effects, motion trail, text, grid or watermark. Keep the master body/head and prop magnification; do not shrink or bbox-fit the figure. Independently redraw articulated shoulder, elbow, knee and ankle motion: no rigid translate, scale, mirror, duplicate, or reversed pose. Slight arrival displacement is intentional and must be drawn naturally.\r\n\r\nInput image2 is the actual generated enter frame1 candidate, used ONLY for body/prop volume and this arrival camera continuity. It is not an approved identity. Image1 remains the sole accepted identity.\r\n\r\nRequested pose: Frame6/6, ready, 430-560ms. Finish in a stable cheerful ready stance, both boots flat with weight balanced and knees relaxed. Torso near the master rest center. Right forearm holds the gourd upright at viewer-left chest/shoulder height; left palm supports the gold censer at viewer-right chest height, elbows comfortably open but less spread than frame4. Head upright, friendly warm slightly open smile; beard, sleeves, tassel and hems almost settled. Preserve same plump alchemist and identity; this is a newly redrawn settled final pose, not a copy of the master or another frame.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-03-master-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\enter\\source\\frame-01-v1.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T07:54:12.147333+00:00",
+      "timeEvidence": null,
+      "evidence": {
+        "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b59-5d61-7070-abae-a957781135e3\\exec-5f09b20a-b2ce-4289-b870-4656d2c3d4c0.png",
+        "receipt": "records/continuation-20261127/hero03-enter-host-receipts/frame-06-v1.json",
+        "receiptSha256": "6b99e281f3dfe7590b75d73f13eaa109dd5a1f2091762a45931d2bf2dc7bda27"
+      },
+      "references": [
+        {
+          "path": "art/characters/hero-03-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-03-master-v1.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "inputImageIndex": 1,
+          "role": "已验收原生胡百草母图：唯一身份、圆润体量、服饰配色、镜头、原持物手侧",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-03/front3q/enter/source/frame-01-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\enter\\source\\frame-01-v1.png",
+          "sha256": "03de5b125a58b34d847d65e3de1c9ac576300adde5a35603bef4d9d38f2ac3e8",
+          "inputImageIndex": 2,
+          "role": "本动作真实出场第1帧候选：仅连续体量及镜头参考，非已验收身份",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-03-enter/frame-06-ready-resume2.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "4cf6c2b9251c85499b91916a92730e7f9223e93e2004a49c724da412b95dfbab"
+    },
+    {
+      "record": "art/scenes/scene-03-native-tiles/right-v2.png.generation.json",
+      "recordSha256": "ba813e0226e84dfce9c01ab161df57dcefe9d8e3a49e5e3df873ed2be24abc1c",
+      "file": "art/scenes/scene-03-native-tiles/right-v2.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: compositing\nAsset type: original Daoist Q-version card game 灵符对弈, scene-03 paper-crane cloud-sea RIGHT native background tile.\nPrimary request: edit Image 1 into a revised RIGHT tile, a single full-bleed opaque square native 1254x1254 painting. Repair the cloud boundary continuity, keeping the existing polished soft hand-painted jade/ivory/gold Daoist Q-version style. Do not output the panorama or the reference strip.\nInput images: Image 1 is the right-v1 EDIT TARGET. Image 2 is the actual full LEFT source for boundary/color continuation only. Image 3 is an exact 512x1080 native crop from Image 2: source [704,87,1216,1167]. Image 3 has NO captions or frame. Its x256 vertical line is the real panorama join; its right half x256..511 is the naturally painted continuation that is currently missing at the join.\nExact layout: final left source remains cropped [0,87,960,1167]. The revised RIGHT output will be cropped [147,87,1107,1167] and placed at panorama x960. Therefore the edited right source pixel column x147,y87..1166 must continue the fixed left source column x959,y87..1166. Do not match left x1107 and do not shift the cloud horizon vertically.\nTargeted repair: repaint only the left-side region of Image 1, especially source x0..500. At revised right source x147..402,y87..1166, use Image 3's right-half cloud shapes, pale jade sky values, warm ivory cloud values, flowing tendrils and contour tangents at the same vertical positions. Continue these smoothly into Image 1 by x500..650. At the join there must be no hard vertical tonal stripe, cloud lobe suddenly beginning, clipped upper drifting cloud, or sudden lower-cloud density jump. Follow the actual natural continuation in Image 3 instead of inventing new cloud banks at the seam.\nPreserve: the existing right tile's broad quiet mint sky, warm ivory cloud sea, pale jade shadows and honey-gold light from upper-left; distant tiny rounded mountain at the far-right lower edge. Keep the rest of its right-side composition and scale as close as possible.\nExclude: NO paper crane in this right tile, no copied left-side mountains or flowers, no people, no architecture, no cards, no UI, no text/digits/labels/logo/watermark, no frame, no panels, no contact sheet. Do not reproduce the narrow reference strip as the whole output. No Three Kingdoms 11 material.\nTechnical: request exactly1254x1254 native opaque RGB PNG. Paint across full square; no crop guides or blank padding. Do not enlarge or blur pixels. The two-source panorama remains a candidate, not a claim of one native1920 image.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\scenes\\scene-03-native-tiles\\right-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\art\\scenes\\scene-03-native-tiles\\left-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\scene03-seam-context-native-v2.png"
+        ],
+        "transparent_background": false
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T08:10:56.852566+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/scenes/scene-03-native-tiles/right-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\scene-03-native-tiles\\right-v1.png",
+          "sha256": "2dd4a76c468196e9152e4847d7ed20fa599c59cfceb950370d1309004473a79a",
+          "role": "Edit target: actual unapproved right-v1 source. Repair only its left-side cloud seam; preserve its calm Daoist Q-version environment direction and far-right composition.",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeThisCall": true,
+          "viewEvidence": "tools.view_image opened exact input before the builtin right-v2 invocation",
+          "approval": "candidate_not_user_approved"
+        },
+        {
+          "path": "art/scenes/scene-03-native-tiles/left-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\scene-03-native-tiles\\left-v1.png",
+          "sha256": "37ebacce6da536d221796429af3f509b7bece3166f1ecab140a293ac7ad2a239",
+          "role": "Actual left-v1 source. Fixed final left crop [0,87,960,1167]. Boundary is source x959 at y87..1166; do not duplicate its crane or left mountains.",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeThisCall": true,
+          "viewEvidence": "tools.view_image opened exact input before the builtin right-v2 invocation",
+          "approval": "candidate_not_user_approved"
+        },
+        {
+          "path": "references/art/continuation-20261127/scene03-seam-context-native-v2.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\scene03-seam-context-native-v2.png",
+          "sha256": "2081755c4e44b94e99fe31f3ee2f8e4092402c5d6bdf7172fbe507017921fef0",
+          "role": "Exact native crop of left-v1 [704,87,1216,1167], no scaling. x256 is the panorama join. Right half x256..511 shows natural desired continuation beyond left source x959; transfer cloud tangents/value structure to edited right source x147..402 at y87..1166. Reference only, not output artwork.",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeThisCall": true,
+          "viewEvidence": "tools.view_image opened exact input before the builtin right-v2 invocation",
+          "approval": "candidate_not_user_approved"
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/scene03-native-tiles/right-v2.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "9fce3521304357260413bb1fc6dfba1081c76792ae357ac9eda8105989dcdb34"
+    },
+    {
+      "record": "animations/collectible-f01-minion-02/front3q/attack/source/frame-03-v1.png.generation.json",
+      "recordSha256": "e8ce773e6992e266cf1e6008fdad02680b13cc6ed65f5a1ed04016fc44989625",
+      "file": "animations/collectible-f01-minion-02/front3q/attack/source/frame-03-v1.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: identity-preserve. Asset type: ONE independently AI-redrawn full-body 2D normal sword attack key pose for 灵符对弈 青竹剑客 collectible-f01-minion-02. Input1 is the USER-ACCEPTED NATIVE MASTER and absolute identity/costume/sword authority. Input2 is the USER-ACCEPTED IDLE first source for whole-canvas head/body scale, baseline stance and camera. Input3 is the USER-ACCEPTED HURT recovery source, supporting same-character guard and material continuity. All three depict the SAME character; draw only ONE person. Preserve youthful male Daoist Q-version chibi proportions, narrow rounded face and amber eyes, dark-brown long high ponytail with green/gold tie and green ribbons flowing viewer LEFT, round woven green bamboo travelling hat strapped behind his back, bamboo-patterned jade-green and ivory wide-sleeve robe with warm gold trim, gold/jade belt ornaments and paired green/gold boots. Preserve ONE straight long silver double-edged sword with green/gold hilt, gold guard, red tassel and jade/bamboo ornament. BOTH hands remain gripping the SAME hilt in the exact original order: anatomical right hand crossing from viewer LEFT remains nearest the guard; anatomical left hand from viewer RIGHT supports nearer the pommel. Never swap hand ownership, reverse grip, mirror the figure, change sword length or add another drawn blade; bamboo hat and sheathed travel fittings behind remain as in master. This is a physical ordinary weapon attack, no new magic implement. Keep front-three-quarter camera, facing, warm upper-left light, line weight, painterly jade/ivory/gold material treatment. Directly redraw articulated shoulders, hips, elbows, knees, face and cloth; no static image translation, deformation, cut-and-paste rotation, camera jump or zoom. Exact native1254x1254 transparent RGBA square PNG. Retain accepted head/body physical size and body root, foot floor approximately source y1215; do not shrink to fit or align every pose by its alpha bbox. Reserve the WHOLE sword, hair tips, ribbons, hat, tassel, fingers and both boots completely inside the canvas with24px clear visible margin; use the same physical scale for every phase. Detailed soft hand-painted Daoist Q-version, no photorealism or plastic3D. Real alpha transparent backdrop; no environment, floor, cast shadow, pedestal, smoke, fog, light haze, glow, slash trail, sparks, separate FX, blood, dismemberment, text, labels, watermark, grid, panel sheet or additional people.\nAction attack, keyframe3/6, phase strike. Required pose: The actual ordinary weapon slash at hit240ms. Rotate torso and shoulders toward viewer LEFT and extend both arms forward-left from the same two-hand grip; hilt moves toward the central-right chest. The full straight silver blade now sweeps diagonally DOWN toward viewer LEFT, its complete tip around lower-left hip/knee height, without a trail. Shift weight into the planted viewer-left leading leg; rear heel may lift a little but both boots remain whole. Focused eyes, determined closed mouth. Actual articulated attack force through hips, elbows and knees; no projectile or magic.\nSINGLE complete full-body pose only,1254x1254 transparent RGBA. The sword is a real ordinary silver sword; no magic trail or backdrop.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-04-v1.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T08:05:20.816144+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/characters/collectible-f01-minion-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+          "sha256": "5b7ebb92755cebaf6bbe7a7bd38fe6daed5bb1e5c752e0ec069f3f30c94024f0",
+          "role": "用户已验收原生母图；身份、道家Q版比例、青绿竹纹玉白金饰服装、双手握剑次序、剑与竹帽的权威",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/idle/source/frame-01-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "sha256": "9f4d490c7bb5d91a4af1a4c8057bfb7741081e45f2686df0b5f0f3e89e19785e",
+          "role": "用户已验收待机动作的真实第1帧；同角色脸部、全身尺寸、基准站姿和画布机位连续性",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-04-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-04-v1.png",
+          "sha256": "0517fb0094219eaefd161dbbaffedcd1fc09c513c25565d7fda001857820f1ee",
+          "role": "用户已验收受击动作的真实归位帧；同角色恢复架势、普通银剑材质与持剑侧连续性",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/qingzhu-attack/frame-03-strike-v1.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "818ece7b3b91cd03db9d025f01ef095730611b095ee4a13fa138328d0d354626"
+    },
+    {
+      "record": "animations/collectible-f01-minion-02/front3q/attack/source/frame-04-v1.png.generation.json",
+      "recordSha256": "f05820581b4892fea0499e78e4f811370de336bb24e7c6dad5e35c0df01e1ca6",
+      "file": "animations/collectible-f01-minion-02/front3q/attack/source/frame-04-v1.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: identity-preserve. Asset type: ONE independently AI-redrawn full-body 2D normal sword attack key pose for 灵符对弈 青竹剑客 collectible-f01-minion-02. Input1 is the USER-ACCEPTED NATIVE MASTER and absolute identity/costume/sword authority. Input2 is the USER-ACCEPTED IDLE first source for whole-canvas head/body scale, baseline stance and camera. Input3 is the USER-ACCEPTED HURT recovery source, supporting same-character guard and material continuity. All three depict the SAME character; draw only ONE person. Preserve youthful male Daoist Q-version chibi proportions, narrow rounded face and amber eyes, dark-brown long high ponytail with green/gold tie and green ribbons flowing viewer LEFT, round woven green bamboo travelling hat strapped behind his back, bamboo-patterned jade-green and ivory wide-sleeve robe with warm gold trim, gold/jade belt ornaments and paired green/gold boots. Preserve ONE straight long silver double-edged sword with green/gold hilt, gold guard, red tassel and jade/bamboo ornament. BOTH hands remain gripping the SAME hilt in the exact original order: anatomical right hand crossing from viewer LEFT remains nearest the guard; anatomical left hand from viewer RIGHT supports nearer the pommel. Never swap hand ownership, reverse grip, mirror the figure, change sword length or add another drawn blade; bamboo hat and sheathed travel fittings behind remain as in master. This is a physical ordinary weapon attack, no new magic implement. Keep front-three-quarter camera, facing, warm upper-left light, line weight, painterly jade/ivory/gold material treatment. Directly redraw articulated shoulders, hips, elbows, knees, face and cloth; no static image translation, deformation, cut-and-paste rotation, camera jump or zoom. Exact native1254x1254 transparent RGBA square PNG. Retain accepted head/body physical size and body root, foot floor approximately source y1215; do not shrink to fit or align every pose by its alpha bbox. Reserve the WHOLE sword, hair tips, ribbons, hat, tassel, fingers and both boots completely inside the canvas with24px clear visible margin; use the same physical scale for every phase. Detailed soft hand-painted Daoist Q-version, no photorealism or plastic3D. Real alpha transparent backdrop; no environment, floor, cast shadow, pedestal, smoke, fog, light haze, glow, slash trail, sparks, separate FX, blood, dismemberment, text, labels, watermark, grid, panel sheet or additional people.\nAction attack, keyframe4/6, phase followthrough. Required pose: Follow-through after the downward-left slash. Torso rotated farther viewer LEFT, shoulders and arms settle lower; both original hands still hold the same hilt nearer the central waist, blade extending diagonally down-left with complete tip clearly above the boot soles and inside canvas. Front knee bends, rear leg lengthens, robe and ponytail follow the action. No new strike, no duplicate sword, no motion blur or FX. Both complete boots remain visible.\nSINGLE complete full-body pose only,1254x1254 transparent RGBA. The sword is a real ordinary silver sword; no magic trail or backdrop.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-04-v1.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T08:09:30.088267+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/characters/collectible-f01-minion-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+          "sha256": "5b7ebb92755cebaf6bbe7a7bd38fe6daed5bb1e5c752e0ec069f3f30c94024f0",
+          "role": "用户已验收原生母图；身份、道家Q版比例、青绿竹纹玉白金饰服装、双手握剑次序、剑与竹帽的权威",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/idle/source/frame-01-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "sha256": "9f4d490c7bb5d91a4af1a4c8057bfb7741081e45f2686df0b5f0f3e89e19785e",
+          "role": "用户已验收待机动作的真实第1帧；同角色脸部、全身尺寸、基准站姿和画布机位连续性",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-04-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-04-v1.png",
+          "sha256": "0517fb0094219eaefd161dbbaffedcd1fc09c513c25565d7fda001857820f1ee",
+          "role": "用户已验收受击动作的真实归位帧；同角色恢复架势、普通银剑材质与持剑侧连续性",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/qingzhu-attack/frame-04-followthrough-v1.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "21921901a49a40142a33499ec1cd121ece055c2bd2f488f7ae7cb6fa36e8eac5"
+    },
+    {
+      "record": "animations/collectible-f01-minion-02/front3q/attack/source/frame-05-v1.png.generation.json",
+      "recordSha256": "6d724d9e7aeaedadbcd0e51ed17d53fb5000f09c7d950c373cc3a6904b54ff55",
+      "file": "animations/collectible-f01-minion-02/front3q/attack/source/frame-05-v1.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: identity-preserve. Asset type: ONE independently AI-redrawn full-body 2D normal sword attack key pose for 灵符对弈 青竹剑客 collectible-f01-minion-02. Input1 is the USER-ACCEPTED NATIVE MASTER and absolute identity/costume/sword authority. Input2 is the USER-ACCEPTED IDLE first source for whole-canvas head/body scale, baseline stance and camera. Input3 is the USER-ACCEPTED HURT recovery source, supporting same-character guard and material continuity. All three depict the SAME character; draw only ONE person. Preserve youthful male Daoist Q-version chibi proportions, narrow rounded face and amber eyes, dark-brown long high ponytail with green/gold tie and green ribbons flowing viewer LEFT, round woven green bamboo travelling hat strapped behind his back, bamboo-patterned jade-green and ivory wide-sleeve robe with warm gold trim, gold/jade belt ornaments and paired green/gold boots. Preserve ONE straight long silver double-edged sword with green/gold hilt, gold guard, red tassel and jade/bamboo ornament. BOTH hands remain gripping the SAME hilt in the exact original order: anatomical right hand crossing from viewer LEFT remains nearest the guard; anatomical left hand from viewer RIGHT supports nearer the pommel. Never swap hand ownership, reverse grip, mirror the figure, change sword length or add another drawn blade; bamboo hat and sheathed travel fittings behind remain as in master. This is a physical ordinary weapon attack, no new magic implement. Keep front-three-quarter camera, facing, warm upper-left light, line weight, painterly jade/ivory/gold material treatment. Directly redraw articulated shoulders, hips, elbows, knees, face and cloth; no static image translation, deformation, cut-and-paste rotation, camera jump or zoom. Exact native1254x1254 transparent RGBA square PNG. Retain accepted head/body physical size and body root, foot floor approximately source y1215; do not shrink to fit or align every pose by its alpha bbox. Reserve the WHOLE sword, hair tips, ribbons, hat, tassel, fingers and both boots completely inside the canvas with24px clear visible margin; use the same physical scale for every phase. Detailed soft hand-painted Daoist Q-version, no photorealism or plastic3D. Real alpha transparent backdrop; no environment, floor, cast shadow, pedestal, smoke, fog, light haze, glow, slash trail, sparks, separate FX, blood, dismemberment, text, labels, watermark, grid, panel sheet or additional people.\nAction attack, keyframe5/6, phase recover. Required pose: Recovery from the slash. Ease torso back toward the original front-three-quarter angle; elbows draw the hilt back toward viewer-right waist. Raise the blade from the low follow-through back to a shallow diagonal crossing the torso toward viewer LEFT. Weight returns toward a balanced two-foot guard, knees unbend slightly, expression relaxes but eyes remain focused. Ponytail, ribbons and red tassel lag naturally. This is a distinct intermediate recovery pose, not a pasted copy of ready.\nSINGLE complete full-body pose only,1254x1254 transparent RGBA. The sword is a real ordinary silver sword; no magic trail or backdrop.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-04-v1.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T08:14:11.837111+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/characters/collectible-f01-minion-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+          "sha256": "5b7ebb92755cebaf6bbe7a7bd38fe6daed5bb1e5c752e0ec069f3f30c94024f0",
+          "role": "用户已验收原生母图；身份、道家Q版比例、青绿竹纹玉白金饰服装、双手握剑次序、剑与竹帽的权威",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/idle/source/frame-01-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "sha256": "9f4d490c7bb5d91a4af1a4c8057bfb7741081e45f2686df0b5f0f3e89e19785e",
+          "role": "用户已验收待机动作的真实第1帧；同角色脸部、全身尺寸、基准站姿和画布机位连续性",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-04-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-04-v1.png",
+          "sha256": "0517fb0094219eaefd161dbbaffedcd1fc09c513c25565d7fda001857820f1ee",
+          "role": "用户已验收受击动作的真实归位帧；同角色恢复架势、普通银剑材质与持剑侧连续性",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/qingzhu-attack/frame-05-recover-v1.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "045c7dd5cba4fd897f9e77fb135ee049843eaad49dc20dc4a04fc95826aa81bc"
+    },
+    {
+      "record": "animations/collectible-f01-minion-02/front3q/attack/source/frame-06-v1.png.generation.json",
+      "recordSha256": "682409fba61992585188ea8041706340d23ebdab2b08942412b7ae19d74aa7d7",
+      "file": "animations/collectible-f01-minion-02/front3q/attack/source/frame-06-v1.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: identity-preserve. Asset type: ONE independently AI-redrawn full-body 2D normal sword attack key pose for 灵符对弈 青竹剑客 collectible-f01-minion-02. Input1 is the USER-ACCEPTED NATIVE MASTER and absolute identity/costume/sword authority. Input2 is the USER-ACCEPTED IDLE first source for whole-canvas head/body scale, baseline stance and camera. Input3 is the USER-ACCEPTED HURT recovery source, supporting same-character guard and material continuity. All three depict the SAME character; draw only ONE person. Preserve youthful male Daoist Q-version chibi proportions, narrow rounded face and amber eyes, dark-brown long high ponytail with green/gold tie and green ribbons flowing viewer LEFT, round woven green bamboo travelling hat strapped behind his back, bamboo-patterned jade-green and ivory wide-sleeve robe with warm gold trim, gold/jade belt ornaments and paired green/gold boots. Preserve ONE straight long silver double-edged sword with green/gold hilt, gold guard, red tassel and jade/bamboo ornament. BOTH hands remain gripping the SAME hilt in the exact original order: anatomical right hand crossing from viewer LEFT remains nearest the guard; anatomical left hand from viewer RIGHT supports nearer the pommel. Never swap hand ownership, reverse grip, mirror the figure, change sword length or add another drawn blade; bamboo hat and sheathed travel fittings behind remain as in master. This is a physical ordinary weapon attack, no new magic implement. Keep front-three-quarter camera, facing, warm upper-left light, line weight, painterly jade/ivory/gold material treatment. Directly redraw articulated shoulders, hips, elbows, knees, face and cloth; no static image translation, deformation, cut-and-paste rotation, camera jump or zoom. Exact native1254x1254 transparent RGBA square PNG. Retain accepted head/body physical size and body root, foot floor approximately source y1215; do not shrink to fit or align every pose by its alpha bbox. Reserve the WHOLE sword, hair tips, ribbons, hat, tassel, fingers and both boots completely inside the canvas with24px clear visible margin; use the same physical scale for every phase. Detailed soft hand-painted Daoist Q-version, no photorealism or plastic3D. Real alpha transparent backdrop; no environment, floor, cast shadow, pedestal, smoke, fog, light haze, glow, slash trail, sparks, separate FX, blood, dismemberment, text, labels, watermark, grid, panel sheet or additional people.\nAction attack, keyframe6/6, phase return_guard. Required pose: Return to the original balanced two-hand guard after the attack. Torso front-three-quarter, relaxed confident amber eyes and small closed smile, both boots planted in the baseline stance. Same grip order on viewer-right, blade extending across torso toward viewer-left as in the accepted ready stance, with relaxed elbows and newly drawn cloth settling. Keep physical head/body/weapon volume and full original costume. This final newly drawn pose should settle cleanly for idle, not repeat source01 pixels.\nSINGLE complete full-body pose only,1254x1254 transparent RGBA. The sword is a real ordinary silver sword; no magic trail or backdrop.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-04-v1.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T08:15:52.777618+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/characters/collectible-f01-minion-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+          "sha256": "5b7ebb92755cebaf6bbe7a7bd38fe6daed5bb1e5c752e0ec069f3f30c94024f0",
+          "role": "用户已验收原生母图；身份、道家Q版比例、青绿竹纹玉白金饰服装、双手握剑次序、剑与竹帽的权威",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/idle/source/frame-01-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "sha256": "9f4d490c7bb5d91a4af1a4c8057bfb7741081e45f2686df0b5f0f3e89e19785e",
+          "role": "用户已验收待机动作的真实第1帧；同角色脸部、全身尺寸、基准站姿和画布机位连续性",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-04-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-04-v1.png",
+          "sha256": "0517fb0094219eaefd161dbbaffedcd1fc09c513c25565d7fda001857820f1ee",
+          "role": "用户已验收受击动作的真实归位帧；同角色恢复架势、普通银剑材质与持剑侧连续性",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/qingzhu-attack/frame-06-return_guard-v1.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "f1c2b7a7ce81aebd2b5d3ffb621230df7c5cb8271cc7a499e65eefbde860b15c"
+    },
+    {
+      "record": "animations/hero-03/front3q/attack/source/frame-05-native-v1.png.generation.json",
+      "recordSha256": "87d115c0cd1e6f85074c9014f1f7adbf8874f0927f3396f6fa9677c50b50ae5c",
+      "file": "animations/hero-03/front3q/attack/source/frame-05-native-v1.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": "byte_identical_copy_of_native_returned_image",
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+        ]
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": "2026-11-30T08:03:55.421098+00:00",
+      "recordedAt": null,
+      "timeEvidence": null,
+      "evidence": {
+        "receipt": "records/continuation-20261127/hero-03-attack-native-frame-05-imagegen-receipt.json",
+        "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b70-e1f1-73a1-8eef-a61e17288793\\exec-8c77b89e-a719-4e37-9db5-c19a45e23f3e.png",
+        "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22b70-e1f1-73a1-8eef-a61e17288793 as C:\\Users\\luyua\\.codex\\generated_images\\01a22b70-e1f1-73a1-8eef-a61e17288793\\exec-8c77b89e-a719-4e37-9db5-c19a45e23f3e.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+        "toolReturnKeys": [
+          "image_url",
+          "output_hint"
+        ],
+        "pngMetadataKeys": []
+      },
+      "references": [
+        {
+          "path": "delivery/characters/hero-03/master.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "role": "accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T08:02:26.172221+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-03-attack/native-frame-05-recover-v1.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "0e604a3794688484a66e33fc88026186fa0838ae7cfe86c8771ed4873014e6d6"
+    },
+    {
+      "record": "animations/hero-03/front3q/attack/source/frame-06-native-v1.png.generation.json",
+      "recordSha256": "32be8ff52b60ab5106948ba70be0413af0ca03d28de1ad60aaa3ab89275beae6",
+      "file": "animations/hero-03/front3q/attack/source/frame-06-native-v1.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": "byte_identical_copy_of_native_returned_image",
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+        ]
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": "2026-11-30T08:05:27.578408+00:00",
+      "recordedAt": null,
+      "timeEvidence": null,
+      "evidence": {
+        "receipt": "records/continuation-20261127/hero-03-attack-native-frame-06-imagegen-receipt.json",
+        "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b70-e1f1-73a1-8eef-a61e17288793\\exec-d7501d0a-97a2-4dee-8bc7-76524a4d085b.png",
+        "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22b70-e1f1-73a1-8eef-a61e17288793 as C:\\Users\\luyua\\.codex\\generated_images\\01a22b70-e1f1-73a1-8eef-a61e17288793\\exec-d7501d0a-97a2-4dee-8bc7-76524a4d085b.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+        "toolReturnKeys": [
+          "image_url",
+          "output_hint"
+        ],
+        "pngMetadataKeys": []
+      },
+      "references": [
+        {
+          "path": "delivery/characters/hero-03/master.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "role": "accepted full-body Hu Baicao native identity, equipment ownership, costume, proportions, 2D Daoist Q-version painting, fixed camera and scale",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T08:04:08.393940+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-03-attack/native-frame-06-guard-v1.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "15243355ec0a47667d35bfcd3d292aad1cc8a2c321a2faf76d01d4a788adf9a1"
     }
   ],
   "acceptedUseCaseLinks": [
@@ -46256,7 +47750,8 @@
       "derivedFrom": null,
       "artAcceptance": null,
       "userVisualReview": null,
-      "scope": "Candidate source chain only; user visual confirmation pending."
+      "scope": "Candidate source chain only; user visual confirmation pending.",
+      "visualReview": null
     },
     {
       "record": "art/scenes/board-01-props-v1.png.processing.json",
@@ -46268,24 +47763,118 @@
       "artAcceptance": null,
       "userVisualReview": null,
       "scope": "Candidate source chain only; user visual confirmation pending."
+    },
+    {
+      "record": "delivery/boards/board-01/candidates/foreground-registered-v1.png.processing.json",
+      "recordSha256": "a3e3bac8faa036cec368242d9c13b0a9a8a6e6760e1b2e842500d6eedd976817",
+      "file": "delivery/boards/board-01/candidates/foreground-registered-v1.png",
+      "sha256": "094f1670e5882ccea336f434d2466eaeac1054b1679a2d5143f0d3ea8008885f",
+      "operation": "native_foreground_weak_alpha_finish_and_registered_unit_scale_padding",
+      "derivedFrom": [
+        {
+          "path": "art/scenes/sources/board-01-foreground-v3-native.png",
+          "sha256": "7d49a37c37bb0f3cf9297dd912e32fd9ea2b1712177404d4f7913d3fa3e37341",
+          "generationRecord": "art/scenes/sources/board-01-foreground-v3-native.png.generation.json",
+          "generationRecordSha256": "6c8155802f591d49281a09d3f3f7ddcb52fa03c9ea382ad36a5c0a05d4974d84"
+        }
+      ],
+      "artAcceptance": null,
+      "userVisualReview": null,
+      "scope": "Candidate source chain only; user visual confirmation pending."
+    },
+    {
+      "record": "delivery/scenes/loading/candidates/background-native-tiles-v2.png.processing.json",
+      "recordSha256": "bb8995ec1fa2af8bd549cbd040609cae911cc18c499c96f8f1381631554fae27",
+      "file": "delivery/scenes/loading/candidates/background-native-tiles-v2.png",
+      "sha256": "f88c8e0eab6037afa2d3b971a96efaff8f2cdce8e8554e935bd71c670806a7a9",
+      "operation": "native_pixel_crop_and_tile_layout_no_resampling_no_blending",
+      "derivedFrom": [
+        {
+          "path": "art/scenes/scene-03-native-tiles/left-v1.png",
+          "sha256": "37ebacce6da536d221796429af3f509b7bece3166f1ecab140a293ac7ad2a239",
+          "generationRecord": "art/scenes/scene-03-native-tiles/left-v1.png.generation.json",
+          "generationRecordSha256": "0983c6d70906363da21c7818b5f19a268a8fb94f4a22286b9f460e276e232352",
+          "actualNativeCanvas": [
+            1254,
+            1254
+          ],
+          "sourceCrop": [
+            0,
+            87,
+            960,
+            1167
+          ],
+          "outputRegion": [
+            0,
+            0,
+            960,
+            1080
+          ],
+          "scale": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "art/scenes/scene-03-native-tiles/right-v2.png",
+          "sha256": "9fce3521304357260413bb1fc6dfba1081c76792ae357ac9eda8105989dcdb34",
+          "generationRecord": "art/scenes/scene-03-native-tiles/right-v2.png.generation.json",
+          "generationRecordSha256": "ba813e0226e84dfce9c01ab161df57dcefe9d8e3a49e5e3df873ed2be24abc1c",
+          "actualNativeCanvas": [
+            1254,
+            1254
+          ],
+          "sourceCrop": [
+            147,
+            87,
+            1107,
+            1167
+          ],
+          "outputRegion": [
+            960,
+            0,
+            1920,
+            1080
+          ],
+          "scale": [
+            1,
+            1
+          ]
+        }
+      ],
+      "artAcceptance": null,
+      "userVisualReview": null,
+      "scope": "Candidate source chain only; user visual confirmation pending."
     }
   ],
   "incrementalRefresh": {
-    "at": "2026-11-30T06:59:30.307270+00:00",
+    "at": "2026-11-30T08:31:34.443994+00:00",
     "batchDate": "20261127",
     "changedGenerationRecords": [
-      "art/scenes/sources/board-01-foreground-v1-native.png.generation.json",
-      "art/scenes/sources/board-01-foreground-v2-native.png.generation.json",
-      "art/scenes/sources/board-01-foreground-v3-native.png.generation.json",
-      "art/scenes/sources/board-01-props-v1-native.png.generation.json",
-      "art/scenes/sources/board-01-table-v1-native.png.generation.json",
+      "animations/collectible-f01-minion-02/front3q/attack/source/frame-01-v1.png.generation.json",
+      "animations/collectible-f01-minion-02/front3q/attack/source/frame-02-v1.png.generation.json",
+      "animations/collectible-f01-minion-02/front3q/attack/source/frame-03-v1.png.generation.json",
+      "animations/collectible-f01-minion-02/front3q/attack/source/frame-04-v1.png.generation.json",
+      "animations/collectible-f01-minion-02/front3q/attack/source/frame-05-v1.png.generation.json",
+      "animations/collectible-f01-minion-02/front3q/attack/source/frame-06-v1.png.generation.json",
       "animations/hero-02/front3q/defeat/source/frame-01-v2.png.generation.json",
-      "animations/hero-02/front3q/victory/source/frame-01-v2.png.generation.json",
-      "animations/hero-02/front3q/victory/source/frame-02-v2.png.generation.json",
-      "animations/hero-02/front3q/victory/source/frame-03-v2.png.generation.json",
-      "animations/hero-02/front3q/victory/source/frame-04-v2.png.generation.json",
-      "animations/hero-02/front3q/victory/source/frame-05-v2.png.generation.json",
-      "animations/hero-02/front3q/victory/source/frame-06-v2.png.generation.json"
+      "animations/hero-02/front3q/defeat/source/frame-02-v2.png.generation.json",
+      "animations/hero-02/front3q/defeat/source/frame-03-v2.png.generation.json",
+      "animations/hero-02/front3q/defeat/source/frame-04-v2.png.generation.json",
+      "animations/hero-02/front3q/defeat/source/frame-05-v2.png.generation.json",
+      "animations/hero-02/front3q/defeat/source/frame-06-v2.png.generation.json",
+      "animations/hero-03/front3q/attack/source/frame-01-native-v1.png.generation.json",
+      "animations/hero-03/front3q/attack/source/frame-02-native-v1.png.generation.json",
+      "animations/hero-03/front3q/attack/source/frame-03-native-v1.png.generation.json",
+      "animations/hero-03/front3q/attack/source/frame-04-native-v1.png.generation.json",
+      "animations/hero-03/front3q/attack/source/frame-05-native-v1.png.generation.json",
+      "animations/hero-03/front3q/attack/source/frame-06-native-v1.png.generation.json",
+      "animations/hero-03/front3q/enter/source/frame-01-v1.png.generation.json",
+      "animations/hero-03/front3q/enter/source/frame-02-v1.png.generation.json",
+      "animations/hero-03/front3q/enter/source/frame-03-v1.png.generation.json",
+      "animations/hero-03/front3q/enter/source/frame-04-v1.png.generation.json",
+      "animations/hero-03/front3q/enter/source/frame-05-v2.png.generation.json",
+      "animations/hero-03/front3q/enter/source/frame-06-v1.png.generation.json"
     ],
     "preservedHistoricalEntries": true,
     "parentProjectRead": false
@@ -46510,12 +48099,12 @@
     },
     {
       "variantId": "board-01-foreground::default",
-      "file": "art/scenes/board-01-foreground-v3.png",
-      "sha256": "22633eb123d3f70d8aa96637b83d6c98ae0813cc5511f9ee202d826187d6320a",
-      "processingRecord": "art/scenes/board-01-foreground-v3.png.processing.json",
+      "file": "delivery/boards/board-01/candidates/foreground-registered-v1.png",
+      "sha256": "094f1670e5882ccea336f434d2466eaeac1054b1679a2d5143f0d3ea8008885f",
+      "processingRecord": "delivery/boards/board-01/candidates/foreground-registered-v1.png.processing.json",
       "generationRecord": "art/scenes/sources/board-01-foreground-v3-native.png.generation.json",
       "qaEvidence": [
-        "qa/continuation-20261127/board-01-foreground-layers-review.json"
+        "qa/continuation-20261127/board-01-foreground-registered-v1-review.json"
       ],
       "userVisualReviewStatus": "pending"
     },
@@ -46527,6 +48116,17 @@
       "generationRecord": "art/scenes/sources/board-01-props-v1-native.png.generation.json",
       "qaEvidence": [
         "qa/continuation-20261127/board-01-props-layers-review.json"
+      ],
+      "userVisualReviewStatus": "pending"
+    },
+    {
+      "variantId": "scene-03::default",
+      "file": "delivery/scenes/loading/candidates/background-native-tiles-v2.png",
+      "sha256": "f88c8e0eab6037afa2d3b971a96efaff8f2cdce8e8554e935bd71c670806a7a9",
+      "processingRecord": "delivery/scenes/loading/candidates/background-native-tiles-v2.png.processing.json",
+      "generationRecord": null,
+      "qaEvidence": [
+        "qa/continuation-20261127/scene03-native-tiles/export-v2.json"
       ],
       "userVisualReviewStatus": "pending"
     },

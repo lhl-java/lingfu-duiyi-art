@@ -1,0 +1,24 @@
+{
+  "schema": "lingfu-duiyi.received-action-batch-reply.v1",
+  "id": "four-actions-v5",
+  "source": "user_message_in_current_chat",
+  "reviewerType": "human_user",
+  "decision": "approved_all_actions_in_exact_snapshot",
+  "explicitUserConfirmation": true,
+  "userQuote": "4套全部通过",
+  "userQuestion": "你说“审核完毕”，是指 action-overview-v5.html 中这 4 套动作全部通过，还是有需要修改的项？",
+  "sourceQuestionCallId": "call_1e541d91b92d4aa0a729eed80e6ad680",
+  "questionItemId": "[\"request_user_input_async\",\"call_1e541d91b92d4aa0a729eed80e6ad680\",0]",
+  "observedAt": "2026-11-30T08:30:06.399768+00:00",
+  "timestampEvidence": "recorded_observation_time_not_message_service_time",
+  "reviewedOverview": "records/continuation-20261127/action-overview-v5.json",
+  "reviewedOverviewSha256": "5da87e7cd59ec113e0f2ee1f37d59eb153295da8462c70b06cc836eb91581f8d",
+  "reviewedPageSha256": "8c5fc61cf271cd8e6a2e33c7e1d7ac6d9d5d789eced52fe36910bbfa47f99b91",
+  "actionCount": 4,
+  "originalReviewQuestionCallId": "call_6d2611559c1647368e3f72ae9f1a5a38",
+  "priorAmbiguousReply": {
+    "userQuote": "审核完毕",
+    "interpretation": "Review finished only; no approval inferred until explicit clarification"
+  },
+  "scope": "Only these four complete2D actions; old four pending actions, static masters, UI, board and Unity remain separate."
+}

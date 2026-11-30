@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "projectName": "灵符对弈",
   "projectId": "lingfu-duiyi",
-  "updatedAt": "2026-11-30T06:59:30.307270+00:00",
+  "updatedAt": "2026-11-30T08:31:34.443994+00:00",
   "scopeStatus": "original_first_release_assumptions_no_game_source",
   "gameSourceRepository": null,
   "implementedFunctionStatus": "not_verified_no_source",
@@ -62,8 +62,8 @@
       "fx-sequence": 30,
       "font-support": 1
     },
-    "rowsWithAnyObservedOutput": 466,
-    "observedUseCaseVariants": 742,
+    "rowsWithAnyObservedOutput": 467,
+    "observedUseCaseVariants": 743,
     "unityValidatedRows": 0,
     "cardArtRequired": 121,
     "cardArtGenerated": 121,
@@ -83,21 +83,21 @@
     "cardFrameStateFilesAccepted": 15,
     "staticCardUIPortraitsAccepted": 84,
     "cardPortraitAttackDerivativeAccepted": true,
-    "acceptedActionNativePoses": 72,
-    "acceptedActionFrameOutputFiles": 78,
+    "acceptedActionNativePoses": 96,
+    "acceptedActionFrameOutputFiles": 102,
     "backgroundPlatesGenerated": 6,
     "completeBoardPackagesAccepted": 0,
     "requiredActions": 456,
-    "completeActionsAccepted": 14,
-    "completeActionsProduced": 14,
-    "remainingUnacceptedActions": 442,
+    "completeActionsAccepted": 18,
+    "completeActionsProduced": 18,
+    "remainingUnacceptedActions": 438,
     "requiredFXSequences": 30,
     "acceptedFXSequences": 30,
     "wholeGameArtComplete": false,
     "readyForFinalSubmission": false,
     "countingNote": "用途变体包含复用/派生/适配与静态UI，不等于模型生成原画数；84个卡内肖像与动作帧另外列出，不重复增补清单行。",
     "completeActionCandidatesProduced": 4,
-    "fullActionPackagesOnDisk": 18
+    "fullActionPackagesOnDisk": 22
   },
   "notApplicable": [
     {
@@ -7251,7 +7251,7 @@
       "directions": [],
       "actions": [],
       "gaps": [
-        "待独立原画/场景补齐并替换当前设计中使用的图标/背景板：pack-01",
+        "已采用已通过的牌包实图；3个整屏状态候选待用户视觉验收",
         "待Unity实际布局、输入、文字和业务接入验证"
       ],
       "layoutAcceptance": "accepted",
@@ -7262,10 +7262,9 @@
       "qaEvidence": [
         "qa/ui/state-layout-acceptance.json"
       ],
-      "uncompletedNativeArtDependencies": [
-        "pack-01"
-      ],
-      "userVisualReviewPending": true
+      "uncompletedNativeArtDependencies": [],
+      "userVisualReviewPending": true,
+      "unadoptedNativeArtDependencies": []
     },
     {
       "id": "ui-030",
@@ -7476,7 +7475,7 @@
       "directions": [],
       "actions": [],
       "gaps": [
-        "待独立原画/场景补齐并替换当前设计中使用的图标/背景板：pack-01",
+        "已采用已通过的牌包实图；4个整屏状态候选待用户视觉验收",
         "待Unity实际布局、输入、文字和业务接入验证"
       ],
       "layoutAcceptance": "accepted",
@@ -7487,10 +7486,9 @@
       "qaEvidence": [
         "qa/ui/state-layout-acceptance.json"
       ],
-      "uncompletedNativeArtDependencies": [
-        "pack-01"
-      ],
-      "userVisualReviewPending": true
+      "uncompletedNativeArtDependencies": [],
+      "userVisualReviewPending": true,
+      "unadoptedNativeArtDependencies": []
     },
     {
       "id": "ui-031",
@@ -7741,7 +7739,7 @@
       "directions": [],
       "actions": [],
       "gaps": [
-        "待独立原画/场景补齐并替换当前设计中使用的图标/背景板：pack-01",
+        "已采用已通过的牌包实图；5个整屏状态候选待用户视觉验收",
         "待Unity实际布局、输入、文字和业务接入验证"
       ],
       "layoutAcceptance": "accepted",
@@ -7752,10 +7750,9 @@
       "qaEvidence": [
         "qa/ui/state-layout-acceptance.json"
       ],
-      "uncompletedNativeArtDependencies": [
-        "pack-01"
-      ],
-      "userVisualReviewPending": true
+      "uncompletedNativeArtDependencies": [],
+      "userVisualReviewPending": true,
+      "unadoptedNativeArtDependencies": []
     },
     {
       "id": "ui-032",
@@ -7914,7 +7911,7 @@
       "directions": [],
       "actions": [],
       "gaps": [
-        "待独立原画/场景补齐并替换当前设计中使用的图标/背景板：pack-01",
+        "已采用已通过的牌包实图；2个整屏状态候选待用户视觉验收",
         "待Unity实际布局、输入、文字和业务接入验证"
       ],
       "layoutAcceptance": "accepted",
@@ -7925,10 +7922,9 @@
       "qaEvidence": [
         "qa/ui/state-layout-acceptance.json"
       ],
-      "uncompletedNativeArtDependencies": [
-        "pack-01"
-      ],
-      "userVisualReviewPending": true
+      "uncompletedNativeArtDependencies": [],
+      "userVisualReviewPending": true,
+      "unadoptedNativeArtDependencies": []
     },
     {
       "id": "ui-033",
@@ -37161,7 +37157,7 @@
             1920,
             1080
           ],
-          "sha256": "22633eb123d3f70d8aa96637b83d6c98ae0813cc5511f9ee202d826187d6320a",
+          "sha256": "094f1670e5882ccea336f434d2466eaeac1054b1679a2d5143f0d3ea8008885f",
           "generationRecord": "art/scenes/sources/board-01-foreground-v3-native.png.generation.json",
           "acceptanceScope": "incomplete_static_board_layer_candidate_only",
           "userVisualReviewPending": true,
@@ -37174,107 +37170,17 @@
             1920,
             1080
           ],
-          "processingRecord": "art/scenes/board-01-foreground-v3.png.processing.json",
+          "processingRecord": "delivery/boards/board-01/candidates/foreground-registered-v1.png.processing.json",
           "qaEvidence": [
-            "qa/continuation-20261127/board-01-foreground-layers-review.json"
+            "qa/continuation-20261127/board-01-foreground-registered-v1-review.json"
           ],
           "warnings": [
-            {
-              "id": "native_canvas",
-              "status": "FAIL",
-              "value": [
-                1671,
-                941
-              ],
-              "threshold": [
-                1920,
-                1080
-              ],
-              "files": [
-                "art/scenes/sources/board-01-foreground-v3-native.png"
-              ]
-            },
-            {
-              "id": "native_guide_mapped_clearance",
-              "status": "FAIL",
-              "value": 9,
-              "threshold": 0,
-              "rectangle": [
-                325,
-                248,
-                1595,
-                887
-              ],
-              "files": [
-                "art/scenes/board-01-foreground-v3.png"
-              ]
-            },
-            {
-              "id": "requested_viewport_gameplay_clearance",
-              "status": "WARN",
-              "value": 14448,
-              "threshold": 0,
-              "rectangle": [
-                230,
-                205,
-                1690,
-                940
-              ],
-              "note": "The smaller native source was padded, so its mapped guide differs from the originally requested full-viewport guide. Client slot validation is pending.",
-              "files": [
-                "art/scenes/board-01-foreground-v3.png"
-              ]
-            },
-            {
-              "id": "foreground_local_edit_native_canvas_lock",
-              "status": "WARN",
-              "value": [
-                1671,
-                941
-              ],
-              "threshold": [
-                1672,
-                941
-              ],
-              "note": "The host returned1671x941 for the local leaf repair, one native column narrower. No resizing was applied; left/top padding remains124/69 and right padding125.",
-              "files": [
-                "art/scenes/sources/board-01-foreground-v3-native.png"
-              ]
-            },
-            {
-              "id": "native_edge_color_fringe_review",
-              "status": "WARN",
-              "value": "Visible warm/yellow-green edge tint on dark preview; only alpha<=8 residue cleanup was applied. No color-key extraction or repaint.",
-              "threshold": "art review of light/dark edge quality",
-              "files": [
-                "art/scenes/board-01-foreground-v3.png"
-              ]
-            },
-            {
-              "id": "client_slot_validation",
-              "status": "WARN",
-              "value": "not_started",
-              "threshold": "actual client two rows of seven, heroes, hand and relic/qi clearance validated",
-              "files": [
-                "art/scenes/board-01-foreground-v3.png"
-              ]
-            },
-            {
-              "id": "color_encoding_and_actual_model_quality",
-              "status": "WARN",
-              "value": {
-                "colorEncodingVerified": false,
-                "actualModel": null,
-                "actualQuality": null
-              },
-              "threshold": "client color rendering verified; actual host model/quality not disclosed",
-              "files": [
-                "art/scenes/sources/board-01-foreground-v3-native.png"
-              ]
-            }
+            "Native source remains1671x941, below the recorded1920x1080 source-canvas minimum.",
+            "Static foreground registration is not whole-board, background, style or Unity acceptance.",
+            "Original color fringes and alpha appearance remain for user review."
           ],
           "nativeResolutionRequirementMet": false,
-          "actualOutputPath": "art/scenes/board-01-foreground-v3.png",
+          "actualOutputPath": "delivery/boards/board-01/candidates/foreground-registered-v1.png",
           "mode": "RGBA",
           "formalFileExists": true,
           "sourceScale": 1
@@ -37299,106 +37205,17 @@
         1080
       ],
       "generationRecord": "art/scenes/sources/board-01-foreground-v3-native.png.generation.json",
-      "processingRecord": "art/scenes/board-01-foreground-v3.png.processing.json",
+      "processingRecord": "delivery/boards/board-01/candidates/foreground-registered-v1.png.processing.json",
       "qaEvidence": [
-        "qa/continuation-20261127/board-01-foreground-layers-review.json"
+        "qa/continuation-20261127/board-01-foreground-registered-v1-review.json"
       ],
       "warnings": [
-        {
-          "id": "native_canvas",
-          "status": "FAIL",
-          "value": [
-            1671,
-            941
-          ],
-          "threshold": [
-            1920,
-            1080
-          ],
-          "files": [
-            "art/scenes/sources/board-01-foreground-v3-native.png"
-          ]
-        },
-        {
-          "id": "native_guide_mapped_clearance",
-          "status": "FAIL",
-          "value": 9,
-          "threshold": 0,
-          "rectangle": [
-            325,
-            248,
-            1595,
-            887
-          ],
-          "files": [
-            "art/scenes/board-01-foreground-v3.png"
-          ]
-        },
-        {
-          "id": "requested_viewport_gameplay_clearance",
-          "status": "WARN",
-          "value": 14448,
-          "threshold": 0,
-          "rectangle": [
-            230,
-            205,
-            1690,
-            940
-          ],
-          "note": "The smaller native source was padded, so its mapped guide differs from the originally requested full-viewport guide. Client slot validation is pending.",
-          "files": [
-            "art/scenes/board-01-foreground-v3.png"
-          ]
-        },
-        {
-          "id": "foreground_local_edit_native_canvas_lock",
-          "status": "WARN",
-          "value": [
-            1671,
-            941
-          ],
-          "threshold": [
-            1672,
-            941
-          ],
-          "note": "The host returned1671x941 for the local leaf repair, one native column narrower. No resizing was applied; left/top padding remains124/69 and right padding125.",
-          "files": [
-            "art/scenes/sources/board-01-foreground-v3-native.png"
-          ]
-        },
-        {
-          "id": "native_edge_color_fringe_review",
-          "status": "WARN",
-          "value": "Visible warm/yellow-green edge tint on dark preview; only alpha<=8 residue cleanup was applied. No color-key extraction or repaint.",
-          "threshold": "art review of light/dark edge quality",
-          "files": [
-            "art/scenes/board-01-foreground-v3.png"
-          ]
-        },
-        {
-          "id": "client_slot_validation",
-          "status": "WARN",
-          "value": "not_started",
-          "threshold": "actual client two rows of seven, heroes, hand and relic/qi clearance validated",
-          "files": [
-            "art/scenes/board-01-foreground-v3.png"
-          ]
-        },
-        {
-          "id": "color_encoding_and_actual_model_quality",
-          "status": "WARN",
-          "value": {
-            "colorEncodingVerified": false,
-            "actualModel": null,
-            "actualQuality": null
-          },
-          "threshold": "client color rendering verified; actual host model/quality not disclosed",
-          "files": [
-            "art/scenes/sources/board-01-foreground-v3-native.png"
-          ]
-        }
+        "Native source remains1671x941, below the recorded1920x1080 source-canvas minimum.",
+        "Static foreground registration is not whole-board, background, style or Unity acceptance.",
+        "Original color fringes and alpha appearance remain for user review."
       ],
-      "nativeResolutionRequirementMet": false
+      "nativeResolutionRequirementMet": false,
+      "fixedDesignClearanceVerified": true
     },
     {
       "id": "board-01-props",
@@ -39287,7 +39104,7 @@
       "sourceDesignPath": null,
       "formalOutputPath": "delivery/scenes/loading/background.png",
       "previewPath": "previews/scene-background/scene-03.png",
-      "production": "not_started",
+      "production": "in_progress",
       "artAcceptance": "not_reviewed",
       "unityValidation": "not_started",
       "variants": [
@@ -39295,20 +39112,49 @@
           "id": "scene-03::default",
           "state": "default",
           "outputPath": "delivery/scenes/loading/background.png",
-          "production": "not_started",
+          "production": "in_progress",
           "artAcceptance": "not_reviewed",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            1920,
+            1080
+          ],
+          "sha256": "f88c8e0eab6037afa2d3b971a96efaff8f2cdce8e8554e935bd71c670806a7a9",
+          "generationRecord": null,
+          "actualOutputPath": "delivery/scenes/loading/candidates/background-native-tiles-v2.png",
+          "mode": "RGB",
+          "processingRecord": "delivery/scenes/loading/candidates/background-native-tiles-v2.png.processing.json",
+          "candidateReviewReady": false,
+          "userVisualReviewPending": false,
+          "formalFileExists": false,
+          "qaEvidence": [
+            "qa/continuation-20261127/scene03-native-tiles/export-v2.json"
+          ]
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
+        "原生左右原画、一次真实AI修正及1:1全景在制包已保存；中央云纹接缝仍需修正，未交审就绪",
+        "1920输出由两块原生像素组成，不称为单张1920原生AI绘画；交付方式及视觉尚未确认",
         "待Unity下一阶段接入验证"
+      ],
+      "candidateProduction": "needs_seam_repair_not_ready_for_user_review",
+      "candidateReviewReady": false,
+      "candidatePackage": {
+        "record": "records/continuation-20261127/scene03-native-tiles/export-v2.json",
+        "sha256": "2ed65b752243bbee9c2790e5ee116818de476a4bb6d3cc8e239d513b23938c88",
+        "file": "delivery/scenes/loading/candidates/background-native-tiles-v2.png",
+        "sha256Output": "f88c8e0eab6037afa2d3b971a96efaff8f2cdce8e8554e935bd71c670806a7a9",
+        "sourceLayout": "records/continuation-20261127/scene03-native-tiles/layout-v2.json",
+        "qaRecord": "qa/continuation-20261127/scene03-native-tiles/export-v2.json",
+        "referenceList": "records/continuation-20261127/scene03-native-tiles/export-reference-list-v2.md",
+        "readyForUserReview": false,
+        "single1920NativeImage": false
+      },
+      "actualOutputCanvas": [
+        1920,
+        1080
       ]
     },
     {
@@ -71772,7 +71618,7 @@
       "characterMastersRequired": 81,
       "characterMastersAccepted": 81,
       "requiredActions": 411,
-      "acceptedActions": 14,
+      "acceptedActions": 18,
       "characterMastersProduced": 81,
       "characterMastersPendingUserReview": 0
     },

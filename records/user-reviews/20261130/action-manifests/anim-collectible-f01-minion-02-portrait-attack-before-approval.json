@@ -1,0 +1,653 @@
+{
+  "entityId": "collectible-f01-minion-02",
+  "entityName": "青竹剑客",
+  "actionId": "attack",
+  "contractActionId": "anim-collectible-f01-minion-02-portrait-attack",
+  "view": "front3q",
+  "presentation": "full_body_direct_2d_keyframe_candidate",
+  "motionSource": "direct_ai_drawn_2d_keyframes",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "exportCanvasSize": [
+    1344,
+    1344
+  ],
+  "anchorTopLeft": [
+    687,
+    1256
+  ],
+  "pivotNormalizedBottomLeft": [
+    0.5111607142857143,
+    0.06547619047619047
+  ],
+  "registrationObservation": "animations/collectible-f01-minion-02/front3q/attack/manual-root-observation-v1.json",
+  "frameCount": 6,
+  "durationsMs": [
+    100,
+    140,
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 640,
+  "loop": false,
+  "timingMode": "variable_integer_frame_durations",
+  "events": [
+    {
+      "name": "hit",
+      "atMs": 240
+    }
+  ],
+  "eventNote": "Action-specific planned event markers are retained; gameplay triggers and Unity integration remain unverified.",
+  "frames": [
+    {
+      "frameIndex": 0,
+      "file": "frames/frame-00.png",
+      "sha256": "bd7891651b55f755e11d0f7e7c8fabc2c4cce15d0ada8d0659d4ae2661a16eb9",
+      "phase": "prepare",
+      "durationMs": 100,
+      "startMs": 0,
+      "atlasRectTopLeft": [
+        8,
+        8,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        8,
+        1384,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/collectible-f01-minion-02/front3q/attack/source/frame-01-v1.png",
+        "sha256": "15befd68da11e2dce57f32c9e823b41de149223a369006a0910ef66c2f50aab8",
+        "generationRecord": "animations/collectible-f01-minion-02/front3q/attack/source/frame-01-v1.png.generation.json",
+        "generationRecordSha256": "c9bd0deeec97a2425879dcc13d750fe8918fcacd3e54a3d05f3648710190ffc5",
+        "phase": "prepare",
+        "sourcePixelSha256": "342bfddb0c870948dab3c240e67c44288651383ab4a1abe8e750118de47c5108",
+        "cleanedSourcePixelSha256": "613f8a87d0848caa9f46c0067dde3a32c0688a8dfbdae9118fb30b1ce87493a0",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          87,
+          26,
+          1095,
+          1235
+        ],
+        "visibleMarginsLTRBPixels": [
+          87,
+          26,
+          159,
+          19
+        ],
+        "alphaCleanupChangedPixelCount": 56217,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "anchorTopLeft": [
+          687,
+          1256
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.5111607142857143,
+          0.06547619047619047
+        ]
+      }
+    },
+    {
+      "frameIndex": 1,
+      "file": "frames/frame-01.png",
+      "sha256": "4c6a5da17bddccc599534ecf7bf950465454d70f1e1fe38b259f8b224f400250",
+      "phase": "windup",
+      "durationMs": 140,
+      "startMs": 100,
+      "atlasRectTopLeft": [
+        1368,
+        8,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        1368,
+        1384,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/collectible-f01-minion-02/front3q/attack/source/frame-02-v1.png",
+        "sha256": "2b93ce77c5eb63df3f2f7c47556d78fae64b1adc629e3db20de37a407806f057",
+        "generationRecord": "animations/collectible-f01-minion-02/front3q/attack/source/frame-02-v1.png.generation.json",
+        "generationRecordSha256": "1204decc34e12851659825eda3fecc7b7cd626248663c1189a23a8defefb884d",
+        "phase": "windup",
+        "sourcePixelSha256": "70626415606e4d67bc0a5f5eed5c0af3c766da526a7c8e85216c7f0f9ba24949",
+        "cleanedSourcePixelSha256": "f633987aeb7c59b5df808d42e26a59fa24dc5933f508b76cb2747f0e89f79e36",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          125,
+          17,
+          1186,
+          1242
+        ],
+        "visibleMarginsLTRBPixels": [
+          125,
+          17,
+          68,
+          12
+        ],
+        "alphaCleanupChangedPixelCount": 57150,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "anchorTopLeft": [
+          687,
+          1256
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.5111607142857143,
+          0.06547619047619047
+        ]
+      }
+    },
+    {
+      "frameIndex": 2,
+      "file": "frames/frame-02.png",
+      "sha256": "7c08c7680946706af44fad09156ed1d49060d2dc5e84d2ba8d5c4dafd1a3fb57",
+      "phase": "strike",
+      "durationMs": 70,
+      "startMs": 240,
+      "atlasRectTopLeft": [
+        2728,
+        8,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        2728,
+        1384,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/collectible-f01-minion-02/front3q/attack/source/frame-03-v1.png",
+        "sha256": "818ece7b3b91cd03db9d025f01ef095730611b095ee4a13fa138328d0d354626",
+        "generationRecord": "animations/collectible-f01-minion-02/front3q/attack/source/frame-03-v1.png.generation.json",
+        "generationRecordSha256": "23ecddb276d5114be2b7a1104953b831373cd8186f778456e4ff88978837020a",
+        "phase": "strike",
+        "sourcePixelSha256": "958d639a228f79dd916ebd0b74e9908cde724221c98091b7b1a29678129ef1c6",
+        "cleanedSourcePixelSha256": "9ecf0f2d2580a01047b7e9d0a8e1291a09bd9ad99c5cafa028c42370088e37af",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          118,
+          19,
+          1201,
+          1244
+        ],
+        "visibleMarginsLTRBPixels": [
+          118,
+          19,
+          53,
+          10
+        ],
+        "alphaCleanupChangedPixelCount": 60337,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "anchorTopLeft": [
+          687,
+          1256
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.5111607142857143,
+          0.06547619047619047
+        ]
+      }
+    },
+    {
+      "frameIndex": 3,
+      "file": "frames/frame-03.png",
+      "sha256": "3b66e899a86503a004b2b54dc44d80ad9e2b400cc45d16754c2e5ba84f375b2e",
+      "phase": "followthrough",
+      "durationMs": 90,
+      "startMs": 310,
+      "atlasRectTopLeft": [
+        8,
+        1368,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        8,
+        24,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/collectible-f01-minion-02/front3q/attack/source/frame-04-v1.png",
+        "sha256": "21921901a49a40142a33499ec1cd121ece055c2bd2f488f7ae7cb6fa36e8eac5",
+        "generationRecord": "animations/collectible-f01-minion-02/front3q/attack/source/frame-04-v1.png.generation.json",
+        "generationRecordSha256": "7cc292c0961499361ac93779944cf82cef95087adccfdf18cc73323ea574fffc",
+        "phase": "followthrough",
+        "sourcePixelSha256": "fcc35ac072c039fdead5ac3aff6a938c4f31645c074cf19a1ff31ea1c5143866",
+        "cleanedSourcePixelSha256": "15533079e3e07c7e65f563f3dcfc49892abd77e2527532be44c79b920ce9f162",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          104,
+          25,
+          1202,
+          1238
+        ],
+        "visibleMarginsLTRBPixels": [
+          104,
+          25,
+          52,
+          16
+        ],
+        "alphaCleanupChangedPixelCount": 152015,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "anchorTopLeft": [
+          687,
+          1256
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.5111607142857143,
+          0.06547619047619047
+        ]
+      }
+    },
+    {
+      "frameIndex": 4,
+      "file": "frames/frame-04.png",
+      "sha256": "cc3109fcea33b0bc8b23bacb4cf8741fa59ab81339c3762fe9472e60d06abb8d",
+      "phase": "recover",
+      "durationMs": 100,
+      "startMs": 400,
+      "atlasRectTopLeft": [
+        1368,
+        1368,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        1368,
+        24,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/collectible-f01-minion-02/front3q/attack/source/frame-05-v1.png",
+        "sha256": "045c7dd5cba4fd897f9e77fb135ee049843eaad49dc20dc4a04fc95826aa81bc",
+        "generationRecord": "animations/collectible-f01-minion-02/front3q/attack/source/frame-05-v1.png.generation.json",
+        "generationRecordSha256": "9ae00f64873d0860f60652c8fd4aad79e78a8c1af22c643bc0fe8bc88b329cf2",
+        "phase": "recover",
+        "sourcePixelSha256": "d42a1b863cfe1c7b6b3d770f6c73ec0cd6d3dd55ffb5b3260a18de7bd0c4977c",
+        "cleanedSourcePixelSha256": "5cd212388a225355001c2b14799bacaf4d1e60e2fadfaa6b84f0a7b9ae3cb251",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          163,
+          22,
+          1188,
+          1244
+        ],
+        "visibleMarginsLTRBPixels": [
+          163,
+          22,
+          66,
+          10
+        ],
+        "alphaCleanupChangedPixelCount": 54957,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "anchorTopLeft": [
+          687,
+          1256
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.5111607142857143,
+          0.06547619047619047
+        ]
+      }
+    },
+    {
+      "frameIndex": 5,
+      "file": "frames/frame-05.png",
+      "sha256": "c63a5fcda5efb62baddd878a8ea72ece9c3aac9844e4be7769af940e424ed25a",
+      "phase": "return_guard",
+      "durationMs": 140,
+      "startMs": 500,
+      "atlasRectTopLeft": [
+        2728,
+        1368,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        2728,
+        24,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/collectible-f01-minion-02/front3q/attack/source/frame-06-v1.png",
+        "sha256": "f1c2b7a7ce81aebd2b5d3ffb621230df7c5cb8271cc7a499e65eefbde860b15c",
+        "generationRecord": "animations/collectible-f01-minion-02/front3q/attack/source/frame-06-v1.png.generation.json",
+        "generationRecordSha256": "6fc8c6304f783f23511cdfac84c731c12f426b8454715f47a65221750dff1aa3",
+        "phase": "return_guard",
+        "sourcePixelSha256": "5cadc4228102afc854830005a45917458563aa723158f7684a43163ae4605e43",
+        "cleanedSourcePixelSha256": "704617df1e46cbca66928f4f5e9f5432db9232b78eb38dedd03ff72eaaee1e30",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          111,
+          22,
+          1139,
+          1244
+        ],
+        "visibleMarginsLTRBPixels": [
+          111,
+          22,
+          115,
+          10
+        ],
+        "alphaCleanupChangedPixelCount": 47891,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "anchorTopLeft": [
+          687,
+          1256
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.5111607142857143,
+          0.06547619047619047
+        ]
+      }
+    }
+  ],
+  "atlas": "atlas.png",
+  "sliceMap": "atlas.json",
+  "approvedMaster": {
+    "file": "delivery/characters/collectible-f01-minion-02/master.png",
+    "sha256": "bb5ad6629f07f1246de3aa21f5957686abc99558dfa7f830bd1a43457bfa6a2b"
+  },
+  "generationPlan": "records/continuation-20261127/qingzhu-attack-generation-plan-v1.json",
+  "generationPlanSha256": "002ffc8616317cd2d88d87ddb0c25f1579a6f2ceab808628a8e09513283beb79",
+  "actualModel": null,
+  "actualQuality": null,
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "warnings": [
+    {
+      "id": "source_color_profile_unverified",
+      "frame": 1,
+      "file": "animations/collectible-f01-minion-02/front3q/attack/source/frame-01-v1.png",
+      "detail": "Source has no recorded ICC or sRGB chunk; color encoding remains unverified."
+    },
+    {
+      "id": "source_requested24px_clearance_not_met",
+      "frame": 1,
+      "visibleMarginsLTRBPixels": [
+        87,
+        26,
+        159,
+        19
+      ],
+      "detail": "Actual native silhouette is complete but has less than the requested24px margin; retained without per-frame shrinking, crop or recentering."
+    },
+    {
+      "id": "faint_native_edge_alpha",
+      "frame": 1,
+      "file": "animations/collectible-f01-minion-02/front3q/attack/source/frame-01-v1.png",
+      "detail": "Raw alpha touches a native edge; source remains unchanged and delivered alpha<=8 is cleared."
+    },
+    {
+      "id": "source_color_profile_unverified",
+      "frame": 2,
+      "file": "animations/collectible-f01-minion-02/front3q/attack/source/frame-02-v1.png",
+      "detail": "Source has no recorded ICC or sRGB chunk; color encoding remains unverified."
+    },
+    {
+      "id": "source_requested24px_clearance_not_met",
+      "frame": 2,
+      "visibleMarginsLTRBPixels": [
+        125,
+        17,
+        68,
+        12
+      ],
+      "detail": "Actual native silhouette is complete but has less than the requested24px margin; retained without per-frame shrinking, crop or recentering."
+    },
+    {
+      "id": "faint_native_edge_alpha",
+      "frame": 2,
+      "file": "animations/collectible-f01-minion-02/front3q/attack/source/frame-02-v1.png",
+      "detail": "Raw alpha touches a native edge; source remains unchanged and delivered alpha<=8 is cleared."
+    },
+    {
+      "id": "source_color_profile_unverified",
+      "frame": 3,
+      "file": "animations/collectible-f01-minion-02/front3q/attack/source/frame-03-v1.png",
+      "detail": "Source has no recorded ICC or sRGB chunk; color encoding remains unverified."
+    },
+    {
+      "id": "source_requested24px_clearance_not_met",
+      "frame": 3,
+      "visibleMarginsLTRBPixels": [
+        118,
+        19,
+        53,
+        10
+      ],
+      "detail": "Actual native silhouette is complete but has less than the requested24px margin; retained without per-frame shrinking, crop or recentering."
+    },
+    {
+      "id": "faint_native_edge_alpha",
+      "frame": 3,
+      "file": "animations/collectible-f01-minion-02/front3q/attack/source/frame-03-v1.png",
+      "detail": "Raw alpha touches a native edge; source remains unchanged and delivered alpha<=8 is cleared."
+    },
+    {
+      "id": "source_color_profile_unverified",
+      "frame": 4,
+      "file": "animations/collectible-f01-minion-02/front3q/attack/source/frame-04-v1.png",
+      "detail": "Source has no recorded ICC or sRGB chunk; color encoding remains unverified."
+    },
+    {
+      "id": "source_requested24px_clearance_not_met",
+      "frame": 4,
+      "visibleMarginsLTRBPixels": [
+        104,
+        25,
+        52,
+        16
+      ],
+      "detail": "Actual native silhouette is complete but has less than the requested24px margin; retained without per-frame shrinking, crop or recentering."
+    },
+    {
+      "id": "faint_native_edge_alpha",
+      "frame": 4,
+      "file": "animations/collectible-f01-minion-02/front3q/attack/source/frame-04-v1.png",
+      "detail": "Raw alpha touches a native edge; source remains unchanged and delivered alpha<=8 is cleared."
+    },
+    {
+      "id": "source_color_profile_unverified",
+      "frame": 5,
+      "file": "animations/collectible-f01-minion-02/front3q/attack/source/frame-05-v1.png",
+      "detail": "Source has no recorded ICC or sRGB chunk; color encoding remains unverified."
+    },
+    {
+      "id": "source_requested24px_clearance_not_met",
+      "frame": 5,
+      "visibleMarginsLTRBPixels": [
+        163,
+        22,
+        66,
+        10
+      ],
+      "detail": "Actual native silhouette is complete but has less than the requested24px margin; retained without per-frame shrinking, crop or recentering."
+    },
+    {
+      "id": "faint_native_edge_alpha",
+      "frame": 5,
+      "file": "animations/collectible-f01-minion-02/front3q/attack/source/frame-05-v1.png",
+      "detail": "Raw alpha touches a native edge; source remains unchanged and delivered alpha<=8 is cleared."
+    },
+    {
+      "id": "source_color_profile_unverified",
+      "frame": 6,
+      "file": "animations/collectible-f01-minion-02/front3q/attack/source/frame-06-v1.png",
+      "detail": "Source has no recorded ICC or sRGB chunk; color encoding remains unverified."
+    },
+    {
+      "id": "source_requested24px_clearance_not_met",
+      "frame": 6,
+      "visibleMarginsLTRBPixels": [
+        111,
+        22,
+        115,
+        10
+      ],
+      "detail": "Actual native silhouette is complete but has less than the requested24px margin; retained without per-frame shrinking, crop or recentering."
+    },
+    {
+      "id": "faint_native_edge_alpha",
+      "frame": 6,
+      "file": "animations/collectible-f01-minion-02/front3q/attack/source/frame-06-v1.png",
+      "detail": "Raw alpha touches a native edge; source remains unchanged and delivered alpha<=8 is cleared."
+    },
+    {
+      "id": "attack_stance_and_perspective_contact_displacement",
+      "frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "detail": "Actual boot-grid: rear viewer-right boot shifts inward to aboutx850 during windup02 and outward to aboutx1090 during strike03/followthrough04; front boot moves aboutx286..355 across poses. Rear sole height varies about1140..1180. These generated stance changes are retained with one shared root; no foot snapping, per-frame translation or fitting."
+    },
+    {
+      "id": "apparent_projected_sword_length_variation",
+      "frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "detail": "Manual native tip-to-guard spans differ about650..820px across perspective/pose redraws; guard-to-tip reference is about744px. Variation is recorded, not corrected by stretching sword or scaling frames; weapon cohesion requires user review."
+    },
+    {
+      "id": "sword_grip_occlusion_in_recovery",
+      "frames": [
+        5,
+        6
+      ],
+      "detail": "Full returned sources retain both arms entering the same hilt region, but near-guard hand is partly occluded by the guard/sword in recovery/return. Exact finger/grip continuity remains a visual-review item; no claimed hand-count approval."
+    },
+    {
+      "id": "independent_redraw_head_and_material_variation",
+      "frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "detail": "Independently drawn head angles/pony-tail volume, ivory sleeve patterns and highlight warmth vary. The attack phases are distinct but complete-motion identity/volume cohesion and real-speed playback remain pending user review."
+    }
+  ],
+  "qaRecord": "qa/continuation-20261127/qingzhu-attack-candidate.json"
+}

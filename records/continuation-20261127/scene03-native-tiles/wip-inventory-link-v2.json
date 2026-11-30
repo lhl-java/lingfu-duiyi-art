@@ -1,0 +1,159 @@
+{
+  "recordedAt": "2026-11-30T08:16:53.838085+00:00",
+  "previousRow": {
+    "id": "scene-03",
+    "name": "加载纸鹤云海",
+    "system": "scenes/display",
+    "category": "scene-background",
+    "entityId": null,
+    "basis": "project_design_assumption",
+    "evidence": [
+      "docs/gameplay-research.md",
+      "config/content-scope.json"
+    ],
+    "quantity": 1,
+    "usage": "展示背景无烘焙动态文案，Logo独立叠放；教学图是节点选择图，不是可行走世界地图。",
+    "specification": {
+      "requestedCanvas": [
+        1920,
+        1080
+      ],
+      "actualNativeCanvas": null,
+      "format": "PNG",
+      "colorSpace": "sRGB",
+      "alphaRequired": false,
+      "noUpscaleClaim": true,
+      "unitySpriteType": "Single",
+      "pivotNormalized": [
+        0.5,
+        0.5
+      ],
+      "ppuSuggested": 100,
+      "filterSuggested": "Bilinear",
+      "wrapSuggested": "Clamp",
+      "mipmapsSuggested": false,
+      "nineSliceBorderLBRTPixels": null
+    },
+    "sourceDesignPath": null,
+    "formalOutputPath": "delivery/scenes/loading/background.png",
+    "previewPath": "previews/scene-background/scene-03.png",
+    "production": "not_started",
+    "artAcceptance": "not_reviewed",
+    "unityValidation": "not_started",
+    "variants": [
+      {
+        "id": "scene-03::default",
+        "state": "default",
+        "outputPath": "delivery/scenes/loading/background.png",
+        "production": "not_started",
+        "artAcceptance": "not_reviewed",
+        "unityValidation": "not_started",
+        "actualCanvas": null,
+        "sha256": null,
+        "generationRecord": null
+      }
+    ],
+    "directions": [],
+    "actions": [],
+    "gaps": [
+      "待实际制作",
+      "待逐项美术验收",
+      "待Unity下一阶段接入验证"
+    ]
+  },
+  "currentRow": {
+    "id": "scene-03",
+    "name": "加载纸鹤云海",
+    "system": "scenes/display",
+    "category": "scene-background",
+    "entityId": null,
+    "basis": "project_design_assumption",
+    "evidence": [
+      "docs/gameplay-research.md",
+      "config/content-scope.json"
+    ],
+    "quantity": 1,
+    "usage": "展示背景无烘焙动态文案，Logo独立叠放；教学图是节点选择图，不是可行走世界地图。",
+    "specification": {
+      "requestedCanvas": [
+        1920,
+        1080
+      ],
+      "actualNativeCanvas": null,
+      "format": "PNG",
+      "colorSpace": "sRGB",
+      "alphaRequired": false,
+      "noUpscaleClaim": true,
+      "unitySpriteType": "Single",
+      "pivotNormalized": [
+        0.5,
+        0.5
+      ],
+      "ppuSuggested": 100,
+      "filterSuggested": "Bilinear",
+      "wrapSuggested": "Clamp",
+      "mipmapsSuggested": false,
+      "nineSliceBorderLBRTPixels": null
+    },
+    "sourceDesignPath": null,
+    "formalOutputPath": "delivery/scenes/loading/background.png",
+    "previewPath": "previews/scene-background/scene-03.png",
+    "production": "in_progress",
+    "artAcceptance": "not_reviewed",
+    "unityValidation": "not_started",
+    "variants": [
+      {
+        "id": "scene-03::default",
+        "state": "default",
+        "outputPath": "delivery/scenes/loading/background.png",
+        "production": "in_progress",
+        "artAcceptance": "not_reviewed",
+        "unityValidation": "not_started",
+        "actualCanvas": [
+          1920,
+          1080
+        ],
+        "sha256": "f88c8e0eab6037afa2d3b971a96efaff8f2cdce8e8554e935bd71c670806a7a9",
+        "generationRecord": null,
+        "actualOutputPath": "delivery/scenes/loading/candidates/background-native-tiles-v2.png",
+        "mode": "RGB",
+        "processingRecord": "delivery/scenes/loading/candidates/background-native-tiles-v2.png.processing.json",
+        "candidateReviewReady": false,
+        "userVisualReviewPending": false,
+        "formalFileExists": false,
+        "qaEvidence": [
+          "qa/continuation-20261127/scene03-native-tiles/export-v2.json"
+        ]
+      }
+    ],
+    "directions": [],
+    "actions": [],
+    "gaps": [
+      "原生左右原画、一次真实AI修正及1:1全景在制包已保存；中央云纹接缝仍需修正，未交审就绪",
+      "1920输出由两块原生像素组成，不称为单张1920原生AI绘画；交付方式及视觉尚未确认",
+      "待Unity下一阶段接入验证"
+    ],
+    "candidateProduction": "needs_seam_repair_not_ready_for_user_review",
+    "candidateReviewReady": false,
+    "candidatePackage": {
+      "record": "records/continuation-20261127/scene03-native-tiles/export-v2.json",
+      "sha256": "2ed65b752243bbee9c2790e5ee116818de476a4bb6d3cc8e239d513b23938c88",
+      "file": "delivery/scenes/loading/candidates/background-native-tiles-v2.png",
+      "sha256Output": "f88c8e0eab6037afa2d3b971a96efaff8f2cdce8e8554e935bd71c670806a7a9",
+      "sourceLayout": "records/continuation-20261127/scene03-native-tiles/layout-v2.json",
+      "qaRecord": "qa/continuation-20261127/scene03-native-tiles/export-v2.json",
+      "referenceList": "records/continuation-20261127/scene03-native-tiles/export-reference-list-v2.md",
+      "readyForUserReview": false,
+      "single1920NativeImage": false
+    },
+    "actualOutputCanvas": [
+      1920,
+      1080
+    ]
+  },
+  "candidateRecord": "records/continuation-20261127/scene03-native-tiles/export-v2.json",
+  "candidateRecordSha256": "2ed65b752243bbee9c2790e5ee116818de476a4bb6d3cc8e239d513b23938c88",
+  "newAcceptances": 0,
+  "uiDependenciesStillUnaccepted": true,
+  "scope": "Only preserve current scene03 seam-repair work in inventory; not ready for a human review request."
+}

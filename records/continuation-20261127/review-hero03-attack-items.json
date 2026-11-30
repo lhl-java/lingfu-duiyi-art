@@ -1,0 +1,311 @@
+{
+  "recordedAt": "2026-11-30T08:10:17.187488+00:00",
+  "scope": "One independent hero03 attack complete action candidate; no shared review/acceptance mutation",
+  "actions": [
+    {
+      "id": "anim-hero-03-portrait-attack",
+      "entityId": "hero-03",
+      "entityName": "胡百草",
+      "actionId": "attack",
+      "name": "胡百草普通攻击",
+      "category": "character-action",
+      "manifest": "delivery/animations/hero-03/front3q/attack/animation.json",
+      "animation": "delivery/animations/hero-03/front3q/attack/animation.json",
+      "animationSha256": "8154564f2b54e307e309a3bc759a280068f481efa142156355419b91d5dd9788",
+      "file": "delivery/animations/hero-03/front3q/attack/atlas.png",
+      "sha256": "5a49db42903f097b3319c1c2d7dccc163af37010e6170d007e0ce584ee8fdb1c",
+      "qaRecord": "qa/continuation-20261127/hero-03-attack-candidate.json",
+      "contactSheet": "delivery/animations/hero-03/front3q/attack/previews/contact-light-dark.png",
+      "playbackPreview": "delivery/animations/hero-03/front3q/attack/previews/attack-light-512.gif",
+      "previews": [
+        "delivery/animations/hero-03/front3q/attack/previews/attack-light-512.gif",
+        "delivery/animations/hero-03/front3q/attack/previews/attack-light-128.gif",
+        "delivery/animations/hero-03/front3q/attack/previews/attack-dark-512.gif",
+        "delivery/animations/hero-03/front3q/attack/previews/attack-dark-128.gif",
+        "delivery/animations/hero-03/front3q/attack/previews/contact-light-dark.png",
+        "delivery/animations/hero-03/front3q/attack/previews/contact-128-light-dark.png",
+        "delivery/animations/hero-03/front3q/attack/previews/index.html"
+      ],
+      "referenceList": "records/continuation-20261127/hero-03-attack-native-reference-list.json",
+      "referenceListMarkdown": "records/continuation-20261127/hero-03-attack-native-reference-list.md",
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "events": [
+        {
+          "name": "hit",
+          "atMs": 240
+        }
+      ],
+      "loop": false,
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "unityValidation": "not_started",
+      "warnings": [
+        {
+          "id": "viewer_left_foot_support_drift",
+          "value": {
+            "supportXProxyRangeNativePx": [
+              340.5,
+              395.5
+            ],
+            "xSpanNativePx": 55,
+            "soleBottomYExclusiveRangeNativePx": [
+              1215,
+              1230
+            ],
+            "ySpanNativePx": 15,
+            "largestAbsXDeltaFromMasterNativePx": 52,
+            "largestAbsYDeltaFromMasterNativePx": 13
+          },
+          "threshold": "Intended fixed planted contact has0px drift; support proxies are advisory and do not establish an anatomy pass/fail.",
+          "files": [
+            "animations/hero-03/front3q/attack/source/frame-01-native-v1.png",
+            "animations/hero-03/front3q/attack/source/frame-02-native-v1.png",
+            "animations/hero-03/front3q/attack/source/frame-03-native-v1.png",
+            "animations/hero-03/front3q/attack/source/frame-04-native-v1.png",
+            "animations/hero-03/front3q/attack/source/frame-05-native-v1.png",
+            "animations/hero-03/front3q/attack/source/frame-06-native-v1.png"
+          ]
+        },
+        {
+          "id": "viewer_right_foot_support_drift",
+          "value": {
+            "supportXProxyRangeNativePx": [
+              816,
+              845.5
+            ],
+            "xSpanNativePx": 29.5,
+            "soleBottomYExclusiveRangeNativePx": [
+              1212,
+              1225
+            ],
+            "ySpanNativePx": 13,
+            "largestAbsXDeltaFromMasterNativePx": 32,
+            "largestAbsYDeltaFromMasterNativePx": 9
+          },
+          "threshold": "Intended fixed planted contact has0px drift; support proxies are advisory and do not establish an anatomy pass/fail.",
+          "files": [
+            "animations/hero-03/front3q/attack/source/frame-01-native-v1.png",
+            "animations/hero-03/front3q/attack/source/frame-02-native-v1.png",
+            "animations/hero-03/front3q/attack/source/frame-03-native-v1.png",
+            "animations/hero-03/front3q/attack/source/frame-04-native-v1.png",
+            "animations/hero-03/front3q/attack/source/frame-05-native-v1.png",
+            "animations/hero-03/front3q/attack/source/frame-06-native-v1.png"
+          ]
+        },
+        {
+          "id": "head_volume_and_prop_continuity_pending",
+          "value": "Visible lateral head sway, costume/prop redraw and apparent body/prop size variation; not measured as rigid-volume equality.",
+          "threshold": "User whole-action visual acceptance pending; no numerical volume approval claimed.",
+          "files": [
+            "qa/continuation-20261127/hero-03-attack-native-contact.png"
+          ]
+        },
+        {
+          "id": "expression_continuity_pending",
+          "value": "Focused open eyes in ready/strike alternate with narrowed smiling eyes in windup/follow/recovery.",
+          "threshold": "User original-speed review required to judge expression flicker.",
+          "files": [
+            "animations/hero-03/front3q/attack/source/frame-01-native-v1.png",
+            "animations/hero-03/front3q/attack/source/frame-02-native-v1.png",
+            "animations/hero-03/front3q/attack/source/frame-03-native-v1.png",
+            "animations/hero-03/front3q/attack/source/frame-04-native-v1.png"
+          ]
+        },
+        {
+          "id": "color_encoding_unverified",
+          "frame": 1,
+          "value": "no sRGB chunk or ICC profile",
+          "threshold": "source color encoding should be documented",
+          "files": [
+            "animations/hero-03/front3q/attack/source/frame-01-native-v1.png"
+          ]
+        },
+        {
+          "id": "low_alpha_edge_pixels_retained",
+          "frame": 1,
+          "value": {
+            "nonzeroAlphaBBox": [
+              0,
+              19,
+              1253,
+              1238
+            ],
+            "visibleMargins": [
+              138,
+              21,
+              197,
+              24
+            ],
+            "alpha1To8Pixels": 26362
+          },
+          "threshold": "no visible alpha>8 within4px of edge; raw lower alpha is preserved",
+          "files": [
+            "animations/hero-03/front3q/attack/source/frame-01-native-v1.png"
+          ]
+        },
+        {
+          "id": "color_encoding_unverified",
+          "frame": 2,
+          "value": "no sRGB chunk or ICC profile",
+          "threshold": "source color encoding should be documented",
+          "files": [
+            "animations/hero-03/front3q/attack/source/frame-02-native-v1.png"
+          ]
+        },
+        {
+          "id": "low_alpha_edge_pixels_retained",
+          "frame": 2,
+          "value": {
+            "nonzeroAlphaBBox": [
+              0,
+              18,
+              1206,
+              1229
+            ],
+            "visibleMargins": [
+              107,
+              27,
+              140,
+              30
+            ],
+            "alpha1To8Pixels": 25418
+          },
+          "threshold": "no visible alpha>8 within4px of edge; raw lower alpha is preserved",
+          "files": [
+            "animations/hero-03/front3q/attack/source/frame-02-native-v1.png"
+          ]
+        },
+        {
+          "id": "color_encoding_unverified",
+          "frame": 3,
+          "value": "no sRGB chunk or ICC profile",
+          "threshold": "source color encoding should be documented",
+          "files": [
+            "animations/hero-03/front3q/attack/source/frame-03-native-v1.png"
+          ]
+        },
+        {
+          "id": "low_alpha_edge_pixels_retained",
+          "frame": 3,
+          "value": {
+            "nonzeroAlphaBBox": [
+              0,
+              18,
+              1238,
+              1222
+            ],
+            "visibleMargins": [
+              69,
+              26,
+              123,
+              37
+            ],
+            "alpha1To8Pixels": 29416
+          },
+          "threshold": "no visible alpha>8 within4px of edge; raw lower alpha is preserved",
+          "files": [
+            "animations/hero-03/front3q/attack/source/frame-03-native-v1.png"
+          ]
+        },
+        {
+          "id": "color_encoding_unverified",
+          "frame": 4,
+          "value": "no sRGB chunk or ICC profile",
+          "threshold": "source color encoding should be documented",
+          "files": [
+            "animations/hero-03/front3q/attack/source/frame-04-native-v1.png"
+          ]
+        },
+        {
+          "id": "low_alpha_edge_pixels_retained",
+          "frame": 4,
+          "value": {
+            "nonzeroAlphaBBox": [
+              0,
+              19,
+              1190,
+              1236
+            ],
+            "visibleMargins": [
+              97,
+              24,
+              85,
+              27
+            ],
+            "alpha1To8Pixels": 29497
+          },
+          "threshold": "no visible alpha>8 within4px of edge; raw lower alpha is preserved",
+          "files": [
+            "animations/hero-03/front3q/attack/source/frame-04-native-v1.png"
+          ]
+        },
+        {
+          "id": "color_encoding_unverified",
+          "frame": 5,
+          "value": "no sRGB chunk or ICC profile",
+          "threshold": "source color encoding should be documented",
+          "files": [
+            "animations/hero-03/front3q/attack/source/frame-05-native-v1.png"
+          ]
+        },
+        {
+          "id": "color_encoding_unverified",
+          "frame": 6,
+          "value": "no sRGB chunk or ICC profile",
+          "threshold": "source color encoding should be documented",
+          "files": [
+            "animations/hero-03/front3q/attack/source/frame-06-native-v1.png"
+          ]
+        },
+        {
+          "id": "low_alpha_edge_pixels_retained",
+          "frame": 6,
+          "value": {
+            "nonzeroAlphaBBox": [
+              0,
+              16,
+              1236,
+              1223
+            ],
+            "visibleMargins": [
+              223,
+              18,
+              201,
+              36
+            ],
+            "alpha1To8Pixels": 25161
+          },
+          "threshold": "no visible alpha>8 within4px of edge; raw lower alpha is preserved",
+          "files": [
+            "animations/hero-03/front3q/attack/source/frame-06-native-v1.png"
+          ]
+        },
+        {
+          "id": "atlas_filtering_unverified",
+          "value": "16px gaps and8px outer padding; no extrusion",
+          "threshold": "Unity filtering/compression and runtime import verification pending",
+          "files": [
+            "delivery/animations/hero-03/front3q/attack/atlas.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "newAcceptedActions": 0,
+  "allGameArtComplete": false,
+  "unityValidation": "not_started"
+}

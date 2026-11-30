@@ -1,0 +1,435 @@
+{
+  "recordedAt": "2026-11-30T08:24:56.864955+00:00",
+  "entityId": "collectible-f01-minion-02",
+  "actionId": "attack",
+  "motionSource": "direct_ai_drawn_2d_keyframes",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "completeIndependentSourceCount": 6,
+  "confirmedSuccessfulSourceGenerationCount": 6,
+  "networkFailures": 0,
+  "networkRetries": 0,
+  "extraEdits": 0,
+  "manifest": "delivery/animations/collectible-f01-minion-02/front3q/attack/animation.json",
+  "manifestSHA256": "bd89134879785f3a86b5af83cbd9ff46bb31619b1e987ee6e8464f29f4e2913d",
+  "contractSnapshot": {
+    "kind": "oneshot",
+    "targetDurationMs": 640,
+    "targetFrames": 6,
+    "events": [
+      {
+        "name": "hit",
+        "atMs": 240
+      }
+    ],
+    "motion": "直接绘制6帧准备、蓄力、攻击发力、跟随、回收、归位，保持镜头和持械侧；飞行弹道另交付"
+  },
+  "acceptedReferenceEvidence": [
+    "records/user-reviews/20261128/collectible-f01-minion-02-master.json",
+    "records/user-reviews/20261128/anim-collectible-f01-minion-02-portrait-idle.json",
+    "records/user-reviews/20261130/anim-collectible-f01-minion-02-portrait-hurt.json"
+  ],
+  "sourceToOutputTransform": {
+    "sourceScale": 1,
+    "uniformOffset": [
+      45,
+      45
+    ],
+    "alphaCleanup": "only alpha<=8 set to0 in derived deliverables",
+    "perFrameFitting": false,
+    "perFrameTranslation": false,
+    "sourceBytesUnchanged": true
+  },
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "prepare",
+      "source": {
+        "path": "animations/collectible-f01-minion-02/front3q/attack/source/frame-01-v1.png",
+        "sha256": "15befd68da11e2dce57f32c9e823b41de149223a369006a0910ef66c2f50aab8",
+        "generationRecord": "animations/collectible-f01-minion-02/front3q/attack/source/frame-01-v1.png.generation.json",
+        "generationRecordSha256": "c9bd0deeec97a2425879dcc13d750fe8918fcacd3e54a3d05f3648710190ffc5",
+        "phase": "prepare",
+        "sourcePixelSha256": "342bfddb0c870948dab3c240e67c44288651383ab4a1abe8e750118de47c5108",
+        "cleanedSourcePixelSha256": "613f8a87d0848caa9f46c0067dde3a32c0688a8dfbdae9118fb30b1ce87493a0",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          87,
+          26,
+          1095,
+          1235
+        ],
+        "visibleMarginsLTRBPixels": [
+          87,
+          26,
+          159,
+          19
+        ],
+        "alphaCleanupChangedPixelCount": 56217,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "prompt": "prompts/continuation-20261127/qingzhu-attack/frame-01-prepare-v1.txt",
+      "promptSha256": "63fdb5f4444e962202fa6962d71885409b28f6f4e17cf965049c0507e5394464",
+      "references": [
+        {
+          "path": "art/characters/collectible-f01-minion-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+          "sha256": "5b7ebb92755cebaf6bbe7a7bd38fe6daed5bb1e5c752e0ec069f3f30c94024f0",
+          "role": "用户已验收原生母图；身份、道家Q版比例、青绿竹纹玉白金饰服装、双手握剑次序、剑与竹帽的权威",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/idle/source/frame-01-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "sha256": "9f4d490c7bb5d91a4af1a4c8057bfb7741081e45f2686df0b5f0f3e89e19785e",
+          "role": "用户已验收待机动作的真实第1帧；同角色脸部、全身尺寸、基准站姿和画布机位连续性",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-04-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-04-v1.png",
+          "sha256": "0517fb0094219eaefd161dbbaffedcd1fc09c513c25565d7fda001857820f1ee",
+          "role": "用户已验收受击动作的真实归位帧；同角色恢复架势、普通银剑材质与持剑侧连续性",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ]
+    },
+    {
+      "frame": 2,
+      "phase": "windup",
+      "source": {
+        "path": "animations/collectible-f01-minion-02/front3q/attack/source/frame-02-v1.png",
+        "sha256": "2b93ce77c5eb63df3f2f7c47556d78fae64b1adc629e3db20de37a407806f057",
+        "generationRecord": "animations/collectible-f01-minion-02/front3q/attack/source/frame-02-v1.png.generation.json",
+        "generationRecordSha256": "1204decc34e12851659825eda3fecc7b7cd626248663c1189a23a8defefb884d",
+        "phase": "windup",
+        "sourcePixelSha256": "70626415606e4d67bc0a5f5eed5c0af3c766da526a7c8e85216c7f0f9ba24949",
+        "cleanedSourcePixelSha256": "f633987aeb7c59b5df808d42e26a59fa24dc5933f508b76cb2747f0e89f79e36",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          125,
+          17,
+          1186,
+          1242
+        ],
+        "visibleMarginsLTRBPixels": [
+          125,
+          17,
+          68,
+          12
+        ],
+        "alphaCleanupChangedPixelCount": 57150,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "prompt": "prompts/continuation-20261127/qingzhu-attack/frame-02-windup-v1.txt",
+      "promptSha256": "dfc402ce29c6674e4cfe64e79fdcdfcca702512879f194dd681d1944383aabf5",
+      "references": [
+        {
+          "path": "art/characters/collectible-f01-minion-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+          "sha256": "5b7ebb92755cebaf6bbe7a7bd38fe6daed5bb1e5c752e0ec069f3f30c94024f0",
+          "role": "用户已验收原生母图；身份、道家Q版比例、青绿竹纹玉白金饰服装、双手握剑次序、剑与竹帽的权威",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/idle/source/frame-01-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "sha256": "9f4d490c7bb5d91a4af1a4c8057bfb7741081e45f2686df0b5f0f3e89e19785e",
+          "role": "用户已验收待机动作的真实第1帧；同角色脸部、全身尺寸、基准站姿和画布机位连续性",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-04-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-04-v1.png",
+          "sha256": "0517fb0094219eaefd161dbbaffedcd1fc09c513c25565d7fda001857820f1ee",
+          "role": "用户已验收受击动作的真实归位帧；同角色恢复架势、普通银剑材质与持剑侧连续性",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ]
+    },
+    {
+      "frame": 3,
+      "phase": "strike",
+      "source": {
+        "path": "animations/collectible-f01-minion-02/front3q/attack/source/frame-03-v1.png",
+        "sha256": "818ece7b3b91cd03db9d025f01ef095730611b095ee4a13fa138328d0d354626",
+        "generationRecord": "animations/collectible-f01-minion-02/front3q/attack/source/frame-03-v1.png.generation.json",
+        "generationRecordSha256": "23ecddb276d5114be2b7a1104953b831373cd8186f778456e4ff88978837020a",
+        "phase": "strike",
+        "sourcePixelSha256": "958d639a228f79dd916ebd0b74e9908cde724221c98091b7b1a29678129ef1c6",
+        "cleanedSourcePixelSha256": "9ecf0f2d2580a01047b7e9d0a8e1291a09bd9ad99c5cafa028c42370088e37af",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          118,
+          19,
+          1201,
+          1244
+        ],
+        "visibleMarginsLTRBPixels": [
+          118,
+          19,
+          53,
+          10
+        ],
+        "alphaCleanupChangedPixelCount": 60337,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "prompt": "prompts/continuation-20261127/qingzhu-attack/frame-03-strike-v1.txt",
+      "promptSha256": "29e2198f5d8b5b370533d51fe708c20fa5e1c5182542de68312c10b6cd053c02",
+      "references": [
+        {
+          "path": "art/characters/collectible-f01-minion-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+          "sha256": "5b7ebb92755cebaf6bbe7a7bd38fe6daed5bb1e5c752e0ec069f3f30c94024f0",
+          "role": "用户已验收原生母图；身份、道家Q版比例、青绿竹纹玉白金饰服装、双手握剑次序、剑与竹帽的权威",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/idle/source/frame-01-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "sha256": "9f4d490c7bb5d91a4af1a4c8057bfb7741081e45f2686df0b5f0f3e89e19785e",
+          "role": "用户已验收待机动作的真实第1帧；同角色脸部、全身尺寸、基准站姿和画布机位连续性",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-04-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-04-v1.png",
+          "sha256": "0517fb0094219eaefd161dbbaffedcd1fc09c513c25565d7fda001857820f1ee",
+          "role": "用户已验收受击动作的真实归位帧；同角色恢复架势、普通银剑材质与持剑侧连续性",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ]
+    },
+    {
+      "frame": 4,
+      "phase": "followthrough",
+      "source": {
+        "path": "animations/collectible-f01-minion-02/front3q/attack/source/frame-04-v1.png",
+        "sha256": "21921901a49a40142a33499ec1cd121ece055c2bd2f488f7ae7cb6fa36e8eac5",
+        "generationRecord": "animations/collectible-f01-minion-02/front3q/attack/source/frame-04-v1.png.generation.json",
+        "generationRecordSha256": "7cc292c0961499361ac93779944cf82cef95087adccfdf18cc73323ea574fffc",
+        "phase": "followthrough",
+        "sourcePixelSha256": "fcc35ac072c039fdead5ac3aff6a938c4f31645c074cf19a1ff31ea1c5143866",
+        "cleanedSourcePixelSha256": "15533079e3e07c7e65f563f3dcfc49892abd77e2527532be44c79b920ce9f162",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          104,
+          25,
+          1202,
+          1238
+        ],
+        "visibleMarginsLTRBPixels": [
+          104,
+          25,
+          52,
+          16
+        ],
+        "alphaCleanupChangedPixelCount": 152015,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "prompt": "prompts/continuation-20261127/qingzhu-attack/frame-04-followthrough-v1.txt",
+      "promptSha256": "744a8c0d20886f57d0761044a72991b14f4b252c080139940d1794f3bbd77474",
+      "references": [
+        {
+          "path": "art/characters/collectible-f01-minion-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+          "sha256": "5b7ebb92755cebaf6bbe7a7bd38fe6daed5bb1e5c752e0ec069f3f30c94024f0",
+          "role": "用户已验收原生母图；身份、道家Q版比例、青绿竹纹玉白金饰服装、双手握剑次序、剑与竹帽的权威",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/idle/source/frame-01-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "sha256": "9f4d490c7bb5d91a4af1a4c8057bfb7741081e45f2686df0b5f0f3e89e19785e",
+          "role": "用户已验收待机动作的真实第1帧；同角色脸部、全身尺寸、基准站姿和画布机位连续性",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-04-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-04-v1.png",
+          "sha256": "0517fb0094219eaefd161dbbaffedcd1fc09c513c25565d7fda001857820f1ee",
+          "role": "用户已验收受击动作的真实归位帧；同角色恢复架势、普通银剑材质与持剑侧连续性",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ]
+    },
+    {
+      "frame": 5,
+      "phase": "recover",
+      "source": {
+        "path": "animations/collectible-f01-minion-02/front3q/attack/source/frame-05-v1.png",
+        "sha256": "045c7dd5cba4fd897f9e77fb135ee049843eaad49dc20dc4a04fc95826aa81bc",
+        "generationRecord": "animations/collectible-f01-minion-02/front3q/attack/source/frame-05-v1.png.generation.json",
+        "generationRecordSha256": "9ae00f64873d0860f60652c8fd4aad79e78a8c1af22c643bc0fe8bc88b329cf2",
+        "phase": "recover",
+        "sourcePixelSha256": "d42a1b863cfe1c7b6b3d770f6c73ec0cd6d3dd55ffb5b3260a18de7bd0c4977c",
+        "cleanedSourcePixelSha256": "5cd212388a225355001c2b14799bacaf4d1e60e2fadfaa6b84f0a7b9ae3cb251",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          163,
+          22,
+          1188,
+          1244
+        ],
+        "visibleMarginsLTRBPixels": [
+          163,
+          22,
+          66,
+          10
+        ],
+        "alphaCleanupChangedPixelCount": 54957,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "prompt": "prompts/continuation-20261127/qingzhu-attack/frame-05-recover-v1.txt",
+      "promptSha256": "0a9a27e93682a9e9fafb6f429b86eba5cd51780f6cd439a4c984c8f845833889",
+      "references": [
+        {
+          "path": "art/characters/collectible-f01-minion-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+          "sha256": "5b7ebb92755cebaf6bbe7a7bd38fe6daed5bb1e5c752e0ec069f3f30c94024f0",
+          "role": "用户已验收原生母图；身份、道家Q版比例、青绿竹纹玉白金饰服装、双手握剑次序、剑与竹帽的权威",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/idle/source/frame-01-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "sha256": "9f4d490c7bb5d91a4af1a4c8057bfb7741081e45f2686df0b5f0f3e89e19785e",
+          "role": "用户已验收待机动作的真实第1帧；同角色脸部、全身尺寸、基准站姿和画布机位连续性",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-04-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-04-v1.png",
+          "sha256": "0517fb0094219eaefd161dbbaffedcd1fc09c513c25565d7fda001857820f1ee",
+          "role": "用户已验收受击动作的真实归位帧；同角色恢复架势、普通银剑材质与持剑侧连续性",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ]
+    },
+    {
+      "frame": 6,
+      "phase": "return_guard",
+      "source": {
+        "path": "animations/collectible-f01-minion-02/front3q/attack/source/frame-06-v1.png",
+        "sha256": "f1c2b7a7ce81aebd2b5d3ffb621230df7c5cb8271cc7a499e65eefbde860b15c",
+        "generationRecord": "animations/collectible-f01-minion-02/front3q/attack/source/frame-06-v1.png.generation.json",
+        "generationRecordSha256": "6fc8c6304f783f23511cdfac84c731c12f426b8454715f47a65221750dff1aa3",
+        "phase": "return_guard",
+        "sourcePixelSha256": "5cadc4228102afc854830005a45917458563aa723158f7684a43163ae4605e43",
+        "cleanedSourcePixelSha256": "704617df1e46cbca66928f4f5e9f5432db9232b78eb38dedd03ff72eaaee1e30",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          111,
+          22,
+          1139,
+          1244
+        ],
+        "visibleMarginsLTRBPixels": [
+          111,
+          22,
+          115,
+          10
+        ],
+        "alphaCleanupChangedPixelCount": 47891,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "prompt": "prompts/continuation-20261127/qingzhu-attack/frame-06-return_guard-v1.txt",
+      "promptSha256": "d586dec87ee0e64fd70166868d54d9875345bb988750cd64974195a891d9488b",
+      "references": [
+        {
+          "path": "art/characters/collectible-f01-minion-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+          "sha256": "5b7ebb92755cebaf6bbe7a7bd38fe6daed5bb1e5c752e0ec069f3f30c94024f0",
+          "role": "用户已验收原生母图；身份、道家Q版比例、青绿竹纹玉白金饰服装、双手握剑次序、剑与竹帽的权威",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/idle/source/frame-01-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "sha256": "9f4d490c7bb5d91a4af1a4c8057bfb7741081e45f2686df0b5f0f3e89e19785e",
+          "role": "用户已验收待机动作的真实第1帧；同角色脸部、全身尺寸、基准站姿和画布机位连续性",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-04-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-04-v1.png",
+          "sha256": "0517fb0094219eaefd161dbbaffedcd1fc09c513c25565d7fda001857820f1ee",
+          "role": "用户已验收受击动作的真实归位帧；同角色恢复架势、普通银剑材质与持剑侧连续性",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ]
+    }
+  ],
+  "qa": "qa/continuation-20261127/qingzhu-attack-candidate.json",
+  "referenceList": "records/continuation-20261127/qingzhu-attack-actual-reference-inputs-v1.md",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false
+}
