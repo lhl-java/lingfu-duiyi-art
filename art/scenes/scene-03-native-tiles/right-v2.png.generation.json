@@ -1,0 +1,91 @@
+{
+  "schema": "lingfu-duiyi.scene03-native-tile-generation.v2",
+  "assetId": "scene-03",
+  "side": "right",
+  "preparedAt": "2026-11-30T08:09:42.594161+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "art_source": "host_image",
+  "intent": "edit",
+  "prompt": "prompts/continuation-20261127/scene03-native-tiles/right-v2.txt",
+  "promptSha256": "9fc20cea603941b9237581666907a1c726f08acb6e2ef7b322703697447ea12e",
+  "submittedParameters": {
+    "prompt": "Use case: compositing\nAsset type: original Daoist Q-version card game 灵符对弈, scene-03 paper-crane cloud-sea RIGHT native background tile.\nPrimary request: edit Image 1 into a revised RIGHT tile, a single full-bleed opaque square native 1254x1254 painting. Repair the cloud boundary continuity, keeping the existing polished soft hand-painted jade/ivory/gold Daoist Q-version style. Do not output the panorama or the reference strip.\nInput images: Image 1 is the right-v1 EDIT TARGET. Image 2 is the actual full LEFT source for boundary/color continuation only. Image 3 is an exact 512x1080 native crop from Image 2: source [704,87,1216,1167]. Image 3 has NO captions or frame. Its x256 vertical line is the real panorama join; its right half x256..511 is the naturally painted continuation that is currently missing at the join.\nExact layout: final left source remains cropped [0,87,960,1167]. The revised RIGHT output will be cropped [147,87,1107,1167] and placed at panorama x960. Therefore the edited right source pixel column x147,y87..1166 must continue the fixed left source column x959,y87..1166. Do not match left x1107 and do not shift the cloud horizon vertically.\nTargeted repair: repaint only the left-side region of Image 1, especially source x0..500. At revised right source x147..402,y87..1166, use Image 3's right-half cloud shapes, pale jade sky values, warm ivory cloud values, flowing tendrils and contour tangents at the same vertical positions. Continue these smoothly into Image 1 by x500..650. At the join there must be no hard vertical tonal stripe, cloud lobe suddenly beginning, clipped upper drifting cloud, or sudden lower-cloud density jump. Follow the actual natural continuation in Image 3 instead of inventing new cloud banks at the seam.\nPreserve: the existing right tile's broad quiet mint sky, warm ivory cloud sea, pale jade shadows and honey-gold light from upper-left; distant tiny rounded mountain at the far-right lower edge. Keep the rest of its right-side composition and scale as close as possible.\nExclude: NO paper crane in this right tile, no copied left-side mountains or flowers, no people, no architecture, no cards, no UI, no text/digits/labels/logo/watermark, no frame, no panels, no contact sheet. Do not reproduce the narrow reference strip as the whole output. No Three Kingdoms 11 material.\nTechnical: request exactly1254x1254 native opaque RGB PNG. Paint across full square; no crop guides or blank padding. Do not enlarge or blur pixels. The two-source panorama remains a candidate, not a claim of one native1920 image.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\scenes\\scene-03-native-tiles\\right-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\art\\scenes\\scene-03-native-tiles\\left-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\scene03-seam-context-native-v2.png"
+    ],
+    "transparent_background": false
+  },
+  "references": [
+    {
+      "path": "art/scenes/scene-03-native-tiles/right-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\scene-03-native-tiles\\right-v1.png",
+      "sha256": "2dd4a76c468196e9152e4847d7ed20fa599c59cfceb950370d1309004473a79a",
+      "role": "Edit target: actual unapproved right-v1 source. Repair only its left-side cloud seam; preserve its calm Daoist Q-version environment direction and far-right composition.",
+      "inputImageIndex": 1,
+      "actuallyViewedBeforeThisCall": true,
+      "viewEvidence": "tools.view_image opened exact input before the builtin right-v2 invocation",
+      "approval": "candidate_not_user_approved"
+    },
+    {
+      "path": "art/scenes/scene-03-native-tiles/left-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\scene-03-native-tiles\\left-v1.png",
+      "sha256": "37ebacce6da536d221796429af3f509b7bece3166f1ecab140a293ac7ad2a239",
+      "role": "Actual left-v1 source. Fixed final left crop [0,87,960,1167]. Boundary is source x959 at y87..1166; do not duplicate its crane or left mountains.",
+      "inputImageIndex": 2,
+      "actuallyViewedBeforeThisCall": true,
+      "viewEvidence": "tools.view_image opened exact input before the builtin right-v2 invocation",
+      "approval": "candidate_not_user_approved"
+    },
+    {
+      "path": "references/art/continuation-20261127/scene03-seam-context-native-v2.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\scene03-seam-context-native-v2.png",
+      "sha256": "2081755c4e44b94e99fe31f3ee2f8e4092402c5d6bdf7172fbe507017921fef0",
+      "role": "Exact native crop of left-v1 [704,87,1216,1167], no scaling. x256 is the panorama join. Right half x256..511 shows natural desired continuation beyond left source x959; transfer cloud tangents/value structure to edited right source x147..402 at y87..1166. Reference only, not output artwork.",
+      "inputImageIndex": 3,
+      "actuallyViewedBeforeThisCall": true,
+      "viewEvidence": "tools.view_image opened exact input before the builtin right-v2 invocation",
+      "approval": "candidate_not_user_approved"
+    }
+  ],
+  "requestedNativeSize": [
+    1254,
+    1254
+  ],
+  "actualModel": null,
+  "actualQuality": null,
+  "actualSizeSelectorAvailable": false,
+  "plannedCropHalfOpen": [
+    147,
+    87,
+    1107,
+    1167
+  ],
+  "nativeSourceScale": 1,
+  "status": "needs_seam_repair_not_ready_for_user_review",
+  "userReviewConfirmed": false,
+  "wholeGameComplete": false,
+  "file": "art/scenes/scene-03-native-tiles/right-v2.png",
+  "sha256": "9fce3521304357260413bb1fc6dfba1081c76792ae357ac9eda8105989dcdb34",
+  "nativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "alphaExtrema": null,
+  "isOpaque": true,
+  "recordedAt": "2026-11-30T08:10:56.852566+00:00",
+  "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b78-6690-7a00-b4d1-90b3603980b2\\exec-fab6933d-12f9-48e7-8569-e4fe5d250a28.png",
+  "hostOriginalPreserved": true,
+  "sourceByteCopy": true,
+  "sourceManipulation": "none; original native bytes copied",
+  "imageMetadataKeys": [],
+  "receipt": "records/continuation-20261127/scene03-native-tiles/right-v2-tool-receipt.json",
+  "requestedNativeFrameConforms": true,
+  "plannedCropFitsActualNative": true,
+  "single1920NativeImage": false,
+  "visualReviewRecord": "qa/continuation-20261127/scene03-native-tiles/export-v2.json",
+  "visualReviewDisposition": "Partial middle-cloud improvement, upper/lower seam unresolved; no quality retry."
+}
