@@ -1,0 +1,752 @@
+{
+  "id": "anim-hero-02-portrait-attack",
+  "entityId": "hero-02",
+  "entityName": "苏小铃",
+  "actionId": "attack",
+  "recordedAt": "2026-11-30T05:43:56.828409+00:00",
+  "animation": "delivery/animations/hero-02/front3q/attack/animation.json",
+  "animationSha256": "9bf9d5a2a67d42186351c0079e29c485bf8535ab45dcc16f34a40f2c036315fd",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "status": "accepted",
+  "userReviewConfirmed": true,
+  "internalChecksOnly": true,
+  "sourceCount": 6,
+  "frameCount": 6,
+  "durationsMs": [
+    100,
+    140,
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 640,
+  "events": [
+    {
+      "name": "hit",
+      "atMs": 240
+    }
+  ],
+  "contactSheet": "delivery/animations/hero-02/front3q/attack/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/hero-02/front3q/attack/previews/attack-light-512.gif",
+  "previews": [
+    "delivery/animations/hero-02/front3q/attack/previews/attack-light-512.gif",
+    "delivery/animations/hero-02/front3q/attack/previews/attack-light-128.gif",
+    "delivery/animations/hero-02/front3q/attack/previews/attack-dark-512.gif",
+    "delivery/animations/hero-02/front3q/attack/previews/attack-dark-128.gif",
+    "delivery/animations/hero-02/front3q/attack/previews/contact-light-dark.png",
+    "delivery/animations/hero-02/front3q/attack/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/hero-02/front3q/attack/previews/attack-light-512.gif",
+      "sha256": "d19799963e52eb5cc5f2d54d36c005f74b4cb6a15760bc3a6dd9355cec13d411",
+      "canvas": [
+        512,
+        512
+      ],
+      "frames": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/hero-02/front3q/attack/previews/attack-light-128.gif",
+      "sha256": "82ee7e86ff58032f65605b485fbcef6cf47f7a6254d45dd5dfa32d21eedc68ce",
+      "canvas": [
+        128,
+        128
+      ],
+      "frames": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/hero-02/front3q/attack/previews/attack-dark-512.gif",
+      "sha256": "ed8bb9e8cd036e2f14d0c7290202e2418eaed4afffc09e6ec5ad23eacedc3186",
+      "canvas": [
+        512,
+        512
+      ],
+      "frames": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/hero-02/front3q/attack/previews/attack-dark-128.gif",
+      "sha256": "8d0881a55b25756430e06aa6ddbe7ad65c36cb43bc34cbad10c740dca59b9bb0",
+      "canvas": [
+        128,
+        128
+      ],
+      "frames": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "registrationObservation": "qa/continuation-20261127/hero-02-attack-registration.json",
+  "perFrameActualInputs": [
+    {
+      "frame": 1,
+      "phase": "ready",
+      "source": {
+        "path": "animations/hero-02/front3q/attack/source/frame-01-v1.png",
+        "sha256": "dd316c537360043cd9863471d2d7928f3575411d79178004b94f9bc8d607f16b",
+        "generationRecord": "animations/hero-02/front3q/attack/source/frame-01-v1.png.generation.json",
+        "generationRecordSha256": "b5bb2cef0bd013f6eb75356adc8cb7140b2b12d901dbed0ac4c926ccf54d7d53",
+        "phase": "ready",
+        "sourcePixelSha256": "49c4931917071770967934f103434310a47e961bf136311b29956ded91d60622",
+        "cleanedSourcePixelSha256": "7f15d988059b02a2a2d629404a7733f6c36fc603e46671601e41dc0acf6dc294",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          236,
+          67,
+          1162,
+          1217
+        ],
+        "visibleMarginsLTRBPixels": [
+          236,
+          67,
+          92,
+          37
+        ],
+        "alphaCleanupChangedPixelCount": 32556,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "prompt": "prompts/continuation-20261127/hero-02-attack/frame-01-ready-v1.txt",
+      "promptSha256": "5c24c9202aaae631ae82faa99ec7b3900247dc77c6e423715900bf7f4d7ccecf",
+      "references": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-02\\master.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "sha256": "47062cf459fb7638b1d5d4bf499b15bf34ce9b497355ddbb35d21621a61cf907",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "delivery/cards/art/collectible-neutral-relic-02.png",
+          "role": "accepted neutral weapon 桃木如意 equipment design; physical melee weapon, not cast FX",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\collectible-neutral-relic-02.png",
+          "sha256": "ad670ee75c0f40c82eeb7c060ccc79f42b77b537f26a62df708adb140ed0dfc6",
+          "inputImageIndex": 5,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ]
+    },
+    {
+      "frame": 2,
+      "phase": "windup",
+      "source": {
+        "path": "animations/hero-02/front3q/attack/source/frame-02-v1.png",
+        "sha256": "636503b6b678b35fa8c2e74bc69d33a68e0ba16deb315e4b60bc5ce8701641b2",
+        "generationRecord": "animations/hero-02/front3q/attack/source/frame-02-v1.png.generation.json",
+        "generationRecordSha256": "bb2ce73f3dc8a546f7708177176c8e4d65600c7cf56ed70b233233b3814c1b9c",
+        "phase": "windup",
+        "sourcePixelSha256": "f6adebf4a63fb7cdf21015a1da5bd07bdf304dac4cc74b8d5f0fde8497603b9e",
+        "cleanedSourcePixelSha256": "4ab8d68f8ebdf00a09cacfad5681acfda05bfe254b3bc24123717157a37092d8",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          96,
+          68,
+          1163,
+          1224
+        ],
+        "visibleMarginsLTRBPixels": [
+          96,
+          68,
+          91,
+          30
+        ],
+        "alphaCleanupChangedPixelCount": 47195,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "prompt": "prompts/continuation-20261127/hero-02-attack/frame-02-windup-v1.txt",
+      "promptSha256": "8cdfbb8a0b0c2f8d49d55bc31938b630e01e24656a605bd8c7812acee7cf2616",
+      "references": [
+        {
+          "path": "delivery/characters/hero-02/master.png",
+          "role": "accepted hero02 identity, exact asymmetric talisman hand and costume",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-02\\master.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+          "role": "accepted hero02 full-body idle camera, physical scale and feet baseline",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\idle\\source\\frame-01-v1.png",
+          "sha256": "47062cf459fb7638b1d5d4bf499b15bf34ce9b497355ddbb35d21621a61cf907",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "references/art/mail-ui.png",
+          "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "references/art/team-ui.png",
+          "role": "binding rounded Daoist chibi cloth, jade and ornament finish",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+          "inputImageIndex": 4,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "delivery/cards/art/collectible-neutral-relic-02.png",
+          "role": "accepted neutral weapon 桃木如意 equipment design; physical melee weapon, not cast FX",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\collectible-neutral-relic-02.png",
+          "sha256": "ad670ee75c0f40c82eeb7c060ccc79f42b77b537f26a62df708adb140ed0dfc6",
+          "inputImageIndex": 5,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ]
+    },
+    {
+      "frame": 3,
+      "phase": "impact",
+      "source": {
+        "path": "animations/hero-02/front3q/attack/source/frame-03-v1.png",
+        "sha256": "2620ad60e7f3e48d81111f225706b0a29991340d4a00076dee6bdaa2b1f95d65",
+        "generationRecord": "animations/hero-02/front3q/attack/source/frame-03-v1.png.generation.json",
+        "generationRecordSha256": "20120400003ac3b8edce005cfb25c57b6cddcd5bf72deaedaff6eec1f9646924",
+        "phase": "impact",
+        "sourcePixelSha256": "c76dc09c94a565b17886fc7898f87f37494aae407186f0ded6cef37d0daae009",
+        "cleanedSourcePixelSha256": "d8bcdd3bb1f90167b1343e5867fca42aec42be20de06414ac9e7e31143dac0cb",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          22,
+          62,
+          1237,
+          1215
+        ],
+        "visibleMarginsLTRBPixels": [
+          22,
+          62,
+          17,
+          39
+        ],
+        "alphaCleanupChangedPixelCount": 39384,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "prompt": "prompts/continuation-20261127/hero-02-attack/frame-03-impact-v2.txt",
+      "promptSha256": "a39b836b4981d440f0d202be2d626afd1e820749694e8f37da6ff6cf0f332c83",
+      "references": [
+        {
+          "path": "art/characters/hero-02-master-v1.png",
+          "role": "approved native hero02 identity, asymmetrical talisman hand, Daoist chibi anatomy and material authority",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "observationEvidence": "All four inputs actually opened with tools.view_image in the two immediately preceding exec calls before this frame's builtin call."
+        },
+        {
+          "path": "animations/hero-02/front3q/attack/source/frame-01-v1.png",
+          "role": "actual attack ready pose; equipped ruyi shape/scale, two-talisman ownership and whole-canvas registration continuity",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\attack\\source\\frame-01-v1.png",
+          "sha256": "dd316c537360043cd9863471d2d7928f3575411d79178004b94f9bc8d607f16b",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "observationEvidence": "All four inputs actually opened with tools.view_image in the two immediately preceding exec calls before this frame's builtin call."
+        },
+        {
+          "path": "animations/hero-02/front3q/attack/source/frame-02-v1.png",
+          "role": "actual attack windup pose; equipped same-hand ruyi and two-talisman continuity with real anatomical action",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\attack\\source\\frame-02-v1.png",
+          "sha256": "636503b6b678b35fa8c2e74bc69d33a68e0ba16deb315e4b60bc5ce8701641b2",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "observationEvidence": "All four inputs actually opened with tools.view_image in the two immediately preceding exec calls before this frame's builtin call."
+        },
+        {
+          "path": "delivery/cards/art/collectible-neutral-relic-02.png",
+          "role": "accepted peach-wood ruyi object shape/material only; ignore all scene clouds, rays and background",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\collectible-neutral-relic-02.png",
+          "sha256": "ad670ee75c0f40c82eeb7c060ccc79f42b77b537f26a62df708adb140ed0dfc6",
+          "inputImageIndex": 4,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "observationEvidence": "All four inputs actually opened with tools.view_image in the two immediately preceding exec calls before this frame's builtin call."
+        }
+      ]
+    },
+    {
+      "frame": 4,
+      "phase": "followthrough",
+      "source": {
+        "path": "animations/hero-02/front3q/attack/source/frame-04-v1.png",
+        "sha256": "684df01c6746d1c7834b2fdfa31f235b263f0bfbd760cb314bc68aad648fafbe",
+        "generationRecord": "animations/hero-02/front3q/attack/source/frame-04-v1.png.generation.json",
+        "generationRecordSha256": "13e312768b64b3d2d5ec020b3f814d0ebfb2957718f54524c7a20e0ebd0c73e7",
+        "phase": "followthrough",
+        "sourcePixelSha256": "7f6790662c607d6269ddf94abef760f2064dc336c2c5ac63a830354a78f1e6b3",
+        "cleanedSourcePixelSha256": "32c1506dba66ab58678eb1f9a9f27648285e5c5ee630dbc479c5c0c2ce377149",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          36,
+          44,
+          1231,
+          1226
+        ],
+        "visibleMarginsLTRBPixels": [
+          36,
+          44,
+          23,
+          28
+        ],
+        "alphaCleanupChangedPixelCount": 33744,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "prompt": "prompts/continuation-20261127/hero-02-attack/frame-04-followthrough-v2.txt",
+      "promptSha256": "51e08562c87588c4f74c33653b7a322472ab9dafaad29791b425f4bd8a118a56",
+      "references": [
+        {
+          "path": "art/characters/hero-02-master-v1.png",
+          "role": "approved native hero02 identity, asymmetrical talisman hand, Daoist chibi anatomy and material authority",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "observationEvidence": "All four inputs actually opened with tools.view_image in the two immediately preceding exec calls before this frame's builtin call."
+        },
+        {
+          "path": "animations/hero-02/front3q/attack/source/frame-01-v1.png",
+          "role": "actual attack ready pose; equipped ruyi shape/scale, two-talisman ownership and whole-canvas registration continuity",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\attack\\source\\frame-01-v1.png",
+          "sha256": "dd316c537360043cd9863471d2d7928f3575411d79178004b94f9bc8d607f16b",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "observationEvidence": "All four inputs actually opened with tools.view_image in the two immediately preceding exec calls before this frame's builtin call."
+        },
+        {
+          "path": "animations/hero-02/front3q/attack/source/frame-02-v1.png",
+          "role": "actual attack windup pose; equipped same-hand ruyi and two-talisman continuity with real anatomical action",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\attack\\source\\frame-02-v1.png",
+          "sha256": "636503b6b678b35fa8c2e74bc69d33a68e0ba16deb315e4b60bc5ce8701641b2",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "observationEvidence": "All four inputs actually opened with tools.view_image in the two immediately preceding exec calls before this frame's builtin call."
+        },
+        {
+          "path": "delivery/cards/art/collectible-neutral-relic-02.png",
+          "role": "accepted peach-wood ruyi object shape/material only; ignore all scene clouds, rays and background",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\collectible-neutral-relic-02.png",
+          "sha256": "ad670ee75c0f40c82eeb7c060ccc79f42b77b537f26a62df708adb140ed0dfc6",
+          "inputImageIndex": 4,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "observationEvidence": "All four inputs actually opened with tools.view_image in the two immediately preceding exec calls before this frame's builtin call."
+        }
+      ]
+    },
+    {
+      "frame": 5,
+      "phase": "recover",
+      "source": {
+        "path": "animations/hero-02/front3q/attack/source/frame-05-v1.png",
+        "sha256": "2a8a209159c20f166c8353b786a46b75aca82f5a53e2fa2a6a27459913330706",
+        "generationRecord": "animations/hero-02/front3q/attack/source/frame-05-v1.png.generation.json",
+        "generationRecordSha256": "3815fbd5558eeeaa5518c62c03d46e4bf5b9d531f1d0adde230d0e4ee22137ef",
+        "phase": "recover",
+        "sourcePixelSha256": "b3c05c8c9b08575d138b31aea38eac21ca264ef190a529c10405f2c08e98bc3f",
+        "cleanedSourcePixelSha256": "fc912bb6dc9453309fe6f263e39245854de20675ad4568a8c06564edf5c556db",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          182,
+          66,
+          1131,
+          1217
+        ],
+        "visibleMarginsLTRBPixels": [
+          182,
+          66,
+          123,
+          37
+        ],
+        "alphaCleanupChangedPixelCount": 45230,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "prompt": "prompts/continuation-20261127/hero-02-attack/frame-05-recover-v2.txt",
+      "promptSha256": "440bcf02fc72b76bac5bce5103bd2bf9dcd97745c416f81f63f3e1fcac1d413a",
+      "references": [
+        {
+          "path": "art/characters/hero-02-master-v1.png",
+          "role": "approved native hero02 identity, asymmetrical talisman hand, Daoist chibi anatomy and material authority",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "observationEvidence": "All four inputs actually opened with tools.view_image in the two immediately preceding exec calls before this frame's builtin call."
+        },
+        {
+          "path": "animations/hero-02/front3q/attack/source/frame-01-v1.png",
+          "role": "actual attack ready pose; equipped ruyi shape/scale, two-talisman ownership and whole-canvas registration continuity",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\attack\\source\\frame-01-v1.png",
+          "sha256": "dd316c537360043cd9863471d2d7928f3575411d79178004b94f9bc8d607f16b",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "observationEvidence": "All four inputs actually opened with tools.view_image in the two immediately preceding exec calls before this frame's builtin call."
+        },
+        {
+          "path": "animations/hero-02/front3q/attack/source/frame-02-v1.png",
+          "role": "actual attack windup pose; equipped same-hand ruyi and two-talisman continuity with real anatomical action",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\attack\\source\\frame-02-v1.png",
+          "sha256": "636503b6b678b35fa8c2e74bc69d33a68e0ba16deb315e4b60bc5ce8701641b2",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "observationEvidence": "All four inputs actually opened with tools.view_image in the two immediately preceding exec calls before this frame's builtin call."
+        },
+        {
+          "path": "delivery/cards/art/collectible-neutral-relic-02.png",
+          "role": "accepted peach-wood ruyi object shape/material only; ignore all scene clouds, rays and background",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\collectible-neutral-relic-02.png",
+          "sha256": "ad670ee75c0f40c82eeb7c060ccc79f42b77b537f26a62df708adb140ed0dfc6",
+          "inputImageIndex": 4,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "observationEvidence": "All four inputs actually opened with tools.view_image in the two immediately preceding exec calls before this frame's builtin call."
+        }
+      ]
+    },
+    {
+      "frame": 6,
+      "phase": "guard",
+      "source": {
+        "path": "animations/hero-02/front3q/attack/source/frame-06-v1.png",
+        "sha256": "9464f16a11cfe46adf125504242c70e3075ed8a5d7c92ea1eafb20597d6e9977",
+        "generationRecord": "animations/hero-02/front3q/attack/source/frame-06-v1.png.generation.json",
+        "generationRecordSha256": "692b7e33639874ff76c20dcad5b6e24f814241f5675fbc5ab21c5ff1b317ae04",
+        "phase": "guard",
+        "sourcePixelSha256": "9712527d8906dc5d9ce96313ebcbd2543c27d2518362ee599750fa57fd775dc4",
+        "cleanedSourcePixelSha256": "fc3caa48484e3b580cfbb9100b4c508c280b022f8621bd498ae051c8a3cf888d",
+        "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": true,
+        "visibleAlphaAbove8BBox": [
+          148,
+          52,
+          1133,
+          1219
+        ],
+        "visibleMarginsLTRBPixels": [
+          148,
+          52,
+          121,
+          35
+        ],
+        "alphaCleanupChangedPixelCount": 43107,
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "prompt": "prompts/continuation-20261127/hero-02-attack/frame-06-guard-v2.txt",
+      "promptSha256": "ebb6743bf1fe4494c3c60d7bf1cf6d426b79a807c73371d599580e9194555769",
+      "references": [
+        {
+          "path": "art/characters/hero-02-master-v1.png",
+          "role": "approved native hero02 identity, asymmetrical talisman hand, Daoist chibi anatomy and material authority",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "observationEvidence": "All four inputs actually opened with tools.view_image in the two immediately preceding exec calls before this frame's builtin call."
+        },
+        {
+          "path": "animations/hero-02/front3q/attack/source/frame-01-v1.png",
+          "role": "actual attack ready pose; equipped ruyi shape/scale, two-talisman ownership and whole-canvas registration continuity",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\attack\\source\\frame-01-v1.png",
+          "sha256": "dd316c537360043cd9863471d2d7928f3575411d79178004b94f9bc8d607f16b",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "observationEvidence": "All four inputs actually opened with tools.view_image in the two immediately preceding exec calls before this frame's builtin call."
+        },
+        {
+          "path": "animations/hero-02/front3q/attack/source/frame-02-v1.png",
+          "role": "actual attack windup pose; equipped same-hand ruyi and two-talisman continuity with real anatomical action",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\attack\\source\\frame-02-v1.png",
+          "sha256": "636503b6b678b35fa8c2e74bc69d33a68e0ba16deb315e4b60bc5ce8701641b2",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "observationEvidence": "All four inputs actually opened with tools.view_image in the two immediately preceding exec calls before this frame's builtin call."
+        },
+        {
+          "path": "delivery/cards/art/collectible-neutral-relic-02.png",
+          "role": "accepted peach-wood ruyi object shape/material only; ignore all scene clouds, rays and background",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\collectible-neutral-relic-02.png",
+          "sha256": "ad670ee75c0f40c82eeb7c060ccc79f42b77b537f26a62df708adb140ed0dfc6",
+          "inputImageIndex": 4,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "observationEvidence": "All four inputs actually opened with tools.view_image in the two immediately preceding exec calls before this frame's builtin call."
+        }
+      ]
+    }
+  ],
+  "technicalChecks": {
+    "sixRealGenerationRecords": true,
+    "sixDistinctSourceHashes": true,
+    "sixDistinctDecodedFramePixels": true,
+    "perFrameReferencesAndPromptsHashVerified": true,
+    "allFrames1254SourceAnd1344Output": true,
+    "scaleOneUniformPadding45": true,
+    "noPerFrameTranslation": true,
+    "noPerFrameBBoxFit": true,
+    "atlasSlicesByteIdentical": true,
+    "allFourGifsHaveExactDurations": true,
+    "sourceDecodedPixelSHA256Verified": true,
+    "sourcePixelsExceptDeclaredAlphaLE8Preserved": true,
+    "reopenedDeliveryPngPixelsVerified": true,
+    "approvedNativeOrPaddedIdentityInputActuallyAttached": true,
+    "legacy01And02ReferencesPreserved": true,
+    "newFramesFourActualInputsVerified": true,
+    "nativeVisibleSilhouetteMinimum4pxMargin": true,
+    "reviewHTMLLinksExist": true
+  },
+  "verifiedHTMLLinkCount": 24,
+  "warnings": [
+    {
+      "id": "source_color_profile_unverified",
+      "frame": 1,
+      "file": "animations/hero-02/front3q/attack/source/frame-01-v1.png",
+      "detail": "Source has no recorded ICC or sRGB chunk; color encoding remains unverified."
+    },
+    {
+      "id": "faint_native_edge_alpha",
+      "frame": 1,
+      "file": "animations/hero-02/front3q/attack/source/frame-01-v1.png",
+      "detail": "Raw alpha touches a native edge; source remains unchanged and delivered alpha<=8 is cleared."
+    },
+    {
+      "id": "source_color_profile_unverified",
+      "frame": 2,
+      "file": "animations/hero-02/front3q/attack/source/frame-02-v1.png",
+      "detail": "Source has no recorded ICC or sRGB chunk; color encoding remains unverified."
+    },
+    {
+      "id": "faint_native_edge_alpha",
+      "frame": 2,
+      "file": "animations/hero-02/front3q/attack/source/frame-02-v1.png",
+      "detail": "Raw alpha touches a native edge; source remains unchanged and delivered alpha<=8 is cleared."
+    },
+    {
+      "id": "source_color_profile_unverified",
+      "frame": 3,
+      "file": "animations/hero-02/front3q/attack/source/frame-03-v1.png",
+      "detail": "Source has no recorded ICC or sRGB chunk; color encoding remains unverified."
+    },
+    {
+      "id": "source_color_profile_unverified",
+      "frame": 4,
+      "file": "animations/hero-02/front3q/attack/source/frame-04-v1.png",
+      "detail": "Source has no recorded ICC or sRGB chunk; color encoding remains unverified."
+    },
+    {
+      "id": "faint_native_edge_alpha",
+      "frame": 4,
+      "file": "animations/hero-02/front3q/attack/source/frame-04-v1.png",
+      "detail": "Raw alpha touches a native edge; source remains unchanged and delivered alpha<=8 is cleared."
+    },
+    {
+      "id": "source_color_profile_unverified",
+      "frame": 5,
+      "file": "animations/hero-02/front3q/attack/source/frame-05-v1.png",
+      "detail": "Source has no recorded ICC or sRGB chunk; color encoding remains unverified."
+    },
+    {
+      "id": "faint_native_edge_alpha",
+      "frame": 5,
+      "file": "animations/hero-02/front3q/attack/source/frame-05-v1.png",
+      "detail": "Raw alpha touches a native edge; source remains unchanged and delivered alpha<=8 is cleared."
+    },
+    {
+      "id": "source_color_profile_unverified",
+      "frame": 6,
+      "file": "animations/hero-02/front3q/attack/source/frame-06-v1.png",
+      "detail": "Source has no recorded ICC or sRGB chunk; color encoding remains unverified."
+    },
+    {
+      "id": "faint_native_edge_alpha",
+      "frame": 6,
+      "file": "animations/hero-02/front3q/attack/source/frame-06-v1.png",
+      "detail": "Raw alpha touches a native edge; source remains unchanged and delivered alpha<=8 is cleared."
+    },
+    {
+      "id": "manual_attack_root_pending_user_review",
+      "detail": "Suggested root source[605,1210]/output[650,1255] comes from current attack ready/recover/guard support observations; compared with same-entity idle/enter only, not copied or applied as an image snap. Manual sole uncertainty12px; Unity unverified."
+    },
+    {
+      "id": "attack_wide_stance_and_foot_travel_pending_user_review",
+      "frames": [
+        2,
+        3,
+        4
+      ],
+      "detail": "Manual viewer-left sole estimates move from ready x410 to windup350, impact180 and followthrough225; impact/followthrough are about230/185px left of ready. All displacement is preserved and requires actual640ms weight-transfer/foot-drift judgment."
+    },
+    {
+      "id": "attack_torso_travel_pending_user_review",
+      "frames": [
+        2,
+        3,
+        4
+      ],
+      "detail": "Manual jade-waist-clasp torso proxy goes from ready(678,721) to windup(785,760), impact(500,763), followthrough(537,747); large horizontal travel may read as a strike or unwanted body drift. No scale/translation conceals this."
+    },
+    {
+      "id": "attack_requested24px_clearance_not_fully_met",
+      "frames": [
+        3,
+        4
+      ],
+      "detail": "Native alpha>8 margins are frame03[22,62,17,39] and frame04[36,44,23,28]; some lateral margins are below requested24px. Complete artwork remains inside and is neither cropped nor shrunk."
+    },
+    {
+      "id": "attack_six_keypose_playback_pending_user_review",
+      "detail": "Six independent drawings with100/140/70/90/100/140ms and hit@240ms remain a candidate. Static observations and technical checks do not grant user art acceptance or runtime correctness."
+    }
+  ],
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "都通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "remaining": [
+    "Whole-action human visual approval",
+    "Unity import and runtime behavior"
+  ],
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "unityValidation": "not_started",
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "都通过",
+    "evidence": "records/user-reviews/20261130/anim-hero-02-portrait-attack.json",
+    "evidenceSha256": "23888b2bbc9af8f0779627e794b9a6b5ff178bc5de70595a9e656de4f61752c4",
+    "observedAt": "2026-11-30T06:07:12.637300+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-02/front3q/attack/atlas.png",
+      "sha256": "db65e2c65f0233d9048c4c5cf283f0ff216a7866e01ccc693b5e8d0d4f20e2a2"
+    },
+    "reviewedSequenceSha256": "f8b61a91b678a7b9da35f511fd60d90d18cc56b00097b4c80a5c3639600c15ca",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": "Technical packaging only. Identity, actual pose redrawing, hand/weapon side, feet/scale, alpha and real-speed playback still require the user's visual review. No GUI or browser automation performed.",
+  "warningsRecordedBeforeUserApproval": true
+}

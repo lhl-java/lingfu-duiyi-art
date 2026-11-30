@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "assetId": "master-classic-sanguo-guanyu",
+  "entityId": "classic-sanguo-guanyu",
+  "name": "关羽",
+  "scopeGroupId": "classic-literature-01",
+  "recordedAt": "2026-11-30T05:23:02.360644+00:00",
+  "status": "technical_checked_candidate_pending_user_review",
+  "artAcceptance": "in_review",
+  "userVisualReviewStatus": "pending",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-guanyu-processing.json",
+  "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-guanyu-source-link.json",
+  "originalPackageManifest": "classic-expansion-20261129/guanyu-master-v1/package-manifest.json",
+  "originalPackageManifestSha256": "dd4f3845146f0dbc8a75f2c65e7d8eb9375de962bc28ab5a99579703a83ad561",
+  "originalQaRecord": "classic-expansion-20261129/guanyu-master-v1/qa.json",
+  "originalQaRecordSha256": "4546751d5aec1cad4b187999e5f2a55848a1dc3cd7940f3a887a0b27877fcf0f",
+  "candidate": {
+    "file": "classic-expansion-20261129/guanyu-master-v1/master.png",
+    "sha256": "3a2a5956bb7a0385e836c1ada72660de7fba2dd00541944dfd0136a1a57608bc",
+    "source": "classic-expansion-20261129/guanyu-master-v1/source.png",
+    "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-guanyu-source-link.json",
+    "sourceNativeSize": [
+      1254,
+      1254
+    ],
+    "canvas": [
+      1344,
+      1344
+    ]
+  },
+  "technicalChecks": {
+    "packageManifestFilesChecked": 17,
+    "sourceMode": "RGBA",
+    "sourceNativeSize": [
+      1254,
+      1254
+    ],
+    "canvas": [
+      1344,
+      1344
+    ],
+    "sourceOffset": [
+      45,
+      45
+    ],
+    "sourceScale": 1,
+    "upscaled": false,
+    "alphaCleanupApplied": false,
+    "nativePixelsPreserved": true,
+    "rgbaTransparentPaddingVerified": true,
+    "promptInvocationReferenceChainChecked": true,
+    "generationInvocationCount": 1,
+    "previewsChecked": 2
+  },
+  "warnings": [
+    "Source contains neither declared sRGB chunk nor ICC; sRGB encoding remains unverified.",
+    "Native nonzero alpha touches an outer edge; inspect faint residue. No alpha cleanup was applied."
+  ],
+  "inheritedAssistantVisualObservations": {
+    "recordedAt": "2026-11-30T04:42:24.642461+00:00",
+    "reviewerType": "assistant_observations_only",
+    "method": "Actually viewed built-in generated native source presentation, padded native 1344px master, 512px and 256px light/dark composites with view_image; source pixel identity verified independently.",
+    "observed": [
+      "Broad copper-red face, long black moustache/beard, green headwrap and Daoist cloud-pattern robe remain recognizable as Guan Yu.",
+      "Single complete crescent polearm has a connected blade, dragon socket, continuous shaft and end cap; grip and belt hand are readable.",
+      "Both boots and all weapon tips are inside the padded canvas. Compact large head and soft silk/jade/warm-gold rendering match the input family.",
+      "512px and 256px light/dark previews preserve face/beard/weapon silhouette without a baked background or base."
+    ],
+    "limitations": [
+      "Tiny near-zero-alpha specks are preserved in the native source and derivative, including near the top/edges; no alpha cleanup or manual repair was performed.",
+      "Source has no declared ICC or sRGB chunk. Source actual model/quality are unknown.",
+      "No user visual acceptance, engine preview, portrait crop, animation, atlas, or action registration is complete."
+    ],
+    "sourceDirectViewNote": "A direct native source view rendered abnormally dark in one tool presentation; the generator native presentation, padded master direct view and pixel-identical PIL composites show the artwork. Original source bytes were kept unchanged.",
+    "grantsVisualAcceptance": false
+  },
+  "inheritedObservationScope": "Copied from original package QA; not a new visual review or acceptance.",
+  "noNewGeneration": true,
+  "computerUseUsed": false,
+  "scope": "Technical file/hash/padding/provenance checks only; no new visual opinion or user art acceptance.",
+  "allGameArtComplete": false
+}

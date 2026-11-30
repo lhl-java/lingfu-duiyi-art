@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "assetId": "master-classic-xiyou-tangsanzang",
+  "entityId": "classic-xiyou-tangsanzang",
+  "name": "唐僧",
+  "scopeGroupId": "classic-literature-01",
+  "recordedAt": "2026-11-30T05:23:02.390378+00:00",
+  "status": "technical_checked_candidate_pending_user_review",
+  "artAcceptance": "in_review",
+  "userVisualReviewStatus": "pending",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-tangsanzang-processing.json",
+  "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-tangsanzang-source-link.json",
+  "originalPackageManifest": "classic-expansion-20261129/tangsanzang-master-v1/package-manifest.json",
+  "originalPackageManifestSha256": "ab44cf4268f73be1d6791b04d5856db4d18ebce051a367e05ead86e9be7ac56a",
+  "originalQaRecord": "classic-expansion-20261129/tangsanzang-master-v1/qa.json",
+  "originalQaRecordSha256": "339d57690dd702df9904124ba9d56af414265e8a807e9caedb93fa80e7aee06a",
+  "candidate": {
+    "file": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
+    "sha256": "0b944a82e0c1d7658d5c4c873d084f69bd774d1d9630d2f01070d2ad04ab72df",
+    "source": "classic-expansion-20261129/tangsanzang-master-v1/source.png",
+    "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-tangsanzang-source-link.json",
+    "sourceNativeSize": [
+      1254,
+      1254
+    ],
+    "canvas": [
+      1344,
+      1344
+    ]
+  },
+  "technicalChecks": {
+    "packageManifestFilesChecked": 25,
+    "sourceMode": "RGBA",
+    "sourceNativeSize": [
+      1254,
+      1254
+    ],
+    "canvas": [
+      1344,
+      1344
+    ],
+    "sourceOffset": [
+      45,
+      45
+    ],
+    "sourceScale": 1,
+    "upscaled": false,
+    "alphaCleanupApplied": false,
+    "nativePixelsPreserved": true,
+    "rgbaTransparentPaddingVerified": true,
+    "promptInvocationReferenceChainChecked": true,
+    "generationInvocationCount": 2,
+    "previewsChecked": 2
+  },
+  "warnings": [
+    "Source contains neither declared sRGB chunk nor ICC; sRGB encoding remains unverified.",
+    "Native nonzero alpha touches an outer edge; inspect faint residue. No alpha cleanup was applied."
+  ],
+  "inheritedAssistantVisualObservations": {
+    "recordedAt": "2026-11-30T05:05:06.303663+00:00",
+    "reviewerType": "assistant_observations_only",
+    "method": "Actually viewed each built-in generated native presentation, each padded native 1344px master and its 512px and 256px light/dark composites with view_image; source pixel identity verified independently.",
+    "observed": [
+      "Gentle clean-shaven youthful face, five-panel Buddhist lotus crown, diagonally draped red-gold kashaya, ivory monastic robe and ringed staff preserve Buddhist identity.",
+      "One targeted AI edit removed the broad pale halo behind the head; initial source-v1.png, prompt, references and full receipt are retained separately.",
+      "Staff shaft/head/rings, both shoes, crown ties, greeting hand and prayer beads remain present; 512px and 256px light/dark previews retain the clean scholarly monk silhouette.",
+      "At native scale small pale areas near the left crown tie/shoulder still need user close review; do not treat technical alpha measurements as visual acceptance or final cutout approval."
+    ],
+    "limitations": [
+      "Native low-alpha edge pixels are preserved without cleanup. Nonzero-alpha and alpha>8 visible-contour bounds are separately measured.",
+      "No declared ICC or sRGB chunk; color space remains unverified. Actual tool model/quality are unknown.",
+      "No user visual acceptance, engine preview, portrait crop, animation, atlas or action registration has been completed."
+    ],
+    "grantsVisualAcceptance": false
+  },
+  "inheritedObservationScope": "Copied from original package QA; not a new visual review or acceptance.",
+  "noNewGeneration": true,
+  "computerUseUsed": false,
+  "scope": "Technical file/hash/padding/provenance checks only; no new visual opinion or user art acceptance.",
+  "allGameArtComplete": false
+}
