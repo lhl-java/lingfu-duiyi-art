@@ -1,0 +1,159 @@
+{
+  "entityId": "classic-sanguo-zhugeliang",
+  "name": "诸葛亮",
+  "recordedAt": "2026-11-30T04:51:02.863818+00:00",
+  "status": "pending_user_review",
+  "artAcceptance": "pending_user_review",
+  "allGameArtComplete": false,
+  "technicalChecks": {
+    "sourcePngDecodable": true,
+    "nativeSize": [
+      1254,
+      1254
+    ],
+    "sourceMode": "RGBA",
+    "trueVariableAlpha": true,
+    "sourceByteIdenticalToToolCache": true,
+    "masterSize": [
+      1344,
+      1344
+    ],
+    "paddingPixelsPerEdge": 45,
+    "masterCenterPixelsIdentical": true,
+    "sourceScale": 1,
+    "upscaled": false,
+    "alphaCleanupApplied": false,
+    "alpha": {
+      "thresholdExclusive": 0,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 898886,
+      "fullyOpaquePixels": 742,
+      "partiallyTransparentPixels": 672888,
+      "bboxLTRBExclusive": [
+        0,
+        29,
+        1240,
+        1230
+      ],
+      "marginsLTRBPixels": [
+        0,
+        29,
+        14,
+        24
+      ]
+    },
+    "masterAlpha": {
+      "thresholdExclusive": 0,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1132706,
+      "fullyOpaquePixels": 742,
+      "partiallyTransparentPixels": 672888,
+      "bboxLTRBExclusive": [
+        45,
+        74,
+        1285,
+        1275
+      ],
+      "marginsLTRBPixels": [
+        45,
+        74,
+        59,
+        69
+      ]
+    },
+    "masterVisibleAlphaAbove8": {
+      "thresholdExclusive": 8,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1132706,
+      "fullyOpaquePixels": 742,
+      "partiallyTransparentPixels": 672888,
+      "bboxLTRBExclusive": [
+        242,
+        83,
+        1130,
+        1261
+      ],
+      "marginsLTRBPixels": [
+        242,
+        83,
+        214,
+        83
+      ]
+    }
+  },
+  "referencesActuallyViewedAndSubmitted": [
+    {
+      "path": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-f02-minion-06\\master.png",
+      "purpose": "已验收墨眉判官：文士Q版眉眼、宽袖、软绘丝绸、玉饰与暖金细节；不复制官帽、印章、毛笔、面孔或身份。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the imagegen call.",
+      "sha256": "a02e7cb42a83c19fd0b5668090ee31fa11fc52ed62e092259382ab063afb9b16"
+    },
+    {
+      "path": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-01\\master.png",
+      "purpose": "已验收英雄：大头短身、玉绿象牙白材料、柔和衣褶和干净透明边；不复制脸、发式、剑或姿势。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the imagegen call.",
+      "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39"
+    }
+  ],
+  "assistantVisualObservations": {
+    "recordedAt": "2026-11-30T04:52:08.910762+00:00",
+    "reviewerType": "assistant_observations_only",
+    "method": "Actually viewed built-in generated native source presentation, padded native 1344px master and both 512px and 256px light/dark composites with view_image; source pixel identity verified independently.",
+    "observed": [
+      "Folded blue lun-jin headwrap, neat moustache and tapered chin beard, pale-blue/ivory broad sleeves and feather fan identify Zhuge Liang.",
+      "Single white-to-blue feather fan has a continuous handle and coherent grip; the face and beard remain visible. No copied official winged hat or seal.",
+      "Both pale-blue shoes and all cloth ties remain inside the padded canvas. Soft silk, restrained warm-gold cloud trim and jade belt fit the approved family.",
+      "512px and 256px light/dark previews preserve the headwrap and fan outlines and a calm scholarly identity distinct from armored warriors."
+    ],
+    "limitations": [
+      "Low-alpha edge pixels are preserved without cleanup; their nonzero bounding box is separate from the alpha>8 visible contour measurement.",
+      "No declared ICC or sRGB chunk; color space remains unverified. Actual tool model/quality are unknown.",
+      "No user visual acceptance, engine preview, portrait crop, animation, atlas or action registration has been completed."
+    ],
+    "grantsVisualAcceptance": false
+  },
+  "userVisualAcceptance": null,
+  "reviewChecklist": [
+    "Read source at native scale",
+    "Inspect light and dark previews at 512 and 256 pixels",
+    "Check folded blue scholar headwrap, neat moustache and tapered beard, feather fan, pale-blue/ivory broad sleeves",
+    "Check fingers, shaft connection, boots and all edge margins",
+    "Compare material/proportions against approved input references"
+  ],
+  "warnings": [
+    "Source contains neither declared sRGB chunk nor ICC; sRGB encoding remains unverified.",
+    "Native nonzero alpha touches an outer edge; inspect faint residue. No alpha cleanup was applied."
+  ],
+  "sharedIndexesModified": false,
+  "animationCreated": false,
+  "remaining": "User visual review, any requested revisions, separate portrait/action production and engine validation.",
+  "sourceChain": {
+    "source.png": "b8bc999cdce593c2c233d06af069e8efa92e87adb672a703e9fea995da417052",
+    "source.png.generation.json": "90e9b019fd27c1d9886f9e525f3b3afa7a78c55b556f13793fcaa50e5f4014cd",
+    "master.png": "ce107268f063d8761b7f3a291548f53cbf54b310de61ccab5d77fb1a3edd34f4",
+    "master.png.processing.json": "c8f5f70bda16ffa7f3af8806df80e705e0dcb0e722a48bf1fc186db250a60998",
+    "prompt.txt": "284a27155876e7c44ca48e30b88d85b2b93de8d2db8179b4ce2638a59a38ce9a",
+    "invocation.json": "6bbd629861bc8b6a59c909b13e7bb19739a0a69da259310d0962f0f95e92a931",
+    "generation-receipt.json": "d248da554edd78d093323be1c2d7568c8e8954d132016d0edd30f57a5032ffad",
+    "character-brief.json": "35c11532358659e3ab06636efc8711449a7a8c608941bb58317489ee623e6c61",
+    "references.json": "f1f565a1a42af6d348f240622a8769975e55927b389f0d80f252bda0e0087a0c",
+    "references.md": "fa92ea3ae4b5ec3c30708707c6b41286fe38f00e33922dcda8ce36eee516c89a",
+    "light-dark-512.png": "acc6070f01269beb1e9cd4daef74649969c1ffd898f5b52c406e1be022324939",
+    "light-dark-256.png": "8e65d90c8592c1ae42c5d06bc22b66db3fcb1e88c759a6f4375d2fa2cd6ed269"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "entityId": "classic-sanguo-zhugeliang",
+  "name": "诸葛亮",
+  "file": "source.png",
+  "sha256": "b8bc999cdce593c2c233d06af069e8efa92e87adb672a703e9fea995da417052",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityReason": "Host-managed; no actual model or quality disclosed",
+  "recordedAt": "2026-11-30T04:51:02.863818+00:00",
+  "exactGenerationTimeDisclosed": false,
+  "attempts": [
+    {
+      "attempt": 1,
+      "startedAt": "2026-11-30T04:49:34.785Z",
+      "completedAt": "2026-11-30T04:50:26.203Z",
+      "status": "succeeded",
+      "tool": "image_gen.imagegen",
+      "resultKeys": [
+        "image_url",
+        "output_hint"
+      ],
+      "route": "builtin",
+      "actualModel": null,
+      "actualQuality": null,
+      "disclosure": "Built-in tool did not expose actual model or quality.",
+      "output_hint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22abb-73c8-7973-b435-78397e909286 as C:\\Users\\luyua\\.codex\\generated_images\\01a22abb-73c8-7973-b435-78397e909286\\exec-43fc003f-edd0-431f-87ff-7f797ff891a1.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22abb-73c8-7973-b435-78397e909286\\exec-43fc003f-edd0-431f-87ff-7f797ff891a1.png",
+      "sourceCopy": "source.png",
+      "imageUrlEmbedded": false,
+      "fallbackUsed": false
+    }
+  ],
+  "submittedParameters": {
+    "prompt": "Use-case: stylized-concept.\nROLE/PURPOSE: Generate ONE original full-body static character master for the established Chinese Daoist chibi fantasy card game. A new original interpretation of a classical Three Kingdoms literary character; preserve the existing project's art family.\nRENDERING LOCK: Match the approved reference inputs' huge rounded head, compact short limbs, soft hand-painted 2D silk shading, ivory cloth, jade ornaments, restrained warm-gold cloud-scroll trim, clean delicate contours, warm upper-left illumination, tactile painting and polished game-art finish. About 2.8 heads tall. Character identity and signature clothing are new; do not duplicate reference identities or props.\nVIEW/FRAME: Full body, front three-quarter view, face toward viewer, centered and balanced grounded stance, both feet visible. Single isolated character only. Full headwear, clothing, hands, both boots and every part of the signature prop must remain complete, well inside the canvas with generous transparent margins, ideally at least 6% on all four edges.\nTECHNICAL OUTPUT: One square native image, ideally 1254 x 1254, truly transparent RGBA background. No scenery, ground, pedestal, circular base, cast-shadow plate, flat color fill or baked checkerboard. No collage or character sheet.\nEXCLUDE: all text, lettering, symbols that read as writing, labels, watermarks, logos, UI, border, cropped tips, extra limbs, malformed hands, floating prop pieces, extra weapons, realistic adult proportions, photo or hard-plastic 3D rendering. No imagery, costume, facial design or other styling from Romance of the Three Kingdoms XI / 三国志11; do not use that game as a reference. Use an original classical-literature Daoist Q-version interpretation.\n\nREFERENCE INPUT ROLES: Image 1 is approved collectible-f02-minion-06, the project scholar/judge master, used only for refined Q-version face rendering, broad soft silk sleeves, jade and warm-gold details. Image 2 is approved hero-01, used only for the existing rounded huge-head compact-body proportions and painterly fabric finish. These are style references, not edit targets. Do not copy the judge's official winged hat, round official seal, writing brush, facial identity or pose, and do not copy hero-01's sword.\nSUBJECT/IDENTITY: Zhuge Liang (诸葛亮), a calm intelligent adorable adult strategist, huge softly rounded head and compact 2.8-head-tall body. Gentle thoughtful almond eyes, elegant slender black brows, warm small smile, neat slim black moustache and a narrow short tapered chin beard, black hair neatly tucked away. An original dark blue soft folded silk lun-jin scholar headwrap / 纶巾, with folded panels and two restrained flowing fabric ties; no official winged hat, no military crown. Face is youthful in the same Q-version language but reads as a composed bearded adult.\nCOSTUME/DAOIST ADAPTATION: Pale cool blue and warm ivory layered Daoist scholar robes with jade-green trim, broad draping sleeves, restrained warm-gold cloud-scroll embroidery, a modest round jade belt buckle, simple pale-blue rounded cloth shoes. Elegant, clear and unarmored silhouette with soft folded fabric. Pale-blue/ivory are the dominant robe colors, jade and gold are accents; do not reuse dark-green warrior costume. Avoid excessive jewelry or ornate crown.\nSIGNATURE PROP/POSE: ONE fully visible hand-held white feather fan / 羽扇, made of a readable row of soft white-to-ivory feathers with pale-blue tips and a short dark wooden handle with simple jade fitting. Right hand securely grips the single handle at chest height, fan held just below and beside the face without obscuring eyes, moustache or chin beard. Other hand relaxed beneath a wide sleeve at waist height; no second prop. Calm balanced front-three-quarter standing pose, no spell effects, both shoes visible. Fan outline must read as feathers, not paper or a leaf.\nGAME-SCALE READ: At 256px, the folded blue scholar headwrap, slim moustache/chin beard, white feather fan and broad pale-blue sleeves remain clear, graceful and distinct from armored warriors, yet in the exact same rounded Daoist chibi rendering family.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-f02-minion-06\\master.png",
+      "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-01\\master.png"
+    ],
+    "transparent_background": true
+  },
+  "promptFile": "prompt.txt",
+  "referencesFile": "references.json",
+  "references": [
+    {
+      "path": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-f02-minion-06\\master.png",
+      "purpose": "已验收墨眉判官：文士Q版眉眼、宽袖、软绘丝绸、玉饰与暖金细节；不复制官帽、印章、毛笔、面孔或身份。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the imagegen call.",
+      "sha256": "a02e7cb42a83c19fd0b5668090ee31fa11fc52ed62e092259382ab063afb9b16"
+    },
+    {
+      "path": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-01\\master.png",
+      "purpose": "已验收英雄：大头短身、玉绿象牙白材料、柔和衣褶和干净透明边；不复制脸、发式、剑或姿势。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the imagegen call.",
+      "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39"
+    }
+  ],
+  "originalNativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "pngMetadataKeys": [],
+  "pngChunkNames": [
+    "IHDR",
+    "caBX",
+    "IDAT",
+    "IEND"
+  ],
+  "sourceByteIdenticalToToolOutput": true,
+  "embeddedProvenance": "Native source is kept byte-identical, including original PNG chunks. Padded derivative does not claim original credentials.",
+  "outputKind": "generated_original_static_character_master_candidate",
+  "artAcceptance": "pending_user_review",
+  "userReview": null,
+  "unityValidation": "not_started",
+  "inputRecordHashes": {
+    "prompt.txt": "284a27155876e7c44ca48e30b88d85b2b93de8d2db8179b4ce2638a59a38ce9a",
+    "invocation.json": "6bbd629861bc8b6a59c909b13e7bb19739a0a69da259310d0962f0f95e92a931",
+    "references.json": "f1f565a1a42af6d348f240622a8769975e55927b389f0d80f252bda0e0087a0c",
+    "references.md": "fa92ea3ae4b5ec3c30708707c6b41286fe38f00e33922dcda8ce36eee516c89a",
+    "generation-receipt.json": "d248da554edd78d093323be1c2d7568c8e8954d132016d0edd30f57a5032ffad",
+    "character-brief.json": "35c11532358659e3ab06636efc8711449a7a8c608941bb58317489ee623e6c61"
+  }
+}

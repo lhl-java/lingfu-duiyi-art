@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "entityId": "classic-xiyou-zhubajie",
+  "name": "猪八戒",
+  "file": "source.png",
+  "sha256": "a5fda772f0960cd2dc0bcda427fea2a5a9320a22c57a85fe2a61af1e4fce5055",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityReason": "Host-managed; no actual model or quality disclosed",
+  "recordedAt": "2026-11-30T05:02:32.835263+00:00",
+  "exactGenerationTimeDisclosed": false,
+  "attempts": [
+    {
+      "attempt": 1,
+      "startedAt": "2026-11-30T04:57:18.800Z",
+      "completedAt": "2026-11-30T04:58:09.682Z",
+      "status": "succeeded",
+      "tool": "image_gen.imagegen",
+      "resultKeys": [
+        "image_url",
+        "output_hint"
+      ],
+      "route": "builtin",
+      "actualModel": null,
+      "actualQuality": null,
+      "disclosure": "Built-in tool did not expose actual model or quality.",
+      "output_hint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22abb-73c8-7973-b435-78397e909286 as C:\\Users\\luyua\\.codex\\generated_images\\01a22abb-73c8-7973-b435-78397e909286\\exec-0ff4f104-c409-49ea-8864-ffb79e8be639.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22abb-73c8-7973-b435-78397e909286\\exec-0ff4f104-c409-49ea-8864-ffb79e8be639.png",
+      "sourceCopy": "source.png",
+      "imageUrlEmbedded": false,
+      "fallbackUsed": false
+    }
+  ],
+  "submittedParameters": {
+    "prompt": "Use-case: stylized-concept.\nPURPOSE: ONE original full-body static character master for the established Chinese Daoist-chibi fantasy game art collection, newly reinterpreting a classical Journey to the West literary figure. Match the project's art language while retaining this character's actual literary identity and occupation.\nART FAMILY: Huge rounded Q-version head, compact roughly 2.8-head-tall body, short limbs, expressive warm eyes, refined hand-painted 2D silk/fur/metal rendering, warm upper-left soft light, fine clean contour, softly modeled round shapes, jade accents, ivory cloth and controlled warm-gold decoration. Maintain the supplied approved project references' finish and level of detail, not their characters.\nVIEW AND OUTPUT: Full body, front three-quarter view, looking toward viewer, balanced standing pose, both feet visible. Single character only. One square image, ideally native 1254 x 1254, genuinely transparent RGBA. Keep ALL headwear, ears, tail when applicable, hands, clothing, both feet and every part of the held prop completely inside the frame with generous transparent safety margins, ideally 6% or more on all four sides.\nNO: scene, ground, pedestal, round base, ground shadow plate, flat background color, baked checkerboard, UI, border, text, labels, writing, logos, watermarks, collage, turnaround or character sheet. No extra limbs, extra props, cropped staff tips, disconnected weapon parts, duplicate hands or malformed grips. No photorealism, realistic adult proportions or hard-plastic 3D.\nORIGINALITY: Create an original interpretation from classical literature, never an existing film/animation/game character design. Do not use Romance of the Three Kingdoms XI / 三国志11, any other modern game-exclusive look, franchise skin or modern-game reference. No borrowed face, clothing layout or prop design from the input references.\n\nREFERENCE ROLES: Image 1 is approved collectible-neutral-minion-11, used only for the round-bellied Q-version animal volume, friendly eyes and cloth/jade/gold rendering. The new subject is a PIG, not a panda: no black eye patches, bear muzzle, bear ears or bamboo. Image 2 is approved collectible-f01-minion-11, used only for a compact round-bellied robed figure and broad soft sleeves/short boots. Do not copy that old man's human face, beard, staff, tea cup, basket, gourds or hat.\nCHARACTER: Zhu Bajie / 猪八戒, a lovable stout adult anthropomorphic pig pilgrim from classical Journey to the West. Huge rounded head, unmistakable broad soft PINK PIG SNOUT with two clear nostrils, two large floppy pink pig ears, plump rosy cheeks, small kindly warm brown eyes, a cheerful honest open smile, sparse short dark bristles, no human nose or large human beard. Very round belly and short sturdy limbs; a small tightly curled pig tail may peek out unobtrusively if it reads clearly.\nCLOTHING/IDENTITY: Loose charcoal-moss pilgrim robe with ivory broad inner cuffs, a plain dark soft rounded traveling cap with modest fabric ties, warm brown sash, restrained jade-green and warm-gold cloth edging, simple rounded dark cloth shoes. The robe opens modestly over a large smooth round pink belly above the fully covered trousers, friendly cartoon volume. This is a classic pig pilgrim, not a Daoist priest or modern character skin; avoid elaborate Daoist crown, armor, jewelry clusters or official symbols.\nPROP/POSE: ONE complete traditional nine-tooth rake / 九齿钉耙, a continuous medium-brown wooden handle connected to a simple bronze/iron transverse rake head with nine clearly spaced curved teeth. Hold upright at his side, one hand grips the shaft naturally, the other rests on the round belly. Full rake head, all teeth and lower handle must fit in frame. It is an agricultural rake, not a trident, mace, fork or spear. No text engraved on the prop. Both planted shoes visible.\nREADABILITY: At 256px, floppy pig ears, broad nostril snout, round belly and rake silhouette remain unmistakable. Gentle earthy charm and soft project painting, with controlled ivory/jade/gold accents tying the design to the existing family.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-neutral-minion-11\\master.png",
+      "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-f01-minion-11\\master.png"
+    ],
+    "transparent_background": true
+  },
+  "promptFile": "prompt.txt",
+  "referencesFile": "references.json",
+  "references": [
+    {
+      "path": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-neutral-minion-11\\master.png",
+      "purpose": "已验收太极小熊：圆头圆肚、厚实短肢、柔软拟人动物轮廓与布料玉金材质；不复制熊猫斑纹、竹子、太极挂饰或身份。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the imagegen call.",
+      "sha256": "760e6df0f465a7b4c7976f70885da88ca3d0315b7222f2d5783d4ede5dff0677"
+    },
+    {
+      "path": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-f01-minion-11\\master.png",
+      "purpose": "已验收藏锋老道：宽袍圆肚与短靴体量、柔软衣料、暖金点缀；不复制老者人脸、白须、背篓、茶杯、葫芦或拐杖。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the imagegen call.",
+      "sha256": "2ee5e6d94f205c71a8559d86e25055b42c4abd5d5e06ca4a6d5f97d2490cdedd"
+    }
+  ],
+  "originalNativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "pngMetadataKeys": [],
+  "pngChunkNames": [
+    "IHDR",
+    "caBX",
+    "IDAT",
+    "IEND"
+  ],
+  "sourceByteIdenticalToToolOutput": true,
+  "embeddedProvenance": "Native source is kept byte-identical, including original PNG chunks. Padded derivative does not claim original credentials.",
+  "outputKind": "generated_original_static_character_master_candidate",
+  "artAcceptance": "pending_user_review",
+  "userReview": null,
+  "unityValidation": "not_started",
+  "scopeGroupId": "classic-literature-01",
+  "inputRecordHashes": {
+    "prompt.txt": "421a15bf19d3405269d2e427713f51be76ff38bf8152b76bfac05e273501fdba",
+    "invocation.json": "6002116d63f3adc141daa08f1d0f125f2d3eeeb8b2d8d0d510e984a9fde68c21",
+    "references.json": "ff66a9f076cad7c1fa05517755e4f594119b4b3eff5af453faa5192162a7a73a",
+    "references.md": "e98574cd904e286b95a4d944ef0d2881b91078b718baeee0422db0222bfb11d9",
+    "generation-receipt.json": "2752e113d99234c7a25bfabcae908839ce4301f42bfa5a04be11dc236eaf30c5",
+    "character-brief.json": "d21f4228c57c00120927528809093a51202af88ea9be12a9cfa28b517b6f900f"
+  }
+}
