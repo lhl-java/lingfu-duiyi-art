@@ -47,10 +47,20 @@ for entry in overview['actions']:
         source=frame['source'];generation=read(source['generationRecord'])
         assert any(r['path'] in {variant['actualOutputPath'],master['sourceDesignPath']} and sha(r['path'])==r['sha256'] for r in generation['references'])
         processing=read(rel(media_path(entry['animation'],frame['file']))+'.processing.json')
-        assert processing['sourceScale']==1 and processing['sourceOffset']==[45,45] and processing['upscaled'] is False
+        assert processing['sourceScale']==1 and processing['sourceOffset']==[45,45]
+        assert 'upscaled' not in processing or processing['upscaled'] is False
         with Image.open(ROOT/source['path']) as raw,Image.open(media_path(entry['animation'],frame['file'])) as formal:
             assert raw.size==(1254,1254) and raw.mode=='RGBA'
-            image=raw.copy();image.putalpha(image.getchannel('A').point(lambda p:0 if p<=8 else p))
+            image=raw.copy()
+            operation=processing.get('operation','')
+            if operation=='uniform45px_transparent_padding_only_no_native_pixel_change':
+                assert processing.get('alphaCleanupChangedPixelCount')==0
+            else:
+                assert operation in {
+                    'alpha_le8_cleanup_then_uniform45px_padding_no_scaling_no_perframe_registration',
+                    'alpha_le8_cleanup_then_uniform45px_transparent_padding_no_scale_or_per_frame_fit',
+                }, 'Unknown declared native-alpha operation'
+                image.putalpha(image.getchannel('A').point(lambda p:0 if p<=8 else p))
             expected=Image.new('RGBA',(1344,1344));expected.paste(image,(45,45))
             assert expected.tobytes()==formal.tobytes()
     atlas=rel(media_path(entry['animation'],manifest['atlas']))

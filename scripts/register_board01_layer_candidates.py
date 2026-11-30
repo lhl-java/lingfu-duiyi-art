@@ -11,6 +11,7 @@ review = read('records/continuation-20261127/review-board01-layers-items.json')
 expected = {'board-01-table', 'board-01-foreground', 'board-01-props'}
 assert {entry['id'].split('::')[0] for entry in review['boards']} == expected
 linked = []
+foreground_clearance_resolved = False
 for entry in review['boards']:
     rid, state = entry['id'].split('::')
     row = rows[rid]
@@ -37,10 +38,14 @@ for entry in review['boards']:
         gaps=['原生分层尺寸仍不足1920×1080；透明补边不是原生补足',
             '前景净空、明暗色边、摆件比例和叠层仍需检查；具体FAIL保留在QA',
             '完整棋盘、背景原生尺寸和Unity接入尚未验收'])
+    if rid == 'board-01-foreground':
+        qa = read(entry['qaRecord'])
+        foreground_clearance_resolved = qa.get('currentIntrusionPixelsAbove0') == 0
+        row['fixedDesignClearanceVerified'] = foreground_clearance_resolved
     linked.append(entry['id'])
 inventory['updatedAt'] = stamp()
 path = ROOT / name
 originals = {path: path.read_bytes()}
 apply_changes({path: json_bytes(inventory, originals[path])}, originals)
 print(dict(boardLayerCandidatesLinked=linked, newAcceptances=0, completeBoardsAccepted=0,
-    nativeResolutionFailuresResolved=False, foregroundClearanceFailureResolved=False))
+    nativeResolutionFailuresResolved=False, foregroundClearanceFailureResolved=foreground_clearance_resolved))
