@@ -1,0 +1,114 @@
+{
+  "file": "art/scenes/lesson-props/lesson-prop-06--default-v2.png",
+  "sha256": "84f3c9a88eaca0e58f49291ed073bc46ed6cef9041103efd895f73ebed7e021f",
+  "width": 1254,
+  "height": 1254,
+  "format": "PNG",
+  "mode": "RGBA",
+  "imageMetadataKeys": [],
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "fullyTransparentPixels": 1002300,
+    "bbox": [
+      0,
+      29,
+      1208,
+      1221
+    ]
+  },
+  "colorEncoding": {
+    "iccPresent": false,
+    "sRGBChunkPresent": false,
+    "verified": false
+  },
+  "generatedAt": "2026-11-29T15:06:36.626529+00:00",
+  "generatedAtEvidence": "host_file_creation_time_not_service_timestamp",
+  "recordedAt": "2026-11-29T15:06:38.011753+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "art_source": "host_image",
+  "callId": "exec-c572b0eb-6d06-4cf2-aecc-c4aeedeb21f5",
+  "actualModel": null,
+  "actualQuality": null,
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "prompt": "prompts/continuation-20261127/lesson-props/lesson-prop-06--default-v2.txt",
+  "promptSha256": "a5576d2c4812b7e785d8c6c27a5410edf48217003544135b502e188ec805cfc1",
+  "references": [
+    {
+      "path": "art/scenes/lesson-props/lesson-prop-06--default-v1.png",
+      "role": "EDIT TARGET: preserve this exact chest geometry, jade lid, ivory lacquer body, gold taiji clasp, gold curls, red tassel, camera, scale and position; remove ONLY external pale haze/aura",
+      "inputImageIndex": 1,
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\lesson-props\\lesson-prop-06--default-v1.png",
+      "sha256": "43ba13fd6a6eb5f10f5dc60c2ae79d915c2003d85d4d2dcd45af71a372351d2a"
+    },
+    {
+      "path": "art/props/pack-01-sealed-v1.png",
+      "role": "user-accepted same-game prop material reference: isolated crisp jade/ivory/gold/red craft finish, no external glow",
+      "inputImageIndex": 2,
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\props\\pack-01-sealed-v1.png",
+      "sha256": "300824804c37060b0c4a64cbdf88871d578c9a4808b964bfa84d3a13e5eb801f"
+    },
+    {
+      "path": "references/art/mail-ui.png",
+      "role": "user-mandated primary Daoist Q-version hand-painted color/material and rounded cloud finish only",
+      "inputImageIndex": 3,
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "role": "user-mandated primary Daoist Q-version refined gold/jade/ivory rendering only",
+      "inputImageIndex": 4,
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+    }
+  ],
+  "submittedParameters": {
+    "prompt": "Use case: precise-object-edit.\nAsset type: transparent isolated Daoist chibi lesson reward chest, one game prop for 灵符对弈.\nImage1 is the EDIT TARGET. Image2 is the user-accepted same-game prop material reference. Images3/4 are the mandatory primary Daoist Q-version hand-painted jade/ivory/gold style references, no UI copying.\nChange ONLY the alpha cutout OUTSIDE the physical chest: REMOVE the entire pale white/gray/yellow fog, aura, haze, bloom, halo and soft external shadow surrounding its silhouette, especially above/left of the lid. Replace those exterior pixels with truly transparent zero-alpha background. Keep the chest itself exactly as drawn in image1: same jade-green domed closed lid, ivory body, warm gold ornaments and taiji clasp, red cord and tassel, same hand-painted details, colors, highlights, interior material shading, geometry, camera, scale and centered position. Preserve ALL physical edges and red tassel fibers; do not crop, resize or move chest. Do not smooth away fine object detail. Preserve soft alpha antialiasing only at the actual object edge, with no diffuse halo outside it.\nNative square1254x1254 requested, minimum1024, no artificial upscaling. Genuine transparent RGBA. Single closed chest only, no background, floor, terrain, drop shadow, fog, glow, rays, extra items, UI, text, logo, frame, watermark, checkerboard, or added content. Remain faithful to polished soft hand-painted Daoist Q art, never photorealistic or plastic3D.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\scenes\\lesson-props\\lesson-prop-06--default-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\art\\props\\pack-01-sealed-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png"
+    ],
+    "transparent_background": true
+  },
+  "evidence": {
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a227bb-4d15-7a53-8e8e-c62c952b062c\\exec-c572b0eb-6d06-4cf2-aecc-c4aeedeb21f5.png",
+    "resultId": "exec-c572b0eb-6d06-4cf2-aecc-c4aeedeb21f5",
+    "returnedFields": [
+      "image_url",
+      "output_hint"
+    ]
+  },
+  "nativePixelsUnscaled": true,
+  "acceptance": "candidate_pending_user_review",
+  "userReview": {
+    "status": "not_confirmed"
+  },
+  "unverifiedReason": "Host image tool exposes no model, quality or native-size selector; unknown fields are not inferred from prompt."
+}
