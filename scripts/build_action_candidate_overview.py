@@ -1,8 +1,14 @@
 """Freeze complete pending character-motion packages for actual user review."""
 from html import escape
+import argparse
 from review_batch_utils import ROOT,read,write,sha,stamp,discover_pending,fresh_path,rel
 
-entries=discover_pending()['actions'];body=[]
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--exclude-review-record', action='append', default=[],
+    help='Keep earlier pending review snapshots separate; never accepts their actions.')
+args=parser.parse_args()
+excluded={entry['id'] for name in args.exclude_review_record for entry in read(name)['actions']}
+entries=[entry for entry in discover_pending()['actions'] if entry['id'] not in excluded];body=[]
 assert entries
 for entry in entries:
     manifest=read(entry['animation']);previews=[p['file'] for p in entry['previews']]
@@ -18,5 +24,6 @@ html+=''.join(body)+'</html>'
 page=fresh_path('previews/continuation-20261127/action-overview.html');page.write_text(html,encoding='utf-8')
 record=fresh_path('records/continuation-20261127/action-overview.json')
 write(record,dict(recordedAt=stamp(),page=rel(page),pageSha256=sha(page),actions=entries,count=len(entries),
+    excludedEarlierReviewRecords=args.exclude_review_record, excludedEarlierPendingIds=sorted(excluded),
     userReviewStatus='pending',scope='Only these complete character-motion packages, no board/UI/Unity acceptance.',allGameArtComplete=False))
 print({'page':rel(page),'record':rel(record),'completeCandidateActions':len(entries),'newAcceptances':0})

@@ -48,10 +48,15 @@ def composite(image, color, size):
     return background.convert("RGB").resize((size, size), Image.Resampling.LANCZOS)
 
 
-def package(registration_value):
+def package(registration_value, selected_value):
     registration_path = (ROOT / registration_value).resolve()
     registration_path.relative_to(ROOT)
     registration = read(registration_path)
+    selected_path = (ROOT / selected_value).resolve()
+    selected_path.relative_to(ROOT)
+    selected = read(selected_path)
+    assert selected["entityId"] == "collectible-f01-minion-02" and selected["actionId"] == "hurt"
+    assert len(selected["frames"]) == 4
     assert registration["entityId"] == "collectible-f01-minion-02" and registration["actionId"] == "hurt"
     assert registration["masterSha256"] == sha(ROOT / MASTER)
     assert registration["sourceToOutputOffset"] == [45, 45]
@@ -64,12 +69,16 @@ def package(registration_value):
     warnings = []
     frames = []
     for index, phase in enumerate(PHASES, 1):
-        path = SOURCE / f"frame-{index:02d}-v1.png"
+        selection = selected["frames"][index-1]
+        assert selection["frame"] == index and selection["phase"] == phase
+        path = (ROOT / selection["path"]).resolve()
+        assert path.parent == SOURCE.resolve() and sha(path) == selection["sha256"]
         generation_path = Path(str(path) + ".generation.json")
         generation = read(generation_path)
         assert generation["sha256"] == sha(path)
         assert generation["frame"] == index and generation["phase"] == phase
-        expected_refs = (["art/characters/collectible-f01-minion-02-master-v1.png", "references/art/mail-ui.png", "references/art/team-ui.png"] if index == 1 else ["art/characters/collectible-f01-minion-02-master-v1.png", "animations/collectible-f01-minion-02/front3q/hurt/source/frame-01-v1.png"])
+        assert generation["acceptance"] == STATUS
+        expected_refs = (["art/characters/collectible-f01-minion-02-master-v1.png"] if index == 1 else ["art/characters/collectible-f01-minion-02-master-v1.png", "animations/collectible-f01-minion-02/front3q/hurt/source/frame-01-v1.png"])
         assert [item["path"] for item in generation["references"]] == expected_refs
         for item in generation["references"]:
             assert sha(ROOT / item["path"]) == item["sha256"]
@@ -81,6 +90,7 @@ def package(registration_value):
             opened.load()
             assert opened.size == NATIVE and opened.mode == "RGBA" and opened.format == "PNG"
             image = opened.copy()
+            raw_pixel_sha = hashlib.sha256(image.tobytes()).hexdigest()
             if not opened.info.get("icc_profile") and "srgb" not in opened.info:
                 warnings.append({"id": "source_color_profile_unverified", "frame": index,
                     "file": rel(path), "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."})
@@ -100,9 +110,13 @@ def package(registration_value):
         image.putalpha(alpha.point(lambda value: 0 if value <= 8 else value))
         output = Image.new("RGBA", CANVAS)
         output.paste(image, (45, 45))
+        assert output.crop((45,45,1299,1299)).tobytes() == image.tobytes()
         frames.append(output)
         sources.append({"path": rel(path), "sha256": sha(path), "generationRecord": rel(generation_path),
             "generationRecordSha256": sha(generation_path), "phase": phase,
+            "sourcePixelSha256": raw_pixel_sha,
+            "cleanedSourcePixelSha256": hashlib.sha256(image.tobytes()).hexdigest(),
+            "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": True,
             "visibleAlphaAbove8BBox": list(visible_bbox), "visibleMarginsLTRBPixels": margins,
             "alphaCleanupChangedPixelCount": sum(histogram[1:9])})
     assert len({source["sha256"] for source in sources}) == 4
@@ -114,6 +128,10 @@ def package(registration_value):
     for index, (frame, source, duration) in enumerate(zip(frames, sources, DURATIONS)):
         destination = OUTPUT / f"frames/frame-{index:02d}.png"
         frame.save(destination)
+        with Image.open(destination) as check_frame:
+            check_frame.load()
+            assert check_frame.tobytes() == frame.tobytes()
+            assert hashlib.sha256(check_frame.crop((45,45,1299,1299)).tobytes()).hexdigest() == source["cleanedSourcePixelSha256"]
         x, y = 8 + index % 2 * 1360, 8 + index // 2 * 1360
         atlas.paste(frame, (x, y))
         entry = {"frameIndex": index, "file": f"frames/frame-{index:02d}.png",
@@ -188,6 +206,7 @@ def package(registration_value):
         "sourceNativeCanvas": list(NATIVE), "exportCanvasSize": list(CANVAS),
         "anchorTopLeft": anchor, "pivotNormalizedBottomLeft": pivot,
         "registrationObservation": rel(registration_path), "frameCount": 4, "durationsMs": DURATIONS,
+        "selectedSources": rel(selected_path), "selectedSourcesSha256": sha(selected_path),
         "totalDurationMs": 400, "loop": False, "timingMode": "variable_integer_frame_durations",
         "events": [{"name": "hurt_start", "atMs": 0}, {"name": "custom:recoil", "atMs": 160}],
         "eventNote": "The contract recoil marker at160ms is retained at the recoil-to-brace boundary; actual recoil pose displays70-160ms. Timing awaits user review.",
@@ -221,6 +240,7 @@ document.querySelector('#stop').onclick=()=>{token++;document.querySelector('#si
             "fourDistinctFramePixels": True, "referencesAndPromptsHashVerified": True,
             "allFrames1254SourceAnd1344Output": True, "scaleOneUniformPadding": True,
             "atlasSlicesByteIdentical": True, "allFourGifsHaveExactDurations": True,
+            "sourcePixelsPreservedExceptDeclaredAlphaLE8Cleanup": True,
             "nativeVisibleSilhouetteMinimum4pxMargin": True}, "warnings": warnings,
         "visualReview": "Internal static-file observations only; actual-speed playback and final art approval require user review. No GUI or browser automation was performed.",
         "remaining": ["User review of identity, pose progression, feet/scale drift, alpha and actual400ms playback", "Unity import and runtime behavior"],
@@ -233,5 +253,6 @@ document.querySelector('#stop').onclick=()=>{token++;document.querySelector('#si
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--registration", required=True)
+    parser.add_argument("--selected-sources", required=True)
     args = parser.parse_args()
-    print(json.dumps(package(args.registration), ensure_ascii=False))
+    print(json.dumps(package(args.registration, args.selected_sources), ensure_ascii=False))

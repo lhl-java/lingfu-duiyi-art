@@ -245,6 +245,21 @@ def main():
         source_bindings_checked = 0
         def check_binding(path, digest, context):
             nonlocal source_bindings_checked
+            if isinstance(path, str) and context.startswith('classic-expansion-20261129/'):
+                # These immutable independent packages use package-relative
+                # sidecars and absolute project reference paths. Resolve only
+                # inside this explicit scope; all other records stay root-relative.
+                local_path = Path(path)
+                if local_path.is_absolute():
+                    resolved = local_path.resolve()
+                    if not resolved.is_relative_to(ROOT):
+                        raise ValueError(f'External staged binding in {context}: {path}')
+                    path = resolved.relative_to(ROOT).as_posix()
+                elif path not in files:
+                    parsed = PurePosixPath(path)
+                    if '..' in parsed.parts or '\\' in path:
+                        raise ValueError(f'Unsafe package-relative binding in {context}: {path}')
+                    path = (PurePosixPath(context).parent / parsed).as_posix()
             if not isinstance(path,str) or path not in files:
                 raise ValueError(f'Missing staged source binding in {context}: {path}')
             if hashlib.sha256(blobs.get(indexed[path]['gitBlob'])).hexdigest() != digest:
@@ -252,6 +267,8 @@ def main():
             source_bindings_checked += 1
         for name in added:
             raw_source = name.startswith(('art/characters/','art/fx/','art/props/','art/scenes/')) or (name.startswith('animations/') and '/source/' in name)
+            raw_source = raw_source or (name.startswith('classic-expansion-20261129/')
+                and re.fullmatch(r'source(?:-v\d+)?\.png', PurePosixPath(name).name))
             if raw_source and name.endswith('.png') and name+'.generation.json' not in files:
                 raise ValueError(f'Raw image is still being saved; stage again after its sidecar exists: {name}')
         for name in sorted(changed):
@@ -266,6 +283,9 @@ def main():
                 for reference in data.get('references',[]):
                     if reference.get('path') and reference.get('sha256'):
                         check_binding(reference['path'],reference['sha256'],name)
+                if name.startswith('classic-expansion-20261129/'):
+                    for dependency, digest in data.get('inputRecordHashes', {}).items():
+                        check_binding(dependency, digest, name)
             for dependency in data.get('derivedFrom',[]):
                 if dependency.get('path') and dependency.get('sha256'):
                     check_binding(dependency['path'],dependency['sha256'],name)
@@ -275,6 +295,7 @@ def main():
         # Newly introduced master pixels are pending by default. A directory
         # named delivery or a file's existence never supplies user approval.
         candidates.update(name for name in added if MASTER_IMAGE.fullmatch(name))
+        candidates.update(name for name in added if name.startswith('classic-expansion-20261129/'))
         # A newly added action/FX/board package is pending until explicit user
         # acceptance is recorded. This covers PNG frames, atlases and previews,
         # rather than classifying them as accepted because they are in delivery.
