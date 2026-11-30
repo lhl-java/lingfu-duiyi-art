@@ -1,0 +1,3373 @@
+{
+  "schema": "lingfu-duiyi.five-new-action-independent-audit.v1",
+  "recordedAt": "2026-11-30T10:57:38.421969+00:00",
+  "scope": "Five new native 2D keyframe action packages only; independent read-only inspection of existing art/metadata, no acceptance or Unity verification.",
+  "summary": {
+    "packagesInspected": 5,
+    "selectedNativePoseCount": 26,
+    "gifVariantsInspected": 20,
+    "technicalErrorCount": 0,
+    "technicalWarningCount": 3,
+    "humanArtApprovalsGranted": 0,
+    "unityValidationsGranted": 0,
+    "allInputFilesUnchangedDuringAudit": true,
+    "inputFileCount": 339
+  },
+  "errors": [],
+  "actions": [
+    {
+      "key": "hero03-victory",
+      "checks": {
+        "reviewAndManifestHashBindings": true,
+        "allSourcesNative1254SquareRGBA": true,
+        "allOutputs1344SquareRGBA": true,
+        "allFramesUniqueDecodedSourcePixels": true,
+        "allDeclaredPixelOperationsExactlyVerified": true,
+        "allAtlasPixelsAndMapRectsVerified": true,
+        "fixedWithinActionRootAndPivotsVerified": true,
+        "timingEventsAndLoopMatchContract": true,
+        "all20VariantGIFTimingRelevantToThisAction": true,
+        "allLinkedHTMLTargetsExist": true,
+        "actualInputParameterPathsAndRefHashesVerified": true,
+        "viewAndAttachmentDeclarationsPresentInGenerationRecords": true,
+        "allCandidateAcceptanceFlagsPreserved": true,
+        "modelQualityUndisclosedNull": true
+      },
+      "errors": [],
+      "warnings": [],
+      "visualInspection": {
+        "tool": "tools.view_image",
+        "actuallyViewed": true,
+        "liveGUIPlaybackObserved": false,
+        "viewedFiles": [
+          "delivery/animations/hero-03/front3q/victory/previews/contact-light-dark.png",
+          "qa/continuation-20261127/hero-03-victory-foot-observation.png",
+          "delivery/characters/hero-03/master.png"
+        ],
+        "observations": [
+          "实际看到同一白发胡须道家Q版老人；一只画面左绿葫芦及一只画面右金炉，米白玉绿金纹服饰一致。",
+          "6个独立姿势从睁眼微笑到抬葫芦大笑、持炉摊臂再收回；第四姿势后脚踝/躯干有变化，但足跟抬起幅度是否达到预期仍需整段审。",
+          "足部固定坐标网格可见靴头形状、靴底位置轻微变化；头部外形、葫芦与炉的视觉体积和服饰金纹也有帧间差异。不能由脚底窄带代理数值推定刚体滑移，也不能把该动作定为已经验收。",
+          "深底轮廓可辨，原生低alpha细边被保留；PNG缺少ICC/sRGB声明，不能据预览声称引擎颜色一致。"
+        ]
+      },
+      "actionId": "anim-hero-03-portrait-victory",
+      "entityId": "hero-03",
+      "manifest": "delivery/animations/hero-03/front3q/victory/animation.json",
+      "manifestSha256": "390b005eb6246a3a26be6b943c34d534efce8b617cb3708e93bfda5237015fbb",
+      "reviewRecord": "records/continuation-20261127/review-hero03-victory-items.json",
+      "frameCount": 6,
+      "durationsMs": [
+        160,
+        160,
+        160,
+        160,
+        160,
+        160
+      ],
+      "totalDurationMs": 960,
+      "events": [
+        {
+          "name": "custom:victory_pose",
+          "atMs": 640
+        }
+      ],
+      "gameActionLoop": false,
+      "frames": [
+        {
+          "frameIndex": 0,
+          "source": "animations/hero-03/front3q/victory/source/frame-01-native-v1.png",
+          "sourceSha256": "7ec241f4a5b295a45cbe83362fead505e8621b5053b48e64faba794e268c946c",
+          "sourcePixelSha256": "92e35dc63d4f2cf86c8b4304bd220f3ebc5870a0162cd01a7bd923d876888bbc",
+          "output": "delivery/animations/hero-03/front3q/victory/frames/frame-00.png",
+          "outputSha256": "4bbc5331b2f7d7a9e81d08817311a286a07edbd6e0e093961ca6b8d01bed2341",
+          "generationRecord": "animations/hero-03/front3q/victory/source/frame-01-native-v1.png.generation.json",
+          "generationRecordSha256": "2b9b078355ee273b20f4018c047aef6ccbe39a627fa3d74e0ec302dc18aa3b5b",
+          "operation": "uniform45px_transparent_padding_only_no_native_pixel_change",
+          "alphaCleanupChangedPixelCount": 0,
+          "receipt": "records/continuation-20261127/hero-03-victory-native-frame-01-imagegen-receipt.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        },
+        {
+          "frameIndex": 1,
+          "source": "animations/hero-03/front3q/victory/source/frame-02-native-v1.png",
+          "sourceSha256": "0d46412109609d767ab01c159af6142e20fcccf8a8036266f97009f7976469b6",
+          "sourcePixelSha256": "d20a0c5b19433ef3355802ea37a4d9007ed1b7bdbcaa1fd3d25de21689b183c3",
+          "output": "delivery/animations/hero-03/front3q/victory/frames/frame-01.png",
+          "outputSha256": "f699715481aeaa59cf9ae01116303b07c08530d3ee4713ae8536920dc14446bd",
+          "generationRecord": "animations/hero-03/front3q/victory/source/frame-02-native-v1.png.generation.json",
+          "generationRecordSha256": "512ce8758ff784d71a8ad476a9dcd69f1c26538ea1cf7ca577ac9c4294e5bc6f",
+          "operation": "uniform45px_transparent_padding_only_no_native_pixel_change",
+          "alphaCleanupChangedPixelCount": 0,
+          "receipt": "records/continuation-20261127/hero-03-victory-native-frame-02-imagegen-receipt.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        },
+        {
+          "frameIndex": 2,
+          "source": "animations/hero-03/front3q/victory/source/frame-03-native-v1.png",
+          "sourceSha256": "9e0c0d5c967f4028c0f9574912130dcb3d0362e690f3b2a0f8a8eb4882afb6a1",
+          "sourcePixelSha256": "4d2bba4461385f4164e1b278178eb2992c38b79149156095eb96d002cdfdfdb9",
+          "output": "delivery/animations/hero-03/front3q/victory/frames/frame-02.png",
+          "outputSha256": "b6d800d2e3e143fde1f6bb0ecf38232a561772e1d78d1bea19c8986d224df4e0",
+          "generationRecord": "animations/hero-03/front3q/victory/source/frame-03-native-v1.png.generation.json",
+          "generationRecordSha256": "d4e4a64bb6ca5d00fbbbc21f3584df0cf9b9eb97e2b71387320fbacfc6823354",
+          "operation": "uniform45px_transparent_padding_only_no_native_pixel_change",
+          "alphaCleanupChangedPixelCount": 0,
+          "receipt": "records/continuation-20261127/hero-03-victory-native-frame-03-imagegen-receipt.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        },
+        {
+          "frameIndex": 3,
+          "source": "animations/hero-03/front3q/victory/source/frame-04-native-v1.png",
+          "sourceSha256": "08fd985cfa0eec5e86f4d1cb44e324cbd47ba52afb3d592dbe915833dca1efbf",
+          "sourcePixelSha256": "7419707600d5ded131479032f37e056326d89d08c25cb80db496bbc4070eaf9f",
+          "output": "delivery/animations/hero-03/front3q/victory/frames/frame-03.png",
+          "outputSha256": "1801505c1e6788264f25e27bcc732c54207475f68aa0ed42dd4a79a040dea226",
+          "generationRecord": "animations/hero-03/front3q/victory/source/frame-04-native-v1.png.generation.json",
+          "generationRecordSha256": "b136a7a8f77dfb3b067d3db6bf68744cff08e4912775040df1225e0f8fc375ca",
+          "operation": "uniform45px_transparent_padding_only_no_native_pixel_change",
+          "alphaCleanupChangedPixelCount": 0,
+          "receipt": "records/continuation-20261127/hero-03-victory-native-frame-04-imagegen-receipt.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        },
+        {
+          "frameIndex": 4,
+          "source": "animations/hero-03/front3q/victory/source/frame-05-native-v1.png",
+          "sourceSha256": "ed75cfe4ac15ae897f800b5416f6ea6f76b238a0fd8af07ee7a4f42ce85848e0",
+          "sourcePixelSha256": "daeab07fdeaf4c36300460fab3fd7b1b645dd0cb9061a14a4ecf9b1309647d62",
+          "output": "delivery/animations/hero-03/front3q/victory/frames/frame-04.png",
+          "outputSha256": "fea8c2da4eed759a5b6ee91273383c7b2fdc4059d7d08215e74587aa587760dc",
+          "generationRecord": "animations/hero-03/front3q/victory/source/frame-05-native-v1.png.generation.json",
+          "generationRecordSha256": "64511023db22d7be82d2fd931729dd6b1e4530bbf05f88d4654b77921c147f46",
+          "operation": "uniform45px_transparent_padding_only_no_native_pixel_change",
+          "alphaCleanupChangedPixelCount": 0,
+          "receipt": "records/continuation-20261127/hero-03-victory-native-frame-05-imagegen-receipt.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        },
+        {
+          "frameIndex": 5,
+          "source": "animations/hero-03/front3q/victory/source/frame-06-native-v1.png",
+          "sourceSha256": "a35d8d20f8e5c37e59613187af028f795aa23f360e1ca62596cb907f03c34734",
+          "sourcePixelSha256": "93ba9c67c0ae9a8a193bd1bf7d003562355c9394abe4b460531609c035ad3e33",
+          "output": "delivery/animations/hero-03/front3q/victory/frames/frame-05.png",
+          "outputSha256": "1b4dada79e2a24a70da2d1062b036709c42b66a22602201cfbb8a24957db80de",
+          "generationRecord": "animations/hero-03/front3q/victory/source/frame-06-native-v1.png.generation.json",
+          "generationRecordSha256": "4def8dfb2549143a513fe4eec059715dda188f114e62181a70fbeeaa606764d3",
+          "operation": "uniform45px_transparent_padding_only_no_native_pixel_change",
+          "alphaCleanupChangedPixelCount": 0,
+          "receipt": "records/continuation-20261127/hero-03-victory-native-frame-06-imagegen-receipt.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        }
+      ],
+      "gifs": [
+        {
+          "path": "delivery/animations/hero-03/front3q/victory/previews/victory-light-512.gif",
+          "sha256": "19096eaf246a5d13aa8e8c7310306e3a3fe85ecf622d7195cf21b35f99434370",
+          "canvas": [
+            512,
+            512
+          ],
+          "frames": 6,
+          "durationsMs": [
+            160,
+            160,
+            160,
+            160,
+            160,
+            160
+          ],
+          "previewLoop": 0,
+          "note": "GIF previews repeat for inspection; game action loop is specified only by animation.json."
+        },
+        {
+          "path": "delivery/animations/hero-03/front3q/victory/previews/victory-light-128.gif",
+          "sha256": "aa2312619a1d49c653a4495f1f41d8517ce5934ab45bda0dd306ca3a83e613cf",
+          "canvas": [
+            128,
+            128
+          ],
+          "frames": 6,
+          "durationsMs": [
+            160,
+            160,
+            160,
+            160,
+            160,
+            160
+          ],
+          "previewLoop": 0,
+          "note": "GIF previews repeat for inspection; game action loop is specified only by animation.json."
+        },
+        {
+          "path": "delivery/animations/hero-03/front3q/victory/previews/victory-dark-512.gif",
+          "sha256": "6f43df1da006898aa6c01f884843f969e93f9fb22f91db97a36c7843a3d37f71",
+          "canvas": [
+            512,
+            512
+          ],
+          "frames": 6,
+          "durationsMs": [
+            160,
+            160,
+            160,
+            160,
+            160,
+            160
+          ],
+          "previewLoop": 0,
+          "note": "GIF previews repeat for inspection; game action loop is specified only by animation.json."
+        },
+        {
+          "path": "delivery/animations/hero-03/front3q/victory/previews/victory-dark-128.gif",
+          "sha256": "ca35a11d1fc194566a79b769223ea078ba04fcaaa139dcb6744b4f43597b21af",
+          "canvas": [
+            128,
+            128
+          ],
+          "frames": 6,
+          "durationsMs": [
+            160,
+            160,
+            160,
+            160,
+            160,
+            160
+          ],
+          "previewLoop": 0,
+          "note": "GIF previews repeat for inspection; game action loop is specified only by animation.json."
+        }
+      ],
+      "html": [
+        {
+          "path": "delivery/animations/hero-03/front3q/victory/previews/index.html",
+          "checkedLocalTargets": [
+            "delivery/animations/hero-03/front3q/victory/previews/victory-light-512.gif",
+            "delivery/animations/hero-03/front3q/victory/previews/victory-dark-512.gif",
+            "delivery/animations/hero-03/front3q/victory/previews/victory-light-128.gif",
+            "delivery/animations/hero-03/front3q/victory/previews/victory-dark-128.gif",
+            "delivery/animations/hero-03/front3q/victory/frames/frame-00.png",
+            "delivery/animations/hero-03/front3q/victory/previews/contact-light-dark.png",
+            "delivery/animations/hero-03/front3q/victory/previews/contact-128-light-dark.png",
+            "animations/hero-03/front3q/victory/source/frame-01-native-v1.png",
+            "delivery/characters/hero-03/master.png",
+            "prompts/continuation-20261127/hero-03-victory/native-frame-01-delight-v1.txt",
+            "animations/hero-03/front3q/victory/source/frame-02-native-v1.png",
+            "delivery/characters/hero-03/master.png",
+            "prompts/continuation-20261127/hero-03-victory/native-frame-02-gather-v1.txt",
+            "animations/hero-03/front3q/victory/source/frame-03-native-v1.png",
+            "delivery/characters/hero-03/master.png",
+            "prompts/continuation-20261127/hero-03-victory/native-frame-03-raise-v1.txt",
+            "animations/hero-03/front3q/victory/source/frame-04-native-v1.png",
+            "delivery/characters/hero-03/master.png",
+            "prompts/continuation-20261127/hero-03-victory/native-frame-04-heel_lift-v1.txt",
+            "animations/hero-03/front3q/victory/source/frame-05-native-v1.png",
+            "delivery/characters/hero-03/master.png",
+            "prompts/continuation-20261127/hero-03-victory/native-frame-05-offer-v1.txt",
+            "animations/hero-03/front3q/victory/source/frame-06-native-v1.png",
+            "delivery/characters/hero-03/master.png",
+            "prompts/continuation-20261127/hero-03-victory/native-frame-06-hold-v1.txt"
+          ]
+        }
+      ],
+      "ownedManifest": {
+        "path": "records/continuation-20261127/hero03-victory-native-owned-files.json",
+        "sha256": "a60fd778a05a79b4de38bf57ede0772bc8b17d7e0edfd168644f9405067f47fa",
+        "membersVerified": 72,
+        "allMemberHashesCurrent": true
+      },
+      "actualReferenceOccurrences": 6
+    },
+    {
+      "key": "hero03-defeat",
+      "checks": {
+        "reviewAndManifestHashBindings": true,
+        "allSourcesNative1254SquareRGBA": true,
+        "allOutputs1344SquareRGBA": true,
+        "allFramesUniqueDecodedSourcePixels": true,
+        "allDeclaredPixelOperationsExactlyVerified": true,
+        "allAtlasPixelsAndMapRectsVerified": true,
+        "fixedWithinActionRootAndPivotsVerified": true,
+        "timingEventsAndLoopMatchContract": true,
+        "all20VariantGIFTimingRelevantToThisAction": true,
+        "allLinkedHTMLTargetsExist": true,
+        "actualInputParameterPathsAndRefHashesVerified": true,
+        "viewAndAttachmentDeclarationsPresentInGenerationRecords": true,
+        "allCandidateAcceptanceFlagsPreserved": true,
+        "modelQualityUndisclosedNull": true
+      },
+      "errors": [],
+      "warnings": [],
+      "visualInspection": {
+        "tool": "tools.view_image",
+        "actuallyViewed": true,
+        "liveGUIPlaybackObserved": false,
+        "viewedFiles": [
+          "delivery/animations/hero-03/front3q/defeat/previews/contact-light-dark.png",
+          "qa/continuation-20261127/hero-03-defeat-boot-grid.png",
+          "delivery/characters/hero-03/master.png"
+        ],
+        "observations": [
+          "同一白发道家Q版老人保留绿葫芦在画面左、金炉在画面右；表情由惊讶转闭眼失落，身体下沉至蹲坐，未出现额外武器或角色。",
+          "末三姿势保持低姿，但第5到第6帧头顶/躯干轻微回升，需确认符合末态沉落节奏。",
+          "固定足部网格可见靴子展开角度、左右支撑轮廓及靴底位置变动；头部和炉/葫芦表观体积并非逐帧完全恒定。",
+          "两脚与两个法器在明暗预览均可辨；完整姿势边界未见明显裁断。静态contact检查不等同实速动画或Unity过渡验收。"
+        ]
+      },
+      "actionId": "anim-hero-03-portrait-defeat",
+      "entityId": "hero-03",
+      "manifest": "delivery/animations/hero-03/front3q/defeat/animation.json",
+      "manifestSha256": "e3fd49f442ff41db1fe3fa1bf484ba73ae9d32d6ddf1652136efd8397dd3a3f0",
+      "reviewRecord": "records/continuation-20261127/review-hero03-defeat-items.json",
+      "frameCount": 6,
+      "durationsMs": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120
+      ],
+      "totalDurationMs": 720,
+      "events": [
+        {
+          "name": "custom:defeated",
+          "atMs": 480
+        }
+      ],
+      "gameActionLoop": false,
+      "frames": [
+        {
+          "frameIndex": 0,
+          "source": "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+          "sourceSha256": "ed5a6617b3415c412f33e11e9c5066638fd0a5c73469c7440b2e49e5586ffed9",
+          "sourcePixelSha256": "e55731f484bd1525a2a98e8f0edfc4d65a8acb53bba6106612359d5158b2f454",
+          "output": "delivery/animations/hero-03/front3q/defeat/frames/frame-00.png",
+          "outputSha256": "94b27b5e4d34881f3c45e158e7012ccb12ef181bde464a848d4c1c4a232e147d",
+          "generationRecord": "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png.generation.json",
+          "generationRecordSha256": "2558952b560c0b395a625f2a430e89c60437bc8e04240959e35aae80354c1fc6",
+          "operation": "uniform45px_transparent_padding_only_no_native_pixel_change",
+          "alphaCleanupChangedPixelCount": 0,
+          "receipt": "animations/hero-03/front3q/defeat/source/frame-01-native-v1.imagegen-receipt.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        },
+        {
+          "frameIndex": 1,
+          "source": "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+          "sourceSha256": "e3de3f5b2535ace0227691d6c41113746708f2636e1f3c6b9cd9e7bc9b5c08aa",
+          "sourcePixelSha256": "4cd02243b2b0c8fcda024ec5e9e9e385f36c58a5ad1a6ceb0ef6a74b53d3e70e",
+          "output": "delivery/animations/hero-03/front3q/defeat/frames/frame-01.png",
+          "outputSha256": "fcbf1ca8846064549b2b483ef8a5d591f53dda8ddbfddf9fcb86991aec5f08f3",
+          "generationRecord": "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png.generation.json",
+          "generationRecordSha256": "8f7e16ee1bb5d06a85052f304a1b65d67cbc9c30841c807daae3e14923402139",
+          "operation": "uniform45px_transparent_padding_only_no_native_pixel_change",
+          "alphaCleanupChangedPixelCount": 0,
+          "receipt": "animations/hero-03/front3q/defeat/source/frame-02-native-v1.imagegen-receipt.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        },
+        {
+          "frameIndex": 2,
+          "source": "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+          "sourceSha256": "360c6ca8dfa87eaaef545a9bb7d738b953cd292f4d876e3f83875e43da89b2d9",
+          "sourcePixelSha256": "07d459fdb93b6b44becfe80dc758c70f71e9e7c53cd73b97401258bdbbab415e",
+          "output": "delivery/animations/hero-03/front3q/defeat/frames/frame-02.png",
+          "outputSha256": "38c1c077a0a2055ba19924da9b6a6b7e50655e25c2a98d0b19834c2b0694cc9f",
+          "generationRecord": "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png.generation.json",
+          "generationRecordSha256": "ab1804f2abd02522e8cf438654ffbee70872e6b77c02bc8c08174c1f0532c0fe",
+          "operation": "uniform45px_transparent_padding_only_no_native_pixel_change",
+          "alphaCleanupChangedPixelCount": 0,
+          "receipt": "animations/hero-03/front3q/defeat/source/frame-03-native-v1.imagegen-receipt.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        },
+        {
+          "frameIndex": 3,
+          "source": "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+          "sourceSha256": "f0bb1b9fb71e237d3c9985c6f979645ff560a10250ed14e33722d464db9195b1",
+          "sourcePixelSha256": "5a0ed863e1b618072e3a0caa5a67f18ab35dc3abba8d6972be9cbfbe98fcf6d1",
+          "output": "delivery/animations/hero-03/front3q/defeat/frames/frame-03.png",
+          "outputSha256": "77fb1eef5bdad2f99ec822c371fda308b445a27481362dfacb67e940767782f7",
+          "generationRecord": "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png.generation.json",
+          "generationRecordSha256": "b9eb55f90cfd294e8f81a70bc18e17eebc837a4dbd291afedd49881081711493",
+          "operation": "uniform45px_transparent_padding_only_no_native_pixel_change",
+          "alphaCleanupChangedPixelCount": 0,
+          "receipt": "animations/hero-03/front3q/defeat/source/frame-04-native-v1.imagegen-receipt.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        },
+        {
+          "frameIndex": 4,
+          "source": "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+          "sourceSha256": "58b52b16ef8f4c7528e9174c4b72b855a8f90f3b515eecc8b2c293835c37fc72",
+          "sourcePixelSha256": "4bed11704dbf67dea8794dead028829b5c8b16ed17b79b8d594ff927924679b9",
+          "output": "delivery/animations/hero-03/front3q/defeat/frames/frame-04.png",
+          "outputSha256": "2c4be30194327ccea544b20eac4e8cac773e04043899c953569bfc9f8831ef68",
+          "generationRecord": "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png.generation.json",
+          "generationRecordSha256": "81fa43e5fa671de4b54d958ab7a7eb18df5d0306666ebc6272b98db122f0a8b2",
+          "operation": "uniform45px_transparent_padding_only_no_native_pixel_change",
+          "alphaCleanupChangedPixelCount": 0,
+          "receipt": "animations/hero-03/front3q/defeat/source/frame-05-native-v2.imagegen-receipt.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+            "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-04-native-v1.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        },
+        {
+          "frameIndex": 5,
+          "source": "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png",
+          "sourceSha256": "7d3f2285a658d5d128a1ccfa461fc4f9a86a80448be1be45de179992c5a6f20d",
+          "sourcePixelSha256": "2fb37f04168e5c6db100ffc536c2fcbbad5adfa71e51979d15725968a80356a5",
+          "output": "delivery/animations/hero-03/front3q/defeat/frames/frame-05.png",
+          "outputSha256": "ede14a188a794b991553f9659449556549e6dfc4469a4e0ef2b834544d90317b",
+          "generationRecord": "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png.generation.json",
+          "generationRecordSha256": "a35f9389b505d552aa7ca69e5d50173ea5c82f5627e510bb3333d581541f882f",
+          "operation": "uniform45px_transparent_padding_only_no_native_pixel_change",
+          "alphaCleanupChangedPixelCount": 0,
+          "receipt": "animations/hero-03/front3q/defeat/source/frame-06-native-v1.imagegen-receipt.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+            "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-04-native-v1.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        }
+      ],
+      "gifs": [
+        {
+          "path": "delivery/animations/hero-03/front3q/defeat/previews/defeat-light-512.gif",
+          "sha256": "e322483f84e5179b4b04c1592e3da0c1b2c367bb56ffe4863657ef620a990922",
+          "canvas": [
+            512,
+            512
+          ],
+          "frames": 6,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120,
+            120,
+            120
+          ],
+          "previewLoop": 0,
+          "note": "GIF previews repeat for inspection; game action loop is specified only by animation.json."
+        },
+        {
+          "path": "delivery/animations/hero-03/front3q/defeat/previews/defeat-light-128.gif",
+          "sha256": "8648018b7e5fbfa2ec5ed8dd03890e319a6a1d57e8cbf440669ac8e62fcf466c",
+          "canvas": [
+            128,
+            128
+          ],
+          "frames": 6,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120,
+            120,
+            120
+          ],
+          "previewLoop": 0,
+          "note": "GIF previews repeat for inspection; game action loop is specified only by animation.json."
+        },
+        {
+          "path": "delivery/animations/hero-03/front3q/defeat/previews/defeat-dark-512.gif",
+          "sha256": "880c974049bf1e294f5fb90f6009101a026c4927fd8fa2df0aa462d8729a3c1a",
+          "canvas": [
+            512,
+            512
+          ],
+          "frames": 6,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120,
+            120,
+            120
+          ],
+          "previewLoop": 0,
+          "note": "GIF previews repeat for inspection; game action loop is specified only by animation.json."
+        },
+        {
+          "path": "delivery/animations/hero-03/front3q/defeat/previews/defeat-dark-128.gif",
+          "sha256": "c6efabff4654b5adc36709dd1a6e3a0e2be351c915d9b516a638a61b387f5688",
+          "canvas": [
+            128,
+            128
+          ],
+          "frames": 6,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120,
+            120,
+            120
+          ],
+          "previewLoop": 0,
+          "note": "GIF previews repeat for inspection; game action loop is specified only by animation.json."
+        }
+      ],
+      "html": [
+        {
+          "path": "delivery/animations/hero-03/front3q/defeat/previews/index.html",
+          "checkedLocalTargets": [
+            "delivery/animations/hero-03/front3q/defeat/previews/defeat-light-512.gif",
+            "delivery/animations/hero-03/front3q/defeat/previews/defeat-dark-512.gif",
+            "delivery/animations/hero-03/front3q/defeat/previews/defeat-light-128.gif",
+            "delivery/animations/hero-03/front3q/defeat/previews/defeat-dark-128.gif",
+            "delivery/animations/hero-03/front3q/defeat/frames/frame-00.png",
+            "delivery/animations/hero-03/front3q/defeat/previews/contact-light-dark.png",
+            "delivery/animations/hero-03/front3q/defeat/previews/contact-128-light-dark.png",
+            "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+            "prompts/continuation-20261127/hero-03-defeat/native-frame-01-stunned-v1.txt",
+            "delivery/characters/hero-03/master.png",
+            "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+            "prompts/continuation-20261127/hero-03-defeat/native-frame-02-droop-v1.txt",
+            "delivery/characters/hero-03/master.png",
+            "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+            "prompts/continuation-20261127/hero-03-defeat/native-frame-03-sink-v1.txt",
+            "delivery/characters/hero-03/master.png",
+            "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+            "prompts/continuation-20261127/hero-03-defeat/native-frame-04-crouch-v1.txt",
+            "delivery/characters/hero-03/master.png",
+            "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+            "prompts/continuation-20261127/hero-03-defeat/native-frame-05-defeated-continuity-v2.txt",
+            "delivery/characters/hero-03/master.png",
+            "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+            "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png",
+            "prompts/continuation-20261127/hero-03-defeat/native-frame-06-settle-continuity-v1.txt",
+            "delivery/characters/hero-03/master.png",
+            "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+            "animations/hero-03/front3q/defeat/source/frame-05-native-v1.png",
+            "prompts/continuation-20261127/hero-03-defeat/native-frame-05-defeated-v1.txt",
+            "delivery/characters/hero-03/master.png"
+          ]
+        }
+      ],
+      "ownedManifest": {
+        "path": "records/continuation-20261127/hero03-defeat-native-owned-files.json",
+        "sha256": "482a888ef35b2e1fc6e312ca8b7a5f8a56180f3e05f306f96a67bf173b084485",
+        "membersVerified": 85,
+        "allMemberHashesCurrent": true
+      },
+      "actualReferenceOccurrences": 8
+    },
+    {
+      "key": "tingfeng-idle",
+      "checks": {
+        "reviewAndManifestHashBindings": true,
+        "allSourcesNative1254SquareRGBA": true,
+        "allOutputs1344SquareRGBA": true,
+        "allFramesUniqueDecodedSourcePixels": true,
+        "allDeclaredPixelOperationsExactlyVerified": true,
+        "allAtlasPixelsAndMapRectsVerified": true,
+        "fixedWithinActionRootAndPivotsVerified": true,
+        "timingEventsAndLoopMatchContract": true,
+        "all20VariantGIFTimingRelevantToThisAction": true,
+        "allLinkedHTMLTargetsExist": true,
+        "actualInputParameterPathsAndRefHashesVerified": true,
+        "viewAndAttachmentDeclarationsPresentInGenerationRecords": true,
+        "allCandidateAcceptanceFlagsPreserved": true,
+        "modelQualityUndisclosedNull": true
+      },
+      "errors": [],
+      "warnings": [],
+      "visualInspection": {
+        "tool": "tools.view_image",
+        "actuallyViewed": true,
+        "liveGUIPlaybackObserved": false,
+        "viewedFiles": [
+          "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/contact-light-dark.png",
+          "qa/continuation-20261127/tingfeng-idle-native-boot-grid-v1.png",
+          "art/characters/collectible-f01-minion-01-master-v1.png"
+        ],
+        "observations": [
+          "棕发金发带道家Q版剑童、米白玉绿金纹衣袍、双手同握一柄暖棕桃木剑、金带向画面右一致；没有被青竹的银剑或竹帽替换。",
+          "第3帧明显闭眼眨眼；其余帧只有小幅身体/衣带呼吸变化，属于克制待机候选。",
+          "母图左右靴具有不同的透视高度，导出保留该关系。4帧靴子外轮廓总体接近但鞋尖/金边有细小重绘变化；窄带支撑X变化不能直接认定整脚滑移。",
+          "头部/木剑护手和流苏也有微小位置、长度、体积差异；循环衔接的主观顺滑度待用户原速审核。"
+        ]
+      },
+      "actionId": "anim-collectible-f01-minion-01-portrait-idle",
+      "entityId": "collectible-f01-minion-01",
+      "manifest": "delivery/animations/collectible-f01-minion-01/front3q/idle/animation.json",
+      "manifestSha256": "4bd47cdf6885edece01b98b07864e443d73fbe527bf2bee481c64a4d727ab3e9",
+      "reviewRecord": "records/continuation-20261127/review-tingfeng-idle-items.json",
+      "frameCount": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "events": [],
+      "gameActionLoop": true,
+      "frames": [
+        {
+          "frameIndex": 0,
+          "source": "animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png",
+          "sourceSha256": "2bb696a15e07458cfa345339fd1bc73a9db7b05498c3b71338462d217dfcade7",
+          "sourcePixelSha256": "69c7360bdb54c2d45900fb55622da8a6ee7290ba58e20ca00e53e45784025ccf",
+          "output": "delivery/animations/collectible-f01-minion-01/front3q/idle/frames/frame-00.png",
+          "outputSha256": "bbf865d87e3db2a1d66e1ccee09a7aff281ec12752c6f25c9c70132f16e0f3b9",
+          "generationRecord": "animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png.generation.json",
+          "generationRecordSha256": "ad5a5a737f2766b65f6c4f05706b0770bc8f280962e3180fa3bc89952872e26d",
+          "operation": "alpha_le8_cleanup_then_uniform45px_padding_no_scaling_no_perframe_registration",
+          "alphaCleanupChangedPixelCount": 35263,
+          "receipt": "records/continuation-20261127/tingfeng-idle/frame-01-v1-tool-receipt.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-01-master-v1.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        },
+        {
+          "frameIndex": 1,
+          "source": "animations/collectible-f01-minion-01/front3q/idle/source/frame-02-v1.png",
+          "sourceSha256": "d8685de39f111ed3bddd330757085b8a0c7c746136c33040662a32fb9813507b",
+          "sourcePixelSha256": "ac807b6fb67f5f9522ee7d7622830e9cbe9070cee3b4268792d76e83cc1b0889",
+          "output": "delivery/animations/collectible-f01-minion-01/front3q/idle/frames/frame-01.png",
+          "outputSha256": "72a1d23c3579498526307794597165fe114e370e048fbb88b4d53cd2059d06b7",
+          "generationRecord": "animations/collectible-f01-minion-01/front3q/idle/source/frame-02-v1.png.generation.json",
+          "generationRecordSha256": "c61f0520a2eb2253693fbc04b95497fcd5f1f819e5b99b875d5526069096ef51",
+          "operation": "alpha_le8_cleanup_then_uniform45px_padding_no_scaling_no_perframe_registration",
+          "alphaCleanupChangedPixelCount": 84857,
+          "receipt": "records/continuation-20261127/tingfeng-idle/frame-02-v1-tool-receipt.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-01-master-v1.png",
+            "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-01\\front3q\\idle\\source\\frame-01-v1.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        },
+        {
+          "frameIndex": 2,
+          "source": "animations/collectible-f01-minion-01/front3q/idle/source/frame-03-v1.png",
+          "sourceSha256": "2ae1068757631376d50300abc641ce40dd5162334b6cec248d1b08ddba7b1622",
+          "sourcePixelSha256": "42903f4e35906591f644ee340bdb64e4d3a9d419116e312238b91bb7181b560b",
+          "output": "delivery/animations/collectible-f01-minion-01/front3q/idle/frames/frame-02.png",
+          "outputSha256": "f2f0e7d6daeecdcf0eb229712fcccefd4bcd267cf4e85ef7880113ac951ac7ae",
+          "generationRecord": "animations/collectible-f01-minion-01/front3q/idle/source/frame-03-v1.png.generation.json",
+          "generationRecordSha256": "b4827ee74ac22e82e192debc81fc2d3e7a9f93014c08dfa96f5d25409cdd7285",
+          "operation": "alpha_le8_cleanup_then_uniform45px_padding_no_scaling_no_perframe_registration",
+          "alphaCleanupChangedPixelCount": 41720,
+          "receipt": "records/continuation-20261127/tingfeng-idle/frame-03-v1-tool-receipt.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-01-master-v1.png",
+            "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-01\\front3q\\idle\\source\\frame-01-v1.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        },
+        {
+          "frameIndex": 3,
+          "source": "animations/collectible-f01-minion-01/front3q/idle/source/frame-04-v1.png",
+          "sourceSha256": "84495c7f24db4e796c7bd316fb516b3615a6d669d59176c367c8b83e98fb5e20",
+          "sourcePixelSha256": "a1765e0f0f4a394927b7b49f01d44591e0fbd3febd355465bf442897522590db",
+          "output": "delivery/animations/collectible-f01-minion-01/front3q/idle/frames/frame-03.png",
+          "outputSha256": "c273c780da7c3c28c182dd86a65bbc5be09a370b4241ea58d4e3628b7ee1a975",
+          "generationRecord": "animations/collectible-f01-minion-01/front3q/idle/source/frame-04-v1.png.generation.json",
+          "generationRecordSha256": "24e4771899c2029783328dfa05f2bc26295a69a34a689a0cad64414627c8692f",
+          "operation": "alpha_le8_cleanup_then_uniform45px_padding_no_scaling_no_perframe_registration",
+          "alphaCleanupChangedPixelCount": 37297,
+          "receipt": "records/continuation-20261127/tingfeng-idle/frame-04-v1-tool-receipt.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-01-master-v1.png",
+            "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-01\\front3q\\idle\\source\\frame-01-v1.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        }
+      ],
+      "gifs": [
+        {
+          "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/idle-light-512.gif",
+          "sha256": "50b9e4e9b45d0d6d7bcd4df0c75dd58ef4e287d0c4fc1aba815d912d7b503af7",
+          "canvas": [
+            512,
+            512
+          ],
+          "frames": 4,
+          "durationsMs": [
+            500,
+            420,
+            180,
+            500
+          ],
+          "previewLoop": 0,
+          "note": "GIF previews repeat for inspection; game action loop is specified only by animation.json."
+        },
+        {
+          "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/idle-light-128.gif",
+          "sha256": "fcdc0a5f0c49c61b21a021729736571fbb47cfcb8a70793de768b8f7ad27b7e0",
+          "canvas": [
+            128,
+            128
+          ],
+          "frames": 4,
+          "durationsMs": [
+            500,
+            420,
+            180,
+            500
+          ],
+          "previewLoop": 0,
+          "note": "GIF previews repeat for inspection; game action loop is specified only by animation.json."
+        },
+        {
+          "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/idle-dark-512.gif",
+          "sha256": "080b1024c4869cdd995e51f0d4277d32e709e43b55929d50cecb305f934c8b1e",
+          "canvas": [
+            512,
+            512
+          ],
+          "frames": 4,
+          "durationsMs": [
+            500,
+            420,
+            180,
+            500
+          ],
+          "previewLoop": 0,
+          "note": "GIF previews repeat for inspection; game action loop is specified only by animation.json."
+        },
+        {
+          "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/idle-dark-128.gif",
+          "sha256": "5b687cf2c9706df0a9bdc8a33ec79369aca005775edf84d92de206d39dfe69cd",
+          "canvas": [
+            128,
+            128
+          ],
+          "frames": 4,
+          "durationsMs": [
+            500,
+            420,
+            180,
+            500
+          ],
+          "previewLoop": 0,
+          "note": "GIF previews repeat for inspection; game action loop is specified only by animation.json."
+        }
+      ],
+      "html": [
+        {
+          "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/index.html",
+          "checkedLocalTargets": [
+            "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/idle-light-512.gif",
+            "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/idle-dark-512.gif",
+            "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/idle-light-128.gif",
+            "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/idle-dark-128.gif",
+            "delivery/animations/collectible-f01-minion-01/front3q/idle/frames/frame-00.png",
+            "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/contact-light-dark.png",
+            "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/contact-128-light-dark.png",
+            "art/characters/collectible-f01-minion-01-master-v1.png",
+            "art/characters/collectible-f01-minion-01-master-v1.png",
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png",
+            "art/characters/collectible-f01-minion-01-master-v1.png",
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png",
+            "art/characters/collectible-f01-minion-01-master-v1.png",
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png"
+          ]
+        }
+      ],
+      "ownedManifest": {
+        "path": "records/continuation-20261127/tingfeng-idle-owned-files.json",
+        "sha256": "303699671fa74d7a14513b993855e5e9500d66cc80e30359f3f30682567c4046",
+        "membersVerified": 66,
+        "allMemberHashesCurrent": true
+      },
+      "actualReferenceOccurrences": 7
+    },
+    {
+      "key": "tingfeng-hurt",
+      "checks": {
+        "reviewAndManifestHashBindings": true,
+        "allSourcesNative1254SquareRGBA": true,
+        "allOutputs1344SquareRGBA": true,
+        "allFramesUniqueDecodedSourcePixels": true,
+        "allDeclaredPixelOperationsExactlyVerified": true,
+        "allAtlasPixelsAndMapRectsVerified": true,
+        "fixedWithinActionRootAndPivotsVerified": true,
+        "timingEventsAndLoopMatchContract": true,
+        "all20VariantGIFTimingRelevantToThisAction": true,
+        "allLinkedHTMLTargetsExist": true,
+        "actualInputParameterPathsAndRefHashesVerified": true,
+        "viewAndAttachmentDeclarationsPresentInGenerationRecords": true,
+        "allCandidateAcceptanceFlagsPreserved": true,
+        "modelQualityUndisclosedNull": true
+      },
+      "errors": [],
+      "warnings": [],
+      "visualInspection": {
+        "tool": "tools.view_image",
+        "actuallyViewed": true,
+        "liveGUIPlaybackObserved": false,
+        "viewedFiles": [
+          "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/contact-light-dark.png",
+          "qa/continuation-20261127/tingfeng-hurt-native-boot-grid.png",
+          "art/characters/collectible-f01-minion-01-master-v1.png"
+        ],
+        "observations": [
+          "同一棕发金带小道童保留双手一柄木剑；首帧蹙眉、第二帧闭眼回缩、第三帧睁开一眼、第四帧友好恢复，受击表情可辨。",
+          "躯干头肩后缩与恢复可见；手指/握剑位置、护手角度、剑的视觉长度及流苏形状变化，需整段审稳定性。",
+          "固定足部网格中左右鞋仍保持原有透视高度差，小范围鞋底/鞋头重绘变化可见。右脚底窄带代理X范围不等于整个鞋的真实横向位移。",
+          "头身比例和衣袍折叠略变；未见严重裁边，但400ms受击力度和恢复至待机的过渡尚未验收。"
+        ]
+      },
+      "actionId": "anim-collectible-f01-minion-01-portrait-hurt",
+      "entityId": "collectible-f01-minion-01",
+      "manifest": "delivery/animations/collectible-f01-minion-01/front3q/hurt/animation.json",
+      "manifestSha256": "20d1e4eb752b6739c7d0a2fd72e27f79fe5e4e6a51327b2087d1d9d74b6d0129",
+      "reviewRecord": "records/continuation-20261127/review-tingfeng-hurt-items.json",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "events": [
+        {
+          "name": "custom:recoil",
+          "atMs": 160
+        }
+      ],
+      "gameActionLoop": false,
+      "frames": [
+        {
+          "frameIndex": 0,
+          "source": "animations/collectible-f01-minion-01/front3q/hurt/source/frame-01-v1.png",
+          "sourceSha256": "e4e0760cc07dc0cba8bdd242f124a76d0567c66f30b1adaee13695862f675357",
+          "sourcePixelSha256": "0a80eed2473c8301489dc168cd29c5d54442de9d4212142b7f52738f52383df8",
+          "output": "delivery/animations/collectible-f01-minion-01/front3q/hurt/frames/frame-00.png",
+          "outputSha256": "24933af21ef99461b581f3a9f5ef388d8f7abed99c371dc53458e5dcdaa50f3f",
+          "generationRecord": "animations/collectible-f01-minion-01/front3q/hurt/source/frame-01-v1.png.generation.json",
+          "generationRecordSha256": "e1e74622534062e7ac5ec83a52dc3bac7e9033afa50e1f6f4e35f12245bca92b",
+          "operation": "uniform_alpha_le8_cleanup_then45px_transparent_padding_only_no_fit_shift_scale",
+          "alphaCleanupChangedPixelCount": 22853,
+          "receipt": "records/continuation-20261127/tingfeng-hurt-native-frame-01-imagegen-receipt.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-01-master-v1.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        },
+        {
+          "frameIndex": 1,
+          "source": "animations/collectible-f01-minion-01/front3q/hurt/source/frame-02-v1.png",
+          "sourceSha256": "1737318e8c7c5da7c7a00b6ef9b025938853f05b3686bab49356c2adf714995b",
+          "sourcePixelSha256": "e54cdcee58e8058f5b53453e75c69e7bdc74242db2ee2814dc936541539184d2",
+          "output": "delivery/animations/collectible-f01-minion-01/front3q/hurt/frames/frame-01.png",
+          "outputSha256": "34003512c6d391e8f76de3ecb1a2dd58f581ff62e205f3685d9ccf464c54a57f",
+          "generationRecord": "animations/collectible-f01-minion-01/front3q/hurt/source/frame-02-v1.png.generation.json",
+          "generationRecordSha256": "bee18ea9cf079e917d693734d8107b06a82fba598f7b497c9b84995d31787b7a",
+          "operation": "uniform_alpha_le8_cleanup_then45px_transparent_padding_only_no_fit_shift_scale",
+          "alphaCleanupChangedPixelCount": 59278,
+          "receipt": "records/continuation-20261127/tingfeng-hurt-native-frame-02-imagegen-receipt.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-01-master-v1.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        },
+        {
+          "frameIndex": 2,
+          "source": "animations/collectible-f01-minion-01/front3q/hurt/source/frame-03-v1.png",
+          "sourceSha256": "b3b9cf545b70c8ecb96d59a030458222785e584e5e2d2aeae17053e168765b45",
+          "sourcePixelSha256": "4f85e0916834f1d5993ecad0e53f59ce1dafbeada261f9aec83022da6206d89f",
+          "output": "delivery/animations/collectible-f01-minion-01/front3q/hurt/frames/frame-02.png",
+          "outputSha256": "b69f65fc59a3b2c5bda3e9b74e5dd3ae5130f3d9b107b399d0f8697e244aadc5",
+          "generationRecord": "animations/collectible-f01-minion-01/front3q/hurt/source/frame-03-v1.png.generation.json",
+          "generationRecordSha256": "7b1f53509829a33a1e82b150080cbe2fafcf7aa9ec9d81a6fc02017894827b15",
+          "operation": "uniform_alpha_le8_cleanup_then45px_transparent_padding_only_no_fit_shift_scale",
+          "alphaCleanupChangedPixelCount": 28831,
+          "receipt": "records/continuation-20261127/tingfeng-hurt-native-frame-03-imagegen-receipt.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-01-master-v1.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        },
+        {
+          "frameIndex": 3,
+          "source": "animations/collectible-f01-minion-01/front3q/hurt/source/frame-04-v1.png",
+          "sourceSha256": "5eb22159aa77bd6e777e8c987257c6050f661ec430a8c9ab9552cbe3c4fe62fc",
+          "sourcePixelSha256": "9cdf6b9be400931eb7cb23c9c0b31de07fff5265761cf35b79a0de27e84ba634",
+          "output": "delivery/animations/collectible-f01-minion-01/front3q/hurt/frames/frame-03.png",
+          "outputSha256": "5a6f894e446c81ef4d2332769697b7cbfa639398d96648193ebff2ec5d5806cf",
+          "generationRecord": "animations/collectible-f01-minion-01/front3q/hurt/source/frame-04-v1.png.generation.json",
+          "generationRecordSha256": "ac28c2fa1e49f59d9ba2203ef5ab0ca4b3285b2dcc53602ec4ea6c5768f65ece",
+          "operation": "uniform_alpha_le8_cleanup_then45px_transparent_padding_only_no_fit_shift_scale",
+          "alphaCleanupChangedPixelCount": 60477,
+          "receipt": "records/continuation-20261127/tingfeng-hurt-native-frame-04-imagegen-receipt.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-01-master-v1.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        }
+      ],
+      "gifs": [
+        {
+          "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/hurt-light-512.gif",
+          "sha256": "8fad9e83b5a010fc9d48598abd214d51395020aad77dbc03db3b37b217720796",
+          "canvas": [
+            512,
+            512
+          ],
+          "frames": 4,
+          "durationsMs": [
+            70,
+            90,
+            100,
+            140
+          ],
+          "previewLoop": 0,
+          "note": "GIF previews repeat for inspection; game action loop is specified only by animation.json."
+        },
+        {
+          "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/hurt-light-128.gif",
+          "sha256": "ee4b0463a23648bb1a5a2f1f6b9b70a0526efed8127e17529e8b1192b93b4b73",
+          "canvas": [
+            128,
+            128
+          ],
+          "frames": 4,
+          "durationsMs": [
+            70,
+            90,
+            100,
+            140
+          ],
+          "previewLoop": 0,
+          "note": "GIF previews repeat for inspection; game action loop is specified only by animation.json."
+        },
+        {
+          "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/hurt-dark-512.gif",
+          "sha256": "bb2495d45592d1c042ece2c6d5db2f73ffe733ffca7bb0c171945541661a9b94",
+          "canvas": [
+            512,
+            512
+          ],
+          "frames": 4,
+          "durationsMs": [
+            70,
+            90,
+            100,
+            140
+          ],
+          "previewLoop": 0,
+          "note": "GIF previews repeat for inspection; game action loop is specified only by animation.json."
+        },
+        {
+          "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/hurt-dark-128.gif",
+          "sha256": "38ec90a5b514ba5bc9f2b71bbeccc0a8b8a37e682afaefe9afd16ea3692943d2",
+          "canvas": [
+            128,
+            128
+          ],
+          "frames": 4,
+          "durationsMs": [
+            70,
+            90,
+            100,
+            140
+          ],
+          "previewLoop": 0,
+          "note": "GIF previews repeat for inspection; game action loop is specified only by animation.json."
+        }
+      ],
+      "html": [
+        {
+          "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/index.html",
+          "checkedLocalTargets": [
+            "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/hurt-light-512.gif",
+            "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/hurt-dark-512.gif",
+            "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/hurt-light-128.gif",
+            "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/hurt-dark-128.gif",
+            "delivery/animations/collectible-f01-minion-01/front3q/hurt/frames/frame-00.png",
+            "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/contact-light-dark.png",
+            "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/contact-128-light-dark.png",
+            "art/characters/collectible-f01-minion-01-master-v1.png",
+            "art/characters/collectible-f01-minion-01-master-v1.png",
+            "art/characters/collectible-f01-minion-01-master-v1.png",
+            "art/characters/collectible-f01-minion-01-master-v1.png"
+          ]
+        }
+      ],
+      "ownedManifest": {
+        "path": "records/continuation-20261127/tingfeng-hurt-owned-files.json",
+        "sha256": "0003f1dfa092b813a7f06e2b291ad3c947ad4dc430d5d4419f8247f8f2f12d68",
+        "membersVerified": 60,
+        "allMemberHashesCurrent": true
+      },
+      "actualReferenceOccurrences": 4
+    },
+    {
+      "key": "qingzhu-enter",
+      "checks": {
+        "reviewAndManifestHashBindings": true,
+        "allSourcesNative1254SquareRGBA": true,
+        "allOutputs1344SquareRGBA": true,
+        "allFramesUniqueDecodedSourcePixels": true,
+        "allDeclaredPixelOperationsExactlyVerified": true,
+        "allAtlasPixelsAndMapRectsVerified": true,
+        "fixedWithinActionRootAndPivotsVerified": true,
+        "timingEventsAndLoopMatchContract": true,
+        "all20VariantGIFTimingRelevantToThisAction": true,
+        "allLinkedHTMLTargetsExist": true,
+        "actualInputParameterPathsAndRefHashesVerified": true,
+        "viewAndAttachmentDeclarationsPresentInGenerationRecords": true,
+        "allCandidateAcceptanceFlagsPreserved": true,
+        "modelQualityUndisclosedNull": true
+      },
+      "errors": [],
+      "warnings": [
+        {
+          "id": "manifest_status_key_absent",
+          "detail": "artAcceptance and userReviewConfirmed correctly mark pending; no acceptance inferred."
+        },
+        {
+          "id": "summarized_reference_list_not_yet_linked",
+          "detail": "Per-frame generation actual inputs/hash/view+attach declarations verified. Worker may still be finalizing per-action JSON/MD reference summary."
+        },
+        {
+          "id": "owned_manifest_not_yet_created",
+          "detail": "Complete art package exists; owner worker still finalizing recoverable handoff metadata."
+        }
+      ],
+      "visualInspection": {
+        "tool": "tools.view_image",
+        "actuallyViewed": true,
+        "liveGUIPlaybackObserved": false,
+        "viewedFiles": [
+          "delivery/animations/collectible-f01-minion-02/front3q/enter/previews/contact-light-dark.png",
+          "qa/continuation-20261127/qingzhu-enter-boot-grid.png",
+          "art/characters/collectible-f01-minion-02-master-v1.png"
+        ],
+        "observations": [
+          "棕长发青年道家Q版剑客、背负竹帽、竹纹玉绿米白金袍、双手同持一柄银剑和红穗一致。",
+          "第2至第3姿势实际抬起的是画面右靴，和原提示预期抬画面左侧存在差异；第4帧提剑、第5至6帧归位可辨。",
+          "足部网格可见靴子位置、角度及轮廓变化；剑的视觉长度和金护手/握持体积随姿势变化，需用户确认可信度。",
+          "原生可见轮廓底边余量部分仅6至9px，未见实际截断，但未达到提示24px余量目标。导出统一加边不修复原生余量；不应把技术1344尺寸当成原生1254余量达标。"
+        ]
+      },
+      "actionId": "anim-collectible-f01-minion-02-portrait-enter",
+      "entityId": "collectible-f01-minion-02",
+      "manifest": "delivery/animations/collectible-f01-minion-02/front3q/enter/animation.json",
+      "manifestSha256": "109ed9c3196a7852bf4e8c39a83748b208da71415e220340d0125cdf9c436257",
+      "reviewRecord": "records/continuation-20261127/review-qingzhu-enter-items.json",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "events": [
+        {
+          "name": "custom:reveal",
+          "atMs": 240
+        }
+      ],
+      "gameActionLoop": false,
+      "frames": [
+        {
+          "frameIndex": 0,
+          "source": "animations/collectible-f01-minion-02/front3q/enter/source/frame-01-v1.png",
+          "sourceSha256": "ba767b123543515e5132295cfdd5768d1060a0a628c687dc7c3482cf763e2439",
+          "sourcePixelSha256": "5591172813c2b9198285b2227ba064371b6cf0caf0f44536944d23e4362226fe",
+          "output": "delivery/animations/collectible-f01-minion-02/front3q/enter/frames/frame-00.png",
+          "outputSha256": "2c7a94ade413a0a1d08f5ee141906be4d8fb2c3c2f84eccee8bcaefcfb44289c",
+          "generationRecord": "animations/collectible-f01-minion-02/front3q/enter/source/frame-01-v1.png.generation.json",
+          "generationRecordSha256": "73956e63c035e0d6a9ef2d5bcd7effe1462404889af372f6d0aa853dbe3570ad",
+          "operation": "alpha_le8_cleanup_then_uniform45px_padding_no_scaling_no_perframe_registration",
+          "alphaCleanupChangedPixelCount": 48697,
+          "receipt": "records/continuation-20261127/qingzhu-enter-frame-01-v1-call01.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+            "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\attack\\source\\frame-06-v1.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        },
+        {
+          "frameIndex": 1,
+          "source": "animations/collectible-f01-minion-02/front3q/enter/source/frame-02-v1.png",
+          "sourceSha256": "75c62bc523361679583e0affec3037146aa969fbad17dcc913bee669f3a66caa",
+          "sourcePixelSha256": "5a116a88a29db5d7b62a611c1acc4eb2d5cf4c23234130f99766ac322953ac60",
+          "output": "delivery/animations/collectible-f01-minion-02/front3q/enter/frames/frame-01.png",
+          "outputSha256": "383dd59aa708a3b0e4a5aa8f51a4b68a8c5c28875e2b68bfaae442bc3242b8b8",
+          "generationRecord": "animations/collectible-f01-minion-02/front3q/enter/source/frame-02-v1.png.generation.json",
+          "generationRecordSha256": "24246b7fd6c7a2ce2527c8167b3c10fef5f1b5f750b7f8f053d5182fdbda1303",
+          "operation": "alpha_le8_cleanup_then_uniform45px_padding_no_scaling_no_perframe_registration",
+          "alphaCleanupChangedPixelCount": 64982,
+          "receipt": "records/continuation-20261127/qingzhu-enter-frame-02-v1-call01.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+            "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\attack\\source\\frame-06-v1.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        },
+        {
+          "frameIndex": 2,
+          "source": "animations/collectible-f01-minion-02/front3q/enter/source/frame-03-v1.png",
+          "sourceSha256": "abc876bb73861fd973afba263b1d767cb1eec71d60bfa296a6e5d0e127833805",
+          "sourcePixelSha256": "1507c9c32a2e804135345e1975f6a5a53c42041c2c8f3e256b4adc16be8bdd7b",
+          "output": "delivery/animations/collectible-f01-minion-02/front3q/enter/frames/frame-02.png",
+          "outputSha256": "7cdd0f2ac48d055d1b55b0cbe7e11c2445e7c60c3254e5e6f17a45a7274a4df4",
+          "generationRecord": "animations/collectible-f01-minion-02/front3q/enter/source/frame-03-v1.png.generation.json",
+          "generationRecordSha256": "7e28d6a5e128b0390afb26d85642670b0baf9f1d286d5c2991dbc31dc156ab69",
+          "operation": "alpha_le8_cleanup_then_uniform45px_padding_no_scaling_no_perframe_registration",
+          "alphaCleanupChangedPixelCount": 52220,
+          "receipt": "records/continuation-20261127/qingzhu-enter-frame-03-v1-call01.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+            "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\attack\\source\\frame-06-v1.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        },
+        {
+          "frameIndex": 3,
+          "source": "animations/collectible-f01-minion-02/front3q/enter/source/frame-04-v1.png",
+          "sourceSha256": "c33c5203ac7e51affccd7ab231863c07cb79d6acb2f6a33956cffd9ff4f3a15b",
+          "sourcePixelSha256": "95f07cefecd6e897ee0a90a85c78bd6de70e2d1f078cda6c3ad67e61d59fca08",
+          "output": "delivery/animations/collectible-f01-minion-02/front3q/enter/frames/frame-03.png",
+          "outputSha256": "12ada5da46b1280385a98e4e6292db6958bb9315e1d19c26c042d7e55375b371",
+          "generationRecord": "animations/collectible-f01-minion-02/front3q/enter/source/frame-04-v1.png.generation.json",
+          "generationRecordSha256": "1d7990830144692c01949696bf1f9ca8c90aca6571fdc912261fe7f771d52a4c",
+          "operation": "alpha_le8_cleanup_then_uniform45px_padding_no_scaling_no_perframe_registration",
+          "alphaCleanupChangedPixelCount": 52916,
+          "receipt": "records/continuation-20261127/qingzhu-enter-frame-04-v1-call01.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+            "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\attack\\source\\frame-06-v1.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        },
+        {
+          "frameIndex": 4,
+          "source": "animations/collectible-f01-minion-02/front3q/enter/source/frame-05-v1.png",
+          "sourceSha256": "fe3a9fe1d415144250a48a6bf9ddd29347ae79524fbbb50f059f0f3b296f973c",
+          "sourcePixelSha256": "e65de5db71436e287748709de90dc91ff340960a1ad0dd3291845a25f622f54e",
+          "output": "delivery/animations/collectible-f01-minion-02/front3q/enter/frames/frame-04.png",
+          "outputSha256": "ec4f71da38520be463f22b14250ce591c5a1e4fbfa59470bb1c97547c30a204a",
+          "generationRecord": "animations/collectible-f01-minion-02/front3q/enter/source/frame-05-v1.png.generation.json",
+          "generationRecordSha256": "a13b39048c85b69cbbfd3411b9378ce7e47bbed029345c26372995c6c5b7a86c",
+          "operation": "alpha_le8_cleanup_then_uniform45px_padding_no_scaling_no_perframe_registration",
+          "alphaCleanupChangedPixelCount": 54868,
+          "receipt": "records/continuation-20261127/qingzhu-enter-frame-05-v1-call01.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+            "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\attack\\source\\frame-06-v1.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        },
+        {
+          "frameIndex": 5,
+          "source": "animations/collectible-f01-minion-02/front3q/enter/source/frame-06-v1.png",
+          "sourceSha256": "666fa0029774fe678d630a3ed69dacf7fe997f4c4b4034ceefab8896a4efad75",
+          "sourcePixelSha256": "312f96c9869d463e291652ac26aa36455edc7786c5db126dfe9875fe5515323c",
+          "output": "delivery/animations/collectible-f01-minion-02/front3q/enter/frames/frame-05.png",
+          "outputSha256": "f1800616d44067e9ed88f5e45395bb14bd9d6eb50d6a782a1bd169378de2410f",
+          "generationRecord": "animations/collectible-f01-minion-02/front3q/enter/source/frame-06-v1.png.generation.json",
+          "generationRecordSha256": "8926934bdf29eb406370cb5dc3d7b731da33351cdf5d841767550c0c4442836e",
+          "operation": "alpha_le8_cleanup_then_uniform45px_padding_no_scaling_no_perframe_registration",
+          "alphaCleanupChangedPixelCount": 75208,
+          "receipt": "records/continuation-20261127/qingzhu-enter-frame-06-v1-call01.json",
+          "actualReferencePaths": [
+            "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+            "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\attack\\source\\frame-06-v1.png"
+          ],
+          "sourceAndOutputPixelEqualityAfterDeclaredOperation": true
+        }
+      ],
+      "gifs": [
+        {
+          "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/previews/enter-light-512.gif",
+          "sha256": "1fc488c501899b921c82fe568745e886fcf811bd441d2c3db28aa20837e8e40c",
+          "canvas": [
+            512,
+            512
+          ],
+          "frames": 6,
+          "durationsMs": [
+            80,
+            80,
+            80,
+            120,
+            100,
+            100
+          ],
+          "previewLoop": 0,
+          "note": "GIF previews repeat for inspection; game action loop is specified only by animation.json."
+        },
+        {
+          "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/previews/enter-light-128.gif",
+          "sha256": "1ded6eecef8f3bad6aeae42cba0bea1bb5d3db6eae3551b42670571248e28063",
+          "canvas": [
+            128,
+            128
+          ],
+          "frames": 6,
+          "durationsMs": [
+            80,
+            80,
+            80,
+            120,
+            100,
+            100
+          ],
+          "previewLoop": 0,
+          "note": "GIF previews repeat for inspection; game action loop is specified only by animation.json."
+        },
+        {
+          "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/previews/enter-dark-512.gif",
+          "sha256": "bff81b49678c69435c16d4ac62c27c5f56d468401410b3435bcdef59762b117c",
+          "canvas": [
+            512,
+            512
+          ],
+          "frames": 6,
+          "durationsMs": [
+            80,
+            80,
+            80,
+            120,
+            100,
+            100
+          ],
+          "previewLoop": 0,
+          "note": "GIF previews repeat for inspection; game action loop is specified only by animation.json."
+        },
+        {
+          "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/previews/enter-dark-128.gif",
+          "sha256": "01aa9df84ebdd7f8bb04ae81a81e73cb4468c5b81ab47b082822f2f9db1c7e94",
+          "canvas": [
+            128,
+            128
+          ],
+          "frames": 6,
+          "durationsMs": [
+            80,
+            80,
+            80,
+            120,
+            100,
+            100
+          ],
+          "previewLoop": 0,
+          "note": "GIF previews repeat for inspection; game action loop is specified only by animation.json."
+        }
+      ],
+      "html": [
+        {
+          "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/previews/index.html",
+          "checkedLocalTargets": [
+            "delivery/animations/collectible-f01-minion-02/front3q/enter/previews/enter-light-512.gif",
+            "delivery/animations/collectible-f01-minion-02/front3q/enter/previews/enter-dark-512.gif",
+            "delivery/animations/collectible-f01-minion-02/front3q/enter/previews/enter-light-128.gif",
+            "delivery/animations/collectible-f01-minion-02/front3q/enter/previews/enter-dark-128.gif",
+            "delivery/animations/collectible-f01-minion-02/front3q/enter/frames/frame-00.png",
+            "delivery/animations/collectible-f01-minion-02/front3q/enter/previews/contact-light-dark.png",
+            "animations/collectible-f01-minion-02/front3q/enter/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-02/front3q/enter/source/frame-01-v1.png.generation.json",
+            "prompts/continuation-20261127/qingzhu-enter/frame-01-load-v1.txt",
+            "animations/collectible-f01-minion-02/front3q/enter/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-02/front3q/enter/source/frame-02-v1.png.generation.json",
+            "prompts/continuation-20261127/qingzhu-enter/frame-02-step_in-v1.txt",
+            "animations/collectible-f01-minion-02/front3q/enter/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-02/front3q/enter/source/frame-03-v1.png.generation.json",
+            "prompts/continuation-20261127/qingzhu-enter/frame-03-plant-v1.txt",
+            "animations/collectible-f01-minion-02/front3q/enter/source/frame-04-v1.png",
+            "animations/collectible-f01-minion-02/front3q/enter/source/frame-04-v1.png.generation.json",
+            "prompts/continuation-20261127/qingzhu-enter/frame-04-reveal-v1.txt",
+            "animations/collectible-f01-minion-02/front3q/enter/source/frame-05-v1.png",
+            "animations/collectible-f01-minion-02/front3q/enter/source/frame-05-v1.png.generation.json",
+            "prompts/continuation-20261127/qingzhu-enter/frame-05-settle-v1.txt",
+            "animations/collectible-f01-minion-02/front3q/enter/source/frame-06-v1.png",
+            "animations/collectible-f01-minion-02/front3q/enter/source/frame-06-v1.png.generation.json",
+            "prompts/continuation-20261127/qingzhu-enter/frame-06-ready-v1.txt"
+          ]
+        }
+      ],
+      "ownedManifest": {
+        "expectedPath": "records/continuation-20261127/qingzhu-enter-owned-files.json",
+        "existsAtAudit": false
+      },
+      "actualReferenceOccurrences": 12
+    }
+  ],
+  "inputFiles": [
+    {
+      "path": "animations/action-contract.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\action-contract.json",
+      "sha256": "ebee8b28397631cf481bbc6486e5d20919e5d4814fbf8dd829bed40dc6a609ba",
+      "bytes": 1425022
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/hurt/source/frame-01-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-01\\front3q\\hurt\\source\\frame-01-v1.png",
+      "sha256": "e4e0760cc07dc0cba8bdd242f124a76d0567c66f30b1adaee13695862f675357",
+      "bytes": 1078510
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/hurt/source/frame-01-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-01\\front3q\\hurt\\source\\frame-01-v1.png.generation.json",
+      "sha256": "e1e74622534062e7ac5ec83a52dc3bac7e9033afa50e1f6f4e35f12245bca92b",
+      "bytes": 6832
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/hurt/source/frame-02-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-01\\front3q\\hurt\\source\\frame-02-v1.png",
+      "sha256": "1737318e8c7c5da7c7a00b6ef9b025938853f05b3686bab49356c2adf714995b",
+      "bytes": 1152872
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/hurt/source/frame-02-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-01\\front3q\\hurt\\source\\frame-02-v1.png.generation.json",
+      "sha256": "bee18ea9cf079e917d693734d8107b06a82fba598f7b497c9b84995d31787b7a",
+      "bytes": 7014
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/hurt/source/frame-03-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-01\\front3q\\hurt\\source\\frame-03-v1.png",
+      "sha256": "b3b9cf545b70c8ecb96d59a030458222785e584e5e2d2aeae17053e168765b45",
+      "bytes": 1076369
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/hurt/source/frame-03-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-01\\front3q\\hurt\\source\\frame-03-v1.png.generation.json",
+      "sha256": "7b1f53509829a33a1e82b150080cbe2fafcf7aa9ec9d81a6fc02017894827b15",
+      "bytes": 6885
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/hurt/source/frame-04-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-01\\front3q\\hurt\\source\\frame-04-v1.png",
+      "sha256": "5eb22159aa77bd6e777e8c987257c6050f661ec430a8c9ab9552cbe3c4fe62fc",
+      "bytes": 1093921
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/hurt/source/frame-04-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-01\\front3q\\hurt\\source\\frame-04-v1.png.generation.json",
+      "sha256": "ac28c2fa1e49f59d9ba2203ef5ab0ca4b3285b2dcc53602ec4ea6c5768f65ece",
+      "bytes": 6846
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-01\\front3q\\idle\\source\\frame-01-v1.png",
+      "sha256": "2bb696a15e07458cfa345339fd1bc73a9db7b05498c3b71338462d217dfcade7",
+      "bytes": 1054591
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-01\\front3q\\idle\\source\\frame-01-v1.png.generation.json",
+      "sha256": "ad5a5a737f2766b65f6c4f05706b0770bc8f280962e3180fa3bc89952872e26d",
+      "bytes": 4881
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/idle/source/frame-02-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-01\\front3q\\idle\\source\\frame-02-v1.png",
+      "sha256": "d8685de39f111ed3bddd330757085b8a0c7c746136c33040662a32fb9813507b",
+      "bytes": 1143798
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/idle/source/frame-02-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-01\\front3q\\idle\\source\\frame-02-v1.png.generation.json",
+      "sha256": "c61f0520a2eb2253693fbc04b95497fcd5f1f819e5b99b875d5526069096ef51",
+      "bytes": 5702
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/idle/source/frame-03-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-01\\front3q\\idle\\source\\frame-03-v1.png",
+      "sha256": "2ae1068757631376d50300abc641ce40dd5162334b6cec248d1b08ddba7b1622",
+      "bytes": 1062605
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/idle/source/frame-03-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-01\\front3q\\idle\\source\\frame-03-v1.png.generation.json",
+      "sha256": "b4827ee74ac22e82e192debc81fc2d3e7a9f93014c08dfa96f5d25409cdd7285",
+      "bytes": 5696
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/idle/source/frame-04-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-01\\front3q\\idle\\source\\frame-04-v1.png",
+      "sha256": "84495c7f24db4e796c7bd316fb516b3615a6d669d59176c367c8b83e98fb5e20",
+      "bytes": 1029188
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/idle/source/frame-04-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-01\\front3q\\idle\\source\\frame-04-v1.png.generation.json",
+      "sha256": "24e4771899c2029783328dfa05f2bc26295a69a34a689a0cad64414627c8692f",
+      "bytes": 5677
+    },
+    {
+      "path": "animations/collectible-f01-minion-02/front3q/attack/source/frame-06-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\attack\\source\\frame-06-v1.png",
+      "sha256": "f1c2b7a7ce81aebd2b5d3ffb621230df7c5cb8271cc7a499e65eefbde860b15c",
+      "bytes": 1813271
+    },
+    {
+      "path": "animations/collectible-f01-minion-02/front3q/enter/source/frame-01-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\enter\\source\\frame-01-v1.png",
+      "sha256": "ba767b123543515e5132295cfdd5768d1060a0a628c687dc7c3482cf763e2439",
+      "bytes": 1909990
+    },
+    {
+      "path": "animations/collectible-f01-minion-02/front3q/enter/source/frame-01-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\enter\\source\\frame-01-v1.png.generation.json",
+      "sha256": "73956e63c035e0d6a9ef2d5bcd7effe1462404889af372f6d0aa853dbe3570ad",
+      "bytes": 5976
+    },
+    {
+      "path": "animations/collectible-f01-minion-02/front3q/enter/source/frame-02-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\enter\\source\\frame-02-v1.png",
+      "sha256": "75c62bc523361679583e0affec3037146aa969fbad17dcc913bee669f3a66caa",
+      "bytes": 1840718
+    },
+    {
+      "path": "animations/collectible-f01-minion-02/front3q/enter/source/frame-02-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\enter\\source\\frame-02-v1.png.generation.json",
+      "sha256": "24246b7fd6c7a2ce2527c8167b3c10fef5f1b5f750b7f8f053d5182fdbda1303",
+      "bytes": 6011
+    },
+    {
+      "path": "animations/collectible-f01-minion-02/front3q/enter/source/frame-03-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\enter\\source\\frame-03-v1.png",
+      "sha256": "abc876bb73861fd973afba263b1d767cb1eec71d60bfa296a6e5d0e127833805",
+      "bytes": 1804097
+    },
+    {
+      "path": "animations/collectible-f01-minion-02/front3q/enter/source/frame-03-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\enter\\source\\frame-03-v1.png.generation.json",
+      "sha256": "7e28d6a5e128b0390afb26d85642670b0baf9f1d286d5c2991dbc31dc156ab69",
+      "bytes": 5987
+    },
+    {
+      "path": "animations/collectible-f01-minion-02/front3q/enter/source/frame-04-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\enter\\source\\frame-04-v1.png",
+      "sha256": "c33c5203ac7e51affccd7ab231863c07cb79d6acb2f6a33956cffd9ff4f3a15b",
+      "bytes": 1859167
+    },
+    {
+      "path": "animations/collectible-f01-minion-02/front3q/enter/source/frame-04-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\enter\\source\\frame-04-v1.png.generation.json",
+      "sha256": "1d7990830144692c01949696bf1f9ca8c90aca6571fdc912261fe7f771d52a4c",
+      "bytes": 6054
+    },
+    {
+      "path": "animations/collectible-f01-minion-02/front3q/enter/source/frame-05-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\enter\\source\\frame-05-v1.png",
+      "sha256": "fe3a9fe1d415144250a48a6bf9ddd29347ae79524fbbb50f059f0f3b296f973c",
+      "bytes": 1780632
+    },
+    {
+      "path": "animations/collectible-f01-minion-02/front3q/enter/source/frame-05-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\enter\\source\\frame-05-v1.png.generation.json",
+      "sha256": "a13b39048c85b69cbbfd3411b9378ce7e47bbed029345c26372995c6c5b7a86c",
+      "bytes": 5971
+    },
+    {
+      "path": "animations/collectible-f01-minion-02/front3q/enter/source/frame-06-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\enter\\source\\frame-06-v1.png",
+      "sha256": "666fa0029774fe678d630a3ed69dacf7fe997f4c4b4034ceefab8896a4efad75",
+      "bytes": 1713276
+    },
+    {
+      "path": "animations/collectible-f01-minion-02/front3q/enter/source/frame-06-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\enter\\source\\frame-06-v1.png.generation.json",
+      "sha256": "8926934bdf29eb406370cb5dc3d7b731da33351cdf5d841767550c0c4442836e",
+      "bytes": 5968
+    },
+    {
+      "path": "animations/hero-03/front3q/defeat/source/frame-01-native-v1.imagegen-receipt.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-01-native-v1.imagegen-receipt.json",
+      "sha256": "b57037b9a311bf2a47db2f47f89667faefd761804072f360227e75005dcbe43e",
+      "bytes": 1085
+    },
+    {
+      "path": "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-01-native-v1.png",
+      "sha256": "ed5a6617b3415c412f33e11e9c5066638fd0a5c73469c7440b2e49e5586ffed9",
+      "bytes": 1500365
+    },
+    {
+      "path": "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-01-native-v1.png.generation.json",
+      "sha256": "2558952b560c0b395a625f2a430e89c60437bc8e04240959e35aae80354c1fc6",
+      "bytes": 6984
+    },
+    {
+      "path": "animations/hero-03/front3q/defeat/source/frame-02-native-v1.imagegen-receipt.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-02-native-v1.imagegen-receipt.json",
+      "sha256": "6205776235dcbf158f345cb036e9f4f3bddb651333b88de309bdf09b21fe6d33",
+      "bytes": 1085
+    },
+    {
+      "path": "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-02-native-v1.png",
+      "sha256": "e3de3f5b2535ace0227691d6c41113746708f2636e1f3c6b9cd9e7bc9b5c08aa",
+      "bytes": 1500508
+    },
+    {
+      "path": "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-02-native-v1.png.generation.json",
+      "sha256": "8f7e16ee1bb5d06a85052f304a1b65d67cbc9c30841c807daae3e14923402139",
+      "bytes": 7021
+    },
+    {
+      "path": "animations/hero-03/front3q/defeat/source/frame-03-native-v1.imagegen-receipt.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-03-native-v1.imagegen-receipt.json",
+      "sha256": "1630554a7286cd610835175ad4acad246bae628f2750fac1a0f1dc98b1229801",
+      "bytes": 1085
+    },
+    {
+      "path": "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-03-native-v1.png",
+      "sha256": "360c6ca8dfa87eaaef545a9bb7d738b953cd292f4d876e3f83875e43da89b2d9",
+      "bytes": 1569368
+    },
+    {
+      "path": "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-03-native-v1.png.generation.json",
+      "sha256": "ab1804f2abd02522e8cf438654ffbee70872e6b77c02bc8c08174c1f0532c0fe",
+      "bytes": 7026
+    },
+    {
+      "path": "animations/hero-03/front3q/defeat/source/frame-04-native-v1.imagegen-receipt.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-04-native-v1.imagegen-receipt.json",
+      "sha256": "7c680d6bc872c4127b66dcd21605abfa9597324a5ec5a27da1fb0bd784646390",
+      "bytes": 1085
+    },
+    {
+      "path": "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-04-native-v1.png",
+      "sha256": "f0bb1b9fb71e237d3c9985c6f979645ff560a10250ed14e33722d464db9195b1",
+      "bytes": 1584241
+    },
+    {
+      "path": "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-04-native-v1.png.generation.json",
+      "sha256": "b9eb55f90cfd294e8f81a70bc18e17eebc837a4dbd291afedd49881081711493",
+      "bytes": 7105
+    },
+    {
+      "path": "animations/hero-03/front3q/defeat/source/frame-05-native-v1.imagegen-receipt.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-05-native-v1.imagegen-receipt.json",
+      "sha256": "50e85ff38260da61b8721dc24cc3667daf8a7ff2e4be5a4a45e03e24935ececb",
+      "bytes": 1085
+    },
+    {
+      "path": "animations/hero-03/front3q/defeat/source/frame-05-native-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-05-native-v1.png",
+      "sha256": "7e0ecce958e6ccc92e8d399a23f008e20a6e407bd3acfbc5bf25f1a3e1b50b8f",
+      "bytes": 1684477
+    },
+    {
+      "path": "animations/hero-03/front3q/defeat/source/frame-05-native-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-05-native-v1.png.generation.json",
+      "sha256": "f3ab705d77153d6a2e7a1c4d4d35e5fcec8b585468fe273412cb44714c0c8801",
+      "bytes": 7154
+    },
+    {
+      "path": "animations/hero-03/front3q/defeat/source/frame-05-native-v2.imagegen-receipt.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-05-native-v2.imagegen-receipt.json",
+      "sha256": "cce73dc630d527ef66708e814c733e47535b63123f25e65d0acdc923ad44ce67",
+      "bytes": 1085
+    },
+    {
+      "path": "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-05-native-v2.png",
+      "sha256": "58b52b16ef8f4c7528e9174c4b72b855a8f90f3b515eecc8b2c293835c37fc72",
+      "bytes": 1558367
+    },
+    {
+      "path": "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-05-native-v2.png.generation.json",
+      "sha256": "81fa43e5fa671de4b54d958ab7a7eb18df5d0306666ebc6272b98db122f0a8b2",
+      "bytes": 9373
+    },
+    {
+      "path": "animations/hero-03/front3q/defeat/source/frame-06-native-v1.imagegen-receipt.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-06-native-v1.imagegen-receipt.json",
+      "sha256": "f88eaa0848e4eda2a14088830ea6c7ad8bd2faa45fdad20338031d0a3f58847e",
+      "bytes": 1085
+    },
+    {
+      "path": "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-06-native-v1.png",
+      "sha256": "7d3f2285a658d5d128a1ccfa461fc4f9a86a80448be1be45de179992c5a6f20d",
+      "bytes": 1565923
+    },
+    {
+      "path": "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-06-native-v1.png.generation.json",
+      "sha256": "a35f9389b505d552aa7ca69e5d50173ea5c82f5627e510bb3333d581541f882f",
+      "bytes": 9314
+    },
+    {
+      "path": "animations/hero-03/front3q/victory/source/frame-01-native-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\victory\\source\\frame-01-native-v1.png",
+      "sha256": "7ec241f4a5b295a45cbe83362fead505e8621b5053b48e64faba794e268c946c",
+      "bytes": 1596795
+    },
+    {
+      "path": "animations/hero-03/front3q/victory/source/frame-01-native-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\victory\\source\\frame-01-native-v1.png.generation.json",
+      "sha256": "2b9b078355ee273b20f4018c047aef6ccbe39a627fa3d74e0ec302dc18aa3b5b",
+      "bytes": 6699
+    },
+    {
+      "path": "animations/hero-03/front3q/victory/source/frame-02-native-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\victory\\source\\frame-02-native-v1.png",
+      "sha256": "0d46412109609d767ab01c159af6142e20fcccf8a8036266f97009f7976469b6",
+      "bytes": 1651965
+    },
+    {
+      "path": "animations/hero-03/front3q/victory/source/frame-02-native-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\victory\\source\\frame-02-native-v1.png.generation.json",
+      "sha256": "512ce8758ff784d71a8ad476a9dcd69f1c26538ea1cf7ca577ac9c4294e5bc6f",
+      "bytes": 6751
+    },
+    {
+      "path": "animations/hero-03/front3q/victory/source/frame-03-native-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\victory\\source\\frame-03-native-v1.png",
+      "sha256": "9e0c0d5c967f4028c0f9574912130dcb3d0362e690f3b2a0f8a8eb4882afb6a1",
+      "bytes": 1764144
+    },
+    {
+      "path": "animations/hero-03/front3q/victory/source/frame-03-native-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\victory\\source\\frame-03-native-v1.png.generation.json",
+      "sha256": "d4e4a64bb6ca5d00fbbbc21f3584df0cf9b9eb97e2b71387320fbacfc6823354",
+      "bytes": 6754
+    },
+    {
+      "path": "animations/hero-03/front3q/victory/source/frame-04-native-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\victory\\source\\frame-04-native-v1.png",
+      "sha256": "08fd985cfa0eec5e86f4d1cb44e324cbd47ba52afb3d592dbe915833dca1efbf",
+      "bytes": 1677222
+    },
+    {
+      "path": "animations/hero-03/front3q/victory/source/frame-04-native-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\victory\\source\\frame-04-native-v1.png.generation.json",
+      "sha256": "b136a7a8f77dfb3b067d3db6bf68744cff08e4912775040df1225e0f8fc375ca",
+      "bytes": 6943
+    },
+    {
+      "path": "animations/hero-03/front3q/victory/source/frame-05-native-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\victory\\source\\frame-05-native-v1.png",
+      "sha256": "ed75cfe4ac15ae897f800b5416f6ea6f76b238a0fd8af07ee7a4f42ce85848e0",
+      "bytes": 1753300
+    },
+    {
+      "path": "animations/hero-03/front3q/victory/source/frame-05-native-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\victory\\source\\frame-05-native-v1.png.generation.json",
+      "sha256": "64511023db22d7be82d2fd931729dd6b1e4530bbf05f88d4654b77921c147f46",
+      "bytes": 6881
+    },
+    {
+      "path": "animations/hero-03/front3q/victory/source/frame-06-native-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\victory\\source\\frame-06-native-v1.png",
+      "sha256": "a35d8d20f8e5c37e59613187af028f795aa23f360e1ca62596cb907f03c34734",
+      "bytes": 1565016
+    },
+    {
+      "path": "animations/hero-03/front3q/victory/source/frame-06-native-v1.png.generation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\victory\\source\\frame-06-native-v1.png.generation.json",
+      "sha256": "4def8dfb2549143a513fe4eec059715dda188f114e62181a70fbeeaa606764d3",
+      "bytes": 6934
+    },
+    {
+      "path": "art/characters/collectible-f01-minion-01-master-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-01-master-v1.png",
+      "sha256": "cd4b12cd9807f0d21f671e70bef58f611cde825f7e32467a72c90a0d6088be11",
+      "bytes": 1052325
+    },
+    {
+      "path": "art/characters/collectible-f01-minion-02-master-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+      "sha256": "5b7ebb92755cebaf6bbe7a7bd38fe6daed5bb1e5c752e0ec069f3f30c94024f0",
+      "bytes": 1841331
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/animation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\animation.json",
+      "sha256": "20d1e4eb752b6739c7d0a2fd72e27f79fe5e4e6a51327b2087d1d9d74b6d0129",
+      "bytes": 22532
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/atlas.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\atlas.json",
+      "sha256": "a2394a54909cc38cba5b237558421130c836400582316de9be7742c1dc988cb7",
+      "bytes": 1651
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/atlas.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\atlas.png",
+      "sha256": "e7d41ab7780af72f8464ebc6be9f5c39fd488baa922a5e425c9518001e433328",
+      "bytes": 4272449
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/atlas.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\atlas.png.processing.json",
+      "sha256": "b98aa2df67f5dbf7633b1ed2ce28313d9a36cbdcf1fe889428a844593cd4c37c",
+      "bytes": 1220
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/frames/frame-00.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\frames\\frame-00.png",
+      "sha256": "24933af21ef99461b581f3a9f5ef388d8f7abed99c371dc53458e5dcdaa50f3f",
+      "bytes": 1062294
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/frames/frame-00.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\frames\\frame-00.png.processing.json",
+      "sha256": "bd1188e9b1baf4d6e654470c59e29928e57e8fd7898ada8992179cf0d9a2f8f6",
+      "bytes": 2723
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/frames/frame-01.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\frames\\frame-01.png",
+      "sha256": "34003512c6d391e8f76de3ecb1a2dd58f581ff62e205f3685d9ccf464c54a57f",
+      "bytes": 1108087
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/frames/frame-01.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\frames\\frame-01.png.processing.json",
+      "sha256": "792252a85e976da3e5e3310b653d11933c1fa39e4f70008a014f0e5f31aa2420",
+      "bytes": 2721
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/frames/frame-02.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\frames\\frame-02.png",
+      "sha256": "b69f65fc59a3b2c5bda3e9b74e5dd3ae5130f3d9b107b399d0f8697e244aadc5",
+      "bytes": 1052870
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/frames/frame-02.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\frames\\frame-02.png.processing.json",
+      "sha256": "c065b0ea7a09e7ecf09464f999c5724b55b90c3262a7ac18aa89f21e27bcda1b",
+      "bytes": 2722
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/frames/frame-03.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\frames\\frame-03.png",
+      "sha256": "5a6f894e446c81ef4d2332769697b7cbfa639398d96648193ebff2ec5d5806cf",
+      "bytes": 1040183
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/frames/frame-03.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\frames\\frame-03.png.processing.json",
+      "sha256": "e04ce2dd657d3245e4c7e96dd906d6f82d5552653db98de2206963e86a327e34",
+      "bytes": 2722
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/contact-128-light-dark.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\previews\\contact-128-light-dark.png",
+      "sha256": "e075a2ba436643f2edac9a88605d9b0d4ffd96e8a80974332be00d7e6be2f773",
+      "bytes": 110041
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/contact-128-light-dark.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\previews\\contact-128-light-dark.png.processing.json",
+      "sha256": "5c7b1e0e615ad69bd55bd150a42e21e07134b05902ee229e2666f9d6974ad54b",
+      "bytes": 1238
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/contact-light-dark.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\previews\\contact-light-dark.png",
+      "sha256": "8d654861708d26cc0ec5627797ebdcc313a12c8ae8e6f42273382196d3904aef",
+      "bytes": 1237425
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/contact-light-dark.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\previews\\contact-light-dark.png.processing.json",
+      "sha256": "0c929b7d5fc18222fcef3b7386dafbd0e405d8e196e21f72499726bbb1b8d9d4",
+      "bytes": 1234
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/hurt-dark-128.gif",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\previews\\hurt-dark-128.gif",
+      "sha256": "38ec90a5b514ba5bc9f2b71bbeccc0a8b8a37e682afaefe9afd16ea3692943d2",
+      "bytes": 27654
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/hurt-dark-128.gif.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\previews\\hurt-dark-128.gif.processing.json",
+      "sha256": "d9405992496cf68bafec6633cdc6ab7d6fda0f06ac91ab0afc6d1f0132b742b9",
+      "bytes": 1444
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/hurt-dark-512.gif",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\previews\\hurt-dark-512.gif",
+      "sha256": "bb2495d45592d1c042ece2c6d5db2f73ffe733ffca7bb0c171945541661a9b94",
+      "bytes": 253548
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/hurt-dark-512.gif.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\previews\\hurt-dark-512.gif.processing.json",
+      "sha256": "8b7e686c50707d317c2126a3690837ba6002c5883af7c8fece2ef2a748ba1893",
+      "bytes": 1444
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/hurt-light-128.gif",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\previews\\hurt-light-128.gif",
+      "sha256": "ee4b0463a23648bb1a5a2f1f6b9b70a0526efed8127e17529e8b1192b93b4b73",
+      "bytes": 27475
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/hurt-light-128.gif.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\previews\\hurt-light-128.gif.processing.json",
+      "sha256": "9a79744cb446b47d49c35be8b4eb14cfd108f334fbefea5a8652857475be7f2c",
+      "bytes": 1445
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/hurt-light-512.gif",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\previews\\hurt-light-512.gif",
+      "sha256": "8fad9e83b5a010fc9d48598abd214d51395020aad77dbc03db3b37b217720796",
+      "bytes": 254741
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/hurt-light-512.gif.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\previews\\hurt-light-512.gif.processing.json",
+      "sha256": "cb36c07e927f07c8e73f1c3e34b5947770a5ae1cb4b85d969b4fc98d4c2a926b",
+      "bytes": 1445
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/index.html",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\hurt\\previews\\index.html",
+      "sha256": "8ffc9f126d16afe8120ff0aa4faa48b1e58f1000142ee2fde778672f0669dda3",
+      "bytes": 4218
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/animation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\animation.json",
+      "sha256": "4bd47cdf6885edece01b98b07864e443d73fbe527bf2bee481c64a4d727ab3e9",
+      "bytes": 17311
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/atlas.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\atlas.json",
+      "sha256": "0360a74c5a51afd1e8b4ab21c5652882819b6bdf5cb24321c7cc31dd311f32b8",
+      "bytes": 1651
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/atlas.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\atlas.png",
+      "sha256": "c98cac86a111761b47ccfa12d25e3edec2c3a92cef4414d08720300fd6f4048d",
+      "bytes": 4133561
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/atlas.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\atlas.png.processing.json",
+      "sha256": "e17010c1cec618ea0567ff9f37bb41f22f5ca7130ef748ec5ca5e15b1b0afb46",
+      "bytes": 1142
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/frames/frame-00.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\frames\\frame-00.png",
+      "sha256": "bbf865d87e3db2a1d66e1ccee09a7aff281ec12752c6f25c9c70132f16e0f3b9",
+      "bytes": 1025434
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/frames/frame-00.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\frames\\frame-00.png.processing.json",
+      "sha256": "431d0ef89be1bc39a2f8e324eaa687f69e6ed2cbed40e34db562c2ee4306aebe",
+      "bytes": 1247
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/frames/frame-01.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\frames\\frame-01.png",
+      "sha256": "72a1d23c3579498526307794597165fe114e370e048fbb88b4d53cd2059d06b7",
+      "bytes": 1076865
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/frames/frame-01.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\frames\\frame-01.png.processing.json",
+      "sha256": "bb82ec8cd1902d575802a45bfe3b8de93166a4fa5cc572814cd2ed205bcaca1c",
+      "bytes": 1246
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/frames/frame-02.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\frames\\frame-02.png",
+      "sha256": "f2f0e7d6daeecdcf0eb229712fcccefd4bcd267cf4e85ef7880113ac951ac7ae",
+      "bytes": 1032246
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/frames/frame-02.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\frames\\frame-02.png.processing.json",
+      "sha256": "a0f8d24c8b62d2b34173b7acf07229be281a4e57abc840c03f2a6ab6a8eab651",
+      "bytes": 1245
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/frames/frame-03.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\frames\\frame-03.png",
+      "sha256": "c273c780da7c3c28c182dd86a65bbc5be09a370b4241ea58d4e3628b7ee1a975",
+      "bytes": 1000088
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/frames/frame-03.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\frames\\frame-03.png.processing.json",
+      "sha256": "c4e44c46c35e3fe4eaff870f95017e8f323d8b7f69daed905dee6efc1db95ac8",
+      "bytes": 1246
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/contact-128-light-dark.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\previews\\contact-128-light-dark.png",
+      "sha256": "5c30c9b34af807b9ac6b3ead5e9943650a8712f16e832cfe93cf7ee205e8a4dc",
+      "bytes": 107766
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/contact-128-light-dark.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\previews\\contact-128-light-dark.png.processing.json",
+      "sha256": "d4671f4146ff6bac1f822f97da4e35839f111a66985e80c0c0f73cf8657b28a6",
+      "bytes": 1215
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/contact-light-dark.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\previews\\contact-light-dark.png",
+      "sha256": "4e6d924b474ab3c65ee74a03fa5756109dc9220ab04206b4d201cd484463830e",
+      "bytes": 1201659
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/contact-light-dark.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\previews\\contact-light-dark.png.processing.json",
+      "sha256": "0c363ce58f9bb0eaaecdf40b6fd1365d5dbe0aad9280438f52c79b90171e939e",
+      "bytes": 1177
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/idle-dark-128.gif",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\previews\\idle-dark-128.gif",
+      "sha256": "5b687cf2c9706df0a9bdc8a33ec79369aca005775edf84d92de206d39dfe69cd",
+      "bytes": 27093
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/idle-dark-128.gif.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\previews\\idle-dark-128.gif.processing.json",
+      "sha256": "40e981364cfe9456e5907eedee1d4603715d2e59df8bda85612e3ad825baed9f",
+      "bytes": 1374
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/idle-dark-512.gif",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\previews\\idle-dark-512.gif",
+      "sha256": "080b1024c4869cdd995e51f0d4277d32e709e43b55929d50cecb305f934c8b1e",
+      "bytes": 242996
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/idle-dark-512.gif.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\previews\\idle-dark-512.gif.processing.json",
+      "sha256": "43710040f4830a478b2aa8b552c54559f6f8abc604f7111554083fc543af3b4f",
+      "bytes": 1374
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/idle-light-128.gif",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\previews\\idle-light-128.gif",
+      "sha256": "fcdc0a5f0c49c61b21a021729736571fbb47cfcb8a70793de768b8f7ad27b7e0",
+      "bytes": 27014
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/idle-light-128.gif.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\previews\\idle-light-128.gif.processing.json",
+      "sha256": "c306aa668d646ad54e1a1eace64fe5303aff1e5d90f6c32a910655ff47b8684f",
+      "bytes": 1375
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/idle-light-512.gif",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\previews\\idle-light-512.gif",
+      "sha256": "50b9e4e9b45d0d6d7bcd4df0c75dd58ef4e287d0c4fc1aba815d912d7b503af7",
+      "bytes": 245286
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/idle-light-512.gif.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\previews\\idle-light-512.gif.processing.json",
+      "sha256": "2affbc89bf0f78c9f2fb7f4a5af1a424ffa13dffae03c91b1eac9ea7b5e3b8e9",
+      "bytes": 1375
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/index.html",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-01\\front3q\\idle\\previews\\index.html",
+      "sha256": "d78ebd6dcfc941fcdab6d3ee9f3aeee3442f28a92d3a70658d8f271febdc620f",
+      "bytes": 5053
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/animation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-02\\front3q\\enter\\animation.json",
+      "sha256": "109ed9c3196a7852bf4e8c39a83748b208da71415e220340d0125cdf9c436257",
+      "bytes": 20120
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/atlas.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-02\\front3q\\enter\\atlas.json",
+      "sha256": "040e3412bf5fdf51f311364d7e49f8108008e6144aa56d526742c83079e22300",
+      "bytes": 2306
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/atlas.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-02\\front3q\\enter\\atlas.png",
+      "sha256": "44a39436b727e80cfd77986efbdc29b3632e3d5baf106ebba95f6c4bbe8f4bda",
+      "bytes": 10650741
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/frames/frame-00.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-02\\front3q\\enter\\frames\\frame-00.png",
+      "sha256": "2c7a94ade413a0a1d08f5ee141906be4d8fb2c3c2f84eccee8bcaefcfb44289c",
+      "bytes": 1861769
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/frames/frame-00.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-02\\front3q\\enter\\frames\\frame-00.png.processing.json",
+      "sha256": "7660c84b185301628e932ddb6489c2c2df775de7fd7717d9fb0d70751854d17a",
+      "bytes": 1679
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/frames/frame-01.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-02\\front3q\\enter\\frames\\frame-01.png",
+      "sha256": "383dd59aa708a3b0e4a5aa8f51a4b68a8c5c28875e2b68bfaae442bc3242b8b8",
+      "bytes": 1783168
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/frames/frame-01.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-02\\front3q\\enter\\frames\\frame-01.png.processing.json",
+      "sha256": "6a830083c02e371c46dbf3ac97f00a962ae54b7eebdcbcb04533fbf3e440ff7f",
+      "bytes": 1683
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/frames/frame-02.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-02\\front3q\\enter\\frames\\frame-02.png",
+      "sha256": "7cdd0f2ac48d055d1b55b0cbe7e11c2445e7c60c3254e5e6f17a45a7274a4df4",
+      "bytes": 1756613
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/frames/frame-02.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-02\\front3q\\enter\\frames\\frame-02.png.processing.json",
+      "sha256": "9c4d3c93448b647b29bb039990fc9805768a8c36f06b8675487c1ea13db5793a",
+      "bytes": 1681
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/frames/frame-03.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-02\\front3q\\enter\\frames\\frame-03.png",
+      "sha256": "12ada5da46b1280385a98e4e6292db6958bb9315e1d19c26c042d7e55375b371",
+      "bytes": 1806758
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/frames/frame-03.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-02\\front3q\\enter\\frames\\frame-03.png.processing.json",
+      "sha256": "d487f9ddd9bd81a1fd1b845232a991d25f0934064f2e7dea299fa51899e86dc6",
+      "bytes": 1680
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/frames/frame-04.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-02\\front3q\\enter\\frames\\frame-04.png",
+      "sha256": "ec4f71da38520be463f22b14250ce591c5a1e4fbfa59470bb1c97547c30a204a",
+      "bytes": 1738135
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/frames/frame-04.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-02\\front3q\\enter\\frames\\frame-04.png.processing.json",
+      "sha256": "913239c59caf697ff272f654679a154acef84f1b718da046f3cca9c08e6e1938",
+      "bytes": 1683
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/frames/frame-05.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-02\\front3q\\enter\\frames\\frame-05.png",
+      "sha256": "f1800616d44067e9ed88f5e45395bb14bd9d6eb50d6a782a1bd169378de2410f",
+      "bytes": 1650270
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/frames/frame-05.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-02\\front3q\\enter\\frames\\frame-05.png.processing.json",
+      "sha256": "8e2b131312ade166b2a338c640077f40bb0b94f9f2957506757591d0a7e4003a",
+      "bytes": 1684
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/previews/contact-light-dark.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-02\\front3q\\enter\\previews\\contact-light-dark.png",
+      "sha256": "b75c6871252cbc00817960f232b99c3fbf091fb9a30ee562801fa2b534267ca7",
+      "bytes": 3040464
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/previews/enter-dark-128.gif",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-02\\front3q\\enter\\previews\\enter-dark-128.gif",
+      "sha256": "01aa9df84ebdd7f8bb04ae81a81e73cb4468c5b81ab47b082822f2f9db1c7e94",
+      "bytes": 60942
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/previews/enter-dark-512.gif",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-02\\front3q\\enter\\previews\\enter-dark-512.gif",
+      "sha256": "bff81b49678c69435c16d4ac62c27c5f56d468401410b3435bcdef59762b117c",
+      "bytes": 593972
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/previews/enter-light-128.gif",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-02\\front3q\\enter\\previews\\enter-light-128.gif",
+      "sha256": "1ded6eecef8f3bad6aeae42cba0bea1bb5d3db6eae3551b42670571248e28063",
+      "bytes": 61181
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/previews/enter-light-512.gif",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-02\\front3q\\enter\\previews\\enter-light-512.gif",
+      "sha256": "1fc488c501899b921c82fe568745e886fcf811bd441d2c3db28aa20837e8e40c",
+      "bytes": 604296
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-02/front3q/enter/previews/index.html",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\collectible-f01-minion-02\\front3q\\enter\\previews\\index.html",
+      "sha256": "cb325afa7b378813d877f28261252fc83092c5025826d1a047bb5e6649ca467f",
+      "bytes": 10767
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/animation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\animation.json",
+      "sha256": "e3fd49f442ff41db1fe3fa1bf484ba73ae9d32d6ddf1652136efd8397dd3a3f0",
+      "bytes": 36029
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/atlas.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\atlas.json",
+      "sha256": "42fee59f6af0a6e15fb495f1df8a9a66d8bcd075600d9eba7948c3e0d798cfc2",
+      "bytes": 2297
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/atlas.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\atlas.png",
+      "sha256": "bf82554cffc6b2f7f39e00ec7fda01316db035f2e50ee5c6873c601e22fafb18",
+      "bytes": 9284406
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/atlas.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\atlas.png.processing.json",
+      "sha256": "b4035ed109b5dddfbc97386e938bd5ef2a32e45bdca8c362e8b2c111e405062f",
+      "bytes": 1497
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/frames/frame-00.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\frames\\frame-00.png",
+      "sha256": "94b27b5e4d34881f3c45e158e7012ccb12ef181bde464a848d4c1c4a232e147d",
+      "bytes": 1502007
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/frames/frame-00.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\frames\\frame-00.png.processing.json",
+      "sha256": "476c723be4760fa8898c0c8201b7feb7fef36d595362ee739f02a9e5aff14bfb",
+      "bytes": 3369
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/frames/frame-01.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\frames\\frame-01.png",
+      "sha256": "fcbf1ca8846064549b2b483ef8a5d591f53dda8ddbfddf9fcb86991aec5f08f3",
+      "bytes": 1494669
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/frames/frame-01.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\frames\\frame-01.png.processing.json",
+      "sha256": "48d78a4ed3b1838d4707124532d171c83dfcb9d6fdd9f0233dc79058fc98a586",
+      "bytes": 3366
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/frames/frame-02.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\frames\\frame-02.png",
+      "sha256": "38c1c077a0a2055ba19924da9b6a6b7e50655e25c2a98d0b19834c2b0694cc9f",
+      "bytes": 1573686
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/frames/frame-02.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\frames\\frame-02.png.processing.json",
+      "sha256": "8ba28f0fe04a729c1cbbfb8a815468b3a302b880a407cf91774a65c6b94723eb",
+      "bytes": 3364
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/frames/frame-03.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\frames\\frame-03.png",
+      "sha256": "77fb1eef5bdad2f99ec822c371fda308b445a27481362dfacb67e940767782f7",
+      "bytes": 1570789
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/frames/frame-03.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\frames\\frame-03.png.processing.json",
+      "sha256": "4195899448dc3f7f3fc90d121a210cc359dbd30f52152e8502f342401681d674",
+      "bytes": 3370
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/frames/frame-04.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\frames\\frame-04.png",
+      "sha256": "2c4be30194327ccea544b20eac4e8cac773e04043899c953569bfc9f8831ef68",
+      "bytes": 1542957
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/frames/frame-04.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\frames\\frame-04.png.processing.json",
+      "sha256": "dedce64abab2cacc5f6ed7fd1ad9c1d93b52266353f35f085b5946a3731f554a",
+      "bytes": 3374
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/frames/frame-05.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\frames\\frame-05.png",
+      "sha256": "ede14a188a794b991553f9659449556549e6dfc4469a4e0ef2b834544d90317b",
+      "bytes": 1550277
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/frames/frame-05.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\frames\\frame-05.png.processing.json",
+      "sha256": "61aeae77c1b15a940bc61e6d1acd2a790c5c3bcd7e53bb74866ae6a54bdb3d28",
+      "bytes": 3370
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/previews/contact-128-light-dark.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\previews\\contact-128-light-dark.png",
+      "sha256": "1922f5ebb794a2928ed0d9a6a5cd6b96ce69bb87d2ca40ac4f8359ea20978559",
+      "bytes": 215000
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/previews/contact-128-light-dark.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\previews\\contact-128-light-dark.png.processing.json",
+      "sha256": "379ef3f72c90fb6199fd7bc31b189839e7fcb9667da5008822722adb71704c22",
+      "bytes": 1517
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/previews/contact-light-dark.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\previews\\contact-light-dark.png",
+      "sha256": "c539f77af9e6842f6c71a6ff2f687227daeb739ebeec8a58ba8f454cea171c42",
+      "bytes": 2699149
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/previews/contact-light-dark.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\previews\\contact-light-dark.png.processing.json",
+      "sha256": "2a05986cd84df0e083978dc4b470dc12984e181641359c18cb5a60d1e2299df2",
+      "bytes": 1513
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/previews/defeat-dark-128.gif",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\previews\\defeat-dark-128.gif",
+      "sha256": "c6efabff4654b5adc36709dd1a6e3a0e2be351c915d9b516a638a61b387f5688",
+      "bytes": 53713
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/previews/defeat-dark-128.gif.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\previews\\defeat-dark-128.gif.processing.json",
+      "sha256": "a27eb98d57eebf314050d595537e92311af0e4f1ffa8e5798f2ad3cd293e64eb",
+      "bytes": 1761
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/previews/defeat-dark-512.gif",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\previews\\defeat-dark-512.gif",
+      "sha256": "880c974049bf1e294f5fb90f6009101a026c4927fd8fa2df0aa462d8729a3c1a",
+      "bytes": 563530
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/previews/defeat-dark-512.gif.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\previews\\defeat-dark-512.gif.processing.json",
+      "sha256": "726dc963ee490c250e2dc85f97a0e6917f8b2b23d71514117085cd6ec0a2a08c",
+      "bytes": 1761
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/previews/defeat-light-128.gif",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\previews\\defeat-light-128.gif",
+      "sha256": "8648018b7e5fbfa2ec5ed8dd03890e319a6a1d57e8cbf440669ac8e62fcf466c",
+      "bytes": 53711
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/previews/defeat-light-128.gif.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\previews\\defeat-light-128.gif.processing.json",
+      "sha256": "8ea3b9e29a1a84a722b200014f7952ddad4db6656fb0f23fe3469271ef687cb6",
+      "bytes": 1762
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/previews/defeat-light-512.gif",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\previews\\defeat-light-512.gif",
+      "sha256": "e322483f84e5179b4b04c1592e3da0c1b2c367bb56ffe4863657ef620a990922",
+      "bytes": 565084
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/previews/defeat-light-512.gif.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\previews\\defeat-light-512.gif.processing.json",
+      "sha256": "dfa08bc86d29ae39acbcfe909ee274fa90c112b07d2fbd3a7e06dca08ca556fa",
+      "bytes": 1762
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/defeat/previews/index.html",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\defeat\\previews\\index.html",
+      "sha256": "bdcb6015ff1f016925df6290845c1228e4fffeb20f29dcb469bf7e9cc20dfa6a",
+      "bytes": 7843
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/animation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\animation.json",
+      "sha256": "390b005eb6246a3a26be6b943c34d534efce8b617cb3708e93bfda5237015fbb",
+      "bytes": 29038
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/atlas.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\atlas.json",
+      "sha256": "661734e132fb61b6f6775cc4cd0a06118fadd969456448103fff99b6366842e5",
+      "bytes": 2312
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/atlas.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\atlas.png",
+      "sha256": "8c925e2b3e62bbdfb216d450e4397b8e0abdc606ac1785c7bc7f99f1416cde5e",
+      "bytes": 10043684
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/atlas.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\atlas.png.processing.json",
+      "sha256": "e8da83e8fe373067408e4f048fd033bbb1b1b516259d6cd4e690931408a9c774",
+      "bytes": 1476
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/frames/frame-00.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\frames\\frame-00.png",
+      "sha256": "4bbc5331b2f7d7a9e81d08817311a286a07edbd6e0e093961ca6b8d01bed2341",
+      "bytes": 1599294
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/frames/frame-00.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\frames\\frame-00.png.processing.json",
+      "sha256": "c2d426b3f4edff936e05f4ea2f8ae437bfea5260b2475c5bce5572bafc7ec4ca",
+      "bytes": 2677
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/frames/frame-01.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\frames\\frame-01.png",
+      "sha256": "f699715481aeaa59cf9ae01116303b07c08530d3ee4713ae8536920dc14446bd",
+      "bytes": 1646478
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/frames/frame-01.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\frames\\frame-01.png.processing.json",
+      "sha256": "b36f229ad940fd2541c77a6af5876790f24fb891d455edff25c912d515161692",
+      "bytes": 2676
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/frames/frame-02.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\frames\\frame-02.png",
+      "sha256": "b6d800d2e3e143fde1f6bb0ecf38232a561772e1d78d1bea19c8986d224df4e0",
+      "bytes": 1759993
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/frames/frame-02.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\frames\\frame-02.png.processing.json",
+      "sha256": "50c7142cb2822872c88cd0b6f1ece2988cbe3303a37edda0b13b9e4f322040b9",
+      "bytes": 2676
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/frames/frame-03.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\frames\\frame-03.png",
+      "sha256": "1801505c1e6788264f25e27bcc732c54207475f68aa0ed42dd4a79a040dea226",
+      "bytes": 1681083
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/frames/frame-03.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\frames\\frame-03.png.processing.json",
+      "sha256": "6d7dc92569003921c9f11f4af13f04dbd6b88eb6eeb2bfe67a3c0e450f8cac5a",
+      "bytes": 2677
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/frames/frame-04.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\frames\\frame-04.png",
+      "sha256": "fea8c2da4eed759a5b6ee91273383c7b2fdc4059d7d08215e74587aa587760dc",
+      "bytes": 1748313
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/frames/frame-04.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\frames\\frame-04.png.processing.json",
+      "sha256": "73b105ec306cddc159a8c540c2203608a678ca03130302de9e009538da216fcc",
+      "bytes": 2674
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/frames/frame-05.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\frames\\frame-05.png",
+      "sha256": "1b4dada79e2a24a70da2d1062b036709c42b66a22602201cfbb8a24957db80de",
+      "bytes": 1549990
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/frames/frame-05.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\frames\\frame-05.png.processing.json",
+      "sha256": "3b24d0f7507c155a9d9fd7c6059825bede29d8f08de98ad1a4ed9d8614a031af",
+      "bytes": 2673
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/previews/contact-128-light-dark.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\previews\\contact-128-light-dark.png",
+      "sha256": "7865cc7d4120832a89955f0152cee7319d5c336650c6a507f84420875af4e72e",
+      "bytes": 234243
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/previews/contact-128-light-dark.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\previews\\contact-128-light-dark.png.processing.json",
+      "sha256": "8f6b7765cdc69025f48a6874bb1b53ccbf469d7a09db2517924e28c56e51cce7",
+      "bytes": 1478
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/previews/contact-light-dark.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\previews\\contact-light-dark.png",
+      "sha256": "69889d6631ee4d9664dc77094102a0ddb1b7de15c2ec83090848d7dd37ba6f84",
+      "bytes": 2901853
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/previews/contact-light-dark.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\previews\\contact-light-dark.png.processing.json",
+      "sha256": "33d605eb4cc2ed6b997c3be904846d2d6e598fc116b05f68d0160d57831cff5d",
+      "bytes": 1474
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/previews/index.html",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\previews\\index.html",
+      "sha256": "24646d13e7b54d2b308ded3c24317ca8b0c3c606c3546b2bf3ce8410f98339fb",
+      "bytes": 6124
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/previews/victory-dark-128.gif",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\previews\\victory-dark-128.gif",
+      "sha256": "ca35a11d1fc194566a79b769223ea078ba04fcaaa139dcb6744b4f43597b21af",
+      "bytes": 57987
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/previews/victory-dark-128.gif.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\previews\\victory-dark-128.gif.processing.json",
+      "sha256": "6fceca511890e7a94d6971319ec8b2bbf79929584988c0f3899d3e619f8dc304",
+      "bytes": 1731
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/previews/victory-dark-512.gif",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\previews\\victory-dark-512.gif",
+      "sha256": "6f43df1da006898aa6c01f884843f969e93f9fb22f91db97a36c7843a3d37f71",
+      "bytes": 601024
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/previews/victory-dark-512.gif.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\previews\\victory-dark-512.gif.processing.json",
+      "sha256": "bfc0198ae2fbfc297d19fea42db41cdbaa91e5d2d714d03e88e9634dd1872acb",
+      "bytes": 1731
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/previews/victory-light-128.gif",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\previews\\victory-light-128.gif",
+      "sha256": "aa2312619a1d49c653a4495f1f41d8517ce5934ab45bda0dd306ca3a83e613cf",
+      "bytes": 58010
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/previews/victory-light-128.gif.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\previews\\victory-light-128.gif.processing.json",
+      "sha256": "f6f1cdb336b391d5f76518bdc5011e9736509c9a71cd2381fe2424952ab514a6",
+      "bytes": 1732
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/previews/victory-light-512.gif",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\previews\\victory-light-512.gif",
+      "sha256": "19096eaf246a5d13aa8e8c7310306e3a3fe85ecf622d7195cf21b35f99434370",
+      "bytes": 607174
+    },
+    {
+      "path": "delivery/animations/hero-03/front3q/victory/previews/victory-light-512.gif.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\animations\\hero-03\\front3q\\victory\\previews\\victory-light-512.gif.processing.json",
+      "sha256": "7e0215d84f86930a22d1287448c5646422dc046094a14748e6a0633975078f3c",
+      "bytes": 1732
+    },
+    {
+      "path": "delivery/characters/hero-03/master.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+      "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+      "bytes": 1655622
+    },
+    {
+      "path": "prompts/continuation-20261127/hero-03-defeat/native-frame-01-stunned-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-defeat\\native-frame-01-stunned-v1.txt",
+      "sha256": "f2569692a51590da235cbac18e032d29dd4eff68bcc76d4ad633e7c64bf63865",
+      "bytes": 3437
+    },
+    {
+      "path": "prompts/continuation-20261127/hero-03-defeat/native-frame-02-droop-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-defeat\\native-frame-02-droop-v1.txt",
+      "sha256": "0c52e428f809c19d3037fec469023b6edd42803ed39d083b1a341e1caed40796",
+      "bytes": 3478
+    },
+    {
+      "path": "prompts/continuation-20261127/hero-03-defeat/native-frame-03-sink-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-defeat\\native-frame-03-sink-v1.txt",
+      "sha256": "1dce1b452c19646fe62818b119f2c203e98f02ad285dbd6733eb335ec2b5fc66",
+      "bytes": 3485
+    },
+    {
+      "path": "prompts/continuation-20261127/hero-03-defeat/native-frame-04-crouch-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-defeat\\native-frame-04-crouch-v1.txt",
+      "sha256": "a783c1a6c7de87667faeb0b3cc5f8eaaf0c8171d0293e7eed21828e5126f9e51",
+      "bytes": 3560
+    },
+    {
+      "path": "prompts/continuation-20261127/hero-03-defeat/native-frame-05-defeated-continuity-v2.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-defeat\\native-frame-05-defeated-continuity-v2.txt",
+      "sha256": "66d6a21aea76b0ab23e40e23b1e9740ec26270cd875962bb41b2002635b8af94",
+      "bytes": 4869
+    },
+    {
+      "path": "prompts/continuation-20261127/hero-03-defeat/native-frame-05-defeated-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-defeat\\native-frame-05-defeated-v1.txt",
+      "sha256": "8215d1f57fe7ea95a70a4f733bdbb38a6d32c5aaebcbcb1cce422ec6358419c0",
+      "bytes": 3605
+    },
+    {
+      "path": "prompts/continuation-20261127/hero-03-defeat/native-frame-06-settle-continuity-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-defeat\\native-frame-06-settle-continuity-v1.txt",
+      "sha256": "32bf05b963929102985e26f35de184af7603e103b59b25d85c5eba9e73f34727",
+      "bytes": 4814
+    },
+    {
+      "path": "prompts/continuation-20261127/hero-03-defeat/native-frame-06-settle-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-defeat\\native-frame-06-settle-v1.txt",
+      "sha256": "7ccc1b50a5e9848f99526b0887f1270fa78b19d961916f74b00a70ef8b6ec268",
+      "bytes": 3573
+    },
+    {
+      "path": "prompts/continuation-20261127/hero-03-victory/native-frame-01-delight-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-victory\\native-frame-01-delight-v1.txt",
+      "sha256": "ea7725ea3b82cc76705af3122af0e21d3937100abd233db2b3b828db27bb09fa",
+      "bytes": 3239
+    },
+    {
+      "path": "prompts/continuation-20261127/hero-03-victory/native-frame-02-gather-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-victory\\native-frame-02-gather-v1.txt",
+      "sha256": "1b6d7cf718a579bd205ab8663209eb04a1666218a3dd19be4e445c8a2eef002a",
+      "bytes": 3293
+    },
+    {
+      "path": "prompts/continuation-20261127/hero-03-victory/native-frame-03-raise-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-victory\\native-frame-03-raise-v1.txt",
+      "sha256": "d85e5f7031c268ee218b3435062e079c26ca4f1b9cd8c3b85c942de9c6b65ab3",
+      "bytes": 3298
+    },
+    {
+      "path": "prompts/continuation-20261127/hero-03-victory/native-frame-04-heel_lift-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-victory\\native-frame-04-heel_lift-v1.txt",
+      "sha256": "6fe0e7753cb06687be428606b195844bc39bff8bbafdf9e068fc507d67e5066c",
+      "bytes": 3479
+    },
+    {
+      "path": "prompts/continuation-20261127/hero-03-victory/native-frame-05-offer-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-victory\\native-frame-05-offer-v1.txt",
+      "sha256": "9a29652940dd1fe8c2c46daec8b46303e188a604bd284d6584a24be81af3f607",
+      "bytes": 3425
+    },
+    {
+      "path": "prompts/continuation-20261127/hero-03-victory/native-frame-06-hold-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-victory\\native-frame-06-hold-v1.txt",
+      "sha256": "32dd63826ea615b6d5aab447e68e2ac98557e73c3a7d9964c3a0b2036e22a57d",
+      "bytes": 3480
+    },
+    {
+      "path": "prompts/continuation-20261127/qingzhu-enter/frame-01-load-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\qingzhu-enter\\frame-01-load-v1.txt",
+      "sha256": "cb4ea9de75794cf6d362e31b5fd5cc6364d2a6743582723d2cf70fbc3847cac6",
+      "bytes": 3004
+    },
+    {
+      "path": "prompts/continuation-20261127/qingzhu-enter/frame-02-step_in-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\qingzhu-enter\\frame-02-step_in-v1.txt",
+      "sha256": "d0c10d18d39af1b416edab365e42b24df47be8547f3d65889333e38230398a9d",
+      "bytes": 3033
+    },
+    {
+      "path": "prompts/continuation-20261127/qingzhu-enter/frame-03-plant-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\qingzhu-enter\\frame-03-plant-v1.txt",
+      "sha256": "10024ba164b308096ae11bb049d5a3c9f35fc010026bfdf763ffcaedb1045620",
+      "bytes": 3013
+    },
+    {
+      "path": "prompts/continuation-20261127/qingzhu-enter/frame-04-reveal-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\qingzhu-enter\\frame-04-reveal-v1.txt",
+      "sha256": "93f954381844811b18cda406bffd6eb8a2775df0185d3ecfb889dfff1d4dbe9d",
+      "bytes": 3078
+    },
+    {
+      "path": "prompts/continuation-20261127/qingzhu-enter/frame-05-settle-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\qingzhu-enter\\frame-05-settle-v1.txt",
+      "sha256": "207f0295e912c6c0c797bcd45dd2e32b34054c66168c2cbaea8f4e9e4e65f047",
+      "bytes": 2995
+    },
+    {
+      "path": "prompts/continuation-20261127/qingzhu-enter/frame-06-ready-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\qingzhu-enter\\frame-06-ready-v1.txt",
+      "sha256": "ab8e3ce75f69cee3a389c27cbac42137db55a94f0b08fb3b4a0a1f720104c693",
+      "bytes": 2994
+    },
+    {
+      "path": "prompts/continuation-20261127/tingfeng-hurt/native-frame-01-impact-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\tingfeng-hurt\\native-frame-01-impact-v1.txt",
+      "sha256": "37650c5036d82c52903a91bde8ff521181830c7fef7935c2ed857971704048b7",
+      "bytes": 3243
+    },
+    {
+      "path": "prompts/continuation-20261127/tingfeng-hurt/native-frame-02-recoil-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\tingfeng-hurt\\native-frame-02-recoil-v1.txt",
+      "sha256": "d98e701b4ce8b662649f4e982cf748fd2e12f1bf80e3b49da87c6b7fff4eb896",
+      "bytes": 3425
+    },
+    {
+      "path": "prompts/continuation-20261127/tingfeng-hurt/native-frame-03-soften-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\tingfeng-hurt\\native-frame-03-soften-v1.txt",
+      "sha256": "8e3dcde997b69530b5754a8a4aedfdadb5dc42e4c1fcb04964b906f0918a3a2b",
+      "bytes": 3296
+    },
+    {
+      "path": "prompts/continuation-20261127/tingfeng-hurt/native-frame-04-recover-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\tingfeng-hurt\\native-frame-04-recover-v1.txt",
+      "sha256": "37174222de1972076e0a34c577ee0a17fa52eea6fd5eb950e7889ec97003da20",
+      "bytes": 3255
+    },
+    {
+      "path": "prompts/continuation-20261127/tingfeng-idle/frame-01-neutral-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\tingfeng-idle\\frame-01-neutral-v1.txt",
+      "sha256": "286fea3f3d3ed555ba936e8d4aaef21ab8e8743c1ca35e9cbb70d69b4b0dcb74",
+      "bytes": 2517
+    },
+    {
+      "path": "prompts/continuation-20261127/tingfeng-idle/frame-02-inhale-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\tingfeng-idle\\frame-02-inhale-v1.txt",
+      "sha256": "84ee69eafb7799465405d468c81497201240774cf251c01aceaeb193c5fd7a7c",
+      "bytes": 2610
+    },
+    {
+      "path": "prompts/continuation-20261127/tingfeng-idle/frame-03-blink-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\tingfeng-idle\\frame-03-blink-v1.txt",
+      "sha256": "d65346a1da00565a4c39b50c2e9d3abd34e8d2823d9a49eed195d1768eca2d94",
+      "bytes": 2606
+    },
+    {
+      "path": "prompts/continuation-20261127/tingfeng-idle/frame-04-settle-v1.txt",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\tingfeng-idle\\frame-04-settle-v1.txt",
+      "sha256": "58d60a0df1508e813a106937779a2694ec398cde314650b0737a4d1dc39cb7d6",
+      "bytes": 2585
+    },
+    {
+      "path": "qa/continuation-20261127/collectible-f01-minion-01-idle-candidate.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\collectible-f01-minion-01-idle-candidate.json",
+      "sha256": "c272ee388bd5f7a70bc042f991a81a847b8b16cc73d9db237d50433cc471e0bc",
+      "bytes": 37877
+    },
+    {
+      "path": "qa/continuation-20261127/hero-03-defeat-boot-grid.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\hero-03-defeat-boot-grid.png",
+      "sha256": "a520494bc9bfaf6a5d356e5d2f2964c49b6b30431bfbc58aa8b50be34b7b712d",
+      "bytes": 1097013
+    },
+    {
+      "path": "qa/continuation-20261127/hero-03-defeat-boot-grid.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\hero-03-defeat-boot-grid.png.processing.json",
+      "sha256": "36af97a27ba2d121022a72290df34e16842fb4332b8d887ea0713bde275385b3",
+      "bytes": 1637
+    },
+    {
+      "path": "qa/continuation-20261127/hero-03-defeat-candidate.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\hero-03-defeat-candidate.json",
+      "sha256": "04e109792002d2a2a2bf27c2f8e683d7bab87ca0ab08412980c8a18b8fa79299",
+      "bytes": 33945
+    },
+    {
+      "path": "qa/continuation-20261127/hero-03-defeat-final-verification.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\hero-03-defeat-final-verification.json",
+      "sha256": "39918d9ad149b7f016f6d827f62afd21a3c231630b8aee631b0067f27157ac91",
+      "bytes": 12566
+    },
+    {
+      "path": "qa/continuation-20261127/hero-03-defeat-manual-observation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\hero-03-defeat-manual-observation.json",
+      "sha256": "2685af7cc416ed54d17c8d8ad802d3fba3bb78e8b58a8e1233cedd0ca1aefc84",
+      "bytes": 8024
+    },
+    {
+      "path": "qa/continuation-20261127/hero-03-defeat-native-contact.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\hero-03-defeat-native-contact.png",
+      "sha256": "8dfe4afc32877ee22b4747294c30eb2df9ec1f35532ed31d590daf9e380cec62",
+      "bytes": 511254
+    },
+    {
+      "path": "qa/continuation-20261127/hero-03-defeat-native-contact.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\hero-03-defeat-native-contact.png.processing.json",
+      "sha256": "12c306734a230cbaea57284f7c1ae0254ddabdf1d05f18c203e445030f32204d",
+      "bytes": 1642
+    },
+    {
+      "path": "qa/continuation-20261127/hero-03-defeat-observed-measurements.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\hero-03-defeat-observed-measurements.json",
+      "sha256": "c02862f5dec79e4d9d5e51573221ca5bb7ff9310a44868a8cfc93d8d936ac1f0",
+      "bytes": 12813
+    },
+    {
+      "path": "qa/continuation-20261127/hero-03-victory-candidate.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\hero-03-victory-candidate.json",
+      "sha256": "734b1f3e0d282e8a55bf2e084d2914c3aec0355cac72d35031b4a6f8431b1e0c",
+      "bytes": 26426
+    },
+    {
+      "path": "qa/continuation-20261127/hero-03-victory-foot-observation.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\hero-03-victory-foot-observation.png",
+      "sha256": "54cad9f2ab91651dc566ea8c45caeab0231d5ad5b0e5ad999ee0cdde35a3c29e",
+      "bytes": 1054886
+    },
+    {
+      "path": "qa/continuation-20261127/hero-03-victory-manual-observation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\hero-03-victory-manual-observation.json",
+      "sha256": "8aadd78616dab5caaf50af2ae9041fa6109ba5c55b9f7a1f43d6b742167d4f97",
+      "bytes": 8182
+    },
+    {
+      "path": "qa/continuation-20261127/hero-03-victory-native-contact.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\hero-03-victory-native-contact.png",
+      "sha256": "2116c333f00ab17e47d018b50a7110e3eaa6a80c61a6a6a4955c1e4704b78e14",
+      "bytes": 1927839
+    },
+    {
+      "path": "qa/continuation-20261127/hero-03-victory-observed-measurements.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\hero-03-victory-observed-measurements.json",
+      "sha256": "26d7838fcd13b21e970efd08d56cb75947fe31c22376be496706214513fdb22f",
+      "bytes": 10098
+    },
+    {
+      "path": "qa/continuation-20261127/qingzhu-enter-boot-grid.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\qingzhu-enter-boot-grid.png",
+      "sha256": "d1de1373ce5fdc757ca83f96aa6bc8e3eb9f264f97f58ae6586ab21977a4961f",
+      "bytes": 579251
+    },
+    {
+      "path": "qa/continuation-20261127/tingfeng-hurt-candidate.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\tingfeng-hurt-candidate.json",
+      "sha256": "6b2bf3a202809916dc669ad77183e8042fb880730f75e24fb065de95d99df8f2",
+      "bytes": 24158
+    },
+    {
+      "path": "qa/continuation-20261127/tingfeng-hurt-manual-observation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\tingfeng-hurt-manual-observation.json",
+      "sha256": "5b727f59ea159a3574ba4376519bf9148d5644956fc18c1f7e920e690c75bd46",
+      "bytes": 9081
+    },
+    {
+      "path": "qa/continuation-20261127/tingfeng-hurt-native-boot-grid.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\tingfeng-hurt-native-boot-grid.png",
+      "sha256": "d2e69d1a45c78d79d92e14a17efdf99655933cbde190d9177e5ea90df037ad48",
+      "bytes": 479657
+    },
+    {
+      "path": "qa/continuation-20261127/tingfeng-hurt-native-boot-grid.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\tingfeng-hurt-native-boot-grid.png.processing.json",
+      "sha256": "855d5e9f750fe822b191727a1a0c93565b397c966a3aa8e0cff90e34ce7da8e3",
+      "bytes": 1441
+    },
+    {
+      "path": "qa/continuation-20261127/tingfeng-hurt-native-contact.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\tingfeng-hurt-native-contact.png",
+      "sha256": "44c9cae67eba6bcfcf4e79851680ce486293a79de97442c066b925cdf31cf0dd",
+      "bytes": 749856
+    },
+    {
+      "path": "qa/continuation-20261127/tingfeng-hurt-native-contact.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\tingfeng-hurt-native-contact.png.processing.json",
+      "sha256": "03764cc74589c7fbd66ffebe42e2919b5f3596fbcc3e52f5ab89e9fa6b5cd7c4",
+      "bytes": 1439
+    },
+    {
+      "path": "qa/continuation-20261127/tingfeng-hurt-native-measurements.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\tingfeng-hurt-native-measurements.json",
+      "sha256": "bccc5c4100d330329fa1dc9dd3dd4749b3e6ee087b9e93c85953ad4accf0b0f7",
+      "bytes": 11760
+    },
+    {
+      "path": "qa/continuation-20261127/tingfeng-hurt-registration.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\tingfeng-hurt-registration.json",
+      "sha256": "185191cbe2f9ad9698e33c2ed7c145d7b077029a7b9af146ade5a2b47eae9ac1",
+      "bytes": 1238
+    },
+    {
+      "path": "qa/continuation-20261127/tingfeng-idle-alpha8-contact-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\tingfeng-idle-alpha8-contact-v1.png",
+      "sha256": "2db095d9210db376c27116b283d74ddcf7359a5d8003b4c7456ef29884ec0431",
+      "bytes": 817032
+    },
+    {
+      "path": "qa/continuation-20261127/tingfeng-idle-alpha8-contact-v1.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\tingfeng-idle-alpha8-contact-v1.png.processing.json",
+      "sha256": "af123a076931e40dd618cfb3dd6e6249ff7591576e85eeac85013f9f5c48c066",
+      "bytes": 1456
+    },
+    {
+      "path": "qa/continuation-20261127/tingfeng-idle-alpha8-contact-v2.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\tingfeng-idle-alpha8-contact-v2.png",
+      "sha256": "81094b970970a10f8ca99f4a12e4e23d70c40d1fd1d996ed695ed4f254a41278",
+      "bytes": 816063
+    },
+    {
+      "path": "qa/continuation-20261127/tingfeng-idle-alpha8-contact-v2.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\tingfeng-idle-alpha8-contact-v2.png.processing.json",
+      "sha256": "61b8a58133718e0df168635ee3f8679caeb4123b0652fdf098b77b53366ec0a9",
+      "bytes": 5324
+    },
+    {
+      "path": "qa/continuation-20261127/tingfeng-idle-independent-measurements-v2.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\tingfeng-idle-independent-measurements-v2.json",
+      "sha256": "caf441600f94f7b77fe21124c893c29e23e74713e6ebc84133280255f7fb2c62",
+      "bytes": 6675
+    },
+    {
+      "path": "qa/continuation-20261127/tingfeng-idle-manual-observation-v1.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\tingfeng-idle-manual-observation-v1.json",
+      "sha256": "7f06018477ca5f36d5a59cdc0d568629e13f4995d109c8b16f56bac1034fe1bd",
+      "bytes": 13535
+    },
+    {
+      "path": "qa/continuation-20261127/tingfeng-idle-native-boot-grid-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\tingfeng-idle-native-boot-grid-v1.png",
+      "sha256": "dca180aec695c612081aab212c4601142a32a297a63835e7b394a159d1ef6cb4",
+      "bytes": 450093
+    },
+    {
+      "path": "qa/continuation-20261127/tingfeng-idle-native-boot-grid-v1.png.processing.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\tingfeng-idle-native-boot-grid-v1.png.processing.json",
+      "sha256": "ce05236c7fc334cc664205cc0031987b9980b545ff4325c8335c96d4a71017b5",
+      "bytes": 1458
+    },
+    {
+      "path": "qa/continuation-20261127/tingfeng-idle-native-measurements-v1.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\tingfeng-idle-native-measurements-v1.json",
+      "sha256": "84f21aa5d47f46c3aa2c9da84d8dcf5d1c5269b204b435404599c567f0a30fd8",
+      "bytes": 3320
+    },
+    {
+      "path": "qa/continuation-20261127/tingfeng-idle-registration-v1.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\tingfeng-idle-registration-v1.json",
+      "sha256": "3dfabbbcec88c6e3a113aba600328f7af59fc809c04eb75c152e748e47f7c071",
+      "bytes": 5053
+    },
+    {
+      "path": "records/continuation-20261127/hero-03-defeat-native-frame-01-reference-inputs.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero-03-defeat-native-frame-01-reference-inputs.json",
+      "sha256": "6b3e5e00e440fe96a88a759cc05e3413ece10202bc5be2d52b4f1ad65cfafea3",
+      "bytes": 1241
+    },
+    {
+      "path": "records/continuation-20261127/hero-03-defeat-native-frame-02-reference-inputs.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero-03-defeat-native-frame-02-reference-inputs.json",
+      "sha256": "96232bdd66d5aa356e0e53254890f77274e1491297bd4288f78df1ff07591bf2",
+      "bytes": 1239
+    },
+    {
+      "path": "records/continuation-20261127/hero-03-defeat-native-frame-03-reference-inputs.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero-03-defeat-native-frame-03-reference-inputs.json",
+      "sha256": "a1090d29f1091adf2f73bdb3e92c98d929acb242b8035d827000be2aa9ac0b4a",
+      "bytes": 1238
+    },
+    {
+      "path": "records/continuation-20261127/hero-03-defeat-native-frame-04-reference-inputs.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero-03-defeat-native-frame-04-reference-inputs.json",
+      "sha256": "5e2b6bce68004b58b42538dd95ebfba101585a5d85c9ff613578969e616b02e1",
+      "bytes": 1240
+    },
+    {
+      "path": "records/continuation-20261127/hero-03-defeat-native-frame-05-continuity-v2-reference-inputs.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero-03-defeat-native-frame-05-continuity-v2-reference-inputs.json",
+      "sha256": "ac2278413fcf1a77fa87947f6eb8afb81afb600dcf3826daf4975c5365473774",
+      "bytes": 2093
+    },
+    {
+      "path": "records/continuation-20261127/hero-03-defeat-native-frame-05-reference-inputs.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero-03-defeat-native-frame-05-reference-inputs.json",
+      "sha256": "fb398bc39bf6dfd96a8ddfc3fce7ddcee83bc32caa9967696b18828cbd1c18cd",
+      "bytes": 1242
+    },
+    {
+      "path": "records/continuation-20261127/hero-03-defeat-native-frame-06-continuity-v1-reference-inputs.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero-03-defeat-native-frame-06-continuity-v1-reference-inputs.json",
+      "sha256": "6040f88715f8175735a875fdc0c1a64d9021f2d4d6207b990edd11a6f56ad266",
+      "bytes": 2091
+    },
+    {
+      "path": "records/continuation-20261127/hero-03-defeat-native-reference-list.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero-03-defeat-native-reference-list.json",
+      "sha256": "fe0516b69d1adbbacf67d3bd34eba1f126457074398c04c388bfe67a95a50185",
+      "bytes": 20517
+    },
+    {
+      "path": "records/continuation-20261127/hero-03-defeat-native-reference-list.md",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero-03-defeat-native-reference-list.md",
+      "sha256": "2d2aa22d6e6a009671fad3203a82c379b6c6e1dbf2f56541b4465b9a002680b2",
+      "bytes": 7496
+    },
+    {
+      "path": "records/continuation-20261127/hero-03-victory-native-frame-01-imagegen-receipt.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero-03-victory-native-frame-01-imagegen-receipt.json",
+      "sha256": "6b9550f42e017f7ff8f3ee23f32443926a05d30d1bcab7cad7a3ea4f4cb58b6c",
+      "bytes": 1063
+    },
+    {
+      "path": "records/continuation-20261127/hero-03-victory-native-frame-01-reference-inputs.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero-03-victory-native-frame-01-reference-inputs.json",
+      "sha256": "6eb4ae50f062e270233b939fad34661c2a6583e10f192022fdb935a1508da47b",
+      "bytes": 1205
+    },
+    {
+      "path": "records/continuation-20261127/hero-03-victory-native-frame-02-imagegen-receipt.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero-03-victory-native-frame-02-imagegen-receipt.json",
+      "sha256": "ece22bf8d143bdef71f50316f064783400825386bf0a9171aca6295a6caa4a29",
+      "bytes": 1063
+    },
+    {
+      "path": "records/continuation-20261127/hero-03-victory-native-frame-02-reference-inputs.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero-03-victory-native-frame-02-reference-inputs.json",
+      "sha256": "4df69482dc0c7bec15f8b253ff23019c772a94da28d7dc27eb92c98fae145946",
+      "bytes": 1204
+    },
+    {
+      "path": "records/continuation-20261127/hero-03-victory-native-frame-03-imagegen-receipt.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero-03-victory-native-frame-03-imagegen-receipt.json",
+      "sha256": "400a88336f59bcbcbc973b484b341c6365c6d9e70194fc32ab4c1b051c07f4ca",
+      "bytes": 1063
+    },
+    {
+      "path": "records/continuation-20261127/hero-03-victory-native-frame-03-reference-inputs.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero-03-victory-native-frame-03-reference-inputs.json",
+      "sha256": "17e8170ee9d66b82cba2b54607c4576b0a60d637e74217f834db52b5933923f7",
+      "bytes": 1203
+    },
+    {
+      "path": "records/continuation-20261127/hero-03-victory-native-frame-04-imagegen-receipt.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero-03-victory-native-frame-04-imagegen-receipt.json",
+      "sha256": "cc04b236bf4a3d4bbc79780a6835d68d815897354fc173eb19d882fbd21cb0be",
+      "bytes": 1063
+    },
+    {
+      "path": "records/continuation-20261127/hero-03-victory-native-frame-04-reference-inputs.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero-03-victory-native-frame-04-reference-inputs.json",
+      "sha256": "898ac84b6f5794a711dbc9ffc335727c5a39f42b496a3b85dda61a2adbb21846",
+      "bytes": 1207
+    },
+    {
+      "path": "records/continuation-20261127/hero-03-victory-native-frame-05-imagegen-receipt.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero-03-victory-native-frame-05-imagegen-receipt.json",
+      "sha256": "d3bc174bf144900b43b48c7b47f9077bf6313864a2f93275ff01faba4cd0e31a",
+      "bytes": 1063
+    },
+    {
+      "path": "records/continuation-20261127/hero-03-victory-native-frame-05-reference-inputs.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero-03-victory-native-frame-05-reference-inputs.json",
+      "sha256": "d9fe600838b6a8d4fa47bf0f870610ce338a995f10050358fe1be334a47218b1",
+      "bytes": 1203
+    },
+    {
+      "path": "records/continuation-20261127/hero-03-victory-native-frame-06-imagegen-receipt.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero-03-victory-native-frame-06-imagegen-receipt.json",
+      "sha256": "774903effc76e53715511b0a247c0293dac8b5528c673ad3a26707e2d7672bb6",
+      "bytes": 1063
+    },
+    {
+      "path": "records/continuation-20261127/hero-03-victory-native-frame-06-reference-inputs.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero-03-victory-native-frame-06-reference-inputs.json",
+      "sha256": "adf72cbfba4d48a27fafda6850abacfc998e059cab2f7cf5f78a78b292da4978",
+      "bytes": 1202
+    },
+    {
+      "path": "records/continuation-20261127/hero-03-victory-native-reference-list.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero-03-victory-native-reference-list.json",
+      "sha256": "e46028f87e8e366e70c75a73b14bb6f5d402dcd9bbd84dc79052b4bfeeb6b647",
+      "bytes": 12088
+    },
+    {
+      "path": "records/continuation-20261127/hero-03-victory-native-reference-list.md",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero-03-victory-native-reference-list.md",
+      "sha256": "eccfba254eb130e689cbb252fd0264bc532e450626ae1c94c89ea3f81eb52798",
+      "bytes": 4695
+    },
+    {
+      "path": "records/continuation-20261127/hero03-defeat-native-owned-files.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero03-defeat-native-owned-files.json",
+      "sha256": "482a888ef35b2e1fc6e312ca8b7a5f8a56180f3e05f306f96a67bf173b084485",
+      "bytes": 29500
+    },
+    {
+      "path": "records/continuation-20261127/hero03-defeat-native-plan-v2.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero03-defeat-native-plan-v2.json",
+      "sha256": "21c13eeaee0882e7f4d11482d296ca18989ecb8a9ffd8802f682405ed16bab7e",
+      "bytes": 7093
+    },
+    {
+      "path": "records/continuation-20261127/hero03-defeat-native-plan.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero03-defeat-native-plan.json",
+      "sha256": "329b59720446e91d1d8f26d6076a4a07bc060475a3514ff05ad33879f052e73f",
+      "bytes": 4800
+    },
+    {
+      "path": "records/continuation-20261127/hero03-defeat-source-chain.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero03-defeat-source-chain.json",
+      "sha256": "8d7fdb7215bb56719341cc813a6d6621e9bdea6b94e4ee14f61539aec301084a",
+      "bytes": 22048
+    },
+    {
+      "path": "records/continuation-20261127/hero03-victory-native-owned-files.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero03-victory-native-owned-files.json",
+      "sha256": "a60fd778a05a79b4de38bf57ede0772bc8b17d7e0edfd168644f9405067f47fa",
+      "bytes": 25216
+    },
+    {
+      "path": "records/continuation-20261127/hero03-victory-native-plan.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\hero03-victory-native-plan.json",
+      "sha256": "38c5ea9797b98a76d3eacc46f67041fb92c5946dc1a92e24b83946326c07e44a",
+      "bytes": 4910
+    },
+    {
+      "path": "records/continuation-20261127/qingzhu-enter-frame-01-v1-call01.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\qingzhu-enter-frame-01-v1-call01.json",
+      "sha256": "793c498e65cfbafee4307bf4d2327cd4e2f3bc139b240e297aa3197c58f6436f",
+      "bytes": 4210
+    },
+    {
+      "path": "records/continuation-20261127/qingzhu-enter-frame-02-v1-call01.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\qingzhu-enter-frame-02-v1-call01.json",
+      "sha256": "d44ed2b9bf9ebafa01576cd206b4493085efb178a6e445c5e2503e257cc5c6c4",
+      "bytes": 4242
+    },
+    {
+      "path": "records/continuation-20261127/qingzhu-enter-frame-03-v1-call01.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\qingzhu-enter-frame-03-v1-call01.json",
+      "sha256": "84bd06b93e2bd269417bd15791adb64c94727771b87f9c1dedec156f825d2afd",
+      "bytes": 4220
+    },
+    {
+      "path": "records/continuation-20261127/qingzhu-enter-frame-04-v1-call01.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\qingzhu-enter-frame-04-v1-call01.json",
+      "sha256": "4f2c16ee042942714825efa8b0114b972d8052227408620755564e7af91a8237",
+      "bytes": 4286
+    },
+    {
+      "path": "records/continuation-20261127/qingzhu-enter-frame-05-v1-call01.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\qingzhu-enter-frame-05-v1-call01.json",
+      "sha256": "31a9b5749ccd031f75d2f014ffa016e6c93f922f3706ec23c95b9436f10c875f",
+      "bytes": 4203
+    },
+    {
+      "path": "records/continuation-20261127/qingzhu-enter-frame-06-v1-call01.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\qingzhu-enter-frame-06-v1-call01.json",
+      "sha256": "838b8bdc033798b79c713706142c1b369c7f4aac6bffe85501cf1cc06783a1f0",
+      "bytes": 4201
+    },
+    {
+      "path": "records/continuation-20261127/review-hero03-defeat-items.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\review-hero03-defeat-items.json",
+      "sha256": "be834f94df4e9698fb1b1838f0e3a5921b12ae856d4e241851303b9b06e90d82",
+      "bytes": 15026
+    },
+    {
+      "path": "records/continuation-20261127/review-hero03-victory-items.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\review-hero03-victory-items.json",
+      "sha256": "81d0a0c60fc2fcf14788f90e99ef023c8965a3a87d3811435e1a3c07a4c1721b",
+      "bytes": 11955
+    },
+    {
+      "path": "records/continuation-20261127/review-qingzhu-enter-items.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\review-qingzhu-enter-items.json",
+      "sha256": "c2e52b2f92ec334fac2a44146887e111d77c486ad430676769870f39cfb8676b",
+      "bytes": 2591
+    },
+    {
+      "path": "records/continuation-20261127/review-tingfeng-hurt-items.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\review-tingfeng-hurt-items.json",
+      "sha256": "f1291c62e28e7af9e40e963b1117d94ed9a8394c7029ae86e9d0df85f7c08efd",
+      "bytes": 11551
+    },
+    {
+      "path": "records/continuation-20261127/review-tingfeng-idle-items.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\review-tingfeng-idle-items.json",
+      "sha256": "8c5111fd9ad49b02112ccc2aeb07078a4cb4f08929a3f87ee228fab834579360",
+      "bytes": 12767
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-hurt-native-frame-01-imagegen-receipt.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-hurt-native-frame-01-imagegen-receipt.json",
+      "sha256": "cfa0b641c86695ce863ffcc2a3ea203d0dffb9e8e9a133af324c2ea467c18567",
+      "bytes": 1086
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-hurt-native-frame-01-reference-inputs.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-hurt-native-frame-01-reference-inputs.json",
+      "sha256": "d068ecaeed91251fc640f14681184e6ff01d5c6068579dcd0511ccca6caf5cb7",
+      "bytes": 1314
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-hurt-native-frame-02-imagegen-receipt.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-hurt-native-frame-02-imagegen-receipt.json",
+      "sha256": "35ce4cef3724400c83c67d7ae049cc47212b1264cc3d4825984e8d49f52a1530",
+      "bytes": 1086
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-hurt-native-frame-02-reference-inputs.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-hurt-native-frame-02-reference-inputs.json",
+      "sha256": "c0c999b728411b0211dc26c1cec5aa0ef32eaaf217a5248f1e4ddd3ce51378b1",
+      "bytes": 1314
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-hurt-native-frame-03-imagegen-receipt.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-hurt-native-frame-03-imagegen-receipt.json",
+      "sha256": "40748345631bb71e129b5decff773b937f1655c5e5a727d1f4eadfc11f1937c0",
+      "bytes": 1086
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-hurt-native-frame-03-reference-inputs.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-hurt-native-frame-03-reference-inputs.json",
+      "sha256": "520357dce250fd42a2965087f1f428a33c7e0d72b970896adb08ff0946e65ff5",
+      "bytes": 1314
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-hurt-native-frame-04-imagegen-receipt.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-hurt-native-frame-04-imagegen-receipt.json",
+      "sha256": "ccc029ace00ef0d2f997b53faae417f7c1fb1e531213f195353728b186802148",
+      "bytes": 1086
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-hurt-native-frame-04-reference-inputs.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-hurt-native-frame-04-reference-inputs.json",
+      "sha256": "2e269abb86bd94960c094a8abc1cc00180b32015ef1706ada99286adfd2e3d74",
+      "bytes": 1315
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-hurt-native-plan.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-hurt-native-plan.json",
+      "sha256": "1df73bd04167eff5f5bf8fbb986b6f5cef78048b66bbda56c6791ae838801472",
+      "bytes": 4269
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-hurt-owned-files.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-hurt-owned-files.json",
+      "sha256": "0003f1dfa092b813a7f06e2b291ad3c947ad4dc430d5d4419f8247f8f2f12d68",
+      "bytes": 23265
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-hurt-reference-list.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-hurt-reference-list.json",
+      "sha256": "cc017f44f13b3ba67083006a1a3e457ae68ac9c3908e3fc094cba4d7c704d34d",
+      "bytes": 10511
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-hurt-reference-list.md",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-hurt-reference-list.md",
+      "sha256": "1f14196f57192510dbe29ffa0ed08028fb106ea8544a771975253c4eff4f489f",
+      "bytes": 4287
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle-owned-files.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-idle-owned-files.json",
+      "sha256": "303699671fa74d7a14513b993855e5e9500d66cc80e30359f3f30682567c4046",
+      "bytes": 25286
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle-reference-list.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-idle-reference-list.json",
+      "sha256": "9edc18057f48a10c77a81583b9562195486f80e1a708ec6987253aac1df9357f",
+      "bytes": 22675
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle-reference-list.md",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-idle-reference-list.md",
+      "sha256": "7618583c27eec5b0c1083eb75a217ed570d0c625b54e9d6f93fb95eb8946a986",
+      "bytes": 5623
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-01-v1-invocation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-idle\\frame-01-v1-invocation.json",
+      "sha256": "8340c358d1d81bf8e77b61803b8057836294525bdce367246e510b005b3f7b89",
+      "bytes": 4030
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-01-v1-references.md",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-idle\\frame-01-v1-references.md",
+      "sha256": "07a14482dbd376a2f4f7d20a0a1c18339cfd593d845f8f13884e1cafcd1e67d9",
+      "bytes": 564
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-01-v1-tool-receipt.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-idle\\frame-01-v1-tool-receipt.json",
+      "sha256": "52e7a43953bf729bcd0b7b468d62d644ffc34e5a7cfe3621c7af9d3008c73053",
+      "bytes": 669
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-02-v1-invocation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-idle\\frame-02-v1-invocation.json",
+      "sha256": "1474dcc219e3cf4833e58a48ad8215f241bac50c49cd3fe71b3bb35480252550",
+      "bytes": 4851
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-02-v1-references.md",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-idle\\frame-02-v1-references.md",
+      "sha256": "4ac1557b483a6150f920da543efab1eacc1e22157c277e35167875deb75d05cb",
+      "bytes": 792
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-02-v1-tool-receipt.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-idle\\frame-02-v1-tool-receipt.json",
+      "sha256": "ec29c07e39edc1c5db6c72a8c09638b1aaaf1ca84b1a4b6ff6c54f4f40b5a640",
+      "bytes": 669
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-03-v1-invocation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-idle\\frame-03-v1-invocation.json",
+      "sha256": "937a5c0e4d66ab2ffbd618f537bb62c4fdf17d244527526d9ca02668c1b3138c",
+      "bytes": 4845
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-03-v1-references.md",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-idle\\frame-03-v1-references.md",
+      "sha256": "41b8b11d959210ad975bda1c3afb8b09c30e4f2ad2ebbdf06880db90e987f318",
+      "bytes": 792
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-03-v1-tool-receipt.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-idle\\frame-03-v1-tool-receipt.json",
+      "sha256": "673dc8f59a6490ef6159abe150098537dc2f55821275508cd65b6088f1793935",
+      "bytes": 669
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-04-v1-invocation.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-idle\\frame-04-v1-invocation.json",
+      "sha256": "6a3e9e477972a3cab7108d250934d01e94c9ada8550d07c95378b7effae3745e",
+      "bytes": 4826
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-04-v1-references.md",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-idle\\frame-04-v1-references.md",
+      "sha256": "80ecf0fdbe6a00a7482df819785068af3481011caa3ea531847c1ea1ea5a396b",
+      "bytes": 792
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-04-v1-tool-receipt.json",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\tingfeng-idle\\frame-04-v1-tool-receipt.json",
+      "sha256": "88812cb9f1221435819694963e373ca666ba63d3fadf323907530f46d719b6ad",
+      "bytes": 669
+    },
+    {
+      "path": "scripts/capture_hero03_defeat_native.py",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\scripts\\capture_hero03_defeat_native.py",
+      "sha256": "3e89d99221965fc5d73ff59b10c9f3efc772f89e7b6b191795a9b07ea430ab5c",
+      "bytes": 4682
+    },
+    {
+      "path": "scripts/capture_hero03_victory_native.py",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\scripts\\capture_hero03_victory_native.py",
+      "sha256": "16f06737b1f619acc02006ced1e029affd9bb9ec7979ace3f755e654665d7f3a",
+      "bytes": 4812
+    },
+    {
+      "path": "scripts/capture_tingfeng_hurt_native.py",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\scripts\\capture_tingfeng_hurt_native.py",
+      "sha256": "1593397258cb23c6a57f1a162c53c16c5ef3c2a95f9f0ce27ee99a265d8e01da",
+      "bytes": 4912
+    },
+    {
+      "path": "scripts/inspect_hero03_defeat_native.py",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\scripts\\inspect_hero03_defeat_native.py",
+      "sha256": "7f3cb8ab34299c6146bc9bcf0bfc6aca2082f32158ba91a894384cd5af474399",
+      "bytes": 4377
+    },
+    {
+      "path": "scripts/inspect_hero03_victory_native.py",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\scripts\\inspect_hero03_victory_native.py",
+      "sha256": "9925d250cb5d11632f24e755eea649f064470d8033b91dc127e79fdf4c9055d0",
+      "bytes": 4283
+    },
+    {
+      "path": "scripts/package_hero03_defeat_native.py",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\scripts\\package_hero03_defeat_native.py",
+      "sha256": "54cdae191cea596ce227a3e20c7e164bd3815fdd45027b13b2eb4614e722c0e3",
+      "bytes": 27909
+    },
+    {
+      "path": "scripts/package_hero03_victory_native.py",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\scripts\\package_hero03_victory_native.py",
+      "sha256": "4cde65fa4eed809a8d52a5de95054e5fe072ad3bcdde329d30212c99b6c38ac1",
+      "bytes": 20811
+    },
+    {
+      "path": "scripts/package_tingfeng_hurt_candidate.py",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\scripts\\package_tingfeng_hurt_candidate.py",
+      "sha256": "8a6b55dbcb6e478c6f4adbde3bcb3ee5fd42dde15eb588a0cf756e7cb49164a7",
+      "bytes": 25630
+    },
+    {
+      "path": "scripts/package_tingfeng_idle_candidate.py",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\scripts\\package_tingfeng_idle_candidate.py",
+      "sha256": "e0e5554ce6e283878e26f525d02bea50bee53a24d48557a111a6cf1bb1fce43d",
+      "bytes": 17203
+    },
+    {
+      "path": "scripts/prepare_hero03_defeat_native.py",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\scripts\\prepare_hero03_defeat_native.py",
+      "sha256": "32de33b40a18a4ed71dcbc3134aed5b8a75c2ce7b5c95377d8a368ed4d057e59",
+      "bytes": 10110
+    },
+    {
+      "path": "scripts/prepare_hero03_victory_native.py",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\scripts\\prepare_hero03_victory_native.py",
+      "sha256": "1cf663fd152461708a676a5375778fdaae775168c83ec3115e4a6bc3d761e92b",
+      "bytes": 9436
+    },
+    {
+      "path": "scripts/prepare_tingfeng_hurt_native.py",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\scripts\\prepare_tingfeng_hurt_native.py",
+      "sha256": "68e3185917c6280562531b81f2075c39643548eb9361b81cfe197246c64727f4",
+      "bytes": 8664
+    },
+    {
+      "path": "scripts/repair_hero03_defeat_native_plan.py",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\scripts\\repair_hero03_defeat_native_plan.py",
+      "sha256": "502f2b83918be79fd688b30fd1bfc7f7d2d1b13957409da9b8dc36dbc41d553a",
+      "bytes": 4187
+    },
+    {
+      "path": "scripts/tingfeng_idle_candidate_records.py",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\scripts\\tingfeng_idle_candidate_records.py",
+      "sha256": "30e0abff5c3f0a90bd114fb4fb3372c5415934baf97f54562d1152351c186faa",
+      "bytes": 22144
+    },
+    {
+      "path": "scripts/tingfeng_idle_sources.py",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\scripts\\tingfeng_idle_sources.py",
+      "sha256": "198088784ff7d4dd52cc3175213f2637daf6d732840a7f59e4bd697320abd996",
+      "bytes": 9058
+    },
+    {
+      "path": "scripts/verify_hero03_defeat_native.py",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\scripts\\verify_hero03_defeat_native.py",
+      "sha256": "74122cd57c0e769784d67821a86068c18521f9bae40a4ab1a2f2fe5ff4ece0fb",
+      "bytes": 5528
+    }
+  ],
+  "noProductionArtOrMetadataModified": true,
+  "noSharedIndexesModified": true,
+  "noGitOperations": true,
+  "actualVisualTool": "tools.view_image",
+  "limitations": [
+    "PNG contacts/foot grids and reference identity masters were actually opened; no GUI/live browser playback was used. GIF timing was decoded rather than subjectively watched at runtime.",
+    "Before-call image-view/attachment evidence from previous generation sessions is verified as recorded in per-source sidecars and submittedParameters; this audit does not retroactively witness those earlier sessions.",
+    "Animation package or technical checks do not constitute human art approval, whole-game completion, or Unity import/transition validation.",
+    "Candidate metadata still being finalized by another worker may be reported as missing at this timestamp; no art was discarded and no generation repeated."
+  ]
+}

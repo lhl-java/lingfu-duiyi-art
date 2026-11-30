@@ -1,0 +1,335 @@
+{
+  "entityId": "hero-03",
+  "actionId": "defeat",
+  "recordedAt": "2026-11-30T09:03:25.369091+00:00",
+  "checks": {
+    "existingOwnedHashesVerified": 85,
+    "reviewExactlyOneAction": true,
+    "allFrameAndAtlasDecodedPixelsVerified": true,
+    "allFourGIFsSix120msFrames": true,
+    "totalDurationMs": 720,
+    "event": "custom:defeated@480ms",
+    "htmlLinkCount": 30,
+    "allSevenActualSourceHashesAndActualReferenceHashesVerified": true,
+    "allDedicatedPythonSyntaxParsed": true
+  },
+  "actualFinalVisualInspection": {
+    "tool": "tools.view_image",
+    "files": [
+      "delivery/animations/hero-03/front3q/defeat/previews/contact-light-dark.png",
+      "delivery/animations/hero-03/front3q/defeat/previews/contact-128-light-dark.png",
+      "qa/continuation-20261127/hero-03-defeat-native-contact.png",
+      "qa/continuation-20261127/hero-03-defeat-boot-grid.png"
+    ],
+    "observations": "Actual view confirms full untrimmed silhouettes and short labels, Daoist chibi family, one viewer-left gourd and one viewer-right censer. Visible foot/head/equipment/terminal-settle continuity variations remain as19 QA warnings. No automated visual PASS and no claim of live GUI playback."
+  },
+  "qaWarningsVerbatim": [
+    {
+      "id": "viewer_left_boot_support_drift",
+      "value": {
+        "supportXProxyRangeNativePx": [
+          369.0,
+          391.5
+        ],
+        "xSpanNativePx": 22.5,
+        "soleBottomRowRangeNativePx": [
+          1212,
+          1220
+        ],
+        "ySpanNativePx": 8,
+        "largestAbsXDeltaFromMasterNativePx": 24.0,
+        "largestAbsYDeltaFromMasterNativePx": 6
+      },
+      "threshold": "Intended planted boots have0px drift. Pixel support proxies are advisory; actual grid inspection shows toe/angle variation. No per-frame correction applied.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "viewer_right_boot_support_drift",
+      "value": {
+        "supportXProxyRangeNativePx": [
+          787.0,
+          841.0
+        ],
+        "xSpanNativePx": 54.0,
+        "soleBottomRowRangeNativePx": [
+          1212,
+          1217
+        ],
+        "ySpanNativePx": 5,
+        "largestAbsXDeltaFromMasterNativePx": 30.0,
+        "largestAbsYDeltaFromMasterNativePx": 4
+      },
+      "threshold": "Intended planted boots have0px drift. Pixel support proxies are advisory; actual grid inspection shows toe/angle variation. No per-frame correction applied.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "head_body_volume_and_lateral_continuity_pending",
+      "value": "Source contact visibly shows frame3 head toward viewer-right, broader hair/head in crouch frames, and different bow depth between frame5v2 and frame6; authentic redraws preserve broad Daoist chibi identity but exact head/body volume continuity remains unaccepted.",
+      "threshold": "Fixed camera, projection scale, head/body volume intended; whole-action original-speed user acceptance required.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "equipment_size_detail_and_wrist_continuity_pending",
+      "value": "One viewer-left green gourd and one viewer-right bronze censer observed throughout. Apparent object size, cloud motifs, wrist angles, tassel/robe patterns vary; terminal frame6 gourd tilts and frame5v2 censer is slightly lower.",
+      "threshold": "Same object ownership/count and stable apparent volume/detail intended; do not claim visual pass from hashes.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "facial_expression_and_terminal_settle_review_pending",
+      "value": "First worried open-eye pose changes to downcast/closed eyes; source frame3 sad mouth is open and frame5v2 is more deeply bowed than frame6. Final return of bow depth may read as a slight settling rise.",
+      "threshold": "Friendly, bloodless low-crouch terminal defeat with continuous original-speed read; requires user review.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "first_frame_top_margin_below_prompt_target",
+      "value": {
+        "frame": 1,
+        "alphaGT8TopMarginNativePx": 15
+      },
+      "threshold": "Prompt requested20px; technical minimum4px is met. Full visible hair bun remains inside canvas.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 1,
+      "value": "Native PNG has no sRGB chunk or ICC profile",
+      "threshold": "Document source encoding; Unity color import remains unverified.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png"
+      ]
+    },
+    {
+      "id": "low_alpha_edge_pixels_retained",
+      "frame": 1,
+      "value": {
+        "nonzeroAlphaBBox": [
+          0,
+          6,
+          1208,
+          1224
+        ],
+        "alpha1To8Pixels": 24556,
+        "visibleMargins": [
+          207,
+          15,
+          230,
+          35
+        ]
+      },
+      "threshold": "All original native alpha retained; visible alpha>8 must stay at least4px inside source edge.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 2,
+      "value": "Native PNG has no sRGB chunk or ICC profile",
+      "threshold": "Document source encoding; Unity color import remains unverified.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png"
+      ]
+    },
+    {
+      "id": "low_alpha_edge_pixels_retained",
+      "frame": 2,
+      "value": {
+        "nonzeroAlphaBBox": [
+          0,
+          21,
+          1240,
+          1254
+        ],
+        "alpha1To8Pixels": 28032,
+        "visibleMargins": [
+          179,
+          55,
+          200,
+          38
+        ]
+      },
+      "threshold": "All original native alpha retained; visible alpha>8 must stay at least4px inside source edge.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 3,
+      "value": "Native PNG has no sRGB chunk or ICC profile",
+      "threshold": "Document source encoding; Unity color import remains unverified.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png"
+      ]
+    },
+    {
+      "id": "low_alpha_edge_pixels_retained",
+      "frame": 3,
+      "value": {
+        "nonzeroAlphaBBox": [
+          0,
+          21,
+          1236,
+          1250
+        ],
+        "alpha1To8Pixels": 27425,
+        "visibleMargins": [
+          150,
+          53,
+          183,
+          32
+        ]
+      },
+      "threshold": "All original native alpha retained; visible alpha>8 must stay at least4px inside source edge.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 4,
+      "value": "Native PNG has no sRGB chunk or ICC profile",
+      "threshold": "Document source encoding; Unity color import remains unverified.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png"
+      ]
+    },
+    {
+      "id": "low_alpha_edge_pixels_retained",
+      "frame": 4,
+      "value": {
+        "nonzeroAlphaBBox": [
+          0,
+          15,
+          1254,
+          1254
+        ],
+        "alpha1To8Pixels": 25664,
+        "visibleMargins": [
+          114,
+          144,
+          151,
+          38
+        ]
+      },
+      "threshold": "All original native alpha retained; visible alpha>8 must stay at least4px inside source edge.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 5,
+      "value": "Native PNG has no sRGB chunk or ICC profile",
+      "threshold": "Document source encoding; Unity color import remains unverified.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png"
+      ]
+    },
+    {
+      "id": "low_alpha_edge_pixels_retained",
+      "frame": 5,
+      "value": {
+        "nonzeroAlphaBBox": [
+          0,
+          53,
+          1206,
+          1254
+        ],
+        "alpha1To8Pixels": 20175,
+        "visibleMargins": [
+          127,
+          156,
+          140,
+          33
+        ]
+      },
+      "threshold": "All original native alpha retained; visible alpha>8 must stay at least4px inside source edge.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 6,
+      "value": "Native PNG has no sRGB chunk or ICC profile",
+      "threshold": "Document source encoding; Unity color import remains unverified.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "low_alpha_edge_pixels_retained",
+      "frame": 6,
+      "value": {
+        "nonzeroAlphaBBox": [
+          0,
+          29,
+          1230,
+          1230
+        ],
+        "alpha1To8Pixels": 25181,
+        "visibleMargins": [
+          104,
+          143,
+          142,
+          37
+        ]
+      },
+      "threshold": "All original native alpha retained; visible alpha>8 must stay at least4px inside source edge.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "atlas_filtering_runtime_unverified",
+      "value": "16px gaps, minimum8px outer margin, no extrusion; Unity not run.",
+      "threshold": "Unity import/filter/compression/runtime verification required.",
+      "files": [
+        "delivery/animations/hero-03/front3q/defeat/atlas.png"
+      ]
+    }
+  ],
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "noGitOperations": true,
+  "sharedIndexesModified": false
+}
