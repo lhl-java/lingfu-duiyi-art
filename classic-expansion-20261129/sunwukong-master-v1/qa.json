@@ -1,0 +1,160 @@
+{
+  "entityId": "classic-xiyou-sunwukong",
+  "name": "孙悟空",
+  "recordedAt": "2026-11-30T05:02:30.895908+00:00",
+  "status": "pending_user_review",
+  "artAcceptance": "pending_user_review",
+  "allGameArtComplete": false,
+  "technicalChecks": {
+    "sourcePngDecodable": true,
+    "nativeSize": [
+      1254,
+      1254
+    ],
+    "sourceMode": "RGBA",
+    "trueVariableAlpha": true,
+    "sourceByteIdenticalToToolCache": true,
+    "masterSize": [
+      1344,
+      1344
+    ],
+    "paddingPixelsPerEdge": 45,
+    "masterCenterPixelsIdentical": true,
+    "sourceScale": 1,
+    "upscaled": false,
+    "alphaCleanupApplied": false,
+    "alpha": {
+      "thresholdExclusive": 0,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 983374,
+      "fullyOpaquePixels": 839,
+      "partiallyTransparentPixels": 588303,
+      "bboxLTRBExclusive": [
+        0,
+        21,
+        1236,
+        1230
+      ],
+      "marginsLTRBPixels": [
+        0,
+        21,
+        18,
+        24
+      ]
+    },
+    "masterAlpha": {
+      "thresholdExclusive": 0,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1217194,
+      "fullyOpaquePixels": 839,
+      "partiallyTransparentPixels": 588303,
+      "bboxLTRBExclusive": [
+        45,
+        66,
+        1281,
+        1275
+      ],
+      "marginsLTRBPixels": [
+        45,
+        66,
+        63,
+        69
+      ]
+    },
+    "masterVisibleAlphaAbove8": {
+      "thresholdExclusive": 8,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1217194,
+      "fullyOpaquePixels": 839,
+      "partiallyTransparentPixels": 588303,
+      "bboxLTRBExclusive": [
+        281,
+        102,
+        1129,
+        1241
+      ],
+      "marginsLTRBPixels": [
+        281,
+        102,
+        215,
+        103
+      ]
+    }
+  },
+  "referencesActuallyViewedAndSubmitted": [
+    {
+      "path": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-neutral-minion-16\\master.png",
+      "purpose": "已验收巡夜小虎：拟人灵兽Q版面部、暖棕兽毛、尾巴、耳朵与丝绸金玉材质；不复制虎脸、虎纹、灯笼、帽或身份。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the imagegen call.",
+      "sha256": "5e47caf1e53161ba7cbe4845b37b1316c1b3d74577487f8c7d1b6aae2b53c77b"
+    },
+    {
+      "path": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-01\\master.png",
+      "purpose": "已验收英雄：大头短身、英气表情、干净轮廓与项目软绘材质；不复制人脸、发型、道袍结构或剑。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the imagegen call.",
+      "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39"
+    }
+  ],
+  "assistantVisualObservations": {
+    "recordedAt": "2026-11-30T05:05:06.250978+00:00",
+    "reviewerType": "assistant_observations_only",
+    "method": "Actually viewed each built-in generated native presentation, each padded native 1344px master and its 512px and 256px light/dark composites with view_image; source pixel identity verified independently.",
+    "observed": [
+      "Golden monkey face framing, rounded monkey ears, gold circlet, swept fur and curled tail remain distinct from the tiger reference.",
+      "One continuous red-brown staff with gold end bands is complete and gripped coherently; both rounded boots and the full tail are inside the padded canvas.",
+      "Ochre tunic, jade sash, ivory cloth and warm-gold painted fittings share the approved project materials while retaining the playful monkey hero identity.",
+      "512px and 256px light/dark previews retain circlet, face/ears, staff and monkey-tail silhouette."
+    ],
+    "limitations": [
+      "Native low-alpha edge pixels are preserved without cleanup. Nonzero-alpha and alpha>8 visible-contour bounds are separately measured.",
+      "No declared ICC or sRGB chunk; color space remains unverified. Actual tool model/quality are unknown.",
+      "No user visual acceptance, engine preview, portrait crop, animation, atlas or action registration has been completed."
+    ],
+    "grantsVisualAcceptance": false
+  },
+  "userVisualAcceptance": null,
+  "reviewChecklist": [
+    "Read source at native scale",
+    "Inspect light and dark previews at 512 and 256 pixels",
+    "Check golden monkey face and ears, gold circlet, gold-banded staff and complete curled tail",
+    "Check fingers, shaft connection, boots and all edge margins",
+    "Compare material/proportions against approved input references"
+  ],
+  "warnings": [
+    "Source contains neither declared sRGB chunk nor ICC; sRGB encoding remains unverified.",
+    "Native nonzero alpha touches an outer edge; inspect faint residue. No alpha cleanup was applied."
+  ],
+  "sharedIndexesModified": false,
+  "animationCreated": false,
+  "remaining": "User visual review, any requested revisions, separate portrait/action production and engine validation.",
+  "scopeGroupId": "classic-literature-01",
+  "sourceChain": {
+    "source.png": "7aae99891cb8922abda03de2c6b9876fdf7fd48d6f587e29a7870fe285d4f31a",
+    "source.png.generation.json": "1b936e42f5ae7f39d0fc57f22f332845fb529c7f56fd810773eac185bf7ace25",
+    "master.png": "46da1647e507694db863140be42c19bdd11e1d93f907a7ca1efdfccae17ac5be",
+    "master.png.processing.json": "187211714d5061257fc66ea711c476c6d9e656133c6b0d325144f737100e0c8b",
+    "prompt.txt": "4b6fe1f53059b5e6b816d651eab21aa977c6ba5b765387729922e76ee4a54059",
+    "invocation.json": "0d87073d3f69cf573eaa0001c226af7f6461b00472e2f83c58e153fc4dbd6a1e",
+    "generation-receipt.json": "e9ad7f193c4bd6e19dd0da4af1319c3afa01eff0091d05def4ca6c0f1e84c830",
+    "character-brief.json": "a784ba52f29500749aa6d8121551b263cd9669111632dd465e86c0527a0e4c4f",
+    "references.json": "5911bfd737eb7e005705a0a1151986802ab9d564da1acbbd6fc2acdb219ce03e",
+    "references.md": "cb78b987372066ad5f755a4a491035d9db3f498071053e3e3461d7165dc62884",
+    "light-dark-512.png": "abec405181194910ae8d5b4d8bd0db1ed0abfe5ae556e58c66d4dc79ff3cf34a",
+    "light-dark-256.png": "74dce507870f6cdc5dde05b4fc43e9c3b57d3d5eaa632398f43a05f4a433d15e"
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "entityId": "classic-shuihu-luzhishen",
+  "name": "鲁智深",
+  "recordedAt": "2026-11-30T05:00:16.771169+00:00",
+  "status": "pending_user_review",
+  "artAcceptance": "pending_user_review",
+  "allGameArtComplete": false,
+  "technicalChecks": {
+    "sourcePngDecodable": true,
+    "nativeSize": [
+      1254,
+      1254
+    ],
+    "sourceMode": "RGBA",
+    "trueVariableAlpha": true,
+    "sourceByteIdenticalToToolCache": true,
+    "masterSize": [
+      1344,
+      1344
+    ],
+    "paddingPixelsPerEdge": 45,
+    "masterCenterPixelsIdentical": true,
+    "sourceScale": 1,
+    "upscaled": false,
+    "alphaCleanupApplied": false,
+    "alpha": {
+      "thresholdExclusive": 0,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 837893,
+      "fullyOpaquePixels": 760,
+      "partiallyTransparentPixels": 733863,
+      "bboxLTRBExclusive": [
+        0,
+        3,
+        1253,
+        1230
+      ],
+      "marginsLTRBPixels": [
+        0,
+        3,
+        1,
+        24
+      ]
+    },
+    "visibleAlphaAbove8": {
+      "thresholdExclusive": 8,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 837893,
+      "fullyOpaquePixels": 760,
+      "partiallyTransparentPixels": 733863,
+      "bboxLTRBExclusive": [
+        134,
+        34,
+        1109,
+        1224
+      ],
+      "marginsLTRBPixels": [
+        134,
+        34,
+        145,
+        30
+      ]
+    },
+    "masterAlpha": {
+      "thresholdExclusive": 0,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1071713,
+      "fullyOpaquePixels": 760,
+      "partiallyTransparentPixels": 733863,
+      "bboxLTRBExclusive": [
+        45,
+        48,
+        1298,
+        1275
+      ],
+      "marginsLTRBPixels": [
+        45,
+        48,
+        46,
+        69
+      ]
+    },
+    "masterVisibleAlphaAbove8": {
+      "thresholdExclusive": 8,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1071713,
+      "fullyOpaquePixels": 760,
+      "partiallyTransparentPixels": 733863,
+      "bboxLTRBExclusive": [
+        179,
+        79,
+        1154,
+        1269
+      ],
+      "marginsLTRBPixels": [
+        179,
+        79,
+        190,
+        75
+      ]
+    }
+  },
+  "referencesActuallyViewedAndSubmitted": [
+    {
+      "path": "E:/work/lingfu-duiyi-art/delivery/characters/hero-03/master.png",
+      "purpose": "已验收胖老者英雄：壮实圆润体型、大头短身Q版、友善面部、布料/玉石/暖金质感；不复制白发白须、葫芦、丹炉或人物身份。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened using tools.view_image immediately before this character imagegen call in the same exec.",
+      "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa"
+    },
+    {
+      "path": "E:/work/lingfu-duiyi-art/delivery/characters/hero-01/master.png",
+      "purpose": "已验收项目英雄：玉绿米白暖金材质、衣褶/靴/武器边缘的统一精细手绘画法；不复制束发、道袍或桃木剑。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened using tools.view_image immediately before this character imagegen call in the same exec.",
+      "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39"
+    }
+  ],
+  "assistantVisualObservations": {
+    "recordedAt": "2026-11-30T05:02:08.506Z",
+    "reviewerType": "assistant_observations_only",
+    "method": "Actually opened the saved native source.png, padded 1344px master.png and both 512px and 256px light/dark composites using tools.view_image; source-to-master pixel preservation separately verified.",
+    "observed": [
+      "Bald head, bold black eyebrows, black full beard, warm grin and broad round powerful body distinguish the monk identity.",
+      "One Buddhist staff shows a connected wooden shaft, gold end cap, crescent finial and three visible large hanging rings; the hand grip reads clearly.",
+      "Wooden prayer beads and asymmetrical jade/ivory monk garment preserve the monk identity within the project's soft-painted jade/warm-gold family.",
+      "Both boots and the entire staff fit the canvas. 512px and 256px light/dark composites preserve the broad silhouette, beard and staff without a ground or pedestal."
+    ],
+    "limitations": [
+      "Actual model and quality are not disclosed by the built-in tool and remain null.",
+      "No ICC or sRGB declaration exists in the source. Source bytes and all alpha, including faint residue, were retained without cleanup.",
+      "Actual visible-alpha margins are recorded; some native sides are tighter than requested 6%, though the complete visible character and weapons are inside the canvas.",
+      "No user visual acceptance, engine validation, portrait crop, animation or atlas is complete."
+    ],
+    "grantsVisualAcceptance": false,
+    "userVisualAcceptance": null
+  },
+  "userVisualAcceptance": null,
+  "reviewChecklist": [
+    "bald head, black full beard, broad round powerful monk silhouette",
+    "one complete ringed Buddhist staff with continuous shaft and natural grip",
+    "both boots, entire staff and top ring ornament safely inside canvas"
+  ],
+  "warnings": [
+    "Source has no declared ICC or sRGB chunk; color-space encoding remains unverified.",
+    "Native nonzero alpha touches an edge; faint residue is retained, no alpha cleanup.",
+    "Native visible-alpha margins do not meet every requested 6% margin; full art retained and master only adds 45px transparent padding per side."
+  ],
+  "sharedIndexesModified": false,
+  "animationCreated": false,
+  "remaining": "User visual review and any revisions; separate portrait/action production and engine validation.",
+  "sourceChain": {
+    "source.png": "78e0cf95852a00298a05a7c3928e4a6b64eb5c7036d5ba630520e8648c740abd",
+    "source.png.generation.json": "c16b99f7e63d5d7ce0cfca1fe60f02a70aef9e53d51b26a797032085f4297ff9",
+    "master.png": "d1a13a758b90bb5222bb24728b60b389ad9d58f6128a6a00cae29b169c6672a9",
+    "master.png.processing.json": "f477ade47d4549ecc7a974211b207f42c10e94f225844bddefe4083926f63c39",
+    "prompt.txt": "a1b383fdd89634aad8670bf8cfa22db879eb5e728649b6c780ef3a5bdf03ff74",
+    "invocation.json": "b8053d1ff7314f79a2fab2d08b80eddaa9ebebdd04e8c0f744f23fedd3255986",
+    "generation-receipt.json": "7f84494c620b227d38a70e0a7045d5af911c027022f40300ee4310f4224fbd18",
+    "character-brief.json": "8cbafff6348f6ada57256fe8c18cc0abbe3526c3d2eb0af195c6336beb107cae",
+    "references.json": "4591e59fa73c5e19cf18ca9aee38e0c5a6276b02a8546a01fd1ae5b9bd0063e3",
+    "references.md": "bd82bb4abda49f3607200f2cd4fc0331d17cecdc399c1e886152a6ae157287f1",
+    "light-dark-512.png": "4220d41fa75dd6eca0eefb0b13438e2da99aacbe3e750a037ce1f095d5b31e16",
+    "light-dark-256.png": "f704e92f976af7495070fe7f0734779ff96bd431a8ca3148dff53ab0169e56d5",
+    "visual-review.json": "c00fdc65a1798ed285627f4a986d03fd85c88dd7f5ed9aaf59a04654acff3620"
+  }
+}
