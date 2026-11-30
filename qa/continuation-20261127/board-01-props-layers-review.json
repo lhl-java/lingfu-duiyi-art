@@ -1,0 +1,300 @@
+{
+  "id": "board-01-props::default",
+  "file": "art/scenes/board-01-props-v1.png",
+  "sha256": "1b791bf726218d210211268c93d122c6c8c2d527b193a91cd528aa02c9109d91",
+  "source": "art/scenes/sources/board-01-props-v1-native.png",
+  "sourceSha256": "0cc9956f3f6dbf1ade584081b0af5fb2c33e3d15f34b1fe609f06be856548223",
+  "generationRecord": "art/scenes/sources/board-01-props-v1-native.png.generation.json",
+  "processingRecord": "art/scenes/board-01-props-v1.png.processing.json",
+  "actualNativeCanvas": [
+    1672,
+    941
+  ],
+  "outputCanvas": [
+    1920,
+    1080
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "pending",
+  "userReviewConfirmed": false,
+  "checks": [
+    {
+      "id": "native_canvas",
+      "status": "FAIL",
+      "value": [
+        1672,
+        941
+      ],
+      "threshold": [
+        1920,
+        1080
+      ],
+      "files": [
+        "art/scenes/sources/board-01-props-v1-native.png"
+      ]
+    },
+    {
+      "id": "real_generated_alpha",
+      "status": "PASS",
+      "value": [
+        0,
+        255
+      ],
+      "threshold": [
+        0,
+        255
+      ],
+      "files": [
+        "art/scenes/sources/board-01-props-v1-native.png"
+      ]
+    },
+    {
+      "id": "source_contour_edge_contact",
+      "status": "PASS",
+      "value": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0
+      },
+      "threshold": "0 nontransparent pixels on all native borders after permitted alpha<=8 cleanup",
+      "files": [
+        "art/scenes/sources/board-01-props-v1-native.png"
+      ]
+    },
+    {
+      "id": "export_no_resize",
+      "status": "PASS",
+      "value": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "scale": [
+          1,
+          1
+        ],
+        "offset": [
+          124,
+          69
+        ]
+      },
+      "threshold": "1:1 only, centered [124,69] transparent padding",
+      "files": [
+        "art/scenes/board-01-props-v1.png"
+      ]
+    },
+    {
+      "id": "native_guide_mapped_clearance",
+      "status": "PASS",
+      "value": 0,
+      "threshold": 0,
+      "rectangle": [
+        325,
+        248,
+        1595,
+        887
+      ],
+      "files": [
+        "art/scenes/board-01-props-v1.png"
+      ]
+    },
+    {
+      "id": "requested_viewport_gameplay_clearance",
+      "status": "WARN",
+      "value": 7870,
+      "threshold": 0,
+      "rectangle": [
+        230,
+        205,
+        1690,
+        940
+      ],
+      "note": "The smaller native source was padded, so its mapped guide differs from the originally requested full-viewport guide. Client slot validation is pending.",
+      "files": [
+        "art/scenes/board-01-props-v1.png"
+      ]
+    },
+    {
+      "id": "props_major_object_count",
+      "status": "PASS",
+      "value": 3,
+      "threshold": 3,
+      "files": [
+        "art/scenes/sources/board-01-props-v1-native.png"
+      ]
+    },
+    {
+      "id": "props_requested_max_size",
+      "status": "WARN",
+      "value": [
+        {
+          "nativeBoundingBox": [
+            1527,
+            36,
+            1626,
+            232
+          ],
+          "pixels": 8010,
+          "widthFraction": 0.05921052631578947,
+          "heightFraction": 0.20828905419766205
+        },
+        {
+          "nativeBoundingBox": [
+            26,
+            52,
+            174,
+            185
+          ],
+          "pixels": 10972,
+          "widthFraction": 0.08851674641148326,
+          "heightFraction": 0.14133900106269925
+        }
+      ],
+      "threshold": "each bounding box width<9% and height<14% of native canvas",
+      "files": [
+        "art/scenes/sources/board-01-props-v1-native.png"
+      ]
+    },
+    {
+      "id": "native_edge_color_fringe_review",
+      "status": "WARN",
+      "value": "Visible warm/yellow-green edge tint on dark preview; only alpha<=8 residue cleanup was applied. No color-key extraction or repaint.",
+      "threshold": "art review of light/dark edge quality",
+      "files": [
+        "art/scenes/board-01-props-v1.png"
+      ]
+    },
+    {
+      "id": "client_slot_validation",
+      "status": "WARN",
+      "value": "not_started",
+      "threshold": "actual client two rows of seven, heroes, hand and relic/qi clearance validated",
+      "files": [
+        "art/scenes/board-01-props-v1.png"
+      ]
+    },
+    {
+      "id": "color_encoding_and_actual_model_quality",
+      "status": "WARN",
+      "value": {
+        "colorEncodingVerified": false,
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "threshold": "client color rendering verified; actual host model/quality not disclosed",
+      "files": [
+        "art/scenes/sources/board-01-props-v1-native.png"
+      ]
+    }
+  ],
+  "majorComponents": [
+    {
+      "nativeBoundingBox": [
+        1527,
+        36,
+        1626,
+        232
+      ],
+      "pixels": 8010,
+      "widthFraction": 0.05921052631578947,
+      "heightFraction": 0.20828905419766205
+    },
+    {
+      "nativeBoundingBox": [
+        26,
+        52,
+        174,
+        185
+      ],
+      "pixels": 10972,
+      "widthFraction": 0.08851674641148326,
+      "heightFraction": 0.14133900106269925
+    },
+    {
+      "nativeBoundingBox": [
+        29,
+        743,
+        170,
+        852
+      ],
+      "pixels": 8272,
+      "widthFraction": 0.08433014354066985,
+      "heightFraction": 0.11583421891604676
+    }
+  ],
+  "referenceInputs": [
+    {
+      "path": "art/scenes/sources/board-01-table-v1-native.png",
+      "role": "Actual generated new board01 tabletop native1672x941 CANDIDATE before 1:1 export padding: exact same native framing/camera for registering the independent layer; not accepted.",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-table-v1-native.png",
+      "sha256": "961ad856055642d465ef81d7a349dc593f858ac8561f95097e090fc6f2e86d6b",
+      "inputImageIndex": 1,
+      "actuallyViewedBeforeThisCall": true,
+      "actuallyAttached": true,
+      "referenceObservationRecordedAt": "2026-11-30T06:20:52.193102+00:00",
+      "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation"
+    },
+    {
+      "path": "art/scenes/board-01-background-v2.png",
+      "role": "Existing board01 courtyard layout/camera/environment CANDIDATE only; native1672x941 RGB, NOT accepted and below requested1920x1080 background minimum.",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-background-v2.png",
+      "sha256": "97bc4d81e3e5534b7161aeb7f6fe35972a58eb4919c05ec09e2846ff20b271f3",
+      "inputImageIndex": 2,
+      "actuallyViewedBeforeThisCall": true,
+      "actuallyAttached": true,
+      "referenceObservationRecordedAt": "2026-11-30T06:20:52.198931+00:00",
+      "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation"
+    },
+    {
+      "path": "references/art/board01-layers-20261129/mail-ui.png",
+      "role": "Current user-specified mail UI: accepted Daoist jade green/ivory/warm gold color/material and hand-painted finish only; never copy UI, text, characters.",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\mail-ui.png",
+      "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+      "inputImageIndex": 3,
+      "actuallyViewedBeforeThisCall": true,
+      "actuallyAttached": true,
+      "referenceObservationRecordedAt": "2026-11-30T06:20:52.205572+00:00",
+      "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+      "originalAbsolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png"
+    },
+    {
+      "path": "references/art/board01-layers-20261129/team-ui.png",
+      "role": "Current user-specified team UI: rounded Daoist gold-cloud carving, jade/ivory materials and clean hand-painted edges only; no UI controls or text.",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\team-ui.png",
+      "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+      "inputImageIndex": 4,
+      "actuallyViewedBeforeThisCall": true,
+      "actuallyAttached": true,
+      "referenceObservationRecordedAt": "2026-11-30T06:20:52.217076+00:00",
+      "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+      "originalAbsolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png"
+    },
+    {
+      "path": "references/art/continuation-20261127/world-map-style.png",
+      "role": "User world map reference: calm environment greens, rounded architecture, hand-painted light and coherent map brushwork only; no map geometry, labels or symbols.",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+      "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+      "inputImageIndex": 5,
+      "actuallyViewedBeforeThisCall": true,
+      "actuallyAttached": true,
+      "referenceObservationRecordedAt": "2026-11-30T06:20:52.230104+00:00",
+      "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+      "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png"
+    }
+  ],
+  "previews": [
+    {
+      "file": "previews/continuation-20261127/board01-layers/board-01-props-light-thumb.png",
+      "sha256": "0783fb89bddfe708717861691dca59511b19d06eeebf76840a75626feea0ebb2"
+    },
+    {
+      "file": "previews/continuation-20261127/board01-layers/board-01-props-dark-thumb.png",
+      "sha256": "6f8f8293354516affb4726831c18ac1948115498ee0b7159fa743e2ca4dddc75"
+    }
+  ],
+  "completedBoards": 0,
+  "animation": false,
+  "clientSlotValidation": "not_started",
+  "recordedAt": "2026-11-30T06:40:42.830232+00:00"
+}
