@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "entityId": "hero-03",
+  "actionId": "hurt",
+  "recordedAt": "2026-11-29T14:50:34.099993+00:00",
+  "masterFile": "delivery/characters/hero-03/master.png",
+  "masterSha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+  "method": "Manual view_image observation of this accepted hero03 master and this action native1:1 foot crops with50px source-coordinate grid. Sole centers were observed visually, never inferred from alpha bbox or another entity.",
+  "measurementImage": "qa/continuation-20261127/hero-03-hurt-foot-observation.png",
+  "measurementImageSha256": "e6b3ff86268f380902efff3334bb70d61d5e693a3a2eed6e636f1165768fc9b5",
+  "measurementCropRect": [
+    200,
+    1000,
+    800,
+    254
+  ],
+  "measurementPixelScale": 1,
+  "coordinateOrigin": "top-left",
+  "units": "pixels",
+  "sourceCanvas": [
+    1254,
+    1254
+  ],
+  "sourceAnchorTopLeft": [
+    600,
+    1205
+  ],
+  "anchorTopLeft": [
+    645,
+    1250
+  ],
+  "anchorMeaning": "Candidate stance center from the hero03 accepted master support midpoint around x600 y1205. Identical root for all current hero03 drawings; native articulated displacement is retained.",
+  "sourceToOutputOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "perFrameRegistrationShift": [
+    0,
+    0
+  ],
+  "perFrameBboxFit": false,
+  "perFrameRescaling": false,
+  "approximateManualSolePoints": [
+    {
+      "image": "master",
+      "viewerLeftSole": [
+        410,
+        1205
+      ],
+      "viewerRightSole": [
+        785,
+        1205
+      ],
+      "measurementUncertaintyPixels": 12
+    },
+    {
+      "image": "frame-01",
+      "viewerLeftSole": [
+        395,
+        1210
+      ],
+      "viewerRightSole": [
+        780,
+        1208
+      ],
+      "measurementUncertaintyPixels": 12
+    },
+    {
+      "image": "frame-02",
+      "viewerLeftSole": [
+        360,
+        1213
+      ],
+      "viewerRightSole": [
+        745,
+        1213
+      ],
+      "measurementUncertaintyPixels": 12
+    },
+    {
+      "image": "frame-03",
+      "viewerLeftSole": [
+        365,
+        1225
+      ],
+      "viewerRightSole": [
+        785,
+        1217
+      ],
+      "measurementUncertaintyPixels": 12
+    },
+    {
+      "image": "frame-04",
+      "viewerLeftSole": [
+        420,
+        1212
+      ],
+      "viewerRightSole": [
+        780,
+        1212
+      ],
+      "measurementUncertaintyPixels": 12
+    }
+  ],
+  "sourceFiles": [
+    {
+      "file": "animations/hero-03/front3q/hurt/source/frame-01-v1.png",
+      "sha256": "73619d3537e07f89af78a9630d24c2441309cf683da30ada456f31a7b3b44889"
+    },
+    {
+      "file": "animations/hero-03/front3q/hurt/source/frame-02-v1.png",
+      "sha256": "3cfd5e8b1672aad0eab7e578ee006a26639937ed7e18a24a5f50a7fa504bb007"
+    },
+    {
+      "file": "animations/hero-03/front3q/hurt/source/frame-03-v1.png",
+      "sha256": "ee6c1fb9e436298a1a62d78ed1622668240b52f86cbb8661fa5618ca4df3f678"
+    },
+    {
+      "file": "animations/hero-03/front3q/hurt/source/frame-04-v1.png",
+      "sha256": "3d00642b0987ac983d03677fbf71b86658e7ac2131d93694aec511e109236327"
+    }
+  ],
+  "internalOpinion": "Both props retain hand ownership. Native boot positions and anatomy differences remain visible; no pixel translation, scaling or snapping was applied. This is an observation record, not an art pass.",
+  "warnings": [
+    {
+      "id": "manual_root_pending_user_review",
+      "detail": "Root[645,1250] is a manual hero03 support suggestion; native sole locations vary between independently drawn frames. User actual-speed review and Unity validation remain pending."
+    },
+    {
+      "id": "independent_drawing_detail_and_loop_pending",
+      "detail": "Face, hair, prop ornament and cloth can vary between independently drawn poses. Inspect loop seam and the recorded unaligned foot differences at actual speed before adopting."
+    },
+    {
+      "id": "native_hurt_support_drift_visible",
+      "detail": "Observed recoil soles are around x360 and745 versus master410 and785; brace left sole around365,y1225. These approximate40-50px native support differences are retained, not aligned or concealed. User must inspect foot sliding during actual-speed hurt playback."
+    }
+  ],
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "entityId": "hero-03",
+  "actionId": "idle",
+  "recordedAt": "2026-11-29T14:47:06.248060+00:00",
+  "masterFile": "delivery/characters/hero-03/master.png",
+  "masterSha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+  "method": "Manual view_image observation of this accepted hero03 master and this action native1:1 foot crops with50px source-coordinate grid. Sole centers were observed visually, never inferred from alpha bbox or another entity.",
+  "measurementImage": "qa/continuation-20261127/hero-03-idle-foot-observation.png",
+  "measurementImageSha256": "90c3b3b4f4e24d9703b209569159fe620647dda86f7e240e1043d4bc18e571aa",
+  "measurementCropRect": [
+    200,
+    1000,
+    800,
+    254
+  ],
+  "measurementPixelScale": 1,
+  "coordinateOrigin": "top-left",
+  "units": "pixels",
+  "sourceCanvas": [
+    1254,
+    1254
+  ],
+  "sourceAnchorTopLeft": [
+    600,
+    1205
+  ],
+  "anchorTopLeft": [
+    645,
+    1250
+  ],
+  "anchorMeaning": "Candidate stance center from the hero03 accepted master support midpoint around x600 y1205. Identical root for all current hero03 drawings; native articulated displacement is retained.",
+  "sourceToOutputOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "perFrameRegistrationShift": [
+    0,
+    0
+  ],
+  "perFrameBboxFit": false,
+  "perFrameRescaling": false,
+  "approximateManualSolePoints": [
+    {
+      "image": "master",
+      "viewerLeftSole": [
+        410,
+        1205
+      ],
+      "viewerRightSole": [
+        785,
+        1205
+      ],
+      "measurementUncertaintyPixels": 12
+    },
+    {
+      "image": "frame-01",
+      "viewerLeftSole": [
+        410,
+        1207
+      ],
+      "viewerRightSole": [
+        785,
+        1207
+      ],
+      "measurementUncertaintyPixels": 12
+    },
+    {
+      "image": "frame-02",
+      "viewerLeftSole": [
+        405,
+        1215
+      ],
+      "viewerRightSole": [
+        790,
+        1215
+      ],
+      "measurementUncertaintyPixels": 12
+    },
+    {
+      "image": "frame-03",
+      "viewerLeftSole": [
+        408,
+        1213
+      ],
+      "viewerRightSole": [
+        790,
+        1213
+      ],
+      "measurementUncertaintyPixels": 12
+    },
+    {
+      "image": "frame-04",
+      "viewerLeftSole": [
+        410,
+        1212
+      ],
+      "viewerRightSole": [
+        785,
+        1212
+      ],
+      "measurementUncertaintyPixels": 12
+    }
+  ],
+  "sourceFiles": [
+    {
+      "file": "animations/hero-03/front3q/idle/source/frame-01-v1.png",
+      "sha256": "79d38971782ff512514b0f436d29649d59a02784b71222aa6c270e66ca54a019"
+    },
+    {
+      "file": "animations/hero-03/front3q/idle/source/frame-02-v1.png",
+      "sha256": "f11889fb41c4fe7634cd74059f014ba5197d7836af86f331e05768665ed37141"
+    },
+    {
+      "file": "animations/hero-03/front3q/idle/source/frame-03-v1.png",
+      "sha256": "14d9cf6f07cda51569b90714dd285713b4b18a7de9897de3e6ff1ebc3ec83183"
+    },
+    {
+      "file": "animations/hero-03/front3q/idle/source/frame-04-v1.png",
+      "sha256": "08a36f6447187e0670811bf65246d7bd64772e39b6f790eec36c98ec37d05c0f"
+    }
+  ],
+  "internalOpinion": "Both props retain hand ownership. Native boot positions and anatomy differences remain visible; no pixel translation, scaling or snapping was applied. This is an observation record, not an art pass.",
+  "warnings": [
+    {
+      "id": "manual_root_pending_user_review",
+      "detail": "Root[645,1250] is a manual hero03 support suggestion; native sole locations vary between independently drawn frames. User actual-speed review and Unity validation remain pending."
+    },
+    {
+      "id": "independent_drawing_detail_and_loop_pending",
+      "detail": "Face, hair, prop ornament and cloth can vary between independently drawn poses. Inspect loop seam and the recorded unaligned foot differences at actual speed before adopting."
+    }
+  ],
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

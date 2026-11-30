@@ -1,6 +1,6 @@
 {
   "schema": "lingfu-duiyi.remaining-static-dependencies.v1",
-  "recordedAt": "2026-11-29T06:05:10.744438+00:00",
+  "recordedAt": "2026-11-30T06:08:47.445334+00:00",
   "projectDirectory": "E:\\work\\lingfu-duiyi-art",
   "auditOnly": true,
   "newImagesGenerated": 0,
@@ -11,18 +11,18 @@
         "recordedPath": "records/art-inventory.json",
         "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\art-inventory.json",
         "exists": true,
-        "bytes": 2686267
+        "bytes": 2751233
       },
-      "sha256": "017c7b999e1057aeb33c28f7523e68472561818ee6bc2a523ca288ac1ddffbcd"
+      "sha256": "c5cf0e16e7886195bdad1b8395ecf7d04613977f5195fb433b25ad0fa3bd99d2"
     },
     {
       "file": {
         "recordedPath": "animations/action-contract.json",
         "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\action-contract.json",
         "exists": true,
-        "bytes": 1291641
+        "bytes": 1404110
       },
-      "sha256": "fe9982e8545ea3e8a70cd4b764da11adc29fb2eb8b0abbd9f74374d2d1d470c2"
+      "sha256": "c64a669e8359abfb52d7f6c9f417e3f923e6b1be3ee6a0aa4716fb5ec4d78d16"
     },
     {
       "file": {
@@ -36,19 +36,21 @@
   ],
   "scopeLimit": "Inventory first-release assumptions; no game-source or Unity verification; no GUI or new visual approval performed.",
   "summary": {
-    "unacceptedStaticRows": 54,
-    "unacceptedStaticUseCaseVariants": 106,
+    "unacceptedStaticRows": 63,
+    "unacceptedStaticUseCaseVariants": 115,
     "unacceptedByCategory": {
       "ui-screen": 67,
       "board-layer": 24,
       "scene-background": 6,
-      "map-prop": 9
+      "map-prop": 9,
+      "character-master": 9
     },
     "workKindCounts": {
       "blocked_by_native_asset": 49,
       "embedded_art_pending_screen_user_review": 18,
       "native_resolution_and_layer_review": 6,
-      "not_produced": 33
+      "not_produced": 24,
+      "file_exists_unaccepted": 18
     },
     "uiUnacceptedSystems": 18,
     "uiUnacceptedStates": 67,
@@ -57,13 +59,13 @@
       "embedded_art_pending_screen_user_review": 18
     },
     "unacceptedVariantsWithoutFormalOutputFile": 39,
-    "unacceptedVariantsWithoutAnyRecordedObservedImage": 33,
+    "unacceptedVariantsWithoutAnyRecordedObservedImage": 24,
     "recordedNativeSourcesBelowRequestedMinimumRows": 6,
     "acceptedMasters": 81,
     "acceptedFX": 30,
-    "acceptedActions": 11,
-    "requiredActions": 411,
-    "remainingActions": 400
+    "acceptedActions": 13,
+    "requiredActions": 456,
+    "remainingActions": 443
   },
   "rows": [
     {
@@ -5675,7 +5677,7 @@
             {
               "id": "lesson-prop-01",
               "name": "关卡节点",
-              "dependencyAcceptance": "not_reviewed",
+              "dependencyAcceptance": "in_review",
               "acceptedNow": false,
               "acceptedVariantFiles": [],
               "currentAcceptedDependencyHashInScreenProcessing": false,
@@ -5686,7 +5688,7 @@
             {
               "id": "lesson-prop-02",
               "name": "路径线",
-              "dependencyAcceptance": "not_reviewed",
+              "dependencyAcceptance": "in_review",
               "acceptedNow": false,
               "acceptedVariantFiles": [],
               "currentAcceptedDependencyHashInScreenProcessing": false,
@@ -5697,7 +5699,7 @@
             {
               "id": "lesson-prop-03",
               "name": "锁定封印",
-              "dependencyAcceptance": "not_reviewed",
+              "dependencyAcceptance": "in_review",
               "acceptedNow": false,
               "acceptedVariantFiles": [],
               "currentAcceptedDependencyHashInScreenProcessing": false,
@@ -5708,7 +5710,7 @@
             {
               "id": "lesson-prop-04",
               "name": "完成玉印",
-              "dependencyAcceptance": "not_reviewed",
+              "dependencyAcceptance": "in_review",
               "acceptedNow": false,
               "acceptedVariantFiles": [],
               "currentAcceptedDependencyHashInScreenProcessing": false,
@@ -5719,7 +5721,7 @@
             {
               "id": "lesson-prop-05",
               "name": "当前节点光环",
-              "dependencyAcceptance": "not_reviewed",
+              "dependencyAcceptance": "in_review",
               "acceptedNow": false,
               "acceptedVariantFiles": [],
               "currentAcceptedDependencyHashInScreenProcessing": false,
@@ -5730,7 +5732,7 @@
             {
               "id": "lesson-prop-06",
               "name": "关卡奖励箱",
-              "dependencyAcceptance": "not_reviewed",
+              "dependencyAcceptance": "in_review",
               "acceptedNow": false,
               "acceptedVariantFiles": [],
               "currentAcceptedDependencyHashInScreenProcessing": false,
@@ -5854,7 +5856,7 @@
             {
               "id": "lesson-prop-01",
               "name": "关卡节点",
-              "dependencyAcceptance": "not_reviewed",
+              "dependencyAcceptance": "in_review",
               "acceptedNow": false,
               "acceptedVariantFiles": [],
               "currentAcceptedDependencyHashInScreenProcessing": false,
@@ -5865,7 +5867,7 @@
             {
               "id": "lesson-prop-02",
               "name": "路径线",
-              "dependencyAcceptance": "not_reviewed",
+              "dependencyAcceptance": "in_review",
               "acceptedNow": false,
               "acceptedVariantFiles": [],
               "currentAcceptedDependencyHashInScreenProcessing": false,
@@ -5876,7 +5878,7 @@
             {
               "id": "lesson-prop-03",
               "name": "锁定封印",
-              "dependencyAcceptance": "not_reviewed",
+              "dependencyAcceptance": "in_review",
               "acceptedNow": false,
               "acceptedVariantFiles": [],
               "currentAcceptedDependencyHashInScreenProcessing": false,
@@ -5887,7 +5889,7 @@
             {
               "id": "lesson-prop-04",
               "name": "完成玉印",
-              "dependencyAcceptance": "not_reviewed",
+              "dependencyAcceptance": "in_review",
               "acceptedNow": false,
               "acceptedVariantFiles": [],
               "currentAcceptedDependencyHashInScreenProcessing": false,
@@ -5898,7 +5900,7 @@
             {
               "id": "lesson-prop-05",
               "name": "当前节点光环",
-              "dependencyAcceptance": "not_reviewed",
+              "dependencyAcceptance": "in_review",
               "acceptedNow": false,
               "acceptedVariantFiles": [],
               "currentAcceptedDependencyHashInScreenProcessing": false,
@@ -5909,7 +5911,7 @@
             {
               "id": "lesson-prop-06",
               "name": "关卡奖励箱",
-              "dependencyAcceptance": "not_reviewed",
+              "dependencyAcceptance": "in_review",
               "acceptedNow": false,
               "acceptedVariantFiles": [],
               "currentAcceptedDependencyHashInScreenProcessing": false,
@@ -6033,7 +6035,7 @@
             {
               "id": "lesson-prop-01",
               "name": "关卡节点",
-              "dependencyAcceptance": "not_reviewed",
+              "dependencyAcceptance": "in_review",
               "acceptedNow": false,
               "acceptedVariantFiles": [],
               "currentAcceptedDependencyHashInScreenProcessing": false,
@@ -6044,7 +6046,7 @@
             {
               "id": "lesson-prop-02",
               "name": "路径线",
-              "dependencyAcceptance": "not_reviewed",
+              "dependencyAcceptance": "in_review",
               "acceptedNow": false,
               "acceptedVariantFiles": [],
               "currentAcceptedDependencyHashInScreenProcessing": false,
@@ -6055,7 +6057,7 @@
             {
               "id": "lesson-prop-03",
               "name": "锁定封印",
-              "dependencyAcceptance": "not_reviewed",
+              "dependencyAcceptance": "in_review",
               "acceptedNow": false,
               "acceptedVariantFiles": [],
               "currentAcceptedDependencyHashInScreenProcessing": false,
@@ -6066,7 +6068,7 @@
             {
               "id": "lesson-prop-04",
               "name": "完成玉印",
-              "dependencyAcceptance": "not_reviewed",
+              "dependencyAcceptance": "in_review",
               "acceptedNow": false,
               "acceptedVariantFiles": [],
               "currentAcceptedDependencyHashInScreenProcessing": false,
@@ -6077,7 +6079,7 @@
             {
               "id": "lesson-prop-05",
               "name": "当前节点光环",
-              "dependencyAcceptance": "not_reviewed",
+              "dependencyAcceptance": "in_review",
               "acceptedNow": false,
               "acceptedVariantFiles": [],
               "currentAcceptedDependencyHashInScreenProcessing": false,
@@ -6088,7 +6090,7 @@
             {
               "id": "lesson-prop-06",
               "name": "关卡奖励箱",
-              "dependencyAcceptance": "not_reviewed",
+              "dependencyAcceptance": "in_review",
               "acceptedNow": false,
               "acceptedVariantFiles": [],
               "currentAcceptedDependencyHashInScreenProcessing": false,
@@ -13037,7 +13039,7 @@
       "name": "关卡节点",
       "category": "map-prop",
       "entityId": null,
-      "artAcceptance": "not_reviewed",
+      "artAcceptance": "in_review",
       "specification": {
         "requestedCanvas": [
           256,
@@ -13061,9 +13063,8 @@
       },
       "usage": "scenes/lesson",
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
+        "静态用途状态候选待用户审核",
+        "待Unity接入验证"
       ],
       "variants": [
         {
@@ -13072,8 +13073,8 @@
           "name": "关卡节点",
           "category": "map-prop",
           "state": "available",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "specification": {
             "requestedCanvas": [
               256,
@@ -13098,20 +13099,87 @@
           "formalOutput": {
             "recordedPath": "delivery/scenes/lesson_map/prop-01--available.png",
             "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-01--available.png",
-            "exists": false
+            "exists": true,
+            "bytes": 64864,
+            "canvas": [
+              256,
+              256
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
           },
-          "observedOutput": null,
-          "sourceImages": [],
-          "workKind": "not_produced",
+          "observedOutput": {
+            "recordedPath": "delivery/scenes/lesson_map/prop-01--available.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-01--available.png",
+            "exists": true,
+            "bytes": 64864,
+            "canvas": [
+              256,
+              256
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
+          },
+          "sourceImages": [
+            {
+              "recordedPath": "art/scenes/lesson-props/lesson-prop-01--available-v1.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\lesson-props\\lesson-prop-01--available-v1.png",
+              "exists": true,
+              "bytes": 1169578,
+              "canvas": [
+                1254,
+                1254
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            }
+          ],
+          "workKind": "file_exists_unaccepted",
           "dependencies": [],
           "layoutAcceptance": null,
           "nativeReplacementVisualReviewPending": null,
-          "userVisualReviewPending": null,
-          "qaEvidence": [],
+          "userVisualReviewPending": true,
+          "qaEvidence": [
+            {
+              "recordedPath": "qa/continuation-20261127/lesson-props/lesson-prop-01--available-candidate.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\lesson-props\\lesson-prop-01--available-candidate.json",
+              "exists": true,
+              "bytes": 1876
+            },
+            {
+              "recordedPath": "delivery/scenes/lesson_map/prop-01--available.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-01--available.png",
+              "exists": true,
+              "bytes": 64864,
+              "canvas": [
+                256,
+                256
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            },
+            {
+              "recordedPath": "qa/continuation-20261127/lesson-props/lesson-prop-01--available-light-dark.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\lesson-props\\lesson-prop-01--available-light-dark.png",
+              "exists": true,
+              "bytes": 88127,
+              "canvas": [
+                512,
+                288
+              ],
+              "mode": "RGB",
+              "format": "PNG"
+            },
+            {
+              "recordedPath": "previews/continuation-20261127/lesson-props.html",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\previews\\continuation-20261127\\lesson-props.html",
+              "exists": true,
+              "bytes": 15263
+            }
+          ],
           "gaps": [
-            "待实际制作",
-            "待逐项美术验收",
-            "待Unity下一阶段接入验证"
+            "静态用途状态候选待用户审核",
+            "待Unity接入验证"
           ]
         },
         {
@@ -13120,8 +13188,8 @@
           "name": "关卡节点",
           "category": "map-prop",
           "state": "selected",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "specification": {
             "requestedCanvas": [
               256,
@@ -13146,20 +13214,87 @@
           "formalOutput": {
             "recordedPath": "delivery/scenes/lesson_map/prop-01--selected.png",
             "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-01--selected.png",
-            "exists": false
+            "exists": true,
+            "bytes": 70931,
+            "canvas": [
+              256,
+              256
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
           },
-          "observedOutput": null,
-          "sourceImages": [],
-          "workKind": "not_produced",
+          "observedOutput": {
+            "recordedPath": "delivery/scenes/lesson_map/prop-01--selected.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-01--selected.png",
+            "exists": true,
+            "bytes": 70931,
+            "canvas": [
+              256,
+              256
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
+          },
+          "sourceImages": [
+            {
+              "recordedPath": "art/scenes/lesson-props/lesson-prop-01--available-v1.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\lesson-props\\lesson-prop-01--available-v1.png",
+              "exists": true,
+              "bytes": 1169578,
+              "canvas": [
+                1254,
+                1254
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            }
+          ],
+          "workKind": "file_exists_unaccepted",
           "dependencies": [],
           "layoutAcceptance": null,
           "nativeReplacementVisualReviewPending": null,
-          "userVisualReviewPending": null,
-          "qaEvidence": [],
+          "userVisualReviewPending": true,
+          "qaEvidence": [
+            {
+              "recordedPath": "qa/continuation-20261127/lesson-props/lesson-prop-01--selected-candidate.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\lesson-props\\lesson-prop-01--selected-candidate.json",
+              "exists": true,
+              "bytes": 1868
+            },
+            {
+              "recordedPath": "delivery/scenes/lesson_map/prop-01--selected.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-01--selected.png",
+              "exists": true,
+              "bytes": 70931,
+              "canvas": [
+                256,
+                256
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            },
+            {
+              "recordedPath": "qa/continuation-20261127/lesson-props/lesson-prop-01--selected-light-dark.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\lesson-props\\lesson-prop-01--selected-light-dark.png",
+              "exists": true,
+              "bytes": 95746,
+              "canvas": [
+                512,
+                288
+              ],
+              "mode": "RGB",
+              "format": "PNG"
+            },
+            {
+              "recordedPath": "previews/continuation-20261127/lesson-props.html",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\previews\\continuation-20261127\\lesson-props.html",
+              "exists": true,
+              "bytes": 15263
+            }
+          ],
           "gaps": [
-            "待实际制作",
-            "待逐项美术验收",
-            "待Unity下一阶段接入验证"
+            "静态用途状态候选待用户审核",
+            "待Unity接入验证"
           ]
         },
         {
@@ -13168,8 +13303,8 @@
           "name": "关卡节点",
           "category": "map-prop",
           "state": "locked",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "specification": {
             "requestedCanvas": [
               256,
@@ -13194,20 +13329,87 @@
           "formalOutput": {
             "recordedPath": "delivery/scenes/lesson_map/prop-01--locked.png",
             "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-01--locked.png",
-            "exists": false
+            "exists": true,
+            "bytes": 65990,
+            "canvas": [
+              256,
+              256
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
           },
-          "observedOutput": null,
-          "sourceImages": [],
-          "workKind": "not_produced",
+          "observedOutput": {
+            "recordedPath": "delivery/scenes/lesson_map/prop-01--locked.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-01--locked.png",
+            "exists": true,
+            "bytes": 65990,
+            "canvas": [
+              256,
+              256
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
+          },
+          "sourceImages": [
+            {
+              "recordedPath": "art/scenes/lesson-props/lesson-prop-01--available-v1.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\lesson-props\\lesson-prop-01--available-v1.png",
+              "exists": true,
+              "bytes": 1169578,
+              "canvas": [
+                1254,
+                1254
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            }
+          ],
+          "workKind": "file_exists_unaccepted",
           "dependencies": [],
           "layoutAcceptance": null,
           "nativeReplacementVisualReviewPending": null,
-          "userVisualReviewPending": null,
-          "qaEvidence": [],
+          "userVisualReviewPending": true,
+          "qaEvidence": [
+            {
+              "recordedPath": "qa/continuation-20261127/lesson-props/lesson-prop-01--locked-candidate.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\lesson-props\\lesson-prop-01--locked-candidate.json",
+              "exists": true,
+              "bytes": 1852
+            },
+            {
+              "recordedPath": "delivery/scenes/lesson_map/prop-01--locked.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-01--locked.png",
+              "exists": true,
+              "bytes": 65990,
+              "canvas": [
+                256,
+                256
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            },
+            {
+              "recordedPath": "qa/continuation-20261127/lesson-props/lesson-prop-01--locked-light-dark.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\lesson-props\\lesson-prop-01--locked-light-dark.png",
+              "exists": true,
+              "bytes": 89985,
+              "canvas": [
+                512,
+                288
+              ],
+              "mode": "RGB",
+              "format": "PNG"
+            },
+            {
+              "recordedPath": "previews/continuation-20261127/lesson-props.html",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\previews\\continuation-20261127\\lesson-props.html",
+              "exists": true,
+              "bytes": 15263
+            }
+          ],
           "gaps": [
-            "待实际制作",
-            "待逐项美术验收",
-            "待Unity下一阶段接入验证"
+            "静态用途状态候选待用户审核",
+            "待Unity接入验证"
           ]
         },
         {
@@ -13216,8 +13418,8 @@
           "name": "关卡节点",
           "category": "map-prop",
           "state": "completed",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "specification": {
             "requestedCanvas": [
               256,
@@ -13242,20 +13444,87 @@
           "formalOutput": {
             "recordedPath": "delivery/scenes/lesson_map/prop-01--completed.png",
             "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-01--completed.png",
-            "exists": false
+            "exists": true,
+            "bytes": 70065,
+            "canvas": [
+              256,
+              256
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
           },
-          "observedOutput": null,
-          "sourceImages": [],
-          "workKind": "not_produced",
+          "observedOutput": {
+            "recordedPath": "delivery/scenes/lesson_map/prop-01--completed.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-01--completed.png",
+            "exists": true,
+            "bytes": 70065,
+            "canvas": [
+              256,
+              256
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
+          },
+          "sourceImages": [
+            {
+              "recordedPath": "art/scenes/lesson-props/lesson-prop-01--available-v1.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\lesson-props\\lesson-prop-01--available-v1.png",
+              "exists": true,
+              "bytes": 1169578,
+              "canvas": [
+                1254,
+                1254
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            }
+          ],
+          "workKind": "file_exists_unaccepted",
           "dependencies": [],
           "layoutAcceptance": null,
           "nativeReplacementVisualReviewPending": null,
-          "userVisualReviewPending": null,
-          "qaEvidence": [],
+          "userVisualReviewPending": true,
+          "qaEvidence": [
+            {
+              "recordedPath": "qa/continuation-20261127/lesson-props/lesson-prop-01--completed-candidate.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\lesson-props\\lesson-prop-01--completed-candidate.json",
+              "exists": true,
+              "bytes": 1874
+            },
+            {
+              "recordedPath": "delivery/scenes/lesson_map/prop-01--completed.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-01--completed.png",
+              "exists": true,
+              "bytes": 70065,
+              "canvas": [
+                256,
+                256
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            },
+            {
+              "recordedPath": "qa/continuation-20261127/lesson-props/lesson-prop-01--completed-light-dark.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\lesson-props\\lesson-prop-01--completed-light-dark.png",
+              "exists": true,
+              "bytes": 96038,
+              "canvas": [
+                512,
+                288
+              ],
+              "mode": "RGB",
+              "format": "PNG"
+            },
+            {
+              "recordedPath": "previews/continuation-20261127/lesson-props.html",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\previews\\continuation-20261127\\lesson-props.html",
+              "exists": true,
+              "bytes": 15263
+            }
+          ],
           "gaps": [
-            "待实际制作",
-            "待逐项美术验收",
-            "待Unity下一阶段接入验证"
+            "静态用途状态候选待用户审核",
+            "待Unity接入验证"
           ]
         }
       ],
@@ -13266,7 +13535,7 @@
       "name": "路径线",
       "category": "map-prop",
       "entityId": null,
-      "artAcceptance": "not_reviewed",
+      "artAcceptance": "in_review",
       "specification": {
         "requestedCanvas": [
           256,
@@ -13290,9 +13559,8 @@
       },
       "usage": "scenes/lesson",
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
+        "静态用途状态候选待用户审核",
+        "待Unity接入验证"
       ],
       "variants": [
         {
@@ -13301,8 +13569,8 @@
           "name": "路径线",
           "category": "map-prop",
           "state": "default",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "specification": {
             "requestedCanvas": [
               256,
@@ -13327,20 +13595,87 @@
           "formalOutput": {
             "recordedPath": "delivery/scenes/lesson_map/prop-02.png",
             "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-02.png",
-            "exists": false
+            "exists": true,
+            "bytes": 20025,
+            "canvas": [
+              256,
+              256
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
           },
-          "observedOutput": null,
-          "sourceImages": [],
-          "workKind": "not_produced",
+          "observedOutput": {
+            "recordedPath": "delivery/scenes/lesson_map/prop-02.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-02.png",
+            "exists": true,
+            "bytes": 20025,
+            "canvas": [
+              256,
+              256
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
+          },
+          "sourceImages": [
+            {
+              "recordedPath": "art/scenes/lesson-props/lesson-prop-02--default-v1.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\lesson-props\\lesson-prop-02--default-v1.png",
+              "exists": true,
+              "bytes": 406395,
+              "canvas": [
+                1254,
+                1254
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            }
+          ],
+          "workKind": "file_exists_unaccepted",
           "dependencies": [],
           "layoutAcceptance": null,
           "nativeReplacementVisualReviewPending": null,
-          "userVisualReviewPending": null,
-          "qaEvidence": [],
+          "userVisualReviewPending": true,
+          "qaEvidence": [
+            {
+              "recordedPath": "qa/continuation-20261127/lesson-props/lesson-prop-02--default-candidate.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\lesson-props\\lesson-prop-02--default-candidate.json",
+              "exists": true,
+              "bytes": 1840
+            },
+            {
+              "recordedPath": "delivery/scenes/lesson_map/prop-02.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-02.png",
+              "exists": true,
+              "bytes": 20025,
+              "canvas": [
+                256,
+                256
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            },
+            {
+              "recordedPath": "qa/continuation-20261127/lesson-props/lesson-prop-02--default-light-dark.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\lesson-props\\lesson-prop-02--default-light-dark.png",
+              "exists": true,
+              "bytes": 31871,
+              "canvas": [
+                512,
+                288
+              ],
+              "mode": "RGB",
+              "format": "PNG"
+            },
+            {
+              "recordedPath": "previews/continuation-20261127/lesson-props.html",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\previews\\continuation-20261127\\lesson-props.html",
+              "exists": true,
+              "bytes": 15263
+            }
+          ],
           "gaps": [
-            "待实际制作",
-            "待逐项美术验收",
-            "待Unity下一阶段接入验证"
+            "静态用途状态候选待用户审核",
+            "待Unity接入验证"
           ]
         }
       ],
@@ -13351,7 +13686,7 @@
       "name": "锁定封印",
       "category": "map-prop",
       "entityId": null,
-      "artAcceptance": "not_reviewed",
+      "artAcceptance": "in_review",
       "specification": {
         "requestedCanvas": [
           256,
@@ -13375,9 +13710,8 @@
       },
       "usage": "scenes/lesson",
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
+        "静态用途状态候选待用户审核",
+        "待Unity接入验证"
       ],
       "variants": [
         {
@@ -13386,8 +13720,8 @@
           "name": "锁定封印",
           "category": "map-prop",
           "state": "default",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "specification": {
             "requestedCanvas": [
               256,
@@ -13412,20 +13746,87 @@
           "formalOutput": {
             "recordedPath": "delivery/scenes/lesson_map/prop-03.png",
             "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-03.png",
-            "exists": false
+            "exists": true,
+            "bytes": 77713,
+            "canvas": [
+              256,
+              256
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
           },
-          "observedOutput": null,
-          "sourceImages": [],
-          "workKind": "not_produced",
+          "observedOutput": {
+            "recordedPath": "delivery/scenes/lesson_map/prop-03.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-03.png",
+            "exists": true,
+            "bytes": 77713,
+            "canvas": [
+              256,
+              256
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
+          },
+          "sourceImages": [
+            {
+              "recordedPath": "art/scenes/lesson-props/lesson-prop-03--default-v1.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\lesson-props\\lesson-prop-03--default-v1.png",
+              "exists": true,
+              "bytes": 1318912,
+              "canvas": [
+                1254,
+                1254
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            }
+          ],
+          "workKind": "file_exists_unaccepted",
           "dependencies": [],
           "layoutAcceptance": null,
           "nativeReplacementVisualReviewPending": null,
-          "userVisualReviewPending": null,
-          "qaEvidence": [],
+          "userVisualReviewPending": true,
+          "qaEvidence": [
+            {
+              "recordedPath": "qa/continuation-20261127/lesson-props/lesson-prop-03--default-candidate.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\lesson-props\\lesson-prop-03--default-candidate.json",
+              "exists": true,
+              "bytes": 1843
+            },
+            {
+              "recordedPath": "delivery/scenes/lesson_map/prop-03.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-03.png",
+              "exists": true,
+              "bytes": 77713,
+              "canvas": [
+                256,
+                256
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            },
+            {
+              "recordedPath": "qa/continuation-20261127/lesson-props/lesson-prop-03--default-light-dark.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\lesson-props\\lesson-prop-03--default-light-dark.png",
+              "exists": true,
+              "bytes": 106196,
+              "canvas": [
+                512,
+                288
+              ],
+              "mode": "RGB",
+              "format": "PNG"
+            },
+            {
+              "recordedPath": "previews/continuation-20261127/lesson-props.html",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\previews\\continuation-20261127\\lesson-props.html",
+              "exists": true,
+              "bytes": 15263
+            }
+          ],
           "gaps": [
-            "待实际制作",
-            "待逐项美术验收",
-            "待Unity下一阶段接入验证"
+            "静态用途状态候选待用户审核",
+            "待Unity接入验证"
           ]
         }
       ],
@@ -13436,7 +13837,7 @@
       "name": "完成玉印",
       "category": "map-prop",
       "entityId": null,
-      "artAcceptance": "not_reviewed",
+      "artAcceptance": "in_review",
       "specification": {
         "requestedCanvas": [
           256,
@@ -13460,9 +13861,8 @@
       },
       "usage": "scenes/lesson",
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
+        "静态用途状态候选待用户审核",
+        "待Unity接入验证"
       ],
       "variants": [
         {
@@ -13471,8 +13871,8 @@
           "name": "完成玉印",
           "category": "map-prop",
           "state": "default",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "specification": {
             "requestedCanvas": [
               256,
@@ -13497,20 +13897,87 @@
           "formalOutput": {
             "recordedPath": "delivery/scenes/lesson_map/prop-04.png",
             "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-04.png",
-            "exists": false
+            "exists": true,
+            "bytes": 78707,
+            "canvas": [
+              256,
+              256
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
           },
-          "observedOutput": null,
-          "sourceImages": [],
-          "workKind": "not_produced",
+          "observedOutput": {
+            "recordedPath": "delivery/scenes/lesson_map/prop-04.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-04.png",
+            "exists": true,
+            "bytes": 78707,
+            "canvas": [
+              256,
+              256
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
+          },
+          "sourceImages": [
+            {
+              "recordedPath": "art/scenes/lesson-props/lesson-prop-04--default-v1.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\lesson-props\\lesson-prop-04--default-v1.png",
+              "exists": true,
+              "bytes": 1422097,
+              "canvas": [
+                1254,
+                1254
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            }
+          ],
+          "workKind": "file_exists_unaccepted",
           "dependencies": [],
           "layoutAcceptance": null,
           "nativeReplacementVisualReviewPending": null,
-          "userVisualReviewPending": null,
-          "qaEvidence": [],
+          "userVisualReviewPending": true,
+          "qaEvidence": [
+            {
+              "recordedPath": "qa/continuation-20261127/lesson-props/lesson-prop-04--default-candidate.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\lesson-props\\lesson-prop-04--default-candidate.json",
+              "exists": true,
+              "bytes": 1843
+            },
+            {
+              "recordedPath": "delivery/scenes/lesson_map/prop-04.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-04.png",
+              "exists": true,
+              "bytes": 78707,
+              "canvas": [
+                256,
+                256
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            },
+            {
+              "recordedPath": "qa/continuation-20261127/lesson-props/lesson-prop-04--default-light-dark.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\lesson-props\\lesson-prop-04--default-light-dark.png",
+              "exists": true,
+              "bytes": 107751,
+              "canvas": [
+                512,
+                288
+              ],
+              "mode": "RGB",
+              "format": "PNG"
+            },
+            {
+              "recordedPath": "previews/continuation-20261127/lesson-props.html",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\previews\\continuation-20261127\\lesson-props.html",
+              "exists": true,
+              "bytes": 15263
+            }
+          ],
           "gaps": [
-            "待实际制作",
-            "待逐项美术验收",
-            "待Unity下一阶段接入验证"
+            "静态用途状态候选待用户审核",
+            "待Unity接入验证"
           ]
         }
       ],
@@ -13521,7 +13988,7 @@
       "name": "当前节点光环",
       "category": "map-prop",
       "entityId": null,
-      "artAcceptance": "not_reviewed",
+      "artAcceptance": "in_review",
       "specification": {
         "requestedCanvas": [
           256,
@@ -13545,9 +14012,8 @@
       },
       "usage": "scenes/lesson",
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
+        "静态用途状态候选待用户审核",
+        "待Unity接入验证"
       ],
       "variants": [
         {
@@ -13556,8 +14022,8 @@
           "name": "当前节点光环",
           "category": "map-prop",
           "state": "default",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "specification": {
             "requestedCanvas": [
               256,
@@ -13582,20 +14048,87 @@
           "formalOutput": {
             "recordedPath": "delivery/scenes/lesson_map/prop-05.png",
             "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-05.png",
-            "exists": false
+            "exists": true,
+            "bytes": 48195,
+            "canvas": [
+              256,
+              256
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
           },
-          "observedOutput": null,
-          "sourceImages": [],
-          "workKind": "not_produced",
+          "observedOutput": {
+            "recordedPath": "delivery/scenes/lesson_map/prop-05.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-05.png",
+            "exists": true,
+            "bytes": 48195,
+            "canvas": [
+              256,
+              256
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
+          },
+          "sourceImages": [
+            {
+              "recordedPath": "art/scenes/lesson-props/lesson-prop-05--default-v1.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\lesson-props\\lesson-prop-05--default-v1.png",
+              "exists": true,
+              "bytes": 1046871,
+              "canvas": [
+                1254,
+                1254
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            }
+          ],
+          "workKind": "file_exists_unaccepted",
           "dependencies": [],
           "layoutAcceptance": null,
           "nativeReplacementVisualReviewPending": null,
-          "userVisualReviewPending": null,
-          "qaEvidence": [],
+          "userVisualReviewPending": true,
+          "qaEvidence": [
+            {
+              "recordedPath": "qa/continuation-20261127/lesson-props/lesson-prop-05--default-candidate.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\lesson-props\\lesson-prop-05--default-candidate.json",
+              "exists": true,
+              "bytes": 1849
+            },
+            {
+              "recordedPath": "delivery/scenes/lesson_map/prop-05.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-05.png",
+              "exists": true,
+              "bytes": 48195,
+              "canvas": [
+                256,
+                256
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            },
+            {
+              "recordedPath": "qa/continuation-20261127/lesson-props/lesson-prop-05--default-light-dark.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\lesson-props\\lesson-prop-05--default-light-dark.png",
+              "exists": true,
+              "bytes": 69476,
+              "canvas": [
+                512,
+                288
+              ],
+              "mode": "RGB",
+              "format": "PNG"
+            },
+            {
+              "recordedPath": "previews/continuation-20261127/lesson-props.html",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\previews\\continuation-20261127\\lesson-props.html",
+              "exists": true,
+              "bytes": 15263
+            }
+          ],
           "gaps": [
-            "待实际制作",
-            "待逐项美术验收",
-            "待Unity下一阶段接入验证"
+            "静态用途状态候选待用户审核",
+            "待Unity接入验证"
           ]
         }
       ],
@@ -13606,7 +14139,7 @@
       "name": "关卡奖励箱",
       "category": "map-prop",
       "entityId": null,
-      "artAcceptance": "not_reviewed",
+      "artAcceptance": "in_review",
       "specification": {
         "requestedCanvas": [
           256,
@@ -13630,9 +14163,8 @@
       },
       "usage": "scenes/lesson",
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
+        "静态用途状态候选待用户审核",
+        "待Unity接入验证"
       ],
       "variants": [
         {
@@ -13641,8 +14173,8 @@
           "name": "关卡奖励箱",
           "category": "map-prop",
           "state": "default",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "specification": {
             "requestedCanvas": [
               256,
@@ -13667,24 +14199,1648 @@
           "formalOutput": {
             "recordedPath": "delivery/scenes/lesson_map/prop-06.png",
             "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-06.png",
-            "exists": false
+            "exists": true,
+            "bytes": 69197,
+            "canvas": [
+              256,
+              256
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
           },
-          "observedOutput": null,
-          "sourceImages": [],
-          "workKind": "not_produced",
+          "observedOutput": {
+            "recordedPath": "delivery/scenes/lesson_map/prop-06.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-06.png",
+            "exists": true,
+            "bytes": 69197,
+            "canvas": [
+              256,
+              256
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
+          },
+          "sourceImages": [
+            {
+              "recordedPath": "art/scenes/lesson-props/lesson-prop-06--default-v2.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\lesson-props\\lesson-prop-06--default-v2.png",
+              "exists": true,
+              "bytes": 1219319,
+              "canvas": [
+                1254,
+                1254
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            }
+          ],
+          "workKind": "file_exists_unaccepted",
           "dependencies": [],
           "layoutAcceptance": null,
           "nativeReplacementVisualReviewPending": null,
-          "userVisualReviewPending": null,
-          "qaEvidence": [],
+          "userVisualReviewPending": true,
+          "qaEvidence": [
+            {
+              "recordedPath": "qa/continuation-20261127/lesson-props/lesson-prop-06--default-candidate.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\lesson-props\\lesson-prop-06--default-candidate.json",
+              "exists": true,
+              "bytes": 1846
+            },
+            {
+              "recordedPath": "delivery/scenes/lesson_map/prop-06.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\lesson_map\\prop-06.png",
+              "exists": true,
+              "bytes": 69197,
+              "canvas": [
+                256,
+                256
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            },
+            {
+              "recordedPath": "qa/continuation-20261127/lesson-props/lesson-prop-06--default-light-dark.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\lesson-props\\lesson-prop-06--default-light-dark.png",
+              "exists": true,
+              "bytes": 97032,
+              "canvas": [
+                512,
+                288
+              ],
+              "mode": "RGB",
+              "format": "PNG"
+            },
+            {
+              "recordedPath": "previews/continuation-20261127/lesson-props.html",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\previews\\continuation-20261127\\lesson-props.html",
+              "exists": true,
+              "bytes": 15263
+            }
+          ],
           "gaps": [
-            "待实际制作",
-            "待逐项美术验收",
-            "待Unity下一阶段接入验证"
+            "静态用途状态候选待用户审核",
+            "待Unity接入验证"
           ]
         }
       ],
       "recoverableCandidateFilesNotAutomaticallyAccepted": []
+    },
+    {
+      "id": "master-classic-sanguo-guanyu",
+      "name": "关羽·经典人物扩展母图",
+      "category": "character-master",
+      "entityId": "classic-sanguo-guanyu",
+      "artAcceptance": "in_review",
+      "specification": {
+        "requestedCanvas": [
+          1344,
+          1344
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
+        "nativeSourceMinimum": [
+          1024,
+          1024
+        ],
+        "format": "PNG",
+        "colorSpace": "sRGB",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "exportCanvasMayUsePaddingWithoutUpscale": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null,
+        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "colorSpaceVerified": false,
+        "actualColorMetadata": {
+          "sRGBChunkPresent": false,
+          "iccProfilePresent": false,
+          "colorSpaceVerified": false,
+          "metadataPreservedInSource": true,
+          "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
+        }
+      },
+      "usage": "独立完整透明角色母图；统一项目道家Q版画风，保留经典人物身份。卡面和动作另行制作验收。",
+      "gaps": [
+        "9位经典母图已有候选，等待用户逐图视觉验收",
+        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+        "卡面与玩法定义未纳入本角色美术扩展",
+        "待Unity下一阶段接入验证"
+      ],
+      "variants": [
+        {
+          "rowId": "master-classic-sanguo-guanyu",
+          "variantId": "master-classic-sanguo-guanyu::default",
+          "name": "关羽·经典人物扩展母图",
+          "category": "character-master",
+          "state": "default",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "specification": {
+            "requestedCanvas": [
+              1344,
+              1344
+            ],
+            "actualNativeCanvas": [
+              1254,
+              1254
+            ],
+            "actualOutputCanvas": [
+              1344,
+              1344
+            ],
+            "nativeSourceMinimum": [
+              1024,
+              1024
+            ],
+            "format": "PNG",
+            "colorSpace": "sRGB",
+            "alphaRequired": true,
+            "noUpscaleClaim": true,
+            "exportCanvasMayUsePaddingWithoutUpscale": true,
+            "unitySpriteType": "Single",
+            "pivotNormalized": [
+              0.5,
+              0.5
+            ],
+            "ppuSuggested": 100,
+            "filterSuggested": "Bilinear",
+            "wrapSuggested": "Clamp",
+            "mipmapsSuggested": false,
+            "nineSliceBorderLBRTPixels": null,
+            "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+            "colorSpaceVerified": false,
+            "actualColorMetadata": {
+              "sRGBChunkPresent": false,
+              "iccProfilePresent": false,
+              "colorSpaceVerified": false,
+              "metadataPreservedInSource": true,
+              "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
+            }
+          },
+          "formalOutput": {
+            "recordedPath": "delivery/characters/classic-sanguo-guanyu/master.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\classic-sanguo-guanyu\\master.png",
+            "exists": false
+          },
+          "observedOutput": {
+            "recordedPath": "classic-expansion-20261129/guanyu-master-v1/master.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\guanyu-master-v1\\master.png",
+            "exists": true,
+            "bytes": 1606458,
+            "canvas": [
+              1344,
+              1344
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
+          },
+          "sourceImages": [
+            {
+              "recordedPath": "classic-expansion-20261129/guanyu-master-v1/source.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\guanyu-master-v1\\source.png",
+              "exists": true,
+              "bytes": 1609634,
+              "canvas": [
+                1254,
+                1254
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            }
+          ],
+          "workKind": "file_exists_unaccepted",
+          "dependencies": [],
+          "layoutAcceptance": null,
+          "nativeReplacementVisualReviewPending": null,
+          "userVisualReviewPending": true,
+          "qaEvidence": [
+            {
+              "recordedPath": "qa/continuation-20261127/classic-sanguo-guanyu-master.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-sanguo-guanyu-master.json",
+              "exists": true,
+              "bytes": 4183
+            },
+            {
+              "recordedPath": "classic-expansion-20261129/guanyu-master-v1/qa.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\guanyu-master-v1\\qa.json",
+              "exists": true,
+              "bytes": 6643
+            }
+          ],
+          "gaps": [
+            "9位经典母图已有候选，等待用户逐图视觉验收",
+            "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+            "卡面与玩法定义未纳入本角色美术扩展",
+            "待Unity下一阶段接入验证"
+          ]
+        }
+      ],
+      "recoverableCandidateFilesNotAutomaticallyAccepted": [
+        {
+          "recordedPath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-sanguo-guanyu-master.json",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-sanguo-guanyu-master.json",
+          "exists": true,
+          "bytes": 4183
+        }
+      ]
+    },
+    {
+      "id": "master-classic-sanguo-zhangfei",
+      "name": "张飞·经典人物扩展母图",
+      "category": "character-master",
+      "entityId": "classic-sanguo-zhangfei",
+      "artAcceptance": "in_review",
+      "specification": {
+        "requestedCanvas": [
+          1344,
+          1344
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
+        "nativeSourceMinimum": [
+          1024,
+          1024
+        ],
+        "format": "PNG",
+        "colorSpace": "sRGB",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "exportCanvasMayUsePaddingWithoutUpscale": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null,
+        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "colorSpaceVerified": false,
+        "actualColorMetadata": {
+          "sRGBChunkPresent": false,
+          "iccProfilePresent": false,
+          "colorSpaceVerified": false,
+          "metadataPreservedInSource": true,
+          "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
+        }
+      },
+      "usage": "独立完整透明角色母图；统一项目道家Q版画风，保留经典人物身份。卡面和动作另行制作验收。",
+      "gaps": [
+        "9位经典母图已有候选，等待用户逐图视觉验收",
+        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+        "卡面与玩法定义未纳入本角色美术扩展",
+        "待Unity下一阶段接入验证"
+      ],
+      "variants": [
+        {
+          "rowId": "master-classic-sanguo-zhangfei",
+          "variantId": "master-classic-sanguo-zhangfei::default",
+          "name": "张飞·经典人物扩展母图",
+          "category": "character-master",
+          "state": "default",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "specification": {
+            "requestedCanvas": [
+              1344,
+              1344
+            ],
+            "actualNativeCanvas": [
+              1254,
+              1254
+            ],
+            "actualOutputCanvas": [
+              1344,
+              1344
+            ],
+            "nativeSourceMinimum": [
+              1024,
+              1024
+            ],
+            "format": "PNG",
+            "colorSpace": "sRGB",
+            "alphaRequired": true,
+            "noUpscaleClaim": true,
+            "exportCanvasMayUsePaddingWithoutUpscale": true,
+            "unitySpriteType": "Single",
+            "pivotNormalized": [
+              0.5,
+              0.5
+            ],
+            "ppuSuggested": 100,
+            "filterSuggested": "Bilinear",
+            "wrapSuggested": "Clamp",
+            "mipmapsSuggested": false,
+            "nineSliceBorderLBRTPixels": null,
+            "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+            "colorSpaceVerified": false,
+            "actualColorMetadata": {
+              "sRGBChunkPresent": false,
+              "iccProfilePresent": false,
+              "colorSpaceVerified": false,
+              "metadataPreservedInSource": true,
+              "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
+            }
+          },
+          "formalOutput": {
+            "recordedPath": "delivery/characters/classic-sanguo-zhangfei/master.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\classic-sanguo-zhangfei\\master.png",
+            "exists": false
+          },
+          "observedOutput": {
+            "recordedPath": "classic-expansion-20261129/zhangfei-master-v1/master.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhangfei-master-v1\\master.png",
+            "exists": true,
+            "bytes": 1371337,
+            "canvas": [
+              1344,
+              1344
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
+          },
+          "sourceImages": [
+            {
+              "recordedPath": "classic-expansion-20261129/zhangfei-master-v1/source.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhangfei-master-v1\\source.png",
+              "exists": true,
+              "bytes": 1391342,
+              "canvas": [
+                1254,
+                1254
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            }
+          ],
+          "workKind": "file_exists_unaccepted",
+          "dependencies": [],
+          "layoutAcceptance": null,
+          "nativeReplacementVisualReviewPending": null,
+          "userVisualReviewPending": true,
+          "qaEvidence": [
+            {
+              "recordedPath": "qa/continuation-20261127/classic-sanguo-zhangfei-master.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-sanguo-zhangfei-master.json",
+              "exists": true,
+              "bytes": 3857
+            },
+            {
+              "recordedPath": "classic-expansion-20261129/zhangfei-master-v1/qa.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhangfei-master-v1\\qa.json",
+              "exists": true,
+              "bytes": 6418
+            }
+          ],
+          "gaps": [
+            "9位经典母图已有候选，等待用户逐图视觉验收",
+            "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+            "卡面与玩法定义未纳入本角色美术扩展",
+            "待Unity下一阶段接入验证"
+          ]
+        }
+      ],
+      "recoverableCandidateFilesNotAutomaticallyAccepted": [
+        {
+          "recordedPath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-sanguo-zhangfei-master.json",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-sanguo-zhangfei-master.json",
+          "exists": true,
+          "bytes": 3857
+        }
+      ]
+    },
+    {
+      "id": "master-classic-sanguo-zhugeliang",
+      "name": "诸葛亮·经典人物扩展母图",
+      "category": "character-master",
+      "entityId": "classic-sanguo-zhugeliang",
+      "artAcceptance": "in_review",
+      "specification": {
+        "requestedCanvas": [
+          1344,
+          1344
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
+        "nativeSourceMinimum": [
+          1024,
+          1024
+        ],
+        "format": "PNG",
+        "colorSpace": "sRGB",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "exportCanvasMayUsePaddingWithoutUpscale": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null,
+        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "colorSpaceVerified": false,
+        "actualColorMetadata": {
+          "sRGBChunkPresent": false,
+          "iccProfilePresent": false,
+          "colorSpaceVerified": false,
+          "metadataPreservedInSource": true,
+          "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
+        }
+      },
+      "usage": "独立完整透明角色母图；统一项目道家Q版画风，保留经典人物身份。卡面和动作另行制作验收。",
+      "gaps": [
+        "9位经典母图已有候选，等待用户逐图视觉验收",
+        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+        "卡面与玩法定义未纳入本角色美术扩展",
+        "待Unity下一阶段接入验证"
+      ],
+      "variants": [
+        {
+          "rowId": "master-classic-sanguo-zhugeliang",
+          "variantId": "master-classic-sanguo-zhugeliang::default",
+          "name": "诸葛亮·经典人物扩展母图",
+          "category": "character-master",
+          "state": "default",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "specification": {
+            "requestedCanvas": [
+              1344,
+              1344
+            ],
+            "actualNativeCanvas": [
+              1254,
+              1254
+            ],
+            "actualOutputCanvas": [
+              1344,
+              1344
+            ],
+            "nativeSourceMinimum": [
+              1024,
+              1024
+            ],
+            "format": "PNG",
+            "colorSpace": "sRGB",
+            "alphaRequired": true,
+            "noUpscaleClaim": true,
+            "exportCanvasMayUsePaddingWithoutUpscale": true,
+            "unitySpriteType": "Single",
+            "pivotNormalized": [
+              0.5,
+              0.5
+            ],
+            "ppuSuggested": 100,
+            "filterSuggested": "Bilinear",
+            "wrapSuggested": "Clamp",
+            "mipmapsSuggested": false,
+            "nineSliceBorderLBRTPixels": null,
+            "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+            "colorSpaceVerified": false,
+            "actualColorMetadata": {
+              "sRGBChunkPresent": false,
+              "iccProfilePresent": false,
+              "colorSpaceVerified": false,
+              "metadataPreservedInSource": true,
+              "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
+            }
+          },
+          "formalOutput": {
+            "recordedPath": "delivery/characters/classic-sanguo-zhugeliang/master.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\classic-sanguo-zhugeliang\\master.png",
+            "exists": false
+          },
+          "observedOutput": {
+            "recordedPath": "classic-expansion-20261129/zhugeliang-master-v1/master.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhugeliang-master-v1\\master.png",
+            "exists": true,
+            "bytes": 1556387,
+            "canvas": [
+              1344,
+              1344
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
+          },
+          "sourceImages": [
+            {
+              "recordedPath": "classic-expansion-20261129/zhugeliang-master-v1/source.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhugeliang-master-v1\\source.png",
+              "exists": true,
+              "bytes": 1568148,
+              "canvas": [
+                1254,
+                1254
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            }
+          ],
+          "workKind": "file_exists_unaccepted",
+          "dependencies": [],
+          "layoutAcceptance": null,
+          "nativeReplacementVisualReviewPending": null,
+          "userVisualReviewPending": true,
+          "qaEvidence": [
+            {
+              "recordedPath": "qa/continuation-20261127/classic-sanguo-zhugeliang-master.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-sanguo-zhugeliang-master.json",
+              "exists": true,
+              "bytes": 4032
+            },
+            {
+              "recordedPath": "classic-expansion-20261129/zhugeliang-master-v1/qa.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhugeliang-master-v1\\qa.json",
+              "exists": true,
+              "bytes": 6593
+            }
+          ],
+          "gaps": [
+            "9位经典母图已有候选，等待用户逐图视觉验收",
+            "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+            "卡面与玩法定义未纳入本角色美术扩展",
+            "待Unity下一阶段接入验证"
+          ]
+        }
+      ],
+      "recoverableCandidateFilesNotAutomaticallyAccepted": [
+        {
+          "recordedPath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-sanguo-zhugeliang-master.json",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-sanguo-zhugeliang-master.json",
+          "exists": true,
+          "bytes": 4032
+        }
+      ]
+    },
+    {
+      "id": "master-classic-shuihu-linchong",
+      "name": "林冲·经典人物扩展母图",
+      "category": "character-master",
+      "entityId": "classic-shuihu-linchong",
+      "artAcceptance": "in_review",
+      "specification": {
+        "requestedCanvas": [
+          1344,
+          1344
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
+        "nativeSourceMinimum": [
+          1024,
+          1024
+        ],
+        "format": "PNG",
+        "colorSpace": "sRGB",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "exportCanvasMayUsePaddingWithoutUpscale": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null,
+        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "colorSpaceVerified": false,
+        "actualColorMetadata": {
+          "sRGBChunkPresent": false,
+          "iccProfilePresent": false,
+          "colorSpaceVerified": false,
+          "metadataPreservedInSource": true,
+          "colorConversionPerformed": false
+        }
+      },
+      "usage": "独立完整透明角色母图；统一项目道家Q版画风，保留经典人物身份。卡面和动作另行制作验收。",
+      "gaps": [
+        "9位经典母图已有候选，等待用户逐图视觉验收",
+        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+        "卡面与玩法定义未纳入本角色美术扩展",
+        "待Unity下一阶段接入验证"
+      ],
+      "variants": [
+        {
+          "rowId": "master-classic-shuihu-linchong",
+          "variantId": "master-classic-shuihu-linchong::default",
+          "name": "林冲·经典人物扩展母图",
+          "category": "character-master",
+          "state": "default",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "specification": {
+            "requestedCanvas": [
+              1344,
+              1344
+            ],
+            "actualNativeCanvas": [
+              1254,
+              1254
+            ],
+            "actualOutputCanvas": [
+              1344,
+              1344
+            ],
+            "nativeSourceMinimum": [
+              1024,
+              1024
+            ],
+            "format": "PNG",
+            "colorSpace": "sRGB",
+            "alphaRequired": true,
+            "noUpscaleClaim": true,
+            "exportCanvasMayUsePaddingWithoutUpscale": true,
+            "unitySpriteType": "Single",
+            "pivotNormalized": [
+              0.5,
+              0.5
+            ],
+            "ppuSuggested": 100,
+            "filterSuggested": "Bilinear",
+            "wrapSuggested": "Clamp",
+            "mipmapsSuggested": false,
+            "nineSliceBorderLBRTPixels": null,
+            "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+            "colorSpaceVerified": false,
+            "actualColorMetadata": {
+              "sRGBChunkPresent": false,
+              "iccProfilePresent": false,
+              "colorSpaceVerified": false,
+              "metadataPreservedInSource": true,
+              "colorConversionPerformed": false
+            }
+          },
+          "formalOutput": {
+            "recordedPath": "delivery/characters/classic-shuihu-linchong/master.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\classic-shuihu-linchong\\master.png",
+            "exists": false
+          },
+          "observedOutput": {
+            "recordedPath": "classic-expansion-20261129/linchong-master-v1/master.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\linchong-master-v1\\master.png",
+            "exists": true,
+            "bytes": 1154456,
+            "canvas": [
+              1344,
+              1344
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
+          },
+          "sourceImages": [
+            {
+              "recordedPath": "classic-expansion-20261129/linchong-master-v1/source.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\linchong-master-v1\\source.png",
+              "exists": true,
+              "bytes": 1162333,
+              "canvas": [
+                1254,
+                1254
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            }
+          ],
+          "workKind": "file_exists_unaccepted",
+          "dependencies": [],
+          "layoutAcceptance": null,
+          "nativeReplacementVisualReviewPending": null,
+          "userVisualReviewPending": true,
+          "qaEvidence": [
+            {
+              "recordedPath": "qa/continuation-20261127/classic-shuihu-linchong-master.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-shuihu-linchong-master.json",
+              "exists": true,
+              "bytes": 4116
+            },
+            {
+              "recordedPath": "classic-expansion-20261129/linchong-master-v1/qa.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\linchong-master-v1\\qa.json",
+              "exists": true,
+              "bytes": 7091
+            }
+          ],
+          "gaps": [
+            "9位经典母图已有候选，等待用户逐图视觉验收",
+            "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+            "卡面与玩法定义未纳入本角色美术扩展",
+            "待Unity下一阶段接入验证"
+          ]
+        }
+      ],
+      "recoverableCandidateFilesNotAutomaticallyAccepted": [
+        {
+          "recordedPath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-shuihu-linchong-master.json",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-shuihu-linchong-master.json",
+          "exists": true,
+          "bytes": 4116
+        }
+      ]
+    },
+    {
+      "id": "master-classic-shuihu-wusong",
+      "name": "武松·经典人物扩展母图",
+      "category": "character-master",
+      "entityId": "classic-shuihu-wusong",
+      "artAcceptance": "in_review",
+      "specification": {
+        "requestedCanvas": [
+          1344,
+          1344
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
+        "nativeSourceMinimum": [
+          1024,
+          1024
+        ],
+        "format": "PNG",
+        "colorSpace": "sRGB",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "exportCanvasMayUsePaddingWithoutUpscale": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null,
+        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "colorSpaceVerified": false,
+        "actualColorMetadata": {
+          "sRGBChunkPresent": false,
+          "iccProfilePresent": false,
+          "colorSpaceVerified": false,
+          "metadataPreservedInSource": true,
+          "colorConversionPerformed": false
+        }
+      },
+      "usage": "独立完整透明角色母图；统一项目道家Q版画风，保留经典人物身份。卡面和动作另行制作验收。",
+      "gaps": [
+        "9位经典母图已有候选，等待用户逐图视觉验收",
+        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+        "卡面与玩法定义未纳入本角色美术扩展",
+        "待Unity下一阶段接入验证"
+      ],
+      "variants": [
+        {
+          "rowId": "master-classic-shuihu-wusong",
+          "variantId": "master-classic-shuihu-wusong::default",
+          "name": "武松·经典人物扩展母图",
+          "category": "character-master",
+          "state": "default",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "specification": {
+            "requestedCanvas": [
+              1344,
+              1344
+            ],
+            "actualNativeCanvas": [
+              1254,
+              1254
+            ],
+            "actualOutputCanvas": [
+              1344,
+              1344
+            ],
+            "nativeSourceMinimum": [
+              1024,
+              1024
+            ],
+            "format": "PNG",
+            "colorSpace": "sRGB",
+            "alphaRequired": true,
+            "noUpscaleClaim": true,
+            "exportCanvasMayUsePaddingWithoutUpscale": true,
+            "unitySpriteType": "Single",
+            "pivotNormalized": [
+              0.5,
+              0.5
+            ],
+            "ppuSuggested": 100,
+            "filterSuggested": "Bilinear",
+            "wrapSuggested": "Clamp",
+            "mipmapsSuggested": false,
+            "nineSliceBorderLBRTPixels": null,
+            "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+            "colorSpaceVerified": false,
+            "actualColorMetadata": {
+              "sRGBChunkPresent": false,
+              "iccProfilePresent": false,
+              "colorSpaceVerified": false,
+              "metadataPreservedInSource": true,
+              "colorConversionPerformed": false
+            }
+          },
+          "formalOutput": {
+            "recordedPath": "delivery/characters/classic-shuihu-wusong/master.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\classic-shuihu-wusong\\master.png",
+            "exists": false
+          },
+          "observedOutput": {
+            "recordedPath": "classic-expansion-20261129/wusong-master-v1/master.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\wusong-master-v1\\master.png",
+            "exists": true,
+            "bytes": 1377971,
+            "canvas": [
+              1344,
+              1344
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
+          },
+          "sourceImages": [
+            {
+              "recordedPath": "classic-expansion-20261129/wusong-master-v1/source.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\wusong-master-v1\\source.png",
+              "exists": true,
+              "bytes": 1397408,
+              "canvas": [
+                1254,
+                1254
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            }
+          ],
+          "workKind": "file_exists_unaccepted",
+          "dependencies": [],
+          "layoutAcceptance": null,
+          "nativeReplacementVisualReviewPending": null,
+          "userVisualReviewPending": true,
+          "qaEvidence": [
+            {
+              "recordedPath": "qa/continuation-20261127/classic-shuihu-wusong-master.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-shuihu-wusong-master.json",
+              "exists": true,
+              "bytes": 4238
+            },
+            {
+              "recordedPath": "classic-expansion-20261129/wusong-master-v1/qa.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\wusong-master-v1\\qa.json",
+              "exists": true,
+              "bytes": 7218
+            }
+          ],
+          "gaps": [
+            "9位经典母图已有候选，等待用户逐图视觉验收",
+            "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+            "卡面与玩法定义未纳入本角色美术扩展",
+            "待Unity下一阶段接入验证"
+          ]
+        }
+      ],
+      "recoverableCandidateFilesNotAutomaticallyAccepted": [
+        {
+          "recordedPath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-shuihu-wusong-master.json",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-shuihu-wusong-master.json",
+          "exists": true,
+          "bytes": 4238
+        }
+      ]
+    },
+    {
+      "id": "master-classic-shuihu-luzhishen",
+      "name": "鲁智深·经典人物扩展母图",
+      "category": "character-master",
+      "entityId": "classic-shuihu-luzhishen",
+      "artAcceptance": "in_review",
+      "specification": {
+        "requestedCanvas": [
+          1344,
+          1344
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
+        "nativeSourceMinimum": [
+          1024,
+          1024
+        ],
+        "format": "PNG",
+        "colorSpace": "sRGB",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "exportCanvasMayUsePaddingWithoutUpscale": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null,
+        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "colorSpaceVerified": false,
+        "actualColorMetadata": {
+          "sRGBChunkPresent": false,
+          "iccProfilePresent": false,
+          "colorSpaceVerified": false,
+          "metadataPreservedInSource": true,
+          "colorConversionPerformed": false
+        }
+      },
+      "usage": "独立完整透明角色母图；统一项目道家Q版画风，保留经典人物身份。卡面和动作另行制作验收。",
+      "gaps": [
+        "9位经典母图已有候选，等待用户逐图视觉验收",
+        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+        "卡面与玩法定义未纳入本角色美术扩展",
+        "待Unity下一阶段接入验证"
+      ],
+      "variants": [
+        {
+          "rowId": "master-classic-shuihu-luzhishen",
+          "variantId": "master-classic-shuihu-luzhishen::default",
+          "name": "鲁智深·经典人物扩展母图",
+          "category": "character-master",
+          "state": "default",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "specification": {
+            "requestedCanvas": [
+              1344,
+              1344
+            ],
+            "actualNativeCanvas": [
+              1254,
+              1254
+            ],
+            "actualOutputCanvas": [
+              1344,
+              1344
+            ],
+            "nativeSourceMinimum": [
+              1024,
+              1024
+            ],
+            "format": "PNG",
+            "colorSpace": "sRGB",
+            "alphaRequired": true,
+            "noUpscaleClaim": true,
+            "exportCanvasMayUsePaddingWithoutUpscale": true,
+            "unitySpriteType": "Single",
+            "pivotNormalized": [
+              0.5,
+              0.5
+            ],
+            "ppuSuggested": 100,
+            "filterSuggested": "Bilinear",
+            "wrapSuggested": "Clamp",
+            "mipmapsSuggested": false,
+            "nineSliceBorderLBRTPixels": null,
+            "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+            "colorSpaceVerified": false,
+            "actualColorMetadata": {
+              "sRGBChunkPresent": false,
+              "iccProfilePresent": false,
+              "colorSpaceVerified": false,
+              "metadataPreservedInSource": true,
+              "colorConversionPerformed": false
+            }
+          },
+          "formalOutput": {
+            "recordedPath": "delivery/characters/classic-shuihu-luzhishen/master.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\classic-shuihu-luzhishen\\master.png",
+            "exists": false
+          },
+          "observedOutput": {
+            "recordedPath": "classic-expansion-20261129/luzhishen-master-v1/master.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\luzhishen-master-v1\\master.png",
+            "exists": true,
+            "bytes": 1680299,
+            "canvas": [
+              1344,
+              1344
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
+          },
+          "sourceImages": [
+            {
+              "recordedPath": "classic-expansion-20261129/luzhishen-master-v1/source.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\luzhishen-master-v1\\source.png",
+              "exists": true,
+              "bytes": 1683934,
+              "canvas": [
+                1254,
+                1254
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            }
+          ],
+          "workKind": "file_exists_unaccepted",
+          "dependencies": [],
+          "layoutAcceptance": null,
+          "nativeReplacementVisualReviewPending": null,
+          "userVisualReviewPending": true,
+          "qaEvidence": [
+            {
+              "recordedPath": "qa/continuation-20261127/classic-shuihu-luzhishen-master.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-shuihu-luzhishen-master.json",
+              "exists": true,
+              "bytes": 4299
+            },
+            {
+              "recordedPath": "classic-expansion-20261129/luzhishen-master-v1/qa.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\luzhishen-master-v1\\qa.json",
+              "exists": true,
+              "bytes": 7292
+            }
+          ],
+          "gaps": [
+            "9位经典母图已有候选，等待用户逐图视觉验收",
+            "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+            "卡面与玩法定义未纳入本角色美术扩展",
+            "待Unity下一阶段接入验证"
+          ]
+        }
+      ],
+      "recoverableCandidateFilesNotAutomaticallyAccepted": [
+        {
+          "recordedPath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-shuihu-luzhishen-master.json",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-shuihu-luzhishen-master.json",
+          "exists": true,
+          "bytes": 4299
+        }
+      ]
+    },
+    {
+      "id": "master-classic-xiyou-sunwukong",
+      "name": "孙悟空·经典人物扩展母图",
+      "category": "character-master",
+      "entityId": "classic-xiyou-sunwukong",
+      "artAcceptance": "in_review",
+      "specification": {
+        "requestedCanvas": [
+          1344,
+          1344
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
+        "nativeSourceMinimum": [
+          1024,
+          1024
+        ],
+        "format": "PNG",
+        "colorSpace": "sRGB",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "exportCanvasMayUsePaddingWithoutUpscale": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null,
+        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "colorSpaceVerified": false,
+        "actualColorMetadata": {
+          "sRGBChunkPresent": false,
+          "iccProfilePresent": false,
+          "colorSpaceVerified": false,
+          "metadataPreservedInSource": true,
+          "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
+        }
+      },
+      "usage": "独立完整透明角色母图；统一项目道家Q版画风，保留经典人物身份。卡面和动作另行制作验收。",
+      "gaps": [
+        "9位经典母图已有候选，等待用户逐图视觉验收",
+        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+        "卡面与玩法定义未纳入本角色美术扩展",
+        "待Unity下一阶段接入验证"
+      ],
+      "variants": [
+        {
+          "rowId": "master-classic-xiyou-sunwukong",
+          "variantId": "master-classic-xiyou-sunwukong::default",
+          "name": "孙悟空·经典人物扩展母图",
+          "category": "character-master",
+          "state": "default",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "specification": {
+            "requestedCanvas": [
+              1344,
+              1344
+            ],
+            "actualNativeCanvas": [
+              1254,
+              1254
+            ],
+            "actualOutputCanvas": [
+              1344,
+              1344
+            ],
+            "nativeSourceMinimum": [
+              1024,
+              1024
+            ],
+            "format": "PNG",
+            "colorSpace": "sRGB",
+            "alphaRequired": true,
+            "noUpscaleClaim": true,
+            "exportCanvasMayUsePaddingWithoutUpscale": true,
+            "unitySpriteType": "Single",
+            "pivotNormalized": [
+              0.5,
+              0.5
+            ],
+            "ppuSuggested": 100,
+            "filterSuggested": "Bilinear",
+            "wrapSuggested": "Clamp",
+            "mipmapsSuggested": false,
+            "nineSliceBorderLBRTPixels": null,
+            "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+            "colorSpaceVerified": false,
+            "actualColorMetadata": {
+              "sRGBChunkPresent": false,
+              "iccProfilePresent": false,
+              "colorSpaceVerified": false,
+              "metadataPreservedInSource": true,
+              "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
+            }
+          },
+          "formalOutput": {
+            "recordedPath": "delivery/characters/classic-xiyou-sunwukong/master.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\classic-xiyou-sunwukong\\master.png",
+            "exists": false
+          },
+          "observedOutput": {
+            "recordedPath": "classic-expansion-20261129/sunwukong-master-v1/master.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\sunwukong-master-v1\\master.png",
+            "exists": true,
+            "bytes": 1440186,
+            "canvas": [
+              1344,
+              1344
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
+          },
+          "sourceImages": [
+            {
+              "recordedPath": "classic-expansion-20261129/sunwukong-master-v1/source.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\sunwukong-master-v1\\source.png",
+              "exists": true,
+              "bytes": 1442785,
+              "canvas": [
+                1254,
+                1254
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            }
+          ],
+          "workKind": "file_exists_unaccepted",
+          "dependencies": [],
+          "layoutAcceptance": null,
+          "nativeReplacementVisualReviewPending": null,
+          "userVisualReviewPending": true,
+          "qaEvidence": [
+            {
+              "recordedPath": "qa/continuation-20261127/classic-xiyou-sunwukong-master.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-xiyou-sunwukong-master.json",
+              "exists": true,
+              "bytes": 3973
+            },
+            {
+              "recordedPath": "classic-expansion-20261129/sunwukong-master-v1/qa.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\sunwukong-master-v1\\qa.json",
+              "exists": true,
+              "bytes": 6588
+            }
+          ],
+          "gaps": [
+            "9位经典母图已有候选，等待用户逐图视觉验收",
+            "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+            "卡面与玩法定义未纳入本角色美术扩展",
+            "待Unity下一阶段接入验证"
+          ]
+        }
+      ],
+      "recoverableCandidateFilesNotAutomaticallyAccepted": [
+        {
+          "recordedPath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-xiyou-sunwukong-master.json",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-xiyou-sunwukong-master.json",
+          "exists": true,
+          "bytes": 3973
+        }
+      ]
+    },
+    {
+      "id": "master-classic-xiyou-zhubajie",
+      "name": "猪八戒·经典人物扩展母图",
+      "category": "character-master",
+      "entityId": "classic-xiyou-zhubajie",
+      "artAcceptance": "in_review",
+      "specification": {
+        "requestedCanvas": [
+          1344,
+          1344
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
+        "nativeSourceMinimum": [
+          1024,
+          1024
+        ],
+        "format": "PNG",
+        "colorSpace": "sRGB",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "exportCanvasMayUsePaddingWithoutUpscale": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null,
+        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "colorSpaceVerified": false,
+        "actualColorMetadata": {
+          "sRGBChunkPresent": false,
+          "iccProfilePresent": false,
+          "colorSpaceVerified": false,
+          "metadataPreservedInSource": true,
+          "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
+        }
+      },
+      "usage": "独立完整透明角色母图；统一项目道家Q版画风，保留经典人物身份。卡面和动作另行制作验收。",
+      "gaps": [
+        "9位经典母图已有候选，等待用户逐图视觉验收",
+        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+        "卡面与玩法定义未纳入本角色美术扩展",
+        "待Unity下一阶段接入验证"
+      ],
+      "variants": [
+        {
+          "rowId": "master-classic-xiyou-zhubajie",
+          "variantId": "master-classic-xiyou-zhubajie::default",
+          "name": "猪八戒·经典人物扩展母图",
+          "category": "character-master",
+          "state": "default",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "specification": {
+            "requestedCanvas": [
+              1344,
+              1344
+            ],
+            "actualNativeCanvas": [
+              1254,
+              1254
+            ],
+            "actualOutputCanvas": [
+              1344,
+              1344
+            ],
+            "nativeSourceMinimum": [
+              1024,
+              1024
+            ],
+            "format": "PNG",
+            "colorSpace": "sRGB",
+            "alphaRequired": true,
+            "noUpscaleClaim": true,
+            "exportCanvasMayUsePaddingWithoutUpscale": true,
+            "unitySpriteType": "Single",
+            "pivotNormalized": [
+              0.5,
+              0.5
+            ],
+            "ppuSuggested": 100,
+            "filterSuggested": "Bilinear",
+            "wrapSuggested": "Clamp",
+            "mipmapsSuggested": false,
+            "nineSliceBorderLBRTPixels": null,
+            "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+            "colorSpaceVerified": false,
+            "actualColorMetadata": {
+              "sRGBChunkPresent": false,
+              "iccProfilePresent": false,
+              "colorSpaceVerified": false,
+              "metadataPreservedInSource": true,
+              "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
+            }
+          },
+          "formalOutput": {
+            "recordedPath": "delivery/characters/classic-xiyou-zhubajie/master.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\classic-xiyou-zhubajie\\master.png",
+            "exists": false
+          },
+          "observedOutput": {
+            "recordedPath": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhubajie-master-v1\\master.png",
+            "exists": true,
+            "bytes": 1712024,
+            "canvas": [
+              1344,
+              1344
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
+          },
+          "sourceImages": [
+            {
+              "recordedPath": "classic-expansion-20261129/zhubajie-master-v1/source.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhubajie-master-v1\\source.png",
+              "exists": true,
+              "bytes": 1729384,
+              "canvas": [
+                1254,
+                1254
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            }
+          ],
+          "workKind": "file_exists_unaccepted",
+          "dependencies": [],
+          "layoutAcceptance": null,
+          "nativeReplacementVisualReviewPending": null,
+          "userVisualReviewPending": true,
+          "qaEvidence": [
+            {
+              "recordedPath": "qa/continuation-20261127/classic-xiyou-zhubajie-master.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-xiyou-zhubajie-master.json",
+              "exists": true,
+              "bytes": 4016
+            },
+            {
+              "recordedPath": "classic-expansion-20261129/zhubajie-master-v1/qa.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhubajie-master-v1\\qa.json",
+              "exists": true,
+              "bytes": 6688
+            }
+          ],
+          "gaps": [
+            "9位经典母图已有候选，等待用户逐图视觉验收",
+            "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+            "卡面与玩法定义未纳入本角色美术扩展",
+            "待Unity下一阶段接入验证"
+          ]
+        }
+      ],
+      "recoverableCandidateFilesNotAutomaticallyAccepted": [
+        {
+          "recordedPath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-xiyou-zhubajie-master.json",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-xiyou-zhubajie-master.json",
+          "exists": true,
+          "bytes": 4016
+        }
+      ]
+    },
+    {
+      "id": "master-classic-xiyou-tangsanzang",
+      "name": "唐僧·经典人物扩展母图",
+      "category": "character-master",
+      "entityId": "classic-xiyou-tangsanzang",
+      "artAcceptance": "in_review",
+      "specification": {
+        "requestedCanvas": [
+          1344,
+          1344
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
+        "nativeSourceMinimum": [
+          1024,
+          1024
+        ],
+        "format": "PNG",
+        "colorSpace": "sRGB",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "exportCanvasMayUsePaddingWithoutUpscale": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null,
+        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "colorSpaceVerified": false,
+        "actualColorMetadata": {
+          "sRGBChunkPresent": false,
+          "iccProfilePresent": false,
+          "colorSpaceVerified": false,
+          "metadataPreservedInSource": true,
+          "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
+        }
+      },
+      "usage": "独立完整透明角色母图；统一项目道家Q版画风，保留经典人物身份。卡面和动作另行制作验收。",
+      "gaps": [
+        "9位经典母图已有候选，等待用户逐图视觉验收",
+        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+        "卡面与玩法定义未纳入本角色美术扩展",
+        "待Unity下一阶段接入验证"
+      ],
+      "variants": [
+        {
+          "rowId": "master-classic-xiyou-tangsanzang",
+          "variantId": "master-classic-xiyou-tangsanzang::default",
+          "name": "唐僧·经典人物扩展母图",
+          "category": "character-master",
+          "state": "default",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "specification": {
+            "requestedCanvas": [
+              1344,
+              1344
+            ],
+            "actualNativeCanvas": [
+              1254,
+              1254
+            ],
+            "actualOutputCanvas": [
+              1344,
+              1344
+            ],
+            "nativeSourceMinimum": [
+              1024,
+              1024
+            ],
+            "format": "PNG",
+            "colorSpace": "sRGB",
+            "alphaRequired": true,
+            "noUpscaleClaim": true,
+            "exportCanvasMayUsePaddingWithoutUpscale": true,
+            "unitySpriteType": "Single",
+            "pivotNormalized": [
+              0.5,
+              0.5
+            ],
+            "ppuSuggested": 100,
+            "filterSuggested": "Bilinear",
+            "wrapSuggested": "Clamp",
+            "mipmapsSuggested": false,
+            "nineSliceBorderLBRTPixels": null,
+            "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+            "colorSpaceVerified": false,
+            "actualColorMetadata": {
+              "sRGBChunkPresent": false,
+              "iccProfilePresent": false,
+              "colorSpaceVerified": false,
+              "metadataPreservedInSource": true,
+              "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
+            }
+          },
+          "formalOutput": {
+            "recordedPath": "delivery/characters/classic-xiyou-tangsanzang/master.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\classic-xiyou-tangsanzang\\master.png",
+            "exists": false
+          },
+          "observedOutput": {
+            "recordedPath": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
+            "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\tangsanzang-master-v1\\master.png",
+            "exists": true,
+            "bytes": 1496368,
+            "canvas": [
+              1344,
+              1344
+            ],
+            "mode": "RGBA",
+            "format": "PNG"
+          },
+          "sourceImages": [
+            {
+              "recordedPath": "classic-expansion-20261129/tangsanzang-master-v1/source.png",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\tangsanzang-master-v1\\source.png",
+              "exists": true,
+              "bytes": 1488307,
+              "canvas": [
+                1254,
+                1254
+              ],
+              "mode": "RGBA",
+              "format": "PNG"
+            }
+          ],
+          "workKind": "file_exists_unaccepted",
+          "dependencies": [],
+          "layoutAcceptance": null,
+          "nativeReplacementVisualReviewPending": null,
+          "userVisualReviewPending": true,
+          "qaEvidence": [
+            {
+              "recordedPath": "qa/continuation-20261127/classic-xiyou-tangsanzang-master.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-xiyou-tangsanzang-master.json",
+              "exists": true,
+              "bytes": 4131
+            },
+            {
+              "recordedPath": "classic-expansion-20261129/tangsanzang-master-v1/qa.json",
+              "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\tangsanzang-master-v1\\qa.json",
+              "exists": true,
+              "bytes": 7997
+            }
+          ],
+          "gaps": [
+            "9位经典母图已有候选，等待用户逐图视觉验收",
+            "5动作仍缺本角色已验收母图，不能解锁或自动通过",
+            "卡面与玩法定义未纳入本角色美术扩展",
+            "待Unity下一阶段接入验证"
+          ]
+        }
+      ],
+      "recoverableCandidateFilesNotAutomaticallyAccepted": [
+        {
+          "recordedPath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-xiyou-tangsanzang-master.json",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\classic-xiyou-tangsanzang-master.json",
+          "exists": true,
+          "bytes": 4131
+        }
+      ]
     }
   ],
   "uiDependencyImpact": [
@@ -14332,7 +16488,7 @@
   "catalogueCounts": {
     "masters": 81,
     "fx": 30,
-    "actions": 11,
+    "actions": 13,
     "npc": 12,
     "packs": 8
   }
