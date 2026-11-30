@@ -86,8 +86,8 @@
     "tokenMinions": 12,
     "viewsPerEntity": 1,
     "actions": 456,
-    "completed": 13,
-    "accepted": 13,
+    "completed": 14,
+    "accepted": 14,
     "heroActions": 21,
     "tutorialEnemyActions": 30,
     "minionAndTokenActions": 360,
@@ -6233,8 +6233,8 @@
       "entityId": "hero-02",
       "viewId": "portrait-front-three-quarter",
       "actionId": "victory",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "designSpecification": {
         "kind": "oneshot",
         "targetDurationMs": 960,
@@ -6247,32 +6247,118 @@
         ],
         "motion": "直接绘制符合身份的笑容、手势与终止姿态；禁止倒放攻击帧"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 6,
+      "actualDurationMs": 960,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        665,
+        1250
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "delivery/characters/hero-02/master.png",
         "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d"
       },
       "generatedClip": null,
-      "outputDirectory": "delivery/animations/hero-02/portrait/victory",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "outputDirectory": "delivery/animations/hero-02/front3q/victory",
+      "rgbaSequence": [
+        "delivery/animations/hero-02/front3q/victory/frames/frame-00.png",
+        "delivery/animations/hero-02/front3q/victory/frames/frame-01.png",
+        "delivery/animations/hero-02/front3q/victory/frames/frame-02.png",
+        "delivery/animations/hero-02/front3q/victory/frames/frame-03.png",
+        "delivery/animations/hero-02/front3q/victory/frames/frame-04.png",
+        "delivery/animations/hero-02/front3q/victory/frames/frame-05.png"
+      ],
+      "atlas": "delivery/animations/hero-02/front3q/victory/atlas.png",
+      "sliceMap": "delivery/animations/hero-02/front3q/victory/atlas.json",
+      "playbackPreview": "delivery/animations/hero-02/front3q/victory/previews/victory-light-512.gif",
+      "generationRecord": [
+        "animations/hero-02/front3q/victory/source/frame-01-v2.png.generation.json",
+        "animations/hero-02/front3q/victory/source/frame-02-v2.png.generation.json",
+        "animations/hero-02/front3q/victory/source/frame-03-v2.png.generation.json",
+        "animations/hero-02/front3q/victory/source/frame-04-v2.png.generation.json",
+        "animations/hero-02/front3q/victory/source/frame-05-v2.png.generation.json",
+        "animations/hero-02/front3q/victory/source/frame-06-v2.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "苏小铃",
-      "masterAssetId": "master-hero-02"
+      "masterAssetId": "master-hero-02",
+      "candidateProduction": "art_accepted",
+      "reviewedCandidatePackage": {
+        "animation": "delivery/animations/hero-02/front3q/victory/animation.json",
+        "sha256": "11cf1a03ece51a478a9877713e83acfa96b749caaab7ce56084933294c85b603",
+        "qaRecord": "qa/continuation-20261127/hero-02-victory-candidate.json",
+        "frameCount": 6,
+        "durationsMs": [
+          120,
+          140,
+          160,
+          180,
+          180,
+          180
+        ],
+        "totalDurationMs": 960,
+        "loop": false,
+        "canvas": [
+          1344,
+          1344
+        ],
+        "userReviewStatus": "pending",
+        "completedActionCount": 0,
+        "batchDate": "20261127"
+      },
+      "frameDurationsMs": [
+        120,
+        140,
+        160,
+        180,
+        180,
+        180
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/hero-02-victory-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "审核通过",
+        "evidence": "records/user-reviews/20261130/anim-hero-02-portrait-victory.json",
+        "evidenceSha256": "46881fcf714429bc821e1de329dee7ad720076e1b7c1fd9b72163ac4c1658d13",
+        "observedAt": "2026-11-30T06:47:10.918676+00:00",
+        "candidate": {
+          "path": "delivery/animations/hero-02/front3q/victory/atlas.png",
+          "sha256": "5de28a359d0445f810f227a6eab1b85402fbb9a6c2e89b7a4effd370c7f44dbd"
+        },
+        "reviewedSequenceSha256": "c162ff0f3df88a9f8fb35affd00a12bbdb1358fbd69457cad43676447520f138",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "acceptedPackage": {
+        "animation": "delivery/animations/hero-02/front3q/victory/animation.json",
+        "sha256": "108946355cea246939fbc6c206289abe1308c1af121876883554aa573b82916a",
+        "reviewedSequenceSha256": "c162ff0f3df88a9f8fb35affd00a12bbdb1358fbd69457cad43676447520f138",
+        "previews": [
+          "delivery/animations/hero-02/front3q/victory/atlas.png",
+          "delivery/animations/hero-02/front3q/victory/previews/victory-light-512.gif",
+          "delivery/animations/hero-02/front3q/victory/previews/victory-light-128.gif",
+          "delivery/animations/hero-02/front3q/victory/previews/victory-dark-512.gif",
+          "delivery/animations/hero-02/front3q/victory/previews/victory-dark-128.gif",
+          "delivery/animations/hero-02/front3q/victory/previews/contact-light-dark.png",
+          "delivery/animations/hero-02/front3q/victory/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-hero-02-portrait-defeat",
@@ -37154,7 +37240,7 @@
       "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
     }
   ],
-  "updatedAt": "2026-11-30T06:07:15.145469+00:00",
+  "updatedAt": "2026-11-30T06:47:11.900932+00:00",
   "motionSource": "direct_ai_drawn_2d_keyframes",
   "videoRequired": false,
   "historicalVideoRoute": {
@@ -37260,7 +37346,7 @@
       "characterMastersRequired": 81,
       "characterMastersAccepted": 81,
       "requiredActions": 411,
-      "acceptedActions": 13,
+      "acceptedActions": 14,
       "characterMastersProduced": 81,
       "characterMastersPendingUserReview": 0
     },

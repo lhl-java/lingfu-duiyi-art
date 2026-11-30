@@ -1,5 +1,5 @@
 {
-  "indexedAt": "2026-11-30T06:08:24.143883+00:00",
+  "indexedAt": "2026-11-30T06:59:30.307270+00:00",
   "existingSourceRecords": [
     {
       "record": "art/cards/card-back-01-v1.png.generation.json",
@@ -31411,6 +31411,757 @@
       "prompt": "prompts/continuation-20261127/hero-02-attack/frame-06-guard-v2.txt",
       "historicalPromptHashCaptured": true,
       "sha256": "9464f16a11cfe46adf125504242c70e3075ed8a5d7c92ea1eafb20597d6e9977"
+    },
+    {
+      "record": "art/scenes/sources/board-01-foreground-v1-native.png.generation.json",
+      "recordSha256": "a2dc4100f42ad61d2c3e4b5dc3c9d444833ba9953977ce5bf846794208a8b50e",
+      "file": "art/scenes/sources/board-01-foreground-v1-native.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: stylized-concept.\nAsset type: ONE transparent scene component of board-01 天游道院 in the original Daoist chibi card game 灵符对弈. Draw the requested component only, not a finished composite screenshot.\nVIEW/STYLE LOCK: same centered fixed elevated top-down near-orthographic tabletop camera and soft daylight as the courtyard draft reference. Refined rounded Chinese Daoist chibi hand-painted2D craft, jade/teal greens, pale ivory, restrained warm-gold cloud edges, pale warm wood; no plastic3D, photorealism or pixel art. Draft background is a camera/palette CANDIDATE, not accepted art and not resolution proof. Mail/team inputs guide color, materials and rounded craftsmanship only. World map guides environment hues and brushwork only. Never copy their text, controls, people, map layout or scenery.\nTECHNICAL OUTPUT: landscape16:9, requested native1920x1080 PNG. GENUINE RGBA transparency, alpha0 outside the requested objects and in all empty areas; never paint a checkerboard, white backdrop or black backdrop. Keep every object contour complete with clear margins. Do not add a large blank extension to pretend native detail, no upsampling. No border clipping. Camera and framing remain fixed across separate layers.\nGAMEPLAY LOCK: space for TWO rows of SEVEN independently rendered minion/card portraits, upper/lower hero, bottom hand fan and left/right relic/qi must remain clear. No baked cards, card slots, characters, hero disks, HUD, buttons, labels, text, numbers, runes, taiji stamp, central magic circle, grid or gameplay markers. No dramatic shadow, beam or FX across gameplay area. No floor, courtyard, sky or environmental background baked into this transparent component. No watermark/logo/signature.\nINPUT ORDER: image1=actual new table CANDIDATE for component registration, image2=board01 background layout draft, image3=mail materials, image4=team materials, image5=world map palette.\nPRIMARY REQUEST: FOREGROUND DECORATION ONLY, sparse separated wisps of pale soft cloud and a few rounded jade bamboo leaves at the far outside upper-left/lower-right corners. Tiny warm-gold cloud flourish may accompany one corner. NOT a table, not a frame/border, no platform, no floor, no new prop. These are quiet small corner accents over the other layers. All decoration stays outside x12%-88%,y19%-87% central gameplay rectangle, preferably confined to x0%-10% or x90%-100% and outer8% top/bottom; use clean margins so nothing clips. CENTER AND ALL GAMEPLAY/HERO/HAND/RELIC/QI SPACE MUST BE TRUE ALPHA0, no mist wash, no haze sheet, no invisible colored fill. Central field occupies at least80% of canvas and stays totally empty. Do not copy or redraw the table/background inputs; output only corner leaves/cloud accents as transparent cutouts.\nREGISTRATION CLARIFICATION: Image1 is the actual new tabletop NATIVE source (1672x941), not its later1920x1080 alpha-padded export. Match its landscape canvas, top-down camera, daylight and component placement. Do not reproduce any tabletop pixels. Keep the requested objects entirely in the far outside corner margins; no subject touches or crosses the quiet inner tabletop. If host returns1672x941, project will later add only fixed1:1 transparent padding x124,y69; do not pre-pad an image inside the generated canvas.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-table-v1-native.png",
+          "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-background-v2.png",
+          "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\mail-ui.png",
+          "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\team-ui.png",
+          "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T06:17:08.684035+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/scenes/sources/board-01-table-v1-native.png",
+          "role": "Actual generated new board01 tabletop native1672x941 CANDIDATE before 1:1 export padding: exact same native framing/camera for registering the independent layer; not accepted.",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-table-v1-native.png",
+          "sha256": "961ad856055642d465ef81d7a349dc593f858ac8561f95097e090fc6f2e86d6b",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:10:40.258616+00:00",
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation"
+        },
+        {
+          "path": "art/scenes/board-01-background-v2.png",
+          "role": "Existing board01 courtyard layout/camera/environment CANDIDATE only; native1672x941 RGB, NOT accepted and below requested1920x1080 background minimum.",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-background-v2.png",
+          "sha256": "97bc4d81e3e5534b7161aeb7f6fe35972a58eb4919c05ec09e2846ff20b271f3",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:10:40.261407+00:00",
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation"
+        },
+        {
+          "path": "references/art/board01-layers-20261129/mail-ui.png",
+          "role": "Current user-specified mail UI: accepted Daoist jade green/ivory/warm gold color/material and hand-painted finish only; never copy UI, text, characters.",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\mail-ui.png",
+          "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:10:40.263748+00:00",
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png"
+        },
+        {
+          "path": "references/art/board01-layers-20261129/team-ui.png",
+          "role": "Current user-specified team UI: rounded Daoist gold-cloud carving, jade/ivory materials and clean hand-painted edges only; no UI controls or text.",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\team-ui.png",
+          "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+          "inputImageIndex": 4,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:10:40.265692+00:00",
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png"
+        },
+        {
+          "path": "references/art/continuation-20261127/world-map-style.png",
+          "role": "User world map reference: calm environment greens, rounded architecture, hand-painted light and coherent map brushwork only; no map geometry, labels or symbols.",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+          "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+          "inputImageIndex": 5,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:10:40.269588+00:00",
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png"
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/board-01-foreground-v2.txt",
+      "historicalPromptHashCaptured": false,
+      "sha256": "011b8cff706f290d4ca06fdc75734512659f35974b8942269613648c96618738"
+    },
+    {
+      "record": "art/scenes/sources/board-01-foreground-v2-native.png.generation.json",
+      "recordSha256": "87b31e3c575068cf3ae0265e056c7433bf53838ed19f11477c884848ff69c73e",
+      "file": "art/scenes/sources/board-01-foreground-v2-native.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: precise-object-edit.\nAsset type: one genuinely transparent foreground decoration layer for the Daoist chibi card game 灵符对弈, board-01 天游道院.\nPRIMARY REQUEST: revise Image1 only to repair its cut-off contours. Preserve the SAME two small jade bamboo-leaf / pale ivory cloud accents, the hand-painted finish, warm-gold detail, lighting and diagonal upper-left/lower-right arrangement. Reconstruct the short broken branch ends into a complete small floating leaf cluster; no branch or leaf continues off canvas. Keep every entire leaf tip, cloud tail and stem visible.\nINPUT IMAGES: image1=actual generated foreground v1 edit target (its native edge-clipped source); image2=actual tabletop native1672x941 for registration only; image3=current user mail UI palette/material; image4=current user team UI palette/material; image5=user world map environment colors/brushwork. Do not reproduce table, scene, UI, text or characters.\nCOMPOSITION: one compact small complete accent at upper-left within x2%-19%, y3%-17%; one compact small complete accent at lower-right within x81%-98%, y81%-97%. Every pixel must stay at least2% of canvas width/height away from ALL four image edges; all contours fully closed/complete, no cropping. Keep the center including x20%-80% from full top to bottom absolutely empty alpha0. Each accent stays outside central gameplay x12%-88%, y19%-87% by using only top-left y<=17% and lower-right x>=89% where y<=87%; do not grow across the tabletop. Keep sparse tiny cloud wisps and a few bamboo leaves, do not make a border/frame or large cloud sheet.\nSTYLE LOCK: same refined rounded Chinese Daoist chibi hand-painted2D as inputs: jade and teal leaf greens, pale ivory clouds, restrained warm gold. Soft daylight, no glow/fog wash, no plastic3D, pixel art or photorealism.\nTECHNICAL OUTPUT: requested native1920x1080 landscape PNG with real RGBA transparency, alpha0 everywhere outside the two accent silhouettes. Do not draw black/white/checkerboard background. If host returns1672x941, match the native tabletop reference framing and DO NOT pre-pad; project later adds only1:1 padding x124,y69. No upscale, no text/numbers/runes/logo, no cards, no people, no props, no table/floor/background.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-foreground-v1-native.png",
+          "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-table-v1-native.png",
+          "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\mail-ui.png",
+          "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\team-ui.png",
+          "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T06:29:31.628341+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/scenes/sources/board-01-foreground-v1-native.png",
+          "role": "Actual generated foreground v1 edit target: preserve style and two accents, repair native clipped leaf/branch contours and add complete transparent margin.",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-foreground-v1-native.png",
+          "sha256": "011b8cff706f290d4ca06fdc75734512659f35974b8942269613648c96618738",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:25:39.073243+00:00",
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation"
+        },
+        {
+          "path": "art/scenes/sources/board-01-table-v1-native.png",
+          "role": "Actual native tabletop CANDIDATE for fixed registration/camera/framing; do not redraw.",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-table-v1-native.png",
+          "sha256": "961ad856055642d465ef81d7a349dc593f858ac8561f95097e090fc6f2e86d6b",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:25:39.075404+00:00",
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation"
+        },
+        {
+          "path": "references/art/board01-layers-20261129/mail-ui.png",
+          "role": "Current F user mail snapshot: Daoist jade/ivory/gold material and edge finish only, no text/UI/people.",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\mail-ui.png",
+          "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:25:39.077746+00:00",
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png"
+        },
+        {
+          "path": "references/art/board01-layers-20261129/team-ui.png",
+          "role": "Current F user team snapshot: rounded Daoist craft and restrained gold/ivory finish only, no text/UI/people.",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\team-ui.png",
+          "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+          "inputImageIndex": 4,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:25:39.085738+00:00",
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png"
+        },
+        {
+          "path": "references/art/continuation-20261127/world-map-style.png",
+          "role": "User map reference environment jade greens, soft daylight and hand-painted brushwork only, no map labels/layout.",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+          "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+          "inputImageIndex": 5,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:25:39.096309+00:00",
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png"
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/board-01-foreground-v3.txt",
+      "historicalPromptHashCaptured": false,
+      "sha256": "9e1da84278e15da99ccc85fdc074716e276d8ac53162725dd1fff27077f0e9de"
+    },
+    {
+      "record": "art/scenes/sources/board-01-foreground-v3-native.png.generation.json",
+      "recordSha256": "6c8155802f591d49281a09d3f3f7ddcb52fa03c9ea382ad36a5c0a05d4974d84",
+      "file": "art/scenes/sources/board-01-foreground-v3-native.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: precise-object-edit.\nAsset type: genuine transparent foreground layer for the Daoist chibi game board-01.\nPRIMARY REQUEST: make ONE tiny local shape correction to Image1. Preserve the entire upper-left bamboo/cloud accent exactly. Preserve the lower-right cloud curl and the rest of its leaves. Only shorten and redirect the single small downward-left pointing bamboo leaf tip at native image coordinates x1457-1470,y799-810 (about x87.1%-88.0%,y84.9%-86.1%). That tiny real opaque leaf edge crosses into the protected center. Curl/shorten that leaf toward the RIGHT so the whole leaf and its antialiasing remain at native x>=1490 whenever y<=830. Preserve its complete smooth natural hand-painted shape; no cut-off straight edge or erased hole. Do not move or regenerate the whole accent, do not add anything.\nINPUT ORDER: Image1 is the actual foreground-v2 native1672x941 EDIT TARGET. Image2 is the real native table for fixed registration only. Image3 current user mail UI, Image4 current user team UI, Image5 user world map: same Daoist jade-green/ivory/warm-gold materials and soft brushwork only, no UI/text/characters/map copying.\nABSOLUTE CLEARANCE LOCK: in native1672x941 registration, the entire rectangle x200..1471,y179..819 must be perfectly alpha0, including leaf edges, colored halos and stray pixels. The lower-right leaves must stay entirely right of x1490 when above y830; the existing small cloud tail may extend left only below y840. These constraints fix the actual measured intrusion and do not change the protected rectangle. Keep all shapes at least20px from all image edges and preserve full contours. Center and all hero/minion/hand/side-resource spaces remain empty transparent pixels.\nSTYLE/OUTPUT LOCK: same refined rounded Daoist chibi hand-painted2D leaf/cloud cutouts as image1, no background/floor/table/frame/cards/characters/props, no text/numbers/logo. Native landscape requested1920x1080 PNG, genuine RGBA transparent_background. If host canvas remains1672x941, use that exact native framing without pre-padding; project later adds only1:1 transparent padding x124,y69. No upscaling. Do not paint a checkerboard or white/black backdrop.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-foreground-v2-native.png",
+          "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-table-v1-native.png",
+          "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\mail-ui.png",
+          "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\team-ui.png",
+          "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T06:39:42.167374+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/scenes/sources/board-01-foreground-v2-native.png",
+          "role": "Actual native foreground-v2 edit target: preserve existing complete accents; locally shorten/redirect only measured lower-right leaf tip intruding into unchanged gameplay clearance.",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-foreground-v2-native.png",
+          "sha256": "9e1da84278e15da99ccc85fdc074716e276d8ac53162725dd1fff27077f0e9de",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:34:43.981871+00:00",
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation"
+        },
+        {
+          "path": "art/scenes/sources/board-01-table-v1-native.png",
+          "role": "Actual native tabletop CANDIDATE for fixed registration/camera/framing; do not redraw.",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-table-v1-native.png",
+          "sha256": "961ad856055642d465ef81d7a349dc593f858ac8561f95097e090fc6f2e86d6b",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:34:43.983409+00:00",
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation"
+        },
+        {
+          "path": "references/art/board01-layers-20261129/mail-ui.png",
+          "role": "Current F user mail snapshot: Daoist jade/ivory/gold material and edge finish only, no text/UI/people.",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\mail-ui.png",
+          "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:34:43.985145+00:00",
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png"
+        },
+        {
+          "path": "references/art/board01-layers-20261129/team-ui.png",
+          "role": "Current F user team snapshot: rounded Daoist craft and restrained gold/ivory finish only, no text/UI/people.",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\team-ui.png",
+          "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+          "inputImageIndex": 4,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:34:43.986792+00:00",
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png"
+        },
+        {
+          "path": "references/art/continuation-20261127/world-map-style.png",
+          "role": "User map reference environment jade greens, soft daylight and hand-painted brushwork only, no map labels/layout.",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+          "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+          "inputImageIndex": 5,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:34:43.989387+00:00",
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png"
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/board-01-foreground-v4.txt",
+      "historicalPromptHashCaptured": false,
+      "sha256": "7d49a37c37bb0f3cf9297dd912e32fd9ea2b1712177404d4f7913d3fa3e37341"
+    },
+    {
+      "record": "art/scenes/sources/board-01-props-v1-native.png.generation.json",
+      "recordSha256": "218c96647c98705ca4aa591c74fa75edcf3ddd5d03d689dfbdc6f89a06a9892d",
+      "file": "art/scenes/sources/board-01-props-v1-native.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: stylized-concept.\nAsset type: ONE transparent scene component of board-01 天游道院 in the original Daoist chibi card game 灵符对弈. Draw the requested component only, not a finished composite screenshot.\nVIEW/STYLE LOCK: same centered fixed elevated top-down near-orthographic tabletop camera and soft daylight as the courtyard draft reference. Refined rounded Chinese Daoist chibi hand-painted2D craft, jade/teal greens, pale ivory, restrained warm-gold cloud edges, pale warm wood; no plastic3D, photorealism or pixel art. Draft background is a camera/palette CANDIDATE, not accepted art and not resolution proof. Mail/team inputs guide color, materials and rounded craftsmanship only. World map guides environment hues and brushwork only. Never copy their text, controls, people, map layout or scenery.\nTECHNICAL OUTPUT: landscape16:9, requested native1920x1080 PNG. GENUINE RGBA transparency, alpha0 outside the requested objects and in all empty areas; never paint a checkerboard, white backdrop or black backdrop. Keep every object contour complete with clear margins. Do not add a large blank extension to pretend native detail, no upsampling. No border clipping. Camera and framing remain fixed across separate layers.\nGAMEPLAY LOCK: space for TWO rows of SEVEN independently rendered minion/card portraits, upper/lower hero, bottom hand fan and left/right relic/qi must remain clear. No baked cards, card slots, characters, hero disks, HUD, buttons, labels, text, numbers, runes, taiji stamp, central magic circle, grid or gameplay markers. No dramatic shadow, beam or FX across gameplay area. No floor, courtyard, sky or environmental background baked into this transparent component. No watermark/logo/signature.\nINPUT ORDER: image1=actual new table CANDIDATE for component registration, image2=board01 background layout draft, image3=mail materials, image4=team materials, image5=world map palette.\nPRIMARY REQUEST: INTERACTIVE EDGE DECORATION ONLY, exactly THREE small separated rounded Daoist objects: one closed small bronze/gold cloud censer at far upper-left edge, one compact jade-and-bronze hanging bell at far upper-right edge, one ivory rolled scroll with jade ties at far lower-left edge. Fixed matching top-down near-orthographic object camera and soft daylight. Each is a modest chibi-sized readable object, no pedestal or supporting floor; no fire, smoke, glow or magical particles. Their whole silhouettes with clear margins fit the outside corner zones. All object pixels stay outside x12%-88%,y19%-87% central gameplay rectangle; do not obstruct top/bottom center heroes or the center-bottom hand fan, or mid-left/mid-right relic/qi regions. Keep each object's bounding box smaller than9% of canvas width and14% height. They occupy only tiny outer corners, not a close-up prop sheet. Everything between and behind objects must be true alpha0. Do not render a table, border, background, central altar, text or labels. No repeated censer or extra object.\nREGISTRATION CLARIFICATION: Image1 is the actual new tabletop NATIVE source (1672x941), not its later1920x1080 alpha-padded export. Match its landscape canvas, top-down camera, daylight and component placement. Do not reproduce any tabletop pixels. Keep the requested objects entirely in the far outside corner margins; no subject touches or crosses the quiet inner tabletop. If host returns1672x941, project will later add only fixed1:1 transparent padding x124,y69; do not pre-pad an image inside the generated canvas.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-table-v1-native.png",
+          "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-background-v2.png",
+          "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\mail-ui.png",
+          "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\team-ui.png",
+          "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T06:25:08.611581+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/scenes/sources/board-01-table-v1-native.png",
+          "role": "Actual generated new board01 tabletop native1672x941 CANDIDATE before 1:1 export padding: exact same native framing/camera for registering the independent layer; not accepted.",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-table-v1-native.png",
+          "sha256": "961ad856055642d465ef81d7a349dc593f858ac8561f95097e090fc6f2e86d6b",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:20:52.193102+00:00",
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation"
+        },
+        {
+          "path": "art/scenes/board-01-background-v2.png",
+          "role": "Existing board01 courtyard layout/camera/environment CANDIDATE only; native1672x941 RGB, NOT accepted and below requested1920x1080 background minimum.",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-background-v2.png",
+          "sha256": "97bc4d81e3e5534b7161aeb7f6fe35972a58eb4919c05ec09e2846ff20b271f3",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:20:52.198931+00:00",
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation"
+        },
+        {
+          "path": "references/art/board01-layers-20261129/mail-ui.png",
+          "role": "Current user-specified mail UI: accepted Daoist jade green/ivory/warm gold color/material and hand-painted finish only; never copy UI, text, characters.",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\mail-ui.png",
+          "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+          "inputImageIndex": 3,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:20:52.205572+00:00",
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png"
+        },
+        {
+          "path": "references/art/board01-layers-20261129/team-ui.png",
+          "role": "Current user-specified team UI: rounded Daoist gold-cloud carving, jade/ivory materials and clean hand-painted edges only; no UI controls or text.",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\team-ui.png",
+          "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+          "inputImageIndex": 4,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:20:52.217076+00:00",
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png"
+        },
+        {
+          "path": "references/art/continuation-20261127/world-map-style.png",
+          "role": "User world map reference: calm environment greens, rounded architecture, hand-painted light and coherent map brushwork only; no map geometry, labels or symbols.",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+          "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+          "inputImageIndex": 5,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:20:52.230104+00:00",
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png"
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/board-01-props-v2.txt",
+      "historicalPromptHashCaptured": false,
+      "sha256": "0cc9956f3f6dbf1ade584081b0af5fb2c33e3d15f34b1fe609f06be856548223"
+    },
+    {
+      "record": "art/scenes/sources/board-01-table-v1-native.png.generation.json",
+      "recordSha256": "65125787200e4126e8be140abafd154dbfca4a1848f5f455bc62b51acb6dffe9",
+      "file": "art/scenes/sources/board-01-table-v1-native.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: stylized-concept.\nAsset type: ONE transparent scene component of board-01 天游道院 in the original Daoist chibi card game 灵符对弈. Draw the requested component only, not a finished composite screenshot.\nVIEW/STYLE LOCK: same centered fixed elevated top-down near-orthographic tabletop camera and soft daylight as the courtyard draft reference. Refined rounded Chinese Daoist chibi hand-painted2D craft, jade/teal greens, pale ivory, restrained warm-gold cloud edges, pale warm wood; no plastic3D, photorealism or pixel art. Draft background is a camera/palette CANDIDATE, not accepted art and not resolution proof. Mail/team inputs guide color, materials and rounded craftsmanship only. World map guides environment hues and brushwork only. Never copy their text, controls, people, map layout or scenery.\nTECHNICAL OUTPUT: landscape16:9, requested native1920x1080 PNG. GENUINE RGBA transparency, alpha0 outside the requested objects and in all empty areas; never paint a checkerboard, white backdrop or black backdrop. Keep every object contour complete with clear margins. Do not add a large blank extension to pretend native detail, no upsampling. No border clipping. Camera and framing remain fixed across separate layers.\nGAMEPLAY LOCK: space for TWO rows of SEVEN independently rendered minion/card portraits, upper/lower hero, bottom hand fan and left/right relic/qi must remain clear. No baked cards, card slots, characters, hero disks, HUD, buttons, labels, text, numbers, runes, taiji stamp, central magic circle, grid or gameplay markers. No dramatic shadow, beam or FX across gameplay area. No floor, courtyard, sky or environmental background baked into this transparent component. No watermark/logo/signature.\nINPUT ORDER: image1=board01 background layout draft, image2=mail materials, image3=team materials, image4=world map palette.\nPRIMARY REQUEST: a single very broad rounded-rectangle duel TABLETOP surface only, full wide top-down view. A thin warm pale-wood outer structure with jade inlay, ivory inner surface and restrained narrow warm-gold cloud carving at extreme corners/rim. Tabletop roughly x7%-93%,y13%-94% of the full canvas. Very shallow near-orthographic thickness, no legs or tall rail. Broad pale ivory/wood inner plane: almost uniform low contrast, very faint material grain only. Interior gameplay rectangle x12%-88%,y19%-87% completely continuous and visually quiet, large enough for all play slots. No center ornament, cracks, deep bevel or sculpture in this clear center. Restrict all gold/cloud inlay, pronounced texture and high contrast to the thin outer rim. Preserve alpha0 outside the tabletop silhouette. Table center is opaque usable surface, never transparent center hole. No foreground foliage, separate props, clouds, scenery or character; those are other layers.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-background-v2.png",
+          "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\mail-ui.png",
+          "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\team-ui.png",
+          "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T06:09:41.778547+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/scenes/board-01-background-v2.png",
+          "role": "Existing board01 courtyard layout/camera/environment CANDIDATE only; native1672x941 RGB, NOT accepted and below requested1920x1080 background minimum.",
+          "actuallyViewedBeforeCall": true,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:05:46.129311+00:00",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-background-v2.png",
+          "sha256": "97bc4d81e3e5534b7161aeb7f6fe35972a58eb4919c05ec09e2846ff20b271f3",
+          "inputImageIndex": 1,
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation"
+        },
+        {
+          "path": "references/art/board01-layers-20261129/mail-ui.png",
+          "role": "Current user-specified mail UI: accepted Daoist jade green/ivory/warm gold color/material and hand-painted finish only; never copy UI, text, characters.",
+          "actuallyViewedBeforeCall": true,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:05:46.131444+00:00",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\mail-ui.png",
+          "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+          "inputImageIndex": 2,
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png"
+        },
+        {
+          "path": "references/art/board01-layers-20261129/team-ui.png",
+          "role": "Current user-specified team UI: rounded Daoist gold-cloud carving, jade/ivory materials and clean hand-painted edges only; no UI controls or text.",
+          "actuallyViewedBeforeCall": true,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:05:46.133516+00:00",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\team-ui.png",
+          "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+          "inputImageIndex": 3,
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png"
+        },
+        {
+          "path": "references/art/continuation-20261127/world-map-style.png",
+          "role": "User world map reference: calm environment greens, rounded architecture, hand-painted light and coherent map brushwork only; no map geometry, labels or symbols.",
+          "actuallyViewedBeforeCall": true,
+          "actuallyViewedBeforeThisCall": true,
+          "actuallyAttached": true,
+          "referenceObservationRecordedAt": "2026-11-30T06:05:46.137033+00:00",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+          "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+          "inputImageIndex": 4,
+          "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png"
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/board-01-table-v1.txt",
+      "historicalPromptHashCaptured": false,
+      "sha256": "961ad856055642d465ef81d7a349dc593f858ac8561f95097e090fc6f2e86d6b"
+    },
+    {
+      "record": "animations/hero-02/front3q/defeat/source/frame-01-v2.png.generation.json",
+      "recordSha256": "d605878ce144ea0d09869ee4bc144f89090516b563eb7def2e24129524ed7ef9",
+      "file": "animations/hero-02/front3q/defeat/source/frame-01-v2.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: stylized-concept. Asset type: ONE independently AI-redrawn full-body 2D defeat animation key pose for hero-02 Su Xiaoling in Lingfu Duiyi. Input1 is the accepted native master and absolute identity/costume/handedness authority. Identity invariants: same cute young girl, big amber eyes, dark brown twin round hair buns, straight bangs, jade rings and little gold flower hair ornaments, red hair tassels, two long jade-and-gold ribbons flowing to viewer RIGHT, ivory wide sleeves and trousers with gold cloud patterns, teal gold-trim sleeveless robe, round jade belt, red tassels, same two jade/gold boots. Her anatomical RIGHT hand remains on viewer LEFT holding exactly TWO yellow paper talismans with the existing abstract red decorative markings; never swap hands or mirror. Anatomical LEFT hand stays on viewer RIGHT. Directly redraw the actual articulated pose, changed hands/elbows/knees/face/cloth folds; no static-image translation, warping, duplicated body parts or mirrored frames. Keep front-three-quarter camera and illumination from upper left. Canvas: one1254x1254 native RGBA transparent PNG, all hair/boots/ribbons/fingers/talismans complete; no new weapon. Match the reference physical head/body size and original foot ground plane around source y1205; no per-frame recentering, no zooming or shrinking to fit. Keep at least24px visible clearance on every edge, use the same central body and floor plane. Real transparent alpha, no ground, cast shadow, backdrop, checkerboard, card frame, UI, labels, text, watermark, panel sheet, extra people, particles or separate FX. Detailed soft hand-painted Daoist Q-version, jade/ivory/warm gold/red accents, no photorealism or plastic3D. Action: defeat. Keyframe 1/6, phase startle. Required new pose: Nonviolent defeat reaction begins: shoulders draw inward, eyebrows lift at inner corners, small surprised mouth, eyes open looking forward. Both boots grounded, knees soften. RIGHT hand viewer LEFT draws exactly TWO talismans close to sternum; LEFT hand viewer RIGHT lowers its two-finger sign toward chest, fingers starting to relax. Not injured, no blood, no effects.\n Request output exactly1254x1254 square with genuine transparent RGBA alpha. SINGLE full-body pose only. Do not introduce the neutral ruyi used in another action. No magic light, mist, glow, platform, ground line or ground shadow.",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T06:51:48.426738+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/characters/hero-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-02-defeat/frame-01-startle-v2.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "a42a0e44ee9a27537bcaabf9f336f1af4fb68f7ede5c7520871daa1eb0157b3a"
+    },
+    {
+      "record": "animations/hero-02/front3q/victory/source/frame-01-v2.png.generation.json",
+      "recordSha256": "245598403ae40e4911242d75907393e6d8b37b2d47cb3709d5628acb9160eb0f",
+      "file": "animations/hero-02/front3q/victory/source/frame-01-v2.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: stylized-concept. Asset type: ONE full-body independently redrawn 2D victory animation keyframe for hero-02 苏小铃 in 灵符对弈.\nInput1 is the USER-APPROVED NATIVE character master: preserve her exact Daoist Q-version face, proportions, costume palette, ornaments, anatomy, talisman count and held side. Do not invent a new design.\nIdentity: cute young girl, very large amber-brown eyes, dark-brown twin round hair buns and straight bangs, jade rings/gold flower hair ornaments and red hair tassels; two long jade-and-gold ribbons to viewer RIGHT. Ivory wide sleeves and trousers with gold cloud patterns, teal gold-trim sleeveless robe, round jade belt and red tassels, jade/gold boots. Her anatomical RIGHT hand is on viewer LEFT and holds exactly TWO separate yellow paper talismans with existing abstract red decorative marks. Her anatomical LEFT hand stays on viewer RIGHT. Keep this asymmetric hand ownership in every pose. No ruyi, staff, sword, new equipment, extra prop or extra talisman.\nStyle: same detailed soft painted Daoist chibi/Q-version illustration as Input1, jade/ivory/warm gold/red accents, warm upper-left light, same front-three-quarter camera. Real articulated movement of face, shoulders, elbows, fingers, knees and cloth folds. One original pose; never copy then translate/rotate/scale/warp the whole reference.\nFraming: one native1254x1254 RGBA PNG with genuine transparent alpha. Preserve Input1 physical head/body size and camera distance: hair top around y75, grounded boot soles around y1205, central pelvis around x650. No auto-fit, zoom, portrait crop or shrinking. Keep entire hair, ribbons, all fingers, BOTH talismans and boots inside canvas, at least24px clearance. Allow small natural knee/heel motion only. No environment, ground plane, cast shadow, pedestal, glow, mist, particles, ribbon FX, motion blur, backdrop/checkerboard, text, UI, panel, montage, extra people or watermarks.\nAction victory, keyframe1/6, phase realize.\nRequired new pose: Victory realization / small anticipation. Both boots firmly grounded, knees gently flexed, shoulders draw inward and rise a little. Wide delighted eyes with a tiny surprised O-mouth. The RIGHT hand on viewer LEFT holds the two talismans close in front of the left side of chest; elbow tucked. The empty LEFT hand on viewer RIGHT is softly open near the right side of chest with fingers together. New small compact silhouette, no spell-casting gesture.\n\n",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T06:26:54.151731+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/characters/hero-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-02-victory/frame-01-realize-v2.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "81d3fcf538b0e9ddd7e674c09d50092b17a3ae8ca31c636e9233d662e58d9035"
+    },
+    {
+      "record": "animations/hero-02/front3q/victory/source/frame-02-v2.png.generation.json",
+      "recordSha256": "3acff48c0668bec9da5444e40b87697a2b163e13ea0dbfd53ab048c505f647f5",
+      "file": "animations/hero-02/front3q/victory/source/frame-02-v2.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: stylized-concept. Asset type: ONE full-body independently redrawn 2D victory animation keyframe for hero-02 苏小铃 in 灵符对弈.\nInput1 is the USER-APPROVED NATIVE character master: preserve her exact Daoist Q-version face, proportions, costume palette, ornaments, anatomy, talisman count and held side. Do not invent a new design.\nIdentity: cute young girl, very large amber-brown eyes, dark-brown twin round hair buns and straight bangs, jade rings/gold flower hair ornaments and red hair tassels; two long jade-and-gold ribbons to viewer RIGHT. Ivory wide sleeves and trousers with gold cloud patterns, teal gold-trim sleeveless robe, round jade belt and red tassels, jade/gold boots. Her anatomical RIGHT hand is on viewer LEFT and holds exactly TWO separate yellow paper talismans with existing abstract red decorative marks. Her anatomical LEFT hand stays on viewer RIGHT. Keep this asymmetric hand ownership in every pose. No ruyi, staff, sword, new equipment, extra prop or extra talisman.\nStyle: same detailed soft painted Daoist chibi/Q-version illustration as Input1, jade/ivory/warm gold/red accents, warm upper-left light, same front-three-quarter camera. Real articulated movement of face, shoulders, elbows, fingers, knees and cloth folds. One original pose; never copy then translate/rotate/scale/warp the whole reference.\nFraming: one native1254x1254 RGBA PNG with genuine transparent alpha. Preserve Input1 physical head/body size and camera distance: hair top around y75, grounded boot soles around y1205, central pelvis around x650. No auto-fit, zoom, portrait crop or shrinking. Keep entire hair, ribbons, all fingers, BOTH talismans and boots inside canvas, at least24px clearance. Allow small natural knee/heel motion only. No environment, ground plane, cast shadow, pedestal, glow, mist, particles, ribbon FX, motion blur, backdrop/checkerboard, text, UI, panel, montage, extra people or watermarks.\nInput2 is the actual frame01 victory candidate ONLY for physical body size, camera, canvas position and costume continuity; do not copy its pose or expression.\nAction victory, keyframe2/6, phase smile.\nRequired new pose: The surprise turns into a broad joyful smile with open sparkling eyes. Torso straightens from the small crouch, both heels grounded. RIGHT talisman-hand opens outward to viewer LEFT at shoulder height, elbow still bent, two yellow talismans pointing upward diagonally. Empty LEFT hand opens outward on viewer RIGHT at shoulder level, palm showing and fingers relaxed. Sleeve folds spread outward. Clearly more open and taller gesture than frame01.\n\n",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-01-v2.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T06:29:41.161308+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/characters/hero-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-02/front3q/victory/source/frame-01-v2.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-01-v2.png",
+          "sha256": "81d3fcf538b0e9ddd7e674c09d50092b17a3ae8ca31c636e9233d662e58d9035",
+          "role": "本次胜利第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-02-victory/frame-02-smile-v2.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "421998c99ecb576359434b7ddf80ef7dcbb1926f24e9eac1cc6882b146c67b6b"
+    },
+    {
+      "record": "animations/hero-02/front3q/victory/source/frame-03-v2.png.generation.json",
+      "recordSha256": "db0a51204f90cc4b0c2cf67456c767c50ba7e464b095d7fe50b8b0ef14a89c95",
+      "file": "animations/hero-02/front3q/victory/source/frame-03-v2.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: stylized-concept. Asset type: ONE full-body independently redrawn 2D victory animation keyframe for hero-02 苏小铃 in 灵符对弈.\nInput1 is the USER-APPROVED NATIVE character master: preserve her exact Daoist Q-version face, proportions, costume palette, ornaments, anatomy, talisman count and held side. Do not invent a new design.\nIdentity: cute young girl, very large amber-brown eyes, dark-brown twin round hair buns and straight bangs, jade rings/gold flower hair ornaments and red hair tassels; two long jade-and-gold ribbons to viewer RIGHT. Ivory wide sleeves and trousers with gold cloud patterns, teal gold-trim sleeveless robe, round jade belt and red tassels, jade/gold boots. Her anatomical RIGHT hand is on viewer LEFT and holds exactly TWO separate yellow paper talismans with existing abstract red decorative marks. Her anatomical LEFT hand stays on viewer RIGHT. Keep this asymmetric hand ownership in every pose. No ruyi, staff, sword, new equipment, extra prop or extra talisman.\nStyle: same detailed soft painted Daoist chibi/Q-version illustration as Input1, jade/ivory/warm gold/red accents, warm upper-left light, same front-three-quarter camera. Real articulated movement of face, shoulders, elbows, fingers, knees and cloth folds. One original pose; never copy then translate/rotate/scale/warp the whole reference.\nFraming: one native1254x1254 RGBA PNG with genuine transparent alpha. Preserve Input1 physical head/body size and camera distance: hair top around y75, grounded boot soles around y1205, central pelvis around x650. No auto-fit, zoom, portrait crop or shrinking. Keep entire hair, ribbons, all fingers, BOTH talismans and boots inside canvas, at least24px clearance. Allow small natural knee/heel motion only. No environment, ground plane, cast shadow, pedestal, glow, mist, particles, ribbon FX, motion blur, backdrop/checkerboard, text, UI, panel, montage, extra people or watermarks.\nInput2 is the actual frame01 victory candidate ONLY for physical body size, camera, canvas position and costume continuity; do not copy its pose or expression.\nAction victory, keyframe3/6, phase lift.\nRequired new pose: Build the cheer. RIGHT forearm carrying both yellow talismans lifts upward beside the viewer LEFT hair bun, hand at forehead height, elbow bent out; the two paper strips remain completely visible with margin. Empty LEFT hand curls into one small celebratory fist on viewer RIGHT beside shoulder. Chin lifts, mouth opens in cheerful smile, knees extend and the viewer RIGHT heel rises slightly while the opposite boot remains planted. Natural new arm articulation and asymmetric legs.\n\n",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-01-v2.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T06:31:36.580396+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/characters/hero-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-02/front3q/victory/source/frame-01-v2.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-01-v2.png",
+          "sha256": "81d3fcf538b0e9ddd7e674c09d50092b17a3ae8ca31c636e9233d662e58d9035",
+          "role": "本次胜利第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-02-victory/frame-03-lift-v2.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "1f265b0b6e44a80ed5954c8dcf524f238f042b35517c4570b0522823f55e6f6e"
+    },
+    {
+      "record": "animations/hero-02/front3q/victory/source/frame-04-v2.png.generation.json",
+      "recordSha256": "1a66cea49e006d78b646a17010ed90414b00ccb22e10bf223a825cd45a2c2d24",
+      "file": "animations/hero-02/front3q/victory/source/frame-04-v2.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: stylized-concept. Asset type: ONE full-body independently redrawn 2D victory animation keyframe for hero-02 苏小铃 in 灵符对弈.\nInput1 is the USER-APPROVED NATIVE character master: preserve her exact Daoist Q-version face, proportions, costume palette, ornaments, anatomy, talisman count and held side. Do not invent a new design.\nIdentity: cute young girl, very large amber-brown eyes, dark-brown twin round hair buns and straight bangs, jade rings/gold flower hair ornaments and red hair tassels; two long jade-and-gold ribbons to viewer RIGHT. Ivory wide sleeves and trousers with gold cloud patterns, teal gold-trim sleeveless robe, round jade belt and red tassels, jade/gold boots. Her anatomical RIGHT hand is on viewer LEFT and holds exactly TWO separate yellow paper talismans with existing abstract red decorative marks. Her anatomical LEFT hand stays on viewer RIGHT. Keep this asymmetric hand ownership in every pose. No ruyi, staff, sword, new equipment, extra prop or extra talisman.\nStyle: same detailed soft painted Daoist chibi/Q-version illustration as Input1, jade/ivory/warm gold/red accents, warm upper-left light, same front-three-quarter camera. Real articulated movement of face, shoulders, elbows, fingers, knees and cloth folds. One original pose; never copy then translate/rotate/scale/warp the whole reference.\nFraming: one native1254x1254 RGBA PNG with genuine transparent alpha. Preserve Input1 physical head/body size and camera distance: hair top around y75, grounded boot soles around y1205, central pelvis around x650. No auto-fit, zoom, portrait crop or shrinking. Keep entire hair, ribbons, all fingers, BOTH talismans and boots inside canvas, at least24px clearance. Allow small natural knee/heel motion only. No environment, ground plane, cast shadow, pedestal, glow, mist, particles, ribbon FX, motion blur, backdrop/checkerboard, text, UI, panel, montage, extra people or watermarks.\nInput2 is the actual frame01 victory candidate ONLY for physical body size, camera, canvas position and costume continuity; do not copy its pose or expression.\nAction victory, keyframe4/6, phase cheer.\nRequired new pose: Peak joyful cheer, not a spell. RIGHT talisman arm extends diagonally outward/upward on viewer LEFT, hand level with the eyes and further from the head, both paper talismans fan apart. Empty LEFT fist on viewer RIGHT is raised just below cheek; elbow lifts outward. Eyes close into happy curved smile, mouth open laughing. Torso tilts gently toward viewer LEFT; knees flex in a buoyant grounded bounce, boots remain near the same floor. Ribbons and coat hems lift naturally from the gesture, no effects.\n\n",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-01-v2.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T06:34:10.980752+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/characters/hero-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-02/front3q/victory/source/frame-01-v2.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-01-v2.png",
+          "sha256": "81d3fcf538b0e9ddd7e674c09d50092b17a3ae8ca31c636e9233d662e58d9035",
+          "role": "本次胜利第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-02-victory/frame-04-cheer-v2.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "d65f565d330f5a0a59515b9b74435d09c6c79f0c118c68df9d6dfe5b3c38f460"
+    },
+    {
+      "record": "animations/hero-02/front3q/victory/source/frame-05-v2.png.generation.json",
+      "recordSha256": "4d397ecd0da63577b6cda215c67e48525c2849caef0772be6c8d471b003a2a71",
+      "file": "animations/hero-02/front3q/victory/source/frame-05-v2.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: stylized-concept. Asset type: ONE full-body independently redrawn 2D victory animation keyframe for hero-02 苏小铃 in 灵符对弈.\nInput1 is the USER-APPROVED NATIVE character master: preserve her exact Daoist Q-version face, proportions, costume palette, ornaments, anatomy, talisman count and held side. Do not invent a new design.\nIdentity: cute young girl, very large amber-brown eyes, dark-brown twin round hair buns and straight bangs, jade rings/gold flower hair ornaments and red hair tassels; two long jade-and-gold ribbons to viewer RIGHT. Ivory wide sleeves and trousers with gold cloud patterns, teal gold-trim sleeveless robe, round jade belt and red tassels, jade/gold boots. Her anatomical RIGHT hand is on viewer LEFT and holds exactly TWO separate yellow paper talismans with existing abstract red decorative marks. Her anatomical LEFT hand stays on viewer RIGHT. Keep this asymmetric hand ownership in every pose. No ruyi, staff, sword, new equipment, extra prop or extra talisman.\nStyle: same detailed soft painted Daoist chibi/Q-version illustration as Input1, jade/ivory/warm gold/red accents, warm upper-left light, same front-three-quarter camera. Real articulated movement of face, shoulders, elbows, fingers, knees and cloth folds. One original pose; never copy then translate/rotate/scale/warp the whole reference.\nFraming: one native1254x1254 RGBA PNG with genuine transparent alpha. Preserve Input1 physical head/body size and camera distance: hair top around y75, grounded boot soles around y1205, central pelvis around x650. No auto-fit, zoom, portrait crop or shrinking. Keep entire hair, ribbons, all fingers, BOTH talismans and boots inside canvas, at least24px clearance. Allow small natural knee/heel motion only. No environment, ground plane, cast shadow, pedestal, glow, mist, particles, ribbon FX, motion blur, backdrop/checkerboard, text, UI, panel, montage, extra people or watermarks.\nInput2 is the actual frame01 victory candidate ONLY for physical body size, camera, canvas position and costume continuity; do not copy its pose or expression.\nAction victory, keyframe5/6, phase salute.\nRequired new pose: Victory salute settling from the cheer. RIGHT elbow lowers, hand keeps both yellow talismans upright near viewer LEFT chest at shoulder height. Empty LEFT hand on viewer RIGHT opens from the fist into her neat two-finger Daoist salute, index and middle fingers together beside the temple, thumb/remaining fingers folded naturally. Eyes open with confident warm smile, head slightly tilted to viewer RIGHT, body begins straightening, both heels grounded. This is the clear identity-appropriate victory pose at the640ms event.\n\n",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-01-v2.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T06:35:43.486131+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/characters/hero-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-02/front3q/victory/source/frame-01-v2.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-01-v2.png",
+          "sha256": "81d3fcf538b0e9ddd7e674c09d50092b17a3ae8ca31c636e9233d662e58d9035",
+          "role": "本次胜利第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-02-victory/frame-05-salute-v2.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "da9912b33e848ed9f4de8adc4a559a4701095556ea5c413cded163e817ae602c"
+    },
+    {
+      "record": "animations/hero-02/front3q/victory/source/frame-06-v2.png.generation.json",
+      "recordSha256": "d7d5c197c01a69415e047c3c821edc01cf6c9ef37cae462188e0fd406fac9cea",
+      "file": "animations/hero-02/front3q/victory/source/frame-06-v2.png",
+      "fileExists": true,
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "operation": null,
+      "configuredTargetSnapshot": null,
+      "actualSubmittedParameters": {
+        "prompt": "Use case: stylized-concept. Asset type: ONE full-body independently redrawn 2D victory animation keyframe for hero-02 苏小铃 in 灵符对弈.\nInput1 is the USER-APPROVED NATIVE character master: preserve her exact Daoist Q-version face, proportions, costume palette, ornaments, anatomy, talisman count and held side. Do not invent a new design.\nIdentity: cute young girl, very large amber-brown eyes, dark-brown twin round hair buns and straight bangs, jade rings/gold flower hair ornaments and red hair tassels; two long jade-and-gold ribbons to viewer RIGHT. Ivory wide sleeves and trousers with gold cloud patterns, teal gold-trim sleeveless robe, round jade belt and red tassels, jade/gold boots. Her anatomical RIGHT hand is on viewer LEFT and holds exactly TWO separate yellow paper talismans with existing abstract red decorative marks. Her anatomical LEFT hand stays on viewer RIGHT. Keep this asymmetric hand ownership in every pose. No ruyi, staff, sword, new equipment, extra prop or extra talisman.\nStyle: same detailed soft painted Daoist chibi/Q-version illustration as Input1, jade/ivory/warm gold/red accents, warm upper-left light, same front-three-quarter camera. Real articulated movement of face, shoulders, elbows, fingers, knees and cloth folds. One original pose; never copy then translate/rotate/scale/warp the whole reference.\nFraming: one native1254x1254 RGBA PNG with genuine transparent alpha. Preserve Input1 physical head/body size and camera distance: hair top around y75, grounded boot soles around y1205, central pelvis around x650. No auto-fit, zoom, portrait crop or shrinking. Keep entire hair, ribbons, all fingers, BOTH talismans and boots inside canvas, at least24px clearance. Allow small natural knee/heel motion only. No environment, ground plane, cast shadow, pedestal, glow, mist, particles, ribbon FX, motion blur, backdrop/checkerboard, text, UI, panel, montage, extra people or watermarks.\nInput2 is the actual frame01 victory candidate ONLY for physical body size, camera, canvas position and costume continuity; do not copy its pose or expression.\nAction victory, keyframe6/6, phase happy_hold.\nRequired new pose: Final stable pleased hold with a fresh independently articulated settling pose. Both boots balanced and grounded; knees relaxed, robe and long ribbons settle. RIGHT hand lowers the two talismans a little below shoulder level toward viewer LEFT upper chest, wrist relaxed but papers separate and visible. Empty LEFT hand lowers its neat two-finger Daoist salute from temple to beside viewer RIGHT shoulder. Chin comes down to natural level, eyes gently smiling and mouth a small satisfied closed smile. Shoulders relaxed and silhouette subtly narrowed from salute; clearly a final rest, not reused frame01 or reversed attack.\n\n",
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-01-v2.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "generatedAt": null,
+      "recordedAt": "2026-11-30T06:39:33.450547+00:00",
+      "timeEvidence": null,
+      "evidence": null,
+      "references": [
+        {
+          "path": "art/characters/hero-02-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "animations/hero-02/front3q/victory/source/frame-01-v2.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-01-v2.png",
+          "sha256": "81d3fcf538b0e9ddd7e674c09d50092b17a3ae8ca31c636e9233d662e58d9035",
+          "role": "本次胜利第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ],
+      "prompt": "prompts/continuation-20261127/hero-02-victory/frame-06-happy_hold-v2.txt",
+      "historicalPromptHashCaptured": true,
+      "sha256": "43b196509d3eb2632f5d75b44392108ad23ff763f4857ea74dc3c40a98ea82a8"
     }
   ],
   "acceptedUseCaseLinks": [
@@ -45484,22 +46235,57 @@
       "artAcceptance": "pending_user_review",
       "userVisualReview": null,
       "scope": "Candidate source chain only; user visual confirmation pending."
+    },
+    {
+      "record": "art/scenes/board-01-table-v1.png.processing.json",
+      "recordSha256": "1cb1c6e5eb61599b445682d5016b5011dd26daf027732dce1459f31d5b1541c2",
+      "file": "art/scenes/board-01-table-v1.png",
+      "sha256": "10e8bf18cef390c14640c1e6a39502d4d30650f87f487768c7b1a93654b30338",
+      "operation": "native_rgba_weak_alpha_cleanup_and_centered_1to1_transparent_padding",
+      "derivedFrom": null,
+      "artAcceptance": null,
+      "userVisualReview": null,
+      "scope": "Candidate source chain only; user visual confirmation pending."
+    },
+    {
+      "record": "art/scenes/board-01-foreground-v3.png.processing.json",
+      "recordSha256": "c4a7c1dc2aecc4d4e2dc894009cc41456b45155c3d5feb4bdb10d116a5871063",
+      "file": "art/scenes/board-01-foreground-v3.png",
+      "sha256": "22633eb123d3f70d8aa96637b83d6c98ae0813cc5511f9ee202d826187d6320a",
+      "operation": "native_rgba_weak_alpha_cleanup_and_centered_1to1_transparent_padding",
+      "derivedFrom": null,
+      "artAcceptance": null,
+      "userVisualReview": null,
+      "scope": "Candidate source chain only; user visual confirmation pending."
+    },
+    {
+      "record": "art/scenes/board-01-props-v1.png.processing.json",
+      "recordSha256": "24a40ea7ed706b78f7bcfcf880173ae8e79b194201d45004b2bc80f5659e4ec9",
+      "file": "art/scenes/board-01-props-v1.png",
+      "sha256": "1b791bf726218d210211268c93d122c6c8c2d527b193a91cd528aa02c9109d91",
+      "operation": "native_rgba_weak_alpha_cleanup_and_centered_1to1_transparent_padding",
+      "derivedFrom": null,
+      "artAcceptance": null,
+      "userVisualReview": null,
+      "scope": "Candidate source chain only; user visual confirmation pending."
     }
   ],
   "incrementalRefresh": {
-    "at": "2026-11-30T06:08:24.143883+00:00",
+    "at": "2026-11-30T06:59:30.307270+00:00",
     "batchDate": "20261127",
     "changedGenerationRecords": [
-      "animations/collectible-f01-minion-02/front3q/hurt/source/frame-01-v1.png.generation.json",
-      "animations/collectible-f01-minion-02/front3q/hurt/source/frame-02-v1.png.generation.json",
-      "animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v3.png.generation.json",
-      "animations/collectible-f01-minion-02/front3q/hurt/source/frame-04-v1.png.generation.json",
-      "animations/hero-02/front3q/attack/source/frame-01-v1.png.generation.json",
-      "animations/hero-02/front3q/attack/source/frame-02-v1.png.generation.json",
-      "animations/hero-02/front3q/attack/source/frame-03-v1.png.generation.json",
-      "animations/hero-02/front3q/attack/source/frame-04-v1.png.generation.json",
-      "animations/hero-02/front3q/attack/source/frame-05-v1.png.generation.json",
-      "animations/hero-02/front3q/attack/source/frame-06-v1.png.generation.json"
+      "art/scenes/sources/board-01-foreground-v1-native.png.generation.json",
+      "art/scenes/sources/board-01-foreground-v2-native.png.generation.json",
+      "art/scenes/sources/board-01-foreground-v3-native.png.generation.json",
+      "art/scenes/sources/board-01-props-v1-native.png.generation.json",
+      "art/scenes/sources/board-01-table-v1-native.png.generation.json",
+      "animations/hero-02/front3q/defeat/source/frame-01-v2.png.generation.json",
+      "animations/hero-02/front3q/victory/source/frame-01-v2.png.generation.json",
+      "animations/hero-02/front3q/victory/source/frame-02-v2.png.generation.json",
+      "animations/hero-02/front3q/victory/source/frame-03-v2.png.generation.json",
+      "animations/hero-02/front3q/victory/source/frame-04-v2.png.generation.json",
+      "animations/hero-02/front3q/victory/source/frame-05-v2.png.generation.json",
+      "animations/hero-02/front3q/victory/source/frame-06-v2.png.generation.json"
     ],
     "preservedHistoricalEntries": true,
     "parentProjectRead": false
@@ -45708,6 +46494,39 @@
       "generationRecord": null,
       "qaEvidence": [
         "qa/continuation-20261127/ui-pack-adoption-v1/ui-032--selected.json"
+      ],
+      "userVisualReviewStatus": "pending"
+    },
+    {
+      "variantId": "board-01-table::default",
+      "file": "art/scenes/board-01-table-v1.png",
+      "sha256": "10e8bf18cef390c14640c1e6a39502d4d30650f87f487768c7b1a93654b30338",
+      "processingRecord": "art/scenes/board-01-table-v1.png.processing.json",
+      "generationRecord": "art/scenes/sources/board-01-table-v1-native.png.generation.json",
+      "qaEvidence": [
+        "qa/continuation-20261127/board-01-table-layers-review.json"
+      ],
+      "userVisualReviewStatus": "pending"
+    },
+    {
+      "variantId": "board-01-foreground::default",
+      "file": "art/scenes/board-01-foreground-v3.png",
+      "sha256": "22633eb123d3f70d8aa96637b83d6c98ae0813cc5511f9ee202d826187d6320a",
+      "processingRecord": "art/scenes/board-01-foreground-v3.png.processing.json",
+      "generationRecord": "art/scenes/sources/board-01-foreground-v3-native.png.generation.json",
+      "qaEvidence": [
+        "qa/continuation-20261127/board-01-foreground-layers-review.json"
+      ],
+      "userVisualReviewStatus": "pending"
+    },
+    {
+      "variantId": "board-01-props::default",
+      "file": "art/scenes/board-01-props-v1.png",
+      "sha256": "1b791bf726218d210211268c93d122c6c8c2d527b193a91cd528aa02c9109d91",
+      "processingRecord": "art/scenes/board-01-props-v1.png.processing.json",
+      "generationRecord": "art/scenes/sources/board-01-props-v1-native.png.generation.json",
+      "qaEvidence": [
+        "qa/continuation-20261127/board-01-props-layers-review.json"
       ],
       "userVisualReviewStatus": "pending"
     },

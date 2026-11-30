@@ -270,13 +270,26 @@ def main():
             raw_source = raw_source or (name.startswith('classic-expansion-20261129/')
                 and re.fullmatch(r'source(?:-v\d+)?\.png', PurePosixPath(name).name))
             if raw_source and name.endswith('.png') and name+'.generation.json' not in files:
-                raise ValueError(f'Raw image is still being saved; stage again after its sidecar exists: {name}')
+                processing_name = name + '.processing.json'
+                if processing_name not in files:
+                    raise ValueError(f'Raw image is still being saved; stage again after its sidecar exists: {name}')
+                # A padded board-layer export may live beside original scene
+                # art. It is a derivative, and must identify its real native input.
+                processing = read_json(processing_name)
+                if not all(processing.get(key) for key in ('source', 'sourceSha256', 'generationRecord')):
+                    raise ValueError(f'Art derivative has no complete native source chain: {name}')
         for name in sorted(changed):
             if not name.endswith(('.generation.json','.processing.json')) or '/rejected/' in name:
                 continue
             data = read_json(name)
             if isinstance(data.get('file'),str) and isinstance(data.get('sha256'),str):
                 check_binding(data['file'],data['sha256'],name)
+            if isinstance(data.get('source'), str) and isinstance(data.get('sourceSha256'), str):
+                check_binding(data['source'], data['sourceSha256'], name)
+                if data.get('generationRecord'):
+                    source_record = read_json(data['generationRecord'])
+                    if source_record.get('sha256') != data['sourceSha256']:
+                        raise ValueError(f'Native source generation chain differs in {name}')
             if name.endswith('.generation.json'):
                 if data.get('promptSha256'):
                     check_binding(data['prompt'],data['promptSha256'],name)

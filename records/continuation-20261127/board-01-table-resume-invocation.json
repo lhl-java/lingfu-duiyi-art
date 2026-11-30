@@ -1,0 +1,76 @@
+{
+  "layer": "table",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "art_source": "host_image",
+  "preparedAt": "2026-11-30T06:05:46.137427+00:00",
+  "prompt": "prompts/continuation-20261127/board-01-table-v1.txt",
+  "promptFileSha256": "6dd79a2d14ad24b19e97fa3fa29306158384ba4e784d217ea33f28091de0d1c0",
+  "submittedPromptSha256": "e57d22477481f4600b2700a165bec844694925673f7b5f4c9a13ce9b90491c4b",
+  "references": [
+    {
+      "path": "art/scenes/board-01-background-v2.png",
+      "role": "Existing board01 courtyard layout/camera/environment CANDIDATE only; native1672x941 RGB, NOT accepted and below requested1920x1080 background minimum.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyViewedBeforeThisCall": true,
+      "actuallyAttached": true,
+      "referenceObservationRecordedAt": "2026-11-30T06:05:46.129311+00:00",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-background-v2.png",
+      "sha256": "97bc4d81e3e5534b7161aeb7f6fe35972a58eb4919c05ec09e2846ff20b271f3",
+      "inputImageIndex": 1,
+      "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation"
+    },
+    {
+      "path": "references/art/board01-layers-20261129/mail-ui.png",
+      "role": "Current user-specified mail UI: accepted Daoist jade green/ivory/warm gold color/material and hand-painted finish only; never copy UI, text, characters.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyViewedBeforeThisCall": true,
+      "actuallyAttached": true,
+      "referenceObservationRecordedAt": "2026-11-30T06:05:46.131444+00:00",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\mail-ui.png",
+      "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+      "inputImageIndex": 2,
+      "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+      "originalAbsolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png"
+    },
+    {
+      "path": "references/art/board01-layers-20261129/team-ui.png",
+      "role": "Current user-specified team UI: rounded Daoist gold-cloud carving, jade/ivory materials and clean hand-painted edges only; no UI controls or text.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyViewedBeforeThisCall": true,
+      "actuallyAttached": true,
+      "referenceObservationRecordedAt": "2026-11-30T06:05:46.133516+00:00",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\team-ui.png",
+      "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+      "inputImageIndex": 3,
+      "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+      "originalAbsolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png"
+    },
+    {
+      "path": "references/art/continuation-20261127/world-map-style.png",
+      "role": "User world map reference: calm environment greens, rounded architecture, hand-painted light and coherent map brushwork only; no map geometry, labels or symbols.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyViewedBeforeThisCall": true,
+      "actuallyAttached": true,
+      "referenceObservationRecordedAt": "2026-11-30T06:05:46.137033+00:00",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+      "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+      "inputImageIndex": 4,
+      "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+      "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png"
+    }
+  ],
+  "submittedParameters": {
+    "prompt": "Use case: stylized-concept.\nAsset type: ONE transparent scene component of board-01 天游道院 in the original Daoist chibi card game 灵符对弈. Draw the requested component only, not a finished composite screenshot.\nVIEW/STYLE LOCK: same centered fixed elevated top-down near-orthographic tabletop camera and soft daylight as the courtyard draft reference. Refined rounded Chinese Daoist chibi hand-painted2D craft, jade/teal greens, pale ivory, restrained warm-gold cloud edges, pale warm wood; no plastic3D, photorealism or pixel art. Draft background is a camera/palette CANDIDATE, not accepted art and not resolution proof. Mail/team inputs guide color, materials and rounded craftsmanship only. World map guides environment hues and brushwork only. Never copy their text, controls, people, map layout or scenery.\nTECHNICAL OUTPUT: landscape16:9, requested native1920x1080 PNG. GENUINE RGBA transparency, alpha0 outside the requested objects and in all empty areas; never paint a checkerboard, white backdrop or black backdrop. Keep every object contour complete with clear margins. Do not add a large blank extension to pretend native detail, no upsampling. No border clipping. Camera and framing remain fixed across separate layers.\nGAMEPLAY LOCK: space for TWO rows of SEVEN independently rendered minion/card portraits, upper/lower hero, bottom hand fan and left/right relic/qi must remain clear. No baked cards, card slots, characters, hero disks, HUD, buttons, labels, text, numbers, runes, taiji stamp, central magic circle, grid or gameplay markers. No dramatic shadow, beam or FX across gameplay area. No floor, courtyard, sky or environmental background baked into this transparent component. No watermark/logo/signature.\nINPUT ORDER: image1=board01 background layout draft, image2=mail materials, image3=team materials, image4=world map palette.\nPRIMARY REQUEST: a single very broad rounded-rectangle duel TABLETOP surface only, full wide top-down view. A thin warm pale-wood outer structure with jade inlay, ivory inner surface and restrained narrow warm-gold cloud carving at extreme corners/rim. Tabletop roughly x7%-93%,y13%-94% of the full canvas. Very shallow near-orthographic thickness, no legs or tall rail. Broad pale ivory/wood inner plane: almost uniform low contrast, very faint material grain only. Interior gameplay rectangle x12%-88%,y19%-87% completely continuous and visually quiet, large enough for all play slots. No center ornament, cracks, deep bevel or sculpture in this clear center. Restrict all gold/cloud inlay, pronounced texture and high contrast to the thin outer rim. Preserve alpha0 outside the tabletop silhouette. Table center is opaque usable surface, never transparent center hole. No foreground foliage, separate props, clouds, scenery or character; those are other layers.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-background-v2.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\mail-ui.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\team-ui.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png"
+    ],
+    "transparent_background": true
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "note": "Host exposes no model, quality or native-size selector. Requested dimensions in prompt are not actual output evidence."
+}

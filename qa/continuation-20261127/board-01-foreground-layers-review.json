@@ -1,0 +1,276 @@
+{
+  "id": "board-01-foreground::default",
+  "file": "art/scenes/board-01-foreground-v3.png",
+  "sha256": "22633eb123d3f70d8aa96637b83d6c98ae0813cc5511f9ee202d826187d6320a",
+  "source": "art/scenes/sources/board-01-foreground-v3-native.png",
+  "sourceSha256": "7d49a37c37bb0f3cf9297dd912e32fd9ea2b1712177404d4f7913d3fa3e37341",
+  "generationRecord": "art/scenes/sources/board-01-foreground-v3-native.png.generation.json",
+  "processingRecord": "art/scenes/board-01-foreground-v3.png.processing.json",
+  "actualNativeCanvas": [
+    1671,
+    941
+  ],
+  "outputCanvas": [
+    1920,
+    1080
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "pending",
+  "userReviewConfirmed": false,
+  "checks": [
+    {
+      "id": "native_canvas",
+      "status": "FAIL",
+      "value": [
+        1671,
+        941
+      ],
+      "threshold": [
+        1920,
+        1080
+      ],
+      "files": [
+        "art/scenes/sources/board-01-foreground-v3-native.png"
+      ]
+    },
+    {
+      "id": "real_generated_alpha",
+      "status": "PASS",
+      "value": [
+        0,
+        255
+      ],
+      "threshold": [
+        0,
+        255
+      ],
+      "files": [
+        "art/scenes/sources/board-01-foreground-v3-native.png"
+      ]
+    },
+    {
+      "id": "source_contour_edge_contact",
+      "status": "PASS",
+      "value": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0
+      },
+      "threshold": "0 nontransparent pixels on all native borders after permitted alpha<=8 cleanup",
+      "files": [
+        "art/scenes/sources/board-01-foreground-v3-native.png"
+      ]
+    },
+    {
+      "id": "export_no_resize",
+      "status": "PASS",
+      "value": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "scale": [
+          1,
+          1
+        ],
+        "offset": [
+          124,
+          69
+        ]
+      },
+      "threshold": "1:1 only, centered [124,69] transparent padding",
+      "files": [
+        "art/scenes/board-01-foreground-v3.png"
+      ]
+    },
+    {
+      "id": "native_guide_mapped_clearance",
+      "status": "FAIL",
+      "value": 9,
+      "threshold": 0,
+      "rectangle": [
+        325,
+        248,
+        1595,
+        887
+      ],
+      "files": [
+        "art/scenes/board-01-foreground-v3.png"
+      ]
+    },
+    {
+      "id": "requested_viewport_gameplay_clearance",
+      "status": "WARN",
+      "value": 14448,
+      "threshold": 0,
+      "rectangle": [
+        230,
+        205,
+        1690,
+        940
+      ],
+      "note": "The smaller native source was padded, so its mapped guide differs from the originally requested full-viewport guide. Client slot validation is pending.",
+      "files": [
+        "art/scenes/board-01-foreground-v3.png"
+      ]
+    },
+    {
+      "id": "foreground_local_edit_native_canvas_lock",
+      "status": "WARN",
+      "value": [
+        1671,
+        941
+      ],
+      "threshold": [
+        1672,
+        941
+      ],
+      "note": "The host returned1671x941 for the local leaf repair, one native column narrower. No resizing was applied; left/top padding remains124/69 and right padding125.",
+      "files": [
+        "art/scenes/sources/board-01-foreground-v3-native.png"
+      ]
+    },
+    {
+      "id": "native_edge_color_fringe_review",
+      "status": "WARN",
+      "value": "Visible warm/yellow-green edge tint on dark preview; only alpha<=8 residue cleanup was applied. No color-key extraction or repaint.",
+      "threshold": "art review of light/dark edge quality",
+      "files": [
+        "art/scenes/board-01-foreground-v3.png"
+      ]
+    },
+    {
+      "id": "client_slot_validation",
+      "status": "WARN",
+      "value": "not_started",
+      "threshold": "actual client two rows of seven, heroes, hand and relic/qi clearance validated",
+      "files": [
+        "art/scenes/board-01-foreground-v3.png"
+      ]
+    },
+    {
+      "id": "color_encoding_and_actual_model_quality",
+      "status": "WARN",
+      "value": {
+        "colorEncodingVerified": false,
+        "actualModel": null,
+        "actualQuality": null
+      },
+      "threshold": "client color rendering verified; actual host model/quality not disclosed",
+      "files": [
+        "art/scenes/sources/board-01-foreground-v3-native.png"
+      ]
+    }
+  ],
+  "majorComponents": [
+    {
+      "nativeBoundingBox": [
+        38,
+        36,
+        338,
+        194
+      ],
+      "pixels": 18976,
+      "widthFraction": 0.17953321364452424,
+      "heightFraction": 0.16790648246546228
+    },
+    {
+      "nativeBoundingBox": [
+        1317,
+        733,
+        1642,
+        890
+      ],
+      "pixels": 18166,
+      "widthFraction": 0.19449431478156792,
+      "heightFraction": 0.16684378320935175
+    }
+  ],
+  "referenceInputs": [
+    {
+      "path": "art/scenes/sources/board-01-foreground-v2-native.png",
+      "role": "Actual native foreground-v2 edit target: preserve existing complete accents; locally shorten/redirect only measured lower-right leaf tip intruding into unchanged gameplay clearance.",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-foreground-v2-native.png",
+      "sha256": "9e1da84278e15da99ccc85fdc074716e276d8ac53162725dd1fff27077f0e9de",
+      "inputImageIndex": 1,
+      "actuallyViewedBeforeThisCall": true,
+      "actuallyAttached": true,
+      "referenceObservationRecordedAt": "2026-11-30T06:34:43.981871+00:00",
+      "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation"
+    },
+    {
+      "path": "art/scenes/sources/board-01-table-v1-native.png",
+      "role": "Actual native tabletop CANDIDATE for fixed registration/camera/framing; do not redraw.",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-table-v1-native.png",
+      "sha256": "961ad856055642d465ef81d7a349dc593f858ac8561f95097e090fc6f2e86d6b",
+      "inputImageIndex": 2,
+      "actuallyViewedBeforeThisCall": true,
+      "actuallyAttached": true,
+      "referenceObservationRecordedAt": "2026-11-30T06:34:43.983409+00:00",
+      "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation"
+    },
+    {
+      "path": "references/art/board01-layers-20261129/mail-ui.png",
+      "role": "Current F user mail snapshot: Daoist jade/ivory/gold material and edge finish only, no text/UI/people.",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\mail-ui.png",
+      "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+      "inputImageIndex": 3,
+      "actuallyViewedBeforeThisCall": true,
+      "actuallyAttached": true,
+      "referenceObservationRecordedAt": "2026-11-30T06:34:43.985145+00:00",
+      "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+      "originalAbsolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png"
+    },
+    {
+      "path": "references/art/board01-layers-20261129/team-ui.png",
+      "role": "Current F user team snapshot: rounded Daoist craft and restrained gold/ivory finish only, no text/UI/people.",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\team-ui.png",
+      "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+      "inputImageIndex": 4,
+      "actuallyViewedBeforeThisCall": true,
+      "actuallyAttached": true,
+      "referenceObservationRecordedAt": "2026-11-30T06:34:43.986792+00:00",
+      "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+      "originalAbsolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png"
+    },
+    {
+      "path": "references/art/continuation-20261127/world-map-style.png",
+      "role": "User map reference environment jade greens, soft daylight and hand-painted brushwork only, no map labels/layout.",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+      "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+      "inputImageIndex": 5,
+      "actuallyViewedBeforeThisCall": true,
+      "actuallyAttached": true,
+      "referenceObservationRecordedAt": "2026-11-30T06:34:43.989387+00:00",
+      "observationEvidence": "tools.view_image called for every listed image in this resume agent before invocation",
+      "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png"
+    }
+  ],
+  "previews": [
+    {
+      "file": "previews/continuation-20261127/board01-layers/board-01-foreground-light-thumb.png",
+      "sha256": "ff7c8a88e564874bd6df908d2623e7626f12684c2f238cbfbc81b48ef9484355"
+    },
+    {
+      "file": "previews/continuation-20261127/board01-layers/board-01-foreground-dark-thumb.png",
+      "sha256": "ce4ace692efe58564429fc5f8e8e331b019949fd9051f485be14dd8c353c7859"
+    }
+  ],
+  "completedBoards": 0,
+  "animation": false,
+  "clientSlotValidation": "not_started",
+  "recordedAt": "2026-11-30T06:40:42.830232+00:00",
+  "supersededCandidates": [
+    {
+      "file": "art/scenes/board-01-foreground-v1.png",
+      "sha256": "9309322afacca5424335a09dec1bf35dfaa02e51ab9c1abf523ca6c04bc43b40",
+      "reason": "Native leaf/branch contours touched source borders; retained as WIP."
+    },
+    {
+      "file": "art/scenes/board-01-foreground-v2.png",
+      "sha256": "13b1653c09e29832153467a6d371aeaa364a6c1e5c4de1b681ce739904c4636b",
+      "reason": "AI repaired clipped contours, but79 real leaf-edge pixels intruded into unchanged mapped guide. Local AI v3 reduces intrusion to9 pixels; FAIL remains, no code erasure."
+    }
+  ]
+}

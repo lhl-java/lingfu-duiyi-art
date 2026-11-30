@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30T06:08:24.143883+00:00",
+  "checkedAt": "2026-11-30T06:59:30.307270+00:00",
   "projectName": "灵符对弈",
   "projectDirectory": "E:\\work\\lingfu-duiyi-art",
   "summary": {
@@ -27,8 +27,8 @@
       "fx-sequence": 30,
       "font-support": 1
     },
-    "rowsWithAnyObservedOutput": 463,
-    "observedUseCaseVariants": 739,
+    "rowsWithAnyObservedOutput": 466,
+    "observedUseCaseVariants": 742,
     "unityValidatedRows": 0,
     "cardArtRequired": 121,
     "cardArtGenerated": 121,
@@ -48,21 +48,21 @@
     "cardFrameStateFilesAccepted": 15,
     "staticCardUIPortraitsAccepted": 84,
     "cardPortraitAttackDerivativeAccepted": true,
-    "acceptedActionNativePoses": 66,
-    "acceptedActionFrameOutputFiles": 72,
+    "acceptedActionNativePoses": 72,
+    "acceptedActionFrameOutputFiles": 78,
     "backgroundPlatesGenerated": 6,
     "completeBoardPackagesAccepted": 0,
     "requiredActions": 456,
-    "completeActionsAccepted": 13,
-    "completeActionsProduced": 13,
-    "remainingUnacceptedActions": 443,
+    "completeActionsAccepted": 14,
+    "completeActionsProduced": 14,
+    "remainingUnacceptedActions": 442,
     "requiredFXSequences": 30,
     "acceptedFXSequences": 30,
     "wholeGameArtComplete": false,
     "readyForFinalSubmission": false,
     "countingNote": "用途变体包含复用/派生/适配与静态UI，不等于模型生成原画数；84个卡内肖像与动作帧另外列出，不重复增补清单行。",
     "completeActionCandidatesProduced": 4,
-    "fullActionPackagesOnDisk": 17
+    "fullActionPackagesOnDisk": 18
   },
   "byCategory": {
     "branding": {
@@ -126,7 +126,7 @@
       "requiredVariants": 24,
       "acceptedRows": 0,
       "acceptedVariants": 0,
-      "observedVariantFiles": 6
+      "observedVariantFiles": 9
     },
     "scene-background": {
       "rows": 6,
@@ -193,6 +193,7 @@
     "qa/continuation-20261127/hero-02-idle-candidate.json",
     "qa/continuation-20261127/hero-02-cast-candidate.json",
     "qa/continuation-20261127/hero-02-hurt-candidate.json",
+    "qa/continuation-20261127/hero-02-victory-candidate.json",
     "qa/continuation-20261127/collectible-f01-minion-02-idle-candidate.json",
     "qa/continuation-20261127/collectible-f01-minion-02-hurt-candidate.json",
     "qa/hero01-attack-art-acceptance.json",
@@ -1229,14 +1230,14 @@
       "name": "天游道院对战桌面",
       "category": "board-layer",
       "state": "default",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "expectedFile": "delivery/scenes/board-01/table.png",
-      "actualFile": null,
+      "actualFile": "art/scenes/board-01-table-v1.png",
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
+        "原生分层尺寸仍不足1920×1080；透明补边不是原生补足",
+        "前景净空、明暗色边、摆件比例和叠层仍需检查；具体FAIL保留在QA",
+        "完整棋盘、背景原生尺寸和Unity接入尚未验收"
       ]
     },
     {
@@ -1245,14 +1246,14 @@
       "name": "天游道院前景遮挡",
       "category": "board-layer",
       "state": "default",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "expectedFile": "delivery/scenes/board-01/foreground.png",
-      "actualFile": null,
+      "actualFile": "art/scenes/board-01-foreground-v3.png",
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
+        "原生分层尺寸仍不足1920×1080；透明补边不是原生补足",
+        "前景净空、明暗色边、摆件比例和叠层仍需检查；具体FAIL保留在QA",
+        "完整棋盘、背景原生尺寸和Unity接入尚未验收"
       ]
     },
     {
@@ -1261,14 +1262,14 @@
       "name": "天游道院交互装饰",
       "category": "board-layer",
       "state": "default",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "expectedFile": "delivery/scenes/board-01/props.png",
-      "actualFile": null,
+      "actualFile": "art/scenes/board-01-props-v1.png",
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
+        "原生分层尺寸仍不足1920×1080；透明补边不是原生补足",
+        "前景净空、明暗色边、摆件比例和叠层仍需检查；具体FAIL保留在QA",
+        "完整棋盘、背景原生尺寸和Unity接入尚未验收"
       ]
     },
     {
@@ -1991,15 +1992,6 @@
       "id": "anim-hero-02-portrait-enter",
       "entityId": "hero-02",
       "action": "enter",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-hero-02-portrait-victory",
-      "entityId": "hero-02",
-      "action": "victory",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
         "direct_2d_keyframes_not_yet_generated"
@@ -6032,7 +6024,7 @@
     "pushed": null,
     "publishReady": false,
     "historicalBoundaryIncident": "logs/boundary-incident.json",
-    "currentHead": "f30429fc0f5dfb2353379beb637d1fbf365803e1",
+    "currentHead": "1d840ffc29ddc97b39d660959d2342f701792099",
     "currentBranch": "main",
     "pushEvidence": "Not inferred by index refresh; consult explicit save/push receipt.",
     "partialSaveAuthorized": true

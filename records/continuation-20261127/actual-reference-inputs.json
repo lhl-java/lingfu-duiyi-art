@@ -1,5 +1,5 @@
 {
-  "recordedAt": "2026-11-30T06:08:27.805280+00:00",
+  "recordedAt": "2026-11-30T06:59:37.010666+00:00",
   "batchDate": "20261127",
   "sources": [
     {
@@ -6351,6 +6351,298 @@
       "acceptance": "candidate_pending_user_review"
     },
     {
+      "file": "art/scenes/sources/board-01-foreground-v1-native.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-foreground-v1-native.png",
+      "generationRecord": "art/scenes/sources/board-01-foreground-v1-native.png.generation.json",
+      "callId": "exec-1abc1b85-e2f3-4c0c-8fb9-e3264ec8bbea",
+      "prompt": "prompts/continuation-20261127/board-01-foreground-v2.txt",
+      "sha256": "011b8cff706f290d4ca06fdc75734512659f35974b8942269613648c96618738",
+      "nativeCanvas": [
+        1672,
+        941
+      ],
+      "references": [
+        {
+          "inputImageIndex": 1,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-table-v1-native.png",
+          "projectPath": "art/scenes/sources/board-01-table-v1-native.png",
+          "sha256": "961ad856055642d465ef81d7a349dc593f858ac8561f95097e090fc6f2e86d6b",
+          "purpose": "Actual generated new board01 tabletop native1672x941 CANDIDATE before 1:1 export padding: exact same native framing/camera for registering the independent layer; not accepted.",
+          "originalAbsolutePath": null
+        },
+        {
+          "inputImageIndex": 2,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-background-v2.png",
+          "projectPath": "art/scenes/board-01-background-v2.png",
+          "sha256": "97bc4d81e3e5534b7161aeb7f6fe35972a58eb4919c05ec09e2846ff20b271f3",
+          "purpose": "Existing board01 courtyard layout/camera/environment CANDIDATE only; native1672x941 RGB, NOT accepted and below requested1920x1080 background minimum.",
+          "originalAbsolutePath": null
+        },
+        {
+          "inputImageIndex": 3,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\mail-ui.png",
+          "projectPath": "references/art/board01-layers-20261129/mail-ui.png",
+          "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+          "purpose": "Current user-specified mail UI: accepted Daoist jade green/ivory/warm gold color/material and hand-painted finish only; never copy UI, text, characters.",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png"
+        },
+        {
+          "inputImageIndex": 4,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\team-ui.png",
+          "projectPath": "references/art/board01-layers-20261129/team-ui.png",
+          "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+          "purpose": "Current user-specified team UI: rounded Daoist gold-cloud carving, jade/ivory materials and clean hand-painted edges only; no UI controls or text.",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png"
+        },
+        {
+          "inputImageIndex": 5,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+          "projectPath": "references/art/continuation-20261127/world-map-style.png",
+          "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+          "purpose": "User world map reference: calm environment greens, rounded architecture, hand-painted light and coherent map brushwork only; no map geometry, labels or symbols.",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png"
+        }
+      ],
+      "referenceCount": 5,
+      "referenceCollageUsed": false,
+      "noReferencesReason": null,
+      "actualModel": null,
+      "actualQuality": null,
+      "acceptance": "candidate_pending_user_review"
+    },
+    {
+      "file": "art/scenes/sources/board-01-foreground-v2-native.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-foreground-v2-native.png",
+      "generationRecord": "art/scenes/sources/board-01-foreground-v2-native.png.generation.json",
+      "callId": "exec-09bae378-c389-4771-9dc1-2dc8308e7961",
+      "prompt": "prompts/continuation-20261127/board-01-foreground-v3.txt",
+      "sha256": "9e1da84278e15da99ccc85fdc074716e276d8ac53162725dd1fff27077f0e9de",
+      "nativeCanvas": [
+        1672,
+        941
+      ],
+      "references": [
+        {
+          "inputImageIndex": 1,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-foreground-v1-native.png",
+          "projectPath": "art/scenes/sources/board-01-foreground-v1-native.png",
+          "sha256": "011b8cff706f290d4ca06fdc75734512659f35974b8942269613648c96618738",
+          "purpose": "Actual generated foreground v1 edit target: preserve style and two accents, repair native clipped leaf/branch contours and add complete transparent margin.",
+          "originalAbsolutePath": null
+        },
+        {
+          "inputImageIndex": 2,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-table-v1-native.png",
+          "projectPath": "art/scenes/sources/board-01-table-v1-native.png",
+          "sha256": "961ad856055642d465ef81d7a349dc593f858ac8561f95097e090fc6f2e86d6b",
+          "purpose": "Actual native tabletop CANDIDATE for fixed registration/camera/framing; do not redraw.",
+          "originalAbsolutePath": null
+        },
+        {
+          "inputImageIndex": 3,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\mail-ui.png",
+          "projectPath": "references/art/board01-layers-20261129/mail-ui.png",
+          "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+          "purpose": "Current F user mail snapshot: Daoist jade/ivory/gold material and edge finish only, no text/UI/people.",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png"
+        },
+        {
+          "inputImageIndex": 4,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\team-ui.png",
+          "projectPath": "references/art/board01-layers-20261129/team-ui.png",
+          "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+          "purpose": "Current F user team snapshot: rounded Daoist craft and restrained gold/ivory finish only, no text/UI/people.",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png"
+        },
+        {
+          "inputImageIndex": 5,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+          "projectPath": "references/art/continuation-20261127/world-map-style.png",
+          "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+          "purpose": "User map reference environment jade greens, soft daylight and hand-painted brushwork only, no map labels/layout.",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png"
+        }
+      ],
+      "referenceCount": 5,
+      "referenceCollageUsed": false,
+      "noReferencesReason": null,
+      "actualModel": null,
+      "actualQuality": null,
+      "acceptance": "candidate_pending_user_review"
+    },
+    {
+      "file": "art/scenes/sources/board-01-foreground-v3-native.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-foreground-v3-native.png",
+      "generationRecord": "art/scenes/sources/board-01-foreground-v3-native.png.generation.json",
+      "callId": "exec-194c015f-7e01-48c1-9a0c-ceb0d4b5ce85",
+      "prompt": "prompts/continuation-20261127/board-01-foreground-v4.txt",
+      "sha256": "7d49a37c37bb0f3cf9297dd912e32fd9ea2b1712177404d4f7913d3fa3e37341",
+      "nativeCanvas": [
+        1671,
+        941
+      ],
+      "references": [
+        {
+          "inputImageIndex": 1,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-foreground-v2-native.png",
+          "projectPath": "art/scenes/sources/board-01-foreground-v2-native.png",
+          "sha256": "9e1da84278e15da99ccc85fdc074716e276d8ac53162725dd1fff27077f0e9de",
+          "purpose": "Actual native foreground-v2 edit target: preserve existing complete accents; locally shorten/redirect only measured lower-right leaf tip intruding into unchanged gameplay clearance.",
+          "originalAbsolutePath": null
+        },
+        {
+          "inputImageIndex": 2,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-table-v1-native.png",
+          "projectPath": "art/scenes/sources/board-01-table-v1-native.png",
+          "sha256": "961ad856055642d465ef81d7a349dc593f858ac8561f95097e090fc6f2e86d6b",
+          "purpose": "Actual native tabletop CANDIDATE for fixed registration/camera/framing; do not redraw.",
+          "originalAbsolutePath": null
+        },
+        {
+          "inputImageIndex": 3,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\mail-ui.png",
+          "projectPath": "references/art/board01-layers-20261129/mail-ui.png",
+          "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+          "purpose": "Current F user mail snapshot: Daoist jade/ivory/gold material and edge finish only, no text/UI/people.",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png"
+        },
+        {
+          "inputImageIndex": 4,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\team-ui.png",
+          "projectPath": "references/art/board01-layers-20261129/team-ui.png",
+          "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+          "purpose": "Current F user team snapshot: rounded Daoist craft and restrained gold/ivory finish only, no text/UI/people.",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png"
+        },
+        {
+          "inputImageIndex": 5,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+          "projectPath": "references/art/continuation-20261127/world-map-style.png",
+          "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+          "purpose": "User map reference environment jade greens, soft daylight and hand-painted brushwork only, no map labels/layout.",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png"
+        }
+      ],
+      "referenceCount": 5,
+      "referenceCollageUsed": false,
+      "noReferencesReason": null,
+      "actualModel": null,
+      "actualQuality": null,
+      "acceptance": "candidate_pending_user_review"
+    },
+    {
+      "file": "art/scenes/sources/board-01-props-v1-native.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-props-v1-native.png",
+      "generationRecord": "art/scenes/sources/board-01-props-v1-native.png.generation.json",
+      "callId": "exec-d7a053d1-2468-43d3-b7ed-80e0081e56cb",
+      "prompt": "prompts/continuation-20261127/board-01-props-v2.txt",
+      "sha256": "0cc9956f3f6dbf1ade584081b0af5fb2c33e3d15f34b1fe609f06be856548223",
+      "nativeCanvas": [
+        1672,
+        941
+      ],
+      "references": [
+        {
+          "inputImageIndex": 1,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-table-v1-native.png",
+          "projectPath": "art/scenes/sources/board-01-table-v1-native.png",
+          "sha256": "961ad856055642d465ef81d7a349dc593f858ac8561f95097e090fc6f2e86d6b",
+          "purpose": "Actual generated new board01 tabletop native1672x941 CANDIDATE before 1:1 export padding: exact same native framing/camera for registering the independent layer; not accepted.",
+          "originalAbsolutePath": null
+        },
+        {
+          "inputImageIndex": 2,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-background-v2.png",
+          "projectPath": "art/scenes/board-01-background-v2.png",
+          "sha256": "97bc4d81e3e5534b7161aeb7f6fe35972a58eb4919c05ec09e2846ff20b271f3",
+          "purpose": "Existing board01 courtyard layout/camera/environment CANDIDATE only; native1672x941 RGB, NOT accepted and below requested1920x1080 background minimum.",
+          "originalAbsolutePath": null
+        },
+        {
+          "inputImageIndex": 3,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\mail-ui.png",
+          "projectPath": "references/art/board01-layers-20261129/mail-ui.png",
+          "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+          "purpose": "Current user-specified mail UI: accepted Daoist jade green/ivory/warm gold color/material and hand-painted finish only; never copy UI, text, characters.",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png"
+        },
+        {
+          "inputImageIndex": 4,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\team-ui.png",
+          "projectPath": "references/art/board01-layers-20261129/team-ui.png",
+          "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+          "purpose": "Current user-specified team UI: rounded Daoist gold-cloud carving, jade/ivory materials and clean hand-painted edges only; no UI controls or text.",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png"
+        },
+        {
+          "inputImageIndex": 5,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+          "projectPath": "references/art/continuation-20261127/world-map-style.png",
+          "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+          "purpose": "User world map reference: calm environment greens, rounded architecture, hand-painted light and coherent map brushwork only; no map geometry, labels or symbols.",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png"
+        }
+      ],
+      "referenceCount": 5,
+      "referenceCollageUsed": false,
+      "noReferencesReason": null,
+      "actualModel": null,
+      "actualQuality": null,
+      "acceptance": "candidate_pending_user_review"
+    },
+    {
+      "file": "art/scenes/sources/board-01-table-v1-native.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\sources\\board-01-table-v1-native.png",
+      "generationRecord": "art/scenes/sources/board-01-table-v1-native.png.generation.json",
+      "callId": "exec-e06298a4-02b0-4f23-976a-0d398676d45b",
+      "prompt": "prompts/continuation-20261127/board-01-table-v1.txt",
+      "sha256": "961ad856055642d465ef81d7a349dc593f858ac8561f95097e090fc6f2e86d6b",
+      "nativeCanvas": [
+        1672,
+        941
+      ],
+      "references": [
+        {
+          "inputImageIndex": 1,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-01-background-v2.png",
+          "projectPath": "art/scenes/board-01-background-v2.png",
+          "sha256": "97bc4d81e3e5534b7161aeb7f6fe35972a58eb4919c05ec09e2846ff20b271f3",
+          "purpose": "Existing board01 courtyard layout/camera/environment CANDIDATE only; native1672x941 RGB, NOT accepted and below requested1920x1080 background minimum.",
+          "originalAbsolutePath": null
+        },
+        {
+          "inputImageIndex": 2,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\mail-ui.png",
+          "projectPath": "references/art/board01-layers-20261129/mail-ui.png",
+          "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+          "purpose": "Current user-specified mail UI: accepted Daoist jade green/ivory/warm gold color/material and hand-painted finish only; never copy UI, text, characters.",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png"
+        },
+        {
+          "inputImageIndex": 3,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\board01-layers-20261129\\team-ui.png",
+          "projectPath": "references/art/board01-layers-20261129/team-ui.png",
+          "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+          "purpose": "Current user-specified team UI: rounded Daoist gold-cloud carving, jade/ivory materials and clean hand-painted edges only; no UI controls or text.",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png"
+        },
+        {
+          "inputImageIndex": 4,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+          "projectPath": "references/art/continuation-20261127/world-map-style.png",
+          "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+          "purpose": "User world map reference: calm environment greens, rounded architecture, hand-painted light and coherent map brushwork only; no map geometry, labels or symbols.",
+          "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png"
+        }
+      ],
+      "referenceCount": 4,
+      "referenceCollageUsed": false,
+      "noReferencesReason": null,
+      "actualModel": null,
+      "actualQuality": null,
+      "acceptance": "candidate_pending_user_review"
+    },
+    {
       "file": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-01-v1.png",
       "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-01-v1.png",
       "generationRecord": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-01-v1.png.generation.json",
@@ -8535,6 +8827,34 @@
       "acceptance": "source_frame_for_user_accepted_2D_action_art"
     },
     {
+      "file": "animations/hero-02/front3q/defeat/source/frame-01-v2.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\defeat\\source\\frame-01-v2.png",
+      "generationRecord": "animations/hero-02/front3q/defeat/source/frame-01-v2.png.generation.json",
+      "callId": null,
+      "prompt": "prompts/continuation-20261127/hero-02-defeat/frame-01-startle-v2.txt",
+      "sha256": "a42a0e44ee9a27537bcaabf9f336f1af4fb68f7ede5c7520871daa1eb0157b3a",
+      "nativeCanvas": [
+        null,
+        null
+      ],
+      "references": [
+        {
+          "inputImageIndex": 1,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "projectPath": "art/characters/hero-02-master-v1.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "purpose": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+          "originalAbsolutePath": null
+        }
+      ],
+      "referenceCount": 1,
+      "referenceCollageUsed": false,
+      "noReferencesReason": null,
+      "actualModel": null,
+      "actualQuality": null,
+      "acceptance": "candidate_pending_user_review"
+    },
+    {
       "file": "animations/hero-02/front3q/enter/source/frame-01-v1.png",
       "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\enter\\source\\frame-01-v1.png",
       "generationRecord": "animations/hero-02/front3q/enter/source/frame-01-v1.png.generation.json",
@@ -9192,6 +9512,214 @@
         }
       ],
       "referenceCount": 3,
+      "referenceCollageUsed": false,
+      "noReferencesReason": null,
+      "actualModel": null,
+      "actualQuality": null,
+      "acceptance": "source_frame_for_user_accepted_2D_action_art"
+    },
+    {
+      "file": "animations/hero-02/front3q/victory/source/frame-01-v2.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-01-v2.png",
+      "generationRecord": "animations/hero-02/front3q/victory/source/frame-01-v2.png.generation.json",
+      "callId": null,
+      "prompt": "prompts/continuation-20261127/hero-02-victory/frame-01-realize-v2.txt",
+      "sha256": "81d3fcf538b0e9ddd7e674c09d50092b17a3ae8ca31c636e9233d662e58d9035",
+      "nativeCanvas": [
+        null,
+        null
+      ],
+      "references": [
+        {
+          "inputImageIndex": 1,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "projectPath": "art/characters/hero-02-master-v1.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "purpose": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+          "originalAbsolutePath": null
+        }
+      ],
+      "referenceCount": 1,
+      "referenceCollageUsed": false,
+      "noReferencesReason": null,
+      "actualModel": null,
+      "actualQuality": null,
+      "acceptance": "source_frame_for_user_accepted_2D_action_art"
+    },
+    {
+      "file": "animations/hero-02/front3q/victory/source/frame-02-v2.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-02-v2.png",
+      "generationRecord": "animations/hero-02/front3q/victory/source/frame-02-v2.png.generation.json",
+      "callId": null,
+      "prompt": "prompts/continuation-20261127/hero-02-victory/frame-02-smile-v2.txt",
+      "sha256": "421998c99ecb576359434b7ddf80ef7dcbb1926f24e9eac1cc6882b146c67b6b",
+      "nativeCanvas": [
+        null,
+        null
+      ],
+      "references": [
+        {
+          "inputImageIndex": 1,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "projectPath": "art/characters/hero-02-master-v1.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "purpose": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+          "originalAbsolutePath": null
+        },
+        {
+          "inputImageIndex": 2,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-01-v2.png",
+          "projectPath": "animations/hero-02/front3q/victory/source/frame-01-v2.png",
+          "sha256": "81d3fcf538b0e9ddd7e674c09d50092b17a3ae8ca31c636e9233d662e58d9035",
+          "purpose": "本次胜利第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+          "originalAbsolutePath": null
+        }
+      ],
+      "referenceCount": 2,
+      "referenceCollageUsed": false,
+      "noReferencesReason": null,
+      "actualModel": null,
+      "actualQuality": null,
+      "acceptance": "source_frame_for_user_accepted_2D_action_art"
+    },
+    {
+      "file": "animations/hero-02/front3q/victory/source/frame-03-v2.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-03-v2.png",
+      "generationRecord": "animations/hero-02/front3q/victory/source/frame-03-v2.png.generation.json",
+      "callId": null,
+      "prompt": "prompts/continuation-20261127/hero-02-victory/frame-03-lift-v2.txt",
+      "sha256": "1f265b0b6e44a80ed5954c8dcf524f238f042b35517c4570b0522823f55e6f6e",
+      "nativeCanvas": [
+        null,
+        null
+      ],
+      "references": [
+        {
+          "inputImageIndex": 1,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "projectPath": "art/characters/hero-02-master-v1.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "purpose": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+          "originalAbsolutePath": null
+        },
+        {
+          "inputImageIndex": 2,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-01-v2.png",
+          "projectPath": "animations/hero-02/front3q/victory/source/frame-01-v2.png",
+          "sha256": "81d3fcf538b0e9ddd7e674c09d50092b17a3ae8ca31c636e9233d662e58d9035",
+          "purpose": "本次胜利第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+          "originalAbsolutePath": null
+        }
+      ],
+      "referenceCount": 2,
+      "referenceCollageUsed": false,
+      "noReferencesReason": null,
+      "actualModel": null,
+      "actualQuality": null,
+      "acceptance": "source_frame_for_user_accepted_2D_action_art"
+    },
+    {
+      "file": "animations/hero-02/front3q/victory/source/frame-04-v2.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-04-v2.png",
+      "generationRecord": "animations/hero-02/front3q/victory/source/frame-04-v2.png.generation.json",
+      "callId": null,
+      "prompt": "prompts/continuation-20261127/hero-02-victory/frame-04-cheer-v2.txt",
+      "sha256": "d65f565d330f5a0a59515b9b74435d09c6c79f0c118c68df9d6dfe5b3c38f460",
+      "nativeCanvas": [
+        null,
+        null
+      ],
+      "references": [
+        {
+          "inputImageIndex": 1,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "projectPath": "art/characters/hero-02-master-v1.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "purpose": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+          "originalAbsolutePath": null
+        },
+        {
+          "inputImageIndex": 2,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-01-v2.png",
+          "projectPath": "animations/hero-02/front3q/victory/source/frame-01-v2.png",
+          "sha256": "81d3fcf538b0e9ddd7e674c09d50092b17a3ae8ca31c636e9233d662e58d9035",
+          "purpose": "本次胜利第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+          "originalAbsolutePath": null
+        }
+      ],
+      "referenceCount": 2,
+      "referenceCollageUsed": false,
+      "noReferencesReason": null,
+      "actualModel": null,
+      "actualQuality": null,
+      "acceptance": "source_frame_for_user_accepted_2D_action_art"
+    },
+    {
+      "file": "animations/hero-02/front3q/victory/source/frame-05-v2.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-05-v2.png",
+      "generationRecord": "animations/hero-02/front3q/victory/source/frame-05-v2.png.generation.json",
+      "callId": null,
+      "prompt": "prompts/continuation-20261127/hero-02-victory/frame-05-salute-v2.txt",
+      "sha256": "da9912b33e848ed9f4de8adc4a559a4701095556ea5c413cded163e817ae602c",
+      "nativeCanvas": [
+        null,
+        null
+      ],
+      "references": [
+        {
+          "inputImageIndex": 1,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "projectPath": "art/characters/hero-02-master-v1.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "purpose": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+          "originalAbsolutePath": null
+        },
+        {
+          "inputImageIndex": 2,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-01-v2.png",
+          "projectPath": "animations/hero-02/front3q/victory/source/frame-01-v2.png",
+          "sha256": "81d3fcf538b0e9ddd7e674c09d50092b17a3ae8ca31c636e9233d662e58d9035",
+          "purpose": "本次胜利第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+          "originalAbsolutePath": null
+        }
+      ],
+      "referenceCount": 2,
+      "referenceCollageUsed": false,
+      "noReferencesReason": null,
+      "actualModel": null,
+      "actualQuality": null,
+      "acceptance": "source_frame_for_user_accepted_2D_action_art"
+    },
+    {
+      "file": "animations/hero-02/front3q/victory/source/frame-06-v2.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-06-v2.png",
+      "generationRecord": "animations/hero-02/front3q/victory/source/frame-06-v2.png.generation.json",
+      "callId": null,
+      "prompt": "prompts/continuation-20261127/hero-02-victory/frame-06-happy_hold-v2.txt",
+      "sha256": "43b196509d3eb2632f5d75b44392108ad23ff763f4857ea74dc3c40a98ea82a8",
+      "nativeCanvas": [
+        null,
+        null
+      ],
+      "references": [
+        {
+          "inputImageIndex": 1,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+          "projectPath": "art/characters/hero-02-master-v1.png",
+          "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+          "purpose": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+          "originalAbsolutePath": null
+        },
+        {
+          "inputImageIndex": 2,
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\victory\\source\\frame-01-v2.png",
+          "projectPath": "animations/hero-02/front3q/victory/source/frame-01-v2.png",
+          "sha256": "81d3fcf538b0e9ddd7e674c09d50092b17a3ae8ca31c636e9233d662e58d9035",
+          "purpose": "本次胜利第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势",
+          "originalAbsolutePath": null
+        }
+      ],
+      "referenceCount": 2,
       "referenceCollageUsed": false,
       "noReferencesReason": null,
       "actualModel": null,
@@ -9904,7 +10432,7 @@
     }
   ],
   "errors": [],
-  "count": 205,
+  "count": 217,
   "scope": "Actual generation inputs only; composed previews and source frames are linked through processing records.",
   "referenceCollagesUsed": false,
   "userVisualReviewStatus": "pending"

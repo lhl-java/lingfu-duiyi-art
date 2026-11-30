@@ -1114,6 +1114,70 @@
 - 参考 3：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — user-mandated primary Daoist Q-version hand-painted color/material and rounded cloud finish only
 - 参考 4：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — user-mandated primary Daoist Q-version refined gold/jade/ivory rendering only
 
+## art/scenes/sources/board-01-foreground-v1-native.png
+
+来源：`art/scenes/sources/board-01-foreground-v1-native.png.generation.json`；提示词：`prompts/continuation-20261127/board-01-foreground-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\scenes\sources\board-01-table-v1-native.png` — Actual generated new board01 tabletop native1672x941 CANDIDATE before 1:1 export padding: exact same native framing/camera for registering the independent layer; not accepted.
+- 参考 2：`E:\work\lingfu-duiyi-art\art\scenes\board-01-background-v2.png` — Existing board01 courtyard layout/camera/environment CANDIDATE only; native1672x941 RGB, NOT accepted and below requested1920x1080 background minimum.
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\board01-layers-20261129\mail-ui.png` — Current user-specified mail UI: accepted Daoist jade green/ivory/warm gold color/material and hand-painted finish only; never copy UI, text, characters.
+  原始指定来源：`F:\work\image\designs\mail-ui-v1\01-mail-event.png`（本项目副本作为实际图像输入）。
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\board01-layers-20261129\team-ui.png` — Current user-specified team UI: rounded Daoist gold-cloud carving, jade/ivory materials and clean hand-painted edges only; no UI controls or text.
+  原始指定来源：`F:\work\image\designs\team-ui-v2\team-ui-v2.png`（本项目副本作为实际图像输入）。
+- 参考 5：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\world-map-style.png` — User world map reference: calm environment greens, rounded architecture, hand-painted light and coherent map brushwork only; no map geometry, labels or symbols.
+  原始指定来源：`F:\work\image\designs\world-map-original-20260925\world-map-original.png`（本项目副本作为实际图像输入）。
+
+## art/scenes/sources/board-01-foreground-v2-native.png
+
+来源：`art/scenes/sources/board-01-foreground-v2-native.png.generation.json`；提示词：`prompts/continuation-20261127/board-01-foreground-v3.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\scenes\sources\board-01-foreground-v1-native.png` — Actual generated foreground v1 edit target: preserve style and two accents, repair native clipped leaf/branch contours and add complete transparent margin.
+- 参考 2：`E:\work\lingfu-duiyi-art\art\scenes\sources\board-01-table-v1-native.png` — Actual native tabletop CANDIDATE for fixed registration/camera/framing; do not redraw.
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\board01-layers-20261129\mail-ui.png` — Current F user mail snapshot: Daoist jade/ivory/gold material and edge finish only, no text/UI/people.
+  原始指定来源：`F:\work\image\designs\mail-ui-v1\01-mail-event.png`（本项目副本作为实际图像输入）。
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\board01-layers-20261129\team-ui.png` — Current F user team snapshot: rounded Daoist craft and restrained gold/ivory finish only, no text/UI/people.
+  原始指定来源：`F:\work\image\designs\team-ui-v2\team-ui-v2.png`（本项目副本作为实际图像输入）。
+- 参考 5：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\world-map-style.png` — User map reference environment jade greens, soft daylight and hand-painted brushwork only, no map labels/layout.
+  原始指定来源：`F:\work\image\designs\world-map-original-20260925\world-map-original.png`（本项目副本作为实际图像输入）。
+
+## art/scenes/sources/board-01-foreground-v3-native.png
+
+来源：`art/scenes/sources/board-01-foreground-v3-native.png.generation.json`；提示词：`prompts/continuation-20261127/board-01-foreground-v4.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\scenes\sources\board-01-foreground-v2-native.png` — Actual native foreground-v2 edit target: preserve existing complete accents; locally shorten/redirect only measured lower-right leaf tip intruding into unchanged gameplay clearance.
+- 参考 2：`E:\work\lingfu-duiyi-art\art\scenes\sources\board-01-table-v1-native.png` — Actual native tabletop CANDIDATE for fixed registration/camera/framing; do not redraw.
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\board01-layers-20261129\mail-ui.png` — Current F user mail snapshot: Daoist jade/ivory/gold material and edge finish only, no text/UI/people.
+  原始指定来源：`F:\work\image\designs\mail-ui-v1\01-mail-event.png`（本项目副本作为实际图像输入）。
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\board01-layers-20261129\team-ui.png` — Current F user team snapshot: rounded Daoist craft and restrained gold/ivory finish only, no text/UI/people.
+  原始指定来源：`F:\work\image\designs\team-ui-v2\team-ui-v2.png`（本项目副本作为实际图像输入）。
+- 参考 5：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\world-map-style.png` — User map reference environment jade greens, soft daylight and hand-painted brushwork only, no map labels/layout.
+  原始指定来源：`F:\work\image\designs\world-map-original-20260925\world-map-original.png`（本项目副本作为实际图像输入）。
+
+## art/scenes/sources/board-01-props-v1-native.png
+
+来源：`art/scenes/sources/board-01-props-v1-native.png.generation.json`；提示词：`prompts/continuation-20261127/board-01-props-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\scenes\sources\board-01-table-v1-native.png` — Actual generated new board01 tabletop native1672x941 CANDIDATE before 1:1 export padding: exact same native framing/camera for registering the independent layer; not accepted.
+- 参考 2：`E:\work\lingfu-duiyi-art\art\scenes\board-01-background-v2.png` — Existing board01 courtyard layout/camera/environment CANDIDATE only; native1672x941 RGB, NOT accepted and below requested1920x1080 background minimum.
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\board01-layers-20261129\mail-ui.png` — Current user-specified mail UI: accepted Daoist jade green/ivory/warm gold color/material and hand-painted finish only; never copy UI, text, characters.
+  原始指定来源：`F:\work\image\designs\mail-ui-v1\01-mail-event.png`（本项目副本作为实际图像输入）。
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\board01-layers-20261129\team-ui.png` — Current user-specified team UI: rounded Daoist gold-cloud carving, jade/ivory materials and clean hand-painted edges only; no UI controls or text.
+  原始指定来源：`F:\work\image\designs\team-ui-v2\team-ui-v2.png`（本项目副本作为实际图像输入）。
+- 参考 5：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\world-map-style.png` — User world map reference: calm environment greens, rounded architecture, hand-painted light and coherent map brushwork only; no map geometry, labels or symbols.
+  原始指定来源：`F:\work\image\designs\world-map-original-20260925\world-map-original.png`（本项目副本作为实际图像输入）。
+
+## art/scenes/sources/board-01-table-v1-native.png
+
+来源：`art/scenes/sources/board-01-table-v1-native.png.generation.json`；提示词：`prompts/continuation-20261127/board-01-table-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\scenes\board-01-background-v2.png` — Existing board01 courtyard layout/camera/environment CANDIDATE only; native1672x941 RGB, NOT accepted and below requested1920x1080 background minimum.
+- 参考 2：`E:\work\lingfu-duiyi-art\references\art\board01-layers-20261129\mail-ui.png` — Current user-specified mail UI: accepted Daoist jade green/ivory/warm gold color/material and hand-painted finish only; never copy UI, text, characters.
+  原始指定来源：`F:\work\image\designs\mail-ui-v1\01-mail-event.png`（本项目副本作为实际图像输入）。
+- 参考 3：`E:\work\lingfu-duiyi-art\references\art\board01-layers-20261129\team-ui.png` — Current user-specified team UI: rounded Daoist gold-cloud carving, jade/ivory materials and clean hand-painted edges only; no UI controls or text.
+  原始指定来源：`F:\work\image\designs\team-ui-v2\team-ui-v2.png`（本项目副本作为实际图像输入）。
+- 参考 4：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\world-map-style.png` — User world map reference: calm environment greens, rounded architecture, hand-painted light and coherent map brushwork only; no map geometry, labels or symbols.
+  原始指定来源：`F:\work\image\designs\world-map-original-20260925\world-map-original.png`（本项目副本作为实际图像输入）。
+
 ## animations/collectible-f01-minion-02/front3q/hurt/source/frame-01-v1.png
 
 来源：`animations/collectible-f01-minion-02/front3q/hurt/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f01-minion-02-hurt-frame-01-v2.txt`。
@@ -1512,6 +1576,12 @@
 - 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi hand-painted palette/style only
 - 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi hand-painted palette/style only
 
+## animations/hero-02/front3q/defeat/source/frame-01-v2.png
+
+来源：`animations/hero-02/front3q/defeat/source/frame-01-v2.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-defeat/frame-01-startle-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-02-master-v1.png` — 已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧
+
 ## animations/hero-02/front3q/enter/source/frame-01-v1.png
 
 来源：`animations/hero-02/front3q/enter/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-enter/frame-01-approach-v1.txt`。
@@ -1629,6 +1699,47 @@
 - 参考 1：`E:\work\lingfu-duiyi-art\delivery\characters\hero-02\master.png` — accepted hero-02 identity, stable stance, body scale, equipment hand ownership and camera; not a hurt candidate
 - 参考 2：`E:\work\lingfu-duiyi-art\references\art\mail-ui.png` — primary Daoist chibi hand-painted palette/style only
 - 参考 3：`E:\work\lingfu-duiyi-art\references\art\team-ui.png` — primary Daoist chibi hand-painted palette/style only
+
+## animations/hero-02/front3q/victory/source/frame-01-v2.png
+
+来源：`animations/hero-02/front3q/victory/source/frame-01-v2.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-victory/frame-01-realize-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-02-master-v1.png` — 已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧
+
+## animations/hero-02/front3q/victory/source/frame-02-v2.png
+
+来源：`animations/hero-02/front3q/victory/source/frame-02-v2.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-victory/frame-02-smile-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-02-master-v1.png` — 已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\victory\source\frame-01-v2.png` — 本次胜利第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势
+
+## animations/hero-02/front3q/victory/source/frame-03-v2.png
+
+来源：`animations/hero-02/front3q/victory/source/frame-03-v2.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-victory/frame-03-lift-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-02-master-v1.png` — 已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\victory\source\frame-01-v2.png` — 本次胜利第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势
+
+## animations/hero-02/front3q/victory/source/frame-04-v2.png
+
+来源：`animations/hero-02/front3q/victory/source/frame-04-v2.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-victory/frame-04-cheer-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-02-master-v1.png` — 已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\victory\source\frame-01-v2.png` — 本次胜利第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势
+
+## animations/hero-02/front3q/victory/source/frame-05-v2.png
+
+来源：`animations/hero-02/front3q/victory/source/frame-05-v2.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-victory/frame-05-salute-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-02-master-v1.png` — 已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\victory\source\frame-01-v2.png` — 本次胜利第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势
+
+## animations/hero-02/front3q/victory/source/frame-06-v2.png
+
+来源：`animations/hero-02/front3q/victory/source/frame-06-v2.png.generation.json`；提示词：`prompts/continuation-20261127/hero-02-victory/frame-06-happy_hold-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\hero-02-master-v1.png` — 已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\hero-02\front3q\victory\source\frame-01-v2.png` — 本次胜利第1帧候选；仅约束镜头、角色实际尺寸、画布位置和服饰连续性，不继承姿势
 
 ## animations/hero-03/front3q/cast/source/frame-01-v1.png
 

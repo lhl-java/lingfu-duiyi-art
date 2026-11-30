@@ -72,7 +72,23 @@ def check_animation(entry):
                     if source.mode != 'RGBA' or formal.mode != 'RGBA' or formal.getchannel('A').getextrema()[0] != 0:
                         raise ValueError('Static transparent candidate requires RGBA and true clear alpha')
                 if processing.get('upscaled') is not False:
-                    raise ValueError('Static candidate must explicitly record no native upscaling')
+                    if (processing.get('scale') != [1, 1]
+                            or processing.get('operation') != 'native_rgba_weak_alpha_cleanup_and_centered_1to1_transparent_padding'):
+                        raise ValueError('Static candidate must explicitly record no native upscaling')
+                    # Board-layer records declare the exact unit scale and
+                    # padding operation instead of a duplicate boolean. Verify
+                    # every output pixel, including the explicit weak-alpha finish.
+                    with Image.open(within(processing['source'])) as source, Image.open(within(entry['file'])) as formal:
+                        expected_source = source.copy()
+                        threshold = processing.get('weakAlphaThreshold', 0)
+                        if threshold:
+                            if threshold != 8:
+                                raise ValueError('Unknown board alpha finishing threshold')
+                            expected_source.putalpha(expected_source.getchannel('A').point(lambda p: 0 if p <= threshold else p))
+                        expected = Image.new('RGBA', tuple(processing['canvas']))
+                        expected.paste(expected_source, tuple(processing['offset']))
+                        if expected.tobytes() != formal.tobytes():
+                            raise ValueError('Board native pixels/padding differ from the explicit transform')
         return dict(id=entry.get("id"), scope="static_or_partial_media_only", animationChecked=False)
     if sha(name) != entry["animationSha256"]:
         raise ValueError(f"Animation manifest changed: {name}")

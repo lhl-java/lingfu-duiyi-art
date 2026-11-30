@@ -1,10 +1,10 @@
 # 剩余静态美术及接续工作
 
-核对时间：2026-11-30T06:08:47.445334+00:00。项目：`E:\work\lingfu-duiyi-art`。
+核对时间：2026-11-30T07:00:18.023389+00:00。项目：`E:\work\lingfu-duiyi-art`。
 
 这是盘上清单、生成记录、图片尺寸和UI加工依赖的静态快照；没有生成/编辑图片，没有改变验收或共享清单。清单统计仍是建议首发范围，游戏源码和Unity接入未验证。
 
-剩余 **63行 / 115个静态用途**；动作独立计为 **13/456**，尚余443项。
+剩余 **63行 / 115个静态用途**；动作独立计为 **14/456**，尚余442项。
 
 |类别|未验收用途|
 |---|---:|
@@ -21,7 +21,7 @@
 
 `existing_art_needs_adoption`是已有通过素材尚未在加工记录中确认使用当前文件；`embedded_art_pending_screen_user_review`是已嵌入当前素材但整屏用户审查仍待完成。两类均不能通过素材存在自动验收。
 
-6行的已记录原生来源不足目标。正式目标文件不存在的未验收用途：39；连已记录来源/实际图都不存在：24。残留正式文件和候选图不等于当前验收完成。
+9行的已记录原生来源不足目标。正式目标文件不存在的未验收用途：39；连已记录来源/实际图都不存在：21。残留正式文件和候选图不等于当前验收完成。
 
 ## 可独立开工顺序
 
@@ -30,7 +30,7 @@
 3. 独立展示背景可并行：scene-03关联7个UI状态、scene-06关联6个、scene-01关联5个、scene-05关联4个、scene-02关联3个；每张均1920×1080原生，不烘焙动态文案。
 4. 教学路线：scene-04加lesson-prop-01四状态及其他5个道具用途，共1张底图+9个道具用途，关联教学地图3状态。各PNG保持独立，节点/路径/锁印/完成印/光环/奖励箱分别检查。
 5. 其余五棋盘可按包独立制作：每包background/table/foreground/props共4层，保持一致槽位；现有5张背景均需原生尺寸补足。
-6. 未过母图（若仍列在下表）由当前负责者继续修复；静态通过后再解锁该实体动作。全体443项剩余动作另按action-contract执行，不包含在115个静态用途内。
+6. 未过母图（若仍列在下表）由当前负责者继续修复；静态通过后再解锁该实体动作。全体442项剩余动作另按action-contract执行，不包含在115个静态用途内。
 
 ## UI依赖影响（按实际表）
 
@@ -132,9 +132,9 @@
 |ui-048 · 新手引导|completed|[1920, 1080] / False|processed / in_review|`E:\work\lingfu-duiyi-art\delivery\ui\screens\tutorial--completed.png` (存在)|`E:\work\lingfu-duiyi-art\delivery\ui\screens\tutorial--completed.png` (存在)|blocked_by_native_asset|
 |ui-048 · 新手引导|skip_confirm|[1920, 1080] / False|processed / in_review|`E:\work\lingfu-duiyi-art\delivery\ui\screens\tutorial--skip_confirm.png` (存在)|`E:\work\lingfu-duiyi-art\delivery\ui\screens\tutorial--skip_confirm.png` (存在)|blocked_by_native_asset|
 |board-01-background · 天游道院远景背景|default|[1920, 1080] / False|generated / pending_native_resolution_and_layers|`E:\work\lingfu-duiyi-art\delivery\scenes\board-01\background.png` (缺失)|`E:\work\lingfu-duiyi-art\art\scenes\board-01-background-v1.png` (存在)|native_resolution_and_layer_review|
-|board-01-table · 天游道院对战桌面|default|[1920, 1080] / True|not_started / not_reviewed|`E:\work\lingfu-duiyi-art\delivery\scenes\board-01\table.png` (缺失)|`未记录` (缺失/未记录)|not_produced|
-|board-01-foreground · 天游道院前景遮挡|default|[1920, 1080] / True|not_started / not_reviewed|`E:\work\lingfu-duiyi-art\delivery\scenes\board-01\foreground.png` (缺失)|`未记录` (缺失/未记录)|not_produced|
-|board-01-props · 天游道院交互装饰|default|[1920, 1080] / True|not_started / not_reviewed|`E:\work\lingfu-duiyi-art\delivery\scenes\board-01\props.png` (缺失)|`未记录` (缺失/未记录)|not_produced|
+|board-01-table · 天游道院对战桌面|default|[1920, 1080] / True|processed / in_review|`E:\work\lingfu-duiyi-art\delivery\scenes\board-01\table.png` (缺失)|`E:\work\lingfu-duiyi-art\art\scenes\board-01-table-v1.png` (存在)|native_resolution_and_layer_review|
+|board-01-foreground · 天游道院前景遮挡|default|[1920, 1080] / True|processed / in_review|`E:\work\lingfu-duiyi-art\delivery\scenes\board-01\foreground.png` (缺失)|`E:\work\lingfu-duiyi-art\art\scenes\board-01-foreground-v3.png` (存在)|native_resolution_and_layer_review|
+|board-01-props · 天游道院交互装饰|default|[1920, 1080] / True|processed / in_review|`E:\work\lingfu-duiyi-art\delivery\scenes\board-01\props.png` (缺失)|`E:\work\lingfu-duiyi-art\art\scenes\board-01-props-v1.png` (存在)|native_resolution_and_layer_review|
 |board-02-background · 桃溪渡远景背景|default|[1920, 1080] / False|generated / pending_native_resolution_and_layers|`E:\work\lingfu-duiyi-art\delivery\scenes\board-02\background.png` (缺失)|`E:\work\lingfu-duiyi-art\art\scenes\board-02-background-v1.png` (存在)|native_resolution_and_layer_review|
 |board-02-table · 桃溪渡对战桌面|default|[1920, 1080] / True|not_started / not_reviewed|`E:\work\lingfu-duiyi-art\delivery\scenes\board-02\table.png` (缺失)|`未记录` (缺失/未记录)|not_produced|
 |board-02-foreground · 桃溪渡前景遮挡|default|[1920, 1080] / True|not_started / not_reviewed|`E:\work\lingfu-duiyi-art\delivery\scenes\board-02\foreground.png` (缺失)|`未记录` (缺失/未记录)|not_produced|

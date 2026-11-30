@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30T06:08:24.143883+00:00",
+  "checkedAt": "2026-11-30T06:59:30.307270+00:00",
   "resourceRows": 487,
   "requiredVariants": 763,
   "byCategory": {
@@ -64,7 +64,7 @@
       "requiredVariants": 24,
       "acceptedRows": 0,
       "acceptedVariants": 0,
-      "observedVariantFiles": 6
+      "observedVariantFiles": 9
     },
     "scene-background": {
       "rows": 6,
@@ -9302,14 +9302,14 @@
       "name": "天游道院对战桌面",
       "category": "board-layer",
       "state": "default",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "expectedFile": "delivery/scenes/board-01/table.png",
-      "actualFile": null,
+      "actualFile": "art/scenes/board-01-table-v1.png",
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
+        "原生分层尺寸仍不足1920×1080；透明补边不是原生补足",
+        "前景净空、明暗色边、摆件比例和叠层仍需检查；具体FAIL保留在QA",
+        "完整棋盘、背景原生尺寸和Unity接入尚未验收"
       ]
     },
     {
@@ -9318,14 +9318,14 @@
       "name": "天游道院前景遮挡",
       "category": "board-layer",
       "state": "default",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "expectedFile": "delivery/scenes/board-01/foreground.png",
-      "actualFile": null,
+      "actualFile": "art/scenes/board-01-foreground-v3.png",
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
+        "原生分层尺寸仍不足1920×1080；透明补边不是原生补足",
+        "前景净空、明暗色边、摆件比例和叠层仍需检查；具体FAIL保留在QA",
+        "完整棋盘、背景原生尺寸和Unity接入尚未验收"
       ]
     },
     {
@@ -9334,14 +9334,14 @@
       "name": "天游道院交互装饰",
       "category": "board-layer",
       "state": "default",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "expectedFile": "delivery/scenes/board-01/props.png",
-      "actualFile": null,
+      "actualFile": "art/scenes/board-01-props-v1.png",
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
+        "原生分层尺寸仍不足1920×1080；透明补边不是原生补足",
+        "前景净空、明暗色边、摆件比例和叠层仍需检查；具体FAIL保留在QA",
+        "完整棋盘、背景原生尺寸和Unity接入尚未验收"
       ]
     },
     {
@@ -10063,7 +10063,7 @@
   "unityValidated": false,
   "note": "Use-case counts include aliases/derived outputs and do not equal native model images. File/metadata audit is not new visual approval.",
   "incrementalRefresh": {
-    "at": "2026-11-30T06:08:24.143883+00:00",
+    "at": "2026-11-30T06:59:30.307270+00:00",
     "unchangedAcceptedChecksReused": 648,
     "newlyCheckedVariantIds": [],
     "scope": "File metadata consistency only; per-asset visual warnings and limitations remain in referenced QA."
