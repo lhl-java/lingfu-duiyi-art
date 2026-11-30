@@ -1,0 +1,443 @@
+{
+  "entityId": "hero-03",
+  "entityName": "胡百草",
+  "actionId": "cast",
+  "contractActionId": "anim-hero-03-portrait-cast",
+  "view": "front3q",
+  "presentation": "full_body_direct_2d_keyframe_candidate",
+  "motionSource": "direct_ai_drawn_2d_keyframes",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "exportCanvasSize": [
+    1344,
+    1344
+  ],
+  "coordinateOrigin": "top-left",
+  "units": "pixels",
+  "anchorTopLeft": [
+    645,
+    1250
+  ],
+  "pivotNormalizedBottomLeft": [
+    0.4799107142857143,
+    0.06994047619047616
+  ],
+  "registrationObservation": "qa/continuation-20261127/hero-03-cast-registration.json",
+  "frameCount": 6,
+  "durationsMs": [
+    100,
+    120,
+    100,
+    90,
+    140,
+    170
+  ],
+  "totalDurationMs": 720,
+  "loop": false,
+  "timingMode": "variable_integer_frame_durations",
+  "events": [
+    {
+      "name": "custom:cast",
+      "atMs": 320
+    }
+  ],
+  "eventNote": "Action events follow the recorded design contract; body motion only, projectile and FX separate.",
+  "frames": [
+    {
+      "frameIndex": 0,
+      "file": "frames/frame-00.png",
+      "sha256": "72724a1e56e59ed6734d0b4c91efc327fbbf15ff81a3df337d8be0d05b0b9b5c",
+      "phase": "prepare",
+      "durationMs": 100,
+      "startMs": 0,
+      "atlasRectTopLeft": [
+        8,
+        8,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        8,
+        1384,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-03/front3q/cast/source/frame-01-v1.png",
+        "sha256": "183e87dc4ff82f2842815564dd29498f55b82e7ccd21534cd8edd6c58993a7c0",
+        "generationRecord": "animations/hero-03/front3q/cast/source/frame-01-v1.png.generation.json",
+        "generationRecordSha256": "512ead1fca8247c2c95a0e72ef3f4881cd57d4daedc187947d023baeb29812a2",
+        "phase": "prepare",
+        "visibleAlphaAbove8BBox": [
+          215,
+          8,
+          1035,
+          1231
+        ],
+        "visibleMarginsLTRBPixels": [
+          215,
+          8,
+          219,
+          23
+        ],
+        "alphaCleanupChangedPixelCount": 23551
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "anchorTopLeft": [
+          645,
+          1250
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.4799107142857143,
+          0.06994047619047616
+        ]
+      }
+    },
+    {
+      "frameIndex": 1,
+      "file": "frames/frame-01.png",
+      "sha256": "843b678f9324a21c145f30cb19a1204a1afd57923b6202bb426817979d0b1ace",
+      "phase": "gather",
+      "durationMs": 120,
+      "startMs": 100,
+      "atlasRectTopLeft": [
+        1368,
+        8,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        1368,
+        1384,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-03/front3q/cast/source/frame-02-v1.png",
+        "sha256": "00a6a22854c996c35212413691b0e4778ba424b5f76bdf66a2b54e7a555fad02",
+        "generationRecord": "animations/hero-03/front3q/cast/source/frame-02-v1.png.generation.json",
+        "generationRecordSha256": "100df9716dfd5024eb70ddaebd7e2a5560cd5f81b1aa59bbc25c3e834d130117",
+        "phase": "gather",
+        "visibleAlphaAbove8BBox": [
+          159,
+          14,
+          1060,
+          1216
+        ],
+        "visibleMarginsLTRBPixels": [
+          159,
+          14,
+          194,
+          38
+        ],
+        "alphaCleanupChangedPixelCount": 32449
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "anchorTopLeft": [
+          645,
+          1250
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.4799107142857143,
+          0.06994047619047616
+        ]
+      }
+    },
+    {
+      "frameIndex": 2,
+      "file": "frames/frame-02.png",
+      "sha256": "08fb23909d9bc4399efd11df31d2579d08ea3225e4efb061a8821120c2201af8",
+      "phase": "intensify",
+      "durationMs": 100,
+      "startMs": 220,
+      "atlasRectTopLeft": [
+        2728,
+        8,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        2728,
+        1384,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-03/front3q/cast/source/frame-03-v1.png",
+        "sha256": "c9b845ebdfb689151407b4694f4516d8088c492d3aa9e4bf6d20f4866583aa8a",
+        "generationRecord": "animations/hero-03/front3q/cast/source/frame-03-v1.png.generation.json",
+        "generationRecordSha256": "bbfcf13f52501aff1bc68c3bc1644dd1fe6ceb6146f9b8ec8bd8398e144c7e65",
+        "phase": "intensify",
+        "visibleAlphaAbove8BBox": [
+          140,
+          12,
+          1099,
+          1220
+        ],
+        "visibleMarginsLTRBPixels": [
+          140,
+          12,
+          155,
+          34
+        ],
+        "alphaCleanupChangedPixelCount": 33498
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "anchorTopLeft": [
+          645,
+          1250
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.4799107142857143,
+          0.06994047619047616
+        ]
+      }
+    },
+    {
+      "frameIndex": 3,
+      "file": "frames/frame-03.png",
+      "sha256": "83c5b4497b3ae06e740cb5cf329d00a76d3c9ea4a9c808495708c3d48ec7600f",
+      "phase": "release",
+      "durationMs": 90,
+      "startMs": 320,
+      "atlasRectTopLeft": [
+        8,
+        1368,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        8,
+        24,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-03/front3q/cast/source/frame-04-v1.png",
+        "sha256": "3e034ecb27b9ed40b8ca0ca077087c4f0ea27e9420e2e1d68aa834d107746a8b",
+        "generationRecord": "animations/hero-03/front3q/cast/source/frame-04-v1.png.generation.json",
+        "generationRecordSha256": "de9987497088a14da8d59f80ac4883f605feabc33e1a3fc1fa66f90087776f43",
+        "phase": "release",
+        "visibleAlphaAbove8BBox": [
+          109,
+          12,
+          1103,
+          1221
+        ],
+        "visibleMarginsLTRBPixels": [
+          109,
+          12,
+          151,
+          33
+        ],
+        "alphaCleanupChangedPixelCount": 39380
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "anchorTopLeft": [
+          645,
+          1250
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.4799107142857143,
+          0.06994047619047616
+        ]
+      }
+    },
+    {
+      "frameIndex": 4,
+      "file": "frames/frame-04.png",
+      "sha256": "d725252a5c20cff413658c0860d017bcec4d4d028f2b9d77b0d9c06344021b93",
+      "phase": "follow",
+      "durationMs": 140,
+      "startMs": 410,
+      "atlasRectTopLeft": [
+        1368,
+        1368,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        1368,
+        24,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-03/front3q/cast/source/frame-05-v1.png",
+        "sha256": "7bf90f82c8f12746716a58b88ae788a852f0aab72a1d6783bb822c5051a30e43",
+        "generationRecord": "animations/hero-03/front3q/cast/source/frame-05-v1.png.generation.json",
+        "generationRecordSha256": "0100a02df77c0b4ed202f2f0ce77e7ce0f307de43b4984f195ef698f1cd0fd3e",
+        "phase": "follow",
+        "visibleAlphaAbove8BBox": [
+          162,
+          13,
+          1112,
+          1220
+        ],
+        "visibleMarginsLTRBPixels": [
+          162,
+          13,
+          142,
+          34
+        ],
+        "alphaCleanupChangedPixelCount": 56001
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "anchorTopLeft": [
+          645,
+          1250
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.4799107142857143,
+          0.06994047619047616
+        ]
+      }
+    },
+    {
+      "frameIndex": 5,
+      "file": "frames/frame-05.png",
+      "sha256": "fdc052bc7957cf7813d8957744d613be1b656ad99eeb35241ce007d9e2d6d765",
+      "phase": "settle",
+      "durationMs": 170,
+      "startMs": 550,
+      "atlasRectTopLeft": [
+        2728,
+        1368,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        2728,
+        24,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-03/front3q/cast/source/frame-06-v1.png",
+        "sha256": "f25780d0b591e8de45860dc2a516feb08b05c53d603ad57db9677a8290feb871",
+        "generationRecord": "animations/hero-03/front3q/cast/source/frame-06-v1.png.generation.json",
+        "generationRecordSha256": "fb6f450c7853992834058b899640fd5856c0217e017adb7d1f033f3b95b19b48",
+        "phase": "settle",
+        "visibleAlphaAbove8BBox": [
+          200,
+          20,
+          1035,
+          1217
+        ],
+        "visibleMarginsLTRBPixels": [
+          200,
+          20,
+          219,
+          37
+        ],
+        "alphaCleanupChangedPixelCount": 40947
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "anchorTopLeft": [
+          645,
+          1250
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.4799107142857143,
+          0.06994047619047616
+        ]
+      }
+    }
+  ],
+  "atlas": "atlas.png",
+  "sliceMap": "atlas.json",
+  "approvedMaster": {
+    "file": "delivery/characters/hero-03/master.png",
+    "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa"
+  },
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "warnings": [
+    "Frame1: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Frame1: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+    "Frame2: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Frame2: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+    "Frame3: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Frame3: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+    "Frame4: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Frame4: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+    "Frame5: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    "Frame5: nonzero native alpha touches an edge; visible alpha above8 stays inside. Raw source retained; delivery clears alpha<=8 only.",
+    "Frame6: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+    {
+      "id": "manual_root_pending_user_review",
+      "detail": "Root[645,1250] is a manual hero03 support suggestion; native sole locations vary between independently drawn frames. User actual-speed review and Unity validation remain pending."
+    },
+    {
+      "id": "independent_drawing_detail_and_loop_pending",
+      "detail": "Face, hair, prop ornament and cloth can vary between independently drawn poses. Inspect loop seam and the recorded unaligned foot differences at actual speed before adopting."
+    },
+    {
+      "id": "native_cast_stance_spread_visible",
+      "detail": "Observed intensify/release viewer-left sole near x340/335 versus master410; viewer-right near815/805 versus master785. Native stance expands around65-75px on the left during the generated coiling/release. No per-frame alignment hides this change; inspect support sliding and stance continuity at actual speed before adopting."
+    },
+    {
+      "id": "cast_expression_variation_visible",
+      "detail": "Gather/intensify/release/follow drawings use an open-mouth smile despite the written closed/firm mouth target. Identity and hand ownership are retained; expression continuity remains a visual-review item."
+    },
+    "Atlas uses fixed untrimmed frames and16px gaps without edge extrusion; Unity filtering/compression remains unverified."
+  ],
+  "qaRecord": "qa/continuation-20261127/hero-03-cast-candidate.json"
+}
