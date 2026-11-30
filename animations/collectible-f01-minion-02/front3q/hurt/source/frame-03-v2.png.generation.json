@@ -1,0 +1,80 @@
+{
+  "file": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v2.png",
+  "sha256": "081e37b130a1ccdf329ca747ef9efd25a7bb4f3a38f8546464a70a8e87a0407b",
+  "width": 1254,
+  "height": 1254,
+  "format": "PNG",
+  "mode": "RGBA",
+  "imageMetadataKeys": [],
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "fullyTransparentPixels": 547376,
+    "bbox": [
+      0,
+      0,
+      1238,
+      1254
+    ],
+    "visibleAbove8BBox": [
+      111,
+      0,
+      1146,
+      1245
+    ]
+  },
+  "colorEncoding": {
+    "iccPresent": false,
+    "sRGBChunkPresent": false,
+    "verified": false
+  },
+  "recordedAt": "2026-11-30T05:06:50.136484+00:00",
+  "generatedAt": "2026-11-30T05:03:43.521631+00:00",
+  "generatedAtEvidence": "host_file_creation_time_not_service_timestamp",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "art_source": "host_image",
+  "callId": "exec-e8ec7720-7960-4293-a41f-ca971905f23e",
+  "actualModel": null,
+  "actualQuality": null,
+  "prompt": "prompts/continuation-20261127/collectible-f01-minion-02-hurt-frame-03-v2.txt",
+  "promptSha256": "f1dc4bde8cdcdf02a5afd62f4b9b2555474429f9e90bc9e98954481c39e6168a",
+  "references": [
+    {
+      "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-03-v1.png",
+      "sha256": "c34a608e3cc7fbb7067e41b04af0fe50fb070c26cc1b61138856daf38dd9020c",
+      "role": "actual unaccepted haze-bearing frame3 edit target",
+      "inputImageIndex": 1,
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true
+    },
+    {
+      "path": "art/characters/collectible-f01-minion-02-master-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+      "sha256": "5b7ebb92755cebaf6bbe7a7bd38fe6daed5bb1e5c752e0ec069f3f30c94024f0",
+      "role": "exact user-approved native identity and clean material/transparency reference",
+      "inputImageIndex": 2,
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true
+    }
+  ],
+  "submittedParameters": {
+    "prompt": "Edit input1, the actual independently drawn hurt frame3 candidate. Remove ALL white/gray fog, glow, matte, background haze and aura behind and around the figure, including the large pale area above the head and between ponytail, sleeves, torso and legs. Output a clean isolated full-body figure on real transparent RGBA. Preserve this frame3 pose, facial expression, sword, fingers, costume details, subject position and scale exactly; do not alter anatomy or invent motion. Input2 is the exact user-approved native identity master for the same character and clean transparency/material guidance. Keep all translucent antialiasing on the actual hair, ribbons and clothing edges; remove only extraneous background haze. Keep every boot and blade tip fully within native1254x1254 canvas. One complete character, no text, floor, shadow, particles, smoke, rays, glow or background. This is a real image edit of frame3, not a new action and not a mirror. Preserve hand ownership: both hands on one sword hilt at viewer-right, blade diagonal toward viewer-left.\n",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-03-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png"
+    ],
+    "transparent_background": true
+  },
+  "originalGeneratedFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a1ce02-2be3-75b3-8d63-064587a3876d\\exec-e8ec7720-7960-4293-a41f-ca971905f23e.png",
+  "frame": 3,
+  "phase": "brace",
+  "entityId": "collectible-f01-minion-02",
+  "actionId": "hurt",
+  "acceptance": "needs_revision",
+  "userVisualReviewRequired": true,
+  "visualIssue": "Actual AI edit returned but visible pale background haze remains; not selected for action package."
+}
