@@ -1,10 +1,27 @@
-[
-  {
-    "path": "art/characters/collectible-f01-minion-02-master-v1.png",
-    "role": "exact approved identity and outfit/sword hand ownership authority"
-  },
-  {
-    "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-01-v1.png",
-    "role": "actual hurt-frame1 candidate for baseline scale, pose continuity and registration; unaccepted"
-  }
-]
+{
+  "file": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-02-v1.png",
+  "prompt": "prompts/continuation-20261127/collectible-f01-minion-02-hurt-frame-02-v1.txt",
+  "references": [
+    {
+      "path": "art/characters/collectible-f01-minion-02-master-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-02-master-v1.png",
+      "sha256": "5b7ebb92755cebaf6bbe7a7bd38fe6daed5bb1e5c752e0ec069f3f30c94024f0",
+      "role": "exact user-approved native identity master; Daoist chibi proportions, clothing, one sword, hand ownership and camera",
+      "inputImageIndex": 1,
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "observationEvidence": "Actual root view_image in current turn preceded the successful built-in imagegen call; no service timestamp is inferred."
+    },
+    {
+      "path": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-01-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-02\\front3q\\hurt\\source\\frame-01-v1.png",
+      "sha256": "8f7305577417561ab264ce1b51a74a618b756205ce6af95ab6090b7e202a0605",
+      "role": "actual hurt frame1 candidate for registration and anatomy continuity; approved native master remains identity authority",
+      "inputImageIndex": 2,
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "observationEvidence": "Root explicitly supplied the observed inputs flag after the real view_image and imagegen calls."
+    }
+  ],
+  "referenceCollageUsed": false
+}

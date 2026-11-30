@@ -1,10 +1,10 @@
 # 剩余静态美术及接续工作
 
-核对时间：2026-11-29T06:05:10.744438+00:00。项目：`E:\work\lingfu-duiyi-art`。
+核对时间：2026-11-30T06:08:47.445334+00:00。项目：`E:\work\lingfu-duiyi-art`。
 
 这是盘上清单、生成记录、图片尺寸和UI加工依赖的静态快照；没有生成/编辑图片，没有改变验收或共享清单。清单统计仍是建议首发范围，游戏源码和Unity接入未验证。
 
-剩余 **54行 / 106个静态用途**；动作独立计为 **11/411**，尚余400项。
+剩余 **63行 / 115个静态用途**；动作独立计为 **13/456**，尚余443项。
 
 |类别|未验收用途|
 |---|---:|
@@ -12,6 +12,7 @@
 |board-layer|24|
 |scene-background|6|
 |map-prop|9|
+|character-master|9|
 
 |UI接续性质|状态数|
 |---|---:|
@@ -20,7 +21,7 @@
 
 `existing_art_needs_adoption`是已有通过素材尚未在加工记录中确认使用当前文件；`embedded_art_pending_screen_user_review`是已嵌入当前素材但整屏用户审查仍待完成。两类均不能通过素材存在自动验收。
 
-6行的已记录原生来源不足目标。正式目标文件不存在的未验收用途：39；连已记录来源/实际图都不存在：33。残留正式文件和候选图不等于当前验收完成。
+6行的已记录原生来源不足目标。正式目标文件不存在的未验收用途：39；连已记录来源/实际图都不存在：24。残留正式文件和候选图不等于当前验收完成。
 
 ## 可独立开工顺序
 
@@ -29,7 +30,7 @@
 3. 独立展示背景可并行：scene-03关联7个UI状态、scene-06关联6个、scene-01关联5个、scene-05关联4个、scene-02关联3个；每张均1920×1080原生，不烘焙动态文案。
 4. 教学路线：scene-04加lesson-prop-01四状态及其他5个道具用途，共1张底图+9个道具用途，关联教学地图3状态。各PNG保持独立，节点/路径/锁印/完成印/光环/奖励箱分别检查。
 5. 其余五棋盘可按包独立制作：每包background/table/foreground/props共4层，保持一致槽位；现有5张背景均需原生尺寸补足。
-6. 未过母图（若仍列在下表）由当前负责者继续修复；静态通过后再解锁该实体动作。全体400项剩余动作另按action-contract执行，不包含在106个静态用途内。
+6. 未过母图（若仍列在下表）由当前负责者继续修复；静态通过后再解锁该实体动作。全体443项剩余动作另按action-contract执行，不包含在115个静态用途内。
 
 ## UI依赖影响（按实际表）
 
@@ -160,15 +161,24 @@
 |scene-04 · 六节点教学路线|default|[1920, 1080] / False|not_started / not_reviewed|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\background.png` (缺失)|`未记录` (缺失/未记录)|not_produced|
 |scene-05 · 开包玉台|default|[1920, 1080] / False|not_started / not_reviewed|`E:\work\lingfu-duiyi-art\delivery\scenes\pack\background.png` (缺失)|`未记录` (缺失/未记录)|not_produced|
 |scene-06 · 结算云纹底景|default|[1920, 1080] / False|not_started / not_reviewed|`E:\work\lingfu-duiyi-art\delivery\scenes\result\background.png` (缺失)|`未记录` (缺失/未记录)|not_produced|
-|lesson-prop-01 · 关卡节点|available|[256, 256] / True|not_started / not_reviewed|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-01--available.png` (缺失)|`未记录` (缺失/未记录)|not_produced|
-|lesson-prop-01 · 关卡节点|selected|[256, 256] / True|not_started / not_reviewed|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-01--selected.png` (缺失)|`未记录` (缺失/未记录)|not_produced|
-|lesson-prop-01 · 关卡节点|locked|[256, 256] / True|not_started / not_reviewed|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-01--locked.png` (缺失)|`未记录` (缺失/未记录)|not_produced|
-|lesson-prop-01 · 关卡节点|completed|[256, 256] / True|not_started / not_reviewed|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-01--completed.png` (缺失)|`未记录` (缺失/未记录)|not_produced|
-|lesson-prop-02 · 路径线|default|[256, 256] / True|not_started / not_reviewed|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-02.png` (缺失)|`未记录` (缺失/未记录)|not_produced|
-|lesson-prop-03 · 锁定封印|default|[256, 256] / True|not_started / not_reviewed|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-03.png` (缺失)|`未记录` (缺失/未记录)|not_produced|
-|lesson-prop-04 · 完成玉印|default|[256, 256] / True|not_started / not_reviewed|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-04.png` (缺失)|`未记录` (缺失/未记录)|not_produced|
-|lesson-prop-05 · 当前节点光环|default|[256, 256] / True|not_started / not_reviewed|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-05.png` (缺失)|`未记录` (缺失/未记录)|not_produced|
-|lesson-prop-06 · 关卡奖励箱|default|[256, 256] / True|not_started / not_reviewed|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-06.png` (缺失)|`未记录` (缺失/未记录)|not_produced|
+|lesson-prop-01 · 关卡节点|available|[256, 256] / True|processed / in_review|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-01--available.png` (存在)|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-01--available.png` (存在)|file_exists_unaccepted|
+|lesson-prop-01 · 关卡节点|selected|[256, 256] / True|processed / in_review|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-01--selected.png` (存在)|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-01--selected.png` (存在)|file_exists_unaccepted|
+|lesson-prop-01 · 关卡节点|locked|[256, 256] / True|processed / in_review|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-01--locked.png` (存在)|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-01--locked.png` (存在)|file_exists_unaccepted|
+|lesson-prop-01 · 关卡节点|completed|[256, 256] / True|processed / in_review|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-01--completed.png` (存在)|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-01--completed.png` (存在)|file_exists_unaccepted|
+|lesson-prop-02 · 路径线|default|[256, 256] / True|processed / in_review|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-02.png` (存在)|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-02.png` (存在)|file_exists_unaccepted|
+|lesson-prop-03 · 锁定封印|default|[256, 256] / True|processed / in_review|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-03.png` (存在)|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-03.png` (存在)|file_exists_unaccepted|
+|lesson-prop-04 · 完成玉印|default|[256, 256] / True|processed / in_review|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-04.png` (存在)|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-04.png` (存在)|file_exists_unaccepted|
+|lesson-prop-05 · 当前节点光环|default|[256, 256] / True|processed / in_review|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-05.png` (存在)|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-05.png` (存在)|file_exists_unaccepted|
+|lesson-prop-06 · 关卡奖励箱|default|[256, 256] / True|processed / in_review|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-06.png` (存在)|`E:\work\lingfu-duiyi-art\delivery\scenes\lesson_map\prop-06.png` (存在)|file_exists_unaccepted|
+|master-classic-sanguo-guanyu · 关羽·经典人物扩展母图|default|[1344, 1344] / True|processed / in_review|`E:\work\lingfu-duiyi-art\delivery\characters\classic-sanguo-guanyu\master.png` (缺失)|`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\master.png` (存在)|file_exists_unaccepted|
+|master-classic-sanguo-zhangfei · 张飞·经典人物扩展母图|default|[1344, 1344] / True|processed / in_review|`E:\work\lingfu-duiyi-art\delivery\characters\classic-sanguo-zhangfei\master.png` (缺失)|`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\master.png` (存在)|file_exists_unaccepted|
+|master-classic-sanguo-zhugeliang · 诸葛亮·经典人物扩展母图|default|[1344, 1344] / True|processed / in_review|`E:\work\lingfu-duiyi-art\delivery\characters\classic-sanguo-zhugeliang\master.png` (缺失)|`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\master.png` (存在)|file_exists_unaccepted|
+|master-classic-shuihu-linchong · 林冲·经典人物扩展母图|default|[1344, 1344] / True|processed / in_review|`E:\work\lingfu-duiyi-art\delivery\characters\classic-shuihu-linchong\master.png` (缺失)|`E:\work\lingfu-duiyi-art\classic-expansion-20261129\linchong-master-v1\master.png` (存在)|file_exists_unaccepted|
+|master-classic-shuihu-wusong · 武松·经典人物扩展母图|default|[1344, 1344] / True|processed / in_review|`E:\work\lingfu-duiyi-art\delivery\characters\classic-shuihu-wusong\master.png` (缺失)|`E:\work\lingfu-duiyi-art\classic-expansion-20261129\wusong-master-v1\master.png` (存在)|file_exists_unaccepted|
+|master-classic-shuihu-luzhishen · 鲁智深·经典人物扩展母图|default|[1344, 1344] / True|processed / in_review|`E:\work\lingfu-duiyi-art\delivery\characters\classic-shuihu-luzhishen\master.png` (缺失)|`E:\work\lingfu-duiyi-art\classic-expansion-20261129\luzhishen-master-v1\master.png` (存在)|file_exists_unaccepted|
+|master-classic-xiyou-sunwukong · 孙悟空·经典人物扩展母图|default|[1344, 1344] / True|processed / in_review|`E:\work\lingfu-duiyi-art\delivery\characters\classic-xiyou-sunwukong\master.png` (缺失)|`E:\work\lingfu-duiyi-art\classic-expansion-20261129\sunwukong-master-v1\master.png` (存在)|file_exists_unaccepted|
+|master-classic-xiyou-zhubajie · 猪八戒·经典人物扩展母图|default|[1344, 1344] / True|processed / in_review|`E:\work\lingfu-duiyi-art\delivery\characters\classic-xiyou-zhubajie\master.png` (缺失)|`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhubajie-master-v1\master.png` (存在)|file_exists_unaccepted|
+|master-classic-xiyou-tangsanzang · 唐僧·经典人物扩展母图|default|[1344, 1344] / True|processed / in_review|`E:\work\lingfu-duiyi-art\delivery\characters\classic-xiyou-tangsanzang\master.png` (缺失)|`E:\work\lingfu-duiyi-art\classic-expansion-20261129\tangsanzang-master-v1\master.png` (存在)|file_exists_unaccepted|
 
 ## 建议参考图（不是本次实际生成输入）
 

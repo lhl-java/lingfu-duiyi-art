@@ -1,0 +1,74 @@
+{
+  "scope": "Built-in calls that returned no image; not counted as generated or complete.",
+  "failures": [
+    {
+      "job": "enter-01",
+      "attempt": 1,
+      "requestObservedAt": "2026-11-29 05:42:31 UTC",
+      "error": "image generation failed: network error: error sending request",
+      "returnedImage": false,
+      "retriedOnceWithSameBuiltin": true
+    },
+    {
+      "job": "attack-01",
+      "attempt": 1,
+      "requestObservedAt": "2026-11-29 09:18:31 UTC",
+      "responseObservedAt": "2026-11-29T09:23:44.630181+00:00",
+      "error": "image generation failed: connection failed: error sending request",
+      "returnedImage": false,
+      "serviceCallId": null,
+      "serviceCallIdEvidence": "No service call ID returned with connection error"
+    },
+    {
+      "job": "attack-02",
+      "attempt": 1,
+      "requestObservedAt": "2026-11-29 09:18:31 UTC",
+      "responseObservedAt": "2026-11-29T09:23:46.173565+00:00",
+      "error": "image generation failed: connection failed: error sending request",
+      "returnedImage": false,
+      "serviceCallId": null,
+      "serviceCallIdEvidence": "No service call ID returned with connection error"
+    },
+    {
+      "job": "attack-04",
+      "attempt": 1,
+      "requestObservedAt": "2026-11-29 12:03:05 UTC",
+      "responseObservedAt": "2026-11-29T12:05:05.551119+00:00",
+      "error": "image generation failed: connection failed: error sending request",
+      "returnedImage": false,
+      "serviceCallId": null,
+      "serviceCallIdEvidence": "No service call ID returned with connection error"
+    },
+    {
+      "job": "attack-03",
+      "attempt": 1,
+      "requestObservedAt": "2026-11-29 12:03:05 UTC",
+      "responseObservedAt": "2026-11-29T12:05:05.574764+00:00",
+      "error": "image generation failed: connection failed: error sending request",
+      "returnedImage": false,
+      "serviceCallId": null,
+      "serviceCallIdEvidence": "No service call ID returned with connection error"
+    },
+    {
+      "job": "attack-03",
+      "attempt": 2,
+      "requestObservedAt": "2026-11-29 13:13:11 UTC",
+      "responseObservedAt": "2026-11-29T13:14:26.355507+00:00",
+      "error": "image generation failed: connection failed: error sending request",
+      "returnedImage": false,
+      "serviceCallId": null,
+      "serviceCallIdEvidence": "No service call ID returned with connection error"
+    },
+    {
+      "job": "attack-04",
+      "attempt": 2,
+      "requestObservedAt": "2026-11-29 13:13:11 UTC",
+      "responseObservedAt": "2026-11-29T13:14:26.425619+00:00",
+      "error": "image generation failed: connection failed: error sending request",
+      "returnedImage": false,
+      "serviceCallId": null,
+      "serviceCallIdEvidence": "No service call ID returned with connection error"
+    }
+  ],
+  "fallbackApiUsed": false
+}

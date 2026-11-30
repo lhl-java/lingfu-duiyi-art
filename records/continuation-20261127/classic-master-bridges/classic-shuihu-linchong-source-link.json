@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "entityId": "classic-shuihu-linchong",
+  "scopeGroupId": "classic-literature-01",
+  "operation": "original_generation_metadata_path_normalization_only",
+  "file": "classic-expansion-20261129/linchong-master-v1/source.png",
+  "sha256": "98f34d62dc9a2a4eb331183e9ebaabc2f3a80d587f751382dc2f5f3f8b9aa6b4",
+  "prompt": "classic-expansion-20261129/linchong-master-v1/prompt.txt",
+  "promptFile": "classic-expansion-20261129/linchong-master-v1/prompt.txt",
+  "promptSha256": "421f2bea183b42b741eff3f5e76851bb88c424e21897c661e29c77a668bececb",
+  "references": [
+    {
+      "path": "delivery/characters/hero-01/master.png",
+      "purpose": "已验收项目英雄：俊朗青年Q版比例、圆润脸部、玉绿米白暖金、丝绸和玉石金属绘画质感；不复制身份、束发或桃木剑。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened using tools.view_image immediately before this character imagegen call in the same exec.",
+      "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39",
+      "approvedProjectMasterVerified": true
+    },
+    {
+      "path": "delivery/characters/enemy-02/master.png",
+      "purpose": "已验收竹影剑客：武者短身比例、短披风/护腕/靴与武器握持的完整剪影和绘画密度；不复制女性脸部、长辫或竹剑。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened using tools.view_image immediately before this character imagegen call in the same exec.",
+      "sha256": "75a4cd6341b66ede6698f5f99abc556266c1182ae34cba1f13dc33dbdbadabd2",
+      "approvedProjectMasterVerified": true
+    }
+  ],
+  "originalGenerationRecord": "classic-expansion-20261129/linchong-master-v1/source.png.generation.json",
+  "originalGenerationRecordSha256": "ed675b21421402ea3a23dcf8730a02b2b3319ec3d6b487dc353cc9d010fbb9e4",
+  "originalPackageManifest": "classic-expansion-20261129/linchong-master-v1/package-manifest.json",
+  "originalPackageManifestSha256": "5e0367a32a791c0774187755f3315f9b864e6c34e6ea10a9cbc1543830af5ffa",
+  "originalReferencesRecord": "classic-expansion-20261129/linchong-master-v1/references.json",
+  "originalReferencesRecordSha256": "f8a99efcab24e45105649bd3518b13623810bcc4c78ccf7937e05b3b49173168",
+  "originalInvocation": "classic-expansion-20261129/linchong-master-v1/invocation.json",
+  "originalInvocationSha256": "9b6467feb931eb95b4825e2145e442b0f8f92580e08e2a88287db3389c3d35a4",
+  "originalReceipt": "classic-expansion-20261129/linchong-master-v1/generation-receipt.json",
+  "originalReceiptSha256": "264e46ca090ec3a25558aa2ae6cf3563d08877ac4a82396e1a0dae26f4e3cf84",
+  "originalNativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityReason": "Host-managed; actual model and quality not disclosed.",
+  "generationRecordedAt": "2026-11-30T05:00:16.707804+00:00",
+  "normalizedAt": "2026-11-30T05:23:02.372711+00:00",
+  "artAcceptance": "pending_user_review",
+  "userVisualReviewStatus": "pending",
+  "unityValidation": "not_started",
+  "note": "A path bridge to original metadata, not another generation. Submitted parameters and complete edit history remain bound by original-record SHA."
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "entityId": "classic-shuihu-wusong",
+  "scopeGroupId": "classic-literature-01",
+  "operation": "original_generation_metadata_path_normalization_only",
+  "file": "classic-expansion-20261129/wusong-master-v1/source.png",
+  "sha256": "a4170ec838d07c51404961a875c64c5b5af7c0f7be1b4bcc6a293bf9d9c33b3f",
+  "prompt": "classic-expansion-20261129/wusong-master-v1/prompt.txt",
+  "promptFile": "classic-expansion-20261129/wusong-master-v1/prompt.txt",
+  "promptSha256": "75f1819cec4750a1676e0b06c32f8cb0321477db9765716b62ed94b0087434ef",
+  "references": [
+    {
+      "path": "delivery/characters/hero-01/master.png",
+      "purpose": "已验收项目英雄：青年大头短身Q版、表情、玉绿米白暖金和柔和手绘材质；不复制束发、道袍或桃木剑。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened using tools.view_image immediately before this character imagegen call in the same exec.",
+      "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39",
+      "approvedProjectMasterVerified": true
+    },
+    {
+      "path": "delivery/characters/enemy-02/master.png",
+      "purpose": "已验收竹影剑客：近身武者服装层次、护腕/靴、双手持物和完整武器剪影的画法；不复制女性身份、长辫或竹剑。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened using tools.view_image immediately before this character imagegen call in the same exec.",
+      "sha256": "75a4cd6341b66ede6698f5f99abc556266c1182ae34cba1f13dc33dbdbadabd2",
+      "approvedProjectMasterVerified": true
+    }
+  ],
+  "originalGenerationRecord": "classic-expansion-20261129/wusong-master-v1/source.png.generation.json",
+  "originalGenerationRecordSha256": "3c56977f821240acc3a829fd8320b29a741221790fe7702a6b2204e3c86d8018",
+  "originalPackageManifest": "classic-expansion-20261129/wusong-master-v1/package-manifest.json",
+  "originalPackageManifestSha256": "f0c906c8e361e76a660e8ebda1ab385125691d882e9d4db794f49ee0cfac163f",
+  "originalReferencesRecord": "classic-expansion-20261129/wusong-master-v1/references.json",
+  "originalReferencesRecordSha256": "bf0340317bb57c3322f2295f2e077aebad4817823c1d5cea23965c99731694f4",
+  "originalInvocation": "classic-expansion-20261129/wusong-master-v1/invocation.json",
+  "originalInvocationSha256": "140df7c4a6fadafe455509d0dcf6ee63b086280d89f42e65c3262ac4f18872bc",
+  "originalReceipt": "classic-expansion-20261129/wusong-master-v1/generation-receipt.json",
+  "originalReceiptSha256": "af6c82301f6cdbb836c1190cf22a35854518fab4de5ddfb4d11457fecde0045d",
+  "originalNativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityReason": "Host-managed; actual model and quality not disclosed.",
+  "generationRecordedAt": "2026-11-30T05:00:16.717599+00:00",
+  "normalizedAt": "2026-11-30T05:23:02.375769+00:00",
+  "artAcceptance": "pending_user_review",
+  "userVisualReviewStatus": "pending",
+  "unityValidation": "not_started",
+  "note": "A path bridge to original metadata, not another generation. Submitted parameters and complete edit history remain bound by original-record SHA."
+}

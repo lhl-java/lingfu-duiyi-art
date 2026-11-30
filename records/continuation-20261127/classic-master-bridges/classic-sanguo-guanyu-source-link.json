@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "entityId": "classic-sanguo-guanyu",
+  "scopeGroupId": "classic-literature-01",
+  "operation": "original_generation_metadata_path_normalization_only",
+  "file": "classic-expansion-20261129/guanyu-master-v1/source.png",
+  "sha256": "53291fe8b3a49a31d49c4771a4347318b173aa89edd49069eba10ee8dabcb717",
+  "prompt": "classic-expansion-20261129/guanyu-master-v1/prompt.txt",
+  "promptFile": "classic-expansion-20261129/guanyu-master-v1/prompt.txt",
+  "promptSha256": "6dc14d28e393fe0eb07b509ae23378ea0f92979664a7009ede3db546e93ae917",
+  "references": [
+    {
+      "path": "delivery/characters/hero-01/master.png",
+      "purpose": "已验收项目英雄：圆润Q版比例、柔和笔触、玉绿/象牙白/暖金材质、衣褶与边缘；不复制身份/姿势/武器。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the imagegen call.",
+      "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39",
+      "approvedProjectMasterVerified": true
+    },
+    {
+      "path": "delivery/characters/collectible-f02-minion-01/master.png",
+      "purpose": "已验收同类灵侍：Q版表情、配色平衡、玉石/丝绸/金属质感及细节密度；不复制笔、纸或人物身份。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the imagegen call.",
+      "sha256": "6710ce46b3f334dbd5352b45dbc28901f9899e97974d6f9e22ea6b3a2ea7f3ee",
+      "approvedProjectMasterVerified": true
+    }
+  ],
+  "originalGenerationRecord": "classic-expansion-20261129/guanyu-master-v1/source.png.generation.json",
+  "originalGenerationRecordSha256": "a24d58664c58d9317ee7bbc7685cc039456346024070aeb43f2a4b66db9f5cf1",
+  "originalPackageManifest": "classic-expansion-20261129/guanyu-master-v1/package-manifest.json",
+  "originalPackageManifestSha256": "dd4f3845146f0dbc8a75f2c65e7d8eb9375de962bc28ab5a99579703a83ad561",
+  "originalReferencesRecord": "classic-expansion-20261129/guanyu-master-v1/references.json",
+  "originalReferencesRecordSha256": "78633f5dea037709b6129f68febab9c4f8bed9500719fbfd20531a29091c2e6b",
+  "originalInvocation": "classic-expansion-20261129/guanyu-master-v1/invocation.json",
+  "originalInvocationSha256": "ff5a6e784ca5e7d1b0b0ff207400f75eda65059ece342871cbfe43bafa974425",
+  "originalReceipt": "classic-expansion-20261129/guanyu-master-v1/generation-receipt.json",
+  "originalReceiptSha256": "6d6920709560406e2b03de35be0ee287e571da50b238566ce6dc0b2b9423b0fb",
+  "originalNativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityReason": "Host-managed; no actual model or quality disclosed",
+  "generationRecordedAt": "2026-11-30T04:41:08.568773+00:00",
+  "normalizedAt": "2026-11-30T05:23:02.357991+00:00",
+  "artAcceptance": "pending_user_review",
+  "userVisualReviewStatus": "pending",
+  "unityValidation": "not_started",
+  "note": "A path bridge to original metadata, not another generation. Submitted parameters and complete edit history remain bound by original-record SHA."
+}

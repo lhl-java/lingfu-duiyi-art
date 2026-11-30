@@ -1,0 +1,53 @@
+{
+  "recordedAt": "2026-11-29T12:04:04.840811+00:00",
+  "entityId": "collectible-f01-minion-02",
+  "action": "hurt",
+  "prompt": "prompts/continuation-20261127/collectible-f01-minion-02-hurt-frame-01-v1.txt",
+  "attempts": [
+    {
+      "cellId": "g95:11",
+      "status": "failed",
+      "error": "image generation failed: connection failed: error sending request",
+      "returnedImage": null
+    },
+    {
+      "cellId": "g95:20",
+      "status": "failed",
+      "error": "image generation failed: connection failed: error sending request",
+      "returnedImage": null
+    },
+    {
+      "status": "succeeded",
+      "callId": "exec-2747ccb7-2425-4dd1-99f3-884ebafdbc84",
+      "prompt": "prompts/continuation-20261127/collectible-f01-minion-02-hurt-frame-01-v2.txt",
+      "source": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-01-v1.png",
+      "sourceSha256": "8f7305577417561ab264ce1b51a74a618b756205ce6af95ab6090b7e202a0605",
+      "reducedInputToExactApprovedIdentityMaster": true,
+      "actualModel": null,
+      "actualQuality": null
+    },
+    {
+      "status": "succeeded",
+      "callId": "exec-c2aa5232-aeed-4153-8719-3e6abe2f531f",
+      "prompt": "prompts/continuation-20261127/collectible-f01-minion-02-hurt-frame-02-v1.txt",
+      "source": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-02-v1.png",
+      "sourceSha256": "c00c30a5613612db7a51be460f91dd4d9d4e14e7c72fbf51bf81af76a9be7317",
+      "actualModel": null,
+      "actualQuality": null
+    },
+    {
+      "status": "succeeded",
+      "callId": "exec-18983e86-6fed-48e6-a3a1-6e251228847c",
+      "prompt": "prompts/continuation-20261127/collectible-f01-minion-02-hurt-frame-03-v1.txt",
+      "source": "animations/collectible-f01-minion-02/front3q/hurt/source/frame-03-v1.png",
+      "sourceSha256": "c34a608e3cc7fbb7067e41b04af0fe50fb070c26cc1b61138856daf38dd9020c",
+      "actualModel": null,
+      "actualQuality": null
+    }
+  ],
+  "nativeFrameFilesProduced": 3,
+  "completeAction": false,
+  "actualModel": null,
+  "actualQuality": null,
+  "paidFallbackUsed": false
+}
