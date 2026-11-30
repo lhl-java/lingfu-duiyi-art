@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "entityId": "classic-sanguo-zhangfei",
+  "name": "张飞",
+  "file": "source.png",
+  "sha256": "6f459e03c5dabb880bbfb784f1e0d344f92f39ffd95324626bcc71fa850d96ac",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityReason": "Host-managed; no actual model or quality disclosed",
+  "recordedAt": "2026-11-30T04:51:01.152909+00:00",
+  "exactGenerationTimeDisclosed": false,
+  "attempts": [
+    {
+      "attempt": 1,
+      "startedAt": "2026-11-30T04:47:59.265Z",
+      "completedAt": "2026-11-30T04:49:07.401Z",
+      "status": "succeeded",
+      "tool": "image_gen.imagegen",
+      "resultKeys": [
+        "image_url",
+        "output_hint"
+      ],
+      "route": "builtin",
+      "actualModel": null,
+      "actualQuality": null,
+      "disclosure": "Built-in tool did not expose actual model or quality.",
+      "output_hint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22abb-73c8-7973-b435-78397e909286 as C:\\Users\\luyua\\.codex\\generated_images\\01a22abb-73c8-7973-b435-78397e909286\\exec-48894bb7-91c7-49c6-90f2-679fb7e3eafd.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22abb-73c8-7973-b435-78397e909286\\exec-48894bb7-91c7-49c6-90f2-679fb7e3eafd.png",
+      "sourceCopy": "source.png",
+      "imageUrlEmbedded": false,
+      "fallbackUsed": false
+    }
+  ],
+  "submittedParameters": {
+    "prompt": "Use-case: stylized-concept.\nROLE/PURPOSE: Generate ONE original full-body static character master for the established Chinese Daoist chibi fantasy card game. A new original interpretation of a classical Three Kingdoms literary character; preserve the existing project's art family.\nRENDERING LOCK: Match the approved reference inputs' huge rounded head, compact short limbs, soft hand-painted 2D silk shading, ivory cloth, jade ornaments, restrained warm-gold cloud-scroll trim, clean delicate contours, warm upper-left illumination, tactile painting and polished game-art finish. About 2.8 heads tall. Character identity and signature clothing are new; do not duplicate reference identities or props.\nVIEW/FRAME: Full body, front three-quarter view, face toward viewer, centered and balanced grounded stance, both feet visible. Single isolated character only. Full headwear, clothing, hands, both boots and every part of the signature prop must remain complete, well inside the canvas with generous transparent margins, ideally at least 6% on all four edges.\nTECHNICAL OUTPUT: One square native image, ideally 1254 x 1254, truly transparent RGBA background. No scenery, ground, pedestal, circular base, cast-shadow plate, flat color fill or baked checkerboard. No collage or character sheet.\nEXCLUDE: all text, lettering, symbols that read as writing, labels, watermarks, logos, UI, border, cropped tips, extra limbs, malformed hands, floating prop pieces, extra weapons, realistic adult proportions, photo or hard-plastic 3D rendering. No imagery, costume, facial design or other styling from Romance of the Three Kingdoms XI / 三国志11; do not use that game as a reference. Use an original classical-literature Daoist Q-version interpretation.\n\nREFERENCE INPUT ROLES: Image 1 is approved enemy-05, a project warrior master, used only for strong rounded warrior silhouette, expressive round eyes and softly painted metal/jade. Image 2 is approved hero-01, used only for large-head Q-version proportions, silk/cloud-pattern finish and restrained warm-gold detailing. These are style references, not edit targets. Do not copy the helmet, hammer, shield, sword, faces, costume layout or pose.\nSUBJECT/IDENTITY: Zhang Fei (张飞), a bold lovable stout adult warrior with an oversized round head, broad sun-warmed face, large fierce ROUND eyes, thick upward dark eyebrows, abundant untidy black sideburns, a dense short bushy black beard and wide black moustache. Strong and hearty, mouth in a confident cheerful grin, heroic rather than scary. Black hair in a compact practical topknot under a dark cloth headband, no crown or helmet. Must be clearly different from the long-bearded calm green-robed Guan Yu.\nCOSTUME/DAOIST ADAPTATION: A deep charcoal-black and muted plum-purple Daoist warrior robe, warm ivory inner sleeves and trousers, small rounded bronze-gold shoulder plates and bracers, subtle jade-green disc belt fittings and cloud-scroll trim. Short stocky robust torso and sturdy short limbs, layered flowing robe hems, dark plum rounded boots. The palette is predominantly charcoal/plum with restrained warm-gold and jade highlights; do not recolor him into green as the main robe.\nSIGNATURE PROP/POSE: ONE complete Zhangba Serpent Spear / 丈八蛇矛. A single dark wooden shaft, a distinctive single narrow long silver-steel wavy serpentine spear blade, small bronze socket and dark-purple cord tassel; not a halberd, trident, crescent blade or real snake. Securely held upright slightly angled at his side by his right hand, other hand rests at the waist. Show coherent finger grip and one continuous connection from wavy blade to socket to shaft to end cap. Fit the ENTIRE spear within the square frame; do not draw a long offscreen shaft. Strong wide planted stance, both boots visible; clear separation between beard, arms and spear.\nGAME-SCALE READ: At 256px the dense black beard, fierce round eyes, broad stocky shape, plum-black robe and slender wavy spear remain immediately distinguishable. Preserve the warm approachable Daoist chibi family, with the spear tip and face as readable accents.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\enemy-05\\master.png",
+      "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-01\\master.png"
+    ],
+    "transparent_background": true
+  },
+  "promptFile": "prompt.txt",
+  "referencesFile": "references.json",
+  "references": [
+    {
+      "path": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\enemy-05\\master.png",
+      "purpose": "已验收雷台守将：威猛但可爱的武者Q版体量、圆眼、金属与玉饰质感；不复制头盔、盾牌、锤或身份。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the imagegen call.",
+      "sha256": "34cb312e0664654722edb2d2c0f260e0736d42a9cab513fca574cec26d805f26"
+    },
+    {
+      "path": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-01\\master.png",
+      "purpose": "已验收英雄：圆润大头短身、柔和道袍笔触、象牙白与暖金云纹、玉饰和边缘；不复制人物脸、发式或剑。",
+      "viewedBeforeGeneration": true,
+      "tool": "view_image",
+      "inputToGeneration": true,
+      "viewEvidence": "Actually opened with tools.view_image in the same exec immediately before the imagegen call.",
+      "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39"
+    }
+  ],
+  "originalNativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "pngMetadataKeys": [],
+  "pngChunkNames": [
+    "IHDR",
+    "caBX",
+    "IDAT",
+    "IEND"
+  ],
+  "sourceByteIdenticalToToolOutput": true,
+  "embeddedProvenance": "Native source is kept byte-identical, including original PNG chunks. Padded derivative does not claim original credentials.",
+  "outputKind": "generated_original_static_character_master_candidate",
+  "artAcceptance": "pending_user_review",
+  "userReview": null,
+  "unityValidation": "not_started",
+  "inputRecordHashes": {
+    "prompt.txt": "92f172cd2ed4636aa473120d8851c0298f7281656fb0d6190565e2ffec6b188d",
+    "invocation.json": "bbae72b914b286e61032a9ec777049ba03b3561c2d1f86ab1c2c4a7714f739c6",
+    "references.json": "92ed74d82de8d8c6abffda9372f310ea8d6be48f2acb448e30a56e9664784080",
+    "references.md": "63b8c5fee14fa9b8371f64a43a61f10eabbee2e2576c32cb2bc68823dfa8e784",
+    "generation-receipt.json": "c131d2a62b7a4c9905a64d73df245925a12c56bb185c2440020f25e0bbe01cf1",
+    "character-brief.json": "821a37b1bef0f4931d1d3913037193c4f8f8f38719744dcd6d942f8808c50290"
+  }
+}
