@@ -1,0 +1,66 @@
+{
+  "actions": [
+    {
+      "id": "anim-hero-03-portrait-enter",
+      "name": "胡百草 出场",
+      "entityId": "hero-03",
+      "actionId": "enter",
+      "category": "character-action",
+      "animation": "delivery/animations/hero-03/front3q/enter/animation.json",
+      "animationSha256": "e2fdb85e4ce4f05b8a7b96e343f35ca0606c384a306b1a9647f0cef71bbc3570",
+      "qaRecord": "qa/continuation-20261127/hero-03-enter-candidate.json",
+      "previews": [
+        "delivery/animations/hero-03/front3q/enter/previews/enter-light-512.gif",
+        "delivery/animations/hero-03/front3q/enter/previews/enter-light-128.gif",
+        "delivery/animations/hero-03/front3q/enter/previews/enter-dark-512.gif",
+        "delivery/animations/hero-03/front3q/enter/previews/enter-dark-128.gif",
+        "delivery/animations/hero-03/front3q/enter/previews/contact-light-dark.png",
+        "delivery/animations/hero-03/front3q/enter/previews/index.html"
+      ],
+      "status": "candidate_pending_user_review",
+      "acceptanceStatus": "pending_user_review",
+      "frameCount": 6,
+      "totalDurationMs": 560,
+      "events": [
+        {
+          "name": "custom:reveal",
+          "atMs": 240
+        }
+      ],
+      "warnings": [
+        {
+          "id": "native_enter_step_and_stance_displacement_retained",
+          "detail": "Arrival uses a raised viewer-left boot in frame2 and rolled viewer-right heel in frame3. Frame1 support and frame4 wide reveal stance differ visibly from final ready. These native positions are retained without registration; review actual-speed step continuity and foot sliding."
+        },
+        {
+          "id": "manual_action_root_pending_user_review",
+          "detail": "This action root is a manual final-stance suggestion from its own boot-grid; Unity pivot and visual review pending."
+        },
+        {
+          "id": "independent_drawing_detail_variation",
+          "detail": "Independent drawings vary in face, beard, robe ornament, prop angle and hand detail. Identity and hand ownership remain; inspect silhouette and volume continuity at512 and128 before adoption."
+        },
+        "Frame1: source sRGB/ICC encoding not disclosed or verified.",
+        "Frame1: native alpha1..8 noise can touch canvas edge. Original preserved; delivery clears alpha<=8 only.",
+        "Frame2: source sRGB/ICC encoding not disclosed or verified.",
+        "Frame2: native alpha1..8 noise can touch canvas edge. Original preserved; delivery clears alpha<=8 only.",
+        "Frame3: source sRGB/ICC encoding not disclosed or verified.",
+        "Frame3: native alpha1..8 noise can touch canvas edge. Original preserved; delivery clears alpha<=8 only.",
+        "Frame4: source sRGB/ICC encoding not disclosed or verified.",
+        "Frame4: native alpha1..8 noise can touch canvas edge. Original preserved; delivery clears alpha<=8 only.",
+        "Frame5: source sRGB/ICC encoding not disclosed or verified.",
+        "Frame5: native alpha1..8 noise can touch canvas edge. Original preserved; delivery clears alpha<=8 only.",
+        "Frame6: source sRGB/ICC encoding not disclosed or verified.",
+        "Frame6: native alpha1..8 noise can touch canvas edge. Original preserved; delivery clears alpha<=8 only.",
+        "Atlas uses fixed untrimmed frames and16px gaps without extrusion. Unity filtering/compression and in-engine playback are not verified."
+      ],
+      "referenceList": "records/continuation-20261127/hero-03-enter-reference-list.json"
+    }
+  ],
+  "recordedAt": "2026-11-30T07:58:46.808538+00:00",
+  "userVisualReviewStatus": "pending",
+  "completedActionCount": 0,
+  "allGameArtComplete": false,
+  "sharedInventoryModified": false,
+  "actionContractModified": false
+}

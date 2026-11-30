@@ -26,7 +26,8 @@ for folder in ('art', 'animations', 'branding'):
                 originalAbsolutePath=reference.get('originalAbsolutePath')))
         entries.append(dict(file=data['file'], absolutePath=str((ROOT / data['file']).resolve()),
             generationRecord=rel(path), callId=data.get('callId', data.get('resultId')),
-            prompt=prompt, sha256=data['sha256'], nativeCanvas=[data.get('width'), data.get('height')],
+            prompt=prompt, sha256=data['sha256'], nativeCanvas=(data.get('nativeSize') or data.get('sourceNativeCanvas')
+                or data.get('nativeCanvas') or [data.get('width'), data.get('height')]),
             references=refs, referenceCount=len(refs), referenceCollageUsed=False,
             noReferencesReason='No image reference recorded; requires investigation' if not refs else None,
             actualModel=data.get('actualModel'), actualQuality=data.get('actualQuality'),

@@ -1,0 +1,77 @@
+{
+  "schema": "lingfu-duiyi.scene03-native-tile-generation.v1",
+  "preparedAt": "2026-11-30T07:57:33.272184+00:00",
+  "side": "right",
+  "assetId": "scene-03",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "art_source": "host_image",
+  "prompt": "prompts/continuation-20261127/scene03-native-tiles/right-v1.txt",
+  "promptSha256": "05c6a5246930ca2aaa3faf0779a148b035f22de631d7f106773b888474c6f970",
+  "submittedParameters": {
+    "prompt": "Use case: stylized-concept\nPURPOSE: original Daoist Q-version card game 灵符对弈, independent scene-03 loading / maintenance / opponent-introduction background. One genuine full-bleed opaque 1254x1254 PNG source painting, the RIGHT tile of a planned1920x1080 backdrop.\nINPUT ROLES: Image1 is actual LEFT source for color/cloud continuation; Image2 is user-selected world-map STYLE only. Use its painterly rounded miniature world language and jade/ivory warm materials; do not copy map labels, world geography, frame, icons or logo.\nSCENE: airy cloud sea floating above softly rounded Daoist jade mountains. This is a calm soft hand-painted Q-version illustration, crisp and polished yet cute. Pale mint sky occupies the upper approximately45 percent, warm ivory clouds occupy the lower55 percent, with restrained pale jade shadows and subtle honey-gold sunlight from upper-left. Rounded cloud curls, gentle depth, no photorealism or dramatic dark sky. No tabletop or board decoration.\nCOMPOSITION: RIGHT continuation: match the actual left reference's colors at its x959 edge, y87..1166: pale mint sky above and warm ivory cloud sea below, keeping this new tile's inner left join at x147 low contrast and uninterrupted. The left original is actually cropped x0..959 to retain its full crane, so do NOT match its unused far-right x1107 edge. The source left third is simple cloud mist. Only at the outer right edge use a very small distant rounded jade mountain peak low in the image, with subtly different silhouette. NO second crane, no mirrored left composition.\nLAYOUT: the source half-open rectangle [147,87,1107,1167] will be cropped as exactly960x1080 native pixels at1:1 for the right half. Render natural imagery across the full square, no visible crop marks, letterbox or guides. Shared center is soft low-detail mist for later UI text and progress overlays; lower central region remains calm. The crane belongs to the outer left of the complete panorama, not centered across a join.\nEXCLUDE: people, humanoid characters, modern game references, Three Kingdoms11 assets, cards, packs, tableau, stone courtyard floor, ornate border, paper panel, UI widgets, loading bar, circles, digits, letters, Chinese text, labels, logos, watermark, transparency, contact sheet, repeated panels. No code-generated art or blurred enlarged base. Entire native source is original AI painting.\nTECHNICAL: request1254x1254 native opaque PNG. Actual returned size will be recorded honestly; do not upscale or pad source pixels. The two-source assembly is a candidate and not claimed to be one native1920 image.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\scenes\\scene-03-native-tiles\\left-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png"
+    ],
+    "transparent_background": false
+  },
+  "references": [
+    {
+      "path": "art/scenes/scene-03-native-tiles/left-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\scene-03-native-tiles\\left-v1.png",
+      "sha256": "37ebacce6da536d221796429af3f509b7bece3166f1ecab140a293ac7ad2a239",
+      "role": "Actual left tile candidate, not approved: continue its cloud/horizon colors and scale at its actual inner right crop edge x959, source y87..1166. The actual left crop starts x0 to preserve the complete crane. Do not duplicate its paper crane.",
+      "inputImageIndex": 1,
+      "actuallyViewedBeforeThisCall": true,
+      "viewEvidence": "Root tools.view_image opened this exact file before this invocation",
+      "approval": "candidate_not_user_approved"
+    },
+    {
+      "path": "references/art/continuation-20261127/world-map-style.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+      "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+      "role": "User-selected Daoist Q-version environment style: softly rounded Chinese mountains and cloud shapes, jade/ivory/gold painterly materials. Do not reproduce its map geography, labels, border or UI.",
+      "inputImageIndex": 2,
+      "actuallyViewedBeforeThisCall": true,
+      "viewEvidence": "Root tools.view_image opened this exact file before this invocation",
+      "approval": "user_supplied_style_reference",
+      "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png",
+      "copyOperation": "pre-existing byte-identical project reference snapshot"
+    }
+  ],
+  "requestedNativeSize": [
+    1254,
+    1254
+  ],
+  "actualModel": null,
+  "actualQuality": null,
+  "plannedCropHalfOpen": [
+    147,
+    87,
+    1107,
+    1167
+  ],
+  "nativeSourceScale": 1,
+  "actualSizeSelectorAvailable": false,
+  "status": "candidate_pending_visual_and_user_review",
+  "userReviewConfirmed": false,
+  "recordedAt": "2026-11-30T07:59:52.388510+00:00",
+  "file": "art/scenes/scene-03-native-tiles/right-v1.png",
+  "sha256": "2dd4a76c468196e9152e4847d7ed20fa599c59cfceb950370d1309004473a79a",
+  "nativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "alphaExtrema": null,
+  "isOpaque": true,
+  "sourceByteCopy": true,
+  "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a1ce02-2be3-75b3-8d63-064587a3876d\\exec-3cd330ca-ddb1-4dd8-91c4-07c49aaaa2a3.png",
+  "hostOriginalPreserved": true,
+  "receipt": "records/continuation-20261127/scene03-native-tiles/right-v1-tool-receipt.json",
+  "imageMetadataKeys": [],
+  "sourceManipulation": "none; original native bytes copied",
+  "plannedCropFitsActualNative": true,
+  "single1920NativeImage": false
+}

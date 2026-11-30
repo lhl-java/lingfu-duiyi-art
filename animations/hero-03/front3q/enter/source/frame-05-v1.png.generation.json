@@ -1,0 +1,80 @@
+{
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "format": "PNG",
+  "imageMetadataKeys": [],
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "fullyTransparentPixels": 648869,
+    "bbox": [
+      0,
+      0,
+      1245,
+      1254
+    ],
+    "visibleAbove8BBox": [
+      157,
+      0,
+      1058,
+      1233
+    ]
+  },
+  "file": "animations/hero-03/front3q/enter/source/frame-05-v1.png",
+  "sha256": "51914f9668d0c905572b21db0cedfff75ab82373e9c5124e46cf76f41f930272",
+  "entityId": "hero-03",
+  "actionId": "enter",
+  "frame": 5,
+  "phase": "settle",
+  "durationMs": 100,
+  "recordedAt": "2026-11-30T07:46:17.154471+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "art_source": "host_image",
+  "callId": "exec-1cba207d-f03a-4b8d-863b-cf6f2203e97b",
+  "actualModel": null,
+  "actualQuality": null,
+  "prompt": "prompts/continuation-20261127/hero-03-enter/frame-05-settle-resume2.txt",
+  "promptSha256": "3651a0362ce807629201d21e51d73073c6b0a527693951c2d4950c92fef6b33d",
+  "references": [
+    {
+      "path": "art/characters/hero-03-master-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-03-master-v1.png",
+      "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+      "inputImageIndex": 1,
+      "role": "已验收原生胡百草母图：唯一身份、圆润体量、服饰配色、镜头、原持物手侧",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true
+    },
+    {
+      "path": "animations/hero-03/front3q/enter/source/frame-01-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\enter\\source\\frame-01-v1.png",
+      "sha256": "03de5b125a58b34d847d65e3de1c9ac576300adde5a35603bef4d9d38f2ac3e8",
+      "inputImageIndex": 2,
+      "role": "本动作真实出场第1帧候选：仅连续体量及镜头参考，非已验收身份",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true
+    }
+  ],
+  "submittedParameters": {
+    "prompt": "Use case: identity-preserve.\r\nAsset type: ONE independently AI-redrawn full-body 2D animation key pose of 胡百草 hero-03, a round elderly Daoist alchemist, for 灵符对弈.\r\nInput image1 is the approved native identity master. Preserve this exact round plump body volume, very large head and friendly warm face, white fluffy topknot with green jade and gold hairpin, thick white brows, swept white mustache and pointed long white beard tied with jade; green-jade outer robe with gold cloud embroidery, ivory crossed inner robe and round ivory trousers, broad ivory sleeves, jade/gold belt clasp, jade and gold hanging ornaments, jade/ivory boots. Same three-quarter-front view, same linework, delicate hand-painted 2D shading, soft light and color palette.\r\nHis RIGHT hand on VIEWER-LEFT keeps the same carved green double-gourd medicine bottle, red cord and red tassel; his LEFT hand on VIEWER-RIGHT keeps the same small lidded gold-bronze tripod alchemy censer. Do not swap hands, omit either object, add new equipment or weapons, alter facial identity or make him slimmer or younger. Keep both whole props clearly readable.\r\nCanvas: native1254x1254 square, truly transparent RGBA including all gaps. One full character only; all hair, fingers, both props, tassels, robe hems and both whole boots inside the image, with at least24px visible clear margins. No background, floor, base, ground shadow, glow, aura, mist, magic effects, motion trail, text, grid or watermark. Keep the master body/head and prop magnification; do not shrink or bbox-fit the figure. Independently redraw articulated shoulder, elbow, knee and ankle motion: no rigid translate, scale, mirror, duplicate, or reversed pose. Slight arrival displacement is intentional and must be drawn naturally.\r\n\r\nInput image2 is the actual generated enter frame1 candidate, used ONLY for body/prop volume and this arrival camera continuity. It is not an approved identity. Image1 remains the sole accepted identity.\r\n\r\nRequested pose: Frame5/6, settle, 330-430ms. Absorb the arrival stop with a small knee flex and torso settling, both boots still grounded near the final stance. Draw arms retracting from the broad reveal: gourd moves inward to viewer-left upper chest, censer comes closer toward viewer-right ribs. Shoulders lower; head tips slightly forward and mouth returns toward a smaller happy smile. The beard and red tassel continue a small follow-through, robe hems relax. Clearly distinct joint angles and compression from frame4; maintain the same round body volume and both props.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-03-master-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\enter\\source\\frame-01-v1.png"
+    ],
+    "transparent_background": true
+  },
+  "evidence": {
+    "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b59-5d61-7070-abae-a957781135e3\\exec-1cba207d-f03a-4b8d-863b-cf6f2203e97b.png",
+    "receipt": "records/continuation-20261127/hero03-enter-host-receipts/frame-05-v1.json",
+    "receiptSha256": "1a373aa5b3be912af7d092cf6ca32efb4214a3948ce9c5550df9d752af186dd2"
+  },
+  "nativePixelsUnscaled": true,
+  "motionSource": "direct_ai_drawn_2d_keyframes",
+  "acceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unverifiedReason": "Builtin tool exposes neither actual model nor actual quality; native size is inspected after generation."
+}

@@ -1,0 +1,246 @@
+{
+  "schema": "lingfu-duiyi.scene03-native-tile-qa.v1",
+  "assetId": "scene-03",
+  "file": "delivery/scenes/loading/candidates/background-native-tiles-v1.png",
+  "sha256": "eb9a244aeae0c1e9f94b9685514191e714c69dff755dc66df2147ebe69a1b289",
+  "processingRecord": "delivery/scenes/loading/candidates/background-native-tiles-v1.png.processing.json",
+  "outputCanvas": [
+    1920,
+    1080
+  ],
+  "mode": "RGB",
+  "outputOpaque": true,
+  "implicitAlpha": 255,
+  "exactMapping": [
+    {
+      "path": "art/scenes/scene-03-native-tiles/left-v1.png",
+      "sourceCrop": [
+        0,
+        87,
+        960,
+        1167
+      ],
+      "outputRegion": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "exactPixelEquality": true,
+      "mismatchedPixels": 0,
+      "pixelCount": 1036800
+    },
+    {
+      "path": "art/scenes/scene-03-native-tiles/right-v1.png",
+      "sourceCrop": [
+        154,
+        98,
+        1114,
+        1178
+      ],
+      "outputRegion": [
+        960,
+        0,
+        1920,
+        1080
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "exactPixelEquality": true,
+      "mismatchedPixels": 0,
+      "pixelCount": 1036800
+    }
+  ],
+  "nativePixelMappingVerified": true,
+  "mismatchedPixels": 0,
+  "nativePixelCoverage": 2073600,
+  "blankPaddingPixels": 0,
+  "overlapPixels": 0,
+  "sourceHashesUnchanged": true,
+  "seam": {
+    "method": "absolute RGB delta between output adjacent columns x959 and x960; no acceptance threshold",
+    "meanAbsoluteRgbDelta": 7.266666666666667,
+    "maxSingleChannelDelta": 99,
+    "maxRowMeanAbsoluteRgbDelta": 63.0,
+    "p95RowMeanAbsoluteRgbDelta": 17.68333333333332,
+    "sections": [
+      {
+        "outputY": [
+          0,
+          270
+        ],
+        "meanAbsoluteRgbDelta": 8.78888888888889
+      },
+      {
+        "outputY": [
+          270,
+          540
+        ],
+        "meanAbsoluteRgbDelta": 5.3012345679012345
+      },
+      {
+        "outputY": [
+          540,
+          810
+        ],
+        "meanAbsoluteRgbDelta": 7.688888888888889
+      },
+      {
+        "outputY": [
+          810,
+          1080
+        ],
+        "meanAbsoluteRgbDelta": 7.287654320987654
+      }
+    ],
+    "numericalResultIsVisualPass": false
+  },
+  "defaultSeam": {
+    "method": "absolute RGB delta between output adjacent columns x959 and x960; no acceptance threshold",
+    "meanAbsoluteRgbDelta": 7.53858024691358,
+    "maxSingleChannelDelta": 98,
+    "maxRowMeanAbsoluteRgbDelta": 55.666666666666664,
+    "p95RowMeanAbsoluteRgbDelta": 18.333333333333332,
+    "sections": [
+      {
+        "outputY": [
+          0,
+          270
+        ],
+        "meanAbsoluteRgbDelta": 9.169135802469135
+      },
+      {
+        "outputY": [
+          270,
+          540
+        ],
+        "meanAbsoluteRgbDelta": 5.495061728395061
+      },
+      {
+        "outputY": [
+          540,
+          810
+        ],
+        "meanAbsoluteRgbDelta": 7.120987654320988
+      },
+      {
+        "outputY": [
+          810,
+          1080
+        ],
+        "meanAbsoluteRgbDelta": 8.369135802469136
+      }
+    ],
+    "numericalResultIsVisualPass": false
+  },
+  "fileSizesBytes": {
+    "art/scenes/scene-03-native-tiles/left-v1.png": 1724345,
+    "art/scenes/scene-03-native-tiles/right-v1.png": 1601237,
+    "delivery/scenes/loading/candidates/background-native-tiles-v1.png": 2017504,
+    "previews/continuation-20261127/scene03-native-tiles/assembled-960-v1.png": 584935,
+    "previews/continuation-20261127/scene03-native-tiles/seam-1to1-v1.png": 241797
+  },
+  "visualObservation": {
+    "performed": true,
+    "reviewType": "static_agent_observation_not_user_acceptance",
+    "method": "functions tools.view_image on both raw sources, both full assembled comparisons, final candidate, 1:1 seam crop and 960-wide technical preview",
+    "viewedPaths": [
+      "art/scenes/scene-03-native-tiles/left-v1.png",
+      "art/scenes/scene-03-native-tiles/right-v1.png",
+      "previews/continuation-20261127/scene03-native-tiles/default-control-1920-v1.png",
+      "previews/continuation-20261127/scene03-native-tiles/registered-test-1920-v1.png",
+      "delivery/scenes/loading/candidates/background-native-tiles-v1.png",
+      "previews/continuation-20261127/scene03-native-tiles/seam-1to1-v1.png",
+      "previews/continuation-20261127/scene03-native-tiles/assembled-960-v1.png"
+    ],
+    "observations": {
+      "paperCraneCompleteness": "左翼尖约位于源x40，导出距左边仍约40像素；上翼、左翼、尾部、颈与金色喙完整，未被左裁切或中央接缝截断。",
+      "paperCraneVolume": "纸鹤位于左上区域，折纸明暗面和金色云纹有体积感；约占全幅22%宽、34%高，主体大而清晰。此为静态观察，未验证真实客户端UI遮挡。",
+      "cloudLayers": "薄荷玉色天空、象牙暖云、淡金光和左侧圆润山峰构成前中后层次；右侧保持大面积安静天空，没有第二只纸鹤。中央附近云团的起伏轮廓仍不连续。",
+      "centerSeam": "x960附近仍能看出垂直接合：上方飘云在边界截断，中段云团从右侧开始，下半段云纹密度及明暗变化突兀。右crop(154,98)比默认位置略平顺，但不满足可宣称视觉无缝的程度。",
+      "style": "道家Q版环境方向：柔和玉色圆山、奶白卷云、淡金折纸鹤；无人物，无三国志11素材。风格一致性仍由用户最终验收。"
+    },
+    "visualApprovalGranted": false,
+    "userReviewConfirmed": false
+  },
+  "previewPage": "previews/continuation-20261127/scene03-native-tiles/index-v1.html",
+  "htmlImageSources": [
+    {
+      "src": "assembled-960-v1.png",
+      "resolvedPath": "previews/continuation-20261127/scene03-native-tiles/assembled-960-v1.png",
+      "sha256": "ffe09840cf2df54d96b369644ced4e70be22cfcf70c30ac3a9dddcffe9db0553",
+      "canvas": [
+        960,
+        540
+      ],
+      "exists": true
+    },
+    {
+      "src": "../../../delivery/scenes/loading/candidates/background-native-tiles-v1.png",
+      "resolvedPath": "delivery/scenes/loading/candidates/background-native-tiles-v1.png",
+      "sha256": "eb9a244aeae0c1e9f94b9685514191e714c69dff755dc66df2147ebe69a1b289",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "exists": true
+    },
+    {
+      "src": "seam-1to1-v1.png",
+      "resolvedPath": "previews/continuation-20261127/scene03-native-tiles/seam-1to1-v1.png",
+      "sha256": "d8eb796a71e0de09ce6b3d879178d027fc9a1f568fafe006c60387b9e90cb2a6",
+      "canvas": [
+        256,
+        1080
+      ],
+      "exists": true
+    },
+    {
+      "src": "default-control-1920-v1.png",
+      "resolvedPath": "previews/continuation-20261127/scene03-native-tiles/default-control-1920-v1.png",
+      "sha256": "dcf33e0186c4539576f31ba7c06fe6db3300c0c47203caf02d5653202a798e35",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "exists": true
+    },
+    {
+      "src": "registered-test-1920-v1.png",
+      "resolvedPath": "previews/continuation-20261127/scene03-native-tiles/registered-test-1920-v1.png",
+      "sha256": "eb9a244aeae0c1e9f94b9685514191e714c69dff755dc66df2147ebe69a1b289",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "exists": true
+    }
+  ],
+  "imageSourcePathsVerified": true,
+  "browserRenderVerified": false,
+  "sourceColorMetadata": {
+    "art/scenes/scene-03-native-tiles/left-v1.png": [],
+    "art/scenes/scene-03-native-tiles/right-v1.png": []
+  },
+  "colorEncodingStatus": "unconfirmed_no_embedded_profile_evidence",
+  "unityValidation": "not_started",
+  "single1920NativeImage": false,
+  "singleSourceNativeMinimumResolved": false,
+  "userReviewConfirmed": false,
+  "wholeGameComplete": false,
+  "visualApprovalGranted": false,
+  "status": "candidate_pending_user_review",
+  "warnings": [
+    "Center seam remains visually detectable; numerical deltas are descriptive, not visual approval.",
+    "Two real 1254x1254 paintings cropped and tiled at scale 1; not one native 1920x1080 AI image.",
+    "User visual acceptance, single-source native requirement, color encoding and Unity validation remain unconfirmed.",
+    "Formal scene background is unchanged; whole-game completion is not claimed."
+  ],
+  "recordedAt": "2026-11-30T08:05:36.014435+00:00"
+}

@@ -1,0 +1,218 @@
+{
+  "assetId": "scene-03",
+  "leftCropFixed": [
+    0,
+    87,
+    960,
+    1167
+  ],
+  "search": {
+    "rightCropOriginXInclusive": [
+      0,
+      294
+    ],
+    "rightCropOriginYInclusive": [
+      0,
+      174
+    ],
+    "cropSize": [
+      960,
+      1080
+    ],
+    "candidatesMeasured": 51625
+  },
+  "method": "read-only adjacent edge RGB comparison; sources never modified",
+  "top20": [
+    {
+      "meanAbsoluteRgbDelta": 7.266666666666667,
+      "x": 154,
+      "y": 98
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.272222222222222,
+      "x": 154,
+      "y": 99
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.2746913580246915,
+      "x": 154,
+      "y": 94
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.275308641975308,
+      "x": 154,
+      "y": 97
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.277777777777778,
+      "x": 154,
+      "y": 95
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.2820987654320986,
+      "x": 154,
+      "y": 93
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.286419753086419,
+      "x": 156,
+      "y": 98
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.292283950617284,
+      "x": 156,
+      "y": 99
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.292901234567902,
+      "x": 154,
+      "y": 96
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.295679012345679,
+      "x": 154,
+      "y": 92
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.298148148148148,
+      "x": 156,
+      "y": 97
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.300308641975309,
+      "x": 155,
+      "y": 98
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.305864197530864,
+      "x": 155,
+      "y": 99
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.307098765432099,
+      "x": 155,
+      "y": 97
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.307407407407408,
+      "x": 156,
+      "y": 96
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.307716049382716,
+      "x": 154,
+      "y": 71
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.307716049382716,
+      "x": 156,
+      "y": 100
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.308641975308642,
+      "x": 154,
+      "y": 72
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.3089506172839505,
+      "x": 154,
+      "y": 100
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.312654320987654,
+      "x": 154,
+      "y": 91
+    }
+  ],
+  "defaultRightCrop": [
+    147,
+    87,
+    1107,
+    1167
+  ],
+  "selectedRightCrop": [
+    154,
+    98,
+    1114,
+    1178
+  ],
+  "defaultSeam": {
+    "method": "absolute RGB delta between output adjacent columns x959 and x960; no acceptance threshold",
+    "meanAbsoluteRgbDelta": 7.53858024691358,
+    "maxSingleChannelDelta": 98,
+    "maxRowMeanAbsoluteRgbDelta": 55.666666666666664,
+    "p95RowMeanAbsoluteRgbDelta": 18.333333333333332,
+    "sections": [
+      {
+        "outputY": [
+          0,
+          270
+        ],
+        "meanAbsoluteRgbDelta": 9.169135802469135
+      },
+      {
+        "outputY": [
+          270,
+          540
+        ],
+        "meanAbsoluteRgbDelta": 5.495061728395061
+      },
+      {
+        "outputY": [
+          540,
+          810
+        ],
+        "meanAbsoluteRgbDelta": 7.120987654320988
+      },
+      {
+        "outputY": [
+          810,
+          1080
+        ],
+        "meanAbsoluteRgbDelta": 8.369135802469136
+      }
+    ],
+    "numericalResultIsVisualPass": false
+  },
+  "selectedSeam": {
+    "method": "absolute RGB delta between output adjacent columns x959 and x960; no acceptance threshold",
+    "meanAbsoluteRgbDelta": 7.266666666666667,
+    "maxSingleChannelDelta": 99,
+    "maxRowMeanAbsoluteRgbDelta": 63.0,
+    "p95RowMeanAbsoluteRgbDelta": 17.68333333333332,
+    "sections": [
+      {
+        "outputY": [
+          0,
+          270
+        ],
+        "meanAbsoluteRgbDelta": 8.78888888888889
+      },
+      {
+        "outputY": [
+          270,
+          540
+        ],
+        "meanAbsoluteRgbDelta": 5.3012345679012345
+      },
+      {
+        "outputY": [
+          540,
+          810
+        ],
+        "meanAbsoluteRgbDelta": 7.688888888888889
+      },
+      {
+        "outputY": [
+          810,
+          1080
+        ],
+        "meanAbsoluteRgbDelta": 7.287654320987654
+      }
+    ],
+    "numericalResultIsVisualPass": false
+  },
+  "selectionReason": "Actual comparison found the 7px right / 11px down source registration slightly calmer at the center cloud transition. The step is still visible; this remains a user-review candidate.",
+  "numericalMinimumGrantsVisualPass": false,
+  "recordedAt": "2026-11-30T08:05:36.014435+00:00"
+}

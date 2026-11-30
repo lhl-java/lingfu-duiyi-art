@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><title>board01 native tile candidates — 1:1 review</title>
+<style>body{margin:20px;background:#24292b;color:#f4f1e8;font:16px/1.5 system-ui}a{color:#99dac9}button{font:inherit;margin:0 6px 16px 0} .viewport{position:relative;width:1920px;height:1080px;display:flex}.tile{position:relative;width:960px;height:1080px;overflow:hidden;flex:none}.tile img{position:absolute;left:-147px;top:-87px;max-width:none;max-height:none;transform:none}.join{display:none;position:absolute;left:959px;top:0;bottom:0;width:2px;background:#f447be;pointer-events:none}.show .join{display:block}code{color:#c4e5da}</style>
+<h1>board01 两块原生背景候选 — 待验收</h1>
+<p>1 CSS px = 1 source px；视窗 1920×1080，可横向滚动。每张保留 [147,87,1107,1167) 的 960×1080 原生区。未绘制接缝、未模糊、未调色、未放大；未输出正式 1920 PNG。两块独立 AI 源图不能称为单张原生 1920 成图。</p>
+<button onclick="document.querySelector('.viewport').classList.toggle('show')">显示/隐藏中心接缝标线</button>
+<p><a href="../../../records/continuation-20261127/board01-native-tiles/layout-v1.json">逐图参考与布局记录</a> · <a href="../../../qa/continuation-20261127/board01-native-tiles/technical-v1.json">技术记录</a></p>
+<div class="viewport"><div class="tile"><img src="../../../art/scenes/board-01-native-tiles/left-v1.png" alt="left raw candidate"></div><div class="tile"><img src="../../../art/scenes/board-01-native-tiles/right-v1.png" alt="right raw candidate"></div><div class="join"></div></div>
+</html>

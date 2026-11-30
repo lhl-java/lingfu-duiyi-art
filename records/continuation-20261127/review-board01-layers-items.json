@@ -118,35 +118,80 @@
     },
     {
       "id": "board-01-foreground::default",
-      "file": "art/scenes/board-01-foreground-v3.png",
-      "sha256": "22633eb123d3f70d8aa96637b83d6c98ae0813cc5511f9ee202d826187d6320a",
+      "file": "delivery/boards/board-01/candidates/foreground-registered-v1.png",
+      "sha256": "094f1670e5882ccea336f434d2466eaeac1054b1679a2d5143f0d3ea8008885f",
       "source": "art/scenes/sources/board-01-foreground-v3-native.png",
       "sourceSha256": "7d49a37c37bb0f3cf9297dd912e32fd9ea2b1712177404d4f7913d3fa3e37341",
       "generationRecord": "art/scenes/sources/board-01-foreground-v3-native.png.generation.json",
-      "processingRecord": "art/scenes/board-01-foreground-v3.png.processing.json",
-      "qaRecord": "qa/continuation-20261127/board-01-foreground-layers-review.json",
+      "processingRecord": "delivery/boards/board-01/candidates/foreground-registered-v1.png.processing.json",
+      "qaRecord": "qa/continuation-20261127/board-01-foreground-registered-v1-review.json",
       "actualProcessing": {
-        "operation": "native_rgba_weak_alpha_cleanup_and_centered_1to1_transparent_padding",
+        "file": "delivery/boards/board-01/candidates/foreground-registered-v1.png",
+        "sha256": "094f1670e5882ccea336f434d2466eaeac1054b1679a2d5143f0d3ea8008885f",
+        "source": "art/scenes/sources/board-01-foreground-v3-native.png",
+        "sourceSha256": "7d49a37c37bb0f3cf9297dd912e32fd9ea2b1712177404d4f7913d3fa3e37341",
+        "generationRecord": "art/scenes/sources/board-01-foreground-v3-native.png.generation.json",
+        "sourceNativeSize": [
+          1671,
+          941
+        ],
+        "canvas": [
+          1920,
+          1080
+        ],
+        "mode": "RGBA",
+        "operation": "native_foreground_weak_alpha_finish_and_registered_unit_scale_padding",
+        "sourceScale": 1,
         "scale": [
           1,
           1
         ],
+        "sourceOffset": [
+          127,
+          69
+        ],
         "offset": [
+          127,
+          69
+        ],
+        "upscaled": false,
+        "originalCenteredOffset": [
           124,
           69
         ],
-        "weakAlphaThreshold": 8,
-        "weakAlphaPixelsCleared": 10115,
-        "source": "art/scenes/sources/board-01-foreground-v3-native.png",
-        "sourceSha256": "7d49a37c37bb0f3cf9297dd912e32fd9ea2b1712177404d4f7913d3fa3e37341",
-        "sourceNativeCanvas": [
-          1671,
-          941
+        "registrationDelta": [
+          3,
+          0
         ],
-        "outputCanvas": [
-          1920,
-          1080
-        ]
+        "weakAlphaThreshold": 8,
+        "sourceArtPixelsRedrawn": false,
+        "sourceArtPixelsRescaled": false,
+        "noAiCallForThisExport": true,
+        "nativeResolutionRequirementMet": false,
+        "fixedClearRect": [
+          325,
+          248,
+          1595,
+          887
+        ],
+        "nonzeroAlphaInsideClearRect": 0,
+        "derivedFrom": [
+          {
+            "path": "art/scenes/sources/board-01-foreground-v3-native.png",
+            "sha256": "7d49a37c37bb0f3cf9297dd912e32fd9ea2b1712177404d4f7913d3fa3e37341",
+            "generationRecord": "art/scenes/sources/board-01-foreground-v3-native.png.generation.json",
+            "generationRecordSha256": "6c8155802f591d49281a09d3f3f7ddcb52fa03c9ea382ad36a5c0a05d4974d84"
+          }
+        ],
+        "warnings": [
+          "Native source remains1671x941, below the recorded1920x1080 source-canvas minimum.",
+          "Static foreground registration is not whole-board, background, style or Unity acceptance.",
+          "Original color fringes and alpha appearance remain for user review."
+        ],
+        "recordedAt": "2026-11-30T07:30:04.939317+00:00",
+        "status": "candidate_pending_user_review",
+        "actualModel": null,
+        "actualQuality": null
       },
       "actualModel": null,
       "actualQuality": null,
@@ -155,108 +200,18 @@
       "userReviewConfirmed": false,
       "previews": [
         {
-          "file": "previews/continuation-20261127/board01-layers/board-01-foreground-light-thumb.png",
-          "sha256": "ff7c8a88e564874bd6df908d2623e7626f12684c2f238cbfbc81b48ef9484355"
+          "file": "previews/continuation-20261127/board01-registered/foreground-light-512.png",
+          "sha256": "10cfdb00df5119a27eb388b9e8f38d13db785f0ab537510d99b8ee0f9a92c6fe"
         },
         {
-          "file": "previews/continuation-20261127/board01-layers/board-01-foreground-dark-thumb.png",
-          "sha256": "ce4ace692efe58564429fc5f8e8e331b019949fd9051f485be14dd8c353c7859"
+          "file": "previews/continuation-20261127/board01-registered/foreground-dark-512.png",
+          "sha256": "900586a5dc00bbc2bde02af5f46f7c067ebedc96d522d5f8dd782863972dd9dd"
         }
       ],
       "warnings": [
-        {
-          "id": "native_canvas",
-          "status": "FAIL",
-          "value": [
-            1671,
-            941
-          ],
-          "threshold": [
-            1920,
-            1080
-          ],
-          "files": [
-            "art/scenes/sources/board-01-foreground-v3-native.png"
-          ]
-        },
-        {
-          "id": "native_guide_mapped_clearance",
-          "status": "FAIL",
-          "value": 9,
-          "threshold": 0,
-          "rectangle": [
-            325,
-            248,
-            1595,
-            887
-          ],
-          "files": [
-            "art/scenes/board-01-foreground-v3.png"
-          ]
-        },
-        {
-          "id": "requested_viewport_gameplay_clearance",
-          "status": "WARN",
-          "value": 14448,
-          "threshold": 0,
-          "rectangle": [
-            230,
-            205,
-            1690,
-            940
-          ],
-          "note": "The smaller native source was padded, so its mapped guide differs from the originally requested full-viewport guide. Client slot validation is pending.",
-          "files": [
-            "art/scenes/board-01-foreground-v3.png"
-          ]
-        },
-        {
-          "id": "foreground_local_edit_native_canvas_lock",
-          "status": "WARN",
-          "value": [
-            1671,
-            941
-          ],
-          "threshold": [
-            1672,
-            941
-          ],
-          "note": "The host returned1671x941 for the local leaf repair, one native column narrower. No resizing was applied; left/top padding remains124/69 and right padding125.",
-          "files": [
-            "art/scenes/sources/board-01-foreground-v3-native.png"
-          ]
-        },
-        {
-          "id": "native_edge_color_fringe_review",
-          "status": "WARN",
-          "value": "Visible warm/yellow-green edge tint on dark preview; only alpha<=8 residue cleanup was applied. No color-key extraction or repaint.",
-          "threshold": "art review of light/dark edge quality",
-          "files": [
-            "art/scenes/board-01-foreground-v3.png"
-          ]
-        },
-        {
-          "id": "client_slot_validation",
-          "status": "WARN",
-          "value": "not_started",
-          "threshold": "actual client two rows of seven, heroes, hand and relic/qi clearance validated",
-          "files": [
-            "art/scenes/board-01-foreground-v3.png"
-          ]
-        },
-        {
-          "id": "color_encoding_and_actual_model_quality",
-          "status": "WARN",
-          "value": {
-            "colorEncodingVerified": false,
-            "actualModel": null,
-            "actualQuality": null
-          },
-          "threshold": "client color rendering verified; actual host model/quality not disclosed",
-          "files": [
-            "art/scenes/sources/board-01-foreground-v3-native.png"
-          ]
-        }
+        "Native source remains1671x941, below the recorded1920x1080 source-canvas minimum.",
+        "Static foreground registration is not whole-board, background, style or Unity acceptance.",
+        "Original color fringes and alpha appearance remain for user review."
       ]
     },
     {
@@ -442,5 +397,156 @@
   "backgroundNativeMinimumUnresolved": true,
   "clientSlotValidation": "not_started",
   "allGameArtComplete": false,
-  "note": "Only explicit per-layer candidates. No entry implies a board passed; no image implies animation. Root owns shared inventory registration."
+  "note": "Only explicit per-layer candidates. No entry implies a board passed; no image implies animation. Root owns shared inventory registration.",
+  "supersededReviewItems": [
+    {
+      "item": {
+        "id": "board-01-foreground::default",
+        "file": "art/scenes/board-01-foreground-v3.png",
+        "sha256": "22633eb123d3f70d8aa96637b83d6c98ae0813cc5511f9ee202d826187d6320a",
+        "source": "art/scenes/sources/board-01-foreground-v3-native.png",
+        "sourceSha256": "7d49a37c37bb0f3cf9297dd912e32fd9ea2b1712177404d4f7913d3fa3e37341",
+        "generationRecord": "art/scenes/sources/board-01-foreground-v3-native.png.generation.json",
+        "processingRecord": "art/scenes/board-01-foreground-v3.png.processing.json",
+        "qaRecord": "qa/continuation-20261127/board-01-foreground-layers-review.json",
+        "actualProcessing": {
+          "operation": "native_rgba_weak_alpha_cleanup_and_centered_1to1_transparent_padding",
+          "scale": [
+            1,
+            1
+          ],
+          "offset": [
+            124,
+            69
+          ],
+          "weakAlphaThreshold": 8,
+          "weakAlphaPixelsCleared": 10115,
+          "source": "art/scenes/sources/board-01-foreground-v3-native.png",
+          "sourceSha256": "7d49a37c37bb0f3cf9297dd912e32fd9ea2b1712177404d4f7913d3fa3e37341",
+          "sourceNativeCanvas": [
+            1671,
+            941
+          ],
+          "outputCanvas": [
+            1920,
+            1080
+          ]
+        },
+        "actualModel": null,
+        "actualQuality": null,
+        "status": "candidate_pending_user_review",
+        "artAcceptance": "pending",
+        "userReviewConfirmed": false,
+        "previews": [
+          {
+            "file": "previews/continuation-20261127/board01-layers/board-01-foreground-light-thumb.png",
+            "sha256": "ff7c8a88e564874bd6df908d2623e7626f12684c2f238cbfbc81b48ef9484355"
+          },
+          {
+            "file": "previews/continuation-20261127/board01-layers/board-01-foreground-dark-thumb.png",
+            "sha256": "ce4ace692efe58564429fc5f8e8e331b019949fd9051f485be14dd8c353c7859"
+          }
+        ],
+        "warnings": [
+          {
+            "id": "native_canvas",
+            "status": "FAIL",
+            "value": [
+              1671,
+              941
+            ],
+            "threshold": [
+              1920,
+              1080
+            ],
+            "files": [
+              "art/scenes/sources/board-01-foreground-v3-native.png"
+            ]
+          },
+          {
+            "id": "native_guide_mapped_clearance",
+            "status": "FAIL",
+            "value": 9,
+            "threshold": 0,
+            "rectangle": [
+              325,
+              248,
+              1595,
+              887
+            ],
+            "files": [
+              "art/scenes/board-01-foreground-v3.png"
+            ]
+          },
+          {
+            "id": "requested_viewport_gameplay_clearance",
+            "status": "WARN",
+            "value": 14448,
+            "threshold": 0,
+            "rectangle": [
+              230,
+              205,
+              1690,
+              940
+            ],
+            "note": "The smaller native source was padded, so its mapped guide differs from the originally requested full-viewport guide. Client slot validation is pending.",
+            "files": [
+              "art/scenes/board-01-foreground-v3.png"
+            ]
+          },
+          {
+            "id": "foreground_local_edit_native_canvas_lock",
+            "status": "WARN",
+            "value": [
+              1671,
+              941
+            ],
+            "threshold": [
+              1672,
+              941
+            ],
+            "note": "The host returned1671x941 for the local leaf repair, one native column narrower. No resizing was applied; left/top padding remains124/69 and right padding125.",
+            "files": [
+              "art/scenes/sources/board-01-foreground-v3-native.png"
+            ]
+          },
+          {
+            "id": "native_edge_color_fringe_review",
+            "status": "WARN",
+            "value": "Visible warm/yellow-green edge tint on dark preview; only alpha<=8 residue cleanup was applied. No color-key extraction or repaint.",
+            "threshold": "art review of light/dark edge quality",
+            "files": [
+              "art/scenes/board-01-foreground-v3.png"
+            ]
+          },
+          {
+            "id": "client_slot_validation",
+            "status": "WARN",
+            "value": "not_started",
+            "threshold": "actual client two rows of seven, heroes, hand and relic/qi clearance validated",
+            "files": [
+              "art/scenes/board-01-foreground-v3.png"
+            ]
+          },
+          {
+            "id": "color_encoding_and_actual_model_quality",
+            "status": "WARN",
+            "value": {
+              "colorEncodingVerified": false,
+              "actualModel": null,
+              "actualQuality": null
+            },
+            "threshold": "client color rendering verified; actual host model/quality not disclosed",
+            "files": [
+              "art/scenes/sources/board-01-foreground-v3-native.png"
+            ]
+          }
+        ]
+      },
+      "reason": "Same native foreground re-exported at +3px static registration; fixed clear rectangle is unchanged.",
+      "previousRecordArchive": "records/continuation-20261127/metadata-history/board01-layer-review-before-registered-foreground.json",
+      "previousRecordArchiveSha256": "d5706e0ba1ed6ae368f855bfc38c5a692da93bce0520195939b367e28630d5dd"
+    }
+  ],
+  "registeredForegroundUpdatedAt": "2026-11-30T07:30:04.939317+00:00"
 }

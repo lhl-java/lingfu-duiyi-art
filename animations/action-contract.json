@@ -86,8 +86,8 @@
     "tokenMinions": 12,
     "viewsPerEntity": 1,
     "actions": 456,
-    "completed": 14,
-    "accepted": 14,
+    "completed": 18,
+    "accepted": 18,
     "heroActions": 21,
     "tutorialEnemyActions": 30,
     "minionAndTokenActions": 360,
@@ -6365,8 +6365,8 @@
       "entityId": "hero-02",
       "viewId": "portrait-front-three-quarter",
       "actionId": "defeat",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "designSpecification": {
         "kind": "oneshot",
         "targetDurationMs": 720,
@@ -6379,32 +6379,118 @@
         ],
         "motion": "直接绘制失落、法器下垂和终止姿态，亲切无血腥；消散特效另交付"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 6,
+      "actualDurationMs": 720,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        665,
+        1250
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "delivery/characters/hero-02/master.png",
         "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d"
       },
       "generatedClip": null,
-      "outputDirectory": "delivery/animations/hero-02/portrait/defeat",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "outputDirectory": "delivery/animations/hero-02/front3q/defeat",
+      "rgbaSequence": [
+        "delivery/animations/hero-02/front3q/defeat/frames/frame-00.png",
+        "delivery/animations/hero-02/front3q/defeat/frames/frame-01.png",
+        "delivery/animations/hero-02/front3q/defeat/frames/frame-02.png",
+        "delivery/animations/hero-02/front3q/defeat/frames/frame-03.png",
+        "delivery/animations/hero-02/front3q/defeat/frames/frame-04.png",
+        "delivery/animations/hero-02/front3q/defeat/frames/frame-05.png"
+      ],
+      "atlas": "delivery/animations/hero-02/front3q/defeat/atlas.png",
+      "sliceMap": "delivery/animations/hero-02/front3q/defeat/atlas.json",
+      "playbackPreview": "delivery/animations/hero-02/front3q/defeat/previews/defeat-light-512.gif",
+      "generationRecord": [
+        "animations/hero-02/front3q/defeat/source/frame-01-v2.png.generation.json",
+        "animations/hero-02/front3q/defeat/source/frame-02-v2.png.generation.json",
+        "animations/hero-02/front3q/defeat/source/frame-03-v2.png.generation.json",
+        "animations/hero-02/front3q/defeat/source/frame-04-v2.png.generation.json",
+        "animations/hero-02/front3q/defeat/source/frame-05-v2.png.generation.json",
+        "animations/hero-02/front3q/defeat/source/frame-06-v2.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "苏小铃",
-      "masterAssetId": "master-hero-02"
+      "masterAssetId": "master-hero-02",
+      "candidateProduction": "art_accepted",
+      "reviewedCandidatePackage": {
+        "animation": "delivery/animations/hero-02/front3q/defeat/animation.json",
+        "sha256": "c172b0604af2101646f6c4fb2c158ba39cb5333e96d49e8a372f3f2fbe350367",
+        "qaRecord": "qa/continuation-20261127/hero-02-defeat-candidate.json",
+        "frameCount": 6,
+        "durationsMs": [
+          120,
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "totalDurationMs": 720,
+        "loop": false,
+        "canvas": [
+          1344,
+          1344
+        ],
+        "userReviewStatus": "pending",
+        "completedActionCount": 0,
+        "batchDate": "20261127"
+      },
+      "frameDurationsMs": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/hero-02-defeat-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "4套全部通过",
+        "evidence": "records/user-reviews/20261130/anim-hero-02-portrait-defeat.json",
+        "evidenceSha256": "592c21056992420af67e262e7a1421ee90f7cd4843f0ac6e9533137b4b0d75a0",
+        "observedAt": "2026-11-30T08:30:08.289371+00:00",
+        "candidate": {
+          "path": "delivery/animations/hero-02/front3q/defeat/atlas.png",
+          "sha256": "b656a6418d6f4eda916fb4d34338007cbd8f76ef758d68c27e0683fb1e3b5a28"
+        },
+        "reviewedSequenceSha256": "bbf882092b023dfaa8f956004ebfb328d4596ba0a9c4b2daf198fc5978b586f3",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "acceptedPackage": {
+        "animation": "delivery/animations/hero-02/front3q/defeat/animation.json",
+        "sha256": "e14842017d7988b4a79439c47a9a900178f8a0e5ad19074512489b5792e995ec",
+        "reviewedSequenceSha256": "bbf882092b023dfaa8f956004ebfb328d4596ba0a9c4b2daf198fc5978b586f3",
+        "previews": [
+          "delivery/animations/hero-02/front3q/defeat/atlas.png",
+          "delivery/animations/hero-02/front3q/defeat/previews/defeat-light-512.gif",
+          "delivery/animations/hero-02/front3q/defeat/previews/defeat-light-128.gif",
+          "delivery/animations/hero-02/front3q/defeat/previews/defeat-dark-512.gif",
+          "delivery/animations/hero-02/front3q/defeat/previews/defeat-dark-128.gif",
+          "delivery/animations/hero-02/front3q/defeat/previews/contact-light-dark.png",
+          "delivery/animations/hero-02/front3q/defeat/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-hero-03-portrait-idle",
@@ -6474,8 +6560,8 @@
       "entityId": "hero-03",
       "viewId": "portrait-front-three-quarter",
       "actionId": "enter",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "designSpecification": {
         "kind": "oneshot",
         "targetDurationMs": 560,
@@ -6488,32 +6574,117 @@
         ],
         "motion": "直接绘制蓄势、亮相、展法器和收势等关键姿势；召唤光效另交付"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 6,
+      "actualDurationMs": 560,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        650,
+        1270
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "delivery/characters/hero-03/master.png",
         "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa"
       },
       "generatedClip": null,
-      "outputDirectory": "delivery/animations/hero-03/portrait/enter",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "outputDirectory": "delivery/animations/hero-03/front3q/enter",
+      "rgbaSequence": [
+        "delivery/animations/hero-03/front3q/enter/frames/frame-00.png",
+        "delivery/animations/hero-03/front3q/enter/frames/frame-01.png",
+        "delivery/animations/hero-03/front3q/enter/frames/frame-02.png",
+        "delivery/animations/hero-03/front3q/enter/frames/frame-03.png",
+        "delivery/animations/hero-03/front3q/enter/frames/frame-04.png",
+        "delivery/animations/hero-03/front3q/enter/frames/frame-05.png"
+      ],
+      "atlas": "delivery/animations/hero-03/front3q/enter/atlas.png",
+      "sliceMap": "delivery/animations/hero-03/front3q/enter/atlas.json",
+      "playbackPreview": "delivery/animations/hero-03/front3q/enter/previews/enter-light-512.gif",
+      "generationRecord": [
+        "animations/hero-03/front3q/enter/source/frame-01-v1.png.generation.json",
+        "animations/hero-03/front3q/enter/source/frame-02-v1.png.generation.json",
+        "animations/hero-03/front3q/enter/source/frame-03-v1.png.generation.json",
+        "animations/hero-03/front3q/enter/source/frame-04-v1.png.generation.json",
+        "animations/hero-03/front3q/enter/source/frame-05-v2.png.generation.json",
+        "animations/hero-03/front3q/enter/source/frame-06-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "胡百草",
-      "masterAssetId": "master-hero-03"
+      "masterAssetId": "master-hero-03",
+      "candidateProduction": "art_accepted",
+      "reviewedCandidatePackage": {
+        "animation": "delivery/animations/hero-03/front3q/enter/animation.json",
+        "sha256": "e2fdb85e4ce4f05b8a7b96e343f35ca0606c384a306b1a9647f0cef71bbc3570",
+        "qaRecord": "qa/continuation-20261127/hero-03-enter-candidate.json",
+        "frameCount": 6,
+        "durationsMs": [
+          70,
+          80,
+          90,
+          90,
+          100,
+          130
+        ],
+        "totalDurationMs": 560,
+        "loop": false,
+        "canvas": [
+          1344,
+          1344
+        ],
+        "userReviewStatus": "pending",
+        "completedActionCount": 0,
+        "batchDate": "20261127"
+      },
+      "frameDurationsMs": [
+        70,
+        80,
+        90,
+        90,
+        100,
+        130
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/hero-03-enter-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "4套全部通过",
+        "evidence": "records/user-reviews/20261130/anim-hero-03-portrait-enter.json",
+        "evidenceSha256": "eee77349e62af2f0bcf8f03ac0df60e648bb39c9f7319f4dbaeb63b65c714b28",
+        "observedAt": "2026-11-30T08:30:42.966839+00:00",
+        "candidate": {
+          "path": "delivery/animations/hero-03/front3q/enter/atlas.png",
+          "sha256": "73ee7db08e4c0b88f29b5cae26d9a03e547da62555e0a73b9aeb474484c9af4a"
+        },
+        "reviewedSequenceSha256": "c83832c0ab8005cd8aac250f02214189307c70c26bd64af386afe1bb947f9e2e",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "acceptedPackage": {
+        "animation": "delivery/animations/hero-03/front3q/enter/animation.json",
+        "sha256": "c86960a6693999ec430e53e75a515bdc06782ddf717dda0458c78fec112cec0f",
+        "reviewedSequenceSha256": "c83832c0ab8005cd8aac250f02214189307c70c26bd64af386afe1bb947f9e2e",
+        "previews": [
+          "delivery/animations/hero-03/front3q/enter/previews/enter-light-512.gif",
+          "delivery/animations/hero-03/front3q/enter/previews/enter-light-128.gif",
+          "delivery/animations/hero-03/front3q/enter/previews/enter-dark-512.gif",
+          "delivery/animations/hero-03/front3q/enter/previews/enter-dark-128.gif",
+          "delivery/animations/hero-03/front3q/enter/previews/contact-light-dark.png",
+          "delivery/animations/hero-03/front3q/enter/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-hero-03-portrait-cast",
@@ -8876,8 +9047,8 @@
       "entityId": "collectible-f01-minion-02",
       "viewId": "portrait-front-three-quarter",
       "actionId": "attack",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "designSpecification": {
         "kind": "oneshot",
         "targetDurationMs": 640,
@@ -8890,11 +9061,20 @@
         ],
         "motion": "直接绘制6帧准备、蓄力、攻击发力、跟随、回收、归位，保持镜头和持械侧；飞行弹道另交付"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 6,
+      "actualDurationMs": 640,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        687,
+        1256
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "delivery/characters/collectible-f01-minion-02/master.png",
@@ -8930,21 +9110,98 @@
         "unityValidation": "not_started"
       },
       "generatedClip": null,
-      "outputDirectory": "delivery/animations/collectible-f01-minion-02/portrait/attack",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "outputDirectory": "delivery/animations/collectible-f01-minion-02/front3q/attack",
+      "rgbaSequence": [
+        "delivery/animations/collectible-f01-minion-02/front3q/attack/frames/frame-00.png",
+        "delivery/animations/collectible-f01-minion-02/front3q/attack/frames/frame-01.png",
+        "delivery/animations/collectible-f01-minion-02/front3q/attack/frames/frame-02.png",
+        "delivery/animations/collectible-f01-minion-02/front3q/attack/frames/frame-03.png",
+        "delivery/animations/collectible-f01-minion-02/front3q/attack/frames/frame-04.png",
+        "delivery/animations/collectible-f01-minion-02/front3q/attack/frames/frame-05.png"
+      ],
+      "atlas": "delivery/animations/collectible-f01-minion-02/front3q/attack/atlas.png",
+      "sliceMap": "delivery/animations/collectible-f01-minion-02/front3q/attack/atlas.json",
+      "playbackPreview": "delivery/animations/collectible-f01-minion-02/front3q/attack/previews/attack-light-512.gif",
+      "generationRecord": [
+        "animations/collectible-f01-minion-02/front3q/attack/source/frame-01-v1.png.generation.json",
+        "animations/collectible-f01-minion-02/front3q/attack/source/frame-02-v1.png.generation.json",
+        "animations/collectible-f01-minion-02/front3q/attack/source/frame-03-v1.png.generation.json",
+        "animations/collectible-f01-minion-02/front3q/attack/source/frame-04-v1.png.generation.json",
+        "animations/collectible-f01-minion-02/front3q/attack/source/frame-05-v1.png.generation.json",
+        "animations/collectible-f01-minion-02/front3q/attack/source/frame-06-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "青竹剑客",
-      "masterAssetId": "master-collectible-f01-minion-02"
+      "masterAssetId": "master-collectible-f01-minion-02",
+      "candidateProduction": "art_accepted",
+      "reviewedCandidatePackage": {
+        "animation": "delivery/animations/collectible-f01-minion-02/front3q/attack/animation.json",
+        "sha256": "bd89134879785f3a86b5af83cbd9ff46bb31619b1e987ee6e8464f29f4e2913d",
+        "qaRecord": "qa/continuation-20261127/qingzhu-attack-candidate.json",
+        "frameCount": 6,
+        "durationsMs": [
+          100,
+          140,
+          70,
+          90,
+          100,
+          140
+        ],
+        "totalDurationMs": 640,
+        "loop": false,
+        "canvas": [
+          1344,
+          1344
+        ],
+        "userReviewStatus": "pending",
+        "completedActionCount": 0,
+        "batchDate": "20261127"
+      },
+      "frameDurationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/qingzhu-attack-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "4套全部通过",
+        "evidence": "records/user-reviews/20261130/anim-collectible-f01-minion-02-portrait-attack.json",
+        "evidenceSha256": "657a6bb710f44ac550c80b6856189b5913677c41c704062fa90078b603775f87",
+        "observedAt": "2026-11-30T08:30:42.966839+00:00",
+        "candidate": {
+          "path": "delivery/animations/collectible-f01-minion-02/front3q/attack/atlas.png",
+          "sha256": "43b72c0c057a32b78c63bd749093e18740f7c7f48c79d019c55f9fdf10c5acfa"
+        },
+        "reviewedSequenceSha256": "ebf63833fcbb9698f48e816fadad66d144910353fe4f20ae1a47fd57aa8493b0",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "acceptedPackage": {
+        "animation": "delivery/animations/collectible-f01-minion-02/front3q/attack/animation.json",
+        "sha256": "6f981c440ec45937a7693729b21ca17daae50f3a1c40499681f515fda2228e19",
+        "reviewedSequenceSha256": "ebf63833fcbb9698f48e816fadad66d144910353fe4f20ae1a47fd57aa8493b0",
+        "previews": [
+          "delivery/animations/collectible-f01-minion-02/front3q/attack/atlas.png",
+          "delivery/animations/collectible-f01-minion-02/front3q/attack/previews/attack-light-512.gif",
+          "delivery/animations/collectible-f01-minion-02/front3q/attack/previews/attack-light-128.gif",
+          "delivery/animations/collectible-f01-minion-02/front3q/attack/previews/attack-dark-512.gif",
+          "delivery/animations/collectible-f01-minion-02/front3q/attack/previews/attack-dark-128.gif",
+          "delivery/animations/collectible-f01-minion-02/front3q/attack/previews/contact-light-dark.png",
+          "delivery/animations/collectible-f01-minion-02/front3q/attack/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-collectible-f01-minion-02-portrait-hurt",
@@ -35083,8 +35340,8 @@
       "entityId": "hero-03",
       "viewId": "portrait-front-three-quarter",
       "actionId": "attack",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "designSpecification": {
         "kind": "oneshot",
         "targetDurationMs": 640,
@@ -35097,32 +35354,119 @@
         ],
         "motion": "直接绘制6帧准备、蓄力、攻击发力、跟随、回收、归位，保持镜头和持械侧；飞行弹道另交付"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 6,
+      "actualDurationMs": 640,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        648,
+        1262
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "delivery/characters/hero-03/master.png",
         "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa"
       },
       "generatedClip": null,
-      "outputDirectory": "delivery/animations/hero-03/portrait/attack",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "outputDirectory": "delivery/animations/hero-03/front3q/attack",
+      "rgbaSequence": [
+        "delivery/animations/hero-03/front3q/attack/frames/frame-00.png",
+        "delivery/animations/hero-03/front3q/attack/frames/frame-01.png",
+        "delivery/animations/hero-03/front3q/attack/frames/frame-02.png",
+        "delivery/animations/hero-03/front3q/attack/frames/frame-03.png",
+        "delivery/animations/hero-03/front3q/attack/frames/frame-04.png",
+        "delivery/animations/hero-03/front3q/attack/frames/frame-05.png"
+      ],
+      "atlas": "delivery/animations/hero-03/front3q/attack/atlas.png",
+      "sliceMap": "delivery/animations/hero-03/front3q/attack/atlas.json",
+      "playbackPreview": "delivery/animations/hero-03/front3q/attack/previews/attack-light-512.gif",
+      "generationRecord": [
+        "animations/hero-03/front3q/attack/source/frame-01-native-v1.png.generation.json",
+        "animations/hero-03/front3q/attack/source/frame-02-native-v1.png.generation.json",
+        "animations/hero-03/front3q/attack/source/frame-03-native-v1.png.generation.json",
+        "animations/hero-03/front3q/attack/source/frame-04-native-v1.png.generation.json",
+        "animations/hero-03/front3q/attack/source/frame-05-native-v1.png.generation.json",
+        "animations/hero-03/front3q/attack/source/frame-06-native-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "胡百草",
-      "masterAssetId": "master-hero-03"
+      "masterAssetId": "master-hero-03",
+      "candidateProduction": "art_accepted",
+      "reviewedCandidatePackage": {
+        "animation": "delivery/animations/hero-03/front3q/attack/animation.json",
+        "sha256": "8154564f2b54e307e309a3bc759a280068f481efa142156355419b91d5dd9788",
+        "qaRecord": "qa/continuation-20261127/hero-03-attack-candidate.json",
+        "frameCount": 6,
+        "durationsMs": [
+          100,
+          140,
+          70,
+          90,
+          100,
+          140
+        ],
+        "totalDurationMs": 640,
+        "loop": false,
+        "canvas": [
+          1344,
+          1344
+        ],
+        "userReviewStatus": "pending",
+        "completedActionCount": 0,
+        "batchDate": "20261127"
+      },
+      "frameDurationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/hero-03-attack-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "4套全部通过",
+        "evidence": "records/user-reviews/20261130/anim-hero-03-portrait-attack.json",
+        "evidenceSha256": "efdb70918261bfb3b3e173566a1f26335c4ff603e21363e0bace6179f583353a",
+        "observedAt": "2026-11-30T08:30:08.289371+00:00",
+        "candidate": {
+          "path": "delivery/animations/hero-03/front3q/attack/atlas.png",
+          "sha256": "5a49db42903f097b3319c1c2d7dccc163af37010e6170d007e0ce584ee8fdb1c"
+        },
+        "reviewedSequenceSha256": "9dbf972d1f0c896f70ba3f14d7bff1db4e465719a9b23edfecef0fcd2941e33e",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "acceptedPackage": {
+        "animation": "delivery/animations/hero-03/front3q/attack/animation.json",
+        "sha256": "107976a65c6902b3b760feb75994fde764bc8044da1dd8946b921236c3aaaa8f",
+        "reviewedSequenceSha256": "9dbf972d1f0c896f70ba3f14d7bff1db4e465719a9b23edfecef0fcd2941e33e",
+        "previews": [
+          "delivery/animations/hero-03/front3q/attack/atlas.png",
+          "delivery/animations/hero-03/front3q/attack/previews/attack-light-512.gif",
+          "delivery/animations/hero-03/front3q/attack/previews/attack-light-128.gif",
+          "delivery/animations/hero-03/front3q/attack/previews/attack-dark-512.gif",
+          "delivery/animations/hero-03/front3q/attack/previews/attack-dark-128.gif",
+          "delivery/animations/hero-03/front3q/attack/previews/contact-light-dark.png",
+          "delivery/animations/hero-03/front3q/attack/previews/contact-128-light-dark.png",
+          "delivery/animations/hero-03/front3q/attack/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-classic-sanguo-guanyu-portrait-enter",
@@ -37240,7 +37584,7 @@
       "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
     }
   ],
-  "updatedAt": "2026-11-30T06:47:11.900932+00:00",
+  "updatedAt": "2026-11-30T08:30:48.904668+00:00",
   "motionSource": "direct_ai_drawn_2d_keyframes",
   "videoRequired": false,
   "historicalVideoRoute": {
@@ -37346,7 +37690,7 @@
       "characterMastersRequired": 81,
       "characterMastersAccepted": 81,
       "requiredActions": 411,
-      "acceptedActions": 14,
+      "acceptedActions": 18,
       "characterMastersProduced": 81,
       "characterMastersPendingUserReview": 0
     },

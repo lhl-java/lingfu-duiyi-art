@@ -1,0 +1,151 @@
+{
+  "leftCropFixed": [
+    0,
+    87,
+    960,
+    1167
+  ],
+  "rightCropOriginXInclusive": [
+    0,
+    294
+  ],
+  "rightCropOriginYInclusive": [
+    0,
+    174
+  ],
+  "candidatesMeasured": 51625,
+  "top20": [
+    {
+      "meanAbsoluteRgbDelta": 7.400617283950617,
+      "x": 158,
+      "y": 5
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.403086419753087,
+      "x": 158,
+      "y": 7
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.405864197530864,
+      "x": 158,
+      "y": 8
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.407407407407407,
+      "x": 158,
+      "y": 4
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.412654320987654,
+      "x": 158,
+      "y": 6
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.417283950617284,
+      "x": 156,
+      "y": 7
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.417592592592593,
+      "x": 157,
+      "y": 7
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.419753086419753,
+      "x": 157,
+      "y": 5
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.424382716049383,
+      "x": 157,
+      "y": 6
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.425925925925926,
+      "x": 157,
+      "y": 8
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.426851851851852,
+      "x": 156,
+      "y": 6
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.427777777777778,
+      "x": 155,
+      "y": 3
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.4299382716049385,
+      "x": 156,
+      "y": 5
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.4299382716049385,
+      "x": 157,
+      "y": 4
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.43179012345679,
+      "x": 154,
+      "y": 3
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.43641975308642,
+      "x": 154,
+      "y": 2
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.436728395061729,
+      "x": 155,
+      "y": 4
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.436728395061729,
+      "x": 158,
+      "y": 3
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.448148148148148,
+      "x": 156,
+      "y": 8
+    },
+    {
+      "meanAbsoluteRgbDelta": 7.457716049382716,
+      "x": 155,
+      "y": 2
+    }
+  ],
+  "selectedRightCrop": [
+    147,
+    87,
+    1107,
+    1167
+  ],
+  "selectedSeam": {
+    "method": "Adjacent output x959/x960 RGB absolute delta; descriptive only, no acceptance threshold",
+    "meanAbsoluteRgbDelta": 8.742901234567901,
+    "maxSingleChannelDelta": 98,
+    "maxRowMeanAbsoluteRgbDelta": 60.333333333333336,
+    "p95RowMeanAbsoluteRgbDelta": 20.68333333333332,
+    "numericalResultIsVisualPass": false
+  },
+  "numericalMinimumCrop": [
+    158,
+    5,
+    1118,
+    1085
+  ],
+  "numericalMinimumSeam": {
+    "method": "Adjacent output x959/x960 RGB absolute delta; descriptive only, no acceptance threshold",
+    "meanAbsoluteRgbDelta": 7.400617283950617,
+    "maxSingleChannelDelta": 69,
+    "maxRowMeanAbsoluteRgbDelta": 37.0,
+    "p95RowMeanAbsoluteRgbDelta": 23.333333333333332,
+    "numericalResultIsVisualPass": false
+  },
+  "numericalMinimumRejected": true,
+  "reason": "Actual full assembled inspection: y5 shifts the right cloud structure 82 pixels from the requested y87 and makes top/horizon discontinuity more apparent. Choose the requested registration despite its higher numerical delta.",
+  "numericalMinimumGrantsVisualPass": false,
+  "status": "needs_seam_repair_not_ready_for_user_review"
+}

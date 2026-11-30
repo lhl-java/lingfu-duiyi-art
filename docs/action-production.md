@@ -17,7 +17,7 @@
 
 剑修沈青岚、符师苏小铃、丹修胡百草及其余灵侍均按各自母版保留身份。统一为卡牌所需的正面略3/4单方向，不制作MMORPG导航、八方向行走或3D骨骼。法术/法器卡无独立人物时，不强加人物动作；技能和命中特效另列资源。
 
-首个示范沈青岚普通攻击6帧已完成全身2D动作阶段美术验收，正式包在 `delivery/animations/hero-01/front3q/attack`。实际时序[100,120,70,100,120,140]ms，共650ms，impact290ms；原速浏览器及真实6帧GIF已查看，证据为 `qa/hero01-attack-art-acceptance.json`。2026-10-30另完成同源512方卡内半身派生，固定裁切、同一时序、独立图集和原速预览已实看，见 `qa/hero01-attack-portrait-acceptance.json`。以上为首个示范时期的历史记录。当前逐项采用状态以 `animations/action-contract.json` 和 `qa/project-progress-latest.json` 为准；用户通过此前9套、新补2套及苏小铃胜利动作后，当前首发范围为14/411动作美术通过；经典人物独立组另有45项待制作，合计14/456通过、442未通过。新增母图候选不等于动作通过。派生不增加动作或生图数量，Unity验证仍未开始。
+首个示范沈青岚普通攻击6帧已完成全身2D动作阶段美术验收，正式包在 `delivery/animations/hero-01/front3q/attack`。实际时序[100,120,70,100,120,140]ms，共650ms，impact290ms；原速浏览器及真实6帧GIF已查看，证据为 `qa/hero01-attack-art-acceptance.json`。2026-10-30另完成同源512方卡内半身派生，固定裁切、同一时序、独立图集和原速预览已实看，见 `qa/hero01-attack-portrait-acceptance.json`。以上为首个示范时期的历史记录。当前逐项采用状态以 `animations/action-contract.json` 和 `qa/project-progress-latest.json` 为准；用户已明确通过此前9套、新补2套、苏小铃胜利及v5新增4套动作后，当前首发范围为18/411动作美术通过；经典人物独立组另有45项待制作，合计18/456通过、438未通过。新增母图候选不等于动作通过。派生不增加动作或生图数量，Unity验证仍未开始。
 
 ## 起始帧数与节奏
 

@@ -1,0 +1,182 @@
+{
+  "assetId": "scene-03",
+  "file": "delivery/scenes/loading/candidates/background-native-tiles-v2.png",
+  "sha256": "f88c8e0eab6037afa2d3b971a96efaff8f2cdce8e8554e935bd71c670806a7a9",
+  "outputCanvas": [
+    1920,
+    1080
+  ],
+  "mode": "RGB",
+  "outputOpaque": true,
+  "exactMapping": [
+    {
+      "path": "art/scenes/scene-03-native-tiles/left-v1.png",
+      "sourceCrop": [
+        0,
+        87,
+        960,
+        1167
+      ],
+      "outputRegion": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "exactPixelEquality": true,
+      "mismatchedPixels": 0,
+      "pixelCount": 1036800
+    },
+    {
+      "path": "art/scenes/scene-03-native-tiles/right-v2.png",
+      "sourceCrop": [
+        147,
+        87,
+        1107,
+        1167
+      ],
+      "outputRegion": [
+        960,
+        0,
+        1920,
+        1080
+      ],
+      "exactPixelEquality": true,
+      "mismatchedPixels": 0,
+      "pixelCount": 1036800
+    }
+  ],
+  "nativePixelMappingVerified": true,
+  "mismatchedPixels": 0,
+  "nativePixelCoverage": 2073600,
+  "blankPaddingPixels": 0,
+  "overlapPixels": 0,
+  "seam": {
+    "method": "Adjacent output x959/x960 RGB absolute delta; descriptive only, no acceptance threshold",
+    "meanAbsoluteRgbDelta": 8.742901234567901,
+    "maxSingleChannelDelta": 98,
+    "maxRowMeanAbsoluteRgbDelta": 60.333333333333336,
+    "p95RowMeanAbsoluteRgbDelta": 20.68333333333332,
+    "numericalResultIsVisualPass": false
+  },
+  "v1SelectedSeam": {
+    "method": "absolute RGB delta between output adjacent columns x959 and x960; no acceptance threshold",
+    "meanAbsoluteRgbDelta": 7.266666666666667,
+    "maxSingleChannelDelta": 99,
+    "maxRowMeanAbsoluteRgbDelta": 63.0,
+    "p95RowMeanAbsoluteRgbDelta": 17.68333333333332,
+    "sections": [
+      {
+        "outputY": [
+          0,
+          270
+        ],
+        "meanAbsoluteRgbDelta": 8.78888888888889
+      },
+      {
+        "outputY": [
+          270,
+          540
+        ],
+        "meanAbsoluteRgbDelta": 5.3012345679012345
+      },
+      {
+        "outputY": [
+          540,
+          810
+        ],
+        "meanAbsoluteRgbDelta": 7.688888888888889
+      },
+      {
+        "outputY": [
+          810,
+          1080
+        ],
+        "meanAbsoluteRgbDelta": 7.287654320987654
+      }
+    ],
+    "numericalResultIsVisualPass": false
+  },
+  "numericalMinimumSeam": {
+    "method": "Adjacent output x959/x960 RGB absolute delta; descriptive only, no acceptance threshold",
+    "meanAbsoluteRgbDelta": 7.400617283950617,
+    "maxSingleChannelDelta": 69,
+    "maxRowMeanAbsoluteRgbDelta": 37.0,
+    "p95RowMeanAbsoluteRgbDelta": 23.333333333333332,
+    "numericalResultIsVisualPass": false
+  },
+  "visualObservation": {
+    "performed": true,
+    "observedComparisonPaths": [
+      "previews/continuation-20261127/scene03-native-tiles/default-test-1920-v2.png",
+      "previews/continuation-20261127/scene03-native-tiles/registered-test-1920-v2.png",
+      "art/scenes/scene-03-native-tiles/right-v2.png"
+    ],
+    "viewedFinalPaths": [
+      "delivery/scenes/loading/candidates/background-native-tiles-v2.png",
+      "previews/continuation-20261127/scene03-native-tiles/seam-1to1-v2.png",
+      "previews/continuation-20261127/scene03-native-tiles/assembled-960-v2.png"
+    ],
+    "method": "Actual tools.view_image on source/edit/context and both full assembled comparisons; final output/seam/thumbnail also opened",
+    "paperCrane": "Left tile exact unchanged; left-wing tip near x40 and all crane extremities remain in crop.",
+    "centerMiddle": "v2 removes part of the conspicuous cloud lobe that began abruptly at x960 in v1. This is a local geometric improvement despite higher adjacent-edge mean delta.",
+    "upperSeam": "Upper drifting cloud still terminates/restarts at x960 and sky value changes are visible; not visually continuous.",
+    "lowerSeam": "Lower cloud curls, light/shadow grouping and density still differ at the vertical boundary; not visually continuous.",
+    "alternativeCrop": "Numerical-minimum crop [158,5,1118,1085] rejected: right-side cloud heights shift 82 pixels and the bright upper cloud bank becomes more conspicuous.",
+    "artDirection": "Soft Daoist Q-version jade/ivory/gold environment maintained. No extra crane, person, UI or Three Kingdoms11 material observed.",
+    "verdict": "needs_seam_repair_not_ready_for_user_review",
+    "visualApprovalGranted": false,
+    "userReviewConfirmed": false
+  },
+  "imageSourcePathsVerified": true,
+  "htmlImageSources": [
+    {
+      "src": "assembled-960-v2.png",
+      "resolvedPath": "previews/continuation-20261127/scene03-native-tiles/assembled-960-v2.png",
+      "sha256": "3d626505c49c333ca1062d21d63dbffdb9cb6a9c4a8cfc9a2b1cb7ca0908e2e4",
+      "exists": true
+    },
+    {
+      "src": "../../../delivery/scenes/loading/candidates/background-native-tiles-v2.png",
+      "resolvedPath": "delivery/scenes/loading/candidates/background-native-tiles-v2.png",
+      "sha256": "f88c8e0eab6037afa2d3b971a96efaff8f2cdce8e8554e935bd71c670806a7a9",
+      "exists": true
+    },
+    {
+      "src": "seam-1to1-v2.png",
+      "resolvedPath": "previews/continuation-20261127/scene03-native-tiles/seam-1to1-v2.png",
+      "sha256": "0403f063d8747b1647df9937d4449bf60678d8096293bd004d9a6e6a3f0b92f3",
+      "exists": true
+    },
+    {
+      "src": "registered-test-1920-v2.png",
+      "resolvedPath": "previews/continuation-20261127/scene03-native-tiles/registered-test-1920-v2.png",
+      "sha256": "ed061f3bdb47ef158d1da50247e8e3c48e6a422d739de9551875e541ddd74536",
+      "exists": true
+    }
+  ],
+  "browserRenderVerified": false,
+  "sourceHashesUnchanged": true,
+  "allV1ManifestEntriesUnchanged": true,
+  "v1ManifestSha256": "52f635f230de5737fd21c5749aabd40309e4df72f8efcc964a6b3d2bf8d4757b",
+  "actualBuiltinEditCalls": 1,
+  "networkAttempts": 1,
+  "actualModel": null,
+  "actualQuality": null,
+  "colorEncodingStatus": "unconfirmed_no_embedded_profile_evidence",
+  "unityValidation": "not_started",
+  "single1920NativeImage": false,
+  "singleSourceNativeMinimumResolved": false,
+  "wholeGameComplete": false,
+  "userReviewConfirmed": false,
+  "visualApprovalGranted": false,
+  "readyForUserReview": false,
+  "status": "needs_seam_repair_not_ready_for_user_review",
+  "warnings": [
+    "The upper cloud contour and lower-cloud shapes still break at x960. Not ready for user review.",
+    "v2 locally improves the middle cloud transition, but visual seam continuity is unresolved.",
+    "Two native 1254-square AI sources are cropped/tiled at scale 1; not a single native 1920 image.",
+    "User approval, single-source native requirement, color encoding, Unity import and whole-game completion remain unconfirmed."
+  ],
+  "recordedAt": "2026-11-30T08:15:14.788688+00:00"
+}

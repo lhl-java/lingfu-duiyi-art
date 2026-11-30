@@ -1,0 +1,26 @@
+{
+  "recordedAt": "2026-11-30T07:51:26.791784+00:00",
+  "entityId": "hero-02",
+  "actionId": "defeat",
+  "auditorTask": "/root/hero02_defeat_resume2/defeat_package_audit",
+  "auditMode": "independent_read_only_subagent",
+  "sourceOfEvidence": "Returned final report from actual read-only audit subagent; no files modified by auditor and no Git operations.",
+  "manifest": "delivery/animations/hero-02/front3q/defeat/animation.json",
+  "manifestSHA256": "c172b0604af2101646f6c4fb2c158ba39cb5333e96d49e8a372f3f2fbe350367",
+  "result": "technical_checks_passed",
+  "checks": {
+    "sixFrames120msEach720ms": true,
+    "customDefeated480ms": true,
+    "native1254RGBA": true,
+    "uniform45Padding1344NoPerFrameScaleOrTranslation": true,
+    "atlasExactPixelReconstruction": true,
+    "perFramePromptAndReferencePathsSHAsValid": true,
+    "fourGifsEachSixFrames720ms": true,
+    "reviewHTML24LinksValid": true,
+    "noVictory640msTemplateResidue": true
+  },
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "allGameArtComplete": false,
+  "unityValidation": "not_started"
+}

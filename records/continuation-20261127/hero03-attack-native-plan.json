@@ -1,0 +1,119 @@
+{
+  "entityId": "hero-03",
+  "entityName": "胡百草",
+  "actionId": "attack",
+  "contractActionId": "anim-hero-03-portrait-attack",
+  "recordedAt": "2026-11-30T07:54:39.640669+00:00",
+  "artSource": "host_image",
+  "route": "builtin_image_gen",
+  "tool": "image_gen.imagegen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "delivery/characters/hero-03/master.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+    "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+    "originalNativeSource": "art/characters/hero-03-master-v1.png",
+    "originalNativeSha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa"
+  },
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "perFrameTransformsForbidden": true,
+  "alphaCleanupForbidden": true,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "ready",
+      "durationMs": 100,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/hero-03-attack/native-frame-01-ready-v1.txt",
+      "promptSha256": "b2788f4c5bf758e8673dba1c2293e2c5edda903575945ce1b83eb5f0700a1027",
+      "source": "animations/hero-03/front3q/attack/source/frame-01-native-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/hero-03-attack-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "windup",
+      "durationMs": 140,
+      "startMs": 100,
+      "prompt": "prompts/continuation-20261127/hero-03-attack/native-frame-02-windup-v1.txt",
+      "promptSha256": "b653981a808600bfb9573a7806945c8100887dc1a5d276328857333b40c6610f",
+      "source": "animations/hero-03/front3q/attack/source/frame-02-native-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/hero-03-attack-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "strike",
+      "durationMs": 70,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/hero-03-attack/native-frame-03-strike-v1.txt",
+      "promptSha256": "7b22df89c1d3ca84631403d0360bbe0ba85303704371228b354a98121aa3a214",
+      "source": "animations/hero-03/front3q/attack/source/frame-03-native-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/hero-03-attack-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "follow",
+      "durationMs": 90,
+      "startMs": 310,
+      "prompt": "prompts/continuation-20261127/hero-03-attack/native-frame-04-follow-v1.txt",
+      "promptSha256": "bb7083b66b69ef63a7fbfce752da6c19e794d29726332de3532c44b7b68c50ea",
+      "source": "animations/hero-03/front3q/attack/source/frame-04-native-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/hero-03-attack-native-frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "recover",
+      "durationMs": 100,
+      "startMs": 400,
+      "prompt": "prompts/continuation-20261127/hero-03-attack/native-frame-05-recover-v1.txt",
+      "promptSha256": "a146e0d18c98e7cf46d76c9598f7c0c3f347eaf67984c905680e80e2153ec46e",
+      "source": "animations/hero-03/front3q/attack/source/frame-05-native-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/hero-03-attack-native-frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "guard",
+      "durationMs": 140,
+      "startMs": 500,
+      "prompt": "prompts/continuation-20261127/hero-03-attack/native-frame-06-guard-v1.txt",
+      "promptSha256": "3ede978bdde87318efb88c7d800bb7ce541a54230afd7b8ecc04d3cf4a789b20",
+      "source": "animations/hero-03/front3q/attack/source/frame-06-native-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/hero-03-attack-native-frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    100,
+    140,
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 640,
+  "loop": false,
+  "events": [
+    {
+      "name": "hit",
+      "atMs": 240
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "unityValidation": "not_started",
+  "notes": [
+    "Six separate native AI-drawn poses; no duplication, reverse, crop, fit, shift or source editing.",
+    "Master actually inspected through view_image; it is full body, not portrait.",
+    "Only accepted hero03 master is needed as the actual generation reference; no modern game reference or unapproved action reference."
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "schema": "lingfu-duiyi.scene03-native-tile-layout.v1",
+  "assetId": "scene-03",
+  "canvas": [
+    1920,
+    1080
+  ],
+  "mode": "RGB",
+  "items": [
+    {
+      "side": "left",
+      "path": "art/scenes/scene-03-native-tiles/left-v1.png",
+      "sha256": "37ebacce6da536d221796429af3f509b7bece3166f1ecab140a293ac7ad2a239",
+      "generationRecord": "art/scenes/scene-03-native-tiles/left-v1.png.generation.json",
+      "generationRecordSha256": "0983c6d70906363da21c7818b5f19a268a8fb94f4a22286b9f460e276e232352",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "sourceCrop": [
+        0,
+        87,
+        960,
+        1167
+      ],
+      "outputRegion": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "scale": [
+        1,
+        1
+      ]
+    },
+    {
+      "side": "right",
+      "path": "art/scenes/scene-03-native-tiles/right-v1.png",
+      "sha256": "2dd4a76c468196e9152e4847d7ed20fa599c59cfceb950370d1309004473a79a",
+      "generationRecord": "art/scenes/scene-03-native-tiles/right-v1.png.generation.json",
+      "generationRecordSha256": "20f5ca5618ad9fd3a56ba64649711d0d389ac6f825f51bc67d25403b698ab7d5",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "sourceCrop": [
+        154,
+        98,
+        1114,
+        1178
+      ],
+      "outputRegion": [
+        960,
+        0,
+        1920,
+        1080
+      ],
+      "scale": [
+        1,
+        1
+      ]
+    }
+  ],
+  "pixelCoordinates": "half-open [x0,y0,x1,y1]",
+  "sourceScale": [
+    1,
+    1
+  ],
+  "leftCropDeviation": {
+    "planned": [
+      147,
+      87,
+      1107,
+      1167
+    ],
+    "actual": [
+      0,
+      87,
+      960,
+      1167
+    ],
+    "reason": "Actual left wing extends to source x about 40; planned x147 would cut the wing. x0 preserves the complete crane."
+  },
+  "rightCropRegistration": {
+    "planned": [
+      147,
+      87,
+      1107,
+      1167
+    ],
+    "actual": [
+      154,
+      98,
+      1114,
+      1178
+    ],
+    "reason": "Read-only crop search plus actual comparison; no geometric transform or source resampling."
+  },
+  "blankPaddingPixels": 0,
+  "overlapPixels": 0,
+  "userReviewConfirmed": false,
+  "status": "candidate_pending_user_review",
+  "wholeGameComplete": false
+}

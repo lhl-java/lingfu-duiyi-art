@@ -212,7 +212,16 @@ class Git:
         emit(pushStarting=sha(object_id), remoteRef=ref)
         result = self.call(["push", "--porcelain", "--progress", "origin",
                             sha(object_id) + ":" + ref], mutation=True, network=True)
-        emit(pushReturned=result.returncode, intendedSha=object_id, remoteRef=ref)
+        diagnostics = {}
+        if result.returncode:
+            # Report only numeric protocol errors; remote URLs, auth headers
+            # and arbitrary credential-helper messages never enter the log.
+            errors = result.stderr.decode('utf-8', errors='replace')
+            diagnostics = dict(
+                httpStatusCodes=sorted(set(re.findall(r'returned error:\s*(\d{3})\b', errors))),
+                curlErrorCodes=sorted(set(re.findall(r'\bcurl\s+(\d+)\b', errors))),
+                authenticationFailed='authentication failed' in errors.casefold())
+        emit(pushReturned=result.returncode, intendedSha=object_id, remoteRef=ref, **diagnostics)
         return result.returncode
 
 
