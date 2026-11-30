@@ -1,0 +1,712 @@
+{
+  "schema": "lingfu-duiyi.ui-spring-style-sample-audit.v1",
+  "recordedAt": "2026-11-30T10:07:40.755934+00:00",
+  "userDirection": "所有UI界面、控件和状态继续道家Q版春节风格，人物DaoistQ；按整款游戏清单补齐缺项。",
+  "scope": "Read-only artistic consistency sample, not full-game or all-state acceptance",
+  "inventory": {
+    "path": "records/art-inventory.json",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\records\\art-inventory.json",
+    "sha256": "73a3add9efa73f683edcc676aaac9ad1d38508d80fe2c16f83fa82ea6d3fef8a",
+    "countsSnapshot": {
+      "uiScreenItems": 53,
+      "registeredUIScreenVariants": 248,
+      "existingAcceptedUIScreenVariants": 181,
+      "uiControlItems": 33,
+      "registeredUIControlVariants": 81
+    }
+  },
+  "sampling": {
+    "screenSamples": 8,
+    "controlSamples": 4,
+    "systemsCovered": [
+      "收藏",
+      "卡详情",
+      "卡组",
+      "社交",
+      "邮件",
+      "设置",
+      "帮助",
+      "账号"
+    ],
+    "selection": "优先库存accepted项，逐项实际variant成图；账号选择已验收资料页而非仍in_review的登录页。",
+    "additionalReferencesViewed": 4,
+    "referenceCompositesUsed": false
+  },
+  "referenceImages": [
+    {
+      "absolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+      "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+      "canvas": [
+        1931,
+        814
+      ],
+      "mode": "RGBA",
+      "purpose": "指定原图：界面层级、纸面/玉金材质参考；其邮件内容为中秋，不当春节纹样参考",
+      "actuallyViewed": true,
+      "viewTool": "tools.view_image",
+      "usedForNewGeneration": false,
+      "observations": [
+        "实际可见米白纸面、玉绿标题、金色云纹边框、朱红短穗和Q版道童。",
+        "横幅明确为月满仙山/中秋：满月、桂花、月饼、兔与灯笼共同指向中秋；有灯笼并不构成春节主题证明。",
+        "界面外缘透明，和项目旧版整幅场景背景不同。"
+      ]
+    },
+    {
+      "absolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+      "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+      "canvas": [
+        1931,
+        814
+      ],
+      "mode": "RGBA",
+      "purpose": "指定原图：面板、控件、玉绿/米白/金色层级及Q版头像尺度参考",
+      "actuallyViewed": true,
+      "viewTool": "tools.view_image",
+      "usedForNewGeneration": false,
+      "observations": [
+        "实际可见玉绿标题与主按钮、米白纸面、厚金边祥云、玉珠红穗及Q版古装头像。",
+        "外缘有粉色花枝/花瓣和红穗；未见足以独立辨认春节的灯笼成组、福字、春联或新春纹样组合。",
+        "界面外缘透明；不是旧版带仙山庭院背景的同字节图。"
+      ]
+    },
+    {
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "canvas": [
+        1931,
+        814
+      ],
+      "mode": "RGB",
+      "purpose": "项目旧mail参考，仅用于版本差异核对；非F原图快照",
+      "actuallyViewed": true,
+      "viewTool": "tools.view_image",
+      "usedForNewGeneration": false,
+      "observations": [
+        "保留相近中秋邮件面板，外部是带灯笼、桂花、山水建筑的完整场景背景。",
+        "未当成当前F盘原图；字节和解码RGBA均不一致。"
+      ]
+    },
+    {
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "canvas": [
+        1931,
+        814
+      ],
+      "mode": "RGB",
+      "purpose": "项目旧team参考，仅用于版本差异核对；非F原图快照",
+      "actuallyViewed": true,
+      "viewTool": "tools.view_image",
+      "usedForNewGeneration": false,
+      "observations": [
+        "保留相近组队面板，外部是有花枝/灯笼/仙山庭院的完整背景。",
+        "未当成当前F盘原图；字节和解码RGBA均不一致。"
+      ]
+    }
+  ],
+  "referenceVersionComparisons": [
+    {
+      "designatedOriginalAbsolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+      "designatedOriginalSha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+      "legacyProjectAbsolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "legacyProjectSha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "byteIdentical": false,
+      "decodedRGBAIdentical": false,
+      "interpretation": "布局与材质家族相近，但透明外缘/完整场景版本不同；不能称旧参考就是F盘原图，也未据此证明既有成图曾输入F原图。"
+    },
+    {
+      "designatedOriginalAbsolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+      "designatedOriginalSha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+      "legacyProjectAbsolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+      "legacyProjectSha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "byteIdentical": false,
+      "decodedRGBAIdentical": false,
+      "interpretation": "布局与材质家族相近，但透明外缘/完整场景版本不同；不能称旧参考就是F盘原图，也未据此证明既有成图曾输入F原图。"
+    }
+  ],
+  "samples": [
+    {
+      "itemId": "ui-010",
+      "itemName": "卡牌收藏",
+      "system": "ui/collection",
+      "category": "ui-screen",
+      "sampleState": "list",
+      "coverage": "收藏",
+      "path": "delivery/ui/screens/collection--list.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\collection--list.png",
+      "sha256": "cf4634f0da5b15d8ba41b93040016af223be3b186d362afd71f66f4976263180",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "existingItemArtAcceptance": "accepted",
+      "existingVariantArtAcceptance": "accepted",
+      "existingAcceptancePreserved": true,
+      "actuallyViewed": true,
+      "viewTool": "tools.view_image",
+      "observation": {
+        "material": "米白薄纹纸底、玉绿主牌匾/选中页签、金色云纹卡框和按钮；木纹主要不在UI结构中，卡图内桃木剑不等于木质UI面板。",
+        "daoistQ": "卡面听风剑童等大头短身角色、道袍、太极与法器清晰可见。",
+        "springVisible": [
+          "卡框和角色有朱红短穗/红绳",
+          "金色钱币与金饰",
+          "少量卡图庭院暖灯"
+        ],
+        "springNotEstablished": [
+          "无成组春节灯笼或明确新春角饰",
+          "未见春节字样、春联、福字或新春主题组合"
+        ],
+        "difference": "材料家族与F参考相近，整体为常驻玉绿纸金主题，春节线索较弱。",
+        "nextArt": "保留卡面与功能区，后续春节共用标题/角饰加入一组红灯笼、金云纹和短结绳；不靠改卡牌数值区增加节庆识别。"
+      },
+      "springAssessment": "explicit_spring_festival_identity_not_established_by_this_sample",
+      "daoistMaterialAssessment": "broadly_coherent_in_sample_not_a_new_acceptance"
+    },
+    {
+      "itemId": "ui-011",
+      "itemName": "卡牌详情",
+      "system": "ui/card_detail",
+      "category": "ui-screen",
+      "sampleState": "owned",
+      "coverage": "卡详情",
+      "path": "delivery/ui/screens/card_detail--owned.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\card_detail--owned.png",
+      "sha256": "12d1c3a80f2fa4edeca65572dff59ed46739472299a73d9b4576c6e9eb6ef215",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "existingItemArtAcceptance": "accepted",
+      "existingVariantArtAcceptance": "accepted",
+      "existingAcceptancePreserved": true,
+      "actuallyViewed": true,
+      "viewTool": "tools.view_image",
+      "observation": {
+        "material": "放大金玉云纹卡框、纸质详情板与玉绿主按钮形成一致层级；桃木剑只在人物插画内。",
+        "daoistQ": "放大听风剑童保持道家Q版比例和服饰。",
+        "springVisible": [
+          "卡框两侧红穗",
+          "角色佩饰红绳",
+          "暖金边框"
+        ],
+        "springNotEstablished": [
+          "没有独立春节灯笼/结饰组",
+          "没有新春内容标记"
+        ],
+        "difference": "常驻道家Q版完整，红穗仍是通用传统装饰，不能单独判定春节终稿。",
+        "nextArt": "让详情页继承新春标题/面板角饰，保留卡面身份与主次按钮绿/米白关系。"
+      },
+      "springAssessment": "explicit_spring_festival_identity_not_established_by_this_sample",
+      "daoistMaterialAssessment": "broadly_coherent_in_sample_not_a_new_acceptance"
+    },
+    {
+      "itemId": "ui-015",
+      "itemName": "卡组编辑",
+      "system": "ui/deck_editor",
+      "category": "ui-screen",
+      "sampleState": "editing",
+      "coverage": "卡组",
+      "path": "delivery/ui/screens/deck_editor--editing.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\deck_editor--editing.png",
+      "sha256": "ec6301dd25d69e44efefae942c09362dcf36f3e776fc6c85d05461de56c01280",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "existingItemArtAcceptance": "accepted",
+      "existingVariantArtAcceptance": "accepted",
+      "existingAcceptancePreserved": true,
+      "actuallyViewed": true,
+      "viewTool": "tools.view_image",
+      "observation": {
+        "material": "米白纸板、玉绿页签和加减按钮、金色卡框统一；右下统计条为纯色绿块，材质比手绘牌匾更简化。",
+        "daoistQ": "卡面及右上英雄头像均为道家Q版。",
+        "springVisible": [
+          "卡面红穗与金云饰"
+        ],
+        "springNotEstablished": [
+          "无专属春节页框/挂饰",
+          "普通绿条与常驻控件不能替代春节主题"
+        ],
+        "difference": "没有明显异种画风；局部统计块较平面，春节装饰未落实。",
+        "nextArt": "后续共用新春牌匾/小挂饰需避开卡组列表与统计条；统计区域可保持克制米白金线边衬，不必堆节庆物件。"
+      },
+      "springAssessment": "explicit_spring_festival_identity_not_established_by_this_sample",
+      "daoistMaterialAssessment": "broadly_coherent_in_sample_not_a_new_acceptance"
+    },
+    {
+      "itemId": "ui-040",
+      "itemName": "好友列表",
+      "system": "ui/friends",
+      "category": "ui-screen",
+      "sampleState": "online",
+      "coverage": "社交",
+      "path": "delivery/ui/screens/friends--online.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\friends--online.png",
+      "sha256": "7e53b89c9ec4e76528da6297759fb7545829e9fadcab1e58a6ca2d8a1b1e6de7",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "existingItemArtAcceptance": "accepted",
+      "existingVariantArtAcceptance": "accepted",
+      "existingAcceptancePreserved": true,
+      "actuallyViewed": true,
+      "viewTool": "tools.view_image",
+      "observation": {
+        "material": "纸面列表、金细框、玉绿选中页签与米白次按钮一致；没有可辨木纹。",
+        "daoistQ": "沈青岚、苏小铃、胡百草等Q版头像可见，服饰玉绿/金/米白统一。",
+        "springVisible": [
+          "部分头像服饰的小红穗",
+          "暖金边饰"
+        ],
+        "springNotEstablished": [
+          "列表外框无红灯笼/中国结/新春花纹",
+          "社交状态文字不是春节证据"
+        ],
+        "difference": "相对F组队参考，常驻页更克制，春节氛围主要缺在共用框架。",
+        "nextArt": "社交页顶部或外角可用短中国结与圆胖小灯笼作同一装饰家族，列表与在线状态保持清爽。"
+      },
+      "springAssessment": "explicit_spring_festival_identity_not_established_by_this_sample",
+      "daoistMaterialAssessment": "broadly_coherent_in_sample_not_a_new_acceptance"
+    },
+    {
+      "itemId": "ui-045",
+      "itemName": "邮件详情",
+      "system": "ui/mail_detail",
+      "category": "ui-screen",
+      "sampleState": "attachment",
+      "coverage": "邮件",
+      "path": "delivery/ui/screens/mail_detail--attachment.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\mail_detail--attachment.png",
+      "sha256": "c2d65ff94e07a7c6692b0ffaad07de7d96d79ea9b231549469f40762a74d6c0c",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "existingItemArtAcceptance": "accepted",
+      "existingVariantArtAcceptance": "accepted",
+      "existingAcceptancePreserved": true,
+      "actuallyViewed": true,
+      "viewTool": "tools.view_image",
+      "observation": {
+        "material": "米白信纸、细金边、玉绿领取按钮及金/玉奖励图标一致；木材未作为结构材质出现。",
+        "daoistQ": "本图没有人物；道家语境由信纸、云纹牌匾、葫芦/符册类图标承接，人物Q版不适用本帧。",
+        "springVisible": [
+          "奖励图标少量红穗",
+          "暖金钱币与纹样"
+        ],
+        "springNotEstablished": [
+          "当前是普通云台来信，没有春节横幅/新春信封",
+          "没有把中秋参考内容转为春节内容的实际证据"
+        ],
+        "difference": "与参考同属纸玉金体系；当前邮件图既不是中秋活动页也不是春节活动页。",
+        "nextArt": "后续另做新春来信横幅/信封小图及红金附件封饰，采用春节灯笼形制；不要直接沿用中秋月饼、满月和月兔组合。"
+      },
+      "springAssessment": "explicit_spring_festival_identity_not_established_by_this_sample",
+      "daoistMaterialAssessment": "broadly_coherent_in_sample_not_a_new_acceptance"
+    },
+    {
+      "itemId": "ui-046",
+      "itemName": "设置",
+      "system": "ui/settings",
+      "category": "ui-screen",
+      "sampleState": "sound",
+      "coverage": "设置",
+      "path": "delivery/ui/screens/settings--sound.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\settings--sound.png",
+      "sha256": "e31413f174cdb49b864bb1c7d6b48871b3285677c256a94169f81b20af6874c2",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "existingItemArtAcceptance": "accepted",
+      "existingVariantArtAcceptance": "accepted",
+      "existingAcceptancePreserved": true,
+      "actuallyViewed": true,
+      "viewTool": "tools.view_image",
+      "observation": {
+        "material": "米白纸底、浅金滑轨与玉金珠柄、玉绿主按钮延续通用控件语言；无木纹。",
+        "daoistQ": "无人物，本图通过圆润玉金器物与云纹表现同一美术家族。",
+        "springVisible": [
+          "暖金边框"
+        ],
+        "springNotEstablished": [
+          "没有可独立辨认的春节符号",
+          "玉绿与金色本身只证明常驻配色"
+        ],
+        "difference": "控件材质协调，但不足证明新春版本；无须在每个滑块上强加灯笼。",
+        "nextArt": "让设置沿用同一新春外框/标题小结饰；滑轨、开关保留可读的玉金米白层次。"
+      },
+      "springAssessment": "explicit_spring_festival_identity_not_established_by_this_sample",
+      "daoistMaterialAssessment": "broadly_coherent_in_sample_not_a_new_acceptance"
+    },
+    {
+      "itemId": "ui-047",
+      "itemName": "帮助与规则",
+      "system": "ui/help",
+      "category": "ui-screen",
+      "sampleState": "categories",
+      "coverage": "帮助",
+      "path": "delivery/ui/screens/help--categories.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\help--categories.png",
+      "sha256": "486e413ceb565a881d7f9c06df76c3ba7900f316938504ccb2d6404e43567f18",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "existingItemArtAcceptance": "accepted",
+      "existingVariantArtAcceptance": "accepted",
+      "existingAcceptancePreserved": true,
+      "actuallyViewed": true,
+      "viewTool": "tools.view_image",
+      "observation": {
+        "material": "纸面内容卡、金细边和玉绿页签一致；首个选中内容行近纯白，纸材质比其他行更淡。",
+        "daoistQ": "无人物；卷册小图标为圆润手绘古风物件，与道家UI相容。",
+        "springVisible": [
+          "暖金细边"
+        ],
+        "springNotEstablished": [
+          "没有灯笼、中国结或新春纹样组合",
+          "普通书卷图标不是春节证据"
+        ],
+        "difference": "选中行更平面，但未见明显异种画风；春节框架缺位。",
+        "nextArt": "后续帮助页只继承外框/标题新春角饰，选中行维持温暖纸色并避免节庆装饰干扰正文。"
+      },
+      "springAssessment": "explicit_spring_festival_identity_not_established_by_this_sample",
+      "daoistMaterialAssessment": "broadly_coherent_in_sample_not_a_new_acceptance"
+    },
+    {
+      "itemId": "ui-007",
+      "itemName": "账号资料",
+      "system": "ui/profile",
+      "category": "ui-screen",
+      "sampleState": "default",
+      "coverage": "账号",
+      "path": "delivery/ui/screens/profile.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\profile.png",
+      "sha256": "99ab9402ffce884dbe3c7351b7191c13a4723ce91ab23c15228a94ca3696b7f5",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "existingItemArtAcceptance": "accepted",
+      "existingVariantArtAcceptance": "accepted",
+      "existingAcceptancePreserved": true,
+      "actuallyViewed": true,
+      "viewTool": "tools.view_image",
+      "observation": {
+        "material": "米白资料纸板、玉绿主按钮、金边和角色玉金服饰呼应；可见木剑只属人物装备。",
+        "daoistQ": "大头短身少年道袍、玉佩与桃木剑清晰，为道家Q版账号形象。",
+        "springVisible": [
+          "人物剑穗及腰部红穗",
+          "暖金服饰和边框"
+        ],
+        "springNotEstablished": [
+          "没有春节账号框/灯笼结饰",
+          "红穗属于常驻服饰，不能据此推断角色春节换装"
+        ],
+        "difference": "角色DaoistQ证据明确，新春UI层仍是潜在配色。",
+        "nextArt": "优先补资料页共用新春页框/头像角饰；保留已验收人物身份，不把春节UI需求扩成强制人物重绘。"
+      },
+      "springAssessment": "explicit_spring_festival_identity_not_established_by_this_sample",
+      "daoistMaterialAssessment": "broadly_coherent_in_sample_not_a_new_acceptance"
+    },
+    {
+      "itemId": "ctrl-001",
+      "itemName": "主窗米白玉绿金边",
+      "system": "ui/common",
+      "category": "ui-control",
+      "sampleState": "default",
+      "coverage": "主面板",
+      "path": "delivery/ui/controls/panel_main.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\controls\\panel_main.png",
+      "sha256": "501f9d1720a7a1575b393a15f3aa52c7d8d7e03d1a3397574813e4b845b14456",
+      "canvas": [
+        1664,
+        705
+      ],
+      "mode": "RGBA",
+      "existingItemArtAcceptance": "accepted",
+      "existingVariantArtAcceptance": "accepted",
+      "existingAcceptancePreserved": true,
+      "actuallyViewed": true,
+      "viewTool": "tools.view_image",
+      "observation": {
+        "material": "大面积米白纸面、细金线边框、四角绿色玉宝石；无明显木纹。",
+        "daoistQ": "非人物控件，圆润玉金装饰与参考家族相容。",
+        "springVisible": [
+          "暖金边线"
+        ],
+        "springNotEstablished": [
+          "无灯笼、结绳、红色主题节点或新春纹样"
+        ],
+        "difference": "是常驻米白玉金底板，不能把可承载春节装饰等同已完成春节皮肤。",
+        "nextArt": "单独做可复用春节外角挂饰/小标题结饰，保留当前底板作原版，候选另存。"
+      },
+      "springAssessment": "explicit_spring_festival_identity_not_established_by_this_sample",
+      "daoistMaterialAssessment": "broadly_coherent_in_sample_not_a_new_acceptance"
+    },
+    {
+      "itemId": "ctrl-005",
+      "itemName": "主要按钮",
+      "system": "ui/common",
+      "category": "ui-control",
+      "sampleState": "normal",
+      "coverage": "主要按钮",
+      "path": "delivery/ui/controls/button_primary--normal.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\controls\\button_primary--normal.png",
+      "sha256": "601439876422eb7cc1375b40960702c46e16728025d979d8d30b9b3dd4e1c4ea",
+      "canvas": [
+        225,
+        66
+      ],
+      "mode": "RGBA",
+      "existingItemArtAcceptance": "accepted",
+      "existingVariantArtAcceptance": "accepted",
+      "existingAcceptancePreserved": true,
+      "actuallyViewed": true,
+      "viewTool": "tools.view_image",
+      "observation": {
+        "material": "玉绿半透般手绘阴影、金边与左右云纹，圆润体积清晰。",
+        "daoistQ": "非人物控件；与F team主按钮材质、配色接近。",
+        "springVisible": [
+          "金色框饰"
+        ],
+        "springNotEstablished": [
+          "没有独立新春图样或红绳"
+        ],
+        "difference": "材质协调，春节属于待延展方向；本次只看normal，未看pressed/selected/disabled。",
+        "nextArt": "可补小范围朱红结绳或新春金云端饰的同族按钮候选，保持主按钮文字留白。"
+      },
+      "springAssessment": "explicit_spring_festival_identity_not_established_by_this_sample",
+      "daoistMaterialAssessment": "broadly_coherent_in_sample_not_a_new_acceptance"
+    },
+    {
+      "itemId": "ctrl-013",
+      "itemName": "勾选框",
+      "system": "ui/common",
+      "category": "ui-control",
+      "sampleState": "on",
+      "coverage": "勾选框",
+      "path": "delivery/ui/controls/checkbox--on.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\controls\\checkbox--on.png",
+      "sha256": "6c03d739ccefbf4a1ba608bd39d978298e7c22d02df21e5b6cff75725a6b151b",
+      "canvas": [
+        96,
+        96
+      ],
+      "mode": "RGBA",
+      "existingItemArtAcceptance": "accepted",
+      "existingVariantArtAcceptance": "accepted",
+      "existingAcceptancePreserved": true,
+      "actuallyViewed": true,
+      "viewTool": "tools.view_image",
+      "observation": {
+        "material": "玉绿小牌、金色框角、米金勾形圆润清楚。",
+        "daoistQ": "非人物控件；手绘小玉器感与通用玉金UI一致。",
+        "springVisible": [
+          "金色框与勾"
+        ],
+        "springNotEstablished": [
+          "无独立春节图案"
+        ],
+        "difference": "不能仅凭绿金说已新春化；小型控件宜由共享节庆框架承接主题。",
+        "nextArt": "维持勾选图形清晰，可在外框端点采用同族金云纹；off/disabled需后续成组检查，不建议把勾改成灯笼。"
+      },
+      "springAssessment": "explicit_spring_festival_identity_not_established_by_this_sample",
+      "daoistMaterialAssessment": "broadly_coherent_in_sample_not_a_new_acceptance"
+    },
+    {
+      "itemId": "ctrl-015",
+      "itemName": "开关",
+      "system": "ui/common",
+      "category": "ui-control",
+      "sampleState": "on",
+      "coverage": "开关",
+      "path": "delivery/ui/controls/toggle--on.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\controls\\toggle--on.png",
+      "sha256": "e4bed0aa6961117f013cf16608c042d0483b1041f3e255aabd98fe3ebef5a840",
+      "canvas": [
+        192,
+        96
+      ],
+      "mode": "RGBA",
+      "existingItemArtAcceptance": "accepted",
+      "existingVariantArtAcceptance": "accepted",
+      "existingAcceptancePreserved": true,
+      "actuallyViewed": true,
+      "viewTool": "tools.view_image",
+      "observation": {
+        "material": "玉绿轨面、金框、右侧暖金玉珠；圆润手绘体积与参考相符。",
+        "daoistQ": "非人物控件；玉珠物件语言相容。",
+        "springVisible": [
+          "暖金玉珠与框饰"
+        ],
+        "springNotEstablished": [
+          "无独立新春纹样或红色结饰"
+        ],
+        "difference": "作为通用开关协调，春节辨识依赖外层主题；只看on不代表全部状态。",
+        "nextArt": "后续春节控件家族可保留玉珠绿金开关，以小金云端饰统一；检查off/disabled是否同材质且状态可辨。"
+      },
+      "springAssessment": "explicit_spring_festival_identity_not_established_by_this_sample",
+      "daoistMaterialAssessment": "broadly_coherent_in_sample_not_a_new_acceptance"
+    }
+  ],
+  "findings": [
+    {
+      "id": "reference_versions_not_identical",
+      "level": "WARN",
+      "files": [
+        "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+        "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+        "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+        "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png"
+      ],
+      "finding": "指定F原图和旧项目参考字节及decoded RGBA均不同；本次已分别真实打开，没有互称同图。"
+    },
+    {
+      "id": "mid_autumn_reference_is_not_spring_festival_pattern",
+      "level": "WARN",
+      "files": [
+        "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+        "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png"
+      ],
+      "finding": "邮件参考有明确中秋文字和满月/月饼/桂花/月兔，应仅取层级材质，不能把其季节图案算作春节证据。"
+    },
+    {
+      "id": "spring_identity_not_yet_explicit_across_sampled_ui",
+      "level": "GAP",
+      "files": [
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\collection--list.png",
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\card_detail--owned.png",
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\deck_editor--editing.png",
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\friends--online.png",
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\mail_detail--attachment.png",
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\settings--sound.png",
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\help--categories.png",
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\profile.png",
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\controls\\panel_main.png",
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\controls\\button_primary--normal.png",
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\controls\\checkbox--on.png",
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\controls\\toggle--on.png"
+      ],
+      "finding": "纸/玉/金与DaoistQ家族相容，但8系统+4控件未呈现贯穿的新春灯笼/中国结/朱红金/新春纹样组合。红穗、金饰和普通庭院灯只能证明传统装饰潜力。"
+    },
+    {
+      "id": "wood_material_not_structural_in_sample",
+      "level": "INFO",
+      "files": [
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\collection--list.png",
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\card_detail--owned.png",
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\deck_editor--editing.png",
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\friends--online.png",
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\mail_detail--attachment.png",
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\settings--sound.png",
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\help--categories.png",
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\profile.png",
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\controls\\panel_main.png",
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\controls\\button_primary--normal.png",
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\controls\\checkbox--on.png",
+        "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\controls\\toggle--on.png"
+      ],
+      "finding": "抽样UI主体实际以纸、玉和金为主；木剑出现在人物/卡图中，没有据此宣称UI面板存在木纹。不是要求每个控件都补木材。"
+    },
+    {
+      "id": "sample_is_not_all_state_spring_acceptance",
+      "level": "LIMITATION",
+      "files": [
+        "E:\\work\\lingfu-duiyi-art\\records\\art-inventory.json"
+      ],
+      "finding": "只检查8个UI状态和4个控件状态；按钮其余状态、各系统异常/空白/选中等未逐图实看，不授予全181既有已验收状态或全登记状态春节终审，不撤销历史accepted。"
+    }
+  ],
+  "conclusion": {
+    "daoistQ": "抽样中有人物的页面均可见道家Q版形象；无人物的页/控件通过纸玉金器物承接，不推及未看角色。",
+    "materialHierarchy": "米白纸面/玉绿牌匾与主操作/金色云纹边饰一致性可见；结构木纹未建立，不能把人物桃木剑算UI木材。",
+    "springFestival": "明确新春主题尚未由样本建立。已有少量朱红穗/绳、金边、花枝/普通庭院灯等潜在线索，需专门春节装饰家族与逐页状态审查。",
+    "acceptedScope": "保留库存已有accepted与counts；本报告不重授或撤销验收，不称全游戏UI/181既有验收状态/全登记状态完成春节终审。"
+  },
+  "recommendedArtFollowups": [
+    {
+      "priority": 1,
+      "deliverable": "一组可复用的新春外框挂饰与标题结饰候选",
+      "purpose": "让常驻玉绿米白金框实际出现春节辨识，而非只靠常驻红穗。",
+      "artBrief": "圆胖朱红灯笼、短中国结/短流苏、金云纹、玉珠；在标题或外角留出内容空间；沿用项目已验收玉金纸面风格。",
+      "referenceGuidance": "实际F team控件材质+同项目已验收控件优先；春节灯笼形制另需真正适用参考，不把中秋banner当春节图案。",
+      "targets": [
+        "ctrl-001",
+        "ui-040",
+        "ui-045",
+        "ui-046",
+        "ui-047",
+        "ui-007"
+      ]
+    },
+    {
+      "priority": 2,
+      "deliverable": "春节来信/公告横幅与新春信封小图候选",
+      "purpose": "邮件系统获得明确春节内容证据。",
+      "artBrief": "用同一Q版道家物件语言与朱红金饰构成新春贺岁感，信纸仍保持可读留白；不用中秋满月/月饼/月兔组合。",
+      "targets": [
+        "ui-045"
+      ]
+    },
+    {
+      "priority": 3,
+      "deliverable": "主按钮、页签与小控件的春节同族状态样张",
+      "purpose": "在normal/pressed/selected/disabled与on/off/disabled之间核对同族材质，不把单张常态外推全部状态。",
+      "artBrief": "以轻量金云端饰或短红结绳接入，保留玉绿/米白主次层级和明确勾/开关图形；不让每个小控件堆灯笼。",
+      "targets": [
+        "ctrl-005",
+        "ctrl-013",
+        "ctrl-015"
+      ]
+    },
+    {
+      "priority": 4,
+      "deliverable": "逐系统春节样例与剩余状态艺术终审",
+      "purpose": "以实际成图确认新主题覆盖，保留历史验收记录。",
+      "artBrief": "先看共享框架落在收藏/卡详情/卡组/社交/邮件/设置/帮助/账号的效果，再逐状态实看；不据此次12张抽查声称全部181已验收状态或全部登记状态通过春节终审。",
+      "targets": [
+        "ui-010",
+        "ui-011",
+        "ui-015",
+        "ui-040",
+        "ui-045",
+        "ui-046",
+        "ui-047",
+        "ui-007"
+      ]
+    }
+  ],
+  "limitations": [
+    "12个实际成图状态的主观视觉抽样，不是全量像素比较或用户终审。",
+    "未查看所有按钮、页签、错误、空白、禁用等状态；未检查新主题批量适配效果。",
+    "没有浏览器/引擎运行或任何代码实现核对；不授予Unity PASS。",
+    "指定F参考为本次艺术比较输入，本报告没有声称历史UI生图曾直接使用这些F原图。",
+    "本任务没有生成、编辑或改画图片；之后新挂饰制作须独立plan/prompts/references与候选验收。"
+  ],
+  "mutationBoundary": {
+    "onlyWrittenFiles": [
+      "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\ui-spring-style-sample-audit.json",
+      "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261127\\ui-spring-style-sample-audit.md"
+    ],
+    "existingArtModified": false,
+    "acceptedCountsModified": false,
+    "registryModified": false,
+    "noGitOperations": true,
+    "noGUI": true,
+    "noGenerationDuringAudit": true,
+    "inputHashesStable": true
+  },
+  "newAcceptanceGranted": false
+}

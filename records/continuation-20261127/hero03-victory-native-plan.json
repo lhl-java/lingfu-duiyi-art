@@ -1,0 +1,121 @@
+{
+  "entityId": "hero-03",
+  "entityName": "胡百草",
+  "actionId": "victory",
+  "contractActionId": "anim-hero-03-portrait-victory",
+  "recordedAt": "2026-11-30T08:40:20.763034+00:00",
+  "artSource": "host_image",
+  "route": "builtin_image_gen",
+  "tool": "image_gen.imagegen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "delivery/characters/hero-03/master.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+    "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+    "originalNativeSource": "art/characters/hero-03-master-v1.png",
+    "originalNativeSha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa"
+  },
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "perFrameTransformsForbidden": true,
+  "alphaCleanupForbidden": true,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "delight",
+      "durationMs": 160,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/hero-03-victory/native-frame-01-delight-v1.txt",
+      "promptSha256": "ea7725ea3b82cc76705af3122af0e21d3937100abd233db2b3b828db27bb09fa",
+      "source": "animations/hero-03/front3q/victory/source/frame-01-native-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/hero-03-victory-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "gather",
+      "durationMs": 160,
+      "startMs": 160,
+      "prompt": "prompts/continuation-20261127/hero-03-victory/native-frame-02-gather-v1.txt",
+      "promptSha256": "1b6d7cf718a579bd205ab8663209eb04a1666218a3dd19be4e445c8a2eef002a",
+      "source": "animations/hero-03/front3q/victory/source/frame-02-native-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/hero-03-victory-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "raise",
+      "durationMs": 160,
+      "startMs": 320,
+      "prompt": "prompts/continuation-20261127/hero-03-victory/native-frame-03-raise-v1.txt",
+      "promptSha256": "d85e5f7031c268ee218b3435062e079c26ca4f1b9cd8c3b85c942de9c6b65ab3",
+      "source": "animations/hero-03/front3q/victory/source/frame-03-native-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/hero-03-victory-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "heel_lift",
+      "durationMs": 160,
+      "startMs": 480,
+      "prompt": "prompts/continuation-20261127/hero-03-victory/native-frame-04-heel_lift-v1.txt",
+      "promptSha256": "6fe0e7753cb06687be428606b195844bc39bff8bbafdf9e068fc507d67e5066c",
+      "source": "animations/hero-03/front3q/victory/source/frame-04-native-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/hero-03-victory-native-frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "offer",
+      "durationMs": 160,
+      "startMs": 640,
+      "prompt": "prompts/continuation-20261127/hero-03-victory/native-frame-05-offer-v1.txt",
+      "promptSha256": "9a29652940dd1fe8c2c46daec8b46303e188a604bd284d6584a24be81af3f607",
+      "source": "animations/hero-03/front3q/victory/source/frame-05-native-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/hero-03-victory-native-frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "hold",
+      "durationMs": 160,
+      "startMs": 800,
+      "prompt": "prompts/continuation-20261127/hero-03-victory/native-frame-06-hold-v1.txt",
+      "promptSha256": "32dd63826ea615b6d5aab447e68e2ac98557e73c3a7d9964c3a0b2036e22a57d",
+      "source": "animations/hero-03/front3q/victory/source/frame-06-native-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/hero-03-victory-native-frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    160,
+    160,
+    160,
+    160,
+    160,
+    160
+  ],
+  "totalDurationMs": 960,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:victory_pose",
+      "atMs": 640
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "notes": [
+    "Six distinct direct builtin-AI native poses; no reuse, reverse, fit, shift, scale or generated art drawing by code.",
+    "Master and its byte-identical native original actually opened using tools.view_image before planning. Anatomical right/viewer-left owns gourd; anatomical left/viewer-right owns censer.",
+    "Every call will freshly view and actually attach the accepted master; no composite or external game reference.",
+    "Source RGBA pixels preserved unchanged; delivery uses uniform45px transparent padding only."
+  ]
+}

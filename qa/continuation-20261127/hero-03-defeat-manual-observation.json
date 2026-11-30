@@ -1,0 +1,149 @@
+{
+  "entityId": "hero-03",
+  "entityName": "胡百草",
+  "actionId": "defeat",
+  "recordedAt": "2026-11-30T09:01:07.684388+00:00",
+  "reviewer": "Codex actual tools.view_image source/contact/native boot-grid inspection; not user approval",
+  "actuallyInspectedContactAndFootGrid": true,
+  "inspectionTool": "tools.view_image",
+  "inspectedImages": [
+    "delivery/characters/hero-03/master.png",
+    "art/characters/hero-03-master-v1.png",
+    "qa/continuation-20261127/hero-03-defeat-native-contact.png",
+    "qa/continuation-20261127/hero-03-defeat-boot-grid.png"
+  ],
+  "masterSha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+  "sourceAnchorTopLeft": [
+    603,
+    1217
+  ],
+  "anchorTopLeft": [
+    648,
+    1262
+  ],
+  "anchorBasis": "Actual native boot grid inspected. Fixed project Hu Baicao master foot-support observation [603,1217] retained across the entire action; uniform45px padding adds45. The source low-alpha fringe reaches y1216, opaque support proxies y1214/1213. Root is an observational proposal, not a per-frame sole snap or Unity-verified anchor.",
+  "sourceToOutputOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "perFrameTranslation": [
+    0,
+    0
+  ],
+  "observations": [
+    "Actual contact shows the same elderly white-haired Daoist alchemist: jade/gold bun ornament and pin, white brows/moustache/tied beard, jade/ivory cloud-trim robe, belt ornaments and boots.",
+    "All selected sources are separately AI-drawn absolute poses. First reaction lowers gourd; shoulders droop; knees bend; low squat; defeated bow; terminal settling. No source is a reverse or uniform transform of another.",
+    "Same viewer-left hand holds one jade gourd, viewer-right palm supports one upright lidded bronze censer. No extra weapons/limbs, visible blood, smoke, dissolve or attack projectile observed.",
+    "Frame5v1 upward bounce and raised gourd was rejected internally, retained unchanged; one true AI repair frame5v2 selected. Frame4 was actually viewed and attached as unapproved pose continuity input for5v2 and6.",
+    "Boot grid shows real horizontal foot drift and shoe-angle/size changes. No artwork frame was moved, fit, scaled, faded or foot-snapped to hide this.",
+    "Original-speed GIF timing will be mechanically checked; no claim that a GUI playback or Unity runtime review has happened. User original-speed whole-action visual acceptance remains pending."
+  ],
+  "warnings": [
+    {
+      "id": "viewer_left_boot_support_drift",
+      "value": {
+        "supportXProxyRangeNativePx": [
+          369.0,
+          391.5
+        ],
+        "xSpanNativePx": 22.5,
+        "soleBottomRowRangeNativePx": [
+          1212,
+          1220
+        ],
+        "ySpanNativePx": 8,
+        "largestAbsXDeltaFromMasterNativePx": 24.0,
+        "largestAbsYDeltaFromMasterNativePx": 6
+      },
+      "threshold": "Intended planted boots have0px drift. Pixel support proxies are advisory; actual grid inspection shows toe/angle variation. No per-frame correction applied.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "viewer_right_boot_support_drift",
+      "value": {
+        "supportXProxyRangeNativePx": [
+          787.0,
+          841.0
+        ],
+        "xSpanNativePx": 54.0,
+        "soleBottomRowRangeNativePx": [
+          1212,
+          1217
+        ],
+        "ySpanNativePx": 5,
+        "largestAbsXDeltaFromMasterNativePx": 30.0,
+        "largestAbsYDeltaFromMasterNativePx": 4
+      },
+      "threshold": "Intended planted boots have0px drift. Pixel support proxies are advisory; actual grid inspection shows toe/angle variation. No per-frame correction applied.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "head_body_volume_and_lateral_continuity_pending",
+      "value": "Source contact visibly shows frame3 head toward viewer-right, broader hair/head in crouch frames, and different bow depth between frame5v2 and frame6; authentic redraws preserve broad Daoist chibi identity but exact head/body volume continuity remains unaccepted.",
+      "threshold": "Fixed camera, projection scale, head/body volume intended; whole-action original-speed user acceptance required.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "equipment_size_detail_and_wrist_continuity_pending",
+      "value": "One viewer-left green gourd and one viewer-right bronze censer observed throughout. Apparent object size, cloud motifs, wrist angles, tassel/robe patterns vary; terminal frame6 gourd tilts and frame5v2 censer is slightly lower.",
+      "threshold": "Same object ownership/count and stable apparent volume/detail intended; do not claim visual pass from hashes.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "facial_expression_and_terminal_settle_review_pending",
+      "value": "First worried open-eye pose changes to downcast/closed eyes; source frame3 sad mouth is open and frame5v2 is more deeply bowed than frame6. Final return of bow depth may read as a slight settling rise.",
+      "threshold": "Friendly, bloodless low-crouch terminal defeat with continuous original-speed read; requires user review.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "first_frame_top_margin_below_prompt_target",
+      "value": {
+        "frame": 1,
+        "alphaGT8TopMarginNativePx": 15
+      },
+      "threshold": "Prompt requested20px; technical minimum4px is met. Full visible hair bun remains inside canvas.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png"
+      ]
+    }
+  ],
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

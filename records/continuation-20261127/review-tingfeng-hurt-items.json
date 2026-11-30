@@ -1,0 +1,262 @@
+{
+  "recordedAt": "2026-11-30T09:57:35.149655+00:00",
+  "scope": "Exactly one independent Tingfeng hurt complete candidate. No acceptance or shared index mutation.",
+  "actions": [
+    {
+      "id": "anim-collectible-f01-minion-01-portrait-hurt",
+      "entityId": "collectible-f01-minion-01",
+      "entityName": "听风剑童",
+      "actionId": "hurt",
+      "name": "听风剑童受击",
+      "category": "character-action",
+      "manifest": "delivery/animations/collectible-f01-minion-01/front3q/hurt/animation.json",
+      "animation": "delivery/animations/collectible-f01-minion-01/front3q/hurt/animation.json",
+      "animationSha256": "20d1e4eb752b6739c7d0a2fd72e27f79fe5e4e6a51327b2087d1d9d74b6d0129",
+      "file": "delivery/animations/collectible-f01-minion-01/front3q/hurt/atlas.png",
+      "sha256": "e7d41ab7780af72f8464ebc6be9f5c39fd488baa922a5e425c9518001e433328",
+      "qaRecord": "qa/continuation-20261127/tingfeng-hurt-candidate.json",
+      "contactSheet": "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/contact-light-dark.png",
+      "playbackPreview": "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/hurt-light-512.gif",
+      "previews": [
+        "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/hurt-light-512.gif",
+        "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/hurt-light-128.gif",
+        "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/hurt-dark-512.gif",
+        "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/hurt-dark-128.gif",
+        "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/contact-light-dark.png",
+        "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/contact-128-light-dark.png",
+        "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/index.html"
+      ],
+      "referenceList": "records/continuation-20261127/tingfeng-hurt-reference-list.json",
+      "referenceListMarkdown": "records/continuation-20261127/tingfeng-hurt-reference-list.md",
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "events": [
+        {
+          "name": "custom:recoil",
+          "atMs": 160
+        }
+      ],
+      "loop": false,
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "actualModel": null,
+      "actualQuality": null,
+      "unityValidation": "not_started",
+      "warnings": [
+        {
+          "id": "viewer_left_boot_support_variation",
+          "value": {
+            "bottom7pxSupportXProxyRangeNativePx": [
+              276.5,
+              279.5
+            ],
+            "xSpanNativePx": 3.0,
+            "soleBottomYExclusiveRangeNativePx": [
+              1174,
+              1176
+            ],
+            "ySpanNativePx": 2,
+            "soleOffsetFromAcceptedNativeMasterPx": [
+              2,
+              4
+            ]
+          },
+          "threshold": "Hurt articulation is intended but grounded contacts should look stable. Bottom-band proxy movement alone is not a whole-foot translation measurement; user original-speed review required.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "viewer_right_boot_support_variation",
+          "value": {
+            "bottom7pxSupportXProxyRangeNativePx": [
+              729.0,
+              762.5
+            ],
+            "xSpanNativePx": 33.5,
+            "soleBottomYExclusiveRangeNativePx": [
+              1129,
+              1131
+            ],
+            "ySpanNativePx": 2,
+            "soleOffsetFromAcceptedNativeMasterPx": [
+              2,
+              4
+            ]
+          },
+          "threshold": "Hurt articulation is intended but grounded contacts should look stable. Bottom-band proxy movement alone is not a whole-foot translation measurement; user original-speed review required.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "head_body_volume_and_pose_continuity_pending",
+          "value": "Visible head/shoulder recoil and recovery, small apparent head/body scale and costume-fold changes between the four drawings. Frame2 is the deepest setback; frame3 has asymmetrically reopening eyes.",
+          "threshold": "User complete400ms action review needed for intended recoil amplitude, proportions and expression continuity; no automatic visual PASS.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "two_hand_wooden_sword_continuity_pending",
+          "value": "Both hands stay on one wooden sword; grip position, hand/finger drawing, guard orientation, blade angle/apparent length and tassel contours change during recoil and recovery.",
+          "threshold": "User original-speed review must confirm hand anatomy, stable weapon volume and convincing recovery. No hand/prop acceptance claimed.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "hurt_event_and_recovery_pacing_pending",
+          "value": "Design cue custom:recoil is160ms at frame3 soften/recoil release; frame2 peak setback begins70ms. End pose is a closed-mouth reassuring smile.",
+          "threshold": "Exact timing matches the contract but subjective400ms impact/recoil/recovery readability and idle transition remain unapproved.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 1,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-01-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 2,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 2,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              19,
+              1236,
+              1238
+            ],
+            "visibleMargins": [
+              152,
+              140,
+              176,
+              78
+            ],
+            "alpha1To8Pixels": 59278
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 3,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-03-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 3,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              33,
+              1240,
+              1254
+            ],
+            "visibleMargins": [
+              140,
+              116,
+              160,
+              80
+            ],
+            "alpha1To8Pixels": 28831
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-03-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 4,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 4,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              23,
+              1240,
+              1254
+            ],
+            "visibleMargins": [
+              159,
+              131,
+              158,
+              80
+            ],
+            "alpha1To8Pixels": 60477
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "atlas_filtering_unverified",
+          "value": "2720square untrimmed2x2 atlas,8px outer padding,16px gaps,no extrusion.",
+          "threshold": "Unity filtering/compression and runtime import remain not_started.",
+          "files": [
+            "delivery/animations/collectible-f01-minion-01/front3q/hurt/atlas.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "newAcceptedActions": 0,
+  "allGameArtComplete": false,
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

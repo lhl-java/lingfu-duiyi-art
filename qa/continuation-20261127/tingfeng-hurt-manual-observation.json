@@ -1,0 +1,152 @@
+{
+  "entityId": "collectible-f01-minion-01",
+  "entityName": "听风剑童",
+  "actionId": "hurt",
+  "recordedAt": "2026-11-30T09:57:31.770184+00:00",
+  "reviewer": "Codex actual static image inspection; not user approval or human signoff",
+  "inspectionTool": "tools.view_image",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "inspectedImages": [
+    "art/characters/collectible-f01-minion-01-master-v1.png",
+    "qa/continuation-20261127/tingfeng-hurt-native-contact.png",
+    "qa/continuation-20261127/tingfeng-hurt-native-boot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    511,
+    1172
+  ],
+  "anchorTopLeft": [
+    556,
+    1217
+  ],
+  "anchorBasis": "Existing accepted native master entity logical root, source511,1172 plus uniform45px padding; original two boot soles retain different perspective heights. Metadata never moves, fits or snaps a frame.",
+  "sourceToOutputOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "perFrameTranslation": [
+    0,
+    0
+  ],
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "observations": [
+    "The accepted original native mother image was actually freshly opened and attached on every one of four generation calls. No idle candidate or other unapproved action was used.",
+    "Same youthful Daoist Q-version child, large rounded brown-haired head and high bun, gold cloud headband/ribbons, jade/ivory/gold robe, jade/gold boots and a single complete peachwood sword remain present. Both hands visibly stay near one shared sword grip at lower-right.",
+    "Frame1 genuinely redraws a hunch, tucked chin, wince and inward bent elbows. Frame2 deepens knee flexion and moves the articulated upper chest/head back into a closed-eye recoil; it is not a rigid image transform.",
+    "Frame3 reduces the recoil, opens the eyes asymmetrically and loosens the shoulders/grip. Frame4 re-establishes the familiar balanced stance with open eyes and a small closed-mouth smile. All four are independent native drawings, no copied/reversed frames or alpha flicker.",
+    "Native light/dark source contact after uniform alpha<=8 diagnostic cleanup shows complete bun, ribbon ends, sword tip, tassels and boots, no visible clipping, scene, blood or drawn impact effect. Minimum visible native margin is78px.",
+    "The fixed1:1 native boot grid retains the original perspective-asymmetric soles. Candidate left sole1174..1176 and right1129..1131 each vary2px and sit2..4px below native master. Left support proxy276.5..279.5 spans3px, right729..762.5 spans33.5px. Overall right toe contours remain similar; lowest-band contour/highlight changes contribute to the proxy spread, so it does not establish whole-foot sliding.",
+    "Frame2 head and shoulders move back as intended; head/body/cloth volume and hand/wooden-sword apparent details vary subtly. These remain genuine user review issues, not automatically accepted.",
+    "Technical preview grids and labels only annotate images. No native art has been drawn, recolored, fitted, shifted, rotated, scaled or repaired by code. Delivery uses the same alpha<=8 threshold and45px padding for every frame."
+  ],
+  "warnings": [
+    {
+      "id": "viewer_left_boot_support_variation",
+      "value": {
+        "bottom7pxSupportXProxyRangeNativePx": [
+          276.5,
+          279.5
+        ],
+        "xSpanNativePx": 3.0,
+        "soleBottomYExclusiveRangeNativePx": [
+          1174,
+          1176
+        ],
+        "ySpanNativePx": 2,
+        "soleOffsetFromAcceptedNativeMasterPx": [
+          2,
+          4
+        ]
+      },
+      "threshold": "Hurt articulation is intended but grounded contacts should look stable. Bottom-band proxy movement alone is not a whole-foot translation measurement; user original-speed review required.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/hurt/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-01/front3q/hurt/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-01/front3q/hurt/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-01/front3q/hurt/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "viewer_right_boot_support_variation",
+      "value": {
+        "bottom7pxSupportXProxyRangeNativePx": [
+          729.0,
+          762.5
+        ],
+        "xSpanNativePx": 33.5,
+        "soleBottomYExclusiveRangeNativePx": [
+          1129,
+          1131
+        ],
+        "ySpanNativePx": 2,
+        "soleOffsetFromAcceptedNativeMasterPx": [
+          2,
+          4
+        ]
+      },
+      "threshold": "Hurt articulation is intended but grounded contacts should look stable. Bottom-band proxy movement alone is not a whole-foot translation measurement; user original-speed review required.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/hurt/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-01/front3q/hurt/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-01/front3q/hurt/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-01/front3q/hurt/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "head_body_volume_and_pose_continuity_pending",
+      "value": "Visible head/shoulder recoil and recovery, small apparent head/body scale and costume-fold changes between the four drawings. Frame2 is the deepest setback; frame3 has asymmetrically reopening eyes.",
+      "threshold": "User complete400ms action review needed for intended recoil amplitude, proportions and expression continuity; no automatic visual PASS.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/hurt/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-01/front3q/hurt/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-01/front3q/hurt/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-01/front3q/hurt/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "two_hand_wooden_sword_continuity_pending",
+      "value": "Both hands stay on one wooden sword; grip position, hand/finger drawing, guard orientation, blade angle/apparent length and tassel contours change during recoil and recovery.",
+      "threshold": "User original-speed review must confirm hand anatomy, stable weapon volume and convincing recovery. No hand/prop acceptance claimed.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/hurt/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-01/front3q/hurt/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-01/front3q/hurt/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-01/front3q/hurt/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "hurt_event_and_recovery_pacing_pending",
+      "value": "Design cue custom:recoil is160ms at frame3 soften/recoil release; frame2 peak setback begins70ms. End pose is a closed-mouth reassuring smile.",
+      "threshold": "Exact timing matches the contract but subjective400ms impact/recoil/recovery readability and idle transition remain unapproved.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/hurt/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-01/front3q/hurt/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-01/front3q/hurt/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-01/front3q/hurt/source/frame-04-v1.png"
+      ]
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "packagedContactInspection": {
+    "recordedAt": "2026-11-30T10:09:48.454655+00:00",
+    "tool": "tools.view_image",
+    "actuallyOpened": [
+      "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/contact-light-dark.png",
+      "delivery/animations/collectible-f01-minion-01/front3q/hurt/previews/contact-128-light-dark.png"
+    ],
+    "observations": [
+      "Actual512 and128 light/dark contacts show four complete silhouettes, clear changes from hunch to recoil to release to recovery, single wooden sword and both hands, with no clipping or extra object observed.",
+      "Labels fit inside the cells on full light/dark rows at both sizes. At128px the gold ribbons, jade/ivory costume, wooden sword and wince/recovery expression changes are still readable.",
+      "Numeric timing checks independently reopened all four GIFs and confirmed70/90/100/140ms=400ms,4frames each. HTML single-pass stops after400ms and custom:recoil cue is at160ms.",
+      "No subjective real-time user playback approval, browser/GUI automation or Unity verification occurred. Head/body/feet/grip/wooden-sword continuity and400ms pacing remain user-review items."
+    ],
+    "subjectivePlaybackAcceptance": false,
+    "artAcceptance": "candidate_pending_user_review",
+    "userReviewConfirmed": false,
+    "unityValidation": "not_started"
+  }
+}

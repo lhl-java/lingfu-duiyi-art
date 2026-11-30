@@ -1,0 +1,229 @@
+{
+  "recordedAt": "2026-11-30T09:00:59.474376+00:00",
+  "scope": "Exactly one Tingfeng idle complete candidate. No other actor, shared inventory or acceptance mutation.",
+  "actions": [
+    {
+      "id": "anim-collectible-f01-minion-01-portrait-idle",
+      "name": "听风剑童待机",
+      "entityId": "collectible-f01-minion-01",
+      "entityName": "听风剑童",
+      "actionId": "idle",
+      "category": "character-action",
+      "manifest": "delivery/animations/collectible-f01-minion-01/front3q/idle/animation.json",
+      "animation": "delivery/animations/collectible-f01-minion-01/front3q/idle/animation.json",
+      "animationSha256": "4bd47cdf6885edece01b98b07864e443d73fbe527bf2bee481c64a4d727ab3e9",
+      "file": "delivery/animations/collectible-f01-minion-01/front3q/idle/atlas.png",
+      "sha256": "c98cac86a111761b47ccfa12d25e3edec2c3a92cef4414d08720300fd6f4048d",
+      "qaRecord": "qa/continuation-20261127/collectible-f01-minion-01-idle-candidate.json",
+      "contactSheet": "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/contact-light-dark.png",
+      "playbackPreview": "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/idle-light-512.gif",
+      "previews": [
+        "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/idle-light-512.gif",
+        "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/idle-light-128.gif",
+        "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/idle-dark-512.gif",
+        "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/idle-dark-128.gif",
+        "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/contact-light-dark.png",
+        "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/contact-128-light-dark.png",
+        "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/index.html"
+      ],
+      "referenceList": "records/continuation-20261127/tingfeng-idle-reference-list.json",
+      "referenceListMarkdown": "records/continuation-20261127/tingfeng-idle-reference-list.md",
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "events": [],
+      "loop": true,
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "actualModel": null,
+      "actualQuality": null,
+      "unityValidation": "not_started",
+      "warnings": [
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 1,
+          "file": "animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+          "value": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png"
+          ],
+          "threshold": "Source color encoding should be documented; no sRGB/ICC verification is claimed."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 1,
+          "file": "animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+          "value": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png"
+          ],
+          "threshold": "Visible alpha>8 must stay at least4px inside the native canvas; delivery clears alpha<=8 uniformly and raw source bytes remain unchanged."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 2,
+          "file": "animations/collectible-f01-minion-01/front3q/idle/source/frame-02-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+          "value": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-02-v1.png"
+          ],
+          "threshold": "Source color encoding should be documented; no sRGB/ICC verification is claimed."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 2,
+          "file": "animations/collectible-f01-minion-01/front3q/idle/source/frame-02-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+          "value": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-02-v1.png"
+          ],
+          "threshold": "Visible alpha>8 must stay at least4px inside the native canvas; delivery clears alpha<=8 uniformly and raw source bytes remain unchanged."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 3,
+          "file": "animations/collectible-f01-minion-01/front3q/idle/source/frame-03-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+          "value": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-03-v1.png"
+          ],
+          "threshold": "Source color encoding should be documented; no sRGB/ICC verification is claimed."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 3,
+          "file": "animations/collectible-f01-minion-01/front3q/idle/source/frame-03-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+          "value": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-03-v1.png"
+          ],
+          "threshold": "Visible alpha>8 must stay at least4px inside the native canvas; delivery clears alpha<=8 uniformly and raw source bytes remain unchanged."
+        },
+        {
+          "id": "source_color_profile_unverified",
+          "frame": 4,
+          "file": "animations/collectible-f01-minion-01/front3q/idle/source/frame-04-v1.png",
+          "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+          "value": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-04-v1.png"
+          ],
+          "threshold": "Source color encoding should be documented; no sRGB/ICC verification is claimed."
+        },
+        {
+          "id": "faint_alpha_at_native_edge",
+          "frame": 4,
+          "file": "animations/collectible-f01-minion-01/front3q/idle/source/frame-04-v1.png",
+          "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+          "value": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-04-v1.png"
+          ],
+          "threshold": "Visible alpha>8 must stay at least4px inside the native canvas; delivery clears alpha<=8 uniformly and raw source bytes remain unchanged."
+        },
+        {
+          "id": "viewer_left_boot_support_proxy_variation",
+          "value": {
+            "bottom7pxSupportXProxyRangeNativePx": [
+              277.5,
+              279.5
+            ],
+            "xSpanNativePx": 2.0,
+            "soleBottomYExclusiveRangeNativePx": [
+              1174,
+              1175
+            ],
+            "ySpanNativePx": 1,
+            "soleOffsetFromNativeMasterPx": [
+              2,
+              3
+            ]
+          },
+          "threshold": "Planted idle contact should be visually stable. Bottom-band proxy movement alone does not prove whole-foot sliding; right toe contours look almost stationary. User original-speed review remains pending.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "viewer_right_boot_support_proxy_variation",
+          "value": {
+            "bottom7pxSupportXProxyRangeNativePx": [
+              739.5,
+              767.5
+            ],
+            "xSpanNativePx": 28.0,
+            "soleBottomYExclusiveRangeNativePx": [
+              1129,
+              1130
+            ],
+            "ySpanNativePx": 1,
+            "soleOffsetFromNativeMasterPx": [
+              2,
+              3
+            ]
+          },
+          "threshold": "Planted idle contact should be visually stable. Bottom-band proxy movement alone does not prove whole-foot sliding; right toe contours look almost stationary. User original-speed review remains pending.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "head_body_sword_costume_continuity_pending",
+          "value": "Subtle head bob, hair and gold-ribbon curve changes; slight body/wooden-sword scale and painted-detail variation between native drawings.",
+          "threshold": "User complete-action review needed for identity, proportions, weapon volume and acceptable breathing amplitude.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "blink_and_forward_loop_seam_pending",
+          "value": "Frame3 has a clear friendly closed-eye blink; frame4 reopens. The4->1 seam and500/420/180/500ms rhythm have not been approved at actual speed.",
+          "threshold": "No automatic anatomy, timing or loop-seam visual PASS; user original-speed approval required.",
+          "files": [
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-01/front3q/idle/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "atlas_filtering_unverified",
+          "value": "2720x2720 untrimmed2x2 atlas with8px outer padding,16px gaps, no extrusion.",
+          "threshold": "Unity filtering/compression and runtime import verification remain not_started.",
+          "files": [
+            "delivery/animations/collectible-f01-minion-01/front3q/idle/atlas.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "newAcceptedActions": 0,
+  "userReviewConfirmed": false,
+  "allGameArtComplete": false,
+  "unityValidation": "not_started"
+}

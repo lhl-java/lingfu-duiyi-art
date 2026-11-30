@@ -1,0 +1,256 @@
+{
+  "entityId": "collectible-f01-minion-01",
+  "entityName": "听风剑童",
+  "actionId": "idle",
+  "recordedAt": "2026-11-30T09:00:38.063251+00:00",
+  "reviewer": "Codex independent static-file inspection; not user approval or human signoff",
+  "inspectionTool": "tools.view_image",
+  "actuallyInspectedNativeSourcesMasterAndBootGrid": true,
+  "inspectedImages": [
+    "art/characters/collectible-f01-minion-01-master-v1.png",
+    "animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png",
+    "animations/collectible-f01-minion-01/front3q/idle/source/frame-02-v1.png",
+    "animations/collectible-f01-minion-01/front3q/idle/source/frame-03-v1.png",
+    "animations/collectible-f01-minion-01/front3q/idle/source/frame-04-v1.png",
+    "delivery/characters/collectible-f01-minion-01/master.png",
+    "qa/continuation-20261127/tingfeng-idle-native-boot-grid-v1.png",
+    "qa/continuation-20261127/tingfeng-idle-alpha8-contact-v1.png"
+  ],
+  "nativeMaster": {
+    "path": "art/characters/collectible-f01-minion-01-master-v1.png",
+    "sha256": "cd4b12cd9807f0d21f671e70bef58f611cde825f7e32467a72c90a0d6088be11"
+  },
+  "formalMaster": {
+    "path": "delivery/characters/collectible-f01-minion-01/master.png",
+    "sha256": "67ae7ba6c1a9e79c6f079386de38c683af9da61923f00241ffb726b5b54ba7a8"
+  },
+  "logicalSourceAnchor": [
+    511,
+    1172
+  ],
+  "anchorTopLeft": [
+    556,
+    1217
+  ],
+  "anchorBasis": "Round accepted native master support-x midpoint(279.5+742)/2=510.75 to511; native logical root y1172. Uniform45px padding gives556,1217. This fixed per-entity logical root does not force the perspective-asymmetric soles onto one line and never moves a frame.",
+  "sourceToOutputOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "perFrameTranslation": [
+    0,
+    0
+  ],
+  "alphaCleanupThresholdInclusive": 8,
+  "observations": [
+    "Actually opened the native1254 master, formal1344 master, all four raw native keyframes, original1:1 boot grid andv1 alpha8 light/dark diagnostic using tools.view_image.",
+    "Same youthful Daoist Q-version identity, rounded large head, brown bun, gold cloud headband and ribbons, jade/ivory robes and boots remain present. Exactly one wooden sword is held with both hands, pointing down viewer-right.",
+    "Four drawings show subtle breathing/cloth and ribbon changes, with a clearly closed cheerful blink in frame3. The exact amount of breathing and the forward loop seam require user actual-speed review.",
+    "Boot grid shows the intentionally different perspective heights of the two feet. Native master left sole1172 and right1127 should not be flattened onto one visual baseline.",
+    "Candidate left soles1174..1175 and right1129..1130 each vary1px and sit2..3px below native master. Left support centre277.5..279.5 spans2px. Right bottom7px proxy739.5..767.5 spans28px while the overall toe contours are nearly stationary; the proxy is sensitive to changing sole highlights/curves and is not proof of whole-foot sliding.",
+    "The head/hair/ribbons change slightly in position and curve; body, sleeve folds and wooden-sword apparent dimensions are mildly redrawn. No rigid-volume or identity acceptance is claimed.",
+    "V1 alpha8 diagnostic visually has clean silhouettes on light/dark blocks, without visible cropping. Its dark labels were on pale background and illegible. V2 preservesv1 and extends the dark background behind the label area; no source pixels are changed.",
+    "All native source bytes, generation records, prompts, invocation records and receipts are protected and retained. Output processing is only one uniform alpha<=8 cleanup and45px transparent padding for all frames. No per-frame fit, translation, scaling, sole snapping or motion synthesis."
+  ],
+  "warnings": [
+    {
+      "id": "viewer_left_boot_support_proxy_variation",
+      "value": {
+        "bottom7pxSupportXProxyRangeNativePx": [
+          277.5,
+          279.5
+        ],
+        "xSpanNativePx": 2.0,
+        "soleBottomYExclusiveRangeNativePx": [
+          1174,
+          1175
+        ],
+        "ySpanNativePx": 1,
+        "soleOffsetFromNativeMasterPx": [
+          2,
+          3
+        ]
+      },
+      "threshold": "Planted idle contact should be visually stable. Bottom-band proxy movement alone does not prove whole-foot sliding; right toe contours look almost stationary. User original-speed review remains pending.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-01/front3q/idle/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-01/front3q/idle/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-01/front3q/idle/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "viewer_right_boot_support_proxy_variation",
+      "value": {
+        "bottom7pxSupportXProxyRangeNativePx": [
+          739.5,
+          767.5
+        ],
+        "xSpanNativePx": 28.0,
+        "soleBottomYExclusiveRangeNativePx": [
+          1129,
+          1130
+        ],
+        "ySpanNativePx": 1,
+        "soleOffsetFromNativeMasterPx": [
+          2,
+          3
+        ]
+      },
+      "threshold": "Planted idle contact should be visually stable. Bottom-band proxy movement alone does not prove whole-foot sliding; right toe contours look almost stationary. User original-speed review remains pending.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-01/front3q/idle/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-01/front3q/idle/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-01/front3q/idle/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "head_body_sword_costume_continuity_pending",
+      "value": "Subtle head bob, hair and gold-ribbon curve changes; slight body/wooden-sword scale and painted-detail variation between native drawings.",
+      "threshold": "User complete-action review needed for identity, proportions, weapon volume and acceptable breathing amplitude.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-01/front3q/idle/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-01/front3q/idle/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-01/front3q/idle/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "blink_and_forward_loop_seam_pending",
+      "value": "Frame3 has a clear friendly closed-eye blink; frame4 reopens. The4->1 seam and500/420/180/500ms rhythm have not been approved at actual speed.",
+      "threshold": "No automatic anatomy, timing or loop-seam visual PASS; user original-speed approval required.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-01/front3q/idle/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-01/front3q/idle/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-01/front3q/idle/source/frame-04-v1.png"
+      ]
+    }
+  ],
+  "rawProtectedHashes": [
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png",
+      "sha256": "2bb696a15e07458cfa345339fd1bc73a9db7b05498c3b71338462d217dfcade7"
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png.generation.json",
+      "sha256": "ad5a5a737f2766b65f6c4f05706b0770bc8f280962e3180fa3bc89952872e26d"
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/idle/source/frame-02-v1.png",
+      "sha256": "d8685de39f111ed3bddd330757085b8a0c7c746136c33040662a32fb9813507b"
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/idle/source/frame-02-v1.png.generation.json",
+      "sha256": "c61f0520a2eb2253693fbc04b95497fcd5f1f819e5b99b875d5526069096ef51"
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/idle/source/frame-03-v1.png",
+      "sha256": "2ae1068757631376d50300abc641ce40dd5162334b6cec248d1b08ddba7b1622"
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/idle/source/frame-03-v1.png.generation.json",
+      "sha256": "b4827ee74ac22e82e192debc81fc2d3e7a9f93014c08dfa96f5d25409cdd7285"
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/idle/source/frame-04-v1.png",
+      "sha256": "84495c7f24db4e796c7bd316fb516b3615a6d669d59176c367c8b83e98fb5e20"
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/idle/source/frame-04-v1.png.generation.json",
+      "sha256": "24e4771899c2029783328dfa05f2bc26295a69a34a689a0cad64414627c8692f"
+    },
+    {
+      "path": "prompts/continuation-20261127/tingfeng-idle/frame-01-neutral-v1.txt",
+      "sha256": "286fea3f3d3ed555ba936e8d4aaef21ab8e8743c1ca35e9cbb70d69b4b0dcb74"
+    },
+    {
+      "path": "prompts/continuation-20261127/tingfeng-idle/frame-02-inhale-v1.txt",
+      "sha256": "84ee69eafb7799465405d468c81497201240774cf251c01aceaeb193c5fd7a7c"
+    },
+    {
+      "path": "prompts/continuation-20261127/tingfeng-idle/frame-03-blink-v1.txt",
+      "sha256": "d65346a1da00565a4c39b50c2e9d3abd34e8d2823d9a49eed195d1768eca2d94"
+    },
+    {
+      "path": "prompts/continuation-20261127/tingfeng-idle/frame-04-settle-v1.txt",
+      "sha256": "58d60a0df1508e813a106937779a2694ec398cde314650b0737a4d1dc39cb7d6"
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-01-v1-invocation.json",
+      "sha256": "8340c358d1d81bf8e77b61803b8057836294525bdce367246e510b005b3f7b89"
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-01-v1-references.md",
+      "sha256": "07a14482dbd376a2f4f7d20a0a1c18339cfd593d845f8f13884e1cafcd1e67d9"
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-01-v1-tool-receipt.json",
+      "sha256": "52e7a43953bf729bcd0b7b468d62d644ffc34e5a7cfe3621c7af9d3008c73053"
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-02-v1-invocation.json",
+      "sha256": "1474dcc219e3cf4833e58a48ad8215f241bac50c49cd3fe71b3bb35480252550"
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-02-v1-references.md",
+      "sha256": "4ac1557b483a6150f920da543efab1eacc1e22157c277e35167875deb75d05cb"
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-02-v1-tool-receipt.json",
+      "sha256": "ec29c07e39edc1c5db6c72a8c09638b1aaaf1ca84b1a4b6ff6c54f4f40b5a640"
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-03-v1-invocation.json",
+      "sha256": "937a5c0e4d66ab2ffbd618f537bb62c4fdf17d244527526d9ca02668c1b3138c"
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-03-v1-references.md",
+      "sha256": "41b8b11d959210ad975bda1c3afb8b09c30e4f2ad2ebbdf06880db90e987f318"
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-03-v1-tool-receipt.json",
+      "sha256": "673dc8f59a6490ef6159abe150098537dc2f55821275508cd65b6088f1793935"
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-04-v1-invocation.json",
+      "sha256": "6a3e9e477972a3cab7108d250934d01e94c9ada8550d07c95378b7effae3745e"
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-04-v1-references.md",
+      "sha256": "80ecf0fdbe6a00a7482df819785068af3481011caa3ea531847c1ea1ea5a396b"
+    },
+    {
+      "path": "records/continuation-20261127/tingfeng-idle/frame-04-v1-tool-receipt.json",
+      "sha256": "88812cb9f1221435819694963e373ca666ba63d3fadf323907530f46d719b6ad"
+    },
+    {
+      "path": "scripts/tingfeng_idle_sources.py",
+      "sha256": "198088784ff7d4dd52cc3175213f2637daf6d732840a7f59e4bd697320abd996"
+    }
+  ],
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "packagedContactInspection": {
+    "recordedAt": "2026-11-30T09:02:08.060471+00:00",
+    "tool": "tools.view_image",
+    "actuallyOpened": [
+      "qa/continuation-20261127/tingfeng-idle-alpha8-contact-v2.png",
+      "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/contact-light-dark.png",
+      "delivery/animations/collectible-f01-minion-01/front3q/idle/previews/contact-128-light-dark.png"
+    ],
+    "observations": [
+      "Thev2 diagnostic has full dark/light rows behind both images and labels; originalv1 retained. All labels are legible and inside their own cells.",
+      "The512 and128 light/dark contacts were actually opened. Full hair, ribbon ends, wooden sword tip and both boots remain visible with no silhouette clipping.",
+      "At128px the gold hair ribbon, jade/ivory Daoist chibi outfit and wooden-sword silhouette remain identifiable; the friendly closed-eye blink is clear. Fine gold embroidery reduces at that size.",
+      "Subtle head bob/ribbon and sword contour variation remain visual review items. No GUI/browser or subjective actual-speed playback approval was performed."
+    ],
+    "subjectivePlaybackAcceptance": false,
+    "status": "candidate_pending_user_review",
+    "userReviewConfirmed": false,
+    "unityValidation": "not_started"
+  }
+}

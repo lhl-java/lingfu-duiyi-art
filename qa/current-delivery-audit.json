@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30T08:31:34.443994+00:00",
+  "checkedAt": "2026-11-30T11:31:23.096678+00:00",
   "projectName": "灵符对弈",
   "projectDirectory": "E:\\work\\lingfu-duiyi-art",
   "summary": {
@@ -48,21 +48,23 @@
     "cardFrameStateFilesAccepted": 15,
     "staticCardUIPortraitsAccepted": 84,
     "cardPortraitAttackDerivativeAccepted": true,
-    "acceptedActionNativePoses": 96,
-    "acceptedActionFrameOutputFiles": 102,
+    "acceptedActionNativePoses": 122,
+    "acceptedActionFrameOutputFiles": 128,
     "backgroundPlatesGenerated": 6,
     "completeBoardPackagesAccepted": 0,
     "requiredActions": 456,
-    "completeActionsAccepted": 18,
-    "completeActionsProduced": 18,
-    "remainingUnacceptedActions": 438,
+    "completeActionsAccepted": 23,
+    "completeActionsProduced": 23,
+    "remainingUnacceptedActions": 433,
     "requiredFXSequences": 30,
     "acceptedFXSequences": 30,
     "wholeGameArtComplete": false,
     "readyForFinalSubmission": false,
     "countingNote": "用途变体包含复用/派生/适配与静态UI，不等于模型生成原画数；84个卡内肖像与动作帧另外列出，不重复增补清单行。",
     "completeActionCandidatesProduced": 4,
-    "fullActionPackagesOnDisk": 22
+    "fullActionPackagesOnDisk": 27,
+    "uiSpringThemeRequiredStates": 248,
+    "uiSpringThemeAcceptedStates": 8
   },
   "byCategory": {
     "branding": {
@@ -196,7 +198,12 @@
     "qa/continuation-20261127/hero-02-victory-candidate.json",
     "qa/continuation-20261127/hero-02-defeat-candidate.json",
     "qa/continuation-20261127/hero-03-enter-candidate.json",
+    "qa/continuation-20261127/hero-03-victory-candidate.json",
+    "qa/continuation-20261127/hero-03-defeat-candidate.json",
+    "qa/continuation-20261127/collectible-f01-minion-01-idle-candidate.json",
+    "qa/continuation-20261127/tingfeng-hurt-candidate.json",
     "qa/continuation-20261127/collectible-f01-minion-02-idle-candidate.json",
+    "qa/continuation-20261127/qingzhu-enter-candidate.json",
     "qa/continuation-20261127/qingzhu-attack-candidate.json",
     "qa/continuation-20261127/collectible-f01-minion-02-hurt-candidate.json",
     "qa/hero01-attack-art-acceptance.json",
@@ -2029,24 +2036,6 @@
       ]
     },
     {
-      "id": "anim-hero-03-portrait-victory",
-      "entityId": "hero-03",
-      "action": "victory",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-hero-03-portrait-defeat",
-      "entityId": "hero-03",
-      "action": "defeat",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
       "id": "anim-enemy-01-portrait-idle",
       "entityId": "enemy-01",
       "action": "idle",
@@ -2317,15 +2306,6 @@
       ]
     },
     {
-      "id": "anim-collectible-f01-minion-01-portrait-idle",
-      "entityId": "collectible-f01-minion-01",
-      "action": "idle",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
       "id": "anim-collectible-f01-minion-01-portrait-enter",
       "entityId": "collectible-f01-minion-01",
       "action": "enter",
@@ -2344,27 +2324,9 @@
       ]
     },
     {
-      "id": "anim-collectible-f01-minion-01-portrait-hurt",
-      "entityId": "collectible-f01-minion-01",
-      "action": "hurt",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
       "id": "anim-collectible-f01-minion-01-portrait-exit",
       "entityId": "collectible-f01-minion-01",
       "action": "exit",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-02-portrait-enter",
-      "entityId": "collectible-f01-minion-02",
-      "action": "enter",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
         "direct_2d_keyframes_not_yet_generated"
@@ -5992,7 +5954,7 @@
     "pushed": null,
     "publishReady": false,
     "historicalBoundaryIncident": "logs/boundary-incident.json",
-    "currentHead": "9726b4729b5e627d93b79c82d6deccdf531230dc",
+    "currentHead": "7788d012c5ef5e60d57855345e0f63041ae72090",
     "currentBranch": "main",
     "pushEvidence": "Not inferred by index refresh; consult explicit save/push receipt.",
     "partialSaveAuthorized": true

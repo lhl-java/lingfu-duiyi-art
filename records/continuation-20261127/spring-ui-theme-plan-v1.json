@@ -1,0 +1,2816 @@
+{
+  "schema": "lingfu-duiyi.spring-ui-theme-production-plan.v1",
+  "recordedAtUTC": "2026-11-30T09:30:00.639011+00:00",
+  "instruction": "records/user-instructions/20261130-daoist-q-spring-completion.json",
+  "scope": "All53 UI systems and248 states plus33 control families/81 control states, using the existing Daoist Q paper/jade/gold language with recognizable Spring Festival accents.",
+  "systems": 53,
+  "statesRequired": 248,
+  "controlFamilies": 33,
+  "controlStates": 81,
+  "baseUIStatesArtAccepted": 181,
+  "springThemeStatesArtAccepted": 0,
+  "springThemeStatesPreviewed": 0,
+  "styleBasis": [
+    "Accepted project UI controls: preserve paper, jade, gold and rounded cloud workmanship.",
+    "Current actual F team-ui user reference, snapshotted byte-identically before use if selected.",
+    "True Spring Festival red-lantern shape/color reference, actually viewed and passed to imagegen; retain author/license/URL and exact local path."
+  ],
+  "seasonalReferenceLimit": "The user mail-event reference contains Mid-Autumn motifs. It may guide hierarchy/material only; it is not evidence of Spring Festival iconography.",
+  "firstNewArt": "One genuinely image-generated red lantern/Chinese-knot ornament with gold cloud frame and jade detail; complete native alpha silhouette, no text/year/background, source1254 and downsampled512 delivery candidate.",
+  "initialHeaderPlacementsXYWH": [
+    [
+      280,
+      24,
+      110,
+      126
+    ],
+    [
+      1370,
+      24,
+      110,
+      126
+    ]
+  ],
+  "placementStatus": "proposal_only_requires_actual_layout_text_action_and_alpha_overlap_checks_per_state",
+  "previewStrategy": "First compose8 representative actual accepted UI images. After artwork/placement review, cover all248 states through a reusable layered manifest and per-state review previews; keep original source and accepted base files intact. Flat PNG export may be produced from the same exact inputs when needed.",
+  "controlReview": "Review all normal/hover/pressed/disabled/toggle/checkbox states in the festive interface context; retain accepted control pixels where they fit the required art direction. Any newly revised control art needs its own source/reference and visual review.",
+  "representativeDomains": [
+    "collection",
+    "card_detail",
+    "deck_editing",
+    "friends",
+    "mail",
+    "settings",
+    "help",
+    "account_profile"
+  ],
+  "productionGates": [
+    "Actual matching reference images viewed and truly supplied before every image generation/edit.",
+    "Native ornament source saved with actual prompt/parameters/receipt/reference SHA and absolute paths.",
+    "Light/dark128/256 readability and alpha contour actually inspected.",
+    "Per-screen composition must preserve readable text, action boxes and content geometry; placements must be checked, not assumed clear.",
+    "Exact new theme snapshots require human visual approval; historical base approvals do not automatically approve new decoration.",
+    "Final whole-game readiness includes required native assets/actions/boards and the complete Spring-style state review; client integration remains separately unverified."
+  ],
+  "sourcePixelsModifiedByThisPlan": false,
+  "newVisualApprovals": 0,
+  "sharedInventoryChanged": false,
+  "allGameArtComplete": false,
+  "states": [
+    {
+      "id": "ui-001::default",
+      "name": "启动",
+      "baseFile": "delivery/ui/screens/startup.png",
+      "baseSha256": "daf8dee3396686aca1e5ebd6d8943531d577ff6f40ee70d47118b38376c71d91",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-002::checking",
+      "name": "更新与维护",
+      "baseFile": "delivery/ui/screens/updater--checking.png",
+      "baseSha256": "c58cfb9ce5cf167f65ea861e32e1d811d69e3bf572790510b8935bd042c97644",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-03"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-002::progress",
+      "name": "更新与维护",
+      "baseFile": "delivery/ui/screens/updater--progress.png",
+      "baseSha256": "062a053ac62df26f6b55ad0519350f396a2ce5636c543392ccdbd79eadf6aca7",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-03"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-002::complete",
+      "name": "更新与维护",
+      "baseFile": "delivery/ui/screens/updater--complete.png",
+      "baseSha256": "2ae11efdac608df7ba73f40bd89cf8f99c3fee21b43a6e2a7d441e5cee3dc4c0",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-03"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-002::network_error",
+      "name": "更新与维护",
+      "baseFile": "delivery/ui/screens/updater--network_error.png",
+      "baseSha256": "367b5f564dca135604647c86a8342e5cb6994d125a290981e3aee8bdcfcfe68b",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-03"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-002::maintenance",
+      "name": "更新与维护",
+      "baseFile": "delivery/ui/screens/updater--maintenance.png",
+      "baseSha256": "ea5a87514703acbf8be5110560ed1551bad0594e5c382c80c4cce9a1faee6a45",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-03"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-002::unsupported",
+      "name": "更新与维护",
+      "baseFile": "delivery/ui/screens/updater--unsupported.png",
+      "baseSha256": "b60b52927af3a3a5c10833b5be3c0b6156aa1ef7e7554403c38d86294954c108",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-03"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-003::list",
+      "name": "公告列表",
+      "baseFile": "delivery/ui/screens/announcement--list.png",
+      "baseSha256": "e748d47c2396e1385266978376494558db91c5a2d9b9d8346025d7f1f2feab37",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-003::selected",
+      "name": "公告列表",
+      "baseFile": "delivery/ui/screens/announcement--selected.png",
+      "baseSha256": "e748d47c2396e1385266978376494558db91c5a2d9b9d8346025d7f1f2feab37",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-003::empty",
+      "name": "公告列表",
+      "baseFile": "delivery/ui/screens/announcement--empty.png",
+      "baseSha256": "c27c1cada05eea8b6415cc925037df2da341c9a3a4258d2bcac86df0e7b28b6b",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-003::error",
+      "name": "公告列表",
+      "baseFile": "delivery/ui/screens/announcement--error.png",
+      "baseSha256": "4d579dfc9b9f9c79f3f6fea51b7e955888ed9b93c66421c72c8f0d8e02bfe047",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [
+        "empty-08"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-004::default",
+      "name": "登录",
+      "baseFile": "delivery/ui/screens/login.png",
+      "baseSha256": "7e046ee593b1947a7dbc50686516e209d24172c7aa1f79182ff2dbf93d41eb7f",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-004::submitting",
+      "name": "登录",
+      "baseFile": "delivery/ui/screens/login--submitting.png",
+      "baseSha256": "521e4bfa6dcae9c1be248bf3b0c9d393b9ffae7b2c1725901fb403c55ee249e2",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-004::failure",
+      "name": "登录",
+      "baseFile": "delivery/ui/screens/login--failure.png",
+      "baseSha256": "370fada7ddf229189c668da7a9f67fae1be8d9f6976fb747c82167cc6a76c31a",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-004::agreement_required",
+      "name": "登录",
+      "baseFile": "delivery/ui/screens/login--agreement_required.png",
+      "baseSha256": "a37815a421987d6b26618f0a2b8e9e0897d822846f59073646aebdb507725c2c",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-005::list",
+      "name": "地区选择",
+      "baseFile": "delivery/ui/screens/region--list.png",
+      "baseSha256": "fe9bb7c128b27873ea5b94203d75463b5805699878442622a1125273dadc4a19",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-005::selected",
+      "name": "地区选择",
+      "baseFile": "delivery/ui/screens/region--selected.png",
+      "baseSha256": "024b5dd2b8c7e3b9c019d0720587699b3fa52eb5c45219d997899441f16a4ccf",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-005::maintenance",
+      "name": "地区选择",
+      "baseFile": "delivery/ui/screens/region--maintenance.png",
+      "baseSha256": "670f0c8b3832afc676363a616cbc02e06ec429165078eeb70251ce222f21e04c",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-006::editing",
+      "name": "账号资料创建",
+      "baseFile": "delivery/ui/screens/profile_create--editing.png",
+      "baseSha256": "67a65909a1d2b344264b4977445261911087619ba626ba0fbc88faac8f04eb99",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-006::invalid_name",
+      "name": "账号资料创建",
+      "baseFile": "delivery/ui/screens/profile_create--invalid_name.png",
+      "baseSha256": "904bb1079d71c212425145df20ab354abd58c9c00cecbe7a17e177a38d7c14bc",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-006::avatar_select",
+      "name": "账号资料创建",
+      "baseFile": "delivery/ui/screens/profile_create--avatar_select.png",
+      "baseSha256": "f9b4a6241d8ab064879b20a22c46b931d87f9fd3ea5d63586df0766d0cef93da",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-006::confirm",
+      "name": "账号资料创建",
+      "baseFile": "delivery/ui/screens/profile_create--confirm.png",
+      "baseSha256": "96150c65147d7620d0da24e54c4a7466091baec26e62413ceaa071f9b3fcdd24",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-006::success",
+      "name": "账号资料创建",
+      "baseFile": "delivery/ui/screens/profile_create--success.png",
+      "baseSha256": "7e73a1b5216c4fbd65404583bfb5ed04d31c638d56c0624ec351e6493a3cacbd",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-007::default",
+      "name": "账号资料",
+      "baseFile": "delivery/ui/screens/profile.png",
+      "baseSha256": "99ab9402ffce884dbe3c7351b7191c13a4723ce91ab23c15228a94ca3696b7f5",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-007::edit",
+      "name": "账号资料",
+      "baseFile": "delivery/ui/screens/profile--edit.png",
+      "baseSha256": "8be85dd021ec017abbe640cda5744e07c4fae7d18cfec15d13cff4c58a8c672f",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-007::avatar_select",
+      "name": "账号资料",
+      "baseFile": "delivery/ui/screens/profile--avatar_select.png",
+      "baseSha256": "61dbd8d1ddc0db71daec184997ce50ba555cfd2ca96837f149f56efa77d508d6",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-007::error",
+      "name": "账号资料",
+      "baseFile": "delivery/ui/screens/profile--error.png",
+      "baseSha256": "d0da6c49b9d83e848b0742fdacfda1e7498509120e96e7c21ad1fb7fcfc23d05",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-008::default",
+      "name": "主厅",
+      "baseFile": "delivery/ui/screens/hall.png",
+      "baseSha256": "173edb8839a06be93a90fc2620bd8119665c021237b86382f0d2b481def98a67",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-02"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-008::new_player",
+      "name": "主厅",
+      "baseFile": "delivery/ui/screens/hall--new_player.png",
+      "baseSha256": "eb6de20b9f8d06e04181dd7f8a351ec969e2b0f3591317c4ac8cfd879343223d",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-02"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-008::reward_badge",
+      "name": "主厅",
+      "baseFile": "delivery/ui/screens/hall--reward_badge.png",
+      "baseSha256": "a8dde2da5d9f61e03bc026f13a966c05dbf8c1d430e8beedf0e2168ab5c72bfb",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-02"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-009::list",
+      "name": "英雄与流派选择",
+      "baseFile": "delivery/ui/screens/hero_select--list.png",
+      "baseSha256": "04f0578f633bdb462304fdc24a107525b1dd9378c54deeee87f2f4d3bb50178e",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-009::selected",
+      "name": "英雄与流派选择",
+      "baseFile": "delivery/ui/screens/hero_select--selected.png",
+      "baseSha256": "bf4fb1300b0c8fa054220315ba8191d2ebbdf1ccfbb2d86f072fddf5d4232e2a",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-009::locked",
+      "name": "英雄与流派选择",
+      "baseFile": "delivery/ui/screens/hero_select--locked.png",
+      "baseSha256": "73b5a00f1c30a6e4ac7c557dc6ac36709f4cead2fdd2e9f6f145d123fc365dc3",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-009::unlock_detail",
+      "name": "英雄与流派选择",
+      "baseFile": "delivery/ui/screens/hero_select--unlock_detail.png",
+      "baseSha256": "bb0e52d3e8c2226509cbccea24d5e50f5d12825be36df49beeb2102cedb4db28",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-010::list",
+      "name": "卡牌收藏",
+      "baseFile": "delivery/ui/screens/collection--list.png",
+      "baseSha256": "cf4634f0da5b15d8ba41b93040016af223be3b186d362afd71f66f4976263180",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-010::filtered",
+      "name": "卡牌收藏",
+      "baseFile": "delivery/ui/screens/collection--filtered.png",
+      "baseSha256": "6912566fc49fb93bde19c8295122e9cc8a039a1537f899d25beb85f01484e4a2",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-010::search_empty",
+      "name": "卡牌收藏",
+      "baseFile": "delivery/ui/screens/collection--search_empty.png",
+      "baseSha256": "feff13fa88d3da0a9a479524bfc0e7f8709b4e2557c709c59d3969c9cb268f69",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [
+        "empty-06"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-010::not_owned",
+      "name": "卡牌收藏",
+      "baseFile": "delivery/ui/screens/collection--not_owned.png",
+      "baseSha256": "85a8df3248dacbb08bc6238b176780803f665854144e541da06d61b39b316fb9",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-010::error",
+      "name": "卡牌收藏",
+      "baseFile": "delivery/ui/screens/collection--error.png",
+      "baseSha256": "1541bb796105b0e003fbed365bf25772d43a092330bcea85b98c03dc8f2839a0",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [
+        "empty-08"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-011::owned",
+      "name": "卡牌详情",
+      "baseFile": "delivery/ui/screens/card_detail--owned.png",
+      "baseSha256": "12d1c3a80f2fa4edeca65572dff59ed46739472299a73d9b4576c6e9eb6ef215",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-011::not_owned",
+      "name": "卡牌详情",
+      "baseFile": "delivery/ui/screens/card_detail--not_owned.png",
+      "baseSha256": "0a8f4842bcd9530c6e704bcbf1669853fabd63a17e354a89cf0978d699c032f9",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-011::token",
+      "name": "卡牌详情",
+      "baseFile": "delivery/ui/screens/card_detail--token.png",
+      "baseSha256": "55f00b1641cec04dc941ba477862c987241c2f77609b1841432e8f25349bd4bc",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-011::rarity",
+      "name": "卡牌详情",
+      "baseFile": "delivery/ui/screens/card_detail--rarity.png",
+      "baseSha256": "ac5ecce324dd720bb026b24b1a3d2741375d9dc5e607b909bc903221da15c742",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-011::craftable",
+      "name": "卡牌详情",
+      "baseFile": "delivery/ui/screens/card_detail--craftable.png",
+      "baseSha256": "0a8f4842bcd9530c6e704bcbf1669853fabd63a17e354a89cf0978d699c032f9",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-011::insufficient",
+      "name": "卡牌详情",
+      "baseFile": "delivery/ui/screens/card_detail--insufficient.png",
+      "baseSha256": "8a150e299f8ba7e4f0fd68bb615f6af6ca648be10eb7b6274804079d613345e2",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-011::spell_owned",
+      "name": "卡牌详情",
+      "baseFile": "delivery/ui/screens/card_detail--spell_owned.png",
+      "baseSha256": "ece069d953ed32da4b8b04b1df6a9c23814df6449b7c81966a163c9903071025",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-011::relic_owned",
+      "name": "卡牌详情",
+      "baseFile": "delivery/ui/screens/card_detail--relic_owned.png",
+      "baseSha256": "87c95db36d94aa4db5c058410f8118ebfbbb0a594cdd178220430ec0e26ae392",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-012::confirm",
+      "name": "合成确认",
+      "baseFile": "delivery/ui/screens/craft--confirm.png",
+      "baseSha256": "d2f3290ee05426fb0562f37796f28bb2227319e91b4d2021ab4eed88d85ef9a8",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-012::insufficient",
+      "name": "合成确认",
+      "baseFile": "delivery/ui/screens/craft--insufficient.png",
+      "baseSha256": "057bb8e77a654e67f477ac7840479b89cf4fa9753f4e3155f641183fb21f05a8",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-012::pending",
+      "name": "合成确认",
+      "baseFile": "delivery/ui/screens/craft--pending.png",
+      "baseSha256": "6867b7871c87af1d1e881a43d90305337edc54703c4446182f5b98ceb4d13cf4",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-012::success",
+      "name": "合成确认",
+      "baseFile": "delivery/ui/screens/craft--success.png",
+      "baseSha256": "75e7ffdccf6d527da3ffab014d1156e19a7dce3155d34a1131ec823c333b4a75",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-012::failure",
+      "name": "合成确认",
+      "baseFile": "delivery/ui/screens/craft--failure.png",
+      "baseSha256": "84a5bb0d9da7a190eaab98b0e4bc855288384ce6b6a90fa7642cb5f86ccfcfe5",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-013::confirm",
+      "name": "分解确认",
+      "baseFile": "delivery/ui/screens/disenchant--confirm.png",
+      "baseSha256": "67a6038b97fac35a87fb381716e78fad9b1987e735a4597ed4b6dd539054997c",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-013::protected",
+      "name": "分解确认",
+      "baseFile": "delivery/ui/screens/disenchant--protected.png",
+      "baseSha256": "1c710038547057b3d053f1388c1133f192c8d1ce1bfc6c03db1adab6f2d8ac2b",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-013::pending",
+      "name": "分解确认",
+      "baseFile": "delivery/ui/screens/disenchant--pending.png",
+      "baseSha256": "82370ee924ad59dfdcd4c9b82e8d7891fd629ea7a99938a4286088346f0ef88e",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-013::success",
+      "name": "分解确认",
+      "baseFile": "delivery/ui/screens/disenchant--success.png",
+      "baseSha256": "539d5496183625ff37b2d1b888c643aa967d8c2b504ef3e359443b0a6cc8fa36",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-013::failure",
+      "name": "分解确认",
+      "baseFile": "delivery/ui/screens/disenchant--failure.png",
+      "baseSha256": "4fc95165efbf73fb45d544538bf83c3ab0b0929e8a934bc0f81894a0aba060f3",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-014::list",
+      "name": "卡组列表",
+      "baseFile": "delivery/ui/screens/deck_list--list.png",
+      "baseSha256": "c89e80b7a1945ba9d04b14707feeed2d9c249cbe83937049801eefa406e709b0",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-014::empty",
+      "name": "卡组列表",
+      "baseFile": "delivery/ui/screens/deck_list--empty.png",
+      "baseSha256": "a631f3fe70969e871e1c259b258e515ce5257d456ccc2fa2f97afc5f1fa6c9fb",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [
+        "empty-02"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-014::selected",
+      "name": "卡组列表",
+      "baseFile": "delivery/ui/screens/deck_list--selected.png",
+      "baseSha256": "bc1618efd6147211c68feed7d900abf7c808373acfdd375e0ddc21fbaee6ae51",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-014::limit_reached",
+      "name": "卡组列表",
+      "baseFile": "delivery/ui/screens/deck_list--limit_reached.png",
+      "baseSha256": "4259707e4b8b26fed863beef46affc117d753c1cee2d882d1217ed5e3315f6be",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-015::editing",
+      "name": "卡组编辑",
+      "baseFile": "delivery/ui/screens/deck_editor--editing.png",
+      "baseSha256": "ec6301dd25d69e44efefae942c09362dcf36f3e776fc6c85d05461de56c01280",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-015::full",
+      "name": "卡组编辑",
+      "baseFile": "delivery/ui/screens/deck_editor--full.png",
+      "baseSha256": "3a10e67455af4d2e887f80acde6951cfb2eb0e18b0f4a2babec66469a719352e",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-015::incomplete",
+      "name": "卡组编辑",
+      "baseFile": "delivery/ui/screens/deck_editor--incomplete.png",
+      "baseSha256": "856a194a560efab665ba49e418aaf373cedfb17fb8f5cd556f390d19512be4be",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-015::copy_limit",
+      "name": "卡组编辑",
+      "baseFile": "delivery/ui/screens/deck_editor--copy_limit.png",
+      "baseSha256": "b381f44d10dedaba50a9bb1dc43ece2db14990a84126214ee76de6fdf7191df7",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-015::hero_conflict",
+      "name": "卡组编辑",
+      "baseFile": "delivery/ui/screens/deck_editor--hero_conflict.png",
+      "baseSha256": "8729fa07e74388f31bbc0887952ab7ba19de51e708bc3cbce8e13b554ef54596",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-015::unsaved",
+      "name": "卡组编辑",
+      "baseFile": "delivery/ui/screens/deck_editor--unsaved.png",
+      "baseSha256": "b582c583bc62badb6f6da35fdb7b5436bbf94037afeff71e9f0f266f1137709b",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-016::valid",
+      "name": "卡组检查弹窗",
+      "baseFile": "delivery/ui/screens/deck_validation--valid.png",
+      "baseSha256": "6d4a2beb33d94ea8b35f74a75761c69761d3fad6f7c5672f38f8afb0868f82c3",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-016::missing_cards",
+      "name": "卡组检查弹窗",
+      "baseFile": "delivery/ui/screens/deck_validation--missing_cards.png",
+      "baseSha256": "cc2b9863ae6c2a62c86dc3b8f8f56a547e2ca7daf2e2ca8a21ad75698a6ec29b",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-016::invalid_count",
+      "name": "卡组检查弹窗",
+      "baseFile": "delivery/ui/screens/deck_validation--invalid_count.png",
+      "baseSha256": "5e6bb113684d59ededd29c895b682fb985d4d6bbbd0a6afdb3bdb7d8bbb65aca",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-016::incompatible",
+      "name": "卡组检查弹窗",
+      "baseFile": "delivery/ui/screens/deck_validation--incompatible.png",
+      "baseSha256": "c321d3eb5add1cdf2acb1006af921c05e3ed14ef1ab6e43720db1f3632832dde",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-017::casual",
+      "name": "对战模式",
+      "baseFile": "delivery/ui/screens/play_mode--casual.png",
+      "baseSha256": "a32bdc9e3bfb228ccb7f1acc86669b8079651240fa239483a89fc38e888be9b2",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-017::ranked",
+      "name": "对战模式",
+      "baseFile": "delivery/ui/screens/play_mode--ranked.png",
+      "baseSha256": "9b8a5aa1d7964d95af80898490895137f5484eb05ba8ca7b552fbbc4891d9e74",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-017::practice",
+      "name": "对战模式",
+      "baseFile": "delivery/ui/screens/play_mode--practice.png",
+      "baseSha256": "e735881d664376eec75e3f3ce173a468a71aa572464be21c8cbb4eec82d262f3",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-017::locked",
+      "name": "对战模式",
+      "baseFile": "delivery/ui/screens/play_mode--locked.png",
+      "baseSha256": "69f11bcb86e8b4cb246b28765efb9fe0d6acf7bb8b50f649510e9898c438acc7",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [
+        "empty-07"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-018::searching",
+      "name": "匹配",
+      "baseFile": "delivery/ui/screens/matchmaking--searching.png",
+      "baseSha256": "442cf7a2e078e619e66d6995ed9024a2a87f15f1c1b06cc33a404a46cd67d60a",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-018::cancel",
+      "name": "匹配",
+      "baseFile": "delivery/ui/screens/matchmaking--cancel.png",
+      "baseSha256": "93ceaac59cf02c8d2cf954c5186900e5ac84e68571a63353c5cc20d6b53107e5",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-018::found",
+      "name": "匹配",
+      "baseFile": "delivery/ui/screens/matchmaking--found.png",
+      "baseSha256": "c0db491671105a1fec6ee48bc209ca021fc82b0013df0f920d8c8a2a25bf2d19",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-018::timeout",
+      "name": "匹配",
+      "baseFile": "delivery/ui/screens/matchmaking--timeout.png",
+      "baseSha256": "96c1c0043c92c6ec5750add8ca4e53510f1ee2eb1a5501fd3f8ac15ef814a1df",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-018::network_error",
+      "name": "匹配",
+      "baseFile": "delivery/ui/screens/matchmaking--network_error.png",
+      "baseSha256": "3c42248e8185b2690d8710c7388b649c7495f1db81648f184d7d2c025fb66354",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-019::default",
+      "name": "对手介绍",
+      "baseFile": "delivery/ui/screens/versus.png",
+      "baseSha256": "f9c6385cc1ce7299ea7565cb4d236603d7899a9400cd20413a02972bc8509af5",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-03"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-020::selecting",
+      "name": "起手换牌",
+      "baseFile": "delivery/ui/screens/mulligan--selecting.png",
+      "baseSha256": "4f34f2a6fd1a98b38fdf30d6a25778f56b170103a53b3defa4f72033aff0849d",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-020::selected",
+      "name": "起手换牌",
+      "baseFile": "delivery/ui/screens/mulligan--selected.png",
+      "baseSha256": "5141a676df12148236be88f30ef0424e3c1f195229711bf8e86dad48a0d7e6ad",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-020::confirmed",
+      "name": "起手换牌",
+      "baseFile": "delivery/ui/screens/mulligan--confirmed.png",
+      "baseSha256": "3ce02d681cb2df5394e99d6654450213f12dc52b573286e9895752bb9fbe9510",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-020::waiting",
+      "name": "起手换牌",
+      "baseFile": "delivery/ui/screens/mulligan--waiting.png",
+      "baseSha256": "ea0f055526fdb35bf48f2f50be1d6d4dc77fb56ea17fca6e15a8987a7b126fc5",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-020::second_player",
+      "name": "起手换牌",
+      "baseFile": "delivery/ui/screens/mulligan--second_player.png",
+      "baseSha256": "11d6e31c9e58e203c1b2fa2cebb66ca04b533ed56d7e8a938eb630edab473a1d",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-021::player_turn",
+      "name": "对战主界面",
+      "baseFile": "delivery/ui/screens/battle--player_turn.png",
+      "baseSha256": "537ccee2bed049a843ffeb44b65e056d6ba8268e14806a8f8247ceb9687397d7",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-021::opponent_turn",
+      "name": "对战主界面",
+      "baseFile": "delivery/ui/screens/battle--opponent_turn.png",
+      "baseSha256": "1f57dbb3458a37eaa7a10e61055c7eb1dc487a5666502fda35583eeae3d8f9c1",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-021::resource_shortage",
+      "name": "对战主界面",
+      "baseFile": "delivery/ui/screens/battle--resource_shortage.png",
+      "baseSha256": "3fc64e071c63f429f80ab374059f0199e018ab8a86784c13d69723efea3a2d54",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-021::hand_full",
+      "name": "对战主界面",
+      "baseFile": "delivery/ui/screens/battle--hand_full.png",
+      "baseSha256": "2b3194348de5e868bc0c9f7acca71c209d3b47a287857319d11b9f42c055a8fe",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-021::board_full",
+      "name": "对战主界面",
+      "baseFile": "delivery/ui/screens/battle--board_full.png",
+      "baseSha256": "b2c087a3d3f125f4d8475a1fce4926f3701bc362d2f09ef2895cb6fcfd0a3a3c",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-021::turn_timeout",
+      "name": "对战主界面",
+      "baseFile": "delivery/ui/screens/battle--turn_timeout.png",
+      "baseSha256": "1c4ec912a567fc6275b93b1ee2afd2f9f3eaaf6cd13d472e4e1fb4a376952dd0",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-021::fatigue",
+      "name": "对战主界面",
+      "baseFile": "delivery/ui/screens/battle--fatigue.png",
+      "baseSha256": "9b5fe99fc821c5a0417bcb3f678d0e06b905a1d6bc22e1e98fa8a73cfeac8d0c",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-022::valid",
+      "name": "对战目标选择",
+      "baseFile": "delivery/ui/screens/targeting--valid.png",
+      "baseSha256": "781766c970acd90c15f7a0184b078cbc28fe2fab998ec0e106c50ee2f9f80b6c",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-022::invalid",
+      "name": "对战目标选择",
+      "baseFile": "delivery/ui/screens/targeting--invalid.png",
+      "baseSha256": "396f01fe884efecbfd5e8d419ea9e30c7d1db237feadd7dd0e7eb74818a92919",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-022::cancel",
+      "name": "对战目标选择",
+      "baseFile": "delivery/ui/screens/targeting--cancel.png",
+      "baseSha256": "92818aa319771794e98497418d30b4373e49338051ec5d107d153d1d52ec22f1",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-023::three_choices",
+      "name": "对战选择卡牌",
+      "baseFile": "delivery/ui/screens/choice--three_choices.png",
+      "baseSha256": "7b8a2f2b1be061cf38ccfccd3b962f0529bf57fa49a189ace72b871aeacfd538",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-023::selected",
+      "name": "对战选择卡牌",
+      "baseFile": "delivery/ui/screens/choice--selected.png",
+      "baseSha256": "1ca2d79c3df508e4cacd90f806324235f0aea92334036d2eb11f2506313398fe",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-023::confirm",
+      "name": "对战选择卡牌",
+      "baseFile": "delivery/ui/screens/choice--confirm.png",
+      "baseSha256": "835a6efd1252299ccd968da13569eda7648871b8bf37144454f1d6ad28c90f76",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-024::list",
+      "name": "战斗记录",
+      "baseFile": "delivery/ui/screens/battle_history--list.png",
+      "baseSha256": "001e0cd0e840f97d013acc18131c88697e1e1f668ffbf43818000b95784d0cb4",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-024::expanded",
+      "name": "战斗记录",
+      "baseFile": "delivery/ui/screens/battle_history--expanded.png",
+      "baseSha256": "45bf8f2cae643d4daab3fe4e9a8fc39f76d0873122d21819adcda62ef243ccfc",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-024::empty",
+      "name": "战斗记录",
+      "baseFile": "delivery/ui/screens/battle_history--empty.png",
+      "baseSha256": "7f46ca6daea3f6c85281c040b39e6d6fcd973c93778024f90a52a91aaeadb836",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-025::default",
+      "name": "战斗菜单",
+      "baseFile": "delivery/ui/screens/battle_menu.png",
+      "baseSha256": "5752d7a3634b36ab64843046df79a22ec360c1e3c9a1c2ece7e1914ae23826e0",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-025::concede_confirm",
+      "name": "战斗菜单",
+      "baseFile": "delivery/ui/screens/battle_menu--concede_confirm.png",
+      "baseSha256": "5d16f94c225a0fc1b54376e453cee3c62d2af6bf961fe1eb0c38eb82581fecd0",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-026::victory",
+      "name": "对战结算",
+      "baseFile": "delivery/ui/screens/battle_result--victory.png",
+      "baseSha256": "7e2e4f79772d5864b6c82e23afe79ebdc9ae8e1ce628653cddbd5feb53c04f8f",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-06"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-026::defeat",
+      "name": "对战结算",
+      "baseFile": "delivery/ui/screens/battle_result--defeat.png",
+      "baseSha256": "a8b165d03a5eb2678f1a3c9af918c599730071d0198caf679f3908ef83829f35",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-06"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-026::draw",
+      "name": "对战结算",
+      "baseFile": "delivery/ui/screens/battle_result--draw.png",
+      "baseSha256": "335a658d74610f8210871a5ba9c597a3d31139f037bf457c98262a2bf605ba10",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-06"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-026::rank_up",
+      "name": "对战结算",
+      "baseFile": "delivery/ui/screens/battle_result--rank_up.png",
+      "baseSha256": "948f62b6d86b4f9f528dab8b8148d15abc7e0736cdb100a4658f8028dfd49b36",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-06",
+        "rank-03"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-026::rank_down",
+      "name": "对战结算",
+      "baseFile": "delivery/ui/screens/battle_result--rank_down.png",
+      "baseSha256": "9cb2acf2cafe37d88fd37e44028558e0e18a6c1f0dcfeca41486a04dc2b34c86",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-06",
+        "rank-02"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-026::reward",
+      "name": "对战结算",
+      "baseFile": "delivery/ui/screens/battle_result--reward.png",
+      "baseSha256": "cfea61d2851122ebf27418f820382d66fc19cc8f3fad5c07b8cbf16b74edaf97",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-06"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-027::available",
+      "name": "教学关卡图",
+      "baseFile": "delivery/ui/screens/lesson_map--available.png",
+      "baseSha256": "cda30169ca2548488398d19c284f5eefc663ec36af7c8d630c95b38bb2a83bed",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-04",
+        "lesson-prop-01",
+        "lesson-prop-02",
+        "lesson-prop-03",
+        "lesson-prop-04",
+        "lesson-prop-05",
+        "lesson-prop-06"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-027::locked",
+      "name": "教学关卡图",
+      "baseFile": "delivery/ui/screens/lesson_map--locked.png",
+      "baseSha256": "53c86590cf450f1c14b89f11077095f5356e64ae240fd558061737483c2b5214",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-04",
+        "lesson-prop-01",
+        "lesson-prop-02",
+        "lesson-prop-03",
+        "lesson-prop-04",
+        "lesson-prop-05",
+        "lesson-prop-06"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-027::completed",
+      "name": "教学关卡图",
+      "baseFile": "delivery/ui/screens/lesson_map--completed.png",
+      "baseSha256": "a9a47b2593960fc78297c40cf08b46ebd7daa40b9f1ffe396c10eb1c7e42dee7",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-04",
+        "lesson-prop-01",
+        "lesson-prop-02",
+        "lesson-prop-03",
+        "lesson-prop-04",
+        "lesson-prop-05",
+        "lesson-prop-06"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-028::unlocked",
+      "name": "教学关卡详情",
+      "baseFile": "delivery/ui/screens/lesson_detail--unlocked.png",
+      "baseSha256": "2147396dd607353ae57e778de41c6e3cef21880de1644515a37df206bf295439",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "master-enemy-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-028::locked",
+      "name": "教学关卡详情",
+      "baseFile": "delivery/ui/screens/lesson_detail--locked.png",
+      "baseSha256": "e00e2ab471188cd76504a4ae73dce054c23f0c62fba5466c1585b1954bf2f7ce",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "master-enemy-02"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-028::completed",
+      "name": "教学关卡详情",
+      "baseFile": "delivery/ui/screens/lesson_detail--completed.png",
+      "baseSha256": "da0696fd37e752c931a64253a6e4a543cb0eed4569432a434aaad58bc4f20185",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "master-enemy-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-028::replay",
+      "name": "教学关卡详情",
+      "baseFile": "delivery/ui/screens/lesson_detail--replay.png",
+      "baseSha256": "da0696fd37e752c931a64253a6e4a543cb0eed4569432a434aaad58bc4f20185",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "master-enemy-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-029::list",
+      "name": "商店列表",
+      "baseFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-029--list.png",
+      "baseSha256": "203346387d99f24f0e3d55c3b246fd826eac9feb26fffcd91270dfabba843aa2",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "pack-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-029::selected",
+      "name": "商店列表",
+      "baseFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-029--selected.png",
+      "baseSha256": "8b3e028920d1e70f65c76fe995851a82e7af23c5dd4491e2247dacb876cda6e2",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "pack-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-029::sold_out",
+      "name": "商店列表",
+      "baseFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-029--sold_out.png",
+      "baseSha256": "1db36a3f15e2db8b2119f9e658eacd5d41f7fddb49dd832f2437f775ccd3530a",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "pack-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-029::empty",
+      "name": "商店列表",
+      "baseFile": "delivery/ui/screens/shop--empty.png",
+      "baseSha256": "6603c043b54b16c01a86c3b1c7f289738803d8f55e0a0a87bb779fec83f5e94d",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-029::error",
+      "name": "商店列表",
+      "baseFile": "delivery/ui/screens/shop--error.png",
+      "baseSha256": "7255dac9e30ab087ce4428c59875dd2c2d376b3f1371781d22abc7af3c71fc6d",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [
+        "empty-08"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-030::available",
+      "name": "商品详情",
+      "baseFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-030--available.png",
+      "baseSha256": "6f75eadf0d6ef49d7a094254ed06a3910ec1a5e294a56adfb05e8550252dda34",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "pack-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-030::limited",
+      "name": "商品详情",
+      "baseFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-030--limited.png",
+      "baseSha256": "2a7e5a1c87d7702692660d2c608ed21acbe7f036d74f2e840f8487d6a70d6c6d",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "pack-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-030::owned",
+      "name": "商品详情",
+      "baseFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-030--owned.png",
+      "baseSha256": "582c2ddca2e1e2d310d414a930323a18bda341cda4a5550eecd1529809f1fd31",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "pack-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-030::insufficient",
+      "name": "商品详情",
+      "baseFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-030--insufficient.png",
+      "baseSha256": "59d65a9d419695dfd3c38504bcc94f3c12f3dcc8a8ffe3d49a43fb26b7b6c36d",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "pack-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-031::confirm",
+      "name": "购买确认",
+      "baseFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--confirm.png",
+      "baseSha256": "c7ce1497660966f5bbc94e5aacc4c11bc8b12bb9fa0f18a3942bb3c33791e382",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "pack-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-031::insufficient",
+      "name": "购买确认",
+      "baseFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--insufficient.png",
+      "baseSha256": "f9039a3c86e162a3e66554caf5d52a20ab2bfa8fe10e8b172e3c8bbe2a238ec1",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "pack-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-031::pending",
+      "name": "购买确认",
+      "baseFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--pending.png",
+      "baseSha256": "3a8f5c1dd1c3049588b49a98ec73944e34018d2204b3cddeab9b65216d213803",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "pack-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-031::success",
+      "name": "购买确认",
+      "baseFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--success.png",
+      "baseSha256": "5c2d5bc64ca4a172bc4f061d6e5581d1252a82249e10ee09911de4b76cfe00d5",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "pack-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-031::failure",
+      "name": "购买确认",
+      "baseFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-031--failure.png",
+      "baseSha256": "9a7b8deb969a599ac8e027e187d4f471563566b4568db78183397cfb16f3578b",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "pack-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-032::list",
+      "name": "牌包仓库",
+      "baseFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-032--list.png",
+      "baseSha256": "36a054e2f3b22d55b66d4c5f86f29043b47ecee33dc99d4aefac194ad2526c33",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "pack-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-032::empty",
+      "name": "牌包仓库",
+      "baseFile": "delivery/ui/screens/pack_inventory--empty.png",
+      "baseSha256": "1919e7a259667da2c25077aa529ab94be95188875dd26a8a28a7a1b5a632b7ee",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-032::selected",
+      "name": "牌包仓库",
+      "baseFile": "delivery/ui/candidates/continuation-20261127/pack-adoption-v1/ui-032--selected.png",
+      "baseSha256": "d2190b952645c20fb7cd0b006a08c705bd286422ccc37a5bd96ec20e761f8889",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "pack-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-033::sealed",
+      "name": "开包",
+      "baseFile": "delivery/ui/screens/pack_open--sealed.png",
+      "baseSha256": "5136cfe3007c7f517263649bb41d30044997630fa053165b67b2f494fce941f6",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-05",
+        "pack-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-033::opening",
+      "name": "开包",
+      "baseFile": "delivery/ui/screens/pack_open--opening.png",
+      "baseSha256": "b493302cbea17abcb925934ac2cebb6e03c0326d2e94ed2e9fca8605b971b651",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-05",
+        "pack-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-033::reveal",
+      "name": "开包",
+      "baseFile": "delivery/ui/screens/pack_open--reveal.png",
+      "baseSha256": "326d46b04393f68d6e7f719640ff8a63acb00a7367b516e992669019a04c71e2",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-05",
+        "pack-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-033::skip",
+      "name": "开包",
+      "baseFile": "delivery/ui/screens/pack_open--skip.png",
+      "baseSha256": "326d46b04393f68d6e7f719640ff8a63acb00a7367b516e992669019a04c71e2",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "scene-05",
+        "pack-01"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-034::five_cards",
+      "name": "开包结果",
+      "baseFile": "delivery/ui/screens/pack_result--five_cards.png",
+      "baseSha256": "fe033898a7e6ce29b879b5ea3132e1c16d9e155139bd304ad199e4240e9d0b24",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-034::new_card",
+      "name": "开包结果",
+      "baseFile": "delivery/ui/screens/pack_result--new_card.png",
+      "baseSha256": "63d82b033be93f46ede57d150c810e41ff30c9244f9336e9692b3b529034d559",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-034::duplicate",
+      "name": "开包结果",
+      "baseFile": "delivery/ui/screens/pack_result--duplicate.png",
+      "baseSha256": "49a40d92232c37d111a77cdab21bd16acef6b9715599ad27a661908747811b99",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-034::rarity_highlight",
+      "name": "开包结果",
+      "baseFile": "delivery/ui/screens/pack_result--rarity_highlight.png",
+      "baseSha256": "e856c3427e707147b1da569e4a36a55f901b789a0c5b87f265c95fccdb236c0c",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-035::daily",
+      "name": "任务列表",
+      "baseFile": "delivery/ui/screens/quests--daily.png",
+      "baseSha256": "015e72778ccd376e1b5bc099602816a1f0789ccf386b97516272bf265ae7e571",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-035::weekly",
+      "name": "任务列表",
+      "baseFile": "delivery/ui/screens/quests--weekly.png",
+      "baseSha256": "e867832fe34acd2609f39a62da4d6af0049050ac0066d4e074f4886fbe724a20",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-035::progress",
+      "name": "任务列表",
+      "baseFile": "delivery/ui/screens/quests--progress.png",
+      "baseSha256": "015e72778ccd376e1b5bc099602816a1f0789ccf386b97516272bf265ae7e571",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-035::claimable",
+      "name": "任务列表",
+      "baseFile": "delivery/ui/screens/quests--claimable.png",
+      "baseSha256": "5915f39ee7995333c515f57f8fe8ba57ba9d9924f54b74ee4300147be0acf767",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-035::claimed",
+      "name": "任务列表",
+      "baseFile": "delivery/ui/screens/quests--claimed.png",
+      "baseSha256": "bff46506a5e952a5848d0d6cb30e5e313c359bd65c0c74e66227760e0e995a72",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-035::empty",
+      "name": "任务列表",
+      "baseFile": "delivery/ui/screens/quests--empty.png",
+      "baseSha256": "17c4c30ee0050f00aa3fa34ecb1acaedc7694666938af533c32d0004d318ab61",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [
+        "empty-05"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-036::progress",
+      "name": "任务详情",
+      "baseFile": "delivery/ui/screens/quest_detail--progress.png",
+      "baseSha256": "4e554abc7b1565aacb8402bdf2ae20391d63ae9ca787b9b75d6bdb444fccbd31",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-036::completed",
+      "name": "任务详情",
+      "baseFile": "delivery/ui/screens/quest_detail--completed.png",
+      "baseSha256": "8c9ed67d219a0296b62c5292d54ac83e3608ada12d932aca7709ff446f5aaa62",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-036::claimed",
+      "name": "任务详情",
+      "baseFile": "delivery/ui/screens/quest_detail--claimed.png",
+      "baseSha256": "ed7df96afbd19be7055c4648d7d866d91dfa7c89078249e9b3e28ca48dfb7688",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-036::expired",
+      "name": "任务详情",
+      "baseFile": "delivery/ui/screens/quest_detail--expired.png",
+      "baseSha256": "c0be5c2e8c4f08fdbe6f4f8f9a64897e8c250dcab20b564903dd6efd82e57145",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-037::categories",
+      "name": "成就",
+      "baseFile": "delivery/ui/screens/achievements--categories.png",
+      "baseSha256": "0b5e54fe0f037495513dcd7a8873f872cd94ddb784655f89ad8a59c0245f08e0",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-037::progress",
+      "name": "成就",
+      "baseFile": "delivery/ui/screens/achievements--progress.png",
+      "baseSha256": "cb0a267b1614b56e2bf19d4b16f8b6d39b66c5333f009e970cc3709c3d0be6dd",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-037::claimable",
+      "name": "成就",
+      "baseFile": "delivery/ui/screens/achievements--claimable.png",
+      "baseSha256": "c4cb1a7d996e5bbed985328fbd6c68f38fb1e83dfe9449ef1723db015119db26",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-037::claimed",
+      "name": "成就",
+      "baseFile": "delivery/ui/screens/achievements--claimed.png",
+      "baseSha256": "225163ac5f35b22f9d59757e23d5fcba29238340b778380d8fa4a5debfb50c4a",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-037::locked",
+      "name": "成就",
+      "baseFile": "delivery/ui/screens/achievements--locked.png",
+      "baseSha256": "f97191a8e5abfb77bc6665521af93ecc1e8d48095e71a06f864c92cff5639f99",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [
+        "empty-07"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-038::list",
+      "name": "排行",
+      "baseFile": "delivery/ui/screens/leaderboard--list.png",
+      "baseSha256": "31b5d9b2782a3809feb2c3cd8cef48dd6ee94ac6c09e0dc23dccca112c606b0f",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-038::self",
+      "name": "排行",
+      "baseFile": "delivery/ui/screens/leaderboard--self.png",
+      "baseSha256": "f8ea8c8008242fef82069c97d70146e5e4df649716cc54cccd75b9511f40f9f9",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-038::unranked",
+      "name": "排行",
+      "baseFile": "delivery/ui/screens/leaderboard--unranked.png",
+      "baseSha256": "10cf9732d839d7b22032ddb6c37daec3ad769f45a8cea55297c1f193bf44e1dd",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-038::loading",
+      "name": "排行",
+      "baseFile": "delivery/ui/screens/leaderboard--loading.png",
+      "baseSha256": "752a1858ba4c677bce67ce2e54cca2a3cc8e96ab60301569e75e8b3275fb6cb7",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-038::error",
+      "name": "排行",
+      "baseFile": "delivery/ui/screens/leaderboard--error.png",
+      "baseSha256": "53a57e51a431fb3d4b9ff8da77c1178e579608c67f6655b2329c1562b2656aed",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [
+        "empty-08"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-039::progress",
+      "name": "赛季奖励",
+      "baseFile": "delivery/ui/screens/season_rewards--progress.png",
+      "baseSha256": "433f1758d4fd4d16ed4d8079afcea3e6163bfe156dc9dbbf18adce8f1b2ef9cb",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [
+        "rank-01",
+        "rank-02",
+        "rank-03",
+        "rank-04",
+        "rank-05",
+        "rank-06"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-039::preview",
+      "name": "赛季奖励",
+      "baseFile": "delivery/ui/screens/season_rewards--preview.png",
+      "baseSha256": "09ee092f6d5116a7ad58c7de4913f44e69ae80d8582f28f3d4a73039f80594b1",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [
+        "rank-01",
+        "rank-02",
+        "rank-03",
+        "rank-04",
+        "rank-05",
+        "rank-06"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-039::claimable",
+      "name": "赛季奖励",
+      "baseFile": "delivery/ui/screens/season_rewards--claimable.png",
+      "baseSha256": "f2ee9d71db7c5364a2878e5741f4f7395f548d22abe47e61773cde9a6229efe5",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [
+        "rank-01",
+        "rank-02",
+        "rank-03",
+        "rank-04",
+        "rank-05",
+        "rank-06"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-039::claimed",
+      "name": "赛季奖励",
+      "baseFile": "delivery/ui/screens/season_rewards--claimed.png",
+      "baseSha256": "a84d96e7f5c96f46a342054bbbca044a011ffd113064d099edce5c58860b4b63",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [
+        "rank-01",
+        "rank-02",
+        "rank-03",
+        "rank-04",
+        "rank-05",
+        "rank-06"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-040::online",
+      "name": "好友列表",
+      "baseFile": "delivery/ui/screens/friends--online.png",
+      "baseSha256": "7e53b89c9ec4e76528da6297759fb7545829e9fadcab1e58a6ca2d8a1b1e6de7",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-040::offline",
+      "name": "好友列表",
+      "baseFile": "delivery/ui/screens/friends--offline.png",
+      "baseSha256": "f71b7bbcc8a1ae7e359e6ccc622fd456c2d07087bebf9371dff2c518e6c23605",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-040::empty",
+      "name": "好友列表",
+      "baseFile": "delivery/ui/screens/friends--empty.png",
+      "baseSha256": "805c4301fe0656f062c98d114c30c1a4831d118343fedda765252db8e05e5f2a",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [
+        "empty-04"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-040::search",
+      "name": "好友列表",
+      "baseFile": "delivery/ui/screens/friends--search.png",
+      "baseSha256": "10599c867e0591c58be581939d54eef23828b774e7558d91f24a3e89f207f7b2",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-040::search_empty",
+      "name": "好友列表",
+      "baseFile": "delivery/ui/screens/friends--search_empty.png",
+      "baseSha256": "e16f122c5ba08bdaa9d9565187b50046e8192d2d29306e2cf1d5df92a83e1e30",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [
+        "empty-06"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-040::blocked",
+      "name": "好友列表",
+      "baseFile": "delivery/ui/screens/friends--blocked.png",
+      "baseSha256": "e9e83b880e6aa42cd0a0bf2882a5ef6efeb5ac0af86c2658854578d06796216f",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-041::default",
+      "name": "好友资料",
+      "baseFile": "delivery/ui/screens/friend_profile.png",
+      "baseSha256": "e1852d1da32829cec4de1c710c8ed86bc479740fa77cf9685aad7a52cc7eaa32",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-041::online",
+      "name": "好友资料",
+      "baseFile": "delivery/ui/screens/friend_profile--online.png",
+      "baseSha256": "e1852d1da32829cec4de1c710c8ed86bc479740fa77cf9685aad7a52cc7eaa32",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-041::offline",
+      "name": "好友资料",
+      "baseFile": "delivery/ui/screens/friend_profile--offline.png",
+      "baseSha256": "db5265f959321bf5076ca25e739599e400986a2a131ba32227c57bcc7f3b97e1",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-041::challenge_unavailable",
+      "name": "好友资料",
+      "baseFile": "delivery/ui/screens/friend_profile--challenge_unavailable.png",
+      "baseSha256": "07573145ad953a621bc508ffa77cc3f7348e8de15bfe9ad405cd56042efbabc1",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-042::incoming",
+      "name": "好友申请与约战",
+      "baseFile": "delivery/ui/screens/friend_invite--incoming.png",
+      "baseSha256": "6fcbdf7f9419aa1467ce9a172b5c2184c034154b41bfb7b19c3185d1e1e6a2d4",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-042::outgoing",
+      "name": "好友申请与约战",
+      "baseFile": "delivery/ui/screens/friend_invite--outgoing.png",
+      "baseSha256": "b8b8bb57b595d297f6187ac64e29410e23e573e990222109b0213069e4d2547f",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-042::accepted",
+      "name": "好友申请与约战",
+      "baseFile": "delivery/ui/screens/friend_invite--accepted.png",
+      "baseSha256": "9ca47044009ecc43f9268e0a2c1ab4d02e50f0a0723a315a74f25b280643db64",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-042::declined",
+      "name": "好友申请与约战",
+      "baseFile": "delivery/ui/screens/friend_invite--declined.png",
+      "baseSha256": "976e62b77aba4e75e37c668f82787ce24b3f6e0b4ee84abe0b1270544efcf844",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-042::expired",
+      "name": "好友申请与约战",
+      "baseFile": "delivery/ui/screens/friend_invite--expired.png",
+      "baseSha256": "b88abc37bae9583689fd2f1913a7f3e589d0e55e3625b8bd6874dd5d390d5fc5",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-042::busy",
+      "name": "好友申请与约战",
+      "baseFile": "delivery/ui/screens/friend_invite--busy.png",
+      "baseSha256": "bf1cd11a1b3f9c4345df81d0900909d6182ab8af9fea53ed11a70d4a9708437e",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-042::friend_request_incoming",
+      "name": "好友申请与约战",
+      "baseFile": "delivery/ui/screens/friend_invites--friend_request_incoming.png",
+      "baseSha256": "7fcb4205c988b0d4c3e3277171dfba6c581455bec6eb47167f10558c2d9a4adb",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-042::friend_request_outgoing",
+      "name": "好友申请与约战",
+      "baseFile": "delivery/ui/screens/friend_invites--friend_request_outgoing.png",
+      "baseSha256": "d54612924a88b9871340c503eebd95c22d3c0ed89879531fd6762837d465d4d2",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-042::friend_request_accepted",
+      "name": "好友申请与约战",
+      "baseFile": "delivery/ui/screens/friend_invites--friend_request_accepted.png",
+      "baseSha256": "edc6ea2a330fa82f6065fa92580b689a21e175ec721bc7d1c9ddccbb9e4aa707",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-042::friend_request_declined",
+      "name": "好友申请与约战",
+      "baseFile": "delivery/ui/screens/friend_invites--friend_request_declined.png",
+      "baseSha256": "f5c57f04bbd1e221e5c38e3d7df9c8a5d0a6af6a3be6ed3a8e3680522e0e136f",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-042::friend_request_expired",
+      "name": "好友申请与约战",
+      "baseFile": "delivery/ui/screens/friend_invites--friend_request_expired.png",
+      "baseSha256": "365f50064b46335dda3b229f37cec48d438d8326482ec44304407079dff40651",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-043::conversation",
+      "name": "聊天",
+      "baseFile": "delivery/ui/screens/chat--conversation.png",
+      "baseSha256": "3c3616f0137d22cce06d88dc95b63429f06a90a27c1e5191fc648a1930215b24",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-043::empty",
+      "name": "聊天",
+      "baseFile": "delivery/ui/screens/chat--empty.png",
+      "baseSha256": "651a87e50161221266e0e08cf7c3c4619d0f97934fb324cbbfdbf0c95f173ca0",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-043::sending",
+      "name": "聊天",
+      "baseFile": "delivery/ui/screens/chat--sending.png",
+      "baseSha256": "36fef41900999d2262167890d7f2a890905b9dfb4c8fdfe5d1a29a65fc66f7ce",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-043::send_failure",
+      "name": "聊天",
+      "baseFile": "delivery/ui/screens/chat--send_failure.png",
+      "baseSha256": "508ad9857efec796ff51825ab4a9330d516972e5877ff00a6d6323902cc9256d",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-043::muted",
+      "name": "聊天",
+      "baseFile": "delivery/ui/screens/chat--muted.png",
+      "baseSha256": "3bc3efdf0c6cb18a049b21fa6122e0001f56b399935e55489ce7b2ef1141eed5",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-044::unread",
+      "name": "邮件列表",
+      "baseFile": "delivery/ui/screens/mail--unread.png",
+      "baseSha256": "90888f860d4724ebbcbef67d733c4bbb0a510e39c02b8546d9404016b2180bb7",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-044::read",
+      "name": "邮件列表",
+      "baseFile": "delivery/ui/screens/mail--read.png",
+      "baseSha256": "b463617241b46dc2d5b69342e15f6834dd6bca35d8300ba07c8c1f4f6842aafe",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-044::reward",
+      "name": "邮件列表",
+      "baseFile": "delivery/ui/screens/mail--reward.png",
+      "baseSha256": "4464b28d9d0a6fcf0ab59cce10d67b48fe528d217019c2de8e57f18b1f9d3fe0",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-044::claimed",
+      "name": "邮件列表",
+      "baseFile": "delivery/ui/screens/mail--claimed.png",
+      "baseSha256": "f7953f2c49d51547265ac756a1e9946e673a4bb6c27957d54d6d18760212f464",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-044::expired",
+      "name": "邮件列表",
+      "baseFile": "delivery/ui/screens/mail--expired.png",
+      "baseSha256": "3ccad3aa49d06754016261edc24a41230c2cd580ad0c91bb2a94e5d3d4ebec06",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-044::empty",
+      "name": "邮件列表",
+      "baseFile": "delivery/ui/screens/mail--empty.png",
+      "baseSha256": "15079b1258ba3eea385118c4f1b28ccb7378d1e825cc3e40e199c144e9b9b772",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [
+        "empty-03"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-045::attachment",
+      "name": "邮件详情",
+      "baseFile": "delivery/ui/screens/mail_detail--attachment.png",
+      "baseSha256": "c2d65ff94e07a7c6692b0ffaad07de7d96d79ea9b231549469f40762a74d6c0c",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-045::notification",
+      "name": "邮件详情",
+      "baseFile": "delivery/ui/screens/mail_detail--notification.png",
+      "baseSha256": "6c480022f9c8f7c74cc141cf8fc12636d62d96899d3731ec1a441e4f6a598a68",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-045::claimable",
+      "name": "邮件详情",
+      "baseFile": "delivery/ui/screens/mail_detail--claimable.png",
+      "baseSha256": "c2d65ff94e07a7c6692b0ffaad07de7d96d79ea9b231549469f40762a74d6c0c",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-045::claimed",
+      "name": "邮件详情",
+      "baseFile": "delivery/ui/screens/mail_detail--claimed.png",
+      "baseSha256": "313193d26b3250f8a5126582761519eb6dfcad7eb2d04caa15129fbca4e669f2",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-045::expired",
+      "name": "邮件详情",
+      "baseFile": "delivery/ui/screens/mail_detail--expired.png",
+      "baseSha256": "701e4662adccb9e7354543c9eba239cff2cf77dc809612709f6dc25cb4d3bd3b",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-045::claim_error",
+      "name": "邮件详情",
+      "baseFile": "delivery/ui/screens/mail_detail--claim_error.png",
+      "baseSha256": "2f8715463f7af5c28e53158509e9a62b2a295bbd6b714112487e25ddb268ee9d",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-046::sound",
+      "name": "设置",
+      "baseFile": "delivery/ui/screens/settings--sound.png",
+      "baseSha256": "e31413f174cdb49b864bb1c7d6b48871b3285677c256a94169f81b20af6874c2",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-046::graphics",
+      "name": "设置",
+      "baseFile": "delivery/ui/screens/settings--graphics.png",
+      "baseSha256": "d930e0e43a0181c03f0d9a523010b814511c46bf94ea103bf96f93320443402e",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-046::controls",
+      "name": "设置",
+      "baseFile": "delivery/ui/screens/settings--controls.png",
+      "baseSha256": "5e82d913179d06440d81dcd6b89dc7e902f72763e8c280c026af2bb7c74a5fa7",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-046::language",
+      "name": "设置",
+      "baseFile": "delivery/ui/screens/settings--language.png",
+      "baseSha256": "45d03848e49add1867b96b34ef5726fa1edfa4e7a9dff1703087cb97bc35f004",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-046::confirm_reset",
+      "name": "设置",
+      "baseFile": "delivery/ui/screens/settings--confirm_reset.png",
+      "baseSha256": "91299ca16bda3132f6cafaaaf21366b8ffd17955d0a77c53d9e6812965604231",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-047::categories",
+      "name": "帮助与规则",
+      "baseFile": "delivery/ui/screens/help--categories.png",
+      "baseSha256": "486e413ceb565a881d7f9c06df76c3ba7900f316938504ccb2d6404e43567f18",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-047::article",
+      "name": "帮助与规则",
+      "baseFile": "delivery/ui/screens/help--article.png",
+      "baseSha256": "ef1d08bb11b9c76b79146e24c1d87e95330249c4f9cc2151cc0ef751d5810ede",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-047::search",
+      "name": "帮助与规则",
+      "baseFile": "delivery/ui/screens/help--search.png",
+      "baseSha256": "75ebc2609096a56f924301aaf1df2928a8559683b3e12d06dd5d333f896f8214",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-047::no_results",
+      "name": "帮助与规则",
+      "baseFile": "delivery/ui/screens/help--no_results.png",
+      "baseSha256": "d020edee597ebcb083b196f295305f519f03e337490c8e41df37509ff8e73c94",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [
+        "empty-06"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-048::highlight",
+      "name": "新手引导",
+      "baseFile": "delivery/ui/screens/tutorial--highlight.png",
+      "baseSha256": "82b8dc3e01be4d8ceaebd4c350d0772faf25734f8e611d16bbe2dcf3298ed17e",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-048::dialogue",
+      "name": "新手引导",
+      "baseFile": "delivery/ui/screens/tutorial--dialogue.png",
+      "baseSha256": "0a6166fd0296461ed9a1f68b9eb74c282ccb6c6d07c8040556cf61f756464919",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-048::gesture",
+      "name": "新手引导",
+      "baseFile": "delivery/ui/screens/tutorial--gesture.png",
+      "baseSha256": "d8274e6c1453f8d7fe69b299e34fead03cff341d35d4d6a057a477bf5e327a66",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-048::completed",
+      "name": "新手引导",
+      "baseFile": "delivery/ui/screens/tutorial--completed.png",
+      "baseSha256": "c53da3ed356f7861d47bfa0aeb7e79a89af62b8f6b8e3aa7740c253a9697a3a2",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-048::skip_confirm",
+      "name": "新手引导",
+      "baseFile": "delivery/ui/screens/tutorial--skip_confirm.png",
+      "baseSha256": "eb2a087b880321c056d6361c86b141999d42cb4ac9ad52a38c4f54eaffe304da",
+      "baseArtAcceptance": "in_review",
+      "nativeArtDependencies": [
+        "board-01-background",
+        "board-01-table",
+        "board-01-foreground",
+        "board-01-props"
+      ],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-049::lost",
+      "name": "断线与重连",
+      "baseFile": "delivery/ui/screens/reconnect--lost.png",
+      "baseSha256": "a83ad3018dd511f23f456ce5776b20c85c4e735da4bc00cc82f8a8d212a2da6e",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-049::reconnecting",
+      "name": "断线与重连",
+      "baseFile": "delivery/ui/screens/reconnect--reconnecting.png",
+      "baseSha256": "35ccc80bd270324bf0ff74d5de5aab872dc9e09a01db48a8f4371906b9931463",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-049::restored",
+      "name": "断线与重连",
+      "baseFile": "delivery/ui/screens/reconnect--restored.png",
+      "baseSha256": "954822d866b629a34e3237eec72fa6db374f636281dc7e01c1c08c90ffc7d030",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-049::failed",
+      "name": "断线与重连",
+      "baseFile": "delivery/ui/screens/reconnect--failed.png",
+      "baseSha256": "83f06f34bca60918a15c295f5cecb033ea8803af89534fb563d1917e8c10363d",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-049::opponent_left",
+      "name": "断线与重连",
+      "baseFile": "delivery/ui/screens/reconnect--opponent_left.png",
+      "baseSha256": "bdabf2173c4509a73f3ea684d00545bf0bdca05b0acd223cd6ddc8b9699f50af",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-050::info",
+      "name": "通用弹窗",
+      "baseFile": "delivery/ui/screens/dialog--info.png",
+      "baseSha256": "edd135c41171b3172ee0df3c22db0dd344130b0a420fada629f34ae4641e4d86",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-050::confirm_cancel",
+      "name": "通用弹窗",
+      "baseFile": "delivery/ui/screens/dialog--confirm_cancel.png",
+      "baseSha256": "366e97322278973bef7f5895ecabc4bb9bd38e20c1ef58ef6c9a0f89f5b9f89f",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-050::quantity",
+      "name": "通用弹窗",
+      "baseFile": "delivery/ui/screens/dialog--quantity.png",
+      "baseSha256": "bbd7f4e797e3079a93884e3c437c09aad552f705cca5e4e2b849c4a4dd643be0",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-050::condition_shortage",
+      "name": "通用弹窗",
+      "baseFile": "delivery/ui/screens/dialog--condition_shortage.png",
+      "baseSha256": "773554a25b257cfcefb3744b788c2328c9619856cc6720d7f0c3ba902b6c3bef",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-050::locked",
+      "name": "通用弹窗",
+      "baseFile": "delivery/ui/screens/dialog--locked.png",
+      "baseSha256": "3c4c07dfd98d00a32f1a1f051bae8c8193ecbf00203be21cd1223c11cb5285c0",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-050::error",
+      "name": "通用弹窗",
+      "baseFile": "delivery/ui/screens/dialog--error.png",
+      "baseSha256": "b8c3ed3be24ffad3d75bd924cc4a9fe20604796f3a7bedbb9f7f7541514edec2",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-050::success",
+      "name": "通用弹窗",
+      "baseFile": "delivery/ui/screens/dialog--success.png",
+      "baseSha256": "f2b7d5a26150c52d9092d5d224f33ef57354fc5d6b2e722d0e5fb2e2d0d1f445",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-050::option_select",
+      "name": "通用弹窗",
+      "baseFile": "delivery/ui/screens/common_dialog--option_select.png",
+      "baseSha256": "9c59c0114acd590b2ee51ee7652e24094c6b28f9c60c3d33588a12b06178e71c",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-051::toast",
+      "name": "通用通知",
+      "baseFile": "delivery/ui/screens/notification--toast.png",
+      "baseSha256": "9ca6a77f3e2c277c3ec2002467baa1697e5ce437c21e7f39a28414d12326e617",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-051::badge",
+      "name": "通用通知",
+      "baseFile": "delivery/ui/screens/notification--badge.png",
+      "baseSha256": "541cbfab3d92aa13ec1a714bec877c875ed9e0cd72454e1ecf604b5be6c89e99",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-051::reward_toast",
+      "name": "通用通知",
+      "baseFile": "delivery/ui/screens/notification--reward_toast.png",
+      "baseSha256": "495c3c4b9fe42edeb618f62277b65d1aec0cb1656c8eaf87751b36ded7956bc2",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-051::network_banner",
+      "name": "通用通知",
+      "baseFile": "delivery/ui/screens/notification--network_banner.png",
+      "baseSha256": "c29e3ae7dd3dd1e0db6561755d62a93955d362e8dfdfa0cb355c60ee7b8294a9",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-051::loading",
+      "name": "通用通知",
+      "baseFile": "delivery/ui/screens/notification--loading.png",
+      "baseSha256": "55f92248b0eb707f635e717d2f8e27efaa71b87aaf1d91ff0328893b801279be",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-052::available",
+      "name": "七日签到",
+      "baseFile": "delivery/ui/screens/signin--available.png",
+      "baseSha256": "f63ce18e0e7665cb4fb83f05ab4ed286d7d217faba069dc7a0a6a908c524a9e7",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-052::claimable",
+      "name": "七日签到",
+      "baseFile": "delivery/ui/screens/signin--claimable.png",
+      "baseSha256": "117af5bffb0bdd45e480191fd34441c0dd91abcc633d1ecc6538c540d09f4b8e",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-052::claimed",
+      "name": "七日签到",
+      "baseFile": "delivery/ui/screens/signin--claimed.png",
+      "baseSha256": "f90527a1f76a1320d5bb21f18ac3f05895deb8ad0b77d4e6c52e9f7e51000802",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-052::missed",
+      "name": "七日签到",
+      "baseFile": "delivery/ui/screens/signin--missed.png",
+      "baseSha256": "97d391682fb840cd24541c2d8d9045b058d97009c171fabee6065c04f28ae2de",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-052::all_complete",
+      "name": "七日签到",
+      "baseFile": "delivery/ui/screens/signin--all_complete.png",
+      "baseSha256": "a9bc1e7266d502c6077f5760fca5537db27347660b2a5dd99b7a7ccf652f84ff",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-053::menu",
+      "name": "卡组管理",
+      "baseFile": "delivery/ui/screens/deck_manage--menu.png",
+      "baseSha256": "6bab8fee3b9eee4f541ad53d659913d3f61abb99b365cd7906d68869b2e9ebeb",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-053::rename",
+      "name": "卡组管理",
+      "baseFile": "delivery/ui/screens/deck_manage--rename.png",
+      "baseSha256": "30afe7d88b478f931a93fc8463dac962e18e940c90a60ae94f987eaf63d954db",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-053::invalid_name",
+      "name": "卡组管理",
+      "baseFile": "delivery/ui/screens/deck_manage--invalid_name.png",
+      "baseSha256": "617066e66dc7f9716149ec5c4f7fc14ed7b5ceae818f70e21b22ddcbdcc6731f",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-053::copy",
+      "name": "卡组管理",
+      "baseFile": "delivery/ui/screens/deck_manage--copy.png",
+      "baseSha256": "f194bb9cb214b7a1dbdbaa10da7539788aa8d50ce1bca4c38a1f788e33374920",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-053::limit_reached",
+      "name": "卡组管理",
+      "baseFile": "delivery/ui/screens/deck_manage--limit_reached.png",
+      "baseSha256": "64b253d54e5fcd0c97724d00c49c94bde0bf945aa6990a0f8e1ad9b616feaef3",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-053::delete_confirm",
+      "name": "卡组管理",
+      "baseFile": "delivery/ui/screens/deck_manage--delete_confirm.png",
+      "baseSha256": "440f37080748ab2df65a5d5d34b909927df1e71ffb78a7fca9677f967212bbf9",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    },
+    {
+      "id": "ui-053::deleted",
+      "name": "卡组管理",
+      "baseFile": "delivery/ui/screens/deck_manage--deleted.png",
+      "baseSha256": "2b06e5389a1af41a0c7f0d73442c29b2915d41c7b22ff560609264edef4d026c",
+      "baseArtAcceptance": "accepted",
+      "nativeArtDependencies": [],
+      "springThemeArtAcceptance": "not_reviewed",
+      "springThemePreviewReady": false
+    }
+  ]
+}

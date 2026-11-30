@@ -1,0 +1,313 @@
+{
+  "recordedAt": "2026-11-30T08:54:33.721156+00:00",
+  "scope": "One independent hero03 victory complete action candidate; no shared review/acceptance mutation",
+  "actions": [
+    {
+      "id": "anim-hero-03-portrait-victory",
+      "entityId": "hero-03",
+      "entityName": "胡百草",
+      "actionId": "victory",
+      "name": "胡百草喜悦庆贺",
+      "category": "character-action",
+      "manifest": "delivery/animations/hero-03/front3q/victory/animation.json",
+      "animation": "delivery/animations/hero-03/front3q/victory/animation.json",
+      "animationSha256": "390b005eb6246a3a26be6b943c34d534efce8b617cb3708e93bfda5237015fbb",
+      "file": "delivery/animations/hero-03/front3q/victory/atlas.png",
+      "sha256": "8c925e2b3e62bbdfb216d450e4397b8e0abdc606ac1785c7bc7f99f1416cde5e",
+      "qaRecord": "qa/continuation-20261127/hero-03-victory-candidate.json",
+      "contactSheet": "delivery/animations/hero-03/front3q/victory/previews/contact-light-dark.png",
+      "playbackPreview": "delivery/animations/hero-03/front3q/victory/previews/victory-light-512.gif",
+      "previews": [
+        "delivery/animations/hero-03/front3q/victory/previews/victory-light-512.gif",
+        "delivery/animations/hero-03/front3q/victory/previews/victory-light-128.gif",
+        "delivery/animations/hero-03/front3q/victory/previews/victory-dark-512.gif",
+        "delivery/animations/hero-03/front3q/victory/previews/victory-dark-128.gif",
+        "delivery/animations/hero-03/front3q/victory/previews/contact-light-dark.png",
+        "delivery/animations/hero-03/front3q/victory/previews/contact-128-light-dark.png",
+        "delivery/animations/hero-03/front3q/victory/previews/index.html"
+      ],
+      "referenceList": "records/continuation-20261127/hero-03-victory-native-reference-list.json",
+      "referenceListMarkdown": "records/continuation-20261127/hero-03-victory-native-reference-list.md",
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 6,
+      "durationsMs": [
+        160,
+        160,
+        160,
+        160,
+        160,
+        160
+      ],
+      "totalDurationMs": 960,
+      "events": [
+        {
+          "name": "custom:victory_pose",
+          "atMs": 640
+        }
+      ],
+      "loop": false,
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "unityValidation": "not_started",
+      "warnings": [
+        {
+          "id": "viewer_left_foot_support_variation",
+          "value": {
+            "supportXProxyRangeNativePx": [
+              373.0,
+              395.0
+            ],
+            "xSpanNativePx": 22.0,
+            "soleBottomYExclusiveRangeNativePx": [
+              1215,
+              1227
+            ],
+            "ySpanNativePx": 12,
+            "largestAbsXDeltaFromMasterNativePx": 19.5,
+            "largestAbsYDeltaFromMasterNativePx": 10
+          },
+          "threshold": "Grounded pose support should remain stable except the planned frame4 heel articulation; proxies are observational and user whole-action approval is pending.",
+          "files": [
+            "animations/hero-03/front3q/victory/source/frame-01-native-v1.png",
+            "animations/hero-03/front3q/victory/source/frame-02-native-v1.png",
+            "animations/hero-03/front3q/victory/source/frame-03-native-v1.png",
+            "animations/hero-03/front3q/victory/source/frame-04-native-v1.png",
+            "animations/hero-03/front3q/victory/source/frame-05-native-v1.png",
+            "animations/hero-03/front3q/victory/source/frame-06-native-v1.png"
+          ]
+        },
+        {
+          "id": "viewer_right_foot_support_variation",
+          "value": {
+            "supportXProxyRangeNativePx": [
+              811.5,
+              824.5
+            ],
+            "xSpanNativePx": 13.0,
+            "soleBottomYExclusiveRangeNativePx": [
+              1216,
+              1227
+            ],
+            "ySpanNativePx": 11,
+            "largestAbsXDeltaFromMasterNativePx": 11.0,
+            "largestAbsYDeltaFromMasterNativePx": 11
+          },
+          "threshold": "Grounded pose support should remain stable except the planned frame4 heel articulation; proxies are observational and user whole-action approval is pending.",
+          "files": [
+            "animations/hero-03/front3q/victory/source/frame-01-native-v1.png",
+            "animations/hero-03/front3q/victory/source/frame-02-native-v1.png",
+            "animations/hero-03/front3q/victory/source/frame-03-native-v1.png",
+            "animations/hero-03/front3q/victory/source/frame-04-native-v1.png",
+            "animations/hero-03/front3q/victory/source/frame-05-native-v1.png",
+            "animations/hero-03/front3q/victory/source/frame-06-native-v1.png"
+          ]
+        },
+        {
+          "id": "head_prop_costume_continuity_pending",
+          "value": "Some head position, gourd/censer apparent volume, cloud motifs and robe folds vary between independently redrawn poses.",
+          "threshold": "User original-speed complete-action approval required; no rigid-volume equality or visual pass is claimed.",
+          "files": [
+            "qa/continuation-20261127/hero-03-victory-native-contact.png"
+          ]
+        },
+        {
+          "id": "expression_timing_and_heel_lift_pending",
+          "value": "Frame1 open eyes and closed-mouth smile transition to crescent eyes and laughter; frame4 ankle/torso articulation is visible, while actual lift amplitude and settling remain subjective.",
+          "threshold": "User review at960ms original speed and128px needed; no anatomy or motion acceptance granted.",
+          "files": [
+            "animations/hero-03/front3q/victory/source/frame-01-native-v1.png",
+            "animations/hero-03/front3q/victory/source/frame-02-native-v1.png",
+            "animations/hero-03/front3q/victory/source/frame-03-native-v1.png",
+            "animations/hero-03/front3q/victory/source/frame-04-native-v1.png",
+            "animations/hero-03/front3q/victory/source/frame-05-native-v1.png",
+            "animations/hero-03/front3q/victory/source/frame-06-native-v1.png"
+          ]
+        },
+        {
+          "id": "color_encoding_unverified",
+          "frame": 1,
+          "value": "no sRGB chunk or ICC profile",
+          "threshold": "source color encoding should be documented",
+          "files": [
+            "animations/hero-03/front3q/victory/source/frame-01-native-v1.png"
+          ]
+        },
+        {
+          "id": "low_alpha_edge_pixels_retained",
+          "frame": 1,
+          "value": {
+            "nonzeroAlphaBBox": [
+              0,
+              13,
+              1240,
+              1254
+            ],
+            "visibleMargins": [
+              175,
+              20,
+              184,
+              27
+            ],
+            "alpha1To8Pixels": 35094
+          },
+          "threshold": "no visible alpha>8 within4px of edge; raw lower alpha is preserved",
+          "files": [
+            "animations/hero-03/front3q/victory/source/frame-01-native-v1.png"
+          ]
+        },
+        {
+          "id": "color_encoding_unverified",
+          "frame": 2,
+          "value": "no sRGB chunk or ICC profile",
+          "threshold": "source color encoding should be documented",
+          "files": [
+            "animations/hero-03/front3q/victory/source/frame-02-native-v1.png"
+          ]
+        },
+        {
+          "id": "low_alpha_edge_pixels_retained",
+          "frame": 2,
+          "value": {
+            "nonzeroAlphaBBox": [
+              0,
+              10,
+              1240,
+              1224
+            ],
+            "visibleMargins": [
+              165,
+              12,
+              208,
+              38
+            ],
+            "alpha1To8Pixels": 29197
+          },
+          "threshold": "no visible alpha>8 within4px of edge; raw lower alpha is preserved",
+          "files": [
+            "animations/hero-03/front3q/victory/source/frame-02-native-v1.png"
+          ]
+        },
+        {
+          "id": "color_encoding_unverified",
+          "frame": 3,
+          "value": "no sRGB chunk or ICC profile",
+          "threshold": "source color encoding should be documented",
+          "files": [
+            "animations/hero-03/front3q/victory/source/frame-03-native-v1.png"
+          ]
+        },
+        {
+          "id": "color_encoding_unverified",
+          "frame": 4,
+          "value": "no sRGB chunk or ICC profile",
+          "threshold": "source color encoding should be documented",
+          "files": [
+            "animations/hero-03/front3q/victory/source/frame-04-native-v1.png"
+          ]
+        },
+        {
+          "id": "low_alpha_edge_pixels_retained",
+          "frame": 4,
+          "value": {
+            "nonzeroAlphaBBox": [
+              37,
+              0,
+              1242,
+              1254
+            ],
+            "visibleMargins": [
+              98,
+              10,
+              158,
+              34
+            ],
+            "alpha1To8Pixels": 35959
+          },
+          "threshold": "no visible alpha>8 within4px of edge; raw lower alpha is preserved",
+          "files": [
+            "animations/hero-03/front3q/victory/source/frame-04-native-v1.png"
+          ]
+        },
+        {
+          "id": "color_encoding_unverified",
+          "frame": 5,
+          "value": "no sRGB chunk or ICC profile",
+          "threshold": "source color encoding should be documented",
+          "files": [
+            "animations/hero-03/front3q/victory/source/frame-05-native-v1.png"
+          ]
+        },
+        {
+          "id": "low_alpha_edge_pixels_retained",
+          "frame": 5,
+          "value": {
+            "nonzeroAlphaBBox": [
+              0,
+              19,
+              1242,
+              1254
+            ],
+            "visibleMargins": [
+              126,
+              22,
+              81,
+              36
+            ],
+            "alpha1To8Pixels": 31102
+          },
+          "threshold": "no visible alpha>8 within4px of edge; raw lower alpha is preserved",
+          "files": [
+            "animations/hero-03/front3q/victory/source/frame-05-native-v1.png"
+          ]
+        },
+        {
+          "id": "color_encoding_unverified",
+          "frame": 6,
+          "value": "no sRGB chunk or ICC profile",
+          "threshold": "source color encoding should be documented",
+          "files": [
+            "animations/hero-03/front3q/victory/source/frame-06-native-v1.png"
+          ]
+        },
+        {
+          "id": "low_alpha_edge_pixels_retained",
+          "frame": 6,
+          "value": {
+            "nonzeroAlphaBBox": [
+              0,
+              0,
+              1214,
+              1254
+            ],
+            "visibleMargins": [
+              201,
+              15,
+              207,
+              37
+            ],
+            "alpha1To8Pixels": 59407
+          },
+          "threshold": "no visible alpha>8 within4px of edge; raw lower alpha is preserved",
+          "files": [
+            "animations/hero-03/front3q/victory/source/frame-06-native-v1.png"
+          ]
+        },
+        {
+          "id": "atlas_filtering_unverified",
+          "value": "16px gaps and8px outer padding; no extrusion",
+          "threshold": "Unity filtering/compression and runtime import verification pending",
+          "files": [
+            "delivery/animations/hero-03/front3q/victory/atlas.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "newAcceptedActions": 0,
+  "allGameArtComplete": false,
+  "unityValidation": "not_started"
+}

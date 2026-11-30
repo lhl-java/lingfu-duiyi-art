@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "entityId": "hero-03",
+  "entityName": "胡百草",
+  "actionId": "defeat",
+  "frame": 3,
+  "phase": "sink",
+  "file": "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+  "sha256": "360c6ca8dfa87eaaef545a9bb7d738b953cd292f4d876e3f83875e43da89b2d9",
+  "generatedAt": "2026-11-30T08:45:10.524619+00:00",
+  "timeEvidence": "Copied raw+receipt+generation sidecar immediately in the same functions.exec as returned builtin result; exact service generation timestamp undisclosed",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "artSource": "host_image",
+  "motionSource": "direct_ai_drawn_2d_keyframes",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityDisclosure": "Host does not expose or disclose actual model or quality.",
+  "prompt": "prompts/continuation-20261127/hero-03-defeat/native-frame-03-sink-v1.txt",
+  "promptSha256": "1dce1b452c19646fe62818b119f2c203e98f02ad285dbd6733eb335ec2b5fc66",
+  "actualPrompt": "Use case: identity-preserve\nAsset type: ONE original hand-painted 2D Daoist chibi full-body animation keyframe, Hu Baicao / hero-03 / defeat.\nInput image 1 is the accepted project Hu Baicao master at native 1254 square. It is the exact authority for identity, original head/body volumes, robe design, object ownership, palette, painterly materials, camera, projection scale and boot baseline. Repaint the requested absolute pose from this actual image input.\nOutput exactly ONE full-body character on ONE 1254 by 1254 square RGBA PNG with genuinely transparent background. Full bun, hairpin, gourd, tassel, hands, complete censer, robe hems and both boots must fit with at least 20px visible margin. No sheet, grid, labels, text, ground shadow, scenery, smoke, clouds, particles, dissolve or other FX.\nIdentity locks: the same elderly male Daoist alchemist, very large round head and short rounded body, white topknot with jade/gold round hair ornament and horizontal jade hairpin, white eyebrows, warm peach cheeks, curled white moustache, divided long white beard tied in jade and gold; jade-green outer robe with gold cloud motifs, ivory inner robe and puffed trousers, gold cuffs and borders, jade belt medallion, dangling jade/gold ornaments, jade-and-ivory cloth boots. Preserve his kind recognizable face and this exact costume. Soft rich 2D painted shading and clean edges; not 3D, photorealism, cel anime, modern armor or pixel art.\nObject locks: his anatomical RIGHT hand on VIEWER-LEFT holds exactly ONE complete jade double-lobed gourd with jade round stopper, red waist cord, jade/gold bead chain and red tassel. His anatomical LEFT hand on VIEWER-RIGHT supports exactly ONE complete lidded round gold-bronze tripod censer with cloud ornaments and two handles. Never swap hands, mirror, duplicate, remove, release or break either object. Censer stays upright. No extra weapon or extra hands.\nFixed front-three-quarter camera and projection scale, same native head size and short body mass as master. Both boots stay planted approximately around viewer-left x420 and viewer-right x775, soles at y1208. The baseline and horizontal registration do not move. Lowering comes from the newly drawn bent knees and hip/torso articulation; do not translate, crop, zoom or resize the whole character. The head top will naturally lower during the crouch, but head diameter must not shrink. Do not fake movement with deformation of the whole image.\nMotion intent: a friendly, bloodless loss of confidence, drooping equipment and a sinking crouch ending in a dejected terminal posture. This is NOT a reversed attack and does not return to standing. Smoke/dissolve is a separate deliverable and must be absent.\nFrame 3/6: SINK, 240ms. Bend both knees noticeably and hinge the torso slightly forward, sinking naturally about 90 native pixels while keeping the same boot contact. His large head inclines down with half-closed sad eyes, white beard falling toward his chest. The right arm is loosely bent down: the single gourd hangs beside the viewer-left upper thigh, stopper upward and red tassel downward. The left forearm supports the single complete upright bronze censer low in front of the viewer-right abdomen. Robe and trouser folds compress around the knees. Genuine newly painted joint motion, not a uniformly lowered copy.\nKeep identity, object ownership, costume, painterly Daoist Q-version style, fixed camera and scale stable. Draw exactly this one absolute pose.\n",
+  "submittedParameters": {
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+    ]
+  },
+  "references": [
+    {
+      "path": "delivery/characters/hero-03/master.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+      "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+      "role": "accepted Hu Baicao full-body native identity, head/body volume, equipment ownership, robe, Daoist chibi 2D finish, fixed camera and scale",
+      "inputImageIndex": 1,
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-11-30T08:43:57.336645+00:00",
+      "viewTool": "tools.view_image",
+      "sourceApproval": "accepted_master_identity",
+      "nativeSize": [
+        1254,
+        1254
+      ]
+    }
+  ],
+  "referenceInputRecord": "records/continuation-20261127/hero-03-defeat-native-frame-03-reference-inputs.json",
+  "generationPlan": "records/continuation-20261127/hero03-defeat-native-plan.json",
+  "generationPlanSha256": "329b59720446e91d1d8f26d6076a4a07bc060475a3514ff05ad33879f052e73f",
+  "evidence": {
+    "receipt": "animations/hero-03/front3q/defeat/source/frame-03-native-v1.imagegen-receipt.json",
+    "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b9a-d619-78e3-9695-c5fb3154ce45\\exec-8dcbec6f-b49b-4fcf-b5c6-833daf10f081.png",
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22b9a-d619-78e3-9695-c5fb3154ce45 as C:\\Users\\luyua\\.codex\\generated_images\\01a22b9a-d619-78e3-9695-c5fb3154ce45\\exec-8dcbec6f-b49b-4fcf-b5c6-833daf10f081.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "toolReturnKeys": [
+      "image_url",
+      "output_hint"
+    ],
+    "pngMetadataKeys": []
+  },
+  "nativeCanvas": [
+    1254,
+    1254
+  ],
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "format": "PNG",
+  "outputKind": "direct_ai_drawn_original_keyframe",
+  "operation": "byte_identical_copy_of_native_returned_image",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "acceptance": "source_frame_for_user_accepted_2D_action_art",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "本页这 5 套动作全部通过",
+    "evidence": "records/user-reviews/20261130/anim-hero-03-portrait-defeat.json",
+    "evidenceSha256": "61a7076c6cac99f4b0a7d53c7b68b492943573ca8a3e6c9146cbef2e55ef2586",
+    "observedAt": "2026-11-30T11:29:57.681180+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-03/front3q/defeat/atlas.png",
+      "sha256": "bf82554cffc6b2f7f39e00ec7fda01316db035f2e50ee5c6873c601e22fafb18"
+    },
+    "reviewedSequenceSha256": "14fdee856050a4730229c226f2410517b407091a956b83f97b038682b16d55c6",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
+}

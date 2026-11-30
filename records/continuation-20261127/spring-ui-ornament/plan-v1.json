@@ -1,0 +1,65 @@
+{
+  "schema": "lingfu-duiyi.spring-ui-ornament-generation-plan.v1",
+  "recordedAt": "2026-11-30T10:54:02.761934+00:00",
+  "raw": "art/ui/spring-ornaments/lantern-knot-v1.png",
+  "prompt": "prompts/continuation-20261127/spring-ui-ornament/lantern-knot-v1.txt",
+  "promptSha256": "7ca7efbd79dbd33dae2a59548bf79f7b391792a28a6d19ae05437f8eb2f94902",
+  "references": [
+    {
+      "path": "delivery/ui/controls/panel_main.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\controls\\panel_main.png",
+      "originalAbsolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\controls\\panel_main.png",
+      "sha256": "501f9d1720a7a1575b393a15f3aa52c7d8d7e03d1a3397574813e4b845b14456",
+      "purpose": "Accepted same-project UI panel; ivory paper, jade and warm gold material family, hand-painted soft thick cloud trim. This reference is not a lantern silhouette.",
+      "sourceApproval": "accepted_same_project_static_control"
+    },
+    {
+      "path": "references/art/continuation-20261127/spring-ui/team-ui-v2.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\spring-ui\\team-ui-v2.png",
+      "originalAbsolutePath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png",
+      "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+      "purpose": "User-provided UI style: rounded jade/gold/ivory cloud trim, soft painted volume and small red tassels; material and finish only, not claimed as Spring Festival motif.",
+      "sourceApproval": "shared_style_reference_not_this_asset_approval"
+    },
+    {
+      "path": "references/art/continuation-20261127/spring-ui/client-19003-spring.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\spring-ui\\client-19003-spring.png",
+      "originalAbsolutePath": "F:/work/image/designs/client-19003-festivals-20261123-v001/spring.png",
+      "sha256": "9459b6c48bf3e8f505331231f5410332530286cd8772c8635ab7bf77e172992f",
+      "purpose": "Shared original Spring Festival reference: plump round vermilion lanterns, gold cloud caps, jade beads, red Chinese knots and short tassels. The source README explicitly defines spring as 春节. Use lantern/knot form only, not scene layout, text, food or stage.",
+      "sourceApproval": "shared_style_reference_not_this_asset_approval"
+    }
+  ],
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "transparentBackground": true,
+  "requestedNativeCanvas": [
+    1254,
+    1254
+  ],
+  "nativeDimensionsNeedVerification": true,
+  "actualModel": null,
+  "actualQuality": null,
+  "displayIntent": [
+    110,
+    126
+  ],
+  "maxSuccessfulCalls": 1,
+  "maxNetworkAttempts": 2,
+  "artAcceptance": "candidate_pending_user_review",
+  "unityValidation": "not_started",
+  "forbiddenOperations": [
+    "script-painted new illustration",
+    "recolor existing ornament as new original",
+    "claiming an unseen image was viewed",
+    "paid API fallback",
+    "overwriting accepted art"
+  ],
+  "springReferenceSourceEvidence": {
+    "readmeAbsolutePath": "F:/work/image/designs/client-19003-festivals-20261123-v001/README.zh-CN.md",
+    "readmeSha256": "e3148a7752176a17568fb19fcf8ed3b9475fe468443b3400836f5a63b98552dd",
+    "readmeMeaning": "spring 表示春节，中秋为 midautumn",
+    "derivedRecordAbsolutePath": "F:/work/image/designs/client-19003-festivals-20261123-v001/spring.png.derived.json",
+    "derivedRecordSha256": "7290e08843812839ef96d281adcb34e86d8939d7ddd67dbcea2f5a12ddf5e3f1"
+  }
+}

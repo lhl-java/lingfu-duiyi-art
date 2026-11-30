@@ -171,6 +171,21 @@ def main():
         finalArtReadyScreens=sum(all(v.get("artAcceptance") == "accepted" for v in r["variants"]) for r in ui_rows),
         finalArtReadyStates=sum(v.get("artAcceptance") == "accepted" for v in ui_variants.values()))
 
+    spring_index_path = within('records/ui-spring-theme-acceptance.json')
+    spring_states = read('records/ui-spring-theme-acceptance.json').get('states', {}) if spring_index_path.is_file() else {}
+    assert set(spring_states).issubset(ui_variants), 'Unknown festive UI state'
+    for state_id, state in spring_states.items():
+        assert state['status'] == 'accepted_festive_composition_art'
+        assert sha(state['file']) == state['sha256']
+        assert sha(state['evidence']) == state['evidenceSha256']
+        proof = read(state['evidence'])
+        assert proof['source'] == 'user_message_in_current_chat' and proof['explicitUserConfirmation'] is True
+        assert any(s['id'] == state_id and s['file'] == state['file'] and s['sha256'] == state['sha256'] for s in proof['screens'])
+    for target in (ui, ui_manifest):
+        target['springThemeRequiredStates'] = len(ui_variants)
+        target['springThemeAcceptedStates'] = len(spring_states)
+        target['allUIArtComplete'] = target['allUIArtComplete'] and len(spring_states) == len(ui_variants)
+
     accepted_actions = [a for a in contract["actions"] if a.get("acceptanceStatus", "").startswith("passed_")]
     candidate_actions = [a for a in contract['actions'] if a not in accepted_actions
         and a.get('candidatePackage', {}).get('animation')
@@ -203,6 +218,7 @@ def main():
         heroMastersAccepted=sum(r["category"] == "character-master" and str(r.get("entityId", "")).startswith("hero-") and r.get("artAcceptance") == "accepted" for r in items),
         uiRequiredSystems=len(ui_rows), uiRequiredStates=len(ui_variants), uiLayoutAcceptedStates=ui["layoutAcceptedStates"],
         uiFinalArtReadySystems=ui["finalArtReadyScreens"], uiFinalArtReadyStates=ui["finalArtReadyStates"],
+        uiSpringThemeRequiredStates=len(ui_variants), uiSpringThemeAcceptedStates=len(spring_states),
         acceptedActionNativePoses=sum(a.get("actualFrames", 0) or 0 for a in accepted_actions),
         acceptedActionFrameOutputFiles=len(accepted_action_outputs),
         requiredActions=len(contract["actions"]), completeActionsAccepted=len(accepted_actions), completeActionsProduced=len(accepted_actions),

@@ -1,0 +1,141 @@
+{
+  "entityId": "hero-03",
+  "entityName": "胡百草",
+  "actionId": "victory",
+  "recordedAt": "2026-11-30T08:54:27.583414+00:00",
+  "reviewer": "Codex actual image inspection; not user approval or human signoff",
+  "actuallyInspectedContactAndFootGrid": true,
+  "inspectionTool": "tools.view_image",
+  "inspectedImages": [
+    "delivery/characters/hero-03/master.png",
+    "art/characters/hero-03-master-v1.png",
+    "qa/continuation-20261127/hero-03-victory-native-contact.png",
+    "qa/continuation-20261127/hero-03-victory-foot-observation.png"
+  ],
+  "masterSha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+  "sourceAnchorTopLeft": [
+    603,
+    1217
+  ],
+  "anchorTopLeft": [
+    648,
+    1262
+  ],
+  "anchorBasis": "Observed accepted master boot support proxies viewer-left392.5,y1217 and viewer-right813.5,y1216. Their x midpoint603 with fixed native baseline1217 plus uniform45px padding gives648,1262; this metadata never translates or corrects a pose and is not a Unity-verified root.",
+  "sourceToOutputOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "perFrameTranslation": [
+    0,
+    0
+  ],
+  "alphaCleanup": false,
+  "observations": [
+    "Actual light contact shows the same elderly large-headed Daoist Q-version alchemist, jade/ivory robes, gold cloud trim, white bun/hairpin, moustache and tied beard, belt ornaments and complete jade boots.",
+    "All six original poses retain one jade gourd in anatomical right/viewer-left hand and one complete lidded bronze/gold censer in anatomical left/viewer-right hand. No mirror, extra character, duplicate prop, projectile or detached effect was observed.",
+    "Frame1 lowers the gourd and gathers the chest; frame2 raises it to cheek height; frame3 raises the gourd with an open sleeve; frame4 inclines the torso and articulates a heel; frame5 distinctly extends the censer offering; frame6 retracts both elbows into a contented hold. These are visibly independently redrawn native poses, not reversed action reuse or rigid sprite transforms.",
+    "The fixed camera and same native canvas permit direct pose comparison. The final frame is a new satisfied stance rather than the master pixels.",
+    "Alpha>8 visible silhouette minimum source margin is10px, in frame4 at the top. No visible clipping is observed. Raw low-alpha edge pixels are deliberately retained with no cleanup; only uniform45px transparent padding will be applied.",
+    "Actual foot grid shows frame1 boots lower than the master and viewer-left sole slightly left. Later poses cluster closer to master, with frame4 ankle articulation and slight horizontal support change. This is preserved as a warning rather than corrected through frame movement.",
+    "The head position and face angle, gourd/censer size details and gold cloud motifs vary slightly between poses. Exact volume and expression continuity remain pending complete-action user review.",
+    "Reference master and its identical native source were actually opened, and every generation freshly viewed and attached only that accepted master through referenced_image_paths. No composite, modern game asset, public Three Kingdoms game or Romance of Three KingdomsXI reference was used."
+  ],
+  "warnings": [
+    {
+      "id": "viewer_left_foot_support_variation",
+      "value": {
+        "supportXProxyRangeNativePx": [
+          373.0,
+          395.0
+        ],
+        "xSpanNativePx": 22.0,
+        "soleBottomYExclusiveRangeNativePx": [
+          1215,
+          1227
+        ],
+        "ySpanNativePx": 12,
+        "largestAbsXDeltaFromMasterNativePx": 19.5,
+        "largestAbsYDeltaFromMasterNativePx": 10
+      },
+      "threshold": "Grounded pose support should remain stable except the planned frame4 heel articulation; proxies are observational and user whole-action approval is pending.",
+      "files": [
+        "animations/hero-03/front3q/victory/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/victory/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/victory/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/victory/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/victory/source/frame-05-native-v1.png",
+        "animations/hero-03/front3q/victory/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "viewer_right_foot_support_variation",
+      "value": {
+        "supportXProxyRangeNativePx": [
+          811.5,
+          824.5
+        ],
+        "xSpanNativePx": 13.0,
+        "soleBottomYExclusiveRangeNativePx": [
+          1216,
+          1227
+        ],
+        "ySpanNativePx": 11,
+        "largestAbsXDeltaFromMasterNativePx": 11.0,
+        "largestAbsYDeltaFromMasterNativePx": 11
+      },
+      "threshold": "Grounded pose support should remain stable except the planned frame4 heel articulation; proxies are observational and user whole-action approval is pending.",
+      "files": [
+        "animations/hero-03/front3q/victory/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/victory/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/victory/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/victory/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/victory/source/frame-05-native-v1.png",
+        "animations/hero-03/front3q/victory/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "head_prop_costume_continuity_pending",
+      "value": "Some head position, gourd/censer apparent volume, cloud motifs and robe folds vary between independently redrawn poses.",
+      "threshold": "User original-speed complete-action approval required; no rigid-volume equality or visual pass is claimed.",
+      "files": [
+        "qa/continuation-20261127/hero-03-victory-native-contact.png"
+      ]
+    },
+    {
+      "id": "expression_timing_and_heel_lift_pending",
+      "value": "Frame1 open eyes and closed-mouth smile transition to crescent eyes and laughter; frame4 ankle/torso articulation is visible, while actual lift amplitude and settling remain subjective.",
+      "threshold": "User review at960ms original speed and128px needed; no anatomy or motion acceptance granted.",
+      "files": [
+        "animations/hero-03/front3q/victory/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/victory/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/victory/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/victory/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/victory/source/frame-05-native-v1.png",
+        "animations/hero-03/front3q/victory/source/frame-06-native-v1.png"
+      ]
+    }
+  ],
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "packagedContactInspection": {
+    "recordedAt": "2026-11-30T08:55:13.807002+00:00",
+    "tool": "tools.view_image",
+    "actuallyOpened": [
+      "delivery/animations/hero-03/front3q/victory/previews/contact-light-dark.png",
+      "delivery/animations/hero-03/front3q/victory/previews/contact-128-light-dark.png"
+    ],
+    "observations": [
+      "Both512 and128 contacts were actually opened after packaging. The complete silhouettes and each label stay inside their own cells on light and dark backgrounds.",
+      "At128px the white hair/beard, jade/gold costume and two props remain identifiable; small cloud and belt motifs reduce substantially as expected.",
+      "No visible cutouts, extra props or scenery are observed on these contacts. The raw low-alpha fringe and the original hand-painted edge remain unchanged.",
+      "GIF exact timing and one-shot HTML event mapping were checked structurally. No GUI/browser or real-time subjective playback acceptance was performed; user complete-action approval remains pending."
+    ],
+    "subjectivePlaybackAcceptance": false,
+    "artAcceptance": "candidate_pending_user_review",
+    "userReviewConfirmed": false,
+    "unityValidation": "not_started"
+  }
+}

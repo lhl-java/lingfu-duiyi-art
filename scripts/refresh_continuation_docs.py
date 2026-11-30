@@ -133,8 +133,9 @@ def main():
             f"母图 {summary['characterMastersAccepted']}/{summary['characterMastersRequired']}，"
             f"动作 {summary['completeActionsAccepted']}/{summary['requiredActions']}，"
             f"特效 {summary['acceptedFXSequences']}/{summary['requiredFXSequences']}，完整棋盘 {board_ready}/6。"
-            f"UI 布局通过 {summary['uiLayoutAcceptedStates']} 状态，静态美术通过 "
-            f"{summary['uiFinalArtReadyStates']}/{summary['uiRequiredStates']} 状态。")
+            f"UI 布局通过 {summary['uiLayoutAcceptedStates']} 状态，既有静态美术通过 "
+            f"{summary['uiFinalArtReadyStates']}/{summary['uiRequiredStates']} 状态；春节组合已通过 "
+            f"{summary.get('uiSpringThemeAcceptedStates', 0)}/{summary['uiRequiredStates']} 状态，其他状态另行验收。")
 
     def authorization(document):
         return (f"唯一制作仓库：`{ROOT.as_posix()}`。当前分支 `{branch}`；成果远端 "
@@ -280,6 +281,23 @@ def main():
 [当前状态](current-delivery-status.md) · [总机器表](../records/art-inventory.json) · [文件审计](../qa/delivery-file-audit.json) · [总审计](../qa/current-delivery-audit.json) · [动作合同](action-production.md) · [来源及历史关联](image-reference-associations.md)。
 """
     for name, content in zip(OUTPUTS, (readme, status, progress)):
+        # The coordinator synchronizes this explicit direction independently.
+        # Preserve its exact bytes as text when refreshing generated handoff prose.
+        original = within(name).read_text(encoding='utf-8-sig') if within(name).is_file() else ''
+        block_start = '<!-- spring-festival-elements:start -->'
+        block_end = '<!-- spring-festival-elements:end -->'
+        if block_start in original or block_end in original:
+            assert original.count(block_start) == original.count(block_end) == 1
+            start, end = original.index(block_start), original.index(block_end)
+            assert start < end
+            content += '\n\n' + original[start:end + len(block_end)] + '\n'
+        spring_plan='records/continuation-20261127/spring-ui-theme-plan-v1.json'
+        if within(spring_plan).is_file():
+            content+='\n\n## 春节主题全状态核对\n\n'
+            content+=('用户已要求全部界面、控件和状态继续采用道家Q版春节风格；人物保留身份与标志性道具并统一道家Q版。'
+                '既有美术验收保留，新增春节统一层需要实际参考、整屏适配和全状态视觉验收，不能从旧版通过自动推定。'
+                +link(name,'春节UI制作与验收计划','docs/spring-ui-theme-production.md')+' · '
+                +link(name,'逐状态基图和制作门槛',spring_plan)+'。\n')
         write_preserving_endings(name, content)
     print(json.dumps(dict(updated=list(OUTPUTS), batchCandidates=len(candidate_reports),
         nextUnacceptedMaster=next_master, nextMissingSourceMaster=next_missing,

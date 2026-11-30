@@ -1,0 +1,120 @@
+{
+  "entityId": "hero-03",
+  "entityName": "胡百草",
+  "actionId": "defeat",
+  "contractActionId": "anim-hero-03-portrait-defeat",
+  "recordedAt": "2026-11-30T08:41:00.613304+00:00",
+  "artSource": "host_image",
+  "route": "builtin_image_gen",
+  "tool": "image_gen.imagegen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "delivery/characters/hero-03/master.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+    "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+    "originalNativeSource": "art/characters/hero-03-master-v1.png",
+    "originalNativeSha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa"
+  },
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "perFrameTransformsForbidden": true,
+  "alphaCleanupPolicy": "If needed, identical whole-action alpha<=8 clearing only; no per-frame fit or edits.",
+  "durationsMs": [
+    120,
+    120,
+    120,
+    120,
+    120,
+    120
+  ],
+  "totalDurationMs": 720,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:defeated",
+      "atMs": 480
+    }
+  ],
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "stunned",
+      "durationMs": 120,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/hero-03-defeat/native-frame-01-stunned-v1.txt",
+      "promptSha256": "f2569692a51590da235cbac18e032d29dd4eff68bcc76d4ad633e7c64bf63865",
+      "source": "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/hero-03-defeat-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "droop",
+      "durationMs": 120,
+      "startMs": 120,
+      "prompt": "prompts/continuation-20261127/hero-03-defeat/native-frame-02-droop-v1.txt",
+      "promptSha256": "0c52e428f809c19d3037fec469023b6edd42803ed39d083b1a341e1caed40796",
+      "source": "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/hero-03-defeat-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "sink",
+      "durationMs": 120,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/hero-03-defeat/native-frame-03-sink-v1.txt",
+      "promptSha256": "1dce1b452c19646fe62818b119f2c203e98f02ad285dbd6733eb335ec2b5fc66",
+      "source": "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/hero-03-defeat-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "crouch",
+      "durationMs": 120,
+      "startMs": 360,
+      "prompt": "prompts/continuation-20261127/hero-03-defeat/native-frame-04-crouch-v1.txt",
+      "promptSha256": "a783c1a6c7de87667faeb0b3cc5f8eaaf0c8171d0293e7eed21828e5126f9e51",
+      "source": "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/hero-03-defeat-native-frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "defeated",
+      "durationMs": 120,
+      "startMs": 480,
+      "prompt": "prompts/continuation-20261127/hero-03-defeat/native-frame-05-defeated-v1.txt",
+      "promptSha256": "8215d1f57fe7ea95a70a4f733bdbb38a6d32c5aaebcbcb1cce422ec6358419c0",
+      "source": "animations/hero-03/front3q/defeat/source/frame-05-native-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/hero-03-defeat-native-frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "settle",
+      "durationMs": 120,
+      "startMs": 600,
+      "prompt": "prompts/continuation-20261127/hero-03-defeat/native-frame-06-settle-v1.txt",
+      "promptSha256": "7ccc1b50a5e9848f99526b0887f1270fa78b19d961916f74b00a70ef8b6ec268",
+      "source": "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/hero-03-defeat-native-frame-06-reference-inputs.json"
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "notes": [
+    "Only accepted hero03 master is an actual identity input. Master and original source have been viewed with tools.view_image.",
+    "Six original native AI poses; no attack reversal or whole-image translation, scaling, fade, duplicate, smoke masking or code-drawn art.",
+    "No Git, shared inventory, action-contract or total review-index mutation in this task."
+  ]
+}
