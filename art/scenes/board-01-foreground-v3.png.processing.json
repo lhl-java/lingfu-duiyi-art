@@ -1,0 +1,61 @@
+{
+  "file": "art/scenes/board-01-foreground-v3.png",
+  "sha256": "22633eb123d3f70d8aa96637b83d6c98ae0813cc5511f9ee202d826187d6320a",
+  "source": "art/scenes/sources/board-01-foreground-v3-native.png",
+  "sourceSha256": "7d49a37c37bb0f3cf9297dd912e32fd9ea2b1712177404d4f7913d3fa3e37341",
+  "generationRecord": "art/scenes/sources/board-01-foreground-v3-native.png.generation.json",
+  "sourceNativeSize": [
+    1671,
+    941
+  ],
+  "canvas": [
+    1920,
+    1080
+  ],
+  "operation": "native_rgba_weak_alpha_cleanup_and_centered_1to1_transparent_padding",
+  "scale": [
+    1,
+    1
+  ],
+  "offset": [
+    124,
+    69
+  ],
+  "weakAlphaThreshold": 8,
+  "weakAlphaPixelsCleared": 10115,
+  "nativeResolutionRequirementMet": false,
+  "originalGeneratedAlphaPreservedExceptWeakResidue": true,
+  "noColorKeyOrBackgroundExtraction": true,
+  "recordedAt": "2026-11-30T06:39:42.179657+00:00",
+  "status": "candidate_pending_user_review",
+  "actualModel": null,
+  "actualQuality": null,
+  "alphaStats": {
+    "min": 0,
+    "max": 255,
+    "zeroPixels": 2035284,
+    "nonzeroPixels": 38316,
+    "partialPixels": 38173
+  },
+  "warnings": [
+    "Native output 1671x941 is below requested native1920x1080; export only adds 1:1 transparent margins at [124, 69], no upscale.",
+    "Static layer candidate only; user art review and client slot/camera validation are pending.",
+    "native_canvas: [1671, 941]",
+    "native_guide_mapped_clearance: 9",
+    "requested_viewport_gameplay_clearance: 14448",
+    "foreground_local_edit_native_canvas_lock: [1671, 941]",
+    "native_edge_color_fringe_review: Visible warm/yellow-green edge tint on dark preview; only alpha<=8 residue cleanup was applied. No color-key extraction or repaint.",
+    "client_slot_validation: not_started",
+    "color_encoding_and_actual_model_quality: {'colorEncodingVerified': False, 'actualModel': None, 'actualQuality': None}"
+  ],
+  "previews": [
+    {
+      "file": "previews/continuation-20261127/board01-layers/board-01-foreground-light-thumb.png",
+      "sha256": "ff7c8a88e564874bd6df908d2623e7626f12684c2f238cbfbc81b48ef9484355"
+    },
+    {
+      "file": "previews/continuation-20261127/board01-layers/board-01-foreground-dark-thumb.png",
+      "sha256": "ce4ace692efe58564429fc5f8e8e331b019949fd9051f485be14dd8c353c7859"
+    }
+  ]
+}

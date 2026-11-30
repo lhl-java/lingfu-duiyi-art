@@ -1,0 +1,59 @@
+{
+  "file": "art/scenes/board-01-table-v1.png",
+  "sha256": "10e8bf18cef390c14640c1e6a39502d4d30650f87f487768c7b1a93654b30338",
+  "source": "art/scenes/sources/board-01-table-v1-native.png",
+  "sourceSha256": "961ad856055642d465ef81d7a349dc593f858ac8561f95097e090fc6f2e86d6b",
+  "generationRecord": "art/scenes/sources/board-01-table-v1-native.png.generation.json",
+  "sourceNativeSize": [
+    1672,
+    941
+  ],
+  "canvas": [
+    1920,
+    1080
+  ],
+  "operation": "native_rgba_weak_alpha_cleanup_and_centered_1to1_transparent_padding",
+  "scale": [
+    1,
+    1
+  ],
+  "offset": [
+    124,
+    69
+  ],
+  "weakAlphaThreshold": 8,
+  "weakAlphaPixelsCleared": 9358,
+  "nativeResolutionRequirementMet": false,
+  "originalGeneratedAlphaPreservedExceptWeakResidue": true,
+  "noColorKeyOrBackgroundExtraction": true,
+  "recordedAt": "2026-11-30T06:09:41.786140+00:00",
+  "status": "candidate_pending_user_review",
+  "actualModel": null,
+  "actualQuality": null,
+  "alphaStats": {
+    "min": 0,
+    "max": 255,
+    "zeroPixels": 1031233,
+    "nonzeroPixels": 1042367,
+    "partialPixels": 1041523
+  },
+  "warnings": [
+    "Native output 1672x941 is below requested native1920x1080; export only adds 1:1 transparent margins at [124, 69], no upscale.",
+    "Static layer candidate only; user art review and client slot/camera validation are pending.",
+    "native_canvas: [1672, 941]",
+    "table_core_opaque: {'min': 252, 'median': 253.0, 'max': 254}",
+    "native_edge_color_fringe_review: Visible warm/yellow-green edge tint on dark preview; only alpha<=8 residue cleanup was applied. No color-key extraction or repaint.",
+    "client_slot_validation: not_started",
+    "color_encoding_and_actual_model_quality: {'colorEncodingVerified': False, 'actualModel': None, 'actualQuality': None}"
+  ],
+  "previews": [
+    {
+      "file": "previews/continuation-20261127/board01-layers/board-01-table-light-thumb.png",
+      "sha256": "0e27441936cb33a5a6bed27f5ce257cb7ca63018bc9bd98649fff2a03f01766e"
+    },
+    {
+      "file": "previews/continuation-20261127/board01-layers/board-01-table-dark-thumb.png",
+      "sha256": "b84707115b2736a481901e6438d1c9ff383e911c5b40860ad26e2237b6473962"
+    }
+  ]
+}
