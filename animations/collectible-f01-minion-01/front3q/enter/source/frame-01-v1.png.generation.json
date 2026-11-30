@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "entityId": "collectible-f01-minion-01",
+  "entityName": "听风剑童",
+  "actionId": "enter",
+  "frame": 1,
+  "phase": "gather",
+  "file": "animations/collectible-f01-minion-01/front3q/enter/source/frame-01-v1.png",
+  "sha256": "c1624a90f59d058a885578f758429c379df505e003eee2c903de39fcb63f2bd4",
+  "generatedAt": "2026-11-30T11:21:37.300422+00:00",
+  "timeEvidence": "captured immediately in the same functions.exec call as the builtin return; service generation timestamp undisclosed",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityDisclosure": "Host-managed; tool has no model or quality selector and discloses neither.",
+  "prompt": "prompts/continuation-20261127/tingfeng-enter/native-frame-01-gather-v1.txt",
+  "promptSha256": "c96315de5486f153ffbc0db4d02c9856695aaa2ceb9b67fd70cf82b01486f7fe",
+  "actualPrompt": "Use case: identity-preserve\nAsset type: ONE original1254x1254 RGBA hand-painted2D Daoist Q character entrance-animation keyframe for 灵符对弈 / 听风剑童 / collectible-f01-minion-01.\nInput image1 is the USER-ACCEPTED native full-body master. It is the sole actual reference and identity, proportions, costume, equipment, paint finish, camera and framing authority. This is an original friendly fantasy game character, making a peaceful welcoming entrance; no combat or harm occurs.\nIDENTITY LOCK: same young Daoist sword child with oversized rounded head and short cute body, brown messy hair and high topknot, golden cloud headband and long gold ribbons flowing toward viewer-right. Jade-green/ivory robe, warm-gold cloud embroidery and piping, ivory puffed trousers, jade/gold boots, belt jade and red tassels. Preserve the exact face, head/body ratio, soft polished hand-painted2D shading, clothing layers and sleeve pattern. No new outfit, armor, helmet, hat, basket, older man or replacement person.\nPROP LOCK: exactly ONE complete short PEACHWOOD SWORD, warm honey-brown carved WOODEN blade, golden cloud guard and red bead/tassel. BOTH hands visibly hold the same grip together near lower-right abdomen; the blade points diagonally down-right. It is a ceremonial prop in this peaceful greeting. Do not change to silver/metal, add another blade, detach a hand, swap grip ownership, drop it or mirror the character.\nFIXED CAMERA/SCALE: same front three-quarter angle and native1254 framing, same head/body size and focal distance. Preserve accepted broad grounded stance with native viewer-left sole centre nearx280,y1172 and viewer-right nearx742,y1127. Their perspective height difference is intentional, not a common artificial floor baseline. Create motion through real local knee/hip/torso/neck/shoulder/elbow/finger/cloth articulation. No overall image translation, rigid rotation, zoom, scale or transform-only variation. Keep all bun, gold ribbons, wooden sword tip, red tassels and boots at least20px inside the canvas edges.\nOUTPUT: one full-body character only on a square1254x1254 native RGBA PNG, genuinely transparent background. No sheet, grid, text, label, scenery, floor, cast shadow, fog, halo, bloom, particles, impact symbols, sword trail, magic FX, injury, blood or tears. Bright soft daylight and restrained gold highlights, not emitted glow.\nFrame1/6, start0ms, duration80ms: GATHER / QUIET ARRIVAL. Bow the head and upper chest a little with a gentle closed-mouth smile and softly lowered eyelids. Bend knees slightly deeper, bring both elbows inward and keep the shared peachwood-sword grip low near the viewer-right waist. The single blade points diagonally down-right. Hair ribbons and hem hang a little more calmly than the master. This is a new gathered posture, not a moved or shrunk master.\nRender just this one new absolute pose with the approved Daoist Q identity and single wooden-sword ownership intact.\n",
+  "submittedParameters": {
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-01-master-v1.png"
+    ]
+  },
+  "references": [
+    {
+      "path": "art/characters/collectible-f01-minion-01-master-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-01-master-v1.png",
+      "sha256": "cd4b12cd9807f0d21f671e70bef58f611cde825f7e32467a72c90a0d6088be11",
+      "role": "accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-11-30T11:20:00.949451+00:00",
+      "viewTool": "tools.view_image",
+      "sourceApproval": "accepted_master_identity",
+      "nativeSize": [
+        1254,
+        1254
+      ]
+    }
+  ],
+  "referenceInputRecord": "records/continuation-20261127/tingfeng-enter-native-frame-01-reference-inputs.json",
+  "generationPlan": "records/continuation-20261127/tingfeng-enter-native-plan.json",
+  "generationPlanSha256": "0d94463b19353c71a35c2d0f3e75fa12eb438e2b294b85838d27a1082de0efd7",
+  "evidence": {
+    "receipt": "records/continuation-20261127/tingfeng-enter-native-frame-01-imagegen-receipt.json",
+    "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22c2a-9db2-7612-936c-ba92e7e549e2\\exec-26df74e5-1604-4f07-90ff-6135ac812c73.png",
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22c2a-9db2-7612-936c-ba92e7e549e2 as C:\\Users\\luyua\\.codex\\generated_images\\01a22c2a-9db2-7612-936c-ba92e7e549e2\\exec-26df74e5-1604-4f07-90ff-6135ac812c73.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "toolReturnKeys": [
+      "image_url",
+      "output_hint"
+    ],
+    "pngMetadataKeys": []
+  },
+  "nativeCanvas": [
+    1254,
+    1254
+  ],
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "format": "PNG",
+  "outputKind": "direct_ai_drawn_original_keyframe",
+  "operation": "byte_identical_copy_of_native_returned_image",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}
