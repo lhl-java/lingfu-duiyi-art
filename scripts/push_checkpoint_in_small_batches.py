@@ -20,7 +20,8 @@ assert AREA.resolve().is_relative_to(ROOT) and INDEX.resolve().is_relative_to(AR
 ENV={**os.environ,'GIT_TERMINAL_PROMPT':'0','GCM_INTERACTIVE':'never'}
 ALT={**ENV,'GIT_INDEX_FILE':str(INDEX)}
 CONFIG=['-c','http.sslBackend=schannel','-c','http.sslVerify=true','-c','http.proxy=',
- '-c','http.https://github.com.proxy=','-c','http.curloptResolve=github.com:443:140.82.112.3',
+ '-c','http.https://github.com.proxy=','-c','http.version=HTTP/1.1',
+ '-c','http.curloptResolve=github.com:443:'+os.environ.get('LFD_GIT_RESOLVE_IP','140.82.112.3'),
  '-c','http.postBuffer=1073741824','-c','http.lowSpeedLimit=1024','-c','http.lowSpeedTime=60']
 def run(args,input=None,alt=False):
     return subprocess.run(['git',*args],cwd=ROOT,input=input,capture_output=True,env=ALT if alt else ENV,check=True).stdout
