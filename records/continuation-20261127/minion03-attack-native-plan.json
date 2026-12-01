@@ -1,0 +1,139 @@
+{
+  "entityId": "collectible-f01-minion-03",
+  "entityName": "松纹剑侍",
+  "actionId": "attack",
+  "contractActionId": "anim-collectible-f01-minion-03-portrait-attack",
+  "recordedAt": "2026-11-30T12:34:00.729423+00:00",
+  "route": "builtin_image_gen",
+  "tool": "image_gen.imagegen",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "art/characters/collectible-f01-minion-03-master-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-03-master-v1.png",
+    "sha256": "0e065e7bb4c0ab46db07f181fee3bcfd28c8afb5cd13141a18239c2c6aac59f1",
+    "approval": "user_accepted_native_master"
+  },
+  "formalApprovedMaster": {
+    "path": "delivery/characters/collectible-f01-minion-03/master.png",
+    "sha256": "d9a46566ac1cd6ce8f0b69cecede87fcf40533feeea49aa7b10b1cef3ab04331"
+  },
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "requestedNativeSizeOnly": "Tool has no size selector; retain and report actual output.",
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    620,
+    1216
+  ],
+  "anchorTopLeft": [
+    665,
+    1261
+  ],
+  "anchorBasis": "Same entity accepted native master measured root; no per-frame pixel moves.",
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "ready",
+      "durationMs": 100,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/minion03-attack/native-frame-01-ready-v1.txt",
+      "promptSha256": "51c46bbb475065995188e88b173d2b1e8253a9bb053e16b8802c3fdbd4a2f616",
+      "source": "animations/collectible-f01-minion-03/front3q/attack/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-attack-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "windup",
+      "durationMs": 140,
+      "startMs": 100,
+      "prompt": "prompts/continuation-20261127/minion03-attack/native-frame-02-windup-v1.txt",
+      "promptSha256": "af845a77cb09b5c5ebf708feeefcf4b301e1c90be865757a354ff8e4946d66cd",
+      "source": "animations/collectible-f01-minion-03/front3q/attack/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-attack-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "contact",
+      "durationMs": 70,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/minion03-attack/native-frame-03-contact-v1.txt",
+      "promptSha256": "100df451a4ae80ddf5e143a651f31d85455fac185473c2785d0da0212c094fd7",
+      "source": "animations/collectible-f01-minion-03/front3q/attack/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-attack-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "follow",
+      "durationMs": 90,
+      "startMs": 310,
+      "prompt": "prompts/continuation-20261127/minion03-attack/native-frame-04-follow-v1.txt",
+      "promptSha256": "7a9ae12d04a101c0660145695a752029e1c26e5cf5c847d416ce1b0dcae3f899",
+      "source": "animations/collectible-f01-minion-03/front3q/attack/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-attack-native-frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "retract",
+      "durationMs": 100,
+      "startMs": 400,
+      "prompt": "prompts/continuation-20261127/minion03-attack/native-frame-05-retract-v1.txt",
+      "promptSha256": "8834e9cad6b48b169ad7f0cdfde49088515005cf41415aae67174530c9bce530",
+      "source": "animations/collectible-f01-minion-03/front3q/attack/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-attack-native-frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "settle",
+      "durationMs": 140,
+      "startMs": 500,
+      "prompt": "prompts/continuation-20261127/minion03-attack/native-frame-06-settle-v1.txt",
+      "promptSha256": "a6e67d956dea4fefb87214d485d815c912ef5cd8f33e29287e1c87fc4f3a590e",
+      "source": "animations/collectible-f01-minion-03/front3q/attack/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-attack-native-frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    100,
+    140,
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 640,
+  "loop": false,
+  "events": [
+    {
+      "name": "hit",
+      "atMs": 240
+    }
+  ],
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "perFrameTransformsForbidden": true,
+  "maxAttemptsPerFrame": 2,
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "notes": [
+    "Accepted native and card actually viewed before planning. Card was cross-check only, not a generation input.",
+    "Before every call actually view accepted native master and attach its absolute path. No composite.",
+    "Each successful tool return is copied byte-identically with receipt and generation sidecar same exec before generatedImage.",
+    "No paid/API/CLI/media generation; builtin image_gen.imagegen only. Model and quality null.",
+    "Only alpha<=8 clear preserving RGB and45px transparent padding for1254 sources; no per-frame fit, foot snapping, translation, scale, mirror, rotate, warp, copy or reverse playback.",
+    "Independent candidate only; no Git/index/shared master, global inventory or contract changes.",
+    "FX separately delivered. New action human approval and Unity verification remain required."
+  ]
+}

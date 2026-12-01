@@ -1,0 +1,110 @@
+{
+  "entityId": "collectible-f01-minion-04",
+  "entityName": "踏云女侠",
+  "recordedAt": "2026-11-30T13:18:21.046025+00:00",
+  "scope": "Only Tayun idle/hurt source+two complete candidate packages; no accepted master, other actions, global indexes or Git mutation.",
+  "acceptedMasterPreflight": "records/continuation-20261127/minion04-idle-hurt-preflight.json",
+  "nativeMaster": {
+    "path": "art/characters/collectible-f01-minion-04-master-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-04-master-v1.png",
+    "sha256": "e9cfa58257bea6cf18991196de040263961176dc65331c3e432d116be4c3cd93"
+  },
+  "formalMaster": {
+    "path": "delivery/characters/collectible-f01-minion-04/master.png",
+    "sha256": "80300feebac6044dfe7919120a58d9eb548d49a8e0bd7ebb7601521437b021c2"
+  },
+  "sourceAnchorTopLeft": [
+    797,
+    1202
+  ],
+  "anchorTopLeft": [
+    842,
+    1247
+  ],
+  "actions": [
+    {
+      "action": "idle",
+      "animation": "delivery/animations/collectible-f01-minion-04/front3q/idle/animation.json",
+      "animationSha256": "e983fa102858849478cde5438bc24039c152a2436ab7d6a43a9d2eda7a5358ae",
+      "atlasSha256": "2ef9341d4ebc08c94b018069067324a167f2c3a2d7ec2b1cbd177c64cf6125a0",
+      "nativeDistinctFrames": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "loop": true,
+      "events": [],
+      "root": [
+        842,
+        1247
+      ],
+      "sourceToOutput": "pixel-exact uniformalpha<=8clean-RGBpreserved plus45pxpadding; no fit/scale/translate",
+      "atlasSlicesPixelExact": true,
+      "gifTimingExact": true,
+      "htmlLinksExisting": 11,
+      "singlePlayerJavaScriptSyntaxChecked": true,
+      "warningCount": 13,
+      "status": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "unityValidation": "not_started"
+    },
+    {
+      "action": "hurt",
+      "animation": "delivery/animations/collectible-f01-minion-04/front3q/hurt/animation.json",
+      "animationSha256": "08dd9c90be9be3755afebbc5e740d42d8f14b90bfaa6fbdfe8c7412812e6a247",
+      "atlasSha256": "83fd71e387e33220adf9da76cde5312227d9afeaa98d54f4f75c166574c3de75",
+      "nativeDistinctFrames": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "loop": false,
+      "events": [
+        {
+          "name": "custom:recoil",
+          "atMs": 160
+        }
+      ],
+      "root": [
+        842,
+        1247
+      ],
+      "sourceToOutput": "pixel-exact uniformalpha<=8clean-RGBpreserved plus45pxpadding; no fit/scale/translate",
+      "atlasSlicesPixelExact": true,
+      "gifTimingExact": true,
+      "htmlLinksExisting": 11,
+      "singlePlayerJavaScriptSyntaxChecked": true,
+      "warningCount": 14,
+      "status": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "unityValidation": "not_started"
+    }
+  ],
+  "route": "builtin_image_gen",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "generationAttempts": 8,
+  "noGenerationRetries": true,
+  "newAcceptedActions": 0,
+  "allGameArtComplete": false,
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "originalSpeedUserReview": "pending",
+  "independentReadOnlyReview": "requested_from_minion03_enter_package_resume",
+  "unityImportRequirements": {
+    "maxTextureSizeAtLeast": 4096,
+    "atlasSize": [
+      2720,
+      2720
+    ],
+    "extrusionPixels": 0,
+    "filteringCompressionColorSpaceEventAndRuntime": "not_started"
+  }
+}

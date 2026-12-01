@@ -1,0 +1,98 @@
+{
+  "entityId": "collectible-f01-minion-03",
+  "recordedAt": "2026-11-30T12:48:43.980135+00:00",
+  "scope": "Only Songwen idle/hurt native sources and two complete candidate packages. No Git, indexes, accepted master or other action mutation.",
+  "actions": [
+    {
+      "action": "idle",
+      "animation": "delivery/animations/collectible-f01-minion-03/front3q/idle/animation.json",
+      "animationSha256": "f7d13935203d1f1c0142ce53e494f793157f3d8aad460cb32f381e906a21a04f",
+      "atlasSha256": "606402bad831fef1bb9b3c1bec8603bd9d66de48703a0e8944b85580c0a9d7e0",
+      "nativeDistinctFrames": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "loop": true,
+      "events": [],
+      "root": [
+        665,
+        1261
+      ],
+      "sourceToOutput": "pixel-exact uniformalpha<=8clean-RGBpreserved plus45pxpadding; no fit/scale/translate",
+      "atlasSlicesPixelExact": true,
+      "gifTimingExact": true,
+      "htmlLinksExisting": 11,
+      "singlePlayerJavaScriptSyntaxChecked": true,
+      "warningCount": 13,
+      "status": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "unityValidation": "not_started"
+    },
+    {
+      "action": "hurt",
+      "animation": "delivery/animations/collectible-f01-minion-03/front3q/hurt/animation.json",
+      "animationSha256": "6c2f08aecf24b85bcf0da36a0c64f7ca29004c1d1622a126864a8decfbcefd9a",
+      "atlasSha256": "f845514724085f395cd2f92453d819a68af1e8cd46dadaed675abdeeb542e0af",
+      "nativeDistinctFrames": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "loop": false,
+      "events": [
+        {
+          "name": "custom:recoil",
+          "atMs": 160
+        }
+      ],
+      "root": [
+        665,
+        1261
+      ],
+      "sourceToOutput": "pixel-exact uniformalpha<=8clean-RGBpreserved plus45pxpadding; no fit/scale/translate",
+      "atlasSlicesPixelExact": true,
+      "gifTimingExact": true,
+      "htmlLinksExisting": 11,
+      "singlePlayerJavaScriptSyntaxChecked": true,
+      "warningCount": 13,
+      "status": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "unityValidation": "not_started"
+    }
+  ],
+  "allGameArtComplete": false,
+  "newAcceptedActions": 0,
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "noGenerationRetries": true,
+  "originalSpeedUserReview": "pending",
+  "independentReadOnlyReview": {
+    "reviewer": "/root/minion03_enter_package_resume",
+    "receivedAt": "2026-11-30T12:48:43.980125+00:00",
+    "method": "Independent read-only source/receipt/cache/prompt/reference and exact delivery pixel audit; actual tools.view_image of both128 light/dark contact sheets. No write or Git operations.",
+    "sourceCachePromptReferenceChecks": "All8source/receipt/cache hashes match;8distinct caches/native pixel images;prompt/refinput/submittedParameters and sole masterSHA verified.",
+    "exportChecks": "RGB fully retained;alpha<=8cleared;45pxzeroRGBApadding to1344;root6651261;atlas slices exact;both timings/events/loop correct;8GIF timing checks;11static HTML links per action. No concrete packaging technical error found.",
+    "initialOwnedCheck": "Each63files valid at independent pre-finalization snapshot; final67-file own manifests receive a separate finalSHA verification.",
+    "visualFinding": "Stocky bearded pine-robed jade-disc Daoist Q-version identity and viewer-right single fully sheathed sword remain clear at128; idle blink visible. Hurt recoil left boot outward change is visible and current warnings are honest.",
+    "limitations": "Static contact is not original-speed whole-action acceptance; Unity remainsnot_started."
+  },
+  "unityImportRequirements": {
+    "maxTextureSizeAtLeast": 4096,
+    "atlasNativeSize": [
+      2720,
+      2720
+    ],
+    "extrusionPixels": 0,
+    "filteringCompressionColorSpaceAndRuntime": "not_started"
+  }
+}

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "projectName": "灵符对弈",
   "projectId": "lingfu-duiyi",
-  "updatedAt": "2026-11-30T11:31:23.096678+00:00",
+  "updatedAt": "2026-11-30T15:00:49.963020+00:00",
   "scopeStatus": "original_first_release_assumptions_no_game_source",
   "gameSourceRepository": null,
   "implementedFunctionStatus": "not_verified_no_source",
@@ -40,10 +40,10 @@
   "summary": {
     "resourceRows": 487,
     "requiredVariantOutputs": 763,
-    "acceptedRows": 424,
-    "acceptedVariants": 648,
-    "unacceptedRows": 63,
-    "unacceptedVariants": 115,
+    "acceptedRows": 433,
+    "acceptedVariants": 657,
+    "unacceptedRows": 54,
+    "unacceptedVariants": 106,
     "byCategory": {
       "branding": 12,
       "ui-screen": 53,
@@ -70,8 +70,8 @@
     "cardArtAccepted": 121,
     "cardArtNeedsRevision": 0,
     "characterMastersRequired": 90,
-    "characterMastersAccepted": 81,
-    "characterMastersUnaccepted": 9,
+    "characterMastersAccepted": 90,
+    "characterMastersUnaccepted": 0,
     "heroMastersAccepted": 3,
     "uiRequiredSystems": 53,
     "uiRequiredStates": 248,
@@ -83,23 +83,25 @@
     "cardFrameStateFilesAccepted": 15,
     "staticCardUIPortraitsAccepted": 84,
     "cardPortraitAttackDerivativeAccepted": true,
-    "acceptedActionNativePoses": 122,
-    "acceptedActionFrameOutputFiles": 128,
+    "acceptedActionNativePoses": 160,
+    "acceptedActionFrameOutputFiles": 166,
     "backgroundPlatesGenerated": 6,
     "completeBoardPackagesAccepted": 0,
     "requiredActions": 456,
-    "completeActionsAccepted": 23,
-    "completeActionsProduced": 23,
-    "remainingUnacceptedActions": 433,
+    "completeActionsAccepted": 30,
+    "completeActionsProduced": 30,
+    "remainingUnacceptedActions": 426,
     "requiredFXSequences": 30,
     "acceptedFXSequences": 30,
     "wholeGameArtComplete": false,
     "readyForFinalSubmission": false,
     "countingNote": "用途变体包含复用/派生/适配与静态UI，不等于模型生成原画数；84个卡内肖像与动作帧另外列出，不重复增补清单行。",
-    "completeActionCandidatesProduced": 4,
-    "fullActionPackagesOnDisk": 27,
+    "completeActionCandidatesProduced": 11,
+    "fullActionPackagesOnDisk": 41,
     "uiSpringThemeRequiredStates": 248,
-    "uiSpringThemeAcceptedStates": 8
+    "uiSpringThemeAcceptedStates": 8,
+    "uiSpringControlRequiredStates": 81,
+    "uiSpringControlAcceptedStates": 0
   },
   "notApplicable": [
     {
@@ -70302,7 +70304,7 @@
         "wrapSuggested": "Clamp",
         "mipmapsSuggested": false,
         "nineSliceBorderLBRTPixels": null,
-        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "basisNote": "用户已审核此确切SHA的静态母图；1254原生RGBA像素保持1:1，每边45px透明补边成1344。动作、色彩编码和Unity另验。",
         "colorSpaceVerified": false,
         "actualColorMetadata": {
           "sRGBChunkPresent": false,
@@ -70310,21 +70312,22 @@
           "colorSpaceVerified": false,
           "metadataPreservedInSource": true,
           "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
-        }
+        },
+        "sourceScale": 1
       },
       "sourceDesignPath": "classic-expansion-20261129/guanyu-master-v1/source.png",
-      "formalOutputPath": "delivery/characters/classic-sanguo-guanyu/master.png",
+      "formalOutputPath": "classic-expansion-20261129/guanyu-master-v1/master.png",
       "previewPath": "classic-expansion-20261129/guanyu-master-v1/light-dark-512.png",
       "production": "processed",
-      "artAcceptance": "in_review",
+      "artAcceptance": "accepted",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "master-classic-sanguo-guanyu::default",
           "state": "default",
-          "outputPath": "delivery/characters/classic-sanguo-guanyu/master.png",
+          "outputPath": "classic-expansion-20261129/guanyu-master-v1/master.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             1344,
@@ -70332,7 +70335,7 @@
           ],
           "sha256": "3a2a5956bb7a0385e836c1ada72660de7fba2dd00541944dfd0136a1a57608bc",
           "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-guanyu-source-link.json",
-          "formalFileExists": false,
+          "formalFileExists": true,
           "actualOutputPath": "classic-expansion-20261129/guanyu-master-v1/master.png",
           "mode": "RGBA",
           "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-guanyu-processing.json",
@@ -70341,9 +70344,75 @@
             "classic-expansion-20261129/guanyu-master-v1/qa.json"
           ],
           "actualFileExists": true,
-          "candidateStatus": "candidate_pending_user_review",
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "candidateStatus": "accepted_static_master_identity",
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "originalOutputPath": "delivery/characters/classic-sanguo-guanyu/master.png",
+          "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-guanyu.json",
+            "evidenceSha256": "697d73bb0bffaf66aec1a923960020448fdf9fe72ad2db8217d7ab76ef920c0f",
+            "source": "user_message_in_current_chat",
+            "quote": "这 9 张新增角色母图全部通过",
+            "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+            "observedAt": "2026-11-30T12:56:08.644473+00:00",
+            "timestampEvidence": "recorded_observation_time_not_message_service_time",
+            "candidate": {
+              "path": "classic-expansion-20261129/guanyu-master-v1/master.png",
+              "sha256": "3a2a5956bb7a0385e836c1ada72660de7fba2dd00541944dfd0136a1a57608bc"
+            }
+          },
+          "userVisualReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-guanyu.json",
+            "evidenceSha256": "697d73bb0bffaf66aec1a923960020448fdf9fe72ad2db8217d7ab76ef920c0f",
+            "source": "user_message_in_current_chat",
+            "quote": "这 9 张新增角色母图全部通过",
+            "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+            "observedAt": "2026-11-30T12:56:08.644473+00:00",
+            "timestampEvidence": "recorded_observation_time_not_message_service_time",
+            "candidate": {
+              "path": "classic-expansion-20261129/guanyu-master-v1/master.png",
+              "sha256": "3a2a5956bb7a0385e836c1ada72660de7fba2dd00541944dfd0136a1a57608bc"
+            }
+          },
+          "userVisualReviewStatus": "confirmed",
+          "visualReview": {
+            "at": "2026-11-30T12:56:23.763521+00:00",
+            "scope": "static_character_master_identity_and_silhouette_only",
+            "humanReview": {
+              "status": "confirmed",
+              "reviewerType": "human_user",
+              "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-guanyu.json",
+              "evidenceSha256": "697d73bb0bffaf66aec1a923960020448fdf9fe72ad2db8217d7ab76ef920c0f",
+              "source": "user_message_in_current_chat",
+              "quote": "这 9 张新增角色母图全部通过",
+              "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+              "observedAt": "2026-11-30T12:56:08.644473+00:00",
+              "timestampEvidence": "recorded_observation_time_not_message_service_time",
+              "candidate": {
+                "path": "classic-expansion-20261129/guanyu-master-v1/master.png",
+                "sha256": "3a2a5956bb7a0385e836c1ada72660de7fba2dd00541944dfd0136a1a57608bc"
+              }
+            },
+            "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+            "animationAccepted": false,
+            "colorSpaceVerified": false,
+            "unityValidated": false
+          },
+          "originalPackageIsPreApprovalHistoricalSnapshot": true,
+          "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+          "generationRecordSha256": "d09e580b2aadabfa9c29ed35553d154110af4d4174251b6bb2df7a1f6d3d403c",
+          "processingRecordSha256": "2e956c87d2c1e312bebac482ebaef79d0453cb9a38f5bdeff3de3d1154be586d",
+          "sourceScale": 1,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "actionRoot": null
         }
       ],
       "directions": [
@@ -70357,10 +70426,9 @@
         "exit"
       ],
       "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
         "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
+        "待Unity下一阶段接入验证",
+        "5动作仍需独立绘制关键帧、实测动画根点和用户速度验收"
       ],
       "plannedSourceDesignPath": "art/characters/classic-sanguo-guanyu-master-v1.png",
       "actualReferenceInputRecord": "records/continuation-20261127/classic-master-actual-reference-inputs.json",
@@ -70382,8 +70450,76 @@
         "qa/continuation-20261127/classic-sanguo-guanyu-master.json",
         "classic-expansion-20261129/guanyu-master-v1/qa.json"
       ],
-      "candidateStatus": "candidate_pending_user_review",
-      "userVisualReviewPending": true
+      "candidateStatus": "accepted_static_master_identity",
+      "userVisualReviewPending": false,
+      "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-guanyu.json",
+        "evidenceSha256": "697d73bb0bffaf66aec1a923960020448fdf9fe72ad2db8217d7ab76ef920c0f",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/guanyu-master-v1/master.png",
+          "sha256": "3a2a5956bb7a0385e836c1ada72660de7fba2dd00541944dfd0136a1a57608bc"
+        }
+      },
+      "userVisualReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-guanyu.json",
+        "evidenceSha256": "697d73bb0bffaf66aec1a923960020448fdf9fe72ad2db8217d7ab76ef920c0f",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/guanyu-master-v1/master.png",
+          "sha256": "3a2a5956bb7a0385e836c1ada72660de7fba2dd00541944dfd0136a1a57608bc"
+        }
+      },
+      "userVisualReviewStatus": "confirmed",
+      "visualReview": {
+        "at": "2026-11-30T12:56:23.763521+00:00",
+        "scope": "static_character_master_identity_and_silhouette_only",
+        "humanReview": {
+          "status": "confirmed",
+          "reviewerType": "human_user",
+          "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-guanyu.json",
+          "evidenceSha256": "697d73bb0bffaf66aec1a923960020448fdf9fe72ad2db8217d7ab76ef920c0f",
+          "source": "user_message_in_current_chat",
+          "quote": "这 9 张新增角色母图全部通过",
+          "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+          "observedAt": "2026-11-30T12:56:08.644473+00:00",
+          "timestampEvidence": "recorded_observation_time_not_message_service_time",
+          "candidate": {
+            "path": "classic-expansion-20261129/guanyu-master-v1/master.png",
+            "sha256": "3a2a5956bb7a0385e836c1ada72660de7fba2dd00541944dfd0136a1a57608bc"
+          }
+        },
+        "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+        "animationAccepted": false,
+        "colorSpaceVerified": false,
+        "unityValidated": false
+      },
+      "originalPackageIsPreApprovalHistoricalSnapshot": true,
+      "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+      "actualFileExists": true,
+      "formalFileExists": true,
+      "generationRecordSha256": "d09e580b2aadabfa9c29ed35553d154110af4d4174251b6bb2df7a1f6d3d403c",
+      "processingRecordSha256": "2e956c87d2c1e312bebac482ebaef79d0453cb9a38f5bdeff3de3d1154be586d",
+      "sourceScale": 1,
+      "pivotNormalized": [
+        0.5,
+        0.5
+      ],
+      "actionRoot": null,
+      "originalFormalOutputPath": "delivery/characters/classic-sanguo-guanyu/master.png"
     },
     {
       "id": "master-classic-sanguo-zhangfei",
@@ -70434,7 +70570,7 @@
         "wrapSuggested": "Clamp",
         "mipmapsSuggested": false,
         "nineSliceBorderLBRTPixels": null,
-        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "basisNote": "用户已审核此确切SHA的静态母图；1254原生RGBA像素保持1:1，每边45px透明补边成1344。动作、色彩编码和Unity另验。",
         "colorSpaceVerified": false,
         "actualColorMetadata": {
           "sRGBChunkPresent": false,
@@ -70442,21 +70578,22 @@
           "colorSpaceVerified": false,
           "metadataPreservedInSource": true,
           "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
-        }
+        },
+        "sourceScale": 1
       },
       "sourceDesignPath": "classic-expansion-20261129/zhangfei-master-v1/source.png",
-      "formalOutputPath": "delivery/characters/classic-sanguo-zhangfei/master.png",
+      "formalOutputPath": "classic-expansion-20261129/zhangfei-master-v1/master.png",
       "previewPath": "classic-expansion-20261129/zhangfei-master-v1/light-dark-512.png",
       "production": "processed",
-      "artAcceptance": "in_review",
+      "artAcceptance": "accepted",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "master-classic-sanguo-zhangfei::default",
           "state": "default",
-          "outputPath": "delivery/characters/classic-sanguo-zhangfei/master.png",
+          "outputPath": "classic-expansion-20261129/zhangfei-master-v1/master.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             1344,
@@ -70464,7 +70601,7 @@
           ],
           "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403",
           "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhangfei-source-link.json",
-          "formalFileExists": false,
+          "formalFileExists": true,
           "actualOutputPath": "classic-expansion-20261129/zhangfei-master-v1/master.png",
           "mode": "RGBA",
           "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhangfei-processing.json",
@@ -70473,9 +70610,75 @@
             "classic-expansion-20261129/zhangfei-master-v1/qa.json"
           ],
           "actualFileExists": true,
-          "candidateStatus": "candidate_pending_user_review",
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "candidateStatus": "accepted_static_master_identity",
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "originalOutputPath": "delivery/characters/classic-sanguo-zhangfei/master.png",
+          "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-zhangfei.json",
+            "evidenceSha256": "3ce50f61e12d8c968d4b96fd0e478cded3512f1576956ae41f91db86c3ac96f1",
+            "source": "user_message_in_current_chat",
+            "quote": "这 9 张新增角色母图全部通过",
+            "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+            "observedAt": "2026-11-30T12:56:08.644473+00:00",
+            "timestampEvidence": "recorded_observation_time_not_message_service_time",
+            "candidate": {
+              "path": "classic-expansion-20261129/zhangfei-master-v1/master.png",
+              "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403"
+            }
+          },
+          "userVisualReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-zhangfei.json",
+            "evidenceSha256": "3ce50f61e12d8c968d4b96fd0e478cded3512f1576956ae41f91db86c3ac96f1",
+            "source": "user_message_in_current_chat",
+            "quote": "这 9 张新增角色母图全部通过",
+            "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+            "observedAt": "2026-11-30T12:56:08.644473+00:00",
+            "timestampEvidence": "recorded_observation_time_not_message_service_time",
+            "candidate": {
+              "path": "classic-expansion-20261129/zhangfei-master-v1/master.png",
+              "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403"
+            }
+          },
+          "userVisualReviewStatus": "confirmed",
+          "visualReview": {
+            "at": "2026-11-30T12:56:23.763521+00:00",
+            "scope": "static_character_master_identity_and_silhouette_only",
+            "humanReview": {
+              "status": "confirmed",
+              "reviewerType": "human_user",
+              "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-zhangfei.json",
+              "evidenceSha256": "3ce50f61e12d8c968d4b96fd0e478cded3512f1576956ae41f91db86c3ac96f1",
+              "source": "user_message_in_current_chat",
+              "quote": "这 9 张新增角色母图全部通过",
+              "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+              "observedAt": "2026-11-30T12:56:08.644473+00:00",
+              "timestampEvidence": "recorded_observation_time_not_message_service_time",
+              "candidate": {
+                "path": "classic-expansion-20261129/zhangfei-master-v1/master.png",
+                "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403"
+              }
+            },
+            "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+            "animationAccepted": false,
+            "colorSpaceVerified": false,
+            "unityValidated": false
+          },
+          "originalPackageIsPreApprovalHistoricalSnapshot": true,
+          "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+          "generationRecordSha256": "fbcb9bd40f1c0f7d6666d6f548eeac98f6d41e174fc25b76acd7048441f37e75",
+          "processingRecordSha256": "38b799258c0e0e631c8fd09260ec5530d2efed138769e3a0697988b3ac0123df",
+          "sourceScale": 1,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "actionRoot": null
         }
       ],
       "directions": [
@@ -70489,10 +70692,9 @@
         "exit"
       ],
       "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
         "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
+        "待Unity下一阶段接入验证",
+        "5动作仍需独立绘制关键帧、实测动画根点和用户速度验收"
       ],
       "plannedSourceDesignPath": "art/characters/classic-sanguo-zhangfei-master-v1.png",
       "actualReferenceInputRecord": "records/continuation-20261127/classic-master-actual-reference-inputs.json",
@@ -70514,8 +70716,76 @@
         "qa/continuation-20261127/classic-sanguo-zhangfei-master.json",
         "classic-expansion-20261129/zhangfei-master-v1/qa.json"
       ],
-      "candidateStatus": "candidate_pending_user_review",
-      "userVisualReviewPending": true
+      "candidateStatus": "accepted_static_master_identity",
+      "userVisualReviewPending": false,
+      "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-zhangfei.json",
+        "evidenceSha256": "3ce50f61e12d8c968d4b96fd0e478cded3512f1576956ae41f91db86c3ac96f1",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/zhangfei-master-v1/master.png",
+          "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403"
+        }
+      },
+      "userVisualReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-zhangfei.json",
+        "evidenceSha256": "3ce50f61e12d8c968d4b96fd0e478cded3512f1576956ae41f91db86c3ac96f1",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/zhangfei-master-v1/master.png",
+          "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403"
+        }
+      },
+      "userVisualReviewStatus": "confirmed",
+      "visualReview": {
+        "at": "2026-11-30T12:56:23.763521+00:00",
+        "scope": "static_character_master_identity_and_silhouette_only",
+        "humanReview": {
+          "status": "confirmed",
+          "reviewerType": "human_user",
+          "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-zhangfei.json",
+          "evidenceSha256": "3ce50f61e12d8c968d4b96fd0e478cded3512f1576956ae41f91db86c3ac96f1",
+          "source": "user_message_in_current_chat",
+          "quote": "这 9 张新增角色母图全部通过",
+          "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+          "observedAt": "2026-11-30T12:56:08.644473+00:00",
+          "timestampEvidence": "recorded_observation_time_not_message_service_time",
+          "candidate": {
+            "path": "classic-expansion-20261129/zhangfei-master-v1/master.png",
+            "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403"
+          }
+        },
+        "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+        "animationAccepted": false,
+        "colorSpaceVerified": false,
+        "unityValidated": false
+      },
+      "originalPackageIsPreApprovalHistoricalSnapshot": true,
+      "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+      "actualFileExists": true,
+      "formalFileExists": true,
+      "generationRecordSha256": "fbcb9bd40f1c0f7d6666d6f548eeac98f6d41e174fc25b76acd7048441f37e75",
+      "processingRecordSha256": "38b799258c0e0e631c8fd09260ec5530d2efed138769e3a0697988b3ac0123df",
+      "sourceScale": 1,
+      "pivotNormalized": [
+        0.5,
+        0.5
+      ],
+      "actionRoot": null,
+      "originalFormalOutputPath": "delivery/characters/classic-sanguo-zhangfei/master.png"
     },
     {
       "id": "master-classic-sanguo-zhugeliang",
@@ -70566,7 +70836,7 @@
         "wrapSuggested": "Clamp",
         "mipmapsSuggested": false,
         "nineSliceBorderLBRTPixels": null,
-        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "basisNote": "用户已审核此确切SHA的静态母图；1254原生RGBA像素保持1:1，每边45px透明补边成1344。动作、色彩编码和Unity另验。",
         "colorSpaceVerified": false,
         "actualColorMetadata": {
           "sRGBChunkPresent": false,
@@ -70574,21 +70844,22 @@
           "colorSpaceVerified": false,
           "metadataPreservedInSource": true,
           "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
-        }
+        },
+        "sourceScale": 1
       },
       "sourceDesignPath": "classic-expansion-20261129/zhugeliang-master-v1/source.png",
-      "formalOutputPath": "delivery/characters/classic-sanguo-zhugeliang/master.png",
+      "formalOutputPath": "classic-expansion-20261129/zhugeliang-master-v1/master.png",
       "previewPath": "classic-expansion-20261129/zhugeliang-master-v1/light-dark-512.png",
       "production": "processed",
-      "artAcceptance": "in_review",
+      "artAcceptance": "accepted",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "master-classic-sanguo-zhugeliang::default",
           "state": "default",
-          "outputPath": "delivery/characters/classic-sanguo-zhugeliang/master.png",
+          "outputPath": "classic-expansion-20261129/zhugeliang-master-v1/master.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             1344,
@@ -70596,7 +70867,7 @@
           ],
           "sha256": "ce107268f063d8761b7f3a291548f53cbf54b310de61ccab5d77fb1a3edd34f4",
           "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhugeliang-source-link.json",
-          "formalFileExists": false,
+          "formalFileExists": true,
           "actualOutputPath": "classic-expansion-20261129/zhugeliang-master-v1/master.png",
           "mode": "RGBA",
           "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhugeliang-processing.json",
@@ -70605,9 +70876,75 @@
             "classic-expansion-20261129/zhugeliang-master-v1/qa.json"
           ],
           "actualFileExists": true,
-          "candidateStatus": "candidate_pending_user_review",
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "candidateStatus": "accepted_static_master_identity",
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "originalOutputPath": "delivery/characters/classic-sanguo-zhugeliang/master.png",
+          "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-zhugeliang.json",
+            "evidenceSha256": "6eaf87d20b6b3a137ee86e1104dfba95bd9e5a9a1bad3569a375c1ea0ba60a3f",
+            "source": "user_message_in_current_chat",
+            "quote": "这 9 张新增角色母图全部通过",
+            "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+            "observedAt": "2026-11-30T12:56:08.644473+00:00",
+            "timestampEvidence": "recorded_observation_time_not_message_service_time",
+            "candidate": {
+              "path": "classic-expansion-20261129/zhugeliang-master-v1/master.png",
+              "sha256": "ce107268f063d8761b7f3a291548f53cbf54b310de61ccab5d77fb1a3edd34f4"
+            }
+          },
+          "userVisualReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-zhugeliang.json",
+            "evidenceSha256": "6eaf87d20b6b3a137ee86e1104dfba95bd9e5a9a1bad3569a375c1ea0ba60a3f",
+            "source": "user_message_in_current_chat",
+            "quote": "这 9 张新增角色母图全部通过",
+            "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+            "observedAt": "2026-11-30T12:56:08.644473+00:00",
+            "timestampEvidence": "recorded_observation_time_not_message_service_time",
+            "candidate": {
+              "path": "classic-expansion-20261129/zhugeliang-master-v1/master.png",
+              "sha256": "ce107268f063d8761b7f3a291548f53cbf54b310de61ccab5d77fb1a3edd34f4"
+            }
+          },
+          "userVisualReviewStatus": "confirmed",
+          "visualReview": {
+            "at": "2026-11-30T12:56:23.763521+00:00",
+            "scope": "static_character_master_identity_and_silhouette_only",
+            "humanReview": {
+              "status": "confirmed",
+              "reviewerType": "human_user",
+              "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-zhugeliang.json",
+              "evidenceSha256": "6eaf87d20b6b3a137ee86e1104dfba95bd9e5a9a1bad3569a375c1ea0ba60a3f",
+              "source": "user_message_in_current_chat",
+              "quote": "这 9 张新增角色母图全部通过",
+              "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+              "observedAt": "2026-11-30T12:56:08.644473+00:00",
+              "timestampEvidence": "recorded_observation_time_not_message_service_time",
+              "candidate": {
+                "path": "classic-expansion-20261129/zhugeliang-master-v1/master.png",
+                "sha256": "ce107268f063d8761b7f3a291548f53cbf54b310de61ccab5d77fb1a3edd34f4"
+              }
+            },
+            "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+            "animationAccepted": false,
+            "colorSpaceVerified": false,
+            "unityValidated": false
+          },
+          "originalPackageIsPreApprovalHistoricalSnapshot": true,
+          "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+          "generationRecordSha256": "15d46e52e756e16c01c167a53edf0ba4fd584d740d1976645f7b45d3f169559b",
+          "processingRecordSha256": "376f33c454fc8d46cf68828959f19faeda19a2a3e5fc83874fec4f93af274f73",
+          "sourceScale": 1,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "actionRoot": null
         }
       ],
       "directions": [
@@ -70621,10 +70958,9 @@
         "exit"
       ],
       "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
         "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
+        "待Unity下一阶段接入验证",
+        "5动作仍需独立绘制关键帧、实测动画根点和用户速度验收"
       ],
       "plannedSourceDesignPath": "art/characters/classic-sanguo-zhugeliang-master-v1.png",
       "actualReferenceInputRecord": "records/continuation-20261127/classic-master-actual-reference-inputs.json",
@@ -70646,8 +70982,76 @@
         "qa/continuation-20261127/classic-sanguo-zhugeliang-master.json",
         "classic-expansion-20261129/zhugeliang-master-v1/qa.json"
       ],
-      "candidateStatus": "candidate_pending_user_review",
-      "userVisualReviewPending": true
+      "candidateStatus": "accepted_static_master_identity",
+      "userVisualReviewPending": false,
+      "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-zhugeliang.json",
+        "evidenceSha256": "6eaf87d20b6b3a137ee86e1104dfba95bd9e5a9a1bad3569a375c1ea0ba60a3f",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/zhugeliang-master-v1/master.png",
+          "sha256": "ce107268f063d8761b7f3a291548f53cbf54b310de61ccab5d77fb1a3edd34f4"
+        }
+      },
+      "userVisualReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-zhugeliang.json",
+        "evidenceSha256": "6eaf87d20b6b3a137ee86e1104dfba95bd9e5a9a1bad3569a375c1ea0ba60a3f",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/zhugeliang-master-v1/master.png",
+          "sha256": "ce107268f063d8761b7f3a291548f53cbf54b310de61ccab5d77fb1a3edd34f4"
+        }
+      },
+      "userVisualReviewStatus": "confirmed",
+      "visualReview": {
+        "at": "2026-11-30T12:56:23.763521+00:00",
+        "scope": "static_character_master_identity_and_silhouette_only",
+        "humanReview": {
+          "status": "confirmed",
+          "reviewerType": "human_user",
+          "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-zhugeliang.json",
+          "evidenceSha256": "6eaf87d20b6b3a137ee86e1104dfba95bd9e5a9a1bad3569a375c1ea0ba60a3f",
+          "source": "user_message_in_current_chat",
+          "quote": "这 9 张新增角色母图全部通过",
+          "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+          "observedAt": "2026-11-30T12:56:08.644473+00:00",
+          "timestampEvidence": "recorded_observation_time_not_message_service_time",
+          "candidate": {
+            "path": "classic-expansion-20261129/zhugeliang-master-v1/master.png",
+            "sha256": "ce107268f063d8761b7f3a291548f53cbf54b310de61ccab5d77fb1a3edd34f4"
+          }
+        },
+        "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+        "animationAccepted": false,
+        "colorSpaceVerified": false,
+        "unityValidated": false
+      },
+      "originalPackageIsPreApprovalHistoricalSnapshot": true,
+      "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+      "actualFileExists": true,
+      "formalFileExists": true,
+      "generationRecordSha256": "15d46e52e756e16c01c167a53edf0ba4fd584d740d1976645f7b45d3f169559b",
+      "processingRecordSha256": "376f33c454fc8d46cf68828959f19faeda19a2a3e5fc83874fec4f93af274f73",
+      "sourceScale": 1,
+      "pivotNormalized": [
+        0.5,
+        0.5
+      ],
+      "actionRoot": null,
+      "originalFormalOutputPath": "delivery/characters/classic-sanguo-zhugeliang/master.png"
     },
     {
       "id": "master-classic-shuihu-linchong",
@@ -70698,7 +71102,7 @@
         "wrapSuggested": "Clamp",
         "mipmapsSuggested": false,
         "nineSliceBorderLBRTPixels": null,
-        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "basisNote": "用户已审核此确切SHA的静态母图；1254原生RGBA像素保持1:1，每边45px透明补边成1344。动作、色彩编码和Unity另验。",
         "colorSpaceVerified": false,
         "actualColorMetadata": {
           "sRGBChunkPresent": false,
@@ -70706,21 +71110,22 @@
           "colorSpaceVerified": false,
           "metadataPreservedInSource": true,
           "colorConversionPerformed": false
-        }
+        },
+        "sourceScale": 1
       },
       "sourceDesignPath": "classic-expansion-20261129/linchong-master-v1/source.png",
-      "formalOutputPath": "delivery/characters/classic-shuihu-linchong/master.png",
+      "formalOutputPath": "classic-expansion-20261129/linchong-master-v1/master.png",
       "previewPath": "classic-expansion-20261129/linchong-master-v1/light-dark-512.png",
       "production": "processed",
-      "artAcceptance": "in_review",
+      "artAcceptance": "accepted",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "master-classic-shuihu-linchong::default",
           "state": "default",
-          "outputPath": "delivery/characters/classic-shuihu-linchong/master.png",
+          "outputPath": "classic-expansion-20261129/linchong-master-v1/master.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             1344,
@@ -70728,7 +71133,7 @@
           ],
           "sha256": "e88c8c53dff8f118b8aff26eac510ef9fc86762cee915cf67fde610e2ee7aebf",
           "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-linchong-source-link.json",
-          "formalFileExists": false,
+          "formalFileExists": true,
           "actualOutputPath": "classic-expansion-20261129/linchong-master-v1/master.png",
           "mode": "RGBA",
           "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-linchong-processing.json",
@@ -70737,9 +71142,75 @@
             "classic-expansion-20261129/linchong-master-v1/qa.json"
           ],
           "actualFileExists": true,
-          "candidateStatus": "candidate_pending_user_review",
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "candidateStatus": "accepted_static_master_identity",
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "originalOutputPath": "delivery/characters/classic-shuihu-linchong/master.png",
+          "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-linchong.json",
+            "evidenceSha256": "4f5b46e83ee38685d248813cedd86f8b1f565b04d4239a72c570641adc42af33",
+            "source": "user_message_in_current_chat",
+            "quote": "这 9 张新增角色母图全部通过",
+            "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+            "observedAt": "2026-11-30T12:56:08.644473+00:00",
+            "timestampEvidence": "recorded_observation_time_not_message_service_time",
+            "candidate": {
+              "path": "classic-expansion-20261129/linchong-master-v1/master.png",
+              "sha256": "e88c8c53dff8f118b8aff26eac510ef9fc86762cee915cf67fde610e2ee7aebf"
+            }
+          },
+          "userVisualReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-linchong.json",
+            "evidenceSha256": "4f5b46e83ee38685d248813cedd86f8b1f565b04d4239a72c570641adc42af33",
+            "source": "user_message_in_current_chat",
+            "quote": "这 9 张新增角色母图全部通过",
+            "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+            "observedAt": "2026-11-30T12:56:08.644473+00:00",
+            "timestampEvidence": "recorded_observation_time_not_message_service_time",
+            "candidate": {
+              "path": "classic-expansion-20261129/linchong-master-v1/master.png",
+              "sha256": "e88c8c53dff8f118b8aff26eac510ef9fc86762cee915cf67fde610e2ee7aebf"
+            }
+          },
+          "userVisualReviewStatus": "confirmed",
+          "visualReview": {
+            "at": "2026-11-30T12:56:23.763521+00:00",
+            "scope": "static_character_master_identity_and_silhouette_only",
+            "humanReview": {
+              "status": "confirmed",
+              "reviewerType": "human_user",
+              "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-linchong.json",
+              "evidenceSha256": "4f5b46e83ee38685d248813cedd86f8b1f565b04d4239a72c570641adc42af33",
+              "source": "user_message_in_current_chat",
+              "quote": "这 9 张新增角色母图全部通过",
+              "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+              "observedAt": "2026-11-30T12:56:08.644473+00:00",
+              "timestampEvidence": "recorded_observation_time_not_message_service_time",
+              "candidate": {
+                "path": "classic-expansion-20261129/linchong-master-v1/master.png",
+                "sha256": "e88c8c53dff8f118b8aff26eac510ef9fc86762cee915cf67fde610e2ee7aebf"
+              }
+            },
+            "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+            "animationAccepted": false,
+            "colorSpaceVerified": false,
+            "unityValidated": false
+          },
+          "originalPackageIsPreApprovalHistoricalSnapshot": true,
+          "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+          "generationRecordSha256": "4f5c68c0d1a379bc5089a36551fe0686932bd600cecc3b65d67543083b753998",
+          "processingRecordSha256": "e33c572409e6552abd5fd19d0dc82c94f68ae08bffce621ad16820abf8154724",
+          "sourceScale": 1,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "actionRoot": null
         }
       ],
       "directions": [
@@ -70753,10 +71224,9 @@
         "exit"
       ],
       "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
         "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
+        "待Unity下一阶段接入验证",
+        "5动作仍需独立绘制关键帧、实测动画根点和用户速度验收"
       ],
       "plannedSourceDesignPath": "art/characters/classic-shuihu-linchong-master-v1.png",
       "actualReferenceInputRecord": "records/continuation-20261127/classic-master-actual-reference-inputs.json",
@@ -70778,8 +71248,76 @@
         "qa/continuation-20261127/classic-shuihu-linchong-master.json",
         "classic-expansion-20261129/linchong-master-v1/qa.json"
       ],
-      "candidateStatus": "candidate_pending_user_review",
-      "userVisualReviewPending": true
+      "candidateStatus": "accepted_static_master_identity",
+      "userVisualReviewPending": false,
+      "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-linchong.json",
+        "evidenceSha256": "4f5b46e83ee38685d248813cedd86f8b1f565b04d4239a72c570641adc42af33",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/linchong-master-v1/master.png",
+          "sha256": "e88c8c53dff8f118b8aff26eac510ef9fc86762cee915cf67fde610e2ee7aebf"
+        }
+      },
+      "userVisualReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-linchong.json",
+        "evidenceSha256": "4f5b46e83ee38685d248813cedd86f8b1f565b04d4239a72c570641adc42af33",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/linchong-master-v1/master.png",
+          "sha256": "e88c8c53dff8f118b8aff26eac510ef9fc86762cee915cf67fde610e2ee7aebf"
+        }
+      },
+      "userVisualReviewStatus": "confirmed",
+      "visualReview": {
+        "at": "2026-11-30T12:56:23.763521+00:00",
+        "scope": "static_character_master_identity_and_silhouette_only",
+        "humanReview": {
+          "status": "confirmed",
+          "reviewerType": "human_user",
+          "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-linchong.json",
+          "evidenceSha256": "4f5b46e83ee38685d248813cedd86f8b1f565b04d4239a72c570641adc42af33",
+          "source": "user_message_in_current_chat",
+          "quote": "这 9 张新增角色母图全部通过",
+          "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+          "observedAt": "2026-11-30T12:56:08.644473+00:00",
+          "timestampEvidence": "recorded_observation_time_not_message_service_time",
+          "candidate": {
+            "path": "classic-expansion-20261129/linchong-master-v1/master.png",
+            "sha256": "e88c8c53dff8f118b8aff26eac510ef9fc86762cee915cf67fde610e2ee7aebf"
+          }
+        },
+        "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+        "animationAccepted": false,
+        "colorSpaceVerified": false,
+        "unityValidated": false
+      },
+      "originalPackageIsPreApprovalHistoricalSnapshot": true,
+      "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+      "actualFileExists": true,
+      "formalFileExists": true,
+      "generationRecordSha256": "4f5c68c0d1a379bc5089a36551fe0686932bd600cecc3b65d67543083b753998",
+      "processingRecordSha256": "e33c572409e6552abd5fd19d0dc82c94f68ae08bffce621ad16820abf8154724",
+      "sourceScale": 1,
+      "pivotNormalized": [
+        0.5,
+        0.5
+      ],
+      "actionRoot": null,
+      "originalFormalOutputPath": "delivery/characters/classic-shuihu-linchong/master.png"
     },
     {
       "id": "master-classic-shuihu-wusong",
@@ -70830,7 +71368,7 @@
         "wrapSuggested": "Clamp",
         "mipmapsSuggested": false,
         "nineSliceBorderLBRTPixels": null,
-        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "basisNote": "用户已审核此确切SHA的静态母图；1254原生RGBA像素保持1:1，每边45px透明补边成1344。动作、色彩编码和Unity另验。",
         "colorSpaceVerified": false,
         "actualColorMetadata": {
           "sRGBChunkPresent": false,
@@ -70838,21 +71376,22 @@
           "colorSpaceVerified": false,
           "metadataPreservedInSource": true,
           "colorConversionPerformed": false
-        }
+        },
+        "sourceScale": 1
       },
       "sourceDesignPath": "classic-expansion-20261129/wusong-master-v1/source.png",
-      "formalOutputPath": "delivery/characters/classic-shuihu-wusong/master.png",
+      "formalOutputPath": "classic-expansion-20261129/wusong-master-v1/master.png",
       "previewPath": "classic-expansion-20261129/wusong-master-v1/light-dark-512.png",
       "production": "processed",
-      "artAcceptance": "in_review",
+      "artAcceptance": "accepted",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "master-classic-shuihu-wusong::default",
           "state": "default",
-          "outputPath": "delivery/characters/classic-shuihu-wusong/master.png",
+          "outputPath": "classic-expansion-20261129/wusong-master-v1/master.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             1344,
@@ -70860,7 +71399,7 @@
           ],
           "sha256": "bbdaf45487e90c26dbf2650168796f02a3397c31e17cb73f656c22acef1dd091",
           "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-wusong-source-link.json",
-          "formalFileExists": false,
+          "formalFileExists": true,
           "actualOutputPath": "classic-expansion-20261129/wusong-master-v1/master.png",
           "mode": "RGBA",
           "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-wusong-processing.json",
@@ -70869,9 +71408,75 @@
             "classic-expansion-20261129/wusong-master-v1/qa.json"
           ],
           "actualFileExists": true,
-          "candidateStatus": "candidate_pending_user_review",
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "candidateStatus": "accepted_static_master_identity",
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "originalOutputPath": "delivery/characters/classic-shuihu-wusong/master.png",
+          "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-wusong.json",
+            "evidenceSha256": "1f51237bc7434f62281da4ca76e6cd8ccf1ea316a5aa1f809b9cd627b9d91051",
+            "source": "user_message_in_current_chat",
+            "quote": "这 9 张新增角色母图全部通过",
+            "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+            "observedAt": "2026-11-30T12:56:08.644473+00:00",
+            "timestampEvidence": "recorded_observation_time_not_message_service_time",
+            "candidate": {
+              "path": "classic-expansion-20261129/wusong-master-v1/master.png",
+              "sha256": "bbdaf45487e90c26dbf2650168796f02a3397c31e17cb73f656c22acef1dd091"
+            }
+          },
+          "userVisualReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-wusong.json",
+            "evidenceSha256": "1f51237bc7434f62281da4ca76e6cd8ccf1ea316a5aa1f809b9cd627b9d91051",
+            "source": "user_message_in_current_chat",
+            "quote": "这 9 张新增角色母图全部通过",
+            "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+            "observedAt": "2026-11-30T12:56:08.644473+00:00",
+            "timestampEvidence": "recorded_observation_time_not_message_service_time",
+            "candidate": {
+              "path": "classic-expansion-20261129/wusong-master-v1/master.png",
+              "sha256": "bbdaf45487e90c26dbf2650168796f02a3397c31e17cb73f656c22acef1dd091"
+            }
+          },
+          "userVisualReviewStatus": "confirmed",
+          "visualReview": {
+            "at": "2026-11-30T12:56:23.763521+00:00",
+            "scope": "static_character_master_identity_and_silhouette_only",
+            "humanReview": {
+              "status": "confirmed",
+              "reviewerType": "human_user",
+              "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-wusong.json",
+              "evidenceSha256": "1f51237bc7434f62281da4ca76e6cd8ccf1ea316a5aa1f809b9cd627b9d91051",
+              "source": "user_message_in_current_chat",
+              "quote": "这 9 张新增角色母图全部通过",
+              "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+              "observedAt": "2026-11-30T12:56:08.644473+00:00",
+              "timestampEvidence": "recorded_observation_time_not_message_service_time",
+              "candidate": {
+                "path": "classic-expansion-20261129/wusong-master-v1/master.png",
+                "sha256": "bbdaf45487e90c26dbf2650168796f02a3397c31e17cb73f656c22acef1dd091"
+              }
+            },
+            "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+            "animationAccepted": false,
+            "colorSpaceVerified": false,
+            "unityValidated": false
+          },
+          "originalPackageIsPreApprovalHistoricalSnapshot": true,
+          "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+          "generationRecordSha256": "2fe23d38a25061d35708ff5a52aa588ae706c74520f700133512b9d953c739fd",
+          "processingRecordSha256": "14879cc4e6220c24d1ac2f180c5f61795855837072554a4aec4f6e0df6a7870a",
+          "sourceScale": 1,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "actionRoot": null
         }
       ],
       "directions": [
@@ -70885,10 +71490,9 @@
         "exit"
       ],
       "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
         "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
+        "待Unity下一阶段接入验证",
+        "5动作仍需独立绘制关键帧、实测动画根点和用户速度验收"
       ],
       "plannedSourceDesignPath": "art/characters/classic-shuihu-wusong-master-v1.png",
       "actualReferenceInputRecord": "records/continuation-20261127/classic-master-actual-reference-inputs.json",
@@ -70910,8 +71514,76 @@
         "qa/continuation-20261127/classic-shuihu-wusong-master.json",
         "classic-expansion-20261129/wusong-master-v1/qa.json"
       ],
-      "candidateStatus": "candidate_pending_user_review",
-      "userVisualReviewPending": true
+      "candidateStatus": "accepted_static_master_identity",
+      "userVisualReviewPending": false,
+      "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-wusong.json",
+        "evidenceSha256": "1f51237bc7434f62281da4ca76e6cd8ccf1ea316a5aa1f809b9cd627b9d91051",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/wusong-master-v1/master.png",
+          "sha256": "bbdaf45487e90c26dbf2650168796f02a3397c31e17cb73f656c22acef1dd091"
+        }
+      },
+      "userVisualReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-wusong.json",
+        "evidenceSha256": "1f51237bc7434f62281da4ca76e6cd8ccf1ea316a5aa1f809b9cd627b9d91051",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/wusong-master-v1/master.png",
+          "sha256": "bbdaf45487e90c26dbf2650168796f02a3397c31e17cb73f656c22acef1dd091"
+        }
+      },
+      "userVisualReviewStatus": "confirmed",
+      "visualReview": {
+        "at": "2026-11-30T12:56:23.763521+00:00",
+        "scope": "static_character_master_identity_and_silhouette_only",
+        "humanReview": {
+          "status": "confirmed",
+          "reviewerType": "human_user",
+          "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-wusong.json",
+          "evidenceSha256": "1f51237bc7434f62281da4ca76e6cd8ccf1ea316a5aa1f809b9cd627b9d91051",
+          "source": "user_message_in_current_chat",
+          "quote": "这 9 张新增角色母图全部通过",
+          "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+          "observedAt": "2026-11-30T12:56:08.644473+00:00",
+          "timestampEvidence": "recorded_observation_time_not_message_service_time",
+          "candidate": {
+            "path": "classic-expansion-20261129/wusong-master-v1/master.png",
+            "sha256": "bbdaf45487e90c26dbf2650168796f02a3397c31e17cb73f656c22acef1dd091"
+          }
+        },
+        "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+        "animationAccepted": false,
+        "colorSpaceVerified": false,
+        "unityValidated": false
+      },
+      "originalPackageIsPreApprovalHistoricalSnapshot": true,
+      "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+      "actualFileExists": true,
+      "formalFileExists": true,
+      "generationRecordSha256": "2fe23d38a25061d35708ff5a52aa588ae706c74520f700133512b9d953c739fd",
+      "processingRecordSha256": "14879cc4e6220c24d1ac2f180c5f61795855837072554a4aec4f6e0df6a7870a",
+      "sourceScale": 1,
+      "pivotNormalized": [
+        0.5,
+        0.5
+      ],
+      "actionRoot": null,
+      "originalFormalOutputPath": "delivery/characters/classic-shuihu-wusong/master.png"
     },
     {
       "id": "master-classic-shuihu-luzhishen",
@@ -70962,7 +71634,7 @@
         "wrapSuggested": "Clamp",
         "mipmapsSuggested": false,
         "nineSliceBorderLBRTPixels": null,
-        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "basisNote": "用户已审核此确切SHA的静态母图；1254原生RGBA像素保持1:1，每边45px透明补边成1344。动作、色彩编码和Unity另验。",
         "colorSpaceVerified": false,
         "actualColorMetadata": {
           "sRGBChunkPresent": false,
@@ -70970,21 +71642,22 @@
           "colorSpaceVerified": false,
           "metadataPreservedInSource": true,
           "colorConversionPerformed": false
-        }
+        },
+        "sourceScale": 1
       },
       "sourceDesignPath": "classic-expansion-20261129/luzhishen-master-v1/source.png",
-      "formalOutputPath": "delivery/characters/classic-shuihu-luzhishen/master.png",
+      "formalOutputPath": "classic-expansion-20261129/luzhishen-master-v1/master.png",
       "previewPath": "classic-expansion-20261129/luzhishen-master-v1/light-dark-512.png",
       "production": "processed",
-      "artAcceptance": "in_review",
+      "artAcceptance": "accepted",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "master-classic-shuihu-luzhishen::default",
           "state": "default",
-          "outputPath": "delivery/characters/classic-shuihu-luzhishen/master.png",
+          "outputPath": "classic-expansion-20261129/luzhishen-master-v1/master.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             1344,
@@ -70992,7 +71665,7 @@
           ],
           "sha256": "d1a13a758b90bb5222bb24728b60b389ad9d58f6128a6a00cae29b169c6672a9",
           "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-luzhishen-source-link.json",
-          "formalFileExists": false,
+          "formalFileExists": true,
           "actualOutputPath": "classic-expansion-20261129/luzhishen-master-v1/master.png",
           "mode": "RGBA",
           "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-luzhishen-processing.json",
@@ -71001,9 +71674,75 @@
             "classic-expansion-20261129/luzhishen-master-v1/qa.json"
           ],
           "actualFileExists": true,
-          "candidateStatus": "candidate_pending_user_review",
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "candidateStatus": "accepted_static_master_identity",
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "originalOutputPath": "delivery/characters/classic-shuihu-luzhishen/master.png",
+          "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-luzhishen.json",
+            "evidenceSha256": "046b1d22e487e742a739105c0a5fbd6aeaee5092a8c05ebd8b957456b101aa66",
+            "source": "user_message_in_current_chat",
+            "quote": "这 9 张新增角色母图全部通过",
+            "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+            "observedAt": "2026-11-30T12:56:08.644473+00:00",
+            "timestampEvidence": "recorded_observation_time_not_message_service_time",
+            "candidate": {
+              "path": "classic-expansion-20261129/luzhishen-master-v1/master.png",
+              "sha256": "d1a13a758b90bb5222bb24728b60b389ad9d58f6128a6a00cae29b169c6672a9"
+            }
+          },
+          "userVisualReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-luzhishen.json",
+            "evidenceSha256": "046b1d22e487e742a739105c0a5fbd6aeaee5092a8c05ebd8b957456b101aa66",
+            "source": "user_message_in_current_chat",
+            "quote": "这 9 张新增角色母图全部通过",
+            "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+            "observedAt": "2026-11-30T12:56:08.644473+00:00",
+            "timestampEvidence": "recorded_observation_time_not_message_service_time",
+            "candidate": {
+              "path": "classic-expansion-20261129/luzhishen-master-v1/master.png",
+              "sha256": "d1a13a758b90bb5222bb24728b60b389ad9d58f6128a6a00cae29b169c6672a9"
+            }
+          },
+          "userVisualReviewStatus": "confirmed",
+          "visualReview": {
+            "at": "2026-11-30T12:56:23.763521+00:00",
+            "scope": "static_character_master_identity_and_silhouette_only",
+            "humanReview": {
+              "status": "confirmed",
+              "reviewerType": "human_user",
+              "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-luzhishen.json",
+              "evidenceSha256": "046b1d22e487e742a739105c0a5fbd6aeaee5092a8c05ebd8b957456b101aa66",
+              "source": "user_message_in_current_chat",
+              "quote": "这 9 张新增角色母图全部通过",
+              "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+              "observedAt": "2026-11-30T12:56:08.644473+00:00",
+              "timestampEvidence": "recorded_observation_time_not_message_service_time",
+              "candidate": {
+                "path": "classic-expansion-20261129/luzhishen-master-v1/master.png",
+                "sha256": "d1a13a758b90bb5222bb24728b60b389ad9d58f6128a6a00cae29b169c6672a9"
+              }
+            },
+            "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+            "animationAccepted": false,
+            "colorSpaceVerified": false,
+            "unityValidated": false
+          },
+          "originalPackageIsPreApprovalHistoricalSnapshot": true,
+          "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+          "generationRecordSha256": "4cf6ddbe21944f08597fe4b5fc232d8e22d768c912479a3d5b2e0ab482353bab",
+          "processingRecordSha256": "3ada277cfb587e2d829fdeb450e4c0ea71ed6060ce8221ab506d1bd24de749db",
+          "sourceScale": 1,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "actionRoot": null
         }
       ],
       "directions": [
@@ -71017,10 +71756,9 @@
         "exit"
       ],
       "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
         "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
+        "待Unity下一阶段接入验证",
+        "5动作仍需独立绘制关键帧、实测动画根点和用户速度验收"
       ],
       "plannedSourceDesignPath": "art/characters/classic-shuihu-luzhishen-master-v1.png",
       "actualReferenceInputRecord": "records/continuation-20261127/classic-master-actual-reference-inputs.json",
@@ -71042,8 +71780,76 @@
         "qa/continuation-20261127/classic-shuihu-luzhishen-master.json",
         "classic-expansion-20261129/luzhishen-master-v1/qa.json"
       ],
-      "candidateStatus": "candidate_pending_user_review",
-      "userVisualReviewPending": true
+      "candidateStatus": "accepted_static_master_identity",
+      "userVisualReviewPending": false,
+      "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-luzhishen.json",
+        "evidenceSha256": "046b1d22e487e742a739105c0a5fbd6aeaee5092a8c05ebd8b957456b101aa66",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/luzhishen-master-v1/master.png",
+          "sha256": "d1a13a758b90bb5222bb24728b60b389ad9d58f6128a6a00cae29b169c6672a9"
+        }
+      },
+      "userVisualReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-luzhishen.json",
+        "evidenceSha256": "046b1d22e487e742a739105c0a5fbd6aeaee5092a8c05ebd8b957456b101aa66",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/luzhishen-master-v1/master.png",
+          "sha256": "d1a13a758b90bb5222bb24728b60b389ad9d58f6128a6a00cae29b169c6672a9"
+        }
+      },
+      "userVisualReviewStatus": "confirmed",
+      "visualReview": {
+        "at": "2026-11-30T12:56:23.763521+00:00",
+        "scope": "static_character_master_identity_and_silhouette_only",
+        "humanReview": {
+          "status": "confirmed",
+          "reviewerType": "human_user",
+          "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-luzhishen.json",
+          "evidenceSha256": "046b1d22e487e742a739105c0a5fbd6aeaee5092a8c05ebd8b957456b101aa66",
+          "source": "user_message_in_current_chat",
+          "quote": "这 9 张新增角色母图全部通过",
+          "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+          "observedAt": "2026-11-30T12:56:08.644473+00:00",
+          "timestampEvidence": "recorded_observation_time_not_message_service_time",
+          "candidate": {
+            "path": "classic-expansion-20261129/luzhishen-master-v1/master.png",
+            "sha256": "d1a13a758b90bb5222bb24728b60b389ad9d58f6128a6a00cae29b169c6672a9"
+          }
+        },
+        "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+        "animationAccepted": false,
+        "colorSpaceVerified": false,
+        "unityValidated": false
+      },
+      "originalPackageIsPreApprovalHistoricalSnapshot": true,
+      "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+      "actualFileExists": true,
+      "formalFileExists": true,
+      "generationRecordSha256": "4cf6ddbe21944f08597fe4b5fc232d8e22d768c912479a3d5b2e0ab482353bab",
+      "processingRecordSha256": "3ada277cfb587e2d829fdeb450e4c0ea71ed6060ce8221ab506d1bd24de749db",
+      "sourceScale": 1,
+      "pivotNormalized": [
+        0.5,
+        0.5
+      ],
+      "actionRoot": null,
+      "originalFormalOutputPath": "delivery/characters/classic-shuihu-luzhishen/master.png"
     },
     {
       "id": "master-classic-xiyou-sunwukong",
@@ -71094,7 +71900,7 @@
         "wrapSuggested": "Clamp",
         "mipmapsSuggested": false,
         "nineSliceBorderLBRTPixels": null,
-        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "basisNote": "用户已审核此确切SHA的静态母图；1254原生RGBA像素保持1:1，每边45px透明补边成1344。动作、色彩编码和Unity另验。",
         "colorSpaceVerified": false,
         "actualColorMetadata": {
           "sRGBChunkPresent": false,
@@ -71102,21 +71908,22 @@
           "colorSpaceVerified": false,
           "metadataPreservedInSource": true,
           "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
-        }
+        },
+        "sourceScale": 1
       },
       "sourceDesignPath": "classic-expansion-20261129/sunwukong-master-v1/source.png",
-      "formalOutputPath": "delivery/characters/classic-xiyou-sunwukong/master.png",
+      "formalOutputPath": "classic-expansion-20261129/sunwukong-master-v1/master.png",
       "previewPath": "classic-expansion-20261129/sunwukong-master-v1/light-dark-512.png",
       "production": "processed",
-      "artAcceptance": "in_review",
+      "artAcceptance": "accepted",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "master-classic-xiyou-sunwukong::default",
           "state": "default",
-          "outputPath": "delivery/characters/classic-xiyou-sunwukong/master.png",
+          "outputPath": "classic-expansion-20261129/sunwukong-master-v1/master.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             1344,
@@ -71124,7 +71931,7 @@
           ],
           "sha256": "46da1647e507694db863140be42c19bdd11e1d93f907a7ca1efdfccae17ac5be",
           "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-sunwukong-source-link.json",
-          "formalFileExists": false,
+          "formalFileExists": true,
           "actualOutputPath": "classic-expansion-20261129/sunwukong-master-v1/master.png",
           "mode": "RGBA",
           "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-sunwukong-processing.json",
@@ -71133,9 +71940,75 @@
             "classic-expansion-20261129/sunwukong-master-v1/qa.json"
           ],
           "actualFileExists": true,
-          "candidateStatus": "candidate_pending_user_review",
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "candidateStatus": "accepted_static_master_identity",
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "originalOutputPath": "delivery/characters/classic-xiyou-sunwukong/master.png",
+          "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-sunwukong.json",
+            "evidenceSha256": "c0f836ff645608833e86bc59ccb90cf85f9ef0e426c90ca442c1d8fc5725baeb",
+            "source": "user_message_in_current_chat",
+            "quote": "这 9 张新增角色母图全部通过",
+            "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+            "observedAt": "2026-11-30T12:56:08.644473+00:00",
+            "timestampEvidence": "recorded_observation_time_not_message_service_time",
+            "candidate": {
+              "path": "classic-expansion-20261129/sunwukong-master-v1/master.png",
+              "sha256": "46da1647e507694db863140be42c19bdd11e1d93f907a7ca1efdfccae17ac5be"
+            }
+          },
+          "userVisualReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-sunwukong.json",
+            "evidenceSha256": "c0f836ff645608833e86bc59ccb90cf85f9ef0e426c90ca442c1d8fc5725baeb",
+            "source": "user_message_in_current_chat",
+            "quote": "这 9 张新增角色母图全部通过",
+            "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+            "observedAt": "2026-11-30T12:56:08.644473+00:00",
+            "timestampEvidence": "recorded_observation_time_not_message_service_time",
+            "candidate": {
+              "path": "classic-expansion-20261129/sunwukong-master-v1/master.png",
+              "sha256": "46da1647e507694db863140be42c19bdd11e1d93f907a7ca1efdfccae17ac5be"
+            }
+          },
+          "userVisualReviewStatus": "confirmed",
+          "visualReview": {
+            "at": "2026-11-30T12:56:23.763521+00:00",
+            "scope": "static_character_master_identity_and_silhouette_only",
+            "humanReview": {
+              "status": "confirmed",
+              "reviewerType": "human_user",
+              "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-sunwukong.json",
+              "evidenceSha256": "c0f836ff645608833e86bc59ccb90cf85f9ef0e426c90ca442c1d8fc5725baeb",
+              "source": "user_message_in_current_chat",
+              "quote": "这 9 张新增角色母图全部通过",
+              "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+              "observedAt": "2026-11-30T12:56:08.644473+00:00",
+              "timestampEvidence": "recorded_observation_time_not_message_service_time",
+              "candidate": {
+                "path": "classic-expansion-20261129/sunwukong-master-v1/master.png",
+                "sha256": "46da1647e507694db863140be42c19bdd11e1d93f907a7ca1efdfccae17ac5be"
+              }
+            },
+            "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+            "animationAccepted": false,
+            "colorSpaceVerified": false,
+            "unityValidated": false
+          },
+          "originalPackageIsPreApprovalHistoricalSnapshot": true,
+          "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+          "generationRecordSha256": "e299f670b2a1434ab5801628d766737f88cf33c09222cab9b68ae0d23d091014",
+          "processingRecordSha256": "c0d08676626a7be6e120d7bac548013b79252d894f5c2e731d9cf5da01f8f022",
+          "sourceScale": 1,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "actionRoot": null
         }
       ],
       "directions": [
@@ -71149,10 +72022,9 @@
         "exit"
       ],
       "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
         "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
+        "待Unity下一阶段接入验证",
+        "5动作仍需独立绘制关键帧、实测动画根点和用户速度验收"
       ],
       "plannedSourceDesignPath": "art/characters/classic-xiyou-sunwukong-master-v1.png",
       "actualReferenceInputRecord": "records/continuation-20261127/classic-master-actual-reference-inputs.json",
@@ -71174,8 +72046,76 @@
         "qa/continuation-20261127/classic-xiyou-sunwukong-master.json",
         "classic-expansion-20261129/sunwukong-master-v1/qa.json"
       ],
-      "candidateStatus": "candidate_pending_user_review",
-      "userVisualReviewPending": true
+      "candidateStatus": "accepted_static_master_identity",
+      "userVisualReviewPending": false,
+      "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-sunwukong.json",
+        "evidenceSha256": "c0f836ff645608833e86bc59ccb90cf85f9ef0e426c90ca442c1d8fc5725baeb",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/sunwukong-master-v1/master.png",
+          "sha256": "46da1647e507694db863140be42c19bdd11e1d93f907a7ca1efdfccae17ac5be"
+        }
+      },
+      "userVisualReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-sunwukong.json",
+        "evidenceSha256": "c0f836ff645608833e86bc59ccb90cf85f9ef0e426c90ca442c1d8fc5725baeb",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/sunwukong-master-v1/master.png",
+          "sha256": "46da1647e507694db863140be42c19bdd11e1d93f907a7ca1efdfccae17ac5be"
+        }
+      },
+      "userVisualReviewStatus": "confirmed",
+      "visualReview": {
+        "at": "2026-11-30T12:56:23.763521+00:00",
+        "scope": "static_character_master_identity_and_silhouette_only",
+        "humanReview": {
+          "status": "confirmed",
+          "reviewerType": "human_user",
+          "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-sunwukong.json",
+          "evidenceSha256": "c0f836ff645608833e86bc59ccb90cf85f9ef0e426c90ca442c1d8fc5725baeb",
+          "source": "user_message_in_current_chat",
+          "quote": "这 9 张新增角色母图全部通过",
+          "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+          "observedAt": "2026-11-30T12:56:08.644473+00:00",
+          "timestampEvidence": "recorded_observation_time_not_message_service_time",
+          "candidate": {
+            "path": "classic-expansion-20261129/sunwukong-master-v1/master.png",
+            "sha256": "46da1647e507694db863140be42c19bdd11e1d93f907a7ca1efdfccae17ac5be"
+          }
+        },
+        "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+        "animationAccepted": false,
+        "colorSpaceVerified": false,
+        "unityValidated": false
+      },
+      "originalPackageIsPreApprovalHistoricalSnapshot": true,
+      "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+      "actualFileExists": true,
+      "formalFileExists": true,
+      "generationRecordSha256": "e299f670b2a1434ab5801628d766737f88cf33c09222cab9b68ae0d23d091014",
+      "processingRecordSha256": "c0d08676626a7be6e120d7bac548013b79252d894f5c2e731d9cf5da01f8f022",
+      "sourceScale": 1,
+      "pivotNormalized": [
+        0.5,
+        0.5
+      ],
+      "actionRoot": null,
+      "originalFormalOutputPath": "delivery/characters/classic-xiyou-sunwukong/master.png"
     },
     {
       "id": "master-classic-xiyou-zhubajie",
@@ -71226,7 +72166,7 @@
         "wrapSuggested": "Clamp",
         "mipmapsSuggested": false,
         "nineSliceBorderLBRTPixels": null,
-        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "basisNote": "用户已审核此确切SHA的静态母图；1254原生RGBA像素保持1:1，每边45px透明补边成1344。动作、色彩编码和Unity另验。",
         "colorSpaceVerified": false,
         "actualColorMetadata": {
           "sRGBChunkPresent": false,
@@ -71234,21 +72174,22 @@
           "colorSpaceVerified": false,
           "metadataPreservedInSource": true,
           "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
-        }
+        },
+        "sourceScale": 1
       },
       "sourceDesignPath": "classic-expansion-20261129/zhubajie-master-v1/source.png",
-      "formalOutputPath": "delivery/characters/classic-xiyou-zhubajie/master.png",
+      "formalOutputPath": "classic-expansion-20261129/zhubajie-master-v1/master.png",
       "previewPath": "classic-expansion-20261129/zhubajie-master-v1/light-dark-512.png",
       "production": "processed",
-      "artAcceptance": "in_review",
+      "artAcceptance": "accepted",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "master-classic-xiyou-zhubajie::default",
           "state": "default",
-          "outputPath": "delivery/characters/classic-xiyou-zhubajie/master.png",
+          "outputPath": "classic-expansion-20261129/zhubajie-master-v1/master.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             1344,
@@ -71256,7 +72197,7 @@
           ],
           "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40",
           "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-source-link.json",
-          "formalFileExists": false,
+          "formalFileExists": true,
           "actualOutputPath": "classic-expansion-20261129/zhubajie-master-v1/master.png",
           "mode": "RGBA",
           "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-processing.json",
@@ -71265,9 +72206,75 @@
             "classic-expansion-20261129/zhubajie-master-v1/qa.json"
           ],
           "actualFileExists": true,
-          "candidateStatus": "candidate_pending_user_review",
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "candidateStatus": "accepted_static_master_identity",
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "originalOutputPath": "delivery/characters/classic-xiyou-zhubajie/master.png",
+          "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
+            "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
+            "source": "user_message_in_current_chat",
+            "quote": "这 9 张新增角色母图全部通过",
+            "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+            "observedAt": "2026-11-30T12:56:08.644473+00:00",
+            "timestampEvidence": "recorded_observation_time_not_message_service_time",
+            "candidate": {
+              "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+              "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+            }
+          },
+          "userVisualReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
+            "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
+            "source": "user_message_in_current_chat",
+            "quote": "这 9 张新增角色母图全部通过",
+            "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+            "observedAt": "2026-11-30T12:56:08.644473+00:00",
+            "timestampEvidence": "recorded_observation_time_not_message_service_time",
+            "candidate": {
+              "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+              "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+            }
+          },
+          "userVisualReviewStatus": "confirmed",
+          "visualReview": {
+            "at": "2026-11-30T12:56:23.763521+00:00",
+            "scope": "static_character_master_identity_and_silhouette_only",
+            "humanReview": {
+              "status": "confirmed",
+              "reviewerType": "human_user",
+              "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
+              "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
+              "source": "user_message_in_current_chat",
+              "quote": "这 9 张新增角色母图全部通过",
+              "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+              "observedAt": "2026-11-30T12:56:08.644473+00:00",
+              "timestampEvidence": "recorded_observation_time_not_message_service_time",
+              "candidate": {
+                "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+                "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+              }
+            },
+            "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+            "animationAccepted": false,
+            "colorSpaceVerified": false,
+            "unityValidated": false
+          },
+          "originalPackageIsPreApprovalHistoricalSnapshot": true,
+          "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+          "generationRecordSha256": "05d02942845194ddd8e9a76fb75744ad862e8269d4005226b363f993bad10915",
+          "processingRecordSha256": "b529342b1400197dafb425cd2b57909b082494cfd91c30bd254455651b54f41f",
+          "sourceScale": 1,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "actionRoot": null
         }
       ],
       "directions": [
@@ -71281,10 +72288,9 @@
         "exit"
       ],
       "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
         "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
+        "待Unity下一阶段接入验证",
+        "5动作仍需独立绘制关键帧、实测动画根点和用户速度验收"
       ],
       "plannedSourceDesignPath": "art/characters/classic-xiyou-zhubajie-master-v1.png",
       "actualReferenceInputRecord": "records/continuation-20261127/classic-master-actual-reference-inputs.json",
@@ -71306,8 +72312,76 @@
         "qa/continuation-20261127/classic-xiyou-zhubajie-master.json",
         "classic-expansion-20261129/zhubajie-master-v1/qa.json"
       ],
-      "candidateStatus": "candidate_pending_user_review",
-      "userVisualReviewPending": true
+      "candidateStatus": "accepted_static_master_identity",
+      "userVisualReviewPending": false,
+      "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
+        "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+          "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+        }
+      },
+      "userVisualReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
+        "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+          "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+        }
+      },
+      "userVisualReviewStatus": "confirmed",
+      "visualReview": {
+        "at": "2026-11-30T12:56:23.763521+00:00",
+        "scope": "static_character_master_identity_and_silhouette_only",
+        "humanReview": {
+          "status": "confirmed",
+          "reviewerType": "human_user",
+          "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
+          "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
+          "source": "user_message_in_current_chat",
+          "quote": "这 9 张新增角色母图全部通过",
+          "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+          "observedAt": "2026-11-30T12:56:08.644473+00:00",
+          "timestampEvidence": "recorded_observation_time_not_message_service_time",
+          "candidate": {
+            "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+            "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+          }
+        },
+        "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+        "animationAccepted": false,
+        "colorSpaceVerified": false,
+        "unityValidated": false
+      },
+      "originalPackageIsPreApprovalHistoricalSnapshot": true,
+      "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+      "actualFileExists": true,
+      "formalFileExists": true,
+      "generationRecordSha256": "05d02942845194ddd8e9a76fb75744ad862e8269d4005226b363f993bad10915",
+      "processingRecordSha256": "b529342b1400197dafb425cd2b57909b082494cfd91c30bd254455651b54f41f",
+      "sourceScale": 1,
+      "pivotNormalized": [
+        0.5,
+        0.5
+      ],
+      "actionRoot": null,
+      "originalFormalOutputPath": "delivery/characters/classic-xiyou-zhubajie/master.png"
     },
     {
       "id": "master-classic-xiyou-tangsanzang",
@@ -71358,7 +72432,7 @@
         "wrapSuggested": "Clamp",
         "mipmapsSuggested": false,
         "nineSliceBorderLBRTPixels": null,
-        "basisNote": "延续既有完整母图规格建议；实际原生尺寸、脚面/锚点和正式尺寸生成后记录，不预填实测值。",
+        "basisNote": "用户已审核此确切SHA的静态母图；1254原生RGBA像素保持1:1，每边45px透明补边成1344。动作、色彩编码和Unity另验。",
         "colorSpaceVerified": false,
         "actualColorMetadata": {
           "sRGBChunkPresent": false,
@@ -71366,21 +72440,22 @@
           "colorSpaceVerified": false,
           "metadataPreservedInSource": true,
           "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
-        }
+        },
+        "sourceScale": 1
       },
       "sourceDesignPath": "classic-expansion-20261129/tangsanzang-master-v1/source.png",
-      "formalOutputPath": "delivery/characters/classic-xiyou-tangsanzang/master.png",
+      "formalOutputPath": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
       "previewPath": "classic-expansion-20261129/tangsanzang-master-v1/light-dark-512.png",
       "production": "processed",
-      "artAcceptance": "in_review",
+      "artAcceptance": "accepted",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "master-classic-xiyou-tangsanzang::default",
           "state": "default",
-          "outputPath": "delivery/characters/classic-xiyou-tangsanzang/master.png",
+          "outputPath": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
           "production": "processed",
-          "artAcceptance": "in_review",
+          "artAcceptance": "accepted",
           "unityValidation": "not_started",
           "actualCanvas": [
             1344,
@@ -71388,7 +72463,7 @@
           ],
           "sha256": "0b944a82e0c1d7658d5c4c873d084f69bd774d1d9630d2f01070d2ad04ab72df",
           "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-tangsanzang-source-link.json",
-          "formalFileExists": false,
+          "formalFileExists": true,
           "actualOutputPath": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
           "mode": "RGBA",
           "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-tangsanzang-processing.json",
@@ -71397,9 +72472,75 @@
             "classic-expansion-20261129/tangsanzang-master-v1/qa.json"
           ],
           "actualFileExists": true,
-          "candidateStatus": "candidate_pending_user_review",
-          "userVisualReviewPending": true,
-          "candidateBatchDate": "20261127"
+          "candidateStatus": "accepted_static_master_identity",
+          "userVisualReviewPending": false,
+          "candidateBatchDate": "20261127",
+          "originalOutputPath": "delivery/characters/classic-xiyou-tangsanzang/master.png",
+          "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+          "userReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-tangsanzang.json",
+            "evidenceSha256": "35ffaef1649f527aa1d509db3ecc045aeb20a1509ce66dfa9260628999b12e3f",
+            "source": "user_message_in_current_chat",
+            "quote": "这 9 张新增角色母图全部通过",
+            "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+            "observedAt": "2026-11-30T12:56:08.644473+00:00",
+            "timestampEvidence": "recorded_observation_time_not_message_service_time",
+            "candidate": {
+              "path": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
+              "sha256": "0b944a82e0c1d7658d5c4c873d084f69bd774d1d9630d2f01070d2ad04ab72df"
+            }
+          },
+          "userVisualReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-tangsanzang.json",
+            "evidenceSha256": "35ffaef1649f527aa1d509db3ecc045aeb20a1509ce66dfa9260628999b12e3f",
+            "source": "user_message_in_current_chat",
+            "quote": "这 9 张新增角色母图全部通过",
+            "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+            "observedAt": "2026-11-30T12:56:08.644473+00:00",
+            "timestampEvidence": "recorded_observation_time_not_message_service_time",
+            "candidate": {
+              "path": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
+              "sha256": "0b944a82e0c1d7658d5c4c873d084f69bd774d1d9630d2f01070d2ad04ab72df"
+            }
+          },
+          "userVisualReviewStatus": "confirmed",
+          "visualReview": {
+            "at": "2026-11-30T12:56:23.763521+00:00",
+            "scope": "static_character_master_identity_and_silhouette_only",
+            "humanReview": {
+              "status": "confirmed",
+              "reviewerType": "human_user",
+              "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-tangsanzang.json",
+              "evidenceSha256": "35ffaef1649f527aa1d509db3ecc045aeb20a1509ce66dfa9260628999b12e3f",
+              "source": "user_message_in_current_chat",
+              "quote": "这 9 张新增角色母图全部通过",
+              "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+              "observedAt": "2026-11-30T12:56:08.644473+00:00",
+              "timestampEvidence": "recorded_observation_time_not_message_service_time",
+              "candidate": {
+                "path": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
+                "sha256": "0b944a82e0c1d7658d5c4c873d084f69bd774d1d9630d2f01070d2ad04ab72df"
+              }
+            },
+            "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+            "animationAccepted": false,
+            "colorSpaceVerified": false,
+            "unityValidated": false
+          },
+          "originalPackageIsPreApprovalHistoricalSnapshot": true,
+          "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+          "generationRecordSha256": "15f5b1af13557e72eb16677f7b2dac496692e52e0a1d4b9e18622b90399c68d5",
+          "processingRecordSha256": "8ccc1a02194199e506d05e39ead2e5c993a139f06f182d0fba00f663aa8d427b",
+          "sourceScale": 1,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "actionRoot": null
         }
       ],
       "directions": [
@@ -71413,10 +72554,9 @@
         "exit"
       ],
       "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
         "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
+        "待Unity下一阶段接入验证",
+        "5动作仍需独立绘制关键帧、实测动画根点和用户速度验收"
       ],
       "plannedSourceDesignPath": "art/characters/classic-xiyou-tangsanzang-master-v1.png",
       "actualReferenceInputRecord": "records/continuation-20261127/classic-master-actual-reference-inputs.json",
@@ -71438,8 +72578,76 @@
         "qa/continuation-20261127/classic-xiyou-tangsanzang-master.json",
         "classic-expansion-20261129/tangsanzang-master-v1/qa.json"
       ],
-      "candidateStatus": "candidate_pending_user_review",
-      "userVisualReviewPending": true
+      "candidateStatus": "accepted_static_master_identity",
+      "userVisualReviewPending": false,
+      "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-tangsanzang.json",
+        "evidenceSha256": "35ffaef1649f527aa1d509db3ecc045aeb20a1509ce66dfa9260628999b12e3f",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
+          "sha256": "0b944a82e0c1d7658d5c4c873d084f69bd774d1d9630d2f01070d2ad04ab72df"
+        }
+      },
+      "userVisualReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-tangsanzang.json",
+        "evidenceSha256": "35ffaef1649f527aa1d509db3ecc045aeb20a1509ce66dfa9260628999b12e3f",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
+          "sha256": "0b944a82e0c1d7658d5c4c873d084f69bd774d1d9630d2f01070d2ad04ab72df"
+        }
+      },
+      "userVisualReviewStatus": "confirmed",
+      "visualReview": {
+        "at": "2026-11-30T12:56:23.763521+00:00",
+        "scope": "static_character_master_identity_and_silhouette_only",
+        "humanReview": {
+          "status": "confirmed",
+          "reviewerType": "human_user",
+          "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-tangsanzang.json",
+          "evidenceSha256": "35ffaef1649f527aa1d509db3ecc045aeb20a1509ce66dfa9260628999b12e3f",
+          "source": "user_message_in_current_chat",
+          "quote": "这 9 张新增角色母图全部通过",
+          "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+          "observedAt": "2026-11-30T12:56:08.644473+00:00",
+          "timestampEvidence": "recorded_observation_time_not_message_service_time",
+          "candidate": {
+            "path": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
+            "sha256": "0b944a82e0c1d7658d5c4c873d084f69bd774d1d9630d2f01070d2ad04ab72df"
+          }
+        },
+        "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+        "animationAccepted": false,
+        "colorSpaceVerified": false,
+        "unityValidated": false
+      },
+      "originalPackageIsPreApprovalHistoricalSnapshot": true,
+      "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+      "actualFileExists": true,
+      "formalFileExists": true,
+      "generationRecordSha256": "15f5b1af13557e72eb16677f7b2dac496692e52e0a1d4b9e18622b90399c68d5",
+      "processingRecordSha256": "8ccc1a02194199e506d05e39ead2e5c993a139f06f182d0fba00f663aa8d427b",
+      "sourceScale": 1,
+      "pivotNormalized": [
+        0.5,
+        0.5
+      ],
+      "actionRoot": null,
+      "originalFormalOutputPath": "delivery/characters/classic-xiyou-tangsanzang/master.png"
     }
   ],
   "reconciliation": {
@@ -71620,7 +72828,7 @@
       "characterMastersRequired": 81,
       "characterMastersAccepted": 81,
       "requiredActions": 411,
-      "acceptedActions": 23,
+      "acceptedActions": 30,
       "characterMastersProduced": 81,
       "characterMastersPendingUserReview": 0
     },
@@ -71638,13 +72846,13 @@
         "classic-xiyou-tangsanzang"
       ],
       "characterMastersRequired": 9,
-      "characterMastersAccepted": 0,
+      "characterMastersAccepted": 9,
       "requiredActions": 45,
       "acceptedActions": 0,
       "suggestedKeyframes": 234,
       "cardArtRowsIncluded": 0,
       "characterMastersProduced": 9,
-      "characterMastersPendingUserReview": 9
+      "characterMastersPendingUserReview": 0
     }
   }
 }

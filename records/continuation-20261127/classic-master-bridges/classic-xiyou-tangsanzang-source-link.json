@@ -58,8 +58,8 @@
   "modelQualityReason": "Host-managed; no actual model or quality disclosed",
   "generationRecordedAt": "2026-11-30T05:02:34.666508+00:00",
   "normalizedAt": "2026-11-30T05:23:02.388260+00:00",
-  "artAcceptance": "pending_user_review",
-  "userVisualReviewStatus": "pending",
+  "artAcceptance": "accepted",
+  "userVisualReviewStatus": "confirmed",
   "unityValidation": "not_started",
   "note": "A path bridge to original metadata, not another generation. Submitted parameters and complete edit history remain bound by original-record SHA.",
   "priorGenerationRecords": [
@@ -70,5 +70,64 @@
       "sourceSha256": "6713790068446f6d9b56c62b124cd122eb66b0bcab51c890c1c5bc0bc200e227",
       "status": "unaccepted_superseded_initial_candidate"
     }
-  ]
+  ],
+  "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-tangsanzang.json",
+    "evidenceSha256": "35ffaef1649f527aa1d509db3ecc045aeb20a1509ce66dfa9260628999b12e3f",
+    "source": "user_message_in_current_chat",
+    "quote": "这 9 张新增角色母图全部通过",
+    "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+    "observedAt": "2026-11-30T12:56:08.644473+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "candidate": {
+      "path": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
+      "sha256": "0b944a82e0c1d7658d5c4c873d084f69bd774d1d9630d2f01070d2ad04ab72df"
+    }
+  },
+  "userVisualReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-tangsanzang.json",
+    "evidenceSha256": "35ffaef1649f527aa1d509db3ecc045aeb20a1509ce66dfa9260628999b12e3f",
+    "source": "user_message_in_current_chat",
+    "quote": "这 9 张新增角色母图全部通过",
+    "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+    "observedAt": "2026-11-30T12:56:08.644473+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "candidate": {
+      "path": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
+      "sha256": "0b944a82e0c1d7658d5c4c873d084f69bd774d1d9630d2f01070d2ad04ab72df"
+    }
+  },
+  "userVisualReviewPending": false,
+  "visualReview": {
+    "at": "2026-11-30T12:56:23.763521+00:00",
+    "scope": "static_character_master_identity_and_silhouette_only",
+    "humanReview": {
+      "status": "confirmed",
+      "reviewerType": "human_user",
+      "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-tangsanzang.json",
+      "evidenceSha256": "35ffaef1649f527aa1d509db3ecc045aeb20a1509ce66dfa9260628999b12e3f",
+      "source": "user_message_in_current_chat",
+      "quote": "这 9 张新增角色母图全部通过",
+      "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+      "observedAt": "2026-11-30T12:56:08.644473+00:00",
+      "timestampEvidence": "recorded_observation_time_not_message_service_time",
+      "candidate": {
+        "path": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
+        "sha256": "0b944a82e0c1d7658d5c4c873d084f69bd774d1d9630d2f01070d2ad04ab72df"
+      }
+    },
+    "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+    "animationAccepted": false,
+    "colorSpaceVerified": false,
+    "unityValidated": false
+  },
+  "originalPackageIsPreApprovalHistoricalSnapshot": true,
+  "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+  "acceptance": "accepted_static_master_visual_scope",
+  "acceptanceMetadataOnly": true
 }

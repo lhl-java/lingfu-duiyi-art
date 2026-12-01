@@ -1,0 +1,76 @@
+{
+  "entityId": "classic-sanguo-zhugeliang",
+  "recordedAt": "2026-11-30T13:04:12.565505+00:00",
+  "tool": "tools.view_image",
+  "actuallyViewedImmediatelyBeforeDerivation": true,
+  "inputs": [
+    {
+      "path": "classic-expansion-20261129/zhugeliang-master-v1/master.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhugeliang-master-v1\\master.png",
+      "sha256": "ce107268f063d8761b7f3a291548f53cbf54b310de61ccab5d77fb1a3edd34f4",
+      "humanReview": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-zhugeliang.json",
+      "humanReviewSha256": "6eaf87d20b6b3a137ee86e1104dfba95bd9e5a9a1bad3569a375c1ea0ba60a3f",
+      "role": "Matching human-accepted full-body master actually viewed; identity/approval authority, not additional pixel input."
+    },
+    {
+      "path": "classic-expansion-20261129/zhugeliang-master-v1/source.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhugeliang-master-v1\\source.png",
+      "sha256": "b8bc999cdce593c2c233d06af069e8efa92e87adb672a703e9fea995da417052",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "role": "Matching native source actually viewed and the ONLY original pixel input for this crop."
+    },
+    {
+      "path": "delivery/characters/hero-01/portrait.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-01\\portrait.png",
+      "sha256": "5668dc2ec7d05f8b2bb4812ed4afe0690d782269ccba0d27865a014a50d34e57",
+      "role": "Existing same-project accepted transparent upper-body avatar: face/bust crop purpose, no baked frame or circle mask, alpha<=8 cleanup. Visual/protocol reference only; its pixels never composited.",
+      "pixelInput": false
+    }
+  ],
+  "cropSelection": "Manually selected after viewing original mother art; no face detection or generated replacement.",
+  "cropRectTopLeftXYWH": [
+    170,
+    5,
+    950,
+    950
+  ],
+  "identityRetentionNote": "实看已验收母图及native：高巾冠顶、乌发双鬓、脸与小须完整，左右两条巾尾与羽扇轮廓一并保留；裁去下摆和双腿供头像使用，原全身母图保留。",
+  "newImageGeneration": false,
+  "newAiCalls": 0,
+  "outputs": [
+    {
+      "file": "delivery/characters/classic-sanguo-zhugeliang/portraits/candidates-v1/avatar-512.png",
+      "sha256": "75285fc354d394f4fdc10e2580df1d04353e3560e099f9df1d9505caa522e94d",
+      "size": 512,
+      "scale": 0.5389473684210526
+    },
+    {
+      "file": "delivery/characters/classic-sanguo-zhugeliang/portraits/candidates-v1/avatar-128.png",
+      "sha256": "96b0f600f88cbe19fa194d6d78259638d8936528210bcaff2530b10b75ed5d23",
+      "size": 128,
+      "scale": 0.13473684210526315
+    }
+  ],
+  "acceptedMaster": {
+    "path": "classic-expansion-20261129/zhugeliang-master-v1/master.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhugeliang-master-v1\\master.png",
+    "sha256": "ce107268f063d8761b7f3a291548f53cbf54b310de61ccab5d77fb1a3edd34f4",
+    "humanReview": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-zhugeliang.json",
+    "humanReviewSha256": "6eaf87d20b6b3a137ee86e1104dfba95bd9e5a9a1bad3569a375c1ea0ba60a3f"
+  },
+  "nativeSource": {
+    "path": "classic-expansion-20261129/zhugeliang-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhugeliang-master-v1\\source.png",
+    "sha256": "b8bc999cdce593c2c233d06af069e8efa92e87adb672a703e9fea995da417052",
+    "canvas": [
+      1254,
+      1254
+    ]
+  },
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

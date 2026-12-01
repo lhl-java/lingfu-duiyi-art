@@ -1,0 +1,289 @@
+{
+  "recordedAt": "2026-11-30T12:45:13.332699+00:00",
+  "scope": "Exactly one own Songwen complete-action candidate. No acceptance or shared-index mutation.",
+  "actions": [
+    {
+      "id": "anim-collectible-f01-minion-03-portrait-idle",
+      "name": "松纹剑侍待机",
+      "entityId": "collectible-f01-minion-03",
+      "entityName": "松纹剑侍",
+      "actionId": "idle",
+      "category": "character-action",
+      "manifest": "delivery/animations/collectible-f01-minion-03/front3q/idle/animation.json",
+      "animation": "delivery/animations/collectible-f01-minion-03/front3q/idle/animation.json",
+      "animationSha256": "f7d13935203d1f1c0142ce53e494f793157f3d8aad460cb32f381e906a21a04f",
+      "file": "delivery/animations/collectible-f01-minion-03/front3q/idle/atlas.png",
+      "sha256": "606402bad831fef1bb9b3c1bec8603bd9d66de48703a0e8944b85580c0a9d7e0",
+      "qaRecord": "qa/continuation-20261127/minion03-idle-candidate.json",
+      "contactSheet": "delivery/animations/collectible-f01-minion-03/front3q/idle/previews/contact-light-dark.png",
+      "playbackPreview": "delivery/animations/collectible-f01-minion-03/front3q/idle/previews/idle-light-512.gif",
+      "previews": [
+        "delivery/animations/collectible-f01-minion-03/front3q/idle/previews/idle-light-512.gif",
+        "delivery/animations/collectible-f01-minion-03/front3q/idle/previews/idle-light-128.gif",
+        "delivery/animations/collectible-f01-minion-03/front3q/idle/previews/idle-dark-512.gif",
+        "delivery/animations/collectible-f01-minion-03/front3q/idle/previews/idle-dark-128.gif",
+        "delivery/animations/collectible-f01-minion-03/front3q/idle/previews/contact-light-dark.png",
+        "delivery/animations/collectible-f01-minion-03/front3q/idle/previews/contact-128-light-dark.png",
+        "delivery/animations/collectible-f01-minion-03/front3q/idle/previews/index.html"
+      ],
+      "referenceList": "records/continuation-20261127/minion03-idle-reference-list.json",
+      "referenceListMarkdown": "records/continuation-20261127/minion03-idle-reference-list.md",
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "events": [],
+      "loop": true,
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "actualModel": null,
+      "actualQuality": null,
+      "unityValidation": "not_started",
+      "warnings": [
+        {
+          "id": "viewer_left_boot_support_variation",
+          "value": {
+            "xProxyRangeNativePx": [
+              390.5,
+              391.0
+            ],
+            "xSpanNativePx": 0.5,
+            "soleBottomYExclusiveRangeNativePx": [
+              1216,
+              1217
+            ],
+            "ySpanNativePx": 1,
+            "masterXProxy": 391.0,
+            "masterSoleBottomYExclusive": 1216,
+            "perFrameXProxy": [
+              390.5,
+              390.5,
+              391.0,
+              390.5
+            ],
+            "perFrameSoleBottomYExclusive": [
+              1216,
+              1216,
+              1216,
+              1217
+            ]
+          },
+          "threshold": "Planted support should remain visually stable. Fixed-region bottom7px proxy is not a whole-foot translation verdict; no art or runtime correction applied. Whole-action user approval remains pending.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "viewer_right_toe_edge_support_variation",
+          "value": {
+            "xProxyRangeNativePx": [
+              943.5,
+              944.0
+            ],
+            "xSpanNativePx": 0.5,
+            "soleBottomYExclusiveRangeNativePx": [
+              1202,
+              1204
+            ],
+            "ySpanNativePx": 2,
+            "masterXProxy": 943.0,
+            "masterSoleBottomYExclusive": 1204,
+            "perFrameXProxy": [
+              943.5,
+              944.0,
+              944.0,
+              943.5
+            ],
+            "perFrameSoleBottomYExclusive": [
+              1204,
+              1202,
+              1204,
+              1204
+            ]
+          },
+          "threshold": "Planted support should remain visually stable. Fixed-region bottom7px proxy is not a whole-foot translation verdict; no art or runtime correction applied. Whole-action user approval remains pending.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "idle_head_body_costume_paint_continuity_pending",
+          "value": "Frame2 head/bun silhouette rises9nativepx relative to native master; small head/body, ribbon, tassel, pine embroidery and gold fitting differences remain across drawings.",
+          "threshold": "User whole-action review must judge breathing amplitude, identity and painted-detail stability; static inspection does not grant acceptance.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "idle_blink_forward_loop_pending",
+          "value": "Frame3 has both eyelids closed; frame4 reopens. Loop seam4->1 and500/420/180/500ms actual-speed rhythm have not been user-approved.",
+          "threshold": "Complete original-speed action approval required; no automatic seam/anatomy PASS.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 1,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-01-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 1,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              32,
+              1214,
+              1224
+            ],
+            "visibleMargins": [
+              219,
+              34,
+              165,
+              38
+            ],
+            "alpha1To8Pixels": 23323
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; delivery uniformly clears only alpha<=8; native retained.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-01-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 2,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 2,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              15,
+              1254,
+              1254
+            ],
+            "visibleMargins": [
+              200,
+              25,
+              119,
+              38
+            ],
+            "alpha1To8Pixels": 46209
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; delivery uniformly clears only alpha<=8; native retained.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 3,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-03-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 3,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              21,
+              1236,
+              1254
+            ],
+            "visibleMargins": [
+              208,
+              29,
+              161,
+              38
+            ],
+            "alpha1To8Pixels": 31537
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; delivery uniformly clears only alpha<=8; native retained.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-03-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 4,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 4,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              22,
+              1251,
+              1240
+            ],
+            "visibleMargins": [
+              213,
+              35,
+              180,
+              37
+            ],
+            "alpha1To8Pixels": 31051
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; delivery uniformly clears only alpha<=8; native retained.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/idle/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "atlas_filtering_unverified",
+          "value": "2720x2720 untrimmed2x2 atlas,8px outer padding,16px gaps,no extrusion.",
+          "threshold": "Unity filtering/compression and runtime import remain not_started.",
+          "files": [
+            "delivery/animations/collectible-f01-minion-03/front3q/idle/atlas.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "newAcceptedActions": 0,
+  "allGameArtComplete": false,
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

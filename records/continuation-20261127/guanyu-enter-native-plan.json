@@ -1,0 +1,143 @@
+{
+  "entityId": "classic-sanguo-guanyu",
+  "entityName": "关羽",
+  "actionId": "enter",
+  "contractActionId": "anim-classic-sanguo-guanyu-portrait-enter",
+  "recordedAt": "2026-11-30T14:29:27.136528+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/guanyu-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\guanyu-master-v1\\source.png",
+    "sha256": "53291fe8b3a49a31d49c4771a4347318b173aa89edd49069eba10ee8dabcb717",
+    "approval": "user_accepted_native_master"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/guanyu-master-v1/master.png",
+    "sha256": "3a2a5956bb7a0385e836c1ada72660de7fba2dd00541944dfd0136a1a57608bc"
+  },
+  "inventorySourceDesignPath": "classic-expansion-20261129/guanyu-master-v1/source.png",
+  "sharedRootRegistration": "records/continuation-20261127/guanyu-registration-plan.json",
+  "sharedRootRegistrationSha256": "05fd492a921e75f383b7d0cd5b5ad71d87703510b651f1c8580d619f558bd37b",
+  "rootIndependentlyRecomputedBeforeGeneration": true,
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "actualNativeSizePolicy": "Requested1254; no size selector. Preserve/report actual returned dimensions; never resize native source.",
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    612,
+    1225
+  ],
+  "anchorTopLeft": [
+    657,
+    1270
+  ],
+  "anchorBasis": "Own accepted native boot proxies431,1225 and793,1220 -> midpoint612, lower boot1225. Shaft finial excluded. Shared same-character registration independently checked before generation; no fitting.",
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "gather",
+      "durationMs": 80,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/guanyu-enter/native-frame-01-gather-v1.txt",
+      "promptSha256": "679e549502d12eb6f5739375663d1b99da1ba693346d530b6848e0d2246508bc",
+      "source": "animations/classic-sanguo-guanyu/front3q/enter/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guanyu-enter-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "step",
+      "durationMs": 80,
+      "startMs": 80,
+      "prompt": "prompts/continuation-20261127/guanyu-enter/native-frame-02-step-v1.txt",
+      "promptSha256": "6797b49aceeba43e8ed15ee39a4964e0ba4de9eedc7537dcba26c8943b749734",
+      "source": "animations/classic-sanguo-guanyu/front3q/enter/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guanyu-enter-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "present",
+      "durationMs": 80,
+      "startMs": 160,
+      "prompt": "prompts/continuation-20261127/guanyu-enter/native-frame-03-present-v1.txt",
+      "promptSha256": "724f978c727c266269eb2690e9c613cb8bbeb6bbe86e8a94846b5b94ecf75a38",
+      "source": "animations/classic-sanguo-guanyu/front3q/enter/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guanyu-enter-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "reveal",
+      "durationMs": 120,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/guanyu-enter/native-frame-04-reveal-v1.txt",
+      "promptSha256": "9c4bf7ee2641bc5cb92fffdae6a4d3fe048e123239d3b892be4a300e2ede7cd1",
+      "source": "animations/classic-sanguo-guanyu/front3q/enter/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guanyu-enter-native-frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "recover",
+      "durationMs": 100,
+      "startMs": 360,
+      "prompt": "prompts/continuation-20261127/guanyu-enter/native-frame-05-recover-v1.txt",
+      "promptSha256": "92d0dd8edbabe95f27c7f0c42a6a017bdb95432c2066ad9b7b011d7e60fc2dd2",
+      "source": "animations/classic-sanguo-guanyu/front3q/enter/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guanyu-enter-native-frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "ready",
+      "durationMs": 100,
+      "startMs": 460,
+      "prompt": "prompts/continuation-20261127/guanyu-enter/native-frame-06-ready-v1.txt",
+      "promptSha256": "776fee5d521b2344233566fef516b561a92fc3921a596ebcb394494771b90b2a",
+      "source": "animations/classic-sanguo-guanyu/front3q/enter/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guanyu-enter-native-frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    80,
+    80,
+    80,
+    120,
+    100,
+    100
+  ],
+  "totalDurationMs": 560,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:reveal",
+      "atMs": 240
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "notes": [
+    "Only primary/actual generation image is this character inventory.sourceDesignPath accepted native master. No unapproved idle/hurt/other-action source or other character attached.",
+    "Freshly tools.view_image this exact native master before EACH call; submit its actual absolute referenced_image_paths.",
+    "Same functions.exec return -> receipt + byte-identical project source + generation sidecar -> generatedImage. Preserve original cache.",
+    "At most2 real attempts per frame; successful native frames never regenerated. Record actual failed/aborted/unconfirmed outcomes truthfully and recover same result first.",
+    "Only builtin image_gen. No API/CLI/paid route, GUI/browser/CUA/Git or shared inventory/docs mutation. All earlier owned sets frozen.",
+    "Only alpha<=8 to0 with RGB unchanged then45px zeroRGBA pad. No fit/scale/per-frame translation/rotation/mirroring/warp/copy/reverse.",
+    "Candidate only. User whole-action original-speed approval and Unity import/runtime verification remain pending. No gameplay/card rules added."
+  ]
+}

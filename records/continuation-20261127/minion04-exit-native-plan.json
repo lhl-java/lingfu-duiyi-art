@@ -1,0 +1,138 @@
+{
+  "entityId": "collectible-f01-minion-04",
+  "entityName": "踏云女侠",
+  "actionId": "exit",
+  "contractActionId": "anim-collectible-f01-minion-04-portrait-exit",
+  "recordedAt": "2026-11-30T13:51:45.188310+00:00",
+  "artSource": "host_image",
+  "route": "builtin_image_gen",
+  "tool": "image_gen.imagegen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "art/characters/collectible-f01-minion-04-master-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-04-master-v1.png",
+    "sha256": "e9cfa58257bea6cf18991196de040263961176dc65331c3e432d116be4c3cd93",
+    "approval": "user_accepted_native_master"
+  },
+  "formalApprovedMaster": {
+    "path": "delivery/characters/collectible-f01-minion-04/master.png",
+    "sha256": "80300feebac6044dfe7919120a58d9eb548d49a8e0bd7ebb7601521437b021c2"
+  },
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "requestedNativeSizeOnly": "Tool has no size selector; preserve and report actual output, never resize to pretend native size.",
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    797,
+    1202
+  ],
+  "anchorTopLeft": [
+    842,
+    1247
+  ],
+  "anchorBasis": "Independent same-character accepted native master root7971202 plus45padding; metadata never moves or fits a frame.",
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "perFrameTransformsForbidden": true,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "lower",
+      "durationMs": 80,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/minion04-exit/native-frame-01-lower-v1.txt",
+      "promptSha256": "e37b6067e87e025102207e418194a0f34ee9f7b9a0362f7f5b2b295c4128b0d9",
+      "source": "animations/collectible-f01-minion-04/front3q/exit/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion04-exit-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "prepare",
+      "durationMs": 80,
+      "startMs": 80,
+      "prompt": "prompts/continuation-20261127/minion04-exit/native-frame-02-prepare-v1.txt",
+      "promptSha256": "4535c08da43f1b01b2a99f3aa1893aef8e2b7ef026ea820900827d163f584fad",
+      "source": "animations/collectible-f01-minion-04/front3q/exit/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion04-exit-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "sidestep",
+      "durationMs": 80,
+      "startMs": 160,
+      "prompt": "prompts/continuation-20261127/minion04-exit/native-frame-03-sidestep-v1.txt",
+      "promptSha256": "234f950222ed6e2a89928b5a88d8392e168309dfdb76864cbf45d745ec893102",
+      "source": "animations/collectible-f01-minion-04/front3q/exit/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion04-exit-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "lookback",
+      "durationMs": 80,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/minion04-exit/native-frame-04-lookback-v1.txt",
+      "promptSha256": "bc13aa69e31c0a188ff4f30f5599d03ecfb2698eeb43eb4a4b79c15e61a2e08b",
+      "source": "animations/collectible-f01-minion-04/front3q/exit/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion04-exit-native-frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "collect",
+      "durationMs": 80,
+      "startMs": 320,
+      "prompt": "prompts/continuation-20261127/minion04-exit/native-frame-05-collect-v1.txt",
+      "promptSha256": "8969a5a19ec489406b703db5895aeb68fd7c73246b31954eda85f446777de8a9",
+      "source": "animations/collectible-f01-minion-04/front3q/exit/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion04-exit-native-frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "settle",
+      "durationMs": 160,
+      "startMs": 400,
+      "prompt": "prompts/continuation-20261127/minion04-exit/native-frame-06-settle-v1.txt",
+      "promptSha256": "96cb01131c80ef2c333a8dfa0358a5351a43eaf0f3117b1c7c5b381941d31706",
+      "source": "animations/collectible-f01-minion-04/front3q/exit/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion04-exit-native-frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    160
+  ],
+  "totalDurationMs": 560,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:leave",
+      "atMs": 400
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "notes": [
+    "Accepted native and identity card actually viewed before planning; card is cross-check only, not attached.",
+    "Before each call reopen accepted native master and actually attach its absolute path. Sole image input, no composites or male-character identity.",
+    "Begin before tool, same exec native copy+receipt+generation sidecar before generatedImage; recover same result first if unconfirmed.",
+    "All6sources are original direct drawings. No fit,foot snapping,per-frame translation,scale,rotate,mirror,warp,copied/reversed frame.",
+    "Only alpha<=8clear preserving RGB and uniform45padding. Whole character stays visible, no fade or FX.",
+    "Candidate only,independent new-action human approval and Unity verification pending. No Git/global/docs/old-package writes."
+  ]
+}

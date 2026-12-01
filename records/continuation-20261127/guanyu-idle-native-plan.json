@@ -1,0 +1,113 @@
+{
+  "entityId": "classic-sanguo-guanyu",
+  "entityName": "关羽",
+  "actionId": "idle",
+  "contractActionId": "anim-classic-sanguo-guanyu-portrait-idle",
+  "recordedAt": "2026-11-30T14:28:08.497989+00:00",
+  "route": "builtin_image_gen",
+  "artSource": "host_image",
+  "tool": "image_gen.imagegen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/guanyu-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\guanyu-master-v1\\source.png",
+    "sha256": "53291fe8b3a49a31d49c4771a4347318b173aa89edd49069eba10ee8dabcb717",
+    "approval": "user_accepted_native_master"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/guanyu-master-v1/master.png",
+    "sha256": "3a2a5956bb7a0385e836c1ada72660de7fba2dd00541944dfd0136a1a57608bc",
+    "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-guanyu-source-link.json",
+    "generationRecordSha256": "d09e580b2aadabfa9c29ed35553d154110af4d4174251b6bb2df7a1f6d3d403c",
+    "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-guanyu-processing.json",
+    "processingRecordSha256": "2e956c87d2c1e312bebac482ebaef79d0453cb9a38f5bdeff3de3d1154be586d"
+  },
+  "registrationPlan": "records/continuation-20261127/guanyu-registration-plan.json",
+  "registrationPlanSha256": "05fd492a921e75f383b7d0cd5b5ad71d87703510b651f1c8580d619f558bd37b",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    612,
+    1225
+  ],
+  "anchorTopLeft": [
+    657,
+    1270
+  ],
+  "anchorBasis": "Own accepted GuanYu native boot-only support: leftbottom7pxx431/sole1225, rightx793/sole1220; support midpointx612, lower boot baseline1225. Add45padding→6571270. Long guandao shaft endx~310/lowery~1200 is excluded, never treated as a boot. Perspective sole difference retained; root is metadata and never moves/fits a frame.",
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "rest",
+      "durationMs": 500,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/guanyu-idle/native-frame-01-rest-v1.txt",
+      "promptSha256": "d1f14a8d35a14ae41dd75d172766925e6bf856b1097f44827e7eecbb59c73527",
+      "source": "animations/classic-sanguo-guanyu/front3q/idle/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guanyu-idle-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "inhale",
+      "durationMs": 420,
+      "startMs": 500,
+      "prompt": "prompts/continuation-20261127/guanyu-idle/native-frame-02-inhale-v1.txt",
+      "promptSha256": "2216435b539da919d867a1bb7d8ff6c391bb0db80b32d47badef1a530900fb56",
+      "source": "animations/classic-sanguo-guanyu/front3q/idle/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guanyu-idle-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "blink",
+      "durationMs": 180,
+      "startMs": 920,
+      "prompt": "prompts/continuation-20261127/guanyu-idle/native-frame-03-blink-v1.txt",
+      "promptSha256": "8cf6c109ac78d90eaa9ae8047c566d89e3b3275bc82036eaedabf72f4d1128a6",
+      "source": "animations/classic-sanguo-guanyu/front3q/idle/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guanyu-idle-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "exhale",
+      "durationMs": 500,
+      "startMs": 1100,
+      "prompt": "prompts/continuation-20261127/guanyu-idle/native-frame-04-exhale-v1.txt",
+      "promptSha256": "ab80f0eb14cc521c35006f3bdc8b13b27210c1939a1c16b19e5bbcd768a2568e",
+      "source": "animations/classic-sanguo-guanyu/front3q/idle/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guanyu-idle-native-frame-04-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    500,
+    420,
+    180,
+    500
+  ],
+  "totalDurationMs": 1600,
+  "loop": true,
+  "events": [],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "notes": [
+    "Accepted native and formal master actually viewed; boot grid actually viewed and own root measured, pole end excluded.",
+    "Before each call freshly view every selected ref and attach actual absolute referenced_image_paths; only own accepted native, no composite or other-character source.",
+    "Begin logged before call; sameexec native bytecopy+generation+receipt before generatedImage. Unconfirmed results recovered before newattempt.",
+    "Max2attempts/frame; successful source not regenerated. Onlyalpha<=8clear preservingRGB+45padding, no fit/scale/translate/rotate/mirror/warp/copy/reverse.",
+    "No new card/skill/faction/gameplay definition; originalclassic180files immutable; no global/index/Git/GUI/CUA/browser/paidAPI."
+  ]
+}

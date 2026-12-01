@@ -1,0 +1,1285 @@
+{
+  "recordedAt": "2026-11-30T15:01:07.602755+00:00",
+  "page": "previews/continuation-20261127/action-overview-v9.html",
+  "pageSha256": "677af01a66802b6ce4e4e636b6933b67bb5c95df12ac267a1454fc53db1daeeb",
+  "actions": [
+    {
+      "id": "anim-collectible-f01-minion-04-portrait-attack",
+      "entityId": "collectible-f01-minion-04",
+      "entityName": "踏云女侠",
+      "actionId": "attack",
+      "name": "踏云女侠攻击",
+      "category": "character-action",
+      "manifest": "delivery/animations/collectible-f01-minion-04/front3q/attack/animation.json",
+      "animation": "delivery/animations/collectible-f01-minion-04/front3q/attack/animation.json",
+      "animationSha256": "dfc3bab2600b5e63484d2db92346e884875a905dc40693c0331a856f0db92307",
+      "file": "delivery/animations/collectible-f01-minion-04/front3q/attack/atlas.png",
+      "sha256": "3e165682c6aefde75cb52ad2a7b62a87db5648e0e694e398a5e1411b5598bfbd",
+      "qaRecord": "qa/continuation-20261127/minion04-attack-candidate.json",
+      "contactSheet": "delivery/animations/collectible-f01-minion-04/front3q/attack/previews/contact-light-dark.png",
+      "playbackPreview": "delivery/animations/collectible-f01-minion-04/front3q/attack/previews/attack-light-512.gif",
+      "previews": [
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/attack/atlas.png",
+          "sha256": "3e165682c6aefde75cb52ad2a7b62a87db5648e0e694e398a5e1411b5598bfbd"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/attack/previews/attack-light-512.gif",
+          "sha256": "c3192fe13238ab6902b23a3107e07e64e0cadd3342439b61ec048b343d7ed21d"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/attack/previews/attack-light-128.gif",
+          "sha256": "26ef20eb2ac5b951cd35b72e459856f1cdc292a9dde8a17f4c61bbceab03d07f"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/attack/previews/attack-dark-512.gif",
+          "sha256": "104fb2487dcd1d4daaff9f585bc5321f3b83962b7e6fa13999b5e875b843ef75"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/attack/previews/attack-dark-128.gif",
+          "sha256": "b7ab9e1dc4036d431fa1d81458072b72fd53e3898ed99d6ea6c5e30ed7b8392b"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/attack/previews/contact-light-dark.png",
+          "sha256": "1571c5957ef3f9d34342193e9291bb1cc4c307210cc39afb47a713a047221f3f"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/attack/previews/contact-128-light-dark.png",
+          "sha256": "3d3adf07d1afba4013671410e39edf4113bf51348a2131fe6719bf861fb868a9"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/attack/previews/index.html",
+          "sha256": "d4393e4c6dfa7959011f86493d7a3b726a3e5623a89b794daecccd5548aef202"
+        }
+      ],
+      "referenceList": "records/continuation-20261127/minion04-attack-reference-list.json",
+      "referenceListMarkdown": "records/continuation-20261127/minion04-attack-reference-list.md",
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "events": [
+        {
+          "name": "hit",
+          "atMs": 240
+        }
+      ],
+      "loop": false,
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "actualModel": null,
+      "actualQuality": null,
+      "unityValidation": "not_started",
+      "warnings": [
+        {
+          "id": "viewer_left_boot_support_and_contour_variation",
+          "value": {
+            "perFrameBottom7pxXProxy": [
+              606.0,
+              605.5,
+              611.0,
+              640.0,
+              640.0,
+              640.0
+            ],
+            "perFrameSoleBottomYExclusive": [
+              1207,
+              1207,
+              1210,
+              1204,
+              1204,
+              1204
+            ],
+            "xRangeNativePx": [
+              605.5,
+              640.0
+            ],
+            "xSpanNativePx": 34.5,
+            "yRangeNativePx": [
+              1204,
+              1210
+            ],
+            "ySpanNativePx": 6,
+            "acceptedMasterXProxy": 639.5,
+            "acceptedMasterSoleBottomYExclusive": 1202
+          },
+          "threshold": "Same fixed native ROI local alpha-contour measurement, not entire-foot tracking. Planted support and acceptable attack weight transfer require original-speed review; no per-frame alignment or transform correction applied.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "viewer_right_boot_support_and_contour_variation",
+          "value": {
+            "perFrameBottom7pxXProxy": [
+              976.5,
+              920.0,
+              941.0,
+              975.5,
+              975.0,
+              962.0
+            ],
+            "perFrameSoleBottomYExclusive": [
+              1192,
+              1195,
+              1192,
+              1193,
+              1192,
+              1192
+            ],
+            "xRangeNativePx": [
+              920.0,
+              976.5
+            ],
+            "xSpanNativePx": 56.5,
+            "yRangeNativePx": [
+              1192,
+              1195
+            ],
+            "ySpanNativePx": 3,
+            "acceptedMasterXProxy": 954.0,
+            "acceptedMasterSoleBottomYExclusive": 1190
+          },
+          "threshold": "Same fixed native ROI local alpha-contour measurement, not entire-foot tracking. Planted support and acceptable attack weight transfer require original-speed review; no per-frame alignment or transform correction applied.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "attack_boot_footprint_continuity_pending",
+          "value": "Ready/windup/strike left boot is visibly farther viewer-left than accepted master and follow/retract/recover; fixedROI bottom7px proxy606/605.5/611 versus master639.5 and latter640. Right proxy varies920..976.5 versus master954. No planted-foot or exact-footprint compliance claim.",
+          "threshold": "User complete-action original-speed support/slide and weight-shift review required. Any correction must redraw source anatomy rather than shifting, scaling or fitting frames.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "attack_identity_body_hair_costume_volume_pending",
+          "value": "Head/face/high-ponytail and crown envelope, waist/skirt silhouette, white flowers/cloud motifs and fitting details vary across independently drawn poses, strongest when knees coil2 and chest leans3. Same metadata root does not prove stable anatomical or painted volume.",
+          "threshold": "User whole-action identity, head/body volume, light/material and cloth/hair continuity approval required; silhouette extrema are pose-dependent and not3D volume.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "attack_rigid_silver_sword_and_hand_continuity_pending",
+          "value": "Six drawings keep one drawn silver sword in anatomical right hand viewer-left, empty left palm viewer-right. Blade angles clearly change from horizontal1 to upper-left2, down-left3/4, upper-left5 and horizontal6. Apparent blade length/width, gold/jade guard, grip and palm fingers change with independent drawings; rigid dimensions and hand anatomy are not approved.",
+          "threshold": "Original-speed rigid-prop, grip/finger/wrist and actual joint-swing review required. No second sword, scabbard, swapped holding side, victim or external FX observed in actual contacts.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "attack_phase_spacing_hit_and_recovery_pending",
+          "value": "Six clear new joint poses show preparation, raised sword, downward cut, lower followthrough, retract and ready. Planned100/140/70/90/100/140ms=640ms;hit240 exactly starts frame3. Static contact cannot establish swing smoothness, hit timing perception or return-to-ready rhythm.",
+          "threshold": "User original-speed whole-action approval and Unity hit-event/runtime validation remain pending.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png",
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 1,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 1,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              6,
+              1234,
+              1234
+            ],
+            "visibleMargins": [
+              42,
+              65,
+              89,
+              47
+            ],
+            "alpha1To8Pixels": 79824
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 2,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 2,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              21,
+              1235,
+              1254
+            ],
+            "visibleMargins": [
+              156,
+              52,
+              129,
+              47
+            ],
+            "alpha1To8Pixels": 65605
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 3,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 3,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              29,
+              21,
+              1236,
+              1254
+            ],
+            "visibleMargins": [
+              84,
+              70,
+              73,
+              44
+            ],
+            "alpha1To8Pixels": 59238
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 4,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 5,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 5,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              15,
+              1224,
+              1218
+            ],
+            "visibleMargins": [
+              225,
+              68,
+              97,
+              50
+            ],
+            "alpha1To8Pixels": 54342
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 6,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 6,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              23,
+              1248,
+              1254
+            ],
+            "visibleMargins": [
+              48,
+              62,
+              95,
+              50
+            ],
+            "alpha1To8Pixels": 93229
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "atlas_filtering_unverified",
+          "value": "4080x2720 untrimmed3x2 atlas,8px outer padding,16px gaps,no extrusion.",
+          "threshold": "Unity filtering/compression and runtime import remain not_started.",
+          "files": [
+            "delivery/animations/collectible-f01-minion-04/front3q/attack/atlas.png"
+          ]
+        }
+      ],
+      "batchDate": "20261127"
+    },
+    {
+      "id": "anim-collectible-f01-minion-04-portrait-enter",
+      "entityId": "collectible-f01-minion-04",
+      "entityName": "踏云女侠",
+      "actionId": "enter",
+      "name": "踏云女侠出场",
+      "category": "character-action",
+      "manifest": "delivery/animations/collectible-f01-minion-04/front3q/enter/animation.json",
+      "animation": "delivery/animations/collectible-f01-minion-04/front3q/enter/animation.json",
+      "animationSha256": "5410362048f8f0b891eae62c8f5bb6235e27afead8933de59756b03a4abc11d9",
+      "file": "delivery/animations/collectible-f01-minion-04/front3q/enter/atlas.png",
+      "sha256": "0b032cf241554a607454c96ed7e5b1419b1f35455f040e26702ddd1c4706e7f6",
+      "qaRecord": "qa/continuation-20261127/minion04-enter-candidate.json",
+      "contactSheet": "delivery/animations/collectible-f01-minion-04/front3q/enter/previews/contact-light-dark.png",
+      "playbackPreview": "delivery/animations/collectible-f01-minion-04/front3q/enter/previews/enter-light-512.gif",
+      "previews": [
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/enter/atlas.png",
+          "sha256": "0b032cf241554a607454c96ed7e5b1419b1f35455f040e26702ddd1c4706e7f6"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/enter/previews/enter-light-512.gif",
+          "sha256": "a37e7183047930975bd4a7b634fd3cb269c278bd8158efa70c40b8e527be303e"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/enter/previews/enter-light-128.gif",
+          "sha256": "3d0aaa3f72029f92b7c166278a1ae356e79d2fcaeba7cfc4f3ead523aeda7e87"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/enter/previews/enter-dark-512.gif",
+          "sha256": "288cc8210f600c972753d4b3b84ca17097b70eee19c479f6c388f4b11027d7c5"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/enter/previews/enter-dark-128.gif",
+          "sha256": "f35cb7ab3e67230756170e258ae7010f724176f7762c37b41e655bb16849f485"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/enter/previews/contact-light-dark.png",
+          "sha256": "6ac904bc3b8c89e914a37054cda173036bf83037f430e7fc81bf83201c109bae"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/enter/previews/contact-128-light-dark.png",
+          "sha256": "d32b0b39b60e7fa22b21f4e411c3491b49c2d36eca500b81915afa1b1a8c04a1"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/enter/previews/index.html",
+          "sha256": "bc8d0db098cbf6ede72995865f9b27428af6d845ae2bb780f3be624c983ff0d2"
+        }
+      ],
+      "referenceList": "records/continuation-20261127/minion04-enter-reference-list.json",
+      "referenceListMarkdown": "records/continuation-20261127/minion04-enter-reference-list.md",
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "events": [
+        {
+          "name": "custom:reveal",
+          "atMs": 240
+        }
+      ],
+      "loop": false,
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "actualModel": null,
+      "actualQuality": null,
+      "unityValidation": "not_started",
+      "warnings": [
+        {
+          "id": "entry_step_and_ground_support_continuity_pending",
+          "value": {
+            "observation": "Frame2 viewer-left boot moves inward toward viewer-right while advancing; frame3 immediately spreads it much farther viewer-left. Left bottom7px support proxies spanx577..739.5 andy1203..1226, versus master639.5,1202. This does not establish the exact10px forward-only small arrival step requested. Right boot contour also varies. No correction or registration transform applied.",
+            "frames": [
+              {
+                "frame": 1,
+                "left": {
+                  "side": "viewer-left-white-boot-fixed-region",
+                  "region": [
+                    500,
+                    1000,
+                    830,
+                    1248
+                  ],
+                  "soleBottomYExclusive": 1203,
+                  "bottom7pxSupportXProxy": 636.5
+                },
+                "right": {
+                  "side": "viewer-right-white-boot-fixed-region",
+                  "region": [
+                    840,
+                    1000,
+                    1100,
+                    1248
+                  ],
+                  "soleBottomYExclusive": 1192,
+                  "bottom7pxSupportXProxy": 951.5
+                }
+              },
+              {
+                "frame": 2,
+                "left": {
+                  "side": "viewer-left-white-boot-fixed-region",
+                  "region": [
+                    500,
+                    1000,
+                    830,
+                    1248
+                  ],
+                  "soleBottomYExclusive": 1217,
+                  "bottom7pxSupportXProxy": 739.5
+                },
+                "right": {
+                  "side": "viewer-right-white-boot-fixed-region",
+                  "region": [
+                    840,
+                    1000,
+                    1100,
+                    1248
+                  ],
+                  "soleBottomYExclusive": 1192,
+                  "bottom7pxSupportXProxy": 966.5
+                }
+              },
+              {
+                "frame": 3,
+                "left": {
+                  "side": "viewer-left-white-boot-fixed-region",
+                  "region": [
+                    500,
+                    1000,
+                    830,
+                    1248
+                  ],
+                  "soleBottomYExclusive": 1226,
+                  "bottom7pxSupportXProxy": 577.0
+                },
+                "right": {
+                  "side": "viewer-right-white-boot-fixed-region",
+                  "region": [
+                    840,
+                    1000,
+                    1100,
+                    1248
+                  ],
+                  "soleBottomYExclusive": 1200,
+                  "bottom7pxSupportXProxy": 968.5
+                }
+              },
+              {
+                "frame": 4,
+                "left": {
+                  "side": "viewer-left-white-boot-fixed-region",
+                  "region": [
+                    500,
+                    1000,
+                    830,
+                    1248
+                  ],
+                  "soleBottomYExclusive": 1204,
+                  "bottom7pxSupportXProxy": 634.0
+                },
+                "right": {
+                  "side": "viewer-right-white-boot-fixed-region",
+                  "region": [
+                    840,
+                    1000,
+                    1100,
+                    1248
+                  ],
+                  "soleBottomYExclusive": 1193,
+                  "bottom7pxSupportXProxy": 955.0
+                }
+              },
+              {
+                "frame": 5,
+                "left": {
+                  "side": "viewer-left-white-boot-fixed-region",
+                  "region": [
+                    500,
+                    1000,
+                    830,
+                    1248
+                  ],
+                  "soleBottomYExclusive": 1204,
+                  "bottom7pxSupportXProxy": 643.5
+                },
+                "right": {
+                  "side": "viewer-right-white-boot-fixed-region",
+                  "region": [
+                    840,
+                    1000,
+                    1100,
+                    1248
+                  ],
+                  "soleBottomYExclusive": 1196,
+                  "bottom7pxSupportXProxy": 959.5
+                }
+              },
+              {
+                "frame": 6,
+                "left": {
+                  "side": "viewer-left-white-boot-fixed-region",
+                  "region": [
+                    500,
+                    1000,
+                    830,
+                    1248
+                  ],
+                  "soleBottomYExclusive": 1206,
+                  "bottom7pxSupportXProxy": 641.0
+                },
+                "right": {
+                  "side": "viewer-right-white-boot-fixed-region",
+                  "region": [
+                    840,
+                    1000,
+                    1100,
+                    1248
+                  ],
+                  "soleBottomYExclusive": 1192,
+                  "bottom7pxSupportXProxy": 973.0
+                }
+              }
+            ],
+            "master": [
+              {
+                "side": "viewer-left-white-boot-fixed-region",
+                "region": [
+                  500,
+                  1000,
+                  830,
+                  1248
+                ],
+                "soleBottomYExclusive": 1202,
+                "bottom7pxSupportXProxy": 639.5
+              },
+              {
+                "side": "viewer-right-white-boot-fixed-region",
+                "region": [
+                  840,
+                  1000,
+                  1100,
+                  1248
+                ],
+                "soleBottomYExclusive": 1190,
+                "bottom7pxSupportXProxy": 954.0
+              }
+            ]
+          },
+          "threshold": "User complete-action original-speed foot/step/anatomy review required. Contour proxies are not a whole-foot translation verdict; fixed root metadata does not prove stable support.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-04-v1.png",
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-05-v1.png",
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "head_body_hair_skirt_volume_continuity_pending",
+          "value": {
+            "silhouetteAlphaAreas": [
+              604525,
+              607396,
+              659589,
+              589983,
+              560391,
+              575942
+            ],
+            "visibleBBoxes": [
+              [
+                51,
+                74,
+                1162,
+                1203
+              ],
+              [
+                44,
+                65,
+                1184,
+                1217
+              ],
+              [
+                29,
+                34,
+                1189,
+                1226
+              ],
+              [
+                48,
+                67,
+                1197,
+                1204
+              ],
+              [
+                75,
+                67,
+                1141,
+                1204
+              ],
+              [
+                47,
+                61,
+                1158,
+                1206
+              ]
+            ],
+            "observation": "Frame3 ponytail/crown envelope rises to34px vs accepted68px and broadens hair/skirt/leg silhouette. Gather head is lowered and clothing compressed; frame5 narrows again. Face, flowers, crown, cuff and skirt cloud motifs are independently redrawn and vary. Silhouette area is not anatomical or3D volume."
+          },
+          "threshold": "User full-action identity/head-body-volume and hair/cloth-detail continuity review required. No stable-volume PASS claimed.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-04-v1.png",
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-05-v1.png",
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "silver_sword_open_palm_and_finger_continuity_pending",
+          "value": "All six images retain one full silver sword in anatomical right hand viewer-left and an empty anatomical left hand viewer-right, two boots and separate sword/belt tassels. Blade angle/apparent length, gold/jade guard details and grip fingers vary. Reveal4 palm spreads/rotates more than preceding/following upright palms; exact finger/rigid-prop continuity is not approved.",
+          "threshold": "Original-speed sword/palm/hand anatomy review required. No swapped holding side, second weapon or scabbard observed at inspected contact scale.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-04-v1.png",
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-05-v1.png",
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "entry_reveal_and_recovery_rhythm_unvalidated",
+          "value": "6frames80/80/80/120/100/100ms=560ms, reveal240 at frame4 start. Art cue only; no FX added. Static source/contact inspection does not establish original-speed whole-action rhythm or runtime event wiring.",
+          "threshold": "Full-action user approval and Unity import/event/runtime verification remain pending.",
+          "files": [
+            "records/continuation-20261127/minion04-enter-native-plan.json"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 1,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-01-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 1,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              29,
+              1240,
+              1235
+            ],
+            "visibleMargins": [
+              51,
+              74,
+              92,
+              51
+            ],
+            "alpha1To8Pixels": 56564
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-01-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 2,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 3,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-03-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 3,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              7,
+              1240,
+              1254
+            ],
+            "visibleMargins": [
+              29,
+              34,
+              65,
+              28
+            ],
+            "alpha1To8Pixels": 107021
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-03-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 4,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 5,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-05-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 5,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              8,
+              1240,
+              1254
+            ],
+            "visibleMargins": [
+              75,
+              67,
+              113,
+              50
+            ],
+            "alpha1To8Pixels": 110499
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-05-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 6,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/enter/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "atlas_filtering_unverified",
+          "value": "4080x2720 untrimmed3x2 atlas,8px outer padding,16px gaps,no extrusion.",
+          "threshold": "Unity filtering/compression and runtime import remain not_started.",
+          "files": [
+            "delivery/animations/collectible-f01-minion-04/front3q/enter/atlas.png"
+          ]
+        }
+      ],
+      "finalTechnicalVerification": "qa/continuation-20261127/minion04-enter-final-verification.json",
+      "postPackageVisualObservation": "qa/continuation-20261127/minion04-enter-post-package-visual-observation.json",
+      "unityValidatedActions": 0,
+      "batchDate": "20261127"
+    },
+    {
+      "id": "anim-collectible-f01-minion-04-portrait-exit",
+      "entityId": "collectible-f01-minion-04",
+      "entityName": "踏云女侠",
+      "actionId": "exit",
+      "name": "踏云女侠退场",
+      "category": "character-action",
+      "manifest": "delivery/animations/collectible-f01-minion-04/front3q/exit/animation.json",
+      "animation": "delivery/animations/collectible-f01-minion-04/front3q/exit/animation.json",
+      "animationSha256": "1c1eb333b6f894b187386243d855ec85b5f4dc0db81f82f961b3db74db72347a",
+      "file": "delivery/animations/collectible-f01-minion-04/front3q/exit/atlas.png",
+      "sha256": "21c2a9ee06c3379976cbefb13da3ff84853f988005bbb34d4970e0c4ee951aa4",
+      "qaRecord": "qa/continuation-20261127/minion04-exit-candidate.json",
+      "contactSheet": "delivery/animations/collectible-f01-minion-04/front3q/exit/previews/contact-light-dark.png",
+      "playbackPreview": "delivery/animations/collectible-f01-minion-04/front3q/exit/previews/exit-light-512.gif",
+      "previews": [
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/exit/atlas.png",
+          "sha256": "21c2a9ee06c3379976cbefb13da3ff84853f988005bbb34d4970e0c4ee951aa4"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/exit/previews/exit-light-512.gif",
+          "sha256": "f61a21ee4cb67205acda70e0943f3e8b18241b83644e486c8f3c7c48f2512484"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/exit/previews/exit-light-128.gif",
+          "sha256": "d3f1ee2644d96186df864a8d60c61fd81f0362f1457cf6222be46fad03ab2bd7"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/exit/previews/exit-dark-512.gif",
+          "sha256": "08c9ede9f40c16656bf78100fffc5c3274ef8d56596e6b786f096911a7224add"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/exit/previews/exit-dark-128.gif",
+          "sha256": "a18b027fb740ac3a0fcf051baac3647afbf8f4acd2f337e08e8a78b586e6d90f"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/exit/previews/contact-light-dark.png",
+          "sha256": "45ffd16646e032c0197e6f9742141c6fb9229dece9511bcb0bb4479c4cbb96c6"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/exit/previews/contact-128-light-dark.png",
+          "sha256": "8050ce1bf26e9084ebbc57a5381e78e6085015cb579e7df7fd1e7d5182a2a5cd"
+        },
+        {
+          "file": "delivery/animations/collectible-f01-minion-04/front3q/exit/previews/index.html",
+          "sha256": "8e0c59d3d0d2a4710c95c819110b5de11ea03a7a43837f4bd14a1bb418bab298"
+        }
+      ],
+      "referenceList": "records/continuation-20261127/minion04-exit-reference-list.json",
+      "referenceListMarkdown": "records/continuation-20261127/minion04-exit-reference-list.md",
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        160
+      ],
+      "totalDurationMs": 560,
+      "events": [
+        {
+          "name": "custom:leave",
+          "atMs": 400
+        }
+      ],
+      "loop": false,
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "actualModel": null,
+      "actualQuality": null,
+      "unityValidation": "not_started",
+      "warnings": [
+        {
+          "id": "viewer_left_support_boot_support_variation",
+          "value": {
+            "bottom7pxSupportXProxyRangeNativePx": [
+              628.5,
+              683.5
+            ],
+            "xSpanNativePx": 55.0,
+            "soleBottomYExclusiveRangeNativePx": [
+              1202,
+              1219
+            ],
+            "ySpanNativePx": 17,
+            "soleOffsetFromAcceptedNativeMasterPx": [
+              0,
+              17
+            ]
+          },
+          "threshold": "Exit intentionally steps/lifts the viewer-right foot. The viewer-left support also varies visibly. Bottom7px contour proxy is observational, not proof of whole-foot sliding or a stability PASS. Human original-speed review of footfall and collect-to-settle required.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-04-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-05-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "viewer_right_step_boot_support_variation",
+          "value": {
+            "bottom7pxSupportXProxyRangeNativePx": [
+              889.0,
+              1003.0
+            ],
+            "xSpanNativePx": 114.0,
+            "soleBottomYExclusiveRangeNativePx": [
+              1175,
+              1206
+            ],
+            "ySpanNativePx": 31,
+            "soleOffsetFromAcceptedNativeMasterPx": [
+              -15,
+              16
+            ]
+          },
+          "threshold": "Exit intentionally steps/lifts the viewer-right foot. The viewer-left support also varies visibly. Bottom7px contour proxy is observational, not proof of whole-foot sliding or a stability PASS. Human original-speed review of footfall and collect-to-settle required.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-04-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-05-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "head_body_hair_and_costume_volume_continuity_pending",
+          "value": "Same youthful Daoist swordswoman,crown/white flowers,deep blue-black ponytail,green ivory gold dress and white boots remain. Neck/face turn,head apparent shape,hair mass,sleeves,skirt hem and ribbons vary across independent drawings; frame2 slight head turn and frame4 lookback are visible.",
+          "threshold": "User complete560ms action approval must judge camera/head/body volume and cloth/hair continuity; no automatic art PASS.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-04-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-05-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "single_silver_sword_grip_and_empty_palm_continuity_pending",
+          "value": "All six show one drawn silver sword with gold/jade guard and red tassel held by anatomical RIGHT hand at viewer-left. Anatomical LEFT hand viewer-right is empty open palm. Low diagonal blade angle,apparent blade width/length,guard detail,finger wrapping and palm shapes vary.",
+          "threshold": "Human original-speed review must confirm hand anatomy,grip ownership,sword geometry and safe carry continuity; no prop approval.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-04-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-05-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "exit_step_expression_and_recovery_pacing_pending",
+          "value": "80/80/80/80/80/160ms=560ms;leave400ms at frame6 start. Frame3 visibly lifts/extends viewer-right boot;frame4 returns it to ground and raises empty palm;frame5 collects feet and lowers palm;frame6 reopens stance near master. Frames2/3/5 have open smiles versus closed-mouth frames1/4/6. Right boot shifts from collected frame5 back outward to frame6.",
+          "threshold": "Exact contract timing is met, but one-shot weight,footfall,lookback,expression transitions and collect-to-settle need human original-speed approval. All six remain visible; runtime removal and FX separate.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-04-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-05-v1.png",
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 1,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-01-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 1,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              39,
+              1206,
+              1234
+            ],
+            "visibleMargins": [
+              146,
+              62,
+              114,
+              52
+            ],
+            "alpha1To8Pixels": 60609
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-01-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 2,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 2,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              19,
+              1238,
+              1254
+            ],
+            "visibleMargins": [
+              110,
+              51,
+              117,
+              35
+            ],
+            "alpha1To8Pixels": 78111
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 3,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-03-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 3,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              17,
+              1240,
+              1254
+            ],
+            "visibleMargins": [
+              66,
+              66,
+              77,
+              48
+            ],
+            "alpha1To8Pixels": 113917
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-03-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 4,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 4,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              19,
+              1224,
+              1238
+            ],
+            "visibleMargins": [
+              99,
+              67,
+              108,
+              45
+            ],
+            "alpha1To8Pixels": 63619
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 5,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-05-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 5,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              19,
+              1222,
+              1254
+            ],
+            "visibleMargins": [
+              108,
+              62,
+              124,
+              44
+            ],
+            "alpha1To8Pixels": 85483
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-05-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 6,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 6,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              19,
+              33,
+              1244,
+              1254
+            ],
+            "visibleMargins": [
+              143,
+              60,
+              118,
+              50
+            ],
+            "alpha1To8Pixels": 65381
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/collectible-f01-minion-04/front3q/exit/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "atlas_filtering_unverified",
+          "value": "4080x2720 untrimmed3x2 atlas,8px outer padding,16px gaps,no extrusion.",
+          "threshold": "Unity filtering/compression and runtime import remain not_started.",
+          "files": [
+            "delivery/animations/collectible-f01-minion-04/front3q/exit/atlas.png"
+          ]
+        }
+      ],
+      "batchDate": "20261127"
+    }
+  ],
+  "count": 3,
+  "excludedEarlierReviewRecords": [
+    "records/continuation-20261127/action-overview-v8.json"
+  ],
+  "excludedEarlierPendingIds": [
+    "anim-collectible-f01-minion-01-portrait-exit",
+    "anim-collectible-f01-minion-03-portrait-attack",
+    "anim-collectible-f01-minion-03-portrait-enter",
+    "anim-collectible-f01-minion-03-portrait-exit",
+    "anim-collectible-f01-minion-03-portrait-hurt",
+    "anim-collectible-f01-minion-03-portrait-idle",
+    "anim-collectible-f01-minion-04-portrait-hurt",
+    "anim-collectible-f01-minion-04-portrait-idle"
+  ],
+  "userReviewStatus": "pending",
+  "scope": "Only these complete character-motion packages, no board/UI/Unity acceptance.",
+  "allGameArtComplete": false
+}
