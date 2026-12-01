@@ -1,0 +1,519 @@
+{
+  "recordedAt": "2026-11-30T12:36:01.146542+00:00",
+  "scope": "Exactly one independent Songwen enter complete candidate. No acceptance or shared index mutation.",
+  "actions": [
+    {
+      "id": "anim-collectible-f01-minion-03-portrait-enter",
+      "entityId": "collectible-f01-minion-03",
+      "entityName": "松纹剑侍",
+      "actionId": "enter",
+      "name": "松纹剑侍出场",
+      "category": "character-action",
+      "manifest": "delivery/animations/collectible-f01-minion-03/front3q/enter/animation.json",
+      "animation": "delivery/animations/collectible-f01-minion-03/front3q/enter/animation.json",
+      "animationSha256": "e549ae0a6a24605b135a78f2b939e801d406662220ec2a1dbe411668902d74e3",
+      "file": "delivery/animations/collectible-f01-minion-03/front3q/enter/atlas.png",
+      "sha256": "f038e0dad8f9fb3eb671beb59ab37f78f110b854d0b332bbc5662d1e03e74a5f",
+      "qaRecord": "qa/continuation-20261127/minion03-enter-candidate.json",
+      "contactSheet": "delivery/animations/collectible-f01-minion-03/front3q/enter/previews/contact-light-dark.png",
+      "playbackPreview": "delivery/animations/collectible-f01-minion-03/front3q/enter/previews/enter-light-512.gif",
+      "previews": [
+        "delivery/animations/collectible-f01-minion-03/front3q/enter/previews/enter-light-512.gif",
+        "delivery/animations/collectible-f01-minion-03/front3q/enter/previews/enter-light-128.gif",
+        "delivery/animations/collectible-f01-minion-03/front3q/enter/previews/enter-dark-512.gif",
+        "delivery/animations/collectible-f01-minion-03/front3q/enter/previews/enter-dark-128.gif",
+        "delivery/animations/collectible-f01-minion-03/front3q/enter/previews/contact-light-dark.png",
+        "delivery/animations/collectible-f01-minion-03/front3q/enter/previews/contact-128-light-dark.png",
+        "delivery/animations/collectible-f01-minion-03/front3q/enter/previews/index.html"
+      ],
+      "referenceList": "records/continuation-20261127/minion03-enter-reference-list.json",
+      "referenceListMarkdown": "records/continuation-20261127/minion03-enter-reference-list.md",
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "events": [
+        {
+          "name": "custom:reveal",
+          "atMs": 240
+        }
+      ],
+      "loop": false,
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "actualModel": null,
+      "actualQuality": null,
+      "unityValidation": "not_started",
+      "warnings": [
+        {
+          "id": "actual_step_side_differs_from_prompt",
+          "frame": 2,
+          "value": "Actual viewer-right boot takes the step; frozen prompt requested viewer-left. Raw drawing kept unchanged.",
+          "threshold": "Whole-action art/design review must explicitly assess step side; cannot claim exact prompt compliance.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "body_volume_and_silhouette_continuity_pending_review",
+          "value": {
+            "visibleAlphaAreaPixels": [
+              690802,
+              749034,
+              710451,
+              771891,
+              608764,
+              653633
+            ],
+            "visibleBBoxWidths": [
+              937,
+              1025,
+              950,
+              1033,
+              791,
+              877
+            ],
+            "observation": "Frames2/4 show a broader chest, sword arm, stance and ribbons; frame5 is visibly narrower. The head height/tilt changes through presentation/recovery. These are uncorrected original drawings. Area and bbox are silhouette proxies, not anatomical or3D volume measurements."
+          },
+          "threshold": "Native/contact and whole-action original-speed visual review required; fixed logical root does not prove stable character volume.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-04-v1.png",
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-05-v1.png",
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "foot_registration_and_sheath_motion_pending_review",
+          "value": {
+            "masterLeftBootProxy": {
+              "side": "viewer-left",
+              "region": [
+                280,
+                1000,
+                600,
+                1248
+              ],
+              "soleBottomYExclusive": 1216,
+              "bottom7pxSupportXProxy": 391.0
+            },
+            "masterRightInnerHeelProxy": {
+              "side": "viewer-right-inner-boot-heel-proxy",
+              "region": [
+                700,
+                1000,
+                790,
+                1248
+              ],
+              "soleBottomYExclusive": 1198,
+              "bottom7pxSupportXProxy": 753.0
+            },
+            "frames": [
+              {
+                "frame": 1,
+                "feet": [
+                  {
+                    "side": "viewer-left",
+                    "region": [
+                      280,
+                      1000,
+                      600,
+                      1248
+                    ],
+                    "soleBottomYExclusive": 1216,
+                    "bottom7pxSupportXProxy": 369.0
+                  },
+                  {
+                    "side": "viewer-right-inner-boot-heel-proxy",
+                    "region": [
+                      700,
+                      1000,
+                      790,
+                      1248
+                    ],
+                    "soleBottomYExclusive": 1204,
+                    "bottom7pxSupportXProxy": 747.5
+                  }
+                ]
+              },
+              {
+                "frame": 2,
+                "feet": [
+                  {
+                    "side": "viewer-left",
+                    "region": [
+                      280,
+                      1000,
+                      600,
+                      1248
+                    ],
+                    "soleBottomYExclusive": 1206,
+                    "bottom7pxSupportXProxy": 374.0
+                  },
+                  {
+                    "side": "viewer-right-inner-boot-heel-proxy",
+                    "region": [
+                      700,
+                      1000,
+                      790,
+                      1248
+                    ],
+                    "soleBottomYExclusive": 1224,
+                    "bottom7pxSupportXProxy": 745.5
+                  }
+                ]
+              },
+              {
+                "frame": 3,
+                "feet": [
+                  {
+                    "side": "viewer-left",
+                    "region": [
+                      280,
+                      1000,
+                      600,
+                      1248
+                    ],
+                    "soleBottomYExclusive": 1219,
+                    "bottom7pxSupportXProxy": 385.0
+                  },
+                  {
+                    "side": "viewer-right-inner-boot-heel-proxy",
+                    "region": [
+                      700,
+                      1000,
+                      790,
+                      1248
+                    ],
+                    "soleBottomYExclusive": 1210,
+                    "bottom7pxSupportXProxy": 775.5
+                  }
+                ]
+              },
+              {
+                "frame": 4,
+                "feet": [
+                  {
+                    "side": "viewer-left",
+                    "region": [
+                      280,
+                      1000,
+                      600,
+                      1248
+                    ],
+                    "soleBottomYExclusive": 1211,
+                    "bottom7pxSupportXProxy": 349.5
+                  },
+                  {
+                    "side": "viewer-right-inner-boot-heel-proxy",
+                    "region": [
+                      700,
+                      1000,
+                      790,
+                      1248
+                    ],
+                    "soleBottomYExclusive": 1202,
+                    "bottom7pxSupportXProxy": 760.5
+                  }
+                ]
+              },
+              {
+                "frame": 5,
+                "feet": [
+                  {
+                    "side": "viewer-left",
+                    "region": [
+                      280,
+                      1000,
+                      600,
+                      1248
+                    ],
+                    "soleBottomYExclusive": 1218,
+                    "bottom7pxSupportXProxy": 394.0
+                  },
+                  {
+                    "side": "viewer-right-inner-boot-heel-proxy",
+                    "region": [
+                      700,
+                      1000,
+                      790,
+                      1248
+                    ],
+                    "soleBottomYExclusive": 1203,
+                    "bottom7pxSupportXProxy": 745.0
+                  }
+                ]
+              },
+              {
+                "frame": 6,
+                "feet": [
+                  {
+                    "side": "viewer-left",
+                    "region": [
+                      280,
+                      1000,
+                      600,
+                      1248
+                    ],
+                    "soleBottomYExclusive": 1219,
+                    "bottom7pxSupportXProxy": 392.0
+                  },
+                  {
+                    "side": "viewer-right-inner-boot-heel-proxy",
+                    "region": [
+                      700,
+                      1000,
+                      790,
+                      1248
+                    ],
+                    "soleBottomYExclusive": 1202,
+                    "bottom7pxSupportXProxy": 754.5
+                  }
+                ]
+              }
+            ],
+            "observation": "Left sole support proxy shiftsx349.5..394,y1206..1219; right inner heel proxy shiftsx745..775.5,y1202..1224. Step articulation explains some change; cannot label every shift intentional or fixed-foot stable. Right sheath overlaps boot, so inner heel ROI is used, not the whole right toe baseline."
+          },
+          "threshold": "Logical root remains665,1261 for every exported frame. No pixel correction/foot snapping permitted; user motion review pending.",
+          "files": [
+            "qa/continuation-20261127/minion03-enter-native-boot-grid.png"
+          ]
+        },
+        {
+          "id": "sheathed_sword_shape_and_tassel_continuity_pending_review",
+          "value": "One fully sheathed brown/gold sword, red sword tassel, separate belt tassel and two hands are visible in all source frames. Sword guard/sheath ornaments, shape and lateral placement are freshly redrawn and vary, especially frames2/4 versus5; exact rigid-prop continuity is not confirmed.",
+          "threshold": "Full-action prop/hand review required; no drawn blade, weapon duplication or composited master is claimed.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-04-v1.png",
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-05-v1.png",
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 1,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-01-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 1,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              41,
+              1232,
+              1254
+            ],
+            "visibleMargins": [
+              183,
+              63,
+              134,
+              33
+            ],
+            "alpha1To8Pixels": 25152
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-01-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 2,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 2,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              16,
+              1232,
+              1230
+            ],
+            "visibleMargins": [
+              145,
+              22,
+              84,
+              30
+            ],
+            "alpha1To8Pixels": 33119
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 3,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-03-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 3,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              0,
+              1240,
+              1225
+            ],
+            "visibleMargins": [
+              172,
+              9,
+              132,
+              35
+            ],
+            "alpha1To8Pixels": 34753
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-03-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 4,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 4,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              65,
+              9,
+              1180,
+              1254
+            ],
+            "visibleMargins": [
+              135,
+              20,
+              86,
+              38
+            ],
+            "alpha1To8Pixels": 26498
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 5,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-05-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 5,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              30,
+              1232,
+              1223
+            ],
+            "visibleMargins": [
+              228,
+              32,
+              235,
+              36
+            ],
+            "alpha1To8Pixels": 22794
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-05-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 6,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 6,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              29,
+              1238,
+              1222
+            ],
+            "visibleMargins": [
+              213,
+              32,
+              164,
+              35
+            ],
+            "alpha1To8Pixels": 23320
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/enter/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "atlas_filtering_unverified",
+          "value": "4080x2720 untrimmed3x2 atlas,8px outer padding,16px gaps,no extrusion.",
+          "threshold": "Unity filtering/compression and runtime import remain not_started.",
+          "files": [
+            "delivery/animations/collectible-f01-minion-03/front3q/enter/atlas.png"
+          ]
+        }
+      ],
+      "finalTechnicalVerification": "qa/continuation-20261127/minion03-enter-final-verification.json",
+      "postPackageVisualObservation": "qa/continuation-20261127/minion03-enter-post-package-visual-observation.json",
+      "unityValidatedActions": 0
+    }
+  ],
+  "newAcceptedActions": 0,
+  "allGameArtComplete": false,
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "unityValidatedActions": 0
+}

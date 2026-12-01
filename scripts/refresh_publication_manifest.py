@@ -181,6 +181,20 @@ def main():
                 json_records[name] = json.loads(blobs.get(indexed[name]["gitBlob"]).decode("utf-8-sig"))
             return json_records[name]
 
+        visibility_name = 'records/repository-visibility-20261130.json'
+        if visibility_name in indexed:
+            visibility = read_json(visibility_name)
+            repository = visibility['repository']
+            if (repository['id'] != 1448143844
+                or repository['fullName'] != 'lhl-java/lingfu-duiyi-art'
+                or repository['url'] != manifest['repository']
+                or repository['visibility'] != 'public'
+                or repository['private'] is not False
+                or visibility['source']['url'] != 'https://api.github.com/repos/lhl-java/lingfu-duiyi-art'
+                or visibility['userInstruction']['reply'] != '改为公开仓库，所有人可查看'):
+                raise ValueError('Staged repository visibility evidence does not match this project')
+            manifest.update(visibility='public', visibilityEvidence=visibility_name)
+
         inventory_name = "records/art-inventory.json"
         if inventory_name in indexed:
             inventory = read_json(inventory_name)
@@ -199,6 +213,24 @@ def main():
                             variant.get("actualOutputPath"), variant.get("outputPath"),
                             variant.get("generationRecord"), variant.get("processingRecord")]
                         candidates.update(value for value in relevant if value in files)
+        theme_name='records/ui-spring-theme-acceptance.json'
+        if theme_name in indexed:
+            theme=read_json(theme_name)
+            for state_id,state in theme.get('states',{}).items():
+                path,evidence=state['file'],state['evidence']
+                if path not in files or evidence not in files:
+                    raise ValueError('Accepted festive UI output/evidence is not staged')
+                if hashlib.sha256(blobs.get(indexed[path]['gitBlob'])).hexdigest()!=state['sha256']:
+                    raise ValueError('Accepted festive UI output changed')
+                if hashlib.sha256(blobs.get(indexed[evidence]['gitBlob'])).hexdigest()!=state['evidenceSha256']:
+                    raise ValueError('Accepted festive UI evidence changed')
+                proof=read_json(evidence)
+                if proof.get('source')!='user_message_in_current_chat' or proof.get('explicitUserConfirmation') is not True:
+                    raise ValueError('Festive UI requires exact human evidence')
+                if not any(s['id']==state_id and s['file']==path and s['sha256']==state['sha256'] for s in proof['screens']):
+                    raise ValueError('Festive UI state is outside the human-approved snapshot')
+                accepted_outputs.add(path)
+                accepted_support.update(n for n in (evidence,state.get('reviewedRecord'),path+'.processing.json') if n in files)
         contract_name='animations/action-contract.json'
         if contract_name in indexed:
             contract=read_json(contract_name)

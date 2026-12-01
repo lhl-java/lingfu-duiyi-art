@@ -1,0 +1,108 @@
+{
+  "entityId": "collectible-f01-minion-03",
+  "entityName": "松纹剑侍",
+  "actionId": "idle",
+  "contractActionId": "anim-collectible-f01-minion-03-portrait-idle",
+  "recordedAt": "2026-11-30T11:58:31.896428+00:00",
+  "route": "builtin_image_gen",
+  "artSource": "host_image",
+  "tool": "image_gen.imagegen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "art/characters/collectible-f01-minion-03-master-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-03-master-v1.png",
+    "sha256": "0e065e7bb4c0ab46db07f181fee3bcfd28c8afb5cd13141a18239c2c6aac59f1",
+    "approval": "user_accepted_native_master"
+  },
+  "formalApprovedMaster": {
+    "path": "delivery/characters/collectible-f01-minion-03/master.png",
+    "sha256": "d9a46566ac1cd6ce8f0b69cecede87fcf40533feeea49aa7b10b1cef3ab04331"
+  },
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    620,
+    1216
+  ],
+  "anchorTopLeft": [
+    665,
+    1261
+  ],
+  "anchorBasis": "Own master: alpha>8 left sole1216, right boot sole1206, scabbard tip1215. Logical support midpointx620. Raw artwork never moved to this point.",
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "rest",
+      "durationMs": 500,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/minion03-idle/native-frame-01-rest-v1.txt",
+      "promptSha256": "4a932b99de9023f0f13a32e625b4c92dc0af84f513af939937fb37af132faf83",
+      "source": "animations/collectible-f01-minion-03/front3q/idle/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-idle-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "inhale",
+      "durationMs": 420,
+      "startMs": 500,
+      "prompt": "prompts/continuation-20261127/minion03-idle/native-frame-02-inhale-v1.txt",
+      "promptSha256": "bc88f6ef41444c388bfe5a20ec1396ff3277186cad3b2b6d83fa1c891d9d4198",
+      "source": "animations/collectible-f01-minion-03/front3q/idle/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-idle-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "blink",
+      "durationMs": 180,
+      "startMs": 920,
+      "prompt": "prompts/continuation-20261127/minion03-idle/native-frame-03-blink-v1.txt",
+      "promptSha256": "e172ab0f43a9b10c9e71d304b4ce3f1da33534dfd8e34453b3398981f5a92a95",
+      "source": "animations/collectible-f01-minion-03/front3q/idle/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-idle-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "exhale",
+      "durationMs": 500,
+      "startMs": 1100,
+      "prompt": "prompts/continuation-20261127/minion03-idle/native-frame-04-exhale-v1.txt",
+      "promptSha256": "2425b4a9a6fae27d1741295881d9f10d962d97e8913cce525e58d0e78cdd748c",
+      "source": "animations/collectible-f01-minion-03/front3q/idle/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-idle-native-frame-04-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    500,
+    420,
+    180,
+    500
+  ],
+  "totalDurationMs": 1600,
+  "loop": true,
+  "events": [],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "notes": [
+    "Native accepted master viewed before plan; original card also viewed to cross-check identity, not attached to generation.",
+    "Before EACH call freshly view native master and attach its actual absolute path. No composites or action candidates.",
+    "Native result is immediately copied byte-identically in same functions.exec; receipt and generation sidecar first, then generatedImage.",
+    "Uniform alpha<=8 clear, RGB unchanged, then45px padding only. No fit, scaling, translation, rotation or mirror.",
+    "If interrupted, inspect receipt nativeCacheFile and recover same returned image; maximum2attempts per frame; successful frames never regenerated.",
+    "Direct2D route authorized by motionAuthorization; videoRequired=false. No API/CLI/key route."
+  ]
+}

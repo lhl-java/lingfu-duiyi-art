@@ -1,0 +1,35 @@
+{
+  "entityId": "collectible-f01-minion-03",
+  "actionId": "enter",
+  "recordedAt": "2026-11-30T12:37:49.024776+00:00",
+  "actualTool": "tools.view_image",
+  "actuallyViewed": true,
+  "viewedFiles": [
+    {
+      "path": "delivery/animations/collectible-f01-minion-03/front3q/enter/previews/contact-light-dark.png",
+      "content": "Six exported frames at512 light and dark"
+    },
+    {
+      "path": "delivery/animations/collectible-f01-minion-03/front3q/enter/previews/contact-128-light-dark.png",
+      "content": "Six exported frames at128 light and dark"
+    },
+    {
+      "path": "qa/continuation-20261127/minion03-enter-native-boot-grid.png",
+      "content": "Native1:1 boot/sheath crop grid including master and all six drawings; fixed left sole and right inner-heel proxy markers"
+    }
+  ],
+  "observations": {
+    "512": "All six exported frames retain the bearded stocky Daoist chibi identity, green pine robe, jade disc, gold ribbons, sword tassel and separate belt tassel. Two hands/boots and complete sheathed sword remain identifiable. Light/dark edges have no opaque rectangular background. Torso width/pose and sword/sheath shifts remain visible, especially2/4 versus5; candidate only.",
+    "128": "Broad silhouette, face/beard, green/gold palette and upright sheathed sword remain readable at128. Fine pine/guard/ornament detail reduces and slight facial/jade/ornament changes are less easy to separate. Body-width/leading-foot changes remain noticeable at this size.",
+    "footGrid": "Fixed master reference lines y1216/y1206 remain visible with independent-pose sole and sheath differences. The output root never moves artwork. Inner-right-heel fixed ROI excludes most sheath overlap but does not represent the whole right toe baseline."
+  },
+  "sourceMasterActuallyViewed": true,
+  "outputContactsActuallyViewed": true,
+  "wholeActionOriginalSpeedPlaybackActuallyViewed": false,
+  "wholeActionPlaybackReason": "No GUI/browser/player automation was used. GIF timing was parsed and a single-shot HTML was delivered; static contact inspection does not establish original-speed motion acceptance.",
+  "newAiCalls": 0,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "unityValidatedActions": 0
+}

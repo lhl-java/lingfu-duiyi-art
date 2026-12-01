@@ -1,0 +1,139 @@
+{
+  "entityId": "collectible-f01-minion-03",
+  "entityName": "松纹剑侍",
+  "actionId": "exit",
+  "contractActionId": "anim-collectible-f01-minion-03-portrait-exit",
+  "recordedAt": "2026-11-30T12:48:57.216849+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "art/characters/collectible-f01-minion-03-master-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-03-master-v1.png",
+    "sha256": "0e065e7bb4c0ab46db07f181fee3bcfd28c8afb5cd13141a18239c2c6aac59f1",
+    "approval": "user_accepted_native_master"
+  },
+  "formalApprovedMaster": {
+    "path": "delivery/characters/collectible-f01-minion-03/master.png",
+    "sha256": "d9a46566ac1cd6ce8f0b69cecede87fcf40533feeea49aa7b10b1cef3ab04331"
+  },
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "actualNativeSizePolicy": "Requested1254; no size selector. Preserve and report actual returned size; never resize source.",
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    620,
+    1216
+  ],
+  "anchorTopLeft": [
+    665,
+    1261
+  ],
+  "anchorBasis": "Same Songwen logical root as idle/hurt/enter. Metadata only; never fit or move a drawing.",
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "lower",
+      "durationMs": 80,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/minion03-exit/native-frame-01-lower-v1.txt",
+      "promptSha256": "e8fb22f4a8e39e5a1d62045fbf45cc96046db1a1e04ad7c9d1b09b3dce05f32e",
+      "source": "animations/collectible-f01-minion-03/front3q/exit/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-exit-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "prepare",
+      "durationMs": 80,
+      "startMs": 80,
+      "prompt": "prompts/continuation-20261127/minion03-exit/native-frame-02-prepare-v1.txt",
+      "promptSha256": "08188565ff6720a3f0c4bd3c6f471df3ff1f23913e27b5f31ee3584dfb480693",
+      "source": "animations/collectible-f01-minion-03/front3q/exit/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-exit-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "sidestep",
+      "durationMs": 80,
+      "startMs": 160,
+      "prompt": "prompts/continuation-20261127/minion03-exit/native-frame-03-sidestep-v1.txt",
+      "promptSha256": "43a7dce2bf3ee2c08d5275d25c168e7606e22d90836fb10657745fc68409c323",
+      "source": "animations/collectible-f01-minion-03/front3q/exit/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-exit-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "lookback",
+      "durationMs": 80,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/minion03-exit/native-frame-04-lookback-v1.txt",
+      "promptSha256": "0c49900ec052b99c9ceea5de31311d80a7e339c90851d1c41bf10ed6d3ae3450",
+      "source": "animations/collectible-f01-minion-03/front3q/exit/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-exit-native-frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "collect",
+      "durationMs": 80,
+      "startMs": 320,
+      "prompt": "prompts/continuation-20261127/minion03-exit/native-frame-05-collect-v1.txt",
+      "promptSha256": "ae7d0ff7401c26439ad031c074892ef2c66a99ecbc6871785460fae883fe8096",
+      "source": "animations/collectible-f01-minion-03/front3q/exit/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-exit-native-frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "settle",
+      "durationMs": 160,
+      "startMs": 400,
+      "prompt": "prompts/continuation-20261127/minion03-exit/native-frame-06-settle-v1.txt",
+      "promptSha256": "6ee840b0b6b3aeac7654e285bb21c1101c760eccbc1ae6da7fc09f14c89357af",
+      "source": "animations/collectible-f01-minion-03/front3q/exit/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-exit-native-frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    160
+  ],
+  "totalDurationMs": 560,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:leave",
+      "atMs": 400
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "notes": [
+    "Primary and sole generation reference is this same-character user-accepted native master; no unapproved enter/idle/hurt candidates or other characters attached.",
+    "Freshly tools.view_image native master immediately before EACH generation and attach its actual absolute path.",
+    "Same functions.exec return -> receipt + raw byte-identical project source + generation sidecar -> generatedImage. Preserve native cache.",
+    "Maximum2 real attempts per frame. Record errors/abort truthfully; recover same returned result first. Never regenerate an already successful frame.",
+    "Only builtin image_gen; no paid API/CLI/GUI/browser/Git. Old enter owned set frozen; do not modify shared inventory/docs or other actions.",
+    "Only alpha<=8 set0 with RGB retained plus45px zeroRGBA padding. No per-frame fit/scale/image shift/rotation/mirroring/warp/copy/reverse.",
+    "Character fully visible and normal opacity in all PNGs; leave400 is runtime metadata only. User full-action approval and Unity are pending."
+  ]
+}

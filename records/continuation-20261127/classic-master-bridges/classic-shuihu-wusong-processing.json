@@ -8,7 +8,7 @@
       "path": "classic-expansion-20261129/wusong-master-v1/source.png",
       "sha256": "a4170ec838d07c51404961a875c64c5b5af7c0f7be1b4bcc6a293bf9d9c33b3f",
       "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-wusong-source-link.json",
-      "generationRecordSha256": "710fdeba705339ba868367e46c1ed11f7cdd0c7ece51ef91cd2dc9d6eb28958c",
+      "generationRecordSha256": "2fe23d38a25061d35708ff5a52aa588ae706c74520f700133512b9d953c739fd",
       "originalGenerationRecord": "classic-expansion-20261129/wusong-master-v1/source.png.generation.json",
       "originalGenerationRecordSha256": "3c56977f821240acc3a829fd8320b29a741221790fe7702a6b2204e3c86d8018"
     }
@@ -135,8 +135,22 @@
   ],
   "pivotOrigin": "bottom-left; static master only",
   "actionRoot": null,
-  "artAcceptance": "pending_user_review",
-  "userReview": null,
+  "artAcceptance": "accepted",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-wusong.json",
+    "evidenceSha256": "1f51237bc7434f62281da4ca76e6cd8ccf1ea316a5aa1f809b9cd627b9d91051",
+    "source": "user_message_in_current_chat",
+    "quote": "这 9 张新增角色母图全部通过",
+    "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+    "observedAt": "2026-11-30T12:56:08.644473+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "candidate": {
+      "path": "classic-expansion-20261129/wusong-master-v1/master.png",
+      "sha256": "bbdaf45487e90c26dbf2650168796f02a3397c31e17cb73f656c22acef1dd091"
+    }
+  },
   "unityValidation": "not_started",
   "warnings": [
     "Source has no declared ICC or sRGB chunk; color-space encoding remains unverified.",
@@ -157,5 +171,52 @@
   "originalPackageManifest": "classic-expansion-20261129/wusong-master-v1/package-manifest.json",
   "originalPackageManifestSha256": "f0c906c8e361e76a660e8ebda1ab385125691d882e9d4db794f49ee0cfac163f",
   "pathNormalizationOnly": true,
-  "normalizedAt": "2026-11-30T05:23:02.375769+00:00"
+  "normalizedAt": "2026-11-30T05:23:02.375769+00:00",
+  "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+  "userVisualReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-wusong.json",
+    "evidenceSha256": "1f51237bc7434f62281da4ca76e6cd8ccf1ea316a5aa1f809b9cd627b9d91051",
+    "source": "user_message_in_current_chat",
+    "quote": "这 9 张新增角色母图全部通过",
+    "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+    "observedAt": "2026-11-30T12:56:08.644473+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "candidate": {
+      "path": "classic-expansion-20261129/wusong-master-v1/master.png",
+      "sha256": "bbdaf45487e90c26dbf2650168796f02a3397c31e17cb73f656c22acef1dd091"
+    }
+  },
+  "userVisualReviewPending": false,
+  "userVisualReviewStatus": "confirmed",
+  "visualReview": {
+    "at": "2026-11-30T12:56:23.763521+00:00",
+    "scope": "static_character_master_identity_and_silhouette_only",
+    "humanReview": {
+      "status": "confirmed",
+      "reviewerType": "human_user",
+      "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-wusong.json",
+      "evidenceSha256": "1f51237bc7434f62281da4ca76e6cd8ccf1ea316a5aa1f809b9cd627b9d91051",
+      "source": "user_message_in_current_chat",
+      "quote": "这 9 张新增角色母图全部通过",
+      "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+      "observedAt": "2026-11-30T12:56:08.644473+00:00",
+      "timestampEvidence": "recorded_observation_time_not_message_service_time",
+      "candidate": {
+        "path": "classic-expansion-20261129/wusong-master-v1/master.png",
+        "sha256": "bbdaf45487e90c26dbf2650168796f02a3397c31e17cb73f656c22acef1dd091"
+      }
+    },
+    "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+    "animationAccepted": false,
+    "colorSpaceVerified": false,
+    "unityValidated": false
+  },
+  "originalPackageIsPreApprovalHistoricalSnapshot": true,
+  "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+  "generationRecordSha256": "2fe23d38a25061d35708ff5a52aa588ae706c74520f700133512b9d953c739fd",
+  "actualModel": null,
+  "actualQuality": null,
+  "actionRootMeasured": false
 }

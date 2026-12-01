@@ -1,0 +1,26 @@
+{
+  "schema": "lingfu-duiyi.imagegen-runtime-recovery.v1",
+  "recordedAt": "2026-11-30T11:37:53.821265+00:00",
+  "entityId": "collectible-f01-minion-02",
+  "actionId": "exit",
+  "frame": 6,
+  "originalAttemptReceipt": "records/continuation-20261127/qingzhu-exit-frame-06-v1-call01.json",
+  "originalAttemptReceiptSHA256": "9db4328bca4f4de0ab662554b9b2458d609dfa068bfb3ee3819f22c9b9b22f14",
+  "originalAttemptReceiptPreservedUnmodified": true,
+  "originalRecordedStatus": "in_flight_result_unconfirmed",
+  "observedToolReturn": "functions.exec returned aborted during a tool/runtime refresh; no image_gen result, output_hint, source path or successful native receipt was delivered to this agent.",
+  "recoverableResultInCurrentSession": false,
+  "expectedProjectSourceExists": false,
+  "sameAgentKnownGeneratedDirectory": "C:/Users/luyua/.codex/generated_images/01a22c13-f07b-74c1-99fe-0da2cd888b34",
+  "knownDirectoryInspection": "Only the four already-adopted frame02/03/04/05 outputs were present; no later PNG to recover. No other task cache was searched.",
+  "parentRecoveryInstruction": {
+    "source": "actual collaboration message from /root",
+    "reportedInterruptPreviousStatus": "pending_init",
+    "instruction": "Preserve call01 as unconfirmed; use attempt02 only if no recoverable result; do not change accepted enter or Git during chunk push."
+  },
+  "conclusion": "Original attempt success/failure and remote service execution cannot be confirmed. This is not recorded as a network failure or a successful image.",
+  "nextAction": "One second attempt for missing frame06 using the same actual approved references after opening them again; immediately preserve any actual returned output.",
+  "maxAttemptsForThisFrame": 2,
+  "acceptedEnterModified": false,
+  "gitOrIndexModified": false
+}

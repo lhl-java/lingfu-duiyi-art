@@ -1,6 +1,6 @@
 # 九张经典人物静态母图：真实人审后的采用入口
 
-此说明配套 `scripts/accept_classic_master_candidates.py`。目前九张仍待用户视觉审核；写好脚本、技术检查成功、用户授权追加人物，均不构成这九张图的视觉通过。脚本不会创建批量审批回执。
+此说明配套 `scripts/accept_classic_master_candidates.py`。2026-11-30 已收到用户明确回复“这 9 张新增角色母图全部通过”，并按独立静态母图范围完成采用；原81位与当时已通过30套动作均保留，原始180个包文件和所有图片字节未改。实际回执见 [received-nine-classic-masters-reply.json](../records/user-reviews/20261130/received-nine-classic-masters-reply.json)。当前母图90/90通过；45段新增动作仍需制作和另审。脚本会拒绝重复覆盖这次验收。以下保留采用入口的操作说明和字段规范，不作为新的审批证据。
 
 ## 必须先有真实回复
 

@@ -181,10 +181,31 @@ def main():
         proof = read(state['evidence'])
         assert proof['source'] == 'user_message_in_current_chat' and proof['explicitUserConfirmation'] is True
         assert any(s['id'] == state_id and s['file'] == state['file'] and s['sha256'] == state['sha256'] for s in proof['screens'])
-    for target in (ui, ui_manifest):
+    control_variants = {v['id']: v for row in items if row['category'] == 'ui-control' for v in row['variants']}
+    control_theme_path = 'records/ui-spring-control-state-acceptance.json'
+    control_theme = read(control_theme_path).get('states', {}) if within(control_theme_path).is_file() else {}
+    assert set(control_theme).issubset(control_variants), 'Unknown festive control state'
+    for state_id, state in control_theme.items():
+        assert state['status'] == 'accepted_festive_control_context_art'
+        assert sha(state['file']) == state['sha256']
+        assert sha(state['evidence']) == state['evidenceSha256']
+        proof = read(state['evidence'])
+        assert proof['source'] == 'user_message_in_current_chat' and proof['explicitUserConfirmation'] is True
+        assert any(s['id'] == state_id and s['file'] == state['file'] and s['sha256'] == state['sha256'] for s in proof['controls'])
+    for target, state_key in ((ui, 'states'), (ui_manifest, 'screens')):
         target['springThemeRequiredStates'] = len(ui_variants)
         target['springThemeAcceptedStates'] = len(spring_states)
-        target['allUIArtComplete'] = target['allUIArtComplete'] and len(spring_states) == len(ui_variants)
+        target['springControlThemeRequiredStates'] = len(control_variants)
+        target['springControlThemeAcceptedStates'] = len(control_theme)
+        target['allUIArtComplete'] = (target['allUIArtComplete'] and len(spring_states) == len(ui_variants)
+            and len(control_theme) == len(control_variants))
+        for state in target[state_key]:
+            theme = spring_states.get(state['id'])
+            state['springThemeAcceptance'] = 'accepted_festive_composition_art' if theme else 'not_reviewed'
+            if theme:
+                state['springThemeComposition'] = dict(theme)
+            else:
+                state.pop('springThemeComposition', None)
 
     accepted_actions = [a for a in contract["actions"] if a.get("acceptanceStatus", "").startswith("passed_")]
     candidate_actions = [a for a in contract['actions'] if a not in accepted_actions
@@ -219,6 +240,7 @@ def main():
         uiRequiredSystems=len(ui_rows), uiRequiredStates=len(ui_variants), uiLayoutAcceptedStates=ui["layoutAcceptedStates"],
         uiFinalArtReadySystems=ui["finalArtReadyScreens"], uiFinalArtReadyStates=ui["finalArtReadyStates"],
         uiSpringThemeRequiredStates=len(ui_variants), uiSpringThemeAcceptedStates=len(spring_states),
+        uiSpringControlRequiredStates=len(control_variants), uiSpringControlAcceptedStates=len(control_theme),
         acceptedActionNativePoses=sum(a.get("actualFrames", 0) or 0 for a in accepted_actions),
         acceptedActionFrameOutputFiles=len(accepted_action_outputs),
         requiredActions=len(contract["actions"]), completeActionsAccepted=len(accepted_actions), completeActionsProduced=len(accepted_actions),
@@ -270,7 +292,9 @@ def main():
         incrementalRefresh=dict(at=now, unchangedAcceptedChecksReused=reused, newlyCheckedVariantIds=newly_checked,
             scope="File metadata consistency only; per-asset visual warnings and limitations remain in referenced QA."))
     accepted.update(generatedAt=now, partialDelivery=True, wholeGameArtComplete=False, unityValidated=False,
-        acceptedInventoryUseCases=checked, acceptedFXManifests=fx_manifests)
+        acceptedInventoryUseCases=checked, acceptedFXManifests=fx_manifests,
+        acceptedSpringUICompositions=[dict(id=state_id, **state) for state_id, state in sorted(spring_states.items())],
+        acceptedSpringUIControlContexts=[dict(id=state_id, **state) for state_id, state in sorted(control_theme.items())])
     uncompleted = read("delivery/uncompleted-assets.json")
     uncompleted.update(recordedAt=now, staticUseCases=missing, actions=missing_actions, allGameArtComplete=False)
     report = read("qa/current-delivery-audit.json")

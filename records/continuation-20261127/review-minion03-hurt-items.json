@@ -1,0 +1,282 @@
+{
+  "recordedAt": "2026-11-30T12:45:17.320313+00:00",
+  "scope": "Exactly one own Songwen complete-action candidate. No acceptance or shared-index mutation.",
+  "actions": [
+    {
+      "id": "anim-collectible-f01-minion-03-portrait-hurt",
+      "name": "松纹剑侍受击",
+      "entityId": "collectible-f01-minion-03",
+      "entityName": "松纹剑侍",
+      "actionId": "hurt",
+      "category": "character-action",
+      "manifest": "delivery/animations/collectible-f01-minion-03/front3q/hurt/animation.json",
+      "animation": "delivery/animations/collectible-f01-minion-03/front3q/hurt/animation.json",
+      "animationSha256": "6c2f08aecf24b85bcf0da36a0c64f7ca29004c1d1622a126864a8decfbcefd9a",
+      "file": "delivery/animations/collectible-f01-minion-03/front3q/hurt/atlas.png",
+      "sha256": "f845514724085f395cd2f92453d819a68af1e8cd46dadaed675abdeeb542e0af",
+      "qaRecord": "qa/continuation-20261127/minion03-hurt-candidate.json",
+      "contactSheet": "delivery/animations/collectible-f01-minion-03/front3q/hurt/previews/contact-light-dark.png",
+      "playbackPreview": "delivery/animations/collectible-f01-minion-03/front3q/hurt/previews/hurt-light-512.gif",
+      "previews": [
+        "delivery/animations/collectible-f01-minion-03/front3q/hurt/previews/hurt-light-512.gif",
+        "delivery/animations/collectible-f01-minion-03/front3q/hurt/previews/hurt-light-128.gif",
+        "delivery/animations/collectible-f01-minion-03/front3q/hurt/previews/hurt-dark-512.gif",
+        "delivery/animations/collectible-f01-minion-03/front3q/hurt/previews/hurt-dark-128.gif",
+        "delivery/animations/collectible-f01-minion-03/front3q/hurt/previews/contact-light-dark.png",
+        "delivery/animations/collectible-f01-minion-03/front3q/hurt/previews/contact-128-light-dark.png",
+        "delivery/animations/collectible-f01-minion-03/front3q/hurt/previews/index.html"
+      ],
+      "referenceList": "records/continuation-20261127/minion03-hurt-reference-list.json",
+      "referenceListMarkdown": "records/continuation-20261127/minion03-hurt-reference-list.md",
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "events": [
+        {
+          "name": "custom:recoil",
+          "atMs": 160
+        }
+      ],
+      "loop": false,
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "actualModel": null,
+      "actualQuality": null,
+      "unityValidation": "not_started",
+      "warnings": [
+        {
+          "id": "viewer_left_boot_support_variation",
+          "value": {
+            "xProxyRangeNativePx": [
+              356.0,
+              388.5
+            ],
+            "xSpanNativePx": 32.5,
+            "soleBottomYExclusiveRangeNativePx": [
+              1216,
+              1220
+            ],
+            "ySpanNativePx": 4,
+            "masterXProxy": 391.0,
+            "masterSoleBottomYExclusive": 1216,
+            "perFrameXProxy": [
+              378.5,
+              356.0,
+              388.5,
+              388.5
+            ],
+            "perFrameSoleBottomYExclusive": [
+              1220,
+              1219,
+              1217,
+              1216
+            ]
+          },
+          "threshold": "Planted support should remain visually stable. Fixed-region bottom7px proxy is not a whole-foot translation verdict; no art or runtime correction applied. Whole-action user approval remains pending.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "viewer_right_toe_edge_support_variation",
+          "value": {
+            "xProxyRangeNativePx": [
+              939.0,
+              944.5
+            ],
+            "xSpanNativePx": 5.5,
+            "soleBottomYExclusiveRangeNativePx": [
+              1204,
+              1205
+            ],
+            "ySpanNativePx": 1,
+            "masterXProxy": 943.0,
+            "masterSoleBottomYExclusive": 1204,
+            "perFrameXProxy": [
+              939.0,
+              943.5,
+              944.0,
+              944.5
+            ],
+            "perFrameSoleBottomYExclusive": [
+              1204,
+              1205,
+              1205,
+              1205
+            ]
+          },
+          "threshold": "Planted support should remain visually stable. Fixed-region bottom7px proxy is not a whole-foot translation verdict; no art or runtime correction applied. Whole-action user approval remains pending.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "hurt_grounded_left_boot_continuity_pending",
+          "value": "Native recoil left boot outline is visibly farther left than master/ready poses; bottom7px proxy356vs master391 (35px difference), and sole1219vs1216. Overall hurt left proxy span32.5px. No corrective per-frame move applied.",
+          "threshold": "User original-speed review must judge support/slide acceptability; if correction is required it must be a new anatomical source edit rather than image shifting.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "hurt_head_body_equipment_paint_continuity_pending",
+          "value": "Head/backward tilt, bun/ribbon envelope, shoulder volume and embroidered/gold sheath details vary across independently drawn phases; held side and sheathed ownership are preserved.",
+          "threshold": "User whole-action identity/volume/prop continuity approval required.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "hurt_recovery_transition_pending",
+          "value": "Frame3 soften already wears a slight smile and is close to ready posture. Impact70ms/recoil90ms/soften100ms/recover140ms and160ms cue need original-speed approval.",
+          "threshold": "No automatic recovery-rhythm/anatomy acceptance; Unity event/runtime validation remains not_started.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-01-v1.png",
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png",
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png",
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 1,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-01-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 2,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 2,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              19,
+              1236,
+              1254
+            ],
+            "visibleMargins": [
+              114,
+              70,
+              93,
+              35
+            ],
+            "alpha1To8Pixels": 31278
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; delivery uniformly clears only alpha<=8; native retained.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 3,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 3,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              28,
+              1253,
+              1234
+            ],
+            "visibleMargins": [
+              215,
+              31,
+              174,
+              37
+            ],
+            "alpha1To8Pixels": 30751
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; delivery uniformly clears only alpha<=8; native retained.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 4,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 4,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              18,
+              1232,
+              1222
+            ],
+            "visibleMargins": [
+              213,
+              20,
+              170,
+              38
+            ],
+            "alpha1To8Pixels": 23579
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; delivery uniformly clears only alpha<=8; native retained.",
+          "files": [
+            "animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "atlas_filtering_unverified",
+          "value": "2720x2720 untrimmed2x2 atlas,8px outer padding,16px gaps,no extrusion.",
+          "threshold": "Unity filtering/compression and runtime import remain not_started.",
+          "files": [
+            "delivery/animations/collectible-f01-minion-03/front3q/hurt/atlas.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "newAcceptedActions": 0,
+  "allGameArtComplete": false,
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

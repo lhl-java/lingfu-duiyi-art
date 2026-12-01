@@ -1,0 +1,138 @@
+{
+  "entityId": "collectible-f01-minion-03",
+  "entityName": "松纹剑侍",
+  "actionId": "enter",
+  "contractActionId": "anim-collectible-f01-minion-03-portrait-enter",
+  "recordedAt": "2026-11-30T12:04:51.754146+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "art/characters/collectible-f01-minion-03-master-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-03-master-v1.png",
+    "sha256": "0e065e7bb4c0ab46db07f181fee3bcfd28c8afb5cd13141a18239c2c6aac59f1",
+    "approval": "user_accepted_native_master"
+  },
+  "formalApprovedMaster": {
+    "path": "delivery/characters/collectible-f01-minion-03/master.png",
+    "sha256": "d9a46566ac1cd6ce8f0b69cecede87fcf40533feeea49aa7b10b1cef3ab04331"
+  },
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    620,
+    1216
+  ],
+  "anchorTopLeft": [
+    665,
+    1261
+  ],
+  "anchorBasis": "Same entity accepted master measured by idle/hurt owner: left boot1216/right1206; source logical root620,1216. No pixels moved to this metadata.",
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "perFrameTransformsForbidden": true,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "gather",
+      "durationMs": 80,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/minion03-enter/native-frame-01-gather-v1.txt",
+      "promptSha256": "295225906c1e17edc04b8467549cbd3c3451108c1a9cb22ff334ed37380db6d6",
+      "source": "animations/collectible-f01-minion-03/front3q/enter/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-enter-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "step",
+      "durationMs": 80,
+      "startMs": 80,
+      "prompt": "prompts/continuation-20261127/minion03-enter/native-frame-02-step-v1.txt",
+      "promptSha256": "598c9eb0364d47b71d7ea9505d1a03090bfaeddfedfa6b08fbe41d4f8e717ff5",
+      "source": "animations/collectible-f01-minion-03/front3q/enter/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-enter-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "present",
+      "durationMs": 80,
+      "startMs": 160,
+      "prompt": "prompts/continuation-20261127/minion03-enter/native-frame-03-present-v1.txt",
+      "promptSha256": "1c73f798e632f207898933364aa81e31b7f4a08a964121b1fcbca6f0444b1b92",
+      "source": "animations/collectible-f01-minion-03/front3q/enter/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-enter-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "reveal",
+      "durationMs": 120,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/minion03-enter/native-frame-04-reveal-v1.txt",
+      "promptSha256": "14d435a70b1d9db37cd054de1fda66aeda54ae8baa926311dbf3a44cfbe2bcf4",
+      "source": "animations/collectible-f01-minion-03/front3q/enter/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-enter-native-frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "recover",
+      "durationMs": 100,
+      "startMs": 360,
+      "prompt": "prompts/continuation-20261127/minion03-enter/native-frame-05-recover-v1.txt",
+      "promptSha256": "db99ea8c54c136cb25761e97b4c50745a0f99e6dee33832d882e7b7c7d06d689",
+      "source": "animations/collectible-f01-minion-03/front3q/enter/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-enter-native-frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "ready",
+      "durationMs": 100,
+      "startMs": 460,
+      "prompt": "prompts/continuation-20261127/minion03-enter/native-frame-06-ready-v1.txt",
+      "promptSha256": "8a75ef060d032dc772cb255ff3993df6336c0d44ba00bd4e4485cc8e3cc5bf22",
+      "source": "animations/collectible-f01-minion-03/front3q/enter/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-enter-native-frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    80,
+    80,
+    80,
+    120,
+    100,
+    100
+  ],
+  "totalDurationMs": 560,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:reveal",
+      "atMs": 240
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "maximumAttemptsPerFrame": 2,
+  "notes": [
+    "Six distinct original direct2D keyframes; approved same-character native master is sole generation input.",
+    "Native master and card were actually viewed before planning. Card is identity cross-check only, not generation input.",
+    "Before EVERY call actually open native master and attach its absolute path. No composites or other characters.",
+    "Capture returned native bytes, receipt and generation sidecar same exec before generatedImage. Retain original cache.",
+    "Native size is requested1254 but tool has no size selector; preserve/report actual output. Never resize to pretend native size.",
+    "Only uniform alpha<=8 clear with RGB unchanged then45pxpadding; no fit, frame translation, scale, flip, rotate, warp, duplication or reverse playback.",
+    "Candidate only; user whole-action approval and Unity validation remain separate. FX separately delivered."
+  ]
+}

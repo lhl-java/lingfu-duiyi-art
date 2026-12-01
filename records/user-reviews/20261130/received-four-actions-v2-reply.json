@@ -1,0 +1,19 @@
+{
+  "schema": "lingfu-duiyi.received-action-batch-reply.v1",
+  "id": "four-actions-v2",
+  "source": "user_message_in_current_chat",
+  "reviewerType": "human_user",
+  "decision": "approved_all_actions_in_exact_snapshot",
+  "explicitUserConfirmation": true,
+  "userQuote": "这 4 套旧批动作全部通过",
+  "userQuestion": "还有旧批这 4 套完整动作尚无验收结论，请审核：E:/work/lingfu-duiyi-art/previews/continuation-20261127/action-overview-v2.html。仅含苏小铃出场、胡百草待机／受击／施法，均有明暗原速和128像素预览。是否全部通过，或哪些需要修改？这页与刚通过的 v6 五套不同；实际逐帧参考见 E:/work/lingfu-duiyi-art/docs/actual-reference-inputs-20261127.md。",
+  "sourceQuestionCallId": "call_1ee054e1f5a14e93874fbae7058d702a",
+  "questionItemId": "[\"request_user_input_async\",\"call_1ee054e1f5a14e93874fbae7058d702a\",0]",
+  "observedAt": "2026-11-30T11:38:38.548055+00:00",
+  "timestampEvidence": "recorded_observation_time_not_message_service_time",
+  "reviewedOverview": "records/continuation-20261127/action-overview-v2.json",
+  "reviewedOverviewSha256": "a20c64483a2b5456cf59b142cf2dbf347e7ec549697c5a786c31c04aa84c8a59",
+  "reviewedPageSha256": "f26725cd335ff4cfae8850b117f32ec752f4450eac65a5a34cbf5dbef6dbb34f",
+  "actionCount": 4,
+  "scope": "Only4 complete actions in immutablev2. Current c3dee62 transport remains fixed; this approval is a working-tree follow-up for next commit, never a rewrite."
+}

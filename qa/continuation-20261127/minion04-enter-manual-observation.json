@@ -1,0 +1,349 @@
+{
+  "entityId": "collectible-f01-minion-04",
+  "entityName": "踏云女侠",
+  "actionId": "enter",
+  "recordedAt": "2026-11-30T13:58:42.123874+00:00",
+  "actualViewTool": "tools.view_image",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "actuallyInspectedNativeMaster": true,
+  "viewedFiles": [
+    "art/characters/collectible-f01-minion-04-master-v1.png",
+    "qa/continuation-20261127/minion04-enter-native-contact.png",
+    "qa/continuation-20261127/minion04-enter-native-boot-grid.png"
+  ],
+  "nativeMasterFreshlyViewedBeforeEachOfSixGenerationCalls": true,
+  "actualGenerationCalls": 6,
+  "allSixNativeCopiesReceiptsAndGenSavedSameExec": true,
+  "anchorTopLeft": [
+    842,
+    1247
+  ],
+  "sourceAnchorTopLeft": [
+    797,
+    1202
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "scale": 1,
+  "perFrameTranslation": [
+    0,
+    0
+  ],
+  "identityReview": "Actually viewed this character accepted inventory native master before each generation and inspected all-six light/dark native contact. Young Daoist chibi swordswoman, long deep blue-black high ponytail, gold/jade/white-flower crown, jade-green/ivory/gold skirt, white boots, right-hand silver sword at viewer-left and empty left palm viewer-right remain recognisable. No other character/action candidate used as input.",
+  "limbReview": "Two hands/arms and two white boots visible in all six contact cells. Right hand wraps original silver sword hilt, empty left hand stays viewer-right. No obvious extra limb at inspected scale; finger/anatomy continuity is not accepted.",
+  "perFrameObservations": [
+    {
+      "frame": 1,
+      "phase": "gather",
+      "observed": "Chin/chest lowered, eyelids lowered and both knees visibly compress. Right hand viewer-left still grips one complete silver sword at a slightly lower near-horizontal height. Empty left palm viewer-right, two white boots, flowers and two red tassels visible."
+    },
+    {
+      "frame": 2,
+      "phase": "step",
+      "observed": "Eyes open and chest rises; viewer-left boot steps forward but also visibly moves inward toward viewer-right. Fixed-region bottom7px proxy isx739.5,y1217 versus master639.5,1202, exceeding a precise10px forward-only guarantee. Right boot stays near its original side. Full sword and open empty left hand remain."
+    },
+    {
+      "frame": 3,
+      "phase": "present",
+      "observed": "Chest opens, head faces viewer and sword/palm extend. Viewer-left leg is much more spread outward than frame2; bottom proxyx577,y1226. Ponytail/crown envelope rises and hair/skirt silhouette expands. Original sword remains one silver blade pointing viewer-left. Complete blade/tassels/boots remain in frame."
+    },
+    {
+      "frame": 4,
+      "phase": "reveal",
+      "observed": "Friendly open-mouth smile, open chest and stable-looking broad stance near master; empty left palm at viewer-right is visibly more spread/turned to present outward. Anatomical right hand at viewer-left retains single complete silver sword. Fresh arm/finger and skirt drawing; no FX or background."
+    },
+    {
+      "frame": 5,
+      "phase": "recover",
+      "observed": "Shoulders/elbows relax, mouth softens and empty left palm returns toward a more upright angle. Right hand still holds the one silver sword with apparent hilt/blade placement shifted. Long ponytail/ribbons and layered skirt settle; boots near master regions. Painted ornament and hair details change."
+    },
+    {
+      "frame": 6,
+      "phase": "ready",
+      "observed": "Settled front3q stance close to accepted master, eyes open and cheerful mouth. Same long dark high ponytail, crown/white flowers, green/ivory/gold skirt and white boots. Right hand viewer-left grips full silver sword, left hand viewer-right remains empty open palm. New independent end drawing."
+    }
+  ],
+  "footProxyCaveat": "Both white boots use fixed native regions expanded to cover new entry poses without per-frame fitting. Bottom7px alpha support is a contour proxy, not an entire-foot translation verdict. Root797,1202 is from this accepted native master alone and is unchanged metadata, never inferred from a frame proxy.",
+  "warnings": [
+    {
+      "id": "entry_step_and_ground_support_continuity_pending",
+      "value": {
+        "observation": "Frame2 viewer-left boot moves inward toward viewer-right while advancing; frame3 immediately spreads it much farther viewer-left. Left bottom7px support proxies spanx577..739.5 andy1203..1226, versus master639.5,1202. This does not establish the exact10px forward-only small arrival step requested. Right boot contour also varies. No correction or registration transform applied.",
+        "frames": [
+          {
+            "frame": 1,
+            "left": {
+              "side": "viewer-left-white-boot-fixed-region",
+              "region": [
+                500,
+                1000,
+                830,
+                1248
+              ],
+              "soleBottomYExclusive": 1203,
+              "bottom7pxSupportXProxy": 636.5
+            },
+            "right": {
+              "side": "viewer-right-white-boot-fixed-region",
+              "region": [
+                840,
+                1000,
+                1100,
+                1248
+              ],
+              "soleBottomYExclusive": 1192,
+              "bottom7pxSupportXProxy": 951.5
+            }
+          },
+          {
+            "frame": 2,
+            "left": {
+              "side": "viewer-left-white-boot-fixed-region",
+              "region": [
+                500,
+                1000,
+                830,
+                1248
+              ],
+              "soleBottomYExclusive": 1217,
+              "bottom7pxSupportXProxy": 739.5
+            },
+            "right": {
+              "side": "viewer-right-white-boot-fixed-region",
+              "region": [
+                840,
+                1000,
+                1100,
+                1248
+              ],
+              "soleBottomYExclusive": 1192,
+              "bottom7pxSupportXProxy": 966.5
+            }
+          },
+          {
+            "frame": 3,
+            "left": {
+              "side": "viewer-left-white-boot-fixed-region",
+              "region": [
+                500,
+                1000,
+                830,
+                1248
+              ],
+              "soleBottomYExclusive": 1226,
+              "bottom7pxSupportXProxy": 577.0
+            },
+            "right": {
+              "side": "viewer-right-white-boot-fixed-region",
+              "region": [
+                840,
+                1000,
+                1100,
+                1248
+              ],
+              "soleBottomYExclusive": 1200,
+              "bottom7pxSupportXProxy": 968.5
+            }
+          },
+          {
+            "frame": 4,
+            "left": {
+              "side": "viewer-left-white-boot-fixed-region",
+              "region": [
+                500,
+                1000,
+                830,
+                1248
+              ],
+              "soleBottomYExclusive": 1204,
+              "bottom7pxSupportXProxy": 634.0
+            },
+            "right": {
+              "side": "viewer-right-white-boot-fixed-region",
+              "region": [
+                840,
+                1000,
+                1100,
+                1248
+              ],
+              "soleBottomYExclusive": 1193,
+              "bottom7pxSupportXProxy": 955.0
+            }
+          },
+          {
+            "frame": 5,
+            "left": {
+              "side": "viewer-left-white-boot-fixed-region",
+              "region": [
+                500,
+                1000,
+                830,
+                1248
+              ],
+              "soleBottomYExclusive": 1204,
+              "bottom7pxSupportXProxy": 643.5
+            },
+            "right": {
+              "side": "viewer-right-white-boot-fixed-region",
+              "region": [
+                840,
+                1000,
+                1100,
+                1248
+              ],
+              "soleBottomYExclusive": 1196,
+              "bottom7pxSupportXProxy": 959.5
+            }
+          },
+          {
+            "frame": 6,
+            "left": {
+              "side": "viewer-left-white-boot-fixed-region",
+              "region": [
+                500,
+                1000,
+                830,
+                1248
+              ],
+              "soleBottomYExclusive": 1206,
+              "bottom7pxSupportXProxy": 641.0
+            },
+            "right": {
+              "side": "viewer-right-white-boot-fixed-region",
+              "region": [
+                840,
+                1000,
+                1100,
+                1248
+              ],
+              "soleBottomYExclusive": 1192,
+              "bottom7pxSupportXProxy": 973.0
+            }
+          }
+        ],
+        "master": [
+          {
+            "side": "viewer-left-white-boot-fixed-region",
+            "region": [
+              500,
+              1000,
+              830,
+              1248
+            ],
+            "soleBottomYExclusive": 1202,
+            "bottom7pxSupportXProxy": 639.5
+          },
+          {
+            "side": "viewer-right-white-boot-fixed-region",
+            "region": [
+              840,
+              1000,
+              1100,
+              1248
+            ],
+            "soleBottomYExclusive": 1190,
+            "bottom7pxSupportXProxy": 954.0
+          }
+        ]
+      },
+      "threshold": "User complete-action original-speed foot/step/anatomy review required. Contour proxies are not a whole-foot translation verdict; fixed root metadata does not prove stable support.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/enter/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/enter/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/enter/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/enter/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-04/front3q/enter/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-04/front3q/enter/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "head_body_hair_skirt_volume_continuity_pending",
+      "value": {
+        "silhouetteAlphaAreas": [
+          604525,
+          607396,
+          659589,
+          589983,
+          560391,
+          575942
+        ],
+        "visibleBBoxes": [
+          [
+            51,
+            74,
+            1162,
+            1203
+          ],
+          [
+            44,
+            65,
+            1184,
+            1217
+          ],
+          [
+            29,
+            34,
+            1189,
+            1226
+          ],
+          [
+            48,
+            67,
+            1197,
+            1204
+          ],
+          [
+            75,
+            67,
+            1141,
+            1204
+          ],
+          [
+            47,
+            61,
+            1158,
+            1206
+          ]
+        ],
+        "observation": "Frame3 ponytail/crown envelope rises to34px vs accepted68px and broadens hair/skirt/leg silhouette. Gather head is lowered and clothing compressed; frame5 narrows again. Face, flowers, crown, cuff and skirt cloud motifs are independently redrawn and vary. Silhouette area is not anatomical or3D volume."
+      },
+      "threshold": "User full-action identity/head-body-volume and hair/cloth-detail continuity review required. No stable-volume PASS claimed.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/enter/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/enter/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/enter/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/enter/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-04/front3q/enter/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-04/front3q/enter/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "silver_sword_open_palm_and_finger_continuity_pending",
+      "value": "All six images retain one full silver sword in anatomical right hand viewer-left and an empty anatomical left hand viewer-right, two boots and separate sword/belt tassels. Blade angle/apparent length, gold/jade guard details and grip fingers vary. Reveal4 palm spreads/rotates more than preceding/following upright palms; exact finger/rigid-prop continuity is not approved.",
+      "threshold": "Original-speed sword/palm/hand anatomy review required. No swapped holding side, second weapon or scabbard observed at inspected contact scale.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/enter/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/enter/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/enter/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/enter/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-04/front3q/enter/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-04/front3q/enter/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "entry_reveal_and_recovery_rhythm_unvalidated",
+      "value": "6frames80/80/80/120/100/100ms=560ms, reveal240 at frame4 start. Art cue only; no FX added. Static source/contact inspection does not establish original-speed whole-action rhythm or runtime event wiring.",
+      "threshold": "Full-action user approval and Unity import/event/runtime verification remain pending.",
+      "files": [
+        "records/continuation-20261127/minion04-enter-native-plan.json"
+      ]
+    }
+  ],
+  "userReviewConfirmed": false,
+  "artAcceptance": "candidate_pending_user_review",
+  "unityValidation": "not_started",
+  "unityValidatedActions": 0,
+  "noGUIBrowserOrEngineInspection": true
+}

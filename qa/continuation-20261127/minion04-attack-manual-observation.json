@@ -1,0 +1,235 @@
+{
+  "entityId": "collectible-f01-minion-04",
+  "entityName": "踏云女侠",
+  "actionId": "attack",
+  "recordedAt": "2026-11-30T14:04:18.557237+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "actualViewedFiles": [
+    "art/characters/collectible-f01-minion-04-master-v1.png",
+    "qa/continuation-20261127/minion04-attack-native-contact.png",
+    "qa/continuation-20261127/minion04-attack-native-boot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    797,
+    1202
+  ],
+  "anchorTopLeft": [
+    842,
+    1247
+  ],
+  "inspectionKind": "Actual static native light/dark and1to1boot-grid inspection only.",
+  "notes": [
+    "Actually tools.view_image opened the accepted native master before every call and inspected the newly made master+6native light/dark contact and fixed1:1 boot grid. Prior idle/hurt candidates were never image inputs.",
+    "Accepted youthful Daoist Q identity, blue-black high ponytail, gold/jade white-flower crown, jade/ivory/gold short layered robe/skirt, round jade belt, white boots and two red tassels remain recognizable. Same front3q camera and soft warm painted daylight.",
+    "Right sword shoulder/elbow/wrist visibly articulate through six different poses. Empty left arm/palm balances; one silver blade fully visible per frame, no scabbard, duplicated/ghost blade, opponent, blood, slash trail or particles.",
+    "Exact boot footprint stability is not met by static sources: left boot in1/2/3 is farther left than4/5/6, and right sole contour changes strongly. Native footgrid shows this; fixed root metadata never repositions artwork. FixedROI can clip parts of shifted boot contours, so bottom-band numbers are local proxies.",
+    "Hair/ribbon/cloth and two red tassel motion is freshly painted, with detail/volume changes; sword apparent dimensions and grip/palm fingers require whole-action review.",
+    "Every source is preserved byte-identically with native1254RGBA; onlyuniformalpha<=8clearRGBpreserved+45padding is authorized for delivery. No original-speed browser/GUI or Unity run occurred."
+  ],
+  "supportObservations": [
+    {
+      "perFrameBottom7pxXProxy": [
+        606.0,
+        605.5,
+        611.0,
+        640.0,
+        640.0,
+        640.0
+      ],
+      "perFrameSoleBottomYExclusive": [
+        1207,
+        1207,
+        1210,
+        1204,
+        1204,
+        1204
+      ],
+      "xRangeNativePx": [
+        605.5,
+        640.0
+      ],
+      "xSpanNativePx": 34.5,
+      "yRangeNativePx": [
+        1204,
+        1210
+      ],
+      "ySpanNativePx": 6,
+      "acceptedMasterXProxy": 639.5,
+      "acceptedMasterSoleBottomYExclusive": 1202
+    },
+    {
+      "perFrameBottom7pxXProxy": [
+        976.5,
+        920.0,
+        941.0,
+        975.5,
+        975.0,
+        962.0
+      ],
+      "perFrameSoleBottomYExclusive": [
+        1192,
+        1195,
+        1192,
+        1193,
+        1192,
+        1192
+      ],
+      "xRangeNativePx": [
+        920.0,
+        976.5
+      ],
+      "xSpanNativePx": 56.5,
+      "yRangeNativePx": [
+        1192,
+        1195
+      ],
+      "ySpanNativePx": 3,
+      "acceptedMasterXProxy": 954.0,
+      "acceptedMasterSoleBottomYExclusive": 1190
+    }
+  ],
+  "warnings": [
+    {
+      "id": "viewer_left_boot_support_and_contour_variation",
+      "value": {
+        "perFrameBottom7pxXProxy": [
+          606.0,
+          605.5,
+          611.0,
+          640.0,
+          640.0,
+          640.0
+        ],
+        "perFrameSoleBottomYExclusive": [
+          1207,
+          1207,
+          1210,
+          1204,
+          1204,
+          1204
+        ],
+        "xRangeNativePx": [
+          605.5,
+          640.0
+        ],
+        "xSpanNativePx": 34.5,
+        "yRangeNativePx": [
+          1204,
+          1210
+        ],
+        "ySpanNativePx": 6,
+        "acceptedMasterXProxy": 639.5,
+        "acceptedMasterSoleBottomYExclusive": 1202
+      },
+      "threshold": "Same fixed native ROI local alpha-contour measurement, not entire-foot tracking. Planted support and acceptable attack weight transfer require original-speed review; no per-frame alignment or transform correction applied.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "viewer_right_boot_support_and_contour_variation",
+      "value": {
+        "perFrameBottom7pxXProxy": [
+          976.5,
+          920.0,
+          941.0,
+          975.5,
+          975.0,
+          962.0
+        ],
+        "perFrameSoleBottomYExclusive": [
+          1192,
+          1195,
+          1192,
+          1193,
+          1192,
+          1192
+        ],
+        "xRangeNativePx": [
+          920.0,
+          976.5
+        ],
+        "xSpanNativePx": 56.5,
+        "yRangeNativePx": [
+          1192,
+          1195
+        ],
+        "ySpanNativePx": 3,
+        "acceptedMasterXProxy": 954.0,
+        "acceptedMasterSoleBottomYExclusive": 1190
+      },
+      "threshold": "Same fixed native ROI local alpha-contour measurement, not entire-foot tracking. Planted support and acceptable attack weight transfer require original-speed review; no per-frame alignment or transform correction applied.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "attack_boot_footprint_continuity_pending",
+      "value": "Ready/windup/strike left boot is visibly farther viewer-left than accepted master and follow/retract/recover; fixedROI bottom7px proxy606/605.5/611 versus master639.5 and latter640. Right proxy varies920..976.5 versus master954. No planted-foot or exact-footprint compliance claim.",
+      "threshold": "User complete-action original-speed support/slide and weight-shift review required. Any correction must redraw source anatomy rather than shifting, scaling or fitting frames.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "attack_identity_body_hair_costume_volume_pending",
+      "value": "Head/face/high-ponytail and crown envelope, waist/skirt silhouette, white flowers/cloud motifs and fitting details vary across independently drawn poses, strongest when knees coil2 and chest leans3. Same metadata root does not prove stable anatomical or painted volume.",
+      "threshold": "User whole-action identity, head/body volume, light/material and cloth/hair continuity approval required; silhouette extrema are pose-dependent and not3D volume.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "attack_rigid_silver_sword_and_hand_continuity_pending",
+      "value": "Six drawings keep one drawn silver sword in anatomical right hand viewer-left, empty left palm viewer-right. Blade angles clearly change from horizontal1 to upper-left2, down-left3/4, upper-left5 and horizontal6. Apparent blade length/width, gold/jade guard, grip and palm fingers change with independent drawings; rigid dimensions and hand anatomy are not approved.",
+      "threshold": "Original-speed rigid-prop, grip/finger/wrist and actual joint-swing review required. No second sword, scabbard, swapped holding side, victim or external FX observed in actual contacts.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "attack_phase_spacing_hit_and_recovery_pending",
+      "value": "Six clear new joint poses show preparation, raised sword, downward cut, lower followthrough, retract and ready. Planned100/140/70/90/100/140ms=640ms;hit240 exactly starts frame3. Static contact cannot establish swing smoothness, hit timing perception or return-to-ready rhythm.",
+      "threshold": "User original-speed whole-action approval and Unity hit-event/runtime validation remain pending.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png"
+      ]
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "newAcceptedActions": 0
+}

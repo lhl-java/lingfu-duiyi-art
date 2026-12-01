@@ -1,0 +1,113 @@
+{
+  "entityId": "collectible-f01-minion-03",
+  "entityName": "松纹剑侍",
+  "actionId": "hurt",
+  "contractActionId": "anim-collectible-f01-minion-03-portrait-hurt",
+  "recordedAt": "2026-11-30T11:58:31.902953+00:00",
+  "route": "builtin_image_gen",
+  "artSource": "host_image",
+  "tool": "image_gen.imagegen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "art/characters/collectible-f01-minion-03-master-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-03-master-v1.png",
+    "sha256": "0e065e7bb4c0ab46db07f181fee3bcfd28c8afb5cd13141a18239c2c6aac59f1",
+    "approval": "user_accepted_native_master"
+  },
+  "formalApprovedMaster": {
+    "path": "delivery/characters/collectible-f01-minion-03/master.png",
+    "sha256": "d9a46566ac1cd6ce8f0b69cecede87fcf40533feeea49aa7b10b1cef3ab04331"
+  },
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    620,
+    1216
+  ],
+  "anchorTopLeft": [
+    665,
+    1261
+  ],
+  "anchorBasis": "Own master: alpha>8 left sole1216, right boot sole1206, scabbard tip1215. Logical support midpointx620. Raw artwork never moved to this point.",
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "impact",
+      "durationMs": 70,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/minion03-hurt/native-frame-01-impact-v1.txt",
+      "promptSha256": "990b309dc3b41cc84a7faa44600f94fd6cdb04162280e0a22e7882526d6e508b",
+      "source": "animations/collectible-f01-minion-03/front3q/hurt/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-hurt-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "recoil",
+      "durationMs": 90,
+      "startMs": 70,
+      "prompt": "prompts/continuation-20261127/minion03-hurt/native-frame-02-recoil-v1.txt",
+      "promptSha256": "7682b8c2019c0b7eb1ab70056e7f43cd285dd2ed23021d7da73349d9f6a1fabc",
+      "source": "animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-hurt-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "soften",
+      "durationMs": 100,
+      "startMs": 160,
+      "prompt": "prompts/continuation-20261127/minion03-hurt/native-frame-03-soften-v1.txt",
+      "promptSha256": "7d826b521704f9f47058688aad19e67f24c7200783d7804a1a4a37ac75343db0",
+      "source": "animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-hurt-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "recover",
+      "durationMs": 140,
+      "startMs": 260,
+      "prompt": "prompts/continuation-20261127/minion03-hurt/native-frame-04-recover-v1.txt",
+      "promptSha256": "a6639d392e97b4c8f218429a18d630e867151823e3a666bdc6ca1afdbb8acf00",
+      "source": "animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion03-hurt-native-frame-04-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 400,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:recoil",
+      "atMs": 160
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "notes": [
+    "Native accepted master viewed before plan; original card also viewed to cross-check identity, not attached to generation.",
+    "Before EACH call freshly view native master and attach its actual absolute path. No composites or action candidates.",
+    "Native result is immediately copied byte-identically in same functions.exec; receipt and generation sidecar first, then generatedImage.",
+    "Uniform alpha<=8 clear, RGB unchanged, then45px padding only. No fit, scaling, translation, rotation or mirror.",
+    "If interrupted, inspect receipt nativeCacheFile and recover same returned image; maximum2attempts per frame; successful frames never regenerated.",
+    "Direct2D route authorized by motionAuthorization; videoRequired=false. No API/CLI/key route."
+  ]
+}

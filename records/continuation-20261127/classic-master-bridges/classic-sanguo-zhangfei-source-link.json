@@ -52,8 +52,67 @@
   "modelQualityReason": "Host-managed; no actual model or quality disclosed",
   "generationRecordedAt": "2026-11-30T04:51:01.152909+00:00",
   "normalizedAt": "2026-11-30T05:23:02.361540+00:00",
-  "artAcceptance": "pending_user_review",
-  "userVisualReviewStatus": "pending",
+  "artAcceptance": "accepted",
+  "userVisualReviewStatus": "confirmed",
   "unityValidation": "not_started",
-  "note": "A path bridge to original metadata, not another generation. Submitted parameters and complete edit history remain bound by original-record SHA."
+  "note": "A path bridge to original metadata, not another generation. Submitted parameters and complete edit history remain bound by original-record SHA.",
+  "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-zhangfei.json",
+    "evidenceSha256": "3ce50f61e12d8c968d4b96fd0e478cded3512f1576956ae41f91db86c3ac96f1",
+    "source": "user_message_in_current_chat",
+    "quote": "这 9 张新增角色母图全部通过",
+    "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+    "observedAt": "2026-11-30T12:56:08.644473+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "candidate": {
+      "path": "classic-expansion-20261129/zhangfei-master-v1/master.png",
+      "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403"
+    }
+  },
+  "userVisualReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-zhangfei.json",
+    "evidenceSha256": "3ce50f61e12d8c968d4b96fd0e478cded3512f1576956ae41f91db86c3ac96f1",
+    "source": "user_message_in_current_chat",
+    "quote": "这 9 张新增角色母图全部通过",
+    "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+    "observedAt": "2026-11-30T12:56:08.644473+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "candidate": {
+      "path": "classic-expansion-20261129/zhangfei-master-v1/master.png",
+      "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403"
+    }
+  },
+  "userVisualReviewPending": false,
+  "visualReview": {
+    "at": "2026-11-30T12:56:23.763521+00:00",
+    "scope": "static_character_master_identity_and_silhouette_only",
+    "humanReview": {
+      "status": "confirmed",
+      "reviewerType": "human_user",
+      "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-zhangfei.json",
+      "evidenceSha256": "3ce50f61e12d8c968d4b96fd0e478cded3512f1576956ae41f91db86c3ac96f1",
+      "source": "user_message_in_current_chat",
+      "quote": "这 9 张新增角色母图全部通过",
+      "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+      "observedAt": "2026-11-30T12:56:08.644473+00:00",
+      "timestampEvidence": "recorded_observation_time_not_message_service_time",
+      "candidate": {
+        "path": "classic-expansion-20261129/zhangfei-master-v1/master.png",
+        "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403"
+      }
+    },
+    "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+    "animationAccepted": false,
+    "colorSpaceVerified": false,
+    "unityValidated": false
+  },
+  "originalPackageIsPreApprovalHistoricalSnapshot": true,
+  "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+  "acceptance": "accepted_static_master_visual_scope",
+  "acceptanceMetadataOnly": true
 }

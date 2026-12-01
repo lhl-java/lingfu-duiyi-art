@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30T11:31:23.096678+00:00",
+  "checkedAt": "2026-11-30T15:00:49.963020+00:00",
   "resourceRows": 487,
   "requiredVariants": 763,
   "byCategory": {
@@ -41,8 +41,8 @@
     "character-master": {
       "rows": 90,
       "requiredVariants": 90,
-      "acceptedRows": 81,
-      "acceptedVariants": 81,
+      "acceptedRows": 90,
+      "acceptedVariants": 90,
       "observedVariantFiles": 90
     },
     "portrait": {
@@ -116,7 +116,7 @@
       "observedVariantFiles": 1
     }
   },
-  "acceptedVariantsChecked": 648,
+  "acceptedVariantsChecked": 657,
   "errors": [],
   "warnings": [],
   "checkedAcceptedFiles": [
@@ -8270,6 +8270,132 @@
         0,
         255
       ]
+    },
+    {
+      "id": "master-classic-sanguo-guanyu::default",
+      "file": "classic-expansion-20261129/guanyu-master-v1/master.png",
+      "sha256": "3a2a5956bb7a0385e836c1ada72660de7fba2dd00541944dfd0136a1a57608bc",
+      "canvas": [
+        1344,
+        1344
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "id": "master-classic-sanguo-zhangfei::default",
+      "file": "classic-expansion-20261129/zhangfei-master-v1/master.png",
+      "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403",
+      "canvas": [
+        1344,
+        1344
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "id": "master-classic-sanguo-zhugeliang::default",
+      "file": "classic-expansion-20261129/zhugeliang-master-v1/master.png",
+      "sha256": "ce107268f063d8761b7f3a291548f53cbf54b310de61ccab5d77fb1a3edd34f4",
+      "canvas": [
+        1344,
+        1344
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "id": "master-classic-shuihu-linchong::default",
+      "file": "classic-expansion-20261129/linchong-master-v1/master.png",
+      "sha256": "e88c8c53dff8f118b8aff26eac510ef9fc86762cee915cf67fde610e2ee7aebf",
+      "canvas": [
+        1344,
+        1344
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "id": "master-classic-shuihu-wusong::default",
+      "file": "classic-expansion-20261129/wusong-master-v1/master.png",
+      "sha256": "bbdaf45487e90c26dbf2650168796f02a3397c31e17cb73f656c22acef1dd091",
+      "canvas": [
+        1344,
+        1344
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "id": "master-classic-shuihu-luzhishen::default",
+      "file": "classic-expansion-20261129/luzhishen-master-v1/master.png",
+      "sha256": "d1a13a758b90bb5222bb24728b60b389ad9d58f6128a6a00cae29b169c6672a9",
+      "canvas": [
+        1344,
+        1344
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "id": "master-classic-xiyou-sunwukong::default",
+      "file": "classic-expansion-20261129/sunwukong-master-v1/master.png",
+      "sha256": "46da1647e507694db863140be42c19bdd11e1d93f907a7ca1efdfccae17ac5be",
+      "canvas": [
+        1344,
+        1344
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "id": "master-classic-xiyou-zhubajie::default",
+      "file": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+      "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40",
+      "canvas": [
+        1344,
+        1344
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "id": "master-classic-xiyou-tangsanzang::default",
+      "file": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
+      "sha256": "0b944a82e0c1d7658d5c4c873d084f69bd774d1d9630d2f01070d2ad04ab72df",
+      "canvas": [
+        1344,
+        1344
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ]
     }
   ],
   "unacceptedVariants": [
@@ -9904,167 +10030,14 @@
         "静态用途状态候选待用户审核",
         "待Unity接入验证"
       ]
-    },
-    {
-      "rowId": "master-classic-sanguo-guanyu",
-      "variantId": "master-classic-sanguo-guanyu::default",
-      "name": "关羽·经典人物扩展母图",
-      "category": "character-master",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/characters/classic-sanguo-guanyu/master.png",
-      "actualFile": "classic-expansion-20261129/guanyu-master-v1/master.png",
-      "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
-        "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
-      ]
-    },
-    {
-      "rowId": "master-classic-sanguo-zhangfei",
-      "variantId": "master-classic-sanguo-zhangfei::default",
-      "name": "张飞·经典人物扩展母图",
-      "category": "character-master",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/characters/classic-sanguo-zhangfei/master.png",
-      "actualFile": "classic-expansion-20261129/zhangfei-master-v1/master.png",
-      "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
-        "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
-      ]
-    },
-    {
-      "rowId": "master-classic-sanguo-zhugeliang",
-      "variantId": "master-classic-sanguo-zhugeliang::default",
-      "name": "诸葛亮·经典人物扩展母图",
-      "category": "character-master",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/characters/classic-sanguo-zhugeliang/master.png",
-      "actualFile": "classic-expansion-20261129/zhugeliang-master-v1/master.png",
-      "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
-        "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
-      ]
-    },
-    {
-      "rowId": "master-classic-shuihu-linchong",
-      "variantId": "master-classic-shuihu-linchong::default",
-      "name": "林冲·经典人物扩展母图",
-      "category": "character-master",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/characters/classic-shuihu-linchong/master.png",
-      "actualFile": "classic-expansion-20261129/linchong-master-v1/master.png",
-      "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
-        "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
-      ]
-    },
-    {
-      "rowId": "master-classic-shuihu-wusong",
-      "variantId": "master-classic-shuihu-wusong::default",
-      "name": "武松·经典人物扩展母图",
-      "category": "character-master",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/characters/classic-shuihu-wusong/master.png",
-      "actualFile": "classic-expansion-20261129/wusong-master-v1/master.png",
-      "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
-        "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
-      ]
-    },
-    {
-      "rowId": "master-classic-shuihu-luzhishen",
-      "variantId": "master-classic-shuihu-luzhishen::default",
-      "name": "鲁智深·经典人物扩展母图",
-      "category": "character-master",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/characters/classic-shuihu-luzhishen/master.png",
-      "actualFile": "classic-expansion-20261129/luzhishen-master-v1/master.png",
-      "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
-        "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
-      ]
-    },
-    {
-      "rowId": "master-classic-xiyou-sunwukong",
-      "variantId": "master-classic-xiyou-sunwukong::default",
-      "name": "孙悟空·经典人物扩展母图",
-      "category": "character-master",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/characters/classic-xiyou-sunwukong/master.png",
-      "actualFile": "classic-expansion-20261129/sunwukong-master-v1/master.png",
-      "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
-        "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
-      ]
-    },
-    {
-      "rowId": "master-classic-xiyou-zhubajie",
-      "variantId": "master-classic-xiyou-zhubajie::default",
-      "name": "猪八戒·经典人物扩展母图",
-      "category": "character-master",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/characters/classic-xiyou-zhubajie/master.png",
-      "actualFile": "classic-expansion-20261129/zhubajie-master-v1/master.png",
-      "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
-        "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
-      ]
-    },
-    {
-      "rowId": "master-classic-xiyou-tangsanzang",
-      "variantId": "master-classic-xiyou-tangsanzang::default",
-      "name": "唐僧·经典人物扩展母图",
-      "category": "character-master",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/characters/classic-xiyou-tangsanzang/master.png",
-      "actualFile": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
-      "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
-        "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
-      ]
     }
   ],
   "allGameArtComplete": false,
   "unityValidated": false,
   "note": "Use-case counts include aliases/derived outputs and do not equal native model images. File/metadata audit is not new visual approval.",
   "incrementalRefresh": {
-    "at": "2026-11-30T11:31:23.096678+00:00",
-    "unchangedAcceptedChecksReused": 648,
+    "at": "2026-11-30T15:00:49.963020+00:00",
+    "unchangedAcceptedChecksReused": 657,
     "newlyCheckedVariantIds": [],
     "scope": "File metadata consistency only; per-asset visual warnings and limitations remain in referenced QA."
   }

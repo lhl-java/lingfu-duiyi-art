@@ -1,0 +1,76 @@
+{
+  "entityId": "classic-sanguo-guanyu",
+  "recordedAt": "2026-11-30T13:03:18.065394+00:00",
+  "tool": "tools.view_image",
+  "actuallyViewedImmediatelyBeforeDerivation": true,
+  "inputs": [
+    {
+      "path": "classic-expansion-20261129/guanyu-master-v1/master.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\guanyu-master-v1\\master.png",
+      "sha256": "3a2a5956bb7a0385e836c1ada72660de7fba2dd00541944dfd0136a1a57608bc",
+      "humanReview": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-guanyu.json",
+      "humanReviewSha256": "697d73bb0bffaf66aec1a923960020448fdf9fe72ad2db8217d7ab76ef920c0f",
+      "role": "Matching human-accepted full-body master actually viewed; identity/approval authority, not additional pixel input."
+    },
+    {
+      "path": "classic-expansion-20261129/guanyu-master-v1/source.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\guanyu-master-v1\\source.png",
+      "sha256": "53291fe8b3a49a31d49c4771a4347318b173aa89edd49069eba10ee8dabcb717",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "role": "Matching native source actually viewed and the ONLY original pixel input for this crop."
+    },
+    {
+      "path": "delivery/characters/hero-01/portrait.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-01\\portrait.png",
+      "sha256": "5668dc2ec7d05f8b2bb4812ed4afe0690d782269ccba0d27865a014a50d34e57",
+      "role": "Existing same-project accepted transparent upper-body avatar: face/bust crop purpose, no baked frame or circle mask, alpha<=8 cleanup. Visual/protocol reference only; its pixels never composited.",
+      "pixelInput": false
+    }
+  ],
+  "cropSelection": "Manually selected after viewing original mother art; no face detection or generated replacement.",
+  "cropRectTopLeftXYWH": [
+    300,
+    60,
+    850,
+    850
+  ],
+  "identityRetentionNote": "实看已验收母图及native：完整绿巾头顶、红脸、双耳与黑长须尖均保留；长须延至上胸，视窗下方截去腰腿，屏左偃月刀外缘刻意截断，完整武器由全身母图保留；右侧巾尾保留。",
+  "newImageGeneration": false,
+  "newAiCalls": 0,
+  "outputs": [
+    {
+      "file": "delivery/characters/classic-sanguo-guanyu/portraits/candidates-v1/avatar-512.png",
+      "sha256": "47a19473aea535e8abffb42832006b3cc127e30987f0a00690f222292482b8b1",
+      "size": 512,
+      "scale": 0.6023529411764705
+    },
+    {
+      "file": "delivery/characters/classic-sanguo-guanyu/portraits/candidates-v1/avatar-128.png",
+      "sha256": "0b81b8d3fbb20910a6a07d3bcfa4b7c3383a6a8f78253ae983203aa380a7a687",
+      "size": 128,
+      "scale": 0.15058823529411763
+    }
+  ],
+  "acceptedMaster": {
+    "path": "classic-expansion-20261129/guanyu-master-v1/master.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\guanyu-master-v1\\master.png",
+    "sha256": "3a2a5956bb7a0385e836c1ada72660de7fba2dd00541944dfd0136a1a57608bc",
+    "humanReview": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-guanyu.json",
+    "humanReviewSha256": "697d73bb0bffaf66aec1a923960020448fdf9fe72ad2db8217d7ab76ef920c0f"
+  },
+  "nativeSource": {
+    "path": "classic-expansion-20261129/guanyu-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\guanyu-master-v1\\source.png",
+    "sha256": "53291fe8b3a49a31d49c4771a4347318b173aa89edd49069eba10ee8dabcb717",
+    "canvas": [
+      1254,
+      1254
+    ]
+  },
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

@@ -342,6 +342,9 @@ def package(action, registration_value):
                 "frames": entries, "atlas": "atlas.png", "sliceMap": "atlas.json",
                 "approvedMaster": {"file": master, "sha256": sha(master)}, "generationPlan": PLAN,
                 "generationPlanSha256": sha(PLAN), "actualModel": None, "actualQuality": None,
+                "status": STATUS,
+                "referenceList": "records/continuation-20261127/qingzhu-exit-reference-list.json",
+                "referenceListMarkdown": "records/continuation-20261127/qingzhu-exit-reference-list.md",
                 "artAcceptance": STATUS, "userReviewConfirmed": False, "unityValidation": "not_started",
                 "warnings": warnings, "qaRecord": rel(qa_path)}
     write(manifest_path, manifest)
@@ -373,6 +376,7 @@ def package(action, registration_value):
              "status": STATUS, "artAcceptance": STATUS, "userReviewConfirmed": False,
              "frameCount": 6, "durationsMs": durations, "totalDurationMs": total, "events": events,
              "exportCanvasSize": list(CANVAS), "loop": False, "unityValidation": "not_started"}
+    entry.update(referenceList=manifest["referenceList"], referenceListMarkdown=manifest["referenceListMarkdown"])
     actions[entry["id"]] = entry
     existing.update(recordedAt=stamp(), entityId="collectible-f01-minion-02", artAcceptance=STATUS,
                     scope="Only qingzhu-exit exit candidate; independent list, no shared acceptance mutation",

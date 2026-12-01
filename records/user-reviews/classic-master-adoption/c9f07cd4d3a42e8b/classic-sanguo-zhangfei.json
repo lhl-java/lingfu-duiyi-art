@@ -1,0 +1,28 @@
+{
+  "schema": "lingfu-duiyi.human-master-review.v1",
+  "entityId": "classic-sanguo-zhangfei",
+  "scope": "static_character_master_identity_and_silhouette_only",
+  "reviewerType": "human_user",
+  "decision": "approved",
+  "explicitUserConfirmation": true,
+  "source": "user_message_in_current_chat",
+  "userQuote": "这 9 张新增角色母图全部通过",
+  "userQuestion": "这批新增 9 位经典角色母图仍待审核：E:/work/lingfu-duiyi-art/previews/continuation-20261127/classic-master-overview.html。关羽、张飞、诸葛亮、林冲、武松、鲁智深、孙悟空、猪八戒、唐三藏均为原创道家 Q 版造型，保留身份和标志性道具，原已通过81位保留。请确认这9张静态母图是否全部通过，或哪些需改；动作另审。逐图实际参考绝对路径与用途：E:/work/lingfu-duiyi-art/docs/classic-character-references-20261129.md。",
+  "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+  "messageId": null,
+  "observedAt": "2026-11-30T12:56:08.644473+00:00",
+  "timestampEvidence": "recorded_observation_time_not_message_service_time",
+  "reviewedOverview": {
+    "path": "records/continuation-20261127/classic-master-overview.json",
+    "sha256": "1154d6bbb099e694960beacf801953c12947649366fbaf66800b20bf67d9d0f9"
+  },
+  "reviewedPage": "previews/continuation-20261127/classic-master-overview.html",
+  "reviewedPageSha256": "9e054f3e7b33586e66645f083801fde0954800933591eb832a969c613815a952",
+  "receivedBatchReceipt": "records/user-reviews/20261130/received-nine-classic-masters-reply.json",
+  "receivedBatchReceiptSha256": "c9f07cd4d3a42e8bd4d080c86e07943d21564cc8d1c3634cade45212bdb146f3",
+  "candidate": {
+    "path": "classic-expansion-20261129/zhangfei-master-v1/master.png",
+    "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403"
+  },
+  "derivation": "Exact per-image binding derived from the received human approval of all nine static masters; no additional approval inferred."
+}

@@ -1,0 +1,109 @@
+{
+  "entityId": "collectible-f01-minion-04",
+  "entityName": "踏云女侠",
+  "actionId": "idle",
+  "contractActionId": "anim-collectible-f01-minion-04-portrait-idle",
+  "recordedAt": "2026-11-30T12:53:05.790826+00:00",
+  "route": "builtin_image_gen",
+  "artSource": "host_image",
+  "tool": "image_gen.imagegen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "art/characters/collectible-f01-minion-04-master-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-04-master-v1.png",
+    "sha256": "e9cfa58257bea6cf18991196de040263961176dc65331c3e432d116be4c3cd93",
+    "approval": "user_accepted_native_master"
+  },
+  "formalApprovedMaster": {
+    "path": "delivery/characters/collectible-f01-minion-04/master.png",
+    "sha256": "80300feebac6044dfe7919120a58d9eb548d49a8e0bd7ebb7601521437b021c2"
+  },
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    797,
+    1202
+  ],
+  "anchorTopLeft": [
+    842,
+    1247
+  ],
+  "anchorBasis": "Own accepted native viewed with1:1boot grid. Left boot bottom7px supportx639.5/sole1202, rightx954/sole1190. Logical support midpointx796.75 rounded797, lower support baseline1202. Fixed45padding gives8421247. Preserve perspective sole difference; root metadata never fits/translates artwork.",
+  "preflight": "records/continuation-20261127/minion04-idle-hurt-preflight.json",
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "rest",
+      "durationMs": 500,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/minion04-idle/native-frame-01-rest-v1.txt",
+      "promptSha256": "92558bdf6693ad582d563e8e4002c81e513a3f026f1b3fd5dbadc34f4815b8aa",
+      "source": "animations/collectible-f01-minion-04/front3q/idle/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion04-idle-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "inhale",
+      "durationMs": 420,
+      "startMs": 500,
+      "prompt": "prompts/continuation-20261127/minion04-idle/native-frame-02-inhale-v1.txt",
+      "promptSha256": "b27b7d265829b73e3717750c67376dec863eb4bbcf7c05b280292e9f3be6a357",
+      "source": "animations/collectible-f01-minion-04/front3q/idle/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion04-idle-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "blink",
+      "durationMs": 180,
+      "startMs": 920,
+      "prompt": "prompts/continuation-20261127/minion04-idle/native-frame-03-blink-v1.txt",
+      "promptSha256": "e6e839821ed6db63d93df40814b472cb36eedd7731511b17a740129f36a06117",
+      "source": "animations/collectible-f01-minion-04/front3q/idle/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion04-idle-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "exhale",
+      "durationMs": 500,
+      "startMs": 1100,
+      "prompt": "prompts/continuation-20261127/minion04-idle/native-frame-04-exhale-v1.txt",
+      "promptSha256": "113d54d74eba6ead8a10101170fc95e67f89f9bb28a44747e84064b4b329aff0",
+      "source": "animations/collectible-f01-minion-04/front3q/idle/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion04-idle-native-frame-04-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    500,
+    420,
+    180,
+    500
+  ],
+  "totalDurationMs": 1600,
+  "loop": true,
+  "events": [],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "notes": [
+    "Actual accepted native and identity card viewed; only accepted native is attached, card seen for identity cross-check only.",
+    "Before EACH generation re-open every chosen reference and pass actual absolute referenced_image_paths. No composite or candidate reference.",
+    "Record begin before each call; native copy+generation+receipt captured in same exec before generatedImage.",
+    "Maximum2attempts per frame; successful frames never regenerated; recover unconfirmed same-result before new call.",
+    "Only alpha<=8clear retainingRGB+45padding; no per-frame fit/translate/scale/rotate/mirror/warp/reverse/copy.",
+    "Direct2D host_image only; no paidAPI/CLI/key/browser/CUA/Git."
+  ]
+}

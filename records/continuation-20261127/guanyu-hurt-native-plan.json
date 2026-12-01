@@ -1,0 +1,118 @@
+{
+  "entityId": "classic-sanguo-guanyu",
+  "entityName": "关羽",
+  "actionId": "hurt",
+  "contractActionId": "anim-classic-sanguo-guanyu-portrait-hurt",
+  "recordedAt": "2026-11-30T14:28:08.504665+00:00",
+  "route": "builtin_image_gen",
+  "artSource": "host_image",
+  "tool": "image_gen.imagegen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/guanyu-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\guanyu-master-v1\\source.png",
+    "sha256": "53291fe8b3a49a31d49c4771a4347318b173aa89edd49069eba10ee8dabcb717",
+    "approval": "user_accepted_native_master"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/guanyu-master-v1/master.png",
+    "sha256": "3a2a5956bb7a0385e836c1ada72660de7fba2dd00541944dfd0136a1a57608bc",
+    "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-guanyu-source-link.json",
+    "generationRecordSha256": "d09e580b2aadabfa9c29ed35553d154110af4d4174251b6bb2df7a1f6d3d403c",
+    "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-guanyu-processing.json",
+    "processingRecordSha256": "2e956c87d2c1e312bebac482ebaef79d0453cb9a38f5bdeff3de3d1154be586d"
+  },
+  "registrationPlan": "records/continuation-20261127/guanyu-registration-plan.json",
+  "registrationPlanSha256": "05fd492a921e75f383b7d0cd5b5ad71d87703510b651f1c8580d619f558bd37b",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    612,
+    1225
+  ],
+  "anchorTopLeft": [
+    657,
+    1270
+  ],
+  "anchorBasis": "Own accepted GuanYu native boot-only support: leftbottom7pxx431/sole1225, rightx793/sole1220; support midpointx612, lower boot baseline1225. Add45padding→6571270. Long guandao shaft endx~310/lowery~1200 is excluded, never treated as a boot. Perspective sole difference retained; root is metadata and never moves/fits a frame.",
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "impact",
+      "durationMs": 70,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/guanyu-hurt/native-frame-01-impact-v1.txt",
+      "promptSha256": "5c5592dec2a6ae65308b6dad9c62714beb5b96d25ed4075b4d6ef50956cdb687",
+      "source": "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guanyu-hurt-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "recoil",
+      "durationMs": 90,
+      "startMs": 70,
+      "prompt": "prompts/continuation-20261127/guanyu-hurt/native-frame-02-recoil-v1.txt",
+      "promptSha256": "f83cd2f022f2e6272576a90c02903db08a76743c86ee34eeb8d682ebee37a28e",
+      "source": "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guanyu-hurt-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "soften",
+      "durationMs": 100,
+      "startMs": 160,
+      "prompt": "prompts/continuation-20261127/guanyu-hurt/native-frame-03-soften-v1.txt",
+      "promptSha256": "714ae0b095a7f5f1565e3d4f63163a7c7e8a5443459063db2c0050e82ed019d2",
+      "source": "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guanyu-hurt-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "recover",
+      "durationMs": 140,
+      "startMs": 260,
+      "prompt": "prompts/continuation-20261127/guanyu-hurt/native-frame-04-recover-v1.txt",
+      "promptSha256": "38a510b5ff1e0554b953f3d7ac7440efa07cc9adee78cc69c8281eb94c94bf88",
+      "source": "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guanyu-hurt-native-frame-04-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 400,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:recoil",
+      "atMs": 160
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "notes": [
+    "Accepted native and formal master actually viewed; boot grid actually viewed and own root measured, pole end excluded.",
+    "Before each call freshly view every selected ref and attach actual absolute referenced_image_paths; only own accepted native, no composite or other-character source.",
+    "Begin logged before call; sameexec native bytecopy+generation+receipt before generatedImage. Unconfirmed results recovered before newattempt.",
+    "Max2attempts/frame; successful source not regenerated. Onlyalpha<=8clear preservingRGB+45padding, no fit/scale/translate/rotate/mirror/warp/copy/reverse.",
+    "No new card/skill/faction/gameplay definition; originalclassic180files immutable; no global/index/Git/GUI/CUA/browser/paidAPI."
+  ]
+}

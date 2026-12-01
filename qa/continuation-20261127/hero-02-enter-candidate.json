@@ -5,10 +5,10 @@
   "actionId": "enter",
   "recordedAt": "2026-11-29T08:36:40.298912+00:00",
   "animation": "delivery/animations/hero-02/front3q/enter/animation.json",
-  "animationSha256": "0c6bbc0a6c813f0758545edd89530706f96ba20f8ace94b717ea903428bb8ea5",
-  "artAcceptance": "candidate_pending_user_review",
-  "status": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "animationSha256": "a0d779432cd8c1e9848a732443e23f0740a2b45e5963d87537100232d6c2d0e9",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "status": "accepted",
+  "userReviewConfirmed": true,
   "internalChecksOnly": true,
   "sourceCount": 6,
   "frameCount": 6,
@@ -633,7 +633,11 @@
     "Foot baseline varies by several native pixels and the landing widens the stance; identity/body volume, foot drift and actual560ms rhythm remain pending user review.",
     "Anchor is an observed full-body foot root, not the historical card-portrait chest anchor."
   ],
-  "visualReview": "Technical packaging only. Identity, actual pose redrawing, hand/weapon side, feet/scale, alpha and real-speed playback still require the user's visual review. No GUI or browser automation performed.",
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "这 4 套旧批动作全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
   "actualModel": null,
   "actualQuality": null,
   "remaining": [
@@ -643,5 +647,22 @@
   "sharedInventoryModified": false,
   "actionContractModified": false,
   "unityValidation": "not_started",
-  "allGameArtComplete": false
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 4 套旧批动作全部通过",
+    "evidence": "records/user-reviews/20261130/anim-hero-02-portrait-enter.json",
+    "evidenceSha256": "a660a627cd13cca7e455b51ab611f64518d39a98b88aabc22205f0e380223a28",
+    "observedAt": "2026-11-30T11:38:38.792091+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-02/front3q/enter/atlas.png",
+      "sha256": "2009c4296f6f0593b201e8ec8aa2b4ddeafbafca14e9e027a2ea4c96b3e00edf"
+    },
+    "reviewedSequenceSha256": "55b90bcb18ce5a971ae83124cca4ce5cf77d5fcf176783792a293dc20e81c14f",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": "Technical packaging only. Identity, actual pose redrawing, hand/weapon side, feet/scale, alpha and real-speed playback still require the user's visual review. No GUI or browser automation performed.",
+  "warningsRecordedBeforeUserApproval": true
 }

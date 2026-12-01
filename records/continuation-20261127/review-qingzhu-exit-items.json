@@ -1,0 +1,60 @@
+{
+  "actions": [
+    {
+      "id": "anim-collectible-f01-minion-02-portrait-exit",
+      "entityId": "collectible-f01-minion-02",
+      "actionId": "exit",
+      "manifest": "delivery/animations/collectible-f01-minion-02/front3q/exit/animation.json",
+      "animation": "delivery/animations/collectible-f01-minion-02/front3q/exit/animation.json",
+      "animationSha256": "481c09cad4138cf1c07b1772f4c8e5ec3b01a9ed1182e877fbe5ce9f45a95676",
+      "file": "delivery/animations/collectible-f01-minion-02/front3q/exit/atlas.png",
+      "sha256": "5cd8e569c0b55b2696410366ca131d362820b38396b5710ebbdb3fe129594c51",
+      "qaRecord": "qa/continuation-20261127/qingzhu-exit-candidate.json",
+      "previews": [
+        "delivery/animations/collectible-f01-minion-02/front3q/exit/previews/exit-light-512.gif",
+        "delivery/animations/collectible-f01-minion-02/front3q/exit/previews/exit-light-128.gif",
+        "delivery/animations/collectible-f01-minion-02/front3q/exit/previews/exit-dark-512.gif",
+        "delivery/animations/collectible-f01-minion-02/front3q/exit/previews/exit-dark-128.gif",
+        "delivery/animations/collectible-f01-minion-02/front3q/exit/previews/contact-light-dark.png",
+        "delivery/animations/collectible-f01-minion-02/front3q/exit/previews/index.html"
+      ],
+      "playbackPreview": "delivery/animations/collectible-f01-minion-02/front3q/exit/previews/exit-light-512.gif",
+      "contactSheet": "delivery/animations/collectible-f01-minion-02/front3q/exit/previews/contact-light-dark.png",
+      "contactSheetSHA256": "c199f367adc184e75ff988ee07a4480284841033d7710b8f179d66dd05bdb3cc",
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        160
+      ],
+      "totalDurationMs": 560,
+      "events": [
+        {
+          "name": "custom:leave",
+          "atMs": 400
+        }
+      ],
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "loop": false,
+      "unityValidation": "not_started",
+      "referenceList": "records/continuation-20261127/qingzhu-exit-reference-list.json",
+      "referenceListMarkdown": "records/continuation-20261127/qingzhu-exit-reference-list.md"
+    }
+  ],
+  "recordedAt": "2026-11-30T11:41:30.536936+00:00",
+  "entityId": "collectible-f01-minion-02",
+  "artAcceptance": "candidate_pending_user_review",
+  "scope": "Only qingzhu-exit exit candidate; independent list, no shared acceptance mutation",
+  "newImagesGeneratedByPackager": 0,
+  "sharedInventoryModified": false,
+  "actionContractModified": false
+}

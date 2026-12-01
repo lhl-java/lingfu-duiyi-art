@@ -1,0 +1,140 @@
+{
+  "entityId": "collectible-f01-minion-04",
+  "entityName": "踏云女侠",
+  "actionId": "enter",
+  "contractActionId": "anim-collectible-f01-minion-04-portrait-enter",
+  "recordedAt": "2026-11-30T13:45:54.742588+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "art/characters/collectible-f01-minion-04-master-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-04-master-v1.png",
+    "sha256": "e9cfa58257bea6cf18991196de040263961176dc65331c3e432d116be4c3cd93",
+    "approval": "user_accepted_native_master"
+  },
+  "formalApprovedMaster": {
+    "path": "delivery/characters/collectible-f01-minion-04/master.png",
+    "sha256": "80300feebac6044dfe7919120a58d9eb548d49a8e0bd7ebb7601521437b021c2"
+  },
+  "inventorySourceDesignPath": "art/characters/collectible-f01-minion-04-master-v1.png",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "actualNativeSizePolicy": "Requested1254; no size selector. Preserve/report actual returned dimensions; never resize native source.",
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    797,
+    1202
+  ],
+  "anchorTopLeft": [
+    842,
+    1247
+  ],
+  "anchorBasis": "Own accepted native master boot proxies639.5,1202 and954,1190 -> rounded midpoint797, lower sole1202. Same entity idle/hurt root; no artwork fitting.",
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "gather",
+      "durationMs": 80,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/minion04-enter/native-frame-01-gather-v1.txt",
+      "promptSha256": "b01f4669a96ff92d8286efa4e8032a54db20922485a29c8ea6cbc54b9885b7f3",
+      "source": "animations/collectible-f01-minion-04/front3q/enter/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion04-enter-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "step",
+      "durationMs": 80,
+      "startMs": 80,
+      "prompt": "prompts/continuation-20261127/minion04-enter/native-frame-02-step-v1.txt",
+      "promptSha256": "6c402f19dbaf00d5a0fe769e49c351ffd0a02c52122c167c2068627dcffe895c",
+      "source": "animations/collectible-f01-minion-04/front3q/enter/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion04-enter-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "present",
+      "durationMs": 80,
+      "startMs": 160,
+      "prompt": "prompts/continuation-20261127/minion04-enter/native-frame-03-present-v1.txt",
+      "promptSha256": "488f1ca3549be9d9d960b6e612458db115d8f9bc1372faf72e052f06b56504f7",
+      "source": "animations/collectible-f01-minion-04/front3q/enter/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion04-enter-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "reveal",
+      "durationMs": 120,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/minion04-enter/native-frame-04-reveal-v1.txt",
+      "promptSha256": "7bf693b900db7553b8399a8f3c871b840f59aa2c646ce8020295af2980807b8a",
+      "source": "animations/collectible-f01-minion-04/front3q/enter/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion04-enter-native-frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "recover",
+      "durationMs": 100,
+      "startMs": 360,
+      "prompt": "prompts/continuation-20261127/minion04-enter/native-frame-05-recover-v1.txt",
+      "promptSha256": "a4eb979c66dfdaf397c7312ff571e6bb59fd87ea9b5965bc9dec2b8d6b28272f",
+      "source": "animations/collectible-f01-minion-04/front3q/enter/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion04-enter-native-frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "ready",
+      "durationMs": 100,
+      "startMs": 460,
+      "prompt": "prompts/continuation-20261127/minion04-enter/native-frame-06-ready-v1.txt",
+      "promptSha256": "8e36fb368c262d51357015f166327c5c3848b01ab69f10fcdb45b84e8f835947",
+      "source": "animations/collectible-f01-minion-04/front3q/enter/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion04-enter-native-frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    80,
+    80,
+    80,
+    120,
+    100,
+    100
+  ],
+  "totalDurationMs": 560,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:reveal",
+      "atMs": 240
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "notes": [
+    "Only primary/actual generation image is this character inventory.sourceDesignPath accepted native master. No unapproved idle/hurt/other-action source or other character attached.",
+    "Freshly tools.view_image this exact native master before EACH call; submit its actual absolute referenced_image_paths.",
+    "Same functions.exec return -> receipt + byte-identical project source + generation sidecar -> generatedImage. Preserve original cache.",
+    "At most2 real attempts per frame; successful native frames never regenerated. Record actual failed/aborted/unconfirmed outcomes truthfully and recover same result first.",
+    "Only builtin image_gen. No API/CLI/paid route, GUI/browser/CUA/Git or shared inventory/docs mutation. All earlier owned sets frozen.",
+    "Only alpha<=8 to0 with RGB unchanged then45px zeroRGBA pad. No fit/scale/per-frame translation/rotation/mirroring/warp/copy/reverse.",
+    "Candidate only. User whole-action original-speed approval and Unity import/runtime verification remain pending. No gameplay/card rules added."
+  ]
+}

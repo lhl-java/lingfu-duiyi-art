@@ -5,10 +5,10 @@
   "name": "张飞",
   "scopeGroupId": "classic-literature-01",
   "recordedAt": "2026-11-30T05:23:02.363732+00:00",
-  "status": "technical_checked_candidate_pending_user_review",
-  "artAcceptance": "in_review",
-  "userVisualReviewStatus": "pending",
-  "userReviewConfirmed": false,
+  "status": "accepted_static_master_identity",
+  "artAcceptance": "accepted",
+  "userVisualReviewStatus": "confirmed",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhangfei-processing.json",
   "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhangfei-source-link.json",
@@ -17,10 +17,20 @@
   "originalQaRecord": "classic-expansion-20261129/zhangfei-master-v1/qa.json",
   "originalQaRecordSha256": "a445cd67ebb9e285636e802014deccc07bdcb5fb0f244ee53e50b764964a9f78",
   "candidate": {
+    "schemaVersion": 1,
+    "entityId": "classic-sanguo-zhangfei",
     "file": "classic-expansion-20261129/zhangfei-master-v1/master.png",
     "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403",
-    "source": "classic-expansion-20261129/zhangfei-master-v1/source.png",
-    "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhangfei-source-link.json",
+    "derivedFrom": [
+      {
+        "path": "classic-expansion-20261129/zhangfei-master-v1/source.png",
+        "sha256": "6f459e03c5dabb880bbfb784f1e0d344f92f39ffd95324626bcc71fa850d96ac",
+        "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhangfei-source-link.json",
+        "generationRecordSha256": "fbcb9bd40f1c0f7d6666d6f548eeac98f6d41e174fc25b76acd7048441f37e75",
+        "originalGenerationRecord": "classic-expansion-20261129/zhangfei-master-v1/source.png.generation.json",
+        "originalGenerationRecordSha256": "1f69649a676accfa3707ebd7966320d05333abeeef2e8aa7206c7384e2d7418b"
+      }
+    ],
     "sourceNativeSize": [
       1254,
       1254
@@ -28,7 +38,181 @@
     "canvas": [
       1344,
       1344
-    ]
+    ],
+    "sourceOffset": [
+      45,
+      45
+    ],
+    "sourceScale": 1,
+    "operation": "native_rgba_preserved_and_centered_transparent_padding",
+    "upscaled": false,
+    "cropped": false,
+    "alphaCleanup": {
+      "enabled": false,
+      "changedPixelCount": 0
+    },
+    "centerPixelsIdenticalToSource": true,
+    "sourceAlpha": {
+      "thresholdExclusive": 0,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1017201,
+      "fullyOpaquePixels": 1517,
+      "partiallyTransparentPixels": 553798,
+      "bboxLTRBExclusive": [
+        65,
+        23,
+        1097,
+        1228
+      ],
+      "marginsLTRBPixels": [
+        65,
+        23,
+        157,
+        26
+      ]
+    },
+    "alpha": {
+      "thresholdExclusive": 0,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1251021,
+      "fullyOpaquePixels": 1517,
+      "partiallyTransparentPixels": 553798,
+      "bboxLTRBExclusive": [
+        110,
+        68,
+        1142,
+        1273
+      ],
+      "marginsLTRBPixels": [
+        110,
+        68,
+        202,
+        71
+      ]
+    },
+    "visibleAlphaAbove8": {
+      "thresholdExclusive": 8,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1251021,
+      "fullyOpaquePixels": 1517,
+      "partiallyTransparentPixels": 553798,
+      "bboxLTRBExclusive": [
+        233,
+        74,
+        1042,
+        1232
+      ],
+      "marginsLTRBPixels": [
+        233,
+        74,
+        302,
+        112
+      ]
+    },
+    "colorMetadata": {
+      "sRGBChunkPresent": false,
+      "iccProfilePresent": false,
+      "colorSpaceVerified": false,
+      "metadataPreservedInSource": true,
+      "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
+    },
+    "pivotNormalized": [
+      0.5,
+      0.5
+    ],
+    "pivotOrigin": "bottom-left; static master only",
+    "actionRoot": null,
+    "artAcceptance": "accepted",
+    "visualReview": {
+      "at": "2026-11-30T12:56:23.763521+00:00",
+      "scope": "static_character_master_identity_and_silhouette_only",
+      "humanReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-zhangfei.json",
+        "evidenceSha256": "3ce50f61e12d8c968d4b96fd0e478cded3512f1576956ae41f91db86c3ac96f1",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/zhangfei-master-v1/master.png",
+          "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403"
+        }
+      },
+      "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+      "animationAccepted": false,
+      "colorSpaceVerified": false,
+      "unityValidated": false
+    },
+    "userReview": {
+      "status": "confirmed",
+      "reviewerType": "human_user",
+      "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-zhangfei.json",
+      "evidenceSha256": "3ce50f61e12d8c968d4b96fd0e478cded3512f1576956ae41f91db86c3ac96f1",
+      "source": "user_message_in_current_chat",
+      "quote": "这 9 张新增角色母图全部通过",
+      "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+      "observedAt": "2026-11-30T12:56:08.644473+00:00",
+      "timestampEvidence": "recorded_observation_time_not_message_service_time",
+      "candidate": {
+        "path": "classic-expansion-20261129/zhangfei-master-v1/master.png",
+        "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403"
+      }
+    },
+    "unityValidation": "not_started",
+    "warnings": [
+      "Source contains neither declared sRGB chunk nor ICC; sRGB encoding remains unverified."
+    ],
+    "recordedAt": "2026-11-30T04:51:01.152909+00:00",
+    "source": "classic-expansion-20261129/zhangfei-master-v1/source.png",
+    "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhangfei-source-link.json",
+    "previews": [
+      "classic-expansion-20261129/zhangfei-master-v1/light-dark-512.png",
+      "classic-expansion-20261129/zhangfei-master-v1/light-dark-256.png"
+    ],
+    "originalProcessingRecord": "classic-expansion-20261129/zhangfei-master-v1/master.png.processing.json",
+    "originalProcessingRecordSha256": "519c31c4c1a37cc4176ffbc181674a0b4c37bc26d383c1c91f1070e50bf813b1",
+    "originalGenerationRecord": "classic-expansion-20261129/zhangfei-master-v1/source.png.generation.json",
+    "originalGenerationRecordSha256": "1f69649a676accfa3707ebd7966320d05333abeeef2e8aa7206c7384e2d7418b",
+    "originalPackageManifest": "classic-expansion-20261129/zhangfei-master-v1/package-manifest.json",
+    "originalPackageManifestSha256": "4fdc74c8b8f47d537ef7ebc3ae2f7fc25e907db7944c2554a01d7476574e3917",
+    "pathNormalizationOnly": true,
+    "normalizedAt": "2026-11-30T05:23:02.361540+00:00",
+    "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+    "userVisualReview": {
+      "status": "confirmed",
+      "reviewerType": "human_user",
+      "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-zhangfei.json",
+      "evidenceSha256": "3ce50f61e12d8c968d4b96fd0e478cded3512f1576956ae41f91db86c3ac96f1",
+      "source": "user_message_in_current_chat",
+      "quote": "这 9 张新增角色母图全部通过",
+      "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+      "observedAt": "2026-11-30T12:56:08.644473+00:00",
+      "timestampEvidence": "recorded_observation_time_not_message_service_time",
+      "candidate": {
+        "path": "classic-expansion-20261129/zhangfei-master-v1/master.png",
+        "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403"
+      }
+    },
+    "userVisualReviewPending": false,
+    "userVisualReviewStatus": "confirmed",
+    "originalPackageIsPreApprovalHistoricalSnapshot": true,
+    "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+    "generationRecordSha256": "fbcb9bd40f1c0f7d6666d6f548eeac98f6d41e174fc25b76acd7048441f37e75",
+    "actualModel": null,
+    "actualQuality": null,
+    "actionRootMeasured": false
   },
   "technicalChecks": {
     "packageManifestFilesChecked": 18,
@@ -78,5 +262,67 @@
   "noNewGeneration": true,
   "computerUseUsed": false,
   "scope": "Technical file/hash/padding/provenance checks only; no new visual opinion or user art acceptance.",
-  "allGameArtComplete": false
+  "allGameArtComplete": false,
+  "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-zhangfei.json",
+    "evidenceSha256": "3ce50f61e12d8c968d4b96fd0e478cded3512f1576956ae41f91db86c3ac96f1",
+    "source": "user_message_in_current_chat",
+    "quote": "这 9 张新增角色母图全部通过",
+    "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+    "observedAt": "2026-11-30T12:56:08.644473+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "candidate": {
+      "path": "classic-expansion-20261129/zhangfei-master-v1/master.png",
+      "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403"
+    }
+  },
+  "userVisualReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-zhangfei.json",
+    "evidenceSha256": "3ce50f61e12d8c968d4b96fd0e478cded3512f1576956ae41f91db86c3ac96f1",
+    "source": "user_message_in_current_chat",
+    "quote": "这 9 张新增角色母图全部通过",
+    "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+    "observedAt": "2026-11-30T12:56:08.644473+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "candidate": {
+      "path": "classic-expansion-20261129/zhangfei-master-v1/master.png",
+      "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403"
+    }
+  },
+  "userVisualReviewPending": false,
+  "visualReview": {
+    "at": "2026-11-30T12:56:23.763521+00:00",
+    "scope": "static_character_master_identity_and_silhouette_only",
+    "humanReview": {
+      "status": "confirmed",
+      "reviewerType": "human_user",
+      "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-sanguo-zhangfei.json",
+      "evidenceSha256": "3ce50f61e12d8c968d4b96fd0e478cded3512f1576956ae41f91db86c3ac96f1",
+      "source": "user_message_in_current_chat",
+      "quote": "这 9 张新增角色母图全部通过",
+      "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+      "observedAt": "2026-11-30T12:56:08.644473+00:00",
+      "timestampEvidence": "recorded_observation_time_not_message_service_time",
+      "candidate": {
+        "path": "classic-expansion-20261129/zhangfei-master-v1/master.png",
+        "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403"
+      }
+    },
+    "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+    "animationAccepted": false,
+    "colorSpaceVerified": false,
+    "unityValidated": false
+  },
+  "originalPackageIsPreApprovalHistoricalSnapshot": true,
+  "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+  "generationRecordSha256": "fbcb9bd40f1c0f7d6666d6f548eeac98f6d41e174fc25b76acd7048441f37e75",
+  "processingRecordSha256": "38b799258c0e0e631c8fd09260ec5530d2efed138769e3a0697988b3ac0123df",
+  "sharedIndexesModified": true,
+  "actionCompletionChanged": false,
+  "sharedIndexUpdateScope": "Exactly nine master rows/default variants and nine entities; only approvedMaster and missing-master blocker changed in the 45 existing actions"
 }

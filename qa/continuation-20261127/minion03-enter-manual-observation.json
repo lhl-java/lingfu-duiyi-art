@@ -1,0 +1,325 @@
+{
+  "entityId": "collectible-f01-minion-03",
+  "entityName": "松纹剑侍",
+  "actionId": "enter",
+  "recordedAt": "2026-11-30T12:35:55.831446+00:00",
+  "actualViewTool": "tools.view_image",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "actuallyInspectedNativeMaster": true,
+  "actuallyInspectedFormalMaster": true,
+  "viewedFiles": [
+    "art/characters/collectible-f01-minion-03-master-v1.png",
+    "delivery/characters/collectible-f01-minion-03/master.png",
+    "qa/continuation-20261127/minion03-enter-native-contact.png",
+    "qa/continuation-20261127/minion03-enter-native-boot-grid.png"
+  ],
+  "anchorTopLeft": [
+    665,
+    1261
+  ],
+  "sourceAnchorTopLeft": [
+    620,
+    1216
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "scale": 1,
+  "perFrameTranslation": [
+    0,
+    0
+  ],
+  "identityReview": "Actually viewed native/formal accepted master and six-frame light/dark native contact. Stocky middle-aged bearded Daoist chibi, high brown bun, gold ribbons, jade chest disc, pine-patterned green/gold/cream robe, one brown/gold sheathed sword and red tassels remain identifiable. This is a candidate internal observation, not user whole-action approval.",
+  "limbReview": "All six source contact cells show two arms/hands and two boots. Anatomical right fist stays at viewer-left waist and anatomical left hand at viewer-right grips sword handle. No obvious extra limb seen at inspected contact scale; exact finger continuity remains unconfirmed.",
+  "volumeReview": "Recorded silhouette dimensions/alpha areas and observed head/chest/stance changes; no anatomical-volume pass claimed.",
+  "perFrameObservations": [
+    {
+      "frame": 1,
+      "phase": "gather",
+      "observed": "Head lowered and knees compressed, eyelids lowered, right fist viewer-left waist and left hand viewer-right holding complete sheathed sword. Two boots and two hands remain visible. Broad robe and sleeve retain identity. Sword still upright."
+    },
+    {
+      "frame": 2,
+      "phase": "step",
+      "observed": "Actual leading articulated boot is viewer-right, raised/extended toward viewer. Prompt requested viewer-left. Head/chest lift and left sword arm extends outward; silhouette and body mass read broader than frame1. Complete single sheathed sword retained, no drawn blade."
+    },
+    {
+      "frame": 3,
+      "phase": "present",
+      "observed": "Both boots return to broad stance; friendly wider smile and raised chest. Sword is upright, complete gold-tipped sheath and hand grip visible. Head/body and sheath position differ from frame2."
+    },
+    {
+      "frame": 4,
+      "phase": "reveal",
+      "observed": "Chin and chest lifted, sword arm presented farther outward, ribbons expanded. Complete sheathed sword remains at viewer-right. Stance broadens and silhouette becomes broader than frame3/5; no extra hands or weapons observed."
+    },
+    {
+      "frame": 5,
+      "phase": "recover",
+      "observed": "Chest and sword arm settle inward, eyebrows lower, head tilt and compact/narrower torso visibly differ from frame4. Complete sheath, sword tassel, separate belt tassel, two hands and boots remain. Transition needs original-speed user review."
+    },
+    {
+      "frame": 6,
+      "phase": "ready",
+      "observed": "Near accepted stocky ready stance, open eyes and small confident smile. Two boots and the complete sheathed sword remain visible; final ready pose is independently drawn, close to native master rather than pixel-copied."
+    }
+  ],
+  "footProxyCaveat": "Fixed inner-right-boot heel region avoids the changing long sheath; this is not the whole-right-toe baseline. Root uses agreed same-entity native master620,1216, never the proxy. Per-pose articulation can change proxy.",
+  "warnings": [
+    {
+      "id": "actual_step_side_differs_from_prompt",
+      "frame": 2,
+      "value": "Actual viewer-right boot takes the step; frozen prompt requested viewer-left. Raw drawing kept unchanged.",
+      "threshold": "Whole-action art/design review must explicitly assess step side; cannot claim exact prompt compliance.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/enter/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "body_volume_and_silhouette_continuity_pending_review",
+      "value": {
+        "visibleAlphaAreaPixels": [
+          690802,
+          749034,
+          710451,
+          771891,
+          608764,
+          653633
+        ],
+        "visibleBBoxWidths": [
+          937,
+          1025,
+          950,
+          1033,
+          791,
+          877
+        ],
+        "observation": "Frames2/4 show a broader chest, sword arm, stance and ribbons; frame5 is visibly narrower. The head height/tilt changes through presentation/recovery. These are uncorrected original drawings. Area and bbox are silhouette proxies, not anatomical or3D volume measurements."
+      },
+      "threshold": "Native/contact and whole-action original-speed visual review required; fixed logical root does not prove stable character volume.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/enter/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-03/front3q/enter/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-03/front3q/enter/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-03/front3q/enter/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-03/front3q/enter/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-03/front3q/enter/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "foot_registration_and_sheath_motion_pending_review",
+      "value": {
+        "masterLeftBootProxy": {
+          "side": "viewer-left",
+          "region": [
+            280,
+            1000,
+            600,
+            1248
+          ],
+          "soleBottomYExclusive": 1216,
+          "bottom7pxSupportXProxy": 391.0
+        },
+        "masterRightInnerHeelProxy": {
+          "side": "viewer-right-inner-boot-heel-proxy",
+          "region": [
+            700,
+            1000,
+            790,
+            1248
+          ],
+          "soleBottomYExclusive": 1198,
+          "bottom7pxSupportXProxy": 753.0
+        },
+        "frames": [
+          {
+            "frame": 1,
+            "feet": [
+              {
+                "side": "viewer-left",
+                "region": [
+                  280,
+                  1000,
+                  600,
+                  1248
+                ],
+                "soleBottomYExclusive": 1216,
+                "bottom7pxSupportXProxy": 369.0
+              },
+              {
+                "side": "viewer-right-inner-boot-heel-proxy",
+                "region": [
+                  700,
+                  1000,
+                  790,
+                  1248
+                ],
+                "soleBottomYExclusive": 1204,
+                "bottom7pxSupportXProxy": 747.5
+              }
+            ]
+          },
+          {
+            "frame": 2,
+            "feet": [
+              {
+                "side": "viewer-left",
+                "region": [
+                  280,
+                  1000,
+                  600,
+                  1248
+                ],
+                "soleBottomYExclusive": 1206,
+                "bottom7pxSupportXProxy": 374.0
+              },
+              {
+                "side": "viewer-right-inner-boot-heel-proxy",
+                "region": [
+                  700,
+                  1000,
+                  790,
+                  1248
+                ],
+                "soleBottomYExclusive": 1224,
+                "bottom7pxSupportXProxy": 745.5
+              }
+            ]
+          },
+          {
+            "frame": 3,
+            "feet": [
+              {
+                "side": "viewer-left",
+                "region": [
+                  280,
+                  1000,
+                  600,
+                  1248
+                ],
+                "soleBottomYExclusive": 1219,
+                "bottom7pxSupportXProxy": 385.0
+              },
+              {
+                "side": "viewer-right-inner-boot-heel-proxy",
+                "region": [
+                  700,
+                  1000,
+                  790,
+                  1248
+                ],
+                "soleBottomYExclusive": 1210,
+                "bottom7pxSupportXProxy": 775.5
+              }
+            ]
+          },
+          {
+            "frame": 4,
+            "feet": [
+              {
+                "side": "viewer-left",
+                "region": [
+                  280,
+                  1000,
+                  600,
+                  1248
+                ],
+                "soleBottomYExclusive": 1211,
+                "bottom7pxSupportXProxy": 349.5
+              },
+              {
+                "side": "viewer-right-inner-boot-heel-proxy",
+                "region": [
+                  700,
+                  1000,
+                  790,
+                  1248
+                ],
+                "soleBottomYExclusive": 1202,
+                "bottom7pxSupportXProxy": 760.5
+              }
+            ]
+          },
+          {
+            "frame": 5,
+            "feet": [
+              {
+                "side": "viewer-left",
+                "region": [
+                  280,
+                  1000,
+                  600,
+                  1248
+                ],
+                "soleBottomYExclusive": 1218,
+                "bottom7pxSupportXProxy": 394.0
+              },
+              {
+                "side": "viewer-right-inner-boot-heel-proxy",
+                "region": [
+                  700,
+                  1000,
+                  790,
+                  1248
+                ],
+                "soleBottomYExclusive": 1203,
+                "bottom7pxSupportXProxy": 745.0
+              }
+            ]
+          },
+          {
+            "frame": 6,
+            "feet": [
+              {
+                "side": "viewer-left",
+                "region": [
+                  280,
+                  1000,
+                  600,
+                  1248
+                ],
+                "soleBottomYExclusive": 1219,
+                "bottom7pxSupportXProxy": 392.0
+              },
+              {
+                "side": "viewer-right-inner-boot-heel-proxy",
+                "region": [
+                  700,
+                  1000,
+                  790,
+                  1248
+                ],
+                "soleBottomYExclusive": 1202,
+                "bottom7pxSupportXProxy": 754.5
+              }
+            ]
+          }
+        ],
+        "observation": "Left sole support proxy shiftsx349.5..394,y1206..1219; right inner heel proxy shiftsx745..775.5,y1202..1224. Step articulation explains some change; cannot label every shift intentional or fixed-foot stable. Right sheath overlaps boot, so inner heel ROI is used, not the whole right toe baseline."
+      },
+      "threshold": "Logical root remains665,1261 for every exported frame. No pixel correction/foot snapping permitted; user motion review pending.",
+      "files": [
+        "qa/continuation-20261127/minion03-enter-native-boot-grid.png"
+      ]
+    },
+    {
+      "id": "sheathed_sword_shape_and_tassel_continuity_pending_review",
+      "value": "One fully sheathed brown/gold sword, red sword tassel, separate belt tassel and two hands are visible in all source frames. Sword guard/sheath ornaments, shape and lateral placement are freshly redrawn and vary, especially frames2/4 versus5; exact rigid-prop continuity is not confirmed.",
+      "threshold": "Full-action prop/hand review required; no drawn blade, weapon duplication or composited master is claimed.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/enter/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-03/front3q/enter/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-03/front3q/enter/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-03/front3q/enter/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-03/front3q/enter/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-03/front3q/enter/source/frame-06-v1.png"
+      ]
+    }
+  ],
+  "userReviewConfirmed": false,
+  "artAcceptance": "candidate_pending_user_review",
+  "unityValidation": "not_started",
+  "newAiCalls": 0,
+  "noGUIBrowserOrEngineInspection": true
+}

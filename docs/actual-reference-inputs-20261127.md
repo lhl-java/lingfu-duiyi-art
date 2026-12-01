@@ -1229,6 +1229,108 @@
 - 参考 3：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\spring-ui\client-19003-spring.png` — Shared original Spring Festival reference: plump round vermilion lanterns, gold cloud caps, jade beads, red Chinese knots and short tassels. The source README explicitly defines spring as 春节. Use lantern/knot form only, not scene layout, text, food or stage.
   原始指定来源：`F:/work/image/designs/client-19003-festivals-20261123-v001/spring.png`（本项目副本作为实际图像输入）。
 
+## animations/classic-sanguo-guanyu/front3q/enter/source/frame-01-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/enter/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-enter/native-frame-01-gather-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted classic-package GuanYu native identity: red face, slanted brows, long black beard, green cloth cap with gold/jade band and right-flowing tails, jade-green/ivory/gold cloud robe and boots; anatomical right hand viewer-left grips one upright full green/silver crescent-blade guandao with gold dragon socket and long green shaft/gold tail, empty left hand viewer-right at waist; exact camera/native scale/soft daylight/material
+
+## animations/classic-sanguo-guanyu/front3q/enter/source/frame-02-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/enter/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-enter/native-frame-02-step-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted classic-package GuanYu native identity: red face, slanted brows, long black beard, green cloth cap with gold/jade band and right-flowing tails, jade-green/ivory/gold cloud robe and boots; anatomical right hand viewer-left grips one upright full green/silver crescent-blade guandao with gold dragon socket and long green shaft/gold tail, empty left hand viewer-right at waist; exact camera/native scale/soft daylight/material
+
+## animations/classic-sanguo-guanyu/front3q/enter/source/frame-03-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/enter/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-enter/native-frame-03-present-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted classic-package GuanYu native identity: red face, slanted brows, long black beard, green cloth cap with gold/jade band and right-flowing tails, jade-green/ivory/gold cloud robe and boots; anatomical right hand viewer-left grips one upright full green/silver crescent-blade guandao with gold dragon socket and long green shaft/gold tail, empty left hand viewer-right at waist; exact camera/native scale/soft daylight/material
+
+## animations/classic-sanguo-guanyu/front3q/enter/source/frame-04-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/enter/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-enter/native-frame-04-reveal-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted classic-package GuanYu native identity: red face, slanted brows, long black beard, green cloth cap with gold/jade band and right-flowing tails, jade-green/ivory/gold cloud robe and boots; anatomical right hand viewer-left grips one upright full green/silver crescent-blade guandao with gold dragon socket and long green shaft/gold tail, empty left hand viewer-right at waist; exact camera/native scale/soft daylight/material
+
+## animations/classic-sanguo-guanyu/front3q/enter/source/frame-05-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/enter/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-enter/native-frame-05-recover-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted classic-package GuanYu native identity: red face, slanted brows, long black beard, green cloth cap with gold/jade band and right-flowing tails, jade-green/ivory/gold cloud robe and boots; anatomical right hand viewer-left grips one upright full green/silver crescent-blade guandao with gold dragon socket and long green shaft/gold tail, empty left hand viewer-right at waist; exact camera/native scale/soft daylight/material
+
+## animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-hurt/native-frame-01-impact-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted native GuanYu Daoist Q identity: red face/brown almond eyes/slanted brows, long black moustache/beard, green cloth cap and gold-jade front with right-flowing tails, green ivory gold cloud robe/trousers/white-toe boots, anatomical right hand viewer-left one upright green-shaft guandao with green silver crescent blade/gold dragon socket/red tassel/full lower ferrule, empty left hand viewer-right near belt; exact front3q camera/volume/material/soft daylight
+
+## animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-hurt/native-frame-02-recoil-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted native GuanYu Daoist Q identity: red face/brown almond eyes/slanted brows, long black moustache/beard, green cloth cap and gold-jade front with right-flowing tails, green ivory gold cloud robe/trousers/white-toe boots, anatomical right hand viewer-left one upright green-shaft guandao with green silver crescent blade/gold dragon socket/red tassel/full lower ferrule, empty left hand viewer-right near belt; exact front3q camera/volume/material/soft daylight
+
+## animations/classic-sanguo-guanyu/front3q/idle/source/frame-01-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/idle/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-idle/native-frame-01-rest-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted native GuanYu Daoist Q identity: red face/brown almond eyes/slanted brows, long black moustache/beard, green cloth cap and gold-jade front with right-flowing tails, green ivory gold cloud robe/trousers/white-toe boots, anatomical right hand viewer-left one upright green-shaft guandao with green silver crescent blade/gold dragon socket/red tassel/full lower ferrule, empty left hand viewer-right near belt; exact front3q camera/volume/material/soft daylight
+
+## animations/classic-sanguo-guanyu/front3q/idle/source/frame-02-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/idle/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-idle/native-frame-02-inhale-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted native GuanYu Daoist Q identity: red face/brown almond eyes/slanted brows, long black moustache/beard, green cloth cap and gold-jade front with right-flowing tails, green ivory gold cloud robe/trousers/white-toe boots, anatomical right hand viewer-left one upright green-shaft guandao with green silver crescent blade/gold dragon socket/red tassel/full lower ferrule, empty left hand viewer-right near belt; exact front3q camera/volume/material/soft daylight
+
+## animations/classic-sanguo-guanyu/front3q/idle/source/frame-03-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/idle/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-idle/native-frame-03-blink-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted native GuanYu Daoist Q identity: red face/brown almond eyes/slanted brows, long black moustache/beard, green cloth cap and gold-jade front with right-flowing tails, green ivory gold cloud robe/trousers/white-toe boots, anatomical right hand viewer-left one upright green-shaft guandao with green silver crescent blade/gold dragon socket/red tassel/full lower ferrule, empty left hand viewer-right near belt; exact front3q camera/volume/material/soft daylight
+
+## animations/classic-sanguo-guanyu/front3q/idle/source/frame-04-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/idle/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-idle/native-frame-04-exhale-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted native GuanYu Daoist Q identity: red face/brown almond eyes/slanted brows, long black moustache/beard, green cloth cap and gold-jade front with right-flowing tails, green ivory gold cloud robe/trousers/white-toe boots, anatomical right hand viewer-left one upright green-shaft guandao with green silver crescent blade/gold dragon socket/red tassel/full lower ferrule, empty left hand viewer-right near belt; exact front3q camera/volume/material/soft daylight
+
+## animations/collectible-f01-minion-01/front3q/attack/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/attack/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-attack/native-frame-01-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale
+
+## animations/collectible-f01-minion-01/front3q/attack/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/attack/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-attack/native-frame-02-windup-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale
+
+## animations/collectible-f01-minion-01/front3q/attack/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/attack/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-attack/native-frame-03-contact-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale
+
+## animations/collectible-f01-minion-01/front3q/attack/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/attack/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-attack/native-frame-04-follow-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale
+
+## animations/collectible-f01-minion-01/front3q/attack/source/frame-05-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/attack/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-attack/native-frame-05-retract-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale
+
+## animations/collectible-f01-minion-01/front3q/attack/source/frame-06-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/attack/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-attack/native-frame-06-settle-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale
+
 ## animations/collectible-f01-minion-01/front3q/enter/source/frame-01-v1.png
 
 来源：`animations/collectible-f01-minion-01/front3q/enter/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-enter/native-frame-01-gather-v1.txt`。
@@ -1238,6 +1340,66 @@
 ## animations/collectible-f01-minion-01/front3q/enter/source/frame-02-v1.png
 
 来源：`animations/collectible-f01-minion-01/front3q/enter/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-enter/native-frame-02-straighten-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale
+
+## animations/collectible-f01-minion-01/front3q/enter/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/enter/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-enter/native-frame-03-present-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale
+
+## animations/collectible-f01-minion-01/front3q/enter/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/enter/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-enter/native-frame-04-reveal-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale
+
+## animations/collectible-f01-minion-01/front3q/enter/source/frame-05-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/enter/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-enter/native-frame-05-soften-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale
+
+## animations/collectible-f01-minion-01/front3q/enter/source/frame-06-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/enter/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-enter/native-frame-06-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale
+
+## animations/collectible-f01-minion-01/front3q/exit/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/exit/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-exit/native-frame-01-lower-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale
+
+## animations/collectible-f01-minion-01/front3q/exit/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/exit/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-exit/native-frame-02-prepare-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale
+
+## animations/collectible-f01-minion-01/front3q/exit/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/exit/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-exit/native-frame-03-sidestep-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale
+
+## animations/collectible-f01-minion-01/front3q/exit/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/exit/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-exit/native-frame-04-lookback-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale
+
+## animations/collectible-f01-minion-01/front3q/exit/source/frame-05-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/exit/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-exit/native-frame-05-collect-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale
+
+## animations/collectible-f01-minion-01/front3q/exit/source/frame-06-v1.png
+
+来源：`animations/collectible-f01-minion-01/front3q/exit/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-exit/native-frame-06-settle-v1.txt`。
 
 - 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-01-master-v1.png` — accepted full-body Tingfeng Jiantong native identity: youthful Daoist Q sword child, brown topknot and gold ribbons, jade/ivory/gold robes, two hands on one peachwood sword, fixed front3q camera/native scale
 
@@ -1417,6 +1579,13 @@
 - 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — 用户已验收原生母图；道家Q版身份、体型、竹纹青绿玉白金饰服装、背负竹帽侧、双手握剑次序与单银剑的权威
 - 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\attack\source\frame-06-v1.png` — 用户已验收普通攻击动作的真实归位帧；同角色镜头、全身比例、画布位置、普通剑材质及稳定双手架势连续性
 
+## animations/collectible-f01-minion-02/front3q/exit/source/frame-06-v1.png
+
+来源：`animations/collectible-f01-minion-02/front3q/exit/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/qingzhu-exit/frame-06-end_pose-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — 用户已验收原生母图；道家Q版身份、体型、竹纹青绿玉白金饰服装、背负竹帽侧、双手握剑次序与单银剑的权威
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\attack\source\frame-06-v1.png` — 用户已验收普通攻击动作的真实归位帧；同角色镜头、全身比例、画布位置、普通剑材质及稳定双手架势连续性
+
 ## animations/collectible-f01-minion-02/front3q/hurt/source/frame-01-v1.png
 
 来源：`animations/collectible-f01-minion-02/front3q/hurt/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/collectible-f01-minion-02-hurt-frame-01-v2.txt`。
@@ -1486,6 +1655,318 @@
 
 - 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-02-master-v1.png` — exact approved identity and outfit/sword hand ownership authority
 - 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-02\front3q\idle\source\frame-01-v1.png` — actual idle-frame1 candidate for matching baseline stance, body scale and canvas registration; not visually approved
+
+## animations/collectible-f01-minion-03/front3q/attack/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/attack/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-attack/native-frame-01-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — accepted same-character native identity: stocky middle-aged bearded Daoist Q attendant, brown bun and gold ribbons, pine-jade/ivory/gold pine-embroidered robe, jade chest disc, anatomical left hand on viewer-right holding ONE fully sheathed brown/gold sword; fixed front3q/native scale
+
+## animations/collectible-f01-minion-03/front3q/attack/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/attack/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-attack/native-frame-02-windup-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — accepted same-character native identity: stocky middle-aged bearded Daoist Q attendant, brown bun and gold ribbons, pine-jade/ivory/gold pine-embroidered robe, jade chest disc, anatomical left hand on viewer-right holding ONE fully sheathed brown/gold sword; fixed front3q/native scale
+
+## animations/collectible-f01-minion-03/front3q/attack/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/attack/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-attack/native-frame-03-contact-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — accepted same-character native identity: stocky middle-aged bearded Daoist Q attendant, brown bun and gold ribbons, pine-jade/ivory/gold pine-embroidered robe, jade chest disc, anatomical left hand on viewer-right holding ONE fully sheathed brown/gold sword; fixed front3q/native scale
+
+## animations/collectible-f01-minion-03/front3q/attack/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/attack/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-attack/native-frame-04-follow-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — accepted same-character native identity: stocky middle-aged bearded Daoist Q attendant, brown bun and gold ribbons, pine-jade/ivory/gold pine-embroidered robe, jade chest disc, anatomical left hand on viewer-right holding ONE fully sheathed brown/gold sword; fixed front3q/native scale
+
+## animations/collectible-f01-minion-03/front3q/attack/source/frame-05-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/attack/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-attack/native-frame-05-retract-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — accepted same-character native identity: stocky middle-aged bearded Daoist Q attendant, brown bun and gold ribbons, pine-jade/ivory/gold pine-embroidered robe, jade chest disc, anatomical left hand on viewer-right holding ONE fully sheathed brown/gold sword; fixed front3q/native scale
+
+## animations/collectible-f01-minion-03/front3q/attack/source/frame-06-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/attack/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-attack/native-frame-06-settle-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — accepted same-character native identity: stocky middle-aged bearded Daoist Q attendant, brown bun and gold ribbons, pine-jade/ivory/gold pine-embroidered robe, jade chest disc, anatomical left hand on viewer-right holding ONE fully sheathed brown/gold sword; fixed front3q/native scale
+
+## animations/collectible-f01-minion-03/front3q/enter/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/enter/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-enter/native-frame-01-gather-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one sheathed sword, right fist viewer-left waist; exact camera/framing/scale/material
+
+## animations/collectible-f01-minion-03/front3q/enter/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/enter/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-enter/native-frame-02-step-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one sheathed sword, right fist viewer-left waist; exact camera/framing/scale/material
+
+## animations/collectible-f01-minion-03/front3q/enter/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/enter/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-enter/native-frame-03-present-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one sheathed sword, right fist viewer-left waist; exact camera/framing/scale/material
+
+## animations/collectible-f01-minion-03/front3q/enter/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/enter/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-enter/native-frame-04-reveal-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one sheathed sword, right fist viewer-left waist; exact camera/framing/scale/material
+
+## animations/collectible-f01-minion-03/front3q/enter/source/frame-05-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/enter/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-enter/native-frame-05-recover-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one sheathed sword, right fist viewer-left waist; exact camera/framing/scale/material
+
+## animations/collectible-f01-minion-03/front3q/enter/source/frame-06-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/enter/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-enter/native-frame-06-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one sheathed sword, right fist viewer-left waist; exact camera/framing/scale/material
+
+## animations/collectible-f01-minion-03/front3q/exit/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/exit/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-exit/native-frame-01-lower-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one fully sheathed brown/gold sword, right fist viewer-left waist; exact camera/framing/scale/material
+
+## animations/collectible-f01-minion-03/front3q/exit/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/exit/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-exit/native-frame-02-prepare-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one fully sheathed brown/gold sword, right fist viewer-left waist; exact camera/framing/scale/material
+
+## animations/collectible-f01-minion-03/front3q/exit/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/exit/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-exit/native-frame-03-sidestep-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one fully sheathed brown/gold sword, right fist viewer-left waist; exact camera/framing/scale/material
+
+## animations/collectible-f01-minion-03/front3q/exit/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/exit/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-exit/native-frame-04-lookback-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one fully sheathed brown/gold sword, right fist viewer-left waist; exact camera/framing/scale/material
+
+## animations/collectible-f01-minion-03/front3q/exit/source/frame-05-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/exit/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-exit/native-frame-05-collect-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one fully sheathed brown/gold sword, right fist viewer-left waist; exact camera/framing/scale/material
+
+## animations/collectible-f01-minion-03/front3q/exit/source/frame-06-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/exit/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-exit/native-frame-06-settle-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one fully sheathed brown/gold sword, right fist viewer-left waist; exact camera/framing/scale/material
+
+## animations/collectible-f01-minion-03/front3q/hurt/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/hurt/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-hurt/native-frame-01-impact-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one sheathed sword, right fist viewer-left waist; exact camera/framing/scale/material
+
+## animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-hurt/native-frame-02-recoil-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one sheathed sword, right fist viewer-left waist; exact camera/framing/scale/material
+
+## animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-hurt/native-frame-03-soften-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one sheathed sword, right fist viewer-left waist; exact camera/framing/scale/material
+
+## animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-hurt/native-frame-04-recover-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one sheathed sword, right fist viewer-left waist; exact camera/framing/scale/material
+
+## animations/collectible-f01-minion-03/front3q/idle/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/idle/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-idle/native-frame-01-rest-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one sheathed sword, right fist viewer-left waist; exact camera/framing/scale/material
+
+## animations/collectible-f01-minion-03/front3q/idle/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/idle/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-idle/native-frame-02-inhale-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one sheathed sword, right fist viewer-left waist; exact camera/framing/scale/material
+
+## animations/collectible-f01-minion-03/front3q/idle/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/idle/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-idle/native-frame-03-blink-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one sheathed sword, right fist viewer-left waist; exact camera/framing/scale/material
+
+## animations/collectible-f01-minion-03/front3q/idle/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-03/front3q/idle/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion03-idle/native-frame-04-exhale-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-03-master-v1.png` — PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one sheathed sword, right fist viewer-left waist; exact camera/framing/scale/material
+
+## animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-attack/native-frame-01-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — PRIMARY user-accepted native full-body Tayun Daoist Q swordswoman: identity, large brown eyes, blue-black high ponytail/gold-jade white-flower crown, jade/ivory/gold short robe/skirt and tall white boots, anatomical right hand viewer-left single drawn silver sword, empty left palm viewer-right, separate red sword/belt tassels, exact front3q camera/volume/material/soft daylight
+
+## animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-attack/native-frame-02-windup-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — PRIMARY user-accepted native full-body Tayun Daoist Q swordswoman: identity, large brown eyes, blue-black high ponytail/gold-jade white-flower crown, jade/ivory/gold short robe/skirt and tall white boots, anatomical right hand viewer-left single drawn silver sword, empty left palm viewer-right, separate red sword/belt tassels, exact front3q camera/volume/material/soft daylight
+
+## animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-attack/native-frame-03-strike-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — PRIMARY user-accepted native full-body Tayun Daoist Q swordswoman: identity, large brown eyes, blue-black high ponytail/gold-jade white-flower crown, jade/ivory/gold short robe/skirt and tall white boots, anatomical right hand viewer-left single drawn silver sword, empty left palm viewer-right, separate red sword/belt tassels, exact front3q camera/volume/material/soft daylight
+
+## animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-attack/native-frame-04-followthrough-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — PRIMARY user-accepted native full-body Tayun Daoist Q swordswoman: identity, large brown eyes, blue-black high ponytail/gold-jade white-flower crown, jade/ivory/gold short robe/skirt and tall white boots, anatomical right hand viewer-left single drawn silver sword, empty left palm viewer-right, separate red sword/belt tassels, exact front3q camera/volume/material/soft daylight
+
+## animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-attack/native-frame-05-retract-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — PRIMARY user-accepted native full-body Tayun Daoist Q swordswoman: identity, large brown eyes, blue-black high ponytail/gold-jade white-flower crown, jade/ivory/gold short robe/skirt and tall white boots, anatomical right hand viewer-left single drawn silver sword, empty left palm viewer-right, separate red sword/belt tassels, exact front3q camera/volume/material/soft daylight
+
+## animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-attack/native-frame-06-recover-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — PRIMARY user-accepted native full-body Tayun Daoist Q swordswoman: identity, large brown eyes, blue-black high ponytail/gold-jade white-flower crown, jade/ivory/gold short robe/skirt and tall white boots, anatomical right hand viewer-left single drawn silver sword, empty left palm viewer-right, separate red sword/belt tassels, exact front3q camera/volume/material/soft daylight
+
+## animations/collectible-f01-minion-04/front3q/enter/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/enter/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-enter/native-frame-01-gather-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — PRIMARY user-accepted inventory native full-body Tayun Daoist chibi swordswoman: deep blue-black high ponytail, gold/jade/white-flower crown, jade-green/ivory/gold skirt and white boots, anatomical right hand viewer-left holds one complete straight silver sword, anatomical left hand viewer-right is empty open palm; exact identity/camera/framing/body scale/daylight/material
+
+## animations/collectible-f01-minion-04/front3q/enter/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/enter/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-enter/native-frame-02-step-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — PRIMARY user-accepted inventory native full-body Tayun Daoist chibi swordswoman: deep blue-black high ponytail, gold/jade/white-flower crown, jade-green/ivory/gold skirt and white boots, anatomical right hand viewer-left holds one complete straight silver sword, anatomical left hand viewer-right is empty open palm; exact identity/camera/framing/body scale/daylight/material
+
+## animations/collectible-f01-minion-04/front3q/enter/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/enter/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-enter/native-frame-03-present-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — PRIMARY user-accepted inventory native full-body Tayun Daoist chibi swordswoman: deep blue-black high ponytail, gold/jade/white-flower crown, jade-green/ivory/gold skirt and white boots, anatomical right hand viewer-left holds one complete straight silver sword, anatomical left hand viewer-right is empty open palm; exact identity/camera/framing/body scale/daylight/material
+
+## animations/collectible-f01-minion-04/front3q/enter/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/enter/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-enter/native-frame-04-reveal-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — PRIMARY user-accepted inventory native full-body Tayun Daoist chibi swordswoman: deep blue-black high ponytail, gold/jade/white-flower crown, jade-green/ivory/gold skirt and white boots, anatomical right hand viewer-left holds one complete straight silver sword, anatomical left hand viewer-right is empty open palm; exact identity/camera/framing/body scale/daylight/material
+
+## animations/collectible-f01-minion-04/front3q/enter/source/frame-05-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/enter/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-enter/native-frame-05-recover-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — PRIMARY user-accepted inventory native full-body Tayun Daoist chibi swordswoman: deep blue-black high ponytail, gold/jade/white-flower crown, jade-green/ivory/gold skirt and white boots, anatomical right hand viewer-left holds one complete straight silver sword, anatomical left hand viewer-right is empty open palm; exact identity/camera/framing/body scale/daylight/material
+
+## animations/collectible-f01-minion-04/front3q/enter/source/frame-06-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/enter/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-enter/native-frame-06-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — PRIMARY user-accepted inventory native full-body Tayun Daoist chibi swordswoman: deep blue-black high ponytail, gold/jade/white-flower crown, jade-green/ivory/gold skirt and white boots, anatomical right hand viewer-left holds one complete straight silver sword, anatomical left hand viewer-right is empty open palm; exact identity/camera/framing/body scale/daylight/material
+
+## animations/collectible-f01-minion-04/front3q/exit/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/exit/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-exit/native-frame-01-lower-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — accepted same-character native identity: youthful Daoist Q swordswoman, deep blue-black high ponytail,gold jade crown and white flowers,jade ivory gold layered dress/boots,anatomical RIGHT hand viewer-left holding ONE drawn silver sword,free LEFT open palm viewer-right,fixed front3q/native scale
+
+## animations/collectible-f01-minion-04/front3q/exit/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/exit/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-exit/native-frame-02-prepare-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — accepted same-character native identity: youthful Daoist Q swordswoman, deep blue-black high ponytail,gold jade crown and white flowers,jade ivory gold layered dress/boots,anatomical RIGHT hand viewer-left holding ONE drawn silver sword,free LEFT open palm viewer-right,fixed front3q/native scale
+
+## animations/collectible-f01-minion-04/front3q/exit/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/exit/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-exit/native-frame-03-sidestep-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — accepted same-character native identity: youthful Daoist Q swordswoman, deep blue-black high ponytail,gold jade crown and white flowers,jade ivory gold layered dress/boots,anatomical RIGHT hand viewer-left holding ONE drawn silver sword,free LEFT open palm viewer-right,fixed front3q/native scale
+
+## animations/collectible-f01-minion-04/front3q/exit/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/exit/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-exit/native-frame-04-lookback-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — accepted same-character native identity: youthful Daoist Q swordswoman, deep blue-black high ponytail,gold jade crown and white flowers,jade ivory gold layered dress/boots,anatomical RIGHT hand viewer-left holding ONE drawn silver sword,free LEFT open palm viewer-right,fixed front3q/native scale
+
+## animations/collectible-f01-minion-04/front3q/exit/source/frame-05-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/exit/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-exit/native-frame-05-collect-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — accepted same-character native identity: youthful Daoist Q swordswoman, deep blue-black high ponytail,gold jade crown and white flowers,jade ivory gold layered dress/boots,anatomical RIGHT hand viewer-left holding ONE drawn silver sword,free LEFT open palm viewer-right,fixed front3q/native scale
+
+## animations/collectible-f01-minion-04/front3q/exit/source/frame-06-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/exit/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-exit/native-frame-06-settle-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — accepted same-character native identity: youthful Daoist Q swordswoman, deep blue-black high ponytail,gold jade crown and white flowers,jade ivory gold layered dress/boots,anatomical RIGHT hand viewer-left holding ONE drawn silver sword,free LEFT open palm viewer-right,fixed front3q/native scale
+
+## animations/collectible-f01-minion-04/front3q/hurt/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/hurt/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-hurt/native-frame-01-impact-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — PRIMARY accepted native full-body Tayun swordswoman identity: youthful Daoist chibi, long blue-black high ponytail and gold-jade white-flower crown, jade ivory gold layered short robe/skirt and tall white boots, right hand viewer-left holding one drawn silver sword, left hand viewer-right open palm, separate sword and belt red tassels; exact identity/camera/framing/volume/light/material
+
+## animations/collectible-f01-minion-04/front3q/hurt/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/hurt/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-hurt/native-frame-02-recoil-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — PRIMARY accepted native full-body Tayun swordswoman identity: youthful Daoist chibi, long blue-black high ponytail and gold-jade white-flower crown, jade ivory gold layered short robe/skirt and tall white boots, right hand viewer-left holding one drawn silver sword, left hand viewer-right open palm, separate sword and belt red tassels; exact identity/camera/framing/volume/light/material
+
+## animations/collectible-f01-minion-04/front3q/hurt/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/hurt/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-hurt/native-frame-03-soften-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — PRIMARY accepted native full-body Tayun swordswoman identity: youthful Daoist chibi, long blue-black high ponytail and gold-jade white-flower crown, jade ivory gold layered short robe/skirt and tall white boots, right hand viewer-left holding one drawn silver sword, left hand viewer-right open palm, separate sword and belt red tassels; exact identity/camera/framing/volume/light/material
+
+## animations/collectible-f01-minion-04/front3q/hurt/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/hurt/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-hurt/native-frame-04-recover-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — PRIMARY accepted native full-body Tayun swordswoman identity: youthful Daoist chibi, long blue-black high ponytail and gold-jade white-flower crown, jade ivory gold layered short robe/skirt and tall white boots, right hand viewer-left holding one drawn silver sword, left hand viewer-right open palm, separate sword and belt red tassels; exact identity/camera/framing/volume/light/material
+
+## animations/collectible-f01-minion-04/front3q/idle/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/idle/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-idle/native-frame-01-rest-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — PRIMARY accepted native full-body Tayun swordswoman identity: youthful Daoist chibi, long blue-black high ponytail and gold-jade white-flower crown, jade ivory gold layered short robe/skirt and tall white boots, right hand viewer-left holding one drawn silver sword, left hand viewer-right open palm, separate sword and belt red tassels; exact identity/camera/framing/volume/light/material
+
+## animations/collectible-f01-minion-04/front3q/idle/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/idle/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-idle/native-frame-02-inhale-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — PRIMARY accepted native full-body Tayun swordswoman identity: youthful Daoist chibi, long blue-black high ponytail and gold-jade white-flower crown, jade ivory gold layered short robe/skirt and tall white boots, right hand viewer-left holding one drawn silver sword, left hand viewer-right open palm, separate sword and belt red tassels; exact identity/camera/framing/volume/light/material
+
+## animations/collectible-f01-minion-04/front3q/idle/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/idle/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-idle/native-frame-03-blink-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — PRIMARY accepted native full-body Tayun swordswoman identity: youthful Daoist chibi, long blue-black high ponytail and gold-jade white-flower crown, jade ivory gold layered short robe/skirt and tall white boots, right hand viewer-left holding one drawn silver sword, left hand viewer-right open palm, separate sword and belt red tassels; exact identity/camera/framing/volume/light/material
+
+## animations/collectible-f01-minion-04/front3q/idle/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-04/front3q/idle/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/minion04-idle/native-frame-04-exhale-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — PRIMARY accepted native full-body Tayun swordswoman identity: youthful Daoist chibi, long blue-black high ponytail and gold-jade white-flower crown, jade ivory gold layered short robe/skirt and tall white boots, right hand viewer-left holding one drawn silver sword, left hand viewer-right open palm, separate sword and belt red tassels; exact identity/camera/framing/volume/light/material
 
 ## animations/hero-01/front3q/cast/source/frame-01-v1.png
 

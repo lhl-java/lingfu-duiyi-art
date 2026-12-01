@@ -1,0 +1,198 @@
+{
+  "entityId": "collectible-f01-minion-04",
+  "actionId": "hurt",
+  "recordedAt": "2026-11-30T13:16:31.207739+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "actualViewedFiles": [
+    "art/characters/collectible-f01-minion-04-master-v1.png",
+    "delivery/cards/art/collectible-f01-minion-04.png",
+    "qa/continuation-20261127/minion04-hurt-native-contact.png",
+    "qa/continuation-20261127/minion04-hurt-native-boot-grid.png"
+  ],
+  "inspectionKind": "Actual static light/dark native contact and1to1boot grid; no original-speed GUI or Unity run.",
+  "sourceAnchorTopLeft": [
+    797,
+    1202
+  ],
+  "anchorTopLeft": [
+    842,
+    1247
+  ],
+  "notes": [
+    "Actual accepted native1254RGBA, identity card, both light/dark native-contact rows and fixed1:1 boot grid were opened with tools.view_image. Native source path/accepted formal SHA verified from current contract/inventory, not inferred from naming.",
+    "Same youthful Daoist Q-version swordswoman with large brown eyes, long blue-black high ponytail, gold/jade white-flower crown, green/ivory/gold short layered robe/skirt, round jade belt, two red tassels and tall white/green/gold boots. Anatomical right hand viewer-left holds one fully drawn silver sword; left hand viewer-right stays empty/open. No extra sword, scabbard, mirrored ownership or cropped tip observed.",
+    "Uniform alpha<=8cleanup makes large faint native-preview patches disappear in technical light/dark composites; native bytes and RGB kept. All visiblealpha>8boxes stay inside source canvas; actual profile encoding remains unverified. No per-frame fit, translation, scale, rotation, mirror or reversal.",
+    "Frame1 hunches/partly closes eyes and loosely curls empty left fingers; frame2 bends knees with squeezed eyes and shoulders tucked; frame3 reopens eyes with neutral small mouth; frame4 restores cheerful ready posture.",
+    "Frame2 recoil shifts both boot outlines toward viewer-left relative to master and ready poses. Left bottom7px support615 versus master639.5 and otherhurt639..640.5; right944.5 vs impact978/recover974. Left/right soles1208/1197 vs master1202/1190. No fixed-foot compliance claimed.",
+    "The recoil pose reads primarily as a deeper forward hunch/crouch, with less clear backward upper-torso lean than requested. Head/body/hair envelope and layered skirt vary.",
+    "One silver blade stays viewer-left in right hand, empty left hand viewer-right, but elbow/hilt placement, blade angle and apparent length vary across reaction/recovery; exact rigid-prop dimensions are not approved. Frame3 neutral mouth helps distinguish soften from smiling recover.",
+    "400ms70/90/100/140ms and custom:recoil160 metadata are correct by contract; original-speed rhythm and runtime event remain unapproved."
+  ],
+  "supportObservations": [
+    {
+      "xProxyRangeNativePx": [
+        615.0,
+        640.5
+      ],
+      "xSpanNativePx": 25.5,
+      "soleBottomYExclusiveRangeNativePx": [
+        1205,
+        1208
+      ],
+      "ySpanNativePx": 3,
+      "masterXProxy": 639.5,
+      "masterSoleBottomYExclusive": 1202,
+      "perFrameXProxy": [
+        639.0,
+        615.0,
+        640.0,
+        640.5
+      ],
+      "perFrameSoleBottomYExclusive": [
+        1205,
+        1208,
+        1205,
+        1205
+      ]
+    },
+    {
+      "xProxyRangeNativePx": [
+        944.5,
+        978.0
+      ],
+      "xSpanNativePx": 33.5,
+      "soleBottomYExclusiveRangeNativePx": [
+        1191,
+        1197
+      ],
+      "ySpanNativePx": 6,
+      "masterXProxy": 954.0,
+      "masterSoleBottomYExclusive": 1190,
+      "perFrameXProxy": [
+        978.0,
+        944.5,
+        952.0,
+        974.0
+      ],
+      "perFrameSoleBottomYExclusive": [
+        1193,
+        1197,
+        1191,
+        1193
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "id": "viewer_left_boot_support_variation",
+      "value": {
+        "xProxyRangeNativePx": [
+          615.0,
+          640.5
+        ],
+        "xSpanNativePx": 25.5,
+        "soleBottomYExclusiveRangeNativePx": [
+          1205,
+          1208
+        ],
+        "ySpanNativePx": 3,
+        "masterXProxy": 639.5,
+        "masterSoleBottomYExclusive": 1202,
+        "perFrameXProxy": [
+          639.0,
+          615.0,
+          640.0,
+          640.5
+        ],
+        "perFrameSoleBottomYExclusive": [
+          1205,
+          1208,
+          1205,
+          1205
+        ]
+      },
+      "threshold": "Planted support should remain visually stable. Bottom7px proxy is a local alpha contour measurement, not a whole-foot translation verdict. No source transform or runtime alignment correction applied; whole-action user approval remains pending.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/hurt/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/hurt/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/hurt/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/hurt/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "viewer_right_boot_support_variation",
+      "value": {
+        "xProxyRangeNativePx": [
+          944.5,
+          978.0
+        ],
+        "xSpanNativePx": 33.5,
+        "soleBottomYExclusiveRangeNativePx": [
+          1191,
+          1197
+        ],
+        "ySpanNativePx": 6,
+        "masterXProxy": 954.0,
+        "masterSoleBottomYExclusive": 1190,
+        "perFrameXProxy": [
+          978.0,
+          944.5,
+          952.0,
+          974.0
+        ],
+        "perFrameSoleBottomYExclusive": [
+          1193,
+          1197,
+          1191,
+          1193
+        ]
+      },
+      "threshold": "Planted support should remain visually stable. Bottom7px proxy is a local alpha contour measurement, not a whole-foot translation verdict. No source transform or runtime alignment correction applied; whole-action user approval remains pending.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/hurt/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/hurt/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/hurt/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/hurt/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "hurt_planted_boot_shape_and_position_pending",
+      "value": "Recoil frame2 boots visibly farther viewer-left: left bottom7px proxy615 vs master639.5, otherhurt639..640.5; right944.5 vs impact978/recover974. Soles1208/1197 vs master1202/1190. No corrective source shift applied.",
+      "threshold": "Original-speed support/slide acceptance required. If corrected, redraw source anatomy instead of translating or fitting frames.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/hurt/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/hurt/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/hurt/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/hurt/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "hurt_recoil_direction_and_volume_pending",
+      "value": "Deepest reaction reads mainly as forward hunch/crouch; requested backward upper-torso articulation is not clearly confirmed. Head/ponytail/crown/skirt volume and motifs change between native drawings.",
+      "threshold": "User complete-action pose-direction, anatomy and volume review required; fixed metadata root is not visual stability proof.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/hurt/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/hurt/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/hurt/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/hurt/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "hurt_silver_sword_hand_and_recovery_continuity_pending",
+      "value": "Same single silver sword held in right hand viewer-left and empty left hand viewer-right; angle/apparent blade length/guard detail vary. Frame1 empty fingers curl, frame2 palm reopens. Frame3 neutral mouth->frame4 cheerful smile and400ms recovery rhythm need whole-action review.",
+      "threshold": "No automatic rigid-prop/finger/anatomy/rhythm acceptance. Original-speed user approval and Unity runtime event verification required.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/hurt/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/hurt/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/hurt/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/hurt/source/frame-04-v1.png"
+      ]
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "newAcceptedActions": 0
+}

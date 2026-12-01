@@ -1,0 +1,137 @@
+{
+  "entityId": "collectible-f01-minion-04",
+  "entityName": "踏云女侠",
+  "actionId": "attack",
+  "contractActionId": "anim-collectible-f01-minion-04-portrait-attack",
+  "recordedAt": "2026-11-30T13:49:44.886040+00:00",
+  "route": "builtin_image_gen",
+  "artSource": "host_image",
+  "tool": "image_gen.imagegen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "art/characters/collectible-f01-minion-04-master-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-04-master-v1.png",
+    "sha256": "e9cfa58257bea6cf18991196de040263961176dc65331c3e432d116be4c3cd93",
+    "approval": "user_accepted_native_master"
+  },
+  "formalApprovedMaster": {
+    "path": "delivery/characters/collectible-f01-minion-04/master.png",
+    "sha256": "80300feebac6044dfe7919120a58d9eb548d49a8e0bd7ebb7601521437b021c2"
+  },
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    797,
+    1202
+  ],
+  "anchorTopLeft": [
+    842,
+    1247
+  ],
+  "anchorBasis": "Own accepted native viewed with1:1boot grid. Left boot bottom7px supportx639.5/sole1202, rightx954/sole1190. Logical support midpointx796.75 rounded797, lower support baseline1202. Fixed45padding gives8421247. Preserve perspective sole difference; root metadata never fits/translates artwork.",
+  "rootMeasurementDependency": "records/continuation-20261127/minion04-idle-hurt-preflight.json",
+  "rootMeasurementDependencySha256": "d3d9bb97668cf995c26a5a689d6a3e3f0ebbcc66b5489219a5990cd054cc50fd",
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "ready",
+      "durationMs": 100,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/minion04-attack/native-frame-01-ready-v1.txt",
+      "promptSha256": "8381a34ce7aa7242dde245a91ce7a78947bd3c83a34060da943a261c5a68d37c",
+      "source": "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion04-attack-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "windup",
+      "durationMs": 140,
+      "startMs": 100,
+      "prompt": "prompts/continuation-20261127/minion04-attack/native-frame-02-windup-v1.txt",
+      "promptSha256": "9236da0602079f0a9de15b8566999f80dbec66373370654fab60a7ac1cfb9878",
+      "source": "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion04-attack-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "strike",
+      "durationMs": 70,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/minion04-attack/native-frame-03-strike-v1.txt",
+      "promptSha256": "1d272cb4448ae808257ded0b87ce91a408ce25360cf5f5d661536973274cf38e",
+      "source": "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion04-attack-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "followthrough",
+      "durationMs": 90,
+      "startMs": 310,
+      "prompt": "prompts/continuation-20261127/minion04-attack/native-frame-04-followthrough-v1.txt",
+      "promptSha256": "af2923adabf63f2b6b9e593acd4cdc88d80c6648c06a844910cc779ade918e90",
+      "source": "animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion04-attack-native-frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "retract",
+      "durationMs": 100,
+      "startMs": 400,
+      "prompt": "prompts/continuation-20261127/minion04-attack/native-frame-05-retract-v1.txt",
+      "promptSha256": "2ade0239d97675fa681fcac100e09d202ca7e9f3b05bdc776543bfd20daa6c82",
+      "source": "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion04-attack-native-frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "recover",
+      "durationMs": 140,
+      "startMs": 500,
+      "prompt": "prompts/continuation-20261127/minion04-attack/native-frame-06-recover-v1.txt",
+      "promptSha256": "7addf6a7105b5f3578e0f6407db925f7121c0c407d5e2ba8f1f2ac5172739980",
+      "source": "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/minion04-attack-native-frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    100,
+    140,
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 640,
+  "loop": false,
+  "events": [
+    {
+      "name": "hit",
+      "atMs": 240
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "notes": [
+    "Only accepted native master actual reference; prior idle/hurt candidates not attached.",
+    "Each call freshly tools.view_image every selected ref and attach true absolute referenced_image_paths; no composite.",
+    "Record begin before service call; sameexec native byte copy+generation+receipt before generatedImage; recover same unconfirmed result before retry.",
+    "Maximum2attempts/frame, successful original sources not regenerated.",
+    "Onlyalpha<=8clear preservingRGB+45padding; no per-frame fit/registration/scale/translate/rotate/mirror/warp/copy/reverse.",
+    "Only builtin host_image direct2D, no paidAPI/CLI/key/GUI/CUA/browser/Git."
+  ]
+}

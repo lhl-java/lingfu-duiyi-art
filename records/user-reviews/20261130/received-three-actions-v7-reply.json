@@ -1,0 +1,19 @@
+{
+  "schema": "lingfu-duiyi.received-action-batch-reply.v1",
+  "id": "three-actions-v7",
+  "source": "user_message_in_current_chat",
+  "reviewerType": "human_user",
+  "decision": "approved_all_actions_in_exact_snapshot",
+  "explicitUserConfirmation": true,
+  "userQuote": "这 3 套新动作全部通过",
+  "userQuestion": "请审核这 3 套新完整动作：E:/work/lingfu-duiyi-art/previews/continuation-20261127/action-overview-v7.html。包含青竹剑客退场6帧560ms、听风剑童出场6帧560ms、普通攻击6帧640ms，均有明暗原速和128像素预览。是否全部通过，或哪些需要修改？逐帧实际参考绝对路径和用途见 E:/work/lingfu-duiyi-art/docs/actual-reference-inputs-20261127.md。本次仅审核这3套动作，Unity仍单独验证。",
+  "sourceQuestionCallId": "call_4e11e47099fe496e904e3f0830b9711d",
+  "questionItemId": "[\"request_user_input_async\",\"call_4e11e47099fe496e904e3f0830b9711d\",0]",
+  "observedAt": "2026-11-30T12:45:14.918350+00:00",
+  "timestampEvidence": "recorded_observation_time_not_message_service_time",
+  "reviewedOverview": "records/continuation-20261127/action-overview-v7.json",
+  "reviewedOverviewSha256": "634e4750fbd2bd5eda66d40ac17223e782cf7044493129fdeac1ef4154d662b1",
+  "reviewedPageSha256": "8fbc49696dfda551aaa86fe83054c433d4faf9e94a3c46dd440aea379953c259",
+  "actionCount": 3,
+  "scope": "Only3 complete actions in immutablev7, no SpringUI/control/board/Unity approval. Working-tree approval follow-up while c3dee62 transport remains frozen."
+}
