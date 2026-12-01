@@ -1,0 +1,707 @@
+{
+  "id": "anim-collectible-f01-minion-04-portrait-attack",
+  "entityId": "collectible-f01-minion-04",
+  "entityName": "踏云女侠",
+  "actionId": "attack",
+  "recordedAt": "2026-11-30T14:04:23.991060+00:00",
+  "animation": "delivery/animations/collectible-f01-minion-04/front3q/attack/animation.json",
+  "animationSha256": "dfc3bab2600b5e63484d2db92346e884875a905dc40693c0331a856f0db92307",
+  "sourceCount": 6,
+  "frameCount": 6,
+  "durationsMs": [
+    100,
+    140,
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 640,
+  "events": [
+    {
+      "name": "hit",
+      "atMs": 240
+    }
+  ],
+  "loop": false,
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "internalChecksOnly": true,
+  "unityValidation": "not_started",
+  "contactSheet": "delivery/animations/collectible-f01-minion-04/front3q/attack/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/collectible-f01-minion-04/front3q/attack/previews/attack-light-512.gif",
+  "previews": [
+    "delivery/animations/collectible-f01-minion-04/front3q/attack/previews/attack-light-512.gif",
+    "delivery/animations/collectible-f01-minion-04/front3q/attack/previews/attack-light-128.gif",
+    "delivery/animations/collectible-f01-minion-04/front3q/attack/previews/attack-dark-512.gif",
+    "delivery/animations/collectible-f01-minion-04/front3q/attack/previews/attack-dark-128.gif",
+    "delivery/animations/collectible-f01-minion-04/front3q/attack/previews/contact-light-dark.png",
+    "delivery/animations/collectible-f01-minion-04/front3q/attack/previews/contact-128-light-dark.png",
+    "delivery/animations/collectible-f01-minion-04/front3q/attack/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/collectible-f01-minion-04/front3q/attack/previews/attack-light-512.gif",
+      "sha256": "c3192fe13238ab6902b23a3107e07e64e0cadd3342439b61ec048b343d7ed21d",
+      "canvas": [
+        512,
+        512
+      ],
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-04/front3q/attack/previews/attack-light-128.gif",
+      "sha256": "26ef20eb2ac5b951cd35b72e459856f1cdc292a9dde8a17f4c61bbceab03d07f",
+      "canvas": [
+        128,
+        128
+      ],
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-04/front3q/attack/previews/attack-dark-512.gif",
+      "sha256": "104fb2487dcd1d4daaff9f585bc5321f3b83962b7e6fa13999b5e875b843ef75",
+      "canvas": [
+        512,
+        512
+      ],
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-04/front3q/attack/previews/attack-dark-128.gif",
+      "sha256": "b7ab9e1dc4036d431fa1d81458072b72fd53e3898ed99d6ea6c5e30ed7b8392b",
+      "canvas": [
+        128,
+        128
+      ],
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "manualObservation": "qa/continuation-20261127/minion04-attack-manual-observation.json",
+  "registration": "qa/continuation-20261127/minion04-attack-registration.json",
+  "measurements": "qa/continuation-20261127/minion04-attack-native-measurements.json",
+  "referenceList": "records/continuation-20261127/minion04-attack-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/minion04-attack-reference-list.md",
+  "perFrameActualReferences": [
+    {
+      "frame": 1,
+      "phase": "ready",
+      "outputSource": "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png",
+      "outputSourceAbsolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-04\\front3q\\attack\\source\\frame-01-v1.png",
+      "outputSourceSha256": "cd0bc22bda0b118b1fac4ecc07a0bd8e7ffc0146537b01cfde633d9d6b79ba8c",
+      "actualPrompt": "prompts/continuation-20261127/minion04-attack/native-frame-01-ready-v1.txt",
+      "actualPromptAbsolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\minion04-attack\\native-frame-01-ready-v1.txt",
+      "promptSha256": "8381a34ce7aa7242dde245a91ce7a78947bd3c83a34060da943a261c5a68d37c",
+      "references": [
+        {
+          "path": "art/characters/collectible-f01-minion-04-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-04-master-v1.png",
+          "sha256": "e9cfa58257bea6cf18991196de040263961176dc65331c3e432d116be4c3cd93",
+          "role": "PRIMARY user-accepted native full-body Tayun Daoist Q swordswoman: identity, large brown eyes, blue-black high ponytail/gold-jade white-flower crown, jade/ivory/gold short robe/skirt and tall white boots, anatomical right hand viewer-left single drawn silver sword, empty left palm viewer-right, separate red sword/belt tassels, exact front3q camera/volume/material/soft daylight",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T13:51:12.069640+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "submittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-04-master-v1.png"
+        ]
+      },
+      "generationRecord": "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png.generation.json",
+      "generationRecordSha256": "cc2217e029155f6ada474a935eb4edd12014a8ec3ac410dd2c2c5abf01d5ec61",
+      "referenceInputRecord": "records/continuation-20261127/minion04-attack-native-frame-01-reference-inputs.json",
+      "receipt": "records/continuation-20261127/minion04-attack-native-frame-01-imagegen-receipt.json",
+      "receiptSha256": "b46da84b6caf7b1efe935c3795ba57e19c66f561f3468a86da33bbbb2f6c4023",
+      "referenceComposite": null
+    },
+    {
+      "frame": 2,
+      "phase": "windup",
+      "outputSource": "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png",
+      "outputSourceAbsolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-04\\front3q\\attack\\source\\frame-02-v1.png",
+      "outputSourceSha256": "d925e41978a8d50b1d51816e505e0363b5a2a5f9ecccaaa06abefc5c1a908af9",
+      "actualPrompt": "prompts/continuation-20261127/minion04-attack/native-frame-02-windup-v1.txt",
+      "actualPromptAbsolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\minion04-attack\\native-frame-02-windup-v1.txt",
+      "promptSha256": "9236da0602079f0a9de15b8566999f80dbec66373370654fab60a7ac1cfb9878",
+      "references": [
+        {
+          "path": "art/characters/collectible-f01-minion-04-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-04-master-v1.png",
+          "sha256": "e9cfa58257bea6cf18991196de040263961176dc65331c3e432d116be4c3cd93",
+          "role": "PRIMARY user-accepted native full-body Tayun Daoist Q swordswoman: identity, large brown eyes, blue-black high ponytail/gold-jade white-flower crown, jade/ivory/gold short robe/skirt and tall white boots, anatomical right hand viewer-left single drawn silver sword, empty left palm viewer-right, separate red sword/belt tassels, exact front3q camera/volume/material/soft daylight",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T13:53:28.110375+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "submittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-04-master-v1.png"
+        ]
+      },
+      "generationRecord": "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png.generation.json",
+      "generationRecordSha256": "393617d6211e4564efbfaa9000a186399b23b5a16b3dbfa84136686bfac11d44",
+      "referenceInputRecord": "records/continuation-20261127/minion04-attack-native-frame-02-reference-inputs.json",
+      "receipt": "records/continuation-20261127/minion04-attack-native-frame-02-imagegen-receipt.json",
+      "receiptSha256": "aa017b878d3012e8e9e4627c1cadd1f2f1c0b7cd79cd4e032498b3e64c33bb94",
+      "referenceComposite": null
+    },
+    {
+      "frame": 3,
+      "phase": "strike",
+      "outputSource": "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png",
+      "outputSourceAbsolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-04\\front3q\\attack\\source\\frame-03-v1.png",
+      "outputSourceSha256": "dc8f142ae2dd788fb06f978ebfbcfd705b5dcc9cc3496835698e6675f7c64bc1",
+      "actualPrompt": "prompts/continuation-20261127/minion04-attack/native-frame-03-strike-v1.txt",
+      "actualPromptAbsolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\minion04-attack\\native-frame-03-strike-v1.txt",
+      "promptSha256": "1d272cb4448ae808257ded0b87ce91a408ce25360cf5f5d661536973274cf38e",
+      "references": [
+        {
+          "path": "art/characters/collectible-f01-minion-04-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-04-master-v1.png",
+          "sha256": "e9cfa58257bea6cf18991196de040263961176dc65331c3e432d116be4c3cd93",
+          "role": "PRIMARY user-accepted native full-body Tayun Daoist Q swordswoman: identity, large brown eyes, blue-black high ponytail/gold-jade white-flower crown, jade/ivory/gold short robe/skirt and tall white boots, anatomical right hand viewer-left single drawn silver sword, empty left palm viewer-right, separate red sword/belt tassels, exact front3q camera/volume/material/soft daylight",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T13:55:52.919973+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "submittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-04-master-v1.png"
+        ]
+      },
+      "generationRecord": "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png.generation.json",
+      "generationRecordSha256": "f33f18cceab1e8f3ea89c269cf581256a874e09f3d79feb609921d356525fa06",
+      "referenceInputRecord": "records/continuation-20261127/minion04-attack-native-frame-03-reference-inputs.json",
+      "receipt": "records/continuation-20261127/minion04-attack-native-frame-03-imagegen-receipt.json",
+      "receiptSha256": "38cb78ce737dfa1c0a14a4967155707729bf10b5b992281b0d5db94c3db96016",
+      "referenceComposite": null
+    },
+    {
+      "frame": 4,
+      "phase": "followthrough",
+      "outputSource": "animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png",
+      "outputSourceAbsolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-04\\front3q\\attack\\source\\frame-04-v1.png",
+      "outputSourceSha256": "400b226cf581bfca3fdb13c9404e503846f00c0bba770af39e6043c2bd99404c",
+      "actualPrompt": "prompts/continuation-20261127/minion04-attack/native-frame-04-followthrough-v1.txt",
+      "actualPromptAbsolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\minion04-attack\\native-frame-04-followthrough-v1.txt",
+      "promptSha256": "af2923adabf63f2b6b9e593acd4cdc88d80c6648c06a844910cc779ade918e90",
+      "references": [
+        {
+          "path": "art/characters/collectible-f01-minion-04-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-04-master-v1.png",
+          "sha256": "e9cfa58257bea6cf18991196de040263961176dc65331c3e432d116be4c3cd93",
+          "role": "PRIMARY user-accepted native full-body Tayun Daoist Q swordswoman: identity, large brown eyes, blue-black high ponytail/gold-jade white-flower crown, jade/ivory/gold short robe/skirt and tall white boots, anatomical right hand viewer-left single drawn silver sword, empty left palm viewer-right, separate red sword/belt tassels, exact front3q camera/volume/material/soft daylight",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T13:57:35.351721+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "submittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-04-master-v1.png"
+        ]
+      },
+      "generationRecord": "animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png.generation.json",
+      "generationRecordSha256": "2ac0f8270031121a1be104f01b1b87985f063ffbcb6a122bb7ef680676752098",
+      "referenceInputRecord": "records/continuation-20261127/minion04-attack-native-frame-04-reference-inputs.json",
+      "receipt": "records/continuation-20261127/minion04-attack-native-frame-04-imagegen-receipt.json",
+      "receiptSha256": "b841238cc6cd79333c6362c77eb359e108f28a38e32d0c148c3a8fb769906b16",
+      "referenceComposite": null
+    },
+    {
+      "frame": 5,
+      "phase": "retract",
+      "outputSource": "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png",
+      "outputSourceAbsolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-04\\front3q\\attack\\source\\frame-05-v1.png",
+      "outputSourceSha256": "4474f2c5b0eb494741917c6b0cfff6348702ff3528d19e499998473e44f5a128",
+      "actualPrompt": "prompts/continuation-20261127/minion04-attack/native-frame-05-retract-v1.txt",
+      "actualPromptAbsolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\minion04-attack\\native-frame-05-retract-v1.txt",
+      "promptSha256": "2ade0239d97675fa681fcac100e09d202ca7e9f3b05bdc776543bfd20daa6c82",
+      "references": [
+        {
+          "path": "art/characters/collectible-f01-minion-04-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-04-master-v1.png",
+          "sha256": "e9cfa58257bea6cf18991196de040263961176dc65331c3e432d116be4c3cd93",
+          "role": "PRIMARY user-accepted native full-body Tayun Daoist Q swordswoman: identity, large brown eyes, blue-black high ponytail/gold-jade white-flower crown, jade/ivory/gold short robe/skirt and tall white boots, anatomical right hand viewer-left single drawn silver sword, empty left palm viewer-right, separate red sword/belt tassels, exact front3q camera/volume/material/soft daylight",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T13:59:08.726676+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "submittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-04-master-v1.png"
+        ]
+      },
+      "generationRecord": "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png.generation.json",
+      "generationRecordSha256": "5e5b12e085572f9c5c855837ace6568014e0494275e83fd86d40602c24bfeb80",
+      "referenceInputRecord": "records/continuation-20261127/minion04-attack-native-frame-05-reference-inputs.json",
+      "receipt": "records/continuation-20261127/minion04-attack-native-frame-05-imagegen-receipt.json",
+      "receiptSha256": "f4ea59347551d301d5032ea090234db510615fea3a46a0cd476b2c5244f9bdf1",
+      "referenceComposite": null
+    },
+    {
+      "frame": 6,
+      "phase": "recover",
+      "outputSource": "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png",
+      "outputSourceAbsolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-04\\front3q\\attack\\source\\frame-06-v1.png",
+      "outputSourceSha256": "3df29d6f18f6eb3995e57e658f38f8959fb0800a506336fe041260bd374820a1",
+      "actualPrompt": "prompts/continuation-20261127/minion04-attack/native-frame-06-recover-v1.txt",
+      "actualPromptAbsolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\minion04-attack\\native-frame-06-recover-v1.txt",
+      "promptSha256": "7addf6a7105b5f3578e0f6407db925f7121c0c407d5e2ba8f1f2ac5172739980",
+      "references": [
+        {
+          "path": "art/characters/collectible-f01-minion-04-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-04-master-v1.png",
+          "sha256": "e9cfa58257bea6cf18991196de040263961176dc65331c3e432d116be4c3cd93",
+          "role": "PRIMARY user-accepted native full-body Tayun Daoist Q swordswoman: identity, large brown eyes, blue-black high ponytail/gold-jade white-flower crown, jade/ivory/gold short robe/skirt and tall white boots, anatomical right hand viewer-left single drawn silver sword, empty left palm viewer-right, separate red sword/belt tassels, exact front3q camera/volume/material/soft daylight",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T14:00:38.962416+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "submittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-04-master-v1.png"
+        ]
+      },
+      "generationRecord": "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png.generation.json",
+      "generationRecordSha256": "120beeaa18f299496b11965ce03b8a09e525d2f65f35b50f19f9336718da966e",
+      "referenceInputRecord": "records/continuation-20261127/minion04-attack-native-frame-06-reference-inputs.json",
+      "receipt": "records/continuation-20261127/minion04-attack-native-frame-06-imagegen-receipt.json",
+      "receiptSha256": "2a16b0b929166d4c017600cca23e246d71bae9266c168d75ff516ef7ae3adbbb",
+      "referenceComposite": null
+    }
+  ],
+  "actualModel": null,
+  "actualQuality": null,
+  "htmlLinkCount": 13,
+  "technicalChecks": {
+    "sixRealDistinctNativeGenerations": true,
+    "allActualPromptReferenceHashesVerified": true,
+    "allOriginalHostCacheHashesVerified": true,
+    "native1254RGBAOutput1344RGBA": true,
+    "onlyUniformAlpha8And45pxPadding": true,
+    "noPerFrameFitTranslationScaling": true,
+    "logicalRootIdenticalForAllFrames": true,
+    "atlasSlicesPixelExact": true,
+    "fourGifsExactIntegerTiming": true,
+    "event240ExactlyFrame3Start": true,
+    "allHTMLStaticLinksExist": true,
+    "allProtectedSourceHashesUnchanged": true
+  },
+  "warnings": [
+    {
+      "id": "viewer_left_boot_support_and_contour_variation",
+      "value": {
+        "perFrameBottom7pxXProxy": [
+          606.0,
+          605.5,
+          611.0,
+          640.0,
+          640.0,
+          640.0
+        ],
+        "perFrameSoleBottomYExclusive": [
+          1207,
+          1207,
+          1210,
+          1204,
+          1204,
+          1204
+        ],
+        "xRangeNativePx": [
+          605.5,
+          640.0
+        ],
+        "xSpanNativePx": 34.5,
+        "yRangeNativePx": [
+          1204,
+          1210
+        ],
+        "ySpanNativePx": 6,
+        "acceptedMasterXProxy": 639.5,
+        "acceptedMasterSoleBottomYExclusive": 1202
+      },
+      "threshold": "Same fixed native ROI local alpha-contour measurement, not entire-foot tracking. Planted support and acceptable attack weight transfer require original-speed review; no per-frame alignment or transform correction applied.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "viewer_right_boot_support_and_contour_variation",
+      "value": {
+        "perFrameBottom7pxXProxy": [
+          976.5,
+          920.0,
+          941.0,
+          975.5,
+          975.0,
+          962.0
+        ],
+        "perFrameSoleBottomYExclusive": [
+          1192,
+          1195,
+          1192,
+          1193,
+          1192,
+          1192
+        ],
+        "xRangeNativePx": [
+          920.0,
+          976.5
+        ],
+        "xSpanNativePx": 56.5,
+        "yRangeNativePx": [
+          1192,
+          1195
+        ],
+        "ySpanNativePx": 3,
+        "acceptedMasterXProxy": 954.0,
+        "acceptedMasterSoleBottomYExclusive": 1190
+      },
+      "threshold": "Same fixed native ROI local alpha-contour measurement, not entire-foot tracking. Planted support and acceptable attack weight transfer require original-speed review; no per-frame alignment or transform correction applied.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "attack_boot_footprint_continuity_pending",
+      "value": "Ready/windup/strike left boot is visibly farther viewer-left than accepted master and follow/retract/recover; fixedROI bottom7px proxy606/605.5/611 versus master639.5 and latter640. Right proxy varies920..976.5 versus master954. No planted-foot or exact-footprint compliance claim.",
+      "threshold": "User complete-action original-speed support/slide and weight-shift review required. Any correction must redraw source anatomy rather than shifting, scaling or fitting frames.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "attack_identity_body_hair_costume_volume_pending",
+      "value": "Head/face/high-ponytail and crown envelope, waist/skirt silhouette, white flowers/cloud motifs and fitting details vary across independently drawn poses, strongest when knees coil2 and chest leans3. Same metadata root does not prove stable anatomical or painted volume.",
+      "threshold": "User whole-action identity, head/body volume, light/material and cloth/hair continuity approval required; silhouette extrema are pose-dependent and not3D volume.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "attack_rigid_silver_sword_and_hand_continuity_pending",
+      "value": "Six drawings keep one drawn silver sword in anatomical right hand viewer-left, empty left palm viewer-right. Blade angles clearly change from horizontal1 to upper-left2, down-left3/4, upper-left5 and horizontal6. Apparent blade length/width, gold/jade guard, grip and palm fingers change with independent drawings; rigid dimensions and hand anatomy are not approved.",
+      "threshold": "Original-speed rigid-prop, grip/finger/wrist and actual joint-swing review required. No second sword, scabbard, swapped holding side, victim or external FX observed in actual contacts.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "attack_phase_spacing_hit_and_recovery_pending",
+      "value": "Six clear new joint poses show preparation, raised sword, downward cut, lower followthrough, retract and ready. Planned100/140/70/90/100/140ms=640ms;hit240 exactly starts frame3. Static contact cannot establish swing smoothness, hit timing perception or return-to-ready rhythm.",
+      "threshold": "User original-speed whole-action approval and Unity hit-event/runtime validation remain pending.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "No ICC profile or sRGB tag in native PNG.",
+      "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "faint_native_alpha_edge",
+      "frame": 1,
+      "value": {
+        "rawNonzeroAlphaBBox": [
+          0,
+          6,
+          1234,
+          1234
+        ],
+        "visibleMargins": [
+          42,
+          65,
+          89,
+          47
+        ],
+        "alpha1To8Pixels": 79824
+      },
+      "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "No ICC profile or sRGB tag in native PNG.",
+      "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "faint_native_alpha_edge",
+      "frame": 2,
+      "value": {
+        "rawNonzeroAlphaBBox": [
+          0,
+          21,
+          1235,
+          1254
+        ],
+        "visibleMargins": [
+          156,
+          52,
+          129,
+          47
+        ],
+        "alpha1To8Pixels": 65605
+      },
+      "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "No ICC profile or sRGB tag in native PNG.",
+      "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "faint_native_alpha_edge",
+      "frame": 3,
+      "value": {
+        "rawNonzeroAlphaBBox": [
+          29,
+          21,
+          1236,
+          1254
+        ],
+        "visibleMargins": [
+          84,
+          70,
+          73,
+          44
+        ],
+        "alpha1To8Pixels": 59238
+      },
+      "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "No ICC profile or sRGB tag in native PNG.",
+      "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 5,
+      "value": "No ICC profile or sRGB tag in native PNG.",
+      "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png"
+      ]
+    },
+    {
+      "id": "faint_native_alpha_edge",
+      "frame": 5,
+      "value": {
+        "rawNonzeroAlphaBBox": [
+          0,
+          15,
+          1224,
+          1218
+        ],
+        "visibleMargins": [
+          225,
+          68,
+          97,
+          50
+        ],
+        "alpha1To8Pixels": 54342
+      },
+      "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-05-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 6,
+      "value": "No ICC profile or sRGB tag in native PNG.",
+      "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "faint_native_alpha_edge",
+      "frame": 6,
+      "value": {
+        "rawNonzeroAlphaBBox": [
+          0,
+          23,
+          1248,
+          1254
+        ],
+        "visibleMargins": [
+          48,
+          62,
+          95,
+          50
+        ],
+        "alpha1To8Pixels": 93229
+      },
+      "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/attack/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "atlas_filtering_unverified",
+      "value": "4080x2720 untrimmed3x2 atlas,8px outer padding,16px gaps,no extrusion.",
+      "threshold": "Unity filtering/compression and runtime import remain not_started.",
+      "files": [
+        "delivery/animations/collectible-f01-minion-04/front3q/attack/atlas.png"
+      ]
+    }
+  ],
+  "visualReview": "Actual static master, native contact and fixed1:1 boot-grid inspection recorded. Original-speed whole-action user approval is still pending; no GUI/browser automation or Unity verification performed.",
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "remaining": [
+    "User complete-action original-speed visual approval",
+    "Potential true AI corrections for continuity after review",
+    "Unity import/runtime verification"
+  ]
+}
