@@ -1,0 +1,186 @@
+{
+  "entityId": "collectible-f01-minion-04",
+  "actionId": "idle",
+  "recordedAt": "2026-11-30T13:16:31.206819+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "actualViewedFiles": [
+    "art/characters/collectible-f01-minion-04-master-v1.png",
+    "delivery/cards/art/collectible-f01-minion-04.png",
+    "qa/continuation-20261127/minion04-idle-native-contact.png",
+    "qa/continuation-20261127/minion04-idle-native-boot-grid.png"
+  ],
+  "inspectionKind": "Actual static light/dark native contact and1to1boot grid; no original-speed GUI or Unity run.",
+  "sourceAnchorTopLeft": [
+    797,
+    1202
+  ],
+  "anchorTopLeft": [
+    842,
+    1247
+  ],
+  "notes": [
+    "Actual accepted native1254RGBA, identity card, both light/dark native-contact rows and fixed1:1 boot grid were opened with tools.view_image. Native source path/accepted formal SHA verified from current contract/inventory, not inferred from naming.",
+    "Same youthful Daoist Q-version swordswoman with large brown eyes, long blue-black high ponytail, gold/jade white-flower crown, green/ivory/gold short layered robe/skirt, round jade belt, two red tassels and tall white/green/gold boots. Anatomical right hand viewer-left holds one fully drawn silver sword; left hand viewer-right stays empty/open. No extra sword, scabbard, mirrored ownership or cropped tip observed.",
+    "Uniform alpha<=8cleanup makes large faint native-preview patches disappear in technical light/dark composites; native bytes and RGB kept. All visiblealpha>8boxes stay inside source canvas; actual profile encoding remains unverified. No per-frame fit, translation, scale, rotation, mirror or reversal.",
+    "Four independent phases: ready/rest, mild inhale, both eyelids closed and exhale/reopen. Subtle shoulder/chest/arm folds are redrawn; ponytail, ribbons, sword-hilt/red-tassel silhouettes and flower placement vary between paintings.",
+    "Inhale/breathing head height and blink ponytail envelope vary slightly; silhouette tops65,62,53,68 versus master68. Top boundary is loose hair, not an anatomical head-height metric.",
+    "Boot outlines remain close between idle frames. Left sole1203..1206 versus accepted master1202; right1192..1194 versus master1190. Right bottom7px proxy974..975 versus native master954 reflects altered lower-sole contour/edge; it does not by itself prove20px whole-foot translation.",
+    "4->1 seam, subtle breathing and1600ms original-speed rhythm await user whole-action review."
+  ],
+  "supportObservations": [
+    {
+      "xProxyRangeNativePx": [
+        639.5,
+        641.5
+      ],
+      "xSpanNativePx": 2.0,
+      "soleBottomYExclusiveRangeNativePx": [
+        1203,
+        1206
+      ],
+      "ySpanNativePx": 3,
+      "masterXProxy": 639.5,
+      "masterSoleBottomYExclusive": 1202,
+      "perFrameXProxy": [
+        641.5,
+        640.0,
+        641.5,
+        639.5
+      ],
+      "perFrameSoleBottomYExclusive": [
+        1206,
+        1204,
+        1206,
+        1203
+      ]
+    },
+    {
+      "xProxyRangeNativePx": [
+        974.0,
+        975.0
+      ],
+      "xSpanNativePx": 1.0,
+      "soleBottomYExclusiveRangeNativePx": [
+        1192,
+        1194
+      ],
+      "ySpanNativePx": 2,
+      "masterXProxy": 954.0,
+      "masterSoleBottomYExclusive": 1190,
+      "perFrameXProxy": [
+        974.5,
+        975.0,
+        974.0,
+        975.0
+      ],
+      "perFrameSoleBottomYExclusive": [
+        1193,
+        1192,
+        1194,
+        1192
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "id": "viewer_left_boot_support_variation",
+      "value": {
+        "xProxyRangeNativePx": [
+          639.5,
+          641.5
+        ],
+        "xSpanNativePx": 2.0,
+        "soleBottomYExclusiveRangeNativePx": [
+          1203,
+          1206
+        ],
+        "ySpanNativePx": 3,
+        "masterXProxy": 639.5,
+        "masterSoleBottomYExclusive": 1202,
+        "perFrameXProxy": [
+          641.5,
+          640.0,
+          641.5,
+          639.5
+        ],
+        "perFrameSoleBottomYExclusive": [
+          1206,
+          1204,
+          1206,
+          1203
+        ]
+      },
+      "threshold": "Planted support should remain visually stable. Bottom7px proxy is a local alpha contour measurement, not a whole-foot translation verdict. No source transform or runtime alignment correction applied; whole-action user approval remains pending.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/idle/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/idle/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/idle/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/idle/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "viewer_right_boot_support_variation",
+      "value": {
+        "xProxyRangeNativePx": [
+          974.0,
+          975.0
+        ],
+        "xSpanNativePx": 1.0,
+        "soleBottomYExclusiveRangeNativePx": [
+          1192,
+          1194
+        ],
+        "ySpanNativePx": 2,
+        "masterXProxy": 954.0,
+        "masterSoleBottomYExclusive": 1190,
+        "perFrameXProxy": [
+          974.5,
+          975.0,
+          974.0,
+          975.0
+        ],
+        "perFrameSoleBottomYExclusive": [
+          1193,
+          1192,
+          1194,
+          1192
+        ]
+      },
+      "threshold": "Planted support should remain visually stable. Bottom7px proxy is a local alpha contour measurement, not a whole-foot translation verdict. No source transform or runtime alignment correction applied; whole-action user approval remains pending.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/idle/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/idle/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/idle/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/idle/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "idle_identity_volume_hair_sword_paint_continuity_pending",
+      "value": "Loose-hair silhouette top65/62/53/68 vs master68; slight head/body, long ponytail/ribbon, white flowers, sword guard/blade shading, cuff and gold-cloud motif variations between independently drawn poses.",
+      "threshold": "User whole-action review must judge identity, body volume, rigid silver sword and painted-detail stability. Silhouette extrema are not anatomy measurements.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/idle/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/idle/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/idle/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/idle/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "idle_blink_forward_loop_pending",
+      "value": "Frame3 closes both eyes and frame4 reopens; forward4->1 seam and500/420/180/500ms breathing rhythm have not been user-approved.",
+      "threshold": "Original-speed whole-action approval required; static contact does not grant motion/anatomy acceptance.",
+      "files": [
+        "animations/collectible-f01-minion-04/front3q/idle/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-04/front3q/idle/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-04/front3q/idle/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-04/front3q/idle/source/frame-04-v1.png"
+      ]
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "newAcceptedActions": 0
+}
