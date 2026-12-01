@@ -5,10 +5,10 @@
   "name": "林冲",
   "scopeGroupId": "classic-literature-01",
   "recordedAt": "2026-11-30T05:23:02.374869+00:00",
-  "status": "technical_checked_candidate_pending_user_review",
-  "artAcceptance": "in_review",
-  "userVisualReviewStatus": "pending",
-  "userReviewConfirmed": false,
+  "status": "accepted_static_master_identity",
+  "artAcceptance": "accepted",
+  "userVisualReviewStatus": "confirmed",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-linchong-processing.json",
   "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-linchong-source-link.json",
@@ -17,10 +17,20 @@
   "originalQaRecord": "classic-expansion-20261129/linchong-master-v1/qa.json",
   "originalQaRecordSha256": "b138efbde8f0962d6b8cbc0c726087ebd6ced07cc2aa3f80486409170540b1f0",
   "candidate": {
+    "schemaVersion": 1,
+    "entityId": "classic-shuihu-linchong",
     "file": "classic-expansion-20261129/linchong-master-v1/master.png",
     "sha256": "e88c8c53dff8f118b8aff26eac510ef9fc86762cee915cf67fde610e2ee7aebf",
-    "source": "classic-expansion-20261129/linchong-master-v1/source.png",
-    "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-linchong-source-link.json",
+    "derivedFrom": [
+      {
+        "path": "classic-expansion-20261129/linchong-master-v1/source.png",
+        "sha256": "98f34d62dc9a2a4eb331183e9ebaabc2f3a80d587f751382dc2f5f3f8b9aa6b4",
+        "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-linchong-source-link.json",
+        "generationRecordSha256": "4f5c68c0d1a379bc5089a36551fe0686932bd600cecc3b65d67543083b753998",
+        "originalGenerationRecord": "classic-expansion-20261129/linchong-master-v1/source.png.generation.json",
+        "originalGenerationRecordSha256": "ed675b21421402ea3a23dcf8730a02b2b3319ec3d6b487dc353cc9d010fbb9e4"
+      }
+    ],
     "sourceNativeSize": [
       1254,
       1254
@@ -28,7 +38,204 @@
     "canvas": [
       1344,
       1344
-    ]
+    ],
+    "sourceOffset": [
+      45,
+      45
+    ],
+    "sourceScale": 1,
+    "operation": "native_rgba_preserved_and_centered_transparent_padding",
+    "upscaled": false,
+    "cropped": false,
+    "alphaCleanup": {
+      "enabled": false,
+      "changedPixelCount": 0
+    },
+    "centerPixelsIdenticalToSource": true,
+    "sourceAlpha": {
+      "thresholdExclusive": 0,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1107808,
+      "fullyOpaquePixels": 1351,
+      "partiallyTransparentPixels": 463357,
+      "bboxLTRBExclusive": [
+        31,
+        16,
+        1224,
+        1204
+      ],
+      "marginsLTRBPixels": [
+        31,
+        16,
+        30,
+        50
+      ]
+    },
+    "sourceVisibleAlphaAbove8": {
+      "thresholdExclusive": 8,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1107808,
+      "fullyOpaquePixels": 1351,
+      "partiallyTransparentPixels": 463357,
+      "bboxLTRBExclusive": [
+        283,
+        18,
+        1007,
+        1195
+      ],
+      "marginsLTRBPixels": [
+        283,
+        18,
+        247,
+        59
+      ]
+    },
+    "alpha": {
+      "thresholdExclusive": 0,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1341628,
+      "fullyOpaquePixels": 1351,
+      "partiallyTransparentPixels": 463357,
+      "bboxLTRBExclusive": [
+        76,
+        61,
+        1269,
+        1249
+      ],
+      "marginsLTRBPixels": [
+        76,
+        61,
+        75,
+        95
+      ]
+    },
+    "visibleAlphaAbove8": {
+      "thresholdExclusive": 8,
+      "extrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 1341628,
+      "fullyOpaquePixels": 1351,
+      "partiallyTransparentPixels": 463357,
+      "bboxLTRBExclusive": [
+        328,
+        63,
+        1052,
+        1240
+      ],
+      "marginsLTRBPixels": [
+        328,
+        63,
+        292,
+        104
+      ]
+    },
+    "colorMetadata": {
+      "sRGBChunkPresent": false,
+      "iccProfilePresent": false,
+      "colorSpaceVerified": false,
+      "metadataPreservedInSource": true,
+      "colorConversionPerformed": false
+    },
+    "pivotNormalized": [
+      0.5,
+      0.5
+    ],
+    "pivotOrigin": "bottom-left; static master only",
+    "actionRoot": null,
+    "artAcceptance": "accepted",
+    "userReview": {
+      "status": "confirmed",
+      "reviewerType": "human_user",
+      "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-linchong.json",
+      "evidenceSha256": "4f5b46e83ee38685d248813cedd86f8b1f565b04d4239a72c570641adc42af33",
+      "source": "user_message_in_current_chat",
+      "quote": "这 9 张新增角色母图全部通过",
+      "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+      "observedAt": "2026-11-30T12:56:08.644473+00:00",
+      "timestampEvidence": "recorded_observation_time_not_message_service_time",
+      "candidate": {
+        "path": "classic-expansion-20261129/linchong-master-v1/master.png",
+        "sha256": "e88c8c53dff8f118b8aff26eac510ef9fc86762cee915cf67fde610e2ee7aebf"
+      }
+    },
+    "unityValidation": "not_started",
+    "warnings": [
+      "Source has no declared ICC or sRGB chunk; color-space encoding remains unverified.",
+      "Native visible-alpha margins do not meet every requested 6% margin; full art retained and master only adds 45px transparent padding per side."
+    ],
+    "recordedAt": "2026-11-30T05:00:16.707804+00:00",
+    "source": "classic-expansion-20261129/linchong-master-v1/source.png",
+    "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-shuihu-linchong-source-link.json",
+    "previews": [
+      "classic-expansion-20261129/linchong-master-v1/light-dark-512.png",
+      "classic-expansion-20261129/linchong-master-v1/light-dark-256.png"
+    ],
+    "originalProcessingRecord": "classic-expansion-20261129/linchong-master-v1/master.png.processing.json",
+    "originalProcessingRecordSha256": "9e7ba915c3a1e228d2a0fd7099cc98046a5c3a4e08fd8ae40d3c1423108d0559",
+    "originalGenerationRecord": "classic-expansion-20261129/linchong-master-v1/source.png.generation.json",
+    "originalGenerationRecordSha256": "ed675b21421402ea3a23dcf8730a02b2b3319ec3d6b487dc353cc9d010fbb9e4",
+    "originalPackageManifest": "classic-expansion-20261129/linchong-master-v1/package-manifest.json",
+    "originalPackageManifestSha256": "5e0367a32a791c0774187755f3315f9b864e6c34e6ea10a9cbc1543830af5ffa",
+    "pathNormalizationOnly": true,
+    "normalizedAt": "2026-11-30T05:23:02.372711+00:00",
+    "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+    "userVisualReview": {
+      "status": "confirmed",
+      "reviewerType": "human_user",
+      "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-linchong.json",
+      "evidenceSha256": "4f5b46e83ee38685d248813cedd86f8b1f565b04d4239a72c570641adc42af33",
+      "source": "user_message_in_current_chat",
+      "quote": "这 9 张新增角色母图全部通过",
+      "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+      "observedAt": "2026-11-30T12:56:08.644473+00:00",
+      "timestampEvidence": "recorded_observation_time_not_message_service_time",
+      "candidate": {
+        "path": "classic-expansion-20261129/linchong-master-v1/master.png",
+        "sha256": "e88c8c53dff8f118b8aff26eac510ef9fc86762cee915cf67fde610e2ee7aebf"
+      }
+    },
+    "userVisualReviewPending": false,
+    "userVisualReviewStatus": "confirmed",
+    "visualReview": {
+      "at": "2026-11-30T12:56:23.763521+00:00",
+      "scope": "static_character_master_identity_and_silhouette_only",
+      "humanReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-linchong.json",
+        "evidenceSha256": "4f5b46e83ee38685d248813cedd86f8b1f565b04d4239a72c570641adc42af33",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/linchong-master-v1/master.png",
+          "sha256": "e88c8c53dff8f118b8aff26eac510ef9fc86762cee915cf67fde610e2ee7aebf"
+        }
+      },
+      "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+      "animationAccepted": false,
+      "colorSpaceVerified": false,
+      "unityValidated": false
+    },
+    "originalPackageIsPreApprovalHistoricalSnapshot": true,
+    "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+    "generationRecordSha256": "4f5c68c0d1a379bc5089a36551fe0686932bd600cecc3b65d67543083b753998",
+    "actualModel": null,
+    "actualQuality": null,
+    "actionRootMeasured": false
   },
   "technicalChecks": {
     "packageManifestFilesChecked": 19,
@@ -81,5 +288,67 @@
   "noNewGeneration": true,
   "computerUseUsed": false,
   "scope": "Technical file/hash/padding/provenance checks only; no new visual opinion or user art acceptance.",
-  "allGameArtComplete": false
+  "allGameArtComplete": false,
+  "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-linchong.json",
+    "evidenceSha256": "4f5b46e83ee38685d248813cedd86f8b1f565b04d4239a72c570641adc42af33",
+    "source": "user_message_in_current_chat",
+    "quote": "这 9 张新增角色母图全部通过",
+    "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+    "observedAt": "2026-11-30T12:56:08.644473+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "candidate": {
+      "path": "classic-expansion-20261129/linchong-master-v1/master.png",
+      "sha256": "e88c8c53dff8f118b8aff26eac510ef9fc86762cee915cf67fde610e2ee7aebf"
+    }
+  },
+  "userVisualReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-linchong.json",
+    "evidenceSha256": "4f5b46e83ee38685d248813cedd86f8b1f565b04d4239a72c570641adc42af33",
+    "source": "user_message_in_current_chat",
+    "quote": "这 9 张新增角色母图全部通过",
+    "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+    "observedAt": "2026-11-30T12:56:08.644473+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "candidate": {
+      "path": "classic-expansion-20261129/linchong-master-v1/master.png",
+      "sha256": "e88c8c53dff8f118b8aff26eac510ef9fc86762cee915cf67fde610e2ee7aebf"
+    }
+  },
+  "userVisualReviewPending": false,
+  "visualReview": {
+    "at": "2026-11-30T12:56:23.763521+00:00",
+    "scope": "static_character_master_identity_and_silhouette_only",
+    "humanReview": {
+      "status": "confirmed",
+      "reviewerType": "human_user",
+      "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-shuihu-linchong.json",
+      "evidenceSha256": "4f5b46e83ee38685d248813cedd86f8b1f565b04d4239a72c570641adc42af33",
+      "source": "user_message_in_current_chat",
+      "quote": "这 9 张新增角色母图全部通过",
+      "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+      "observedAt": "2026-11-30T12:56:08.644473+00:00",
+      "timestampEvidence": "recorded_observation_time_not_message_service_time",
+      "candidate": {
+        "path": "classic-expansion-20261129/linchong-master-v1/master.png",
+        "sha256": "e88c8c53dff8f118b8aff26eac510ef9fc86762cee915cf67fde610e2ee7aebf"
+      }
+    },
+    "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+    "animationAccepted": false,
+    "colorSpaceVerified": false,
+    "unityValidated": false
+  },
+  "originalPackageIsPreApprovalHistoricalSnapshot": true,
+  "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+  "generationRecordSha256": "4f5c68c0d1a379bc5089a36551fe0686932bd600cecc3b65d67543083b753998",
+  "processingRecordSha256": "e33c572409e6552abd5fd19d0dc82c94f68ae08bffce621ad16820abf8154724",
+  "sharedIndexesModified": true,
+  "actionCompletionChanged": false,
+  "sharedIndexUpdateScope": "Exactly nine master rows/default variants and nine entities; only approvedMaster and missing-master blocker changed in the 45 existing actions"
 }

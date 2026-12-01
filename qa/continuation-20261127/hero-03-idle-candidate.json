@@ -5,10 +5,10 @@
   "id": "anim-hero-03-portrait-idle",
   "recordedAt": "2026-11-29T14:47:11.502272+00:00",
   "animation": "delivery/animations/hero-03/front3q/idle/animation.json",
-  "animationSha256": "221b5a4e58c5895d7b500bac48a72241e396f9d0aec78056e1a846b3011cf225",
-  "artAcceptance": "candidate_pending_user_review",
-  "status": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "animationSha256": "ad6b72966292061ea12186757ce693967757904d13e4a63f91846eba1a4aca31",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "status": "accepted",
+  "userReviewConfirmed": true,
   "internalChecksOnly": true,
   "sourceCount": 4,
   "frameCount": 4,
@@ -133,9 +133,30 @@
     },
     "Atlas uses fixed untrimmed frames and16px gaps without edge extrusion; Unity filtering/compression remains unverified."
   ],
-  "visualReview": "File observations only; user actual-speed and visual review pending. No GUI automation used.",
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "这 4 套旧批动作全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
   "sharedInventoryModified": false,
   "actionContractModified": false,
   "unityValidation": "not_started",
-  "allGameArtComplete": false
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 4 套旧批动作全部通过",
+    "evidence": "records/user-reviews/20261130/anim-hero-03-portrait-idle.json",
+    "evidenceSha256": "b314a40b508ed1c2c050034648a856ae3bae916c2234e585a107f6914183cdd4",
+    "observedAt": "2026-11-30T11:38:38.792091+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-03/front3q/idle/atlas.png",
+      "sha256": "f93e4019ea179a24615967024d172386cc23282f9540daed5d300105d66bbe79"
+    },
+    "reviewedSequenceSha256": "206a3bc638c7251e4589c033848845e69fe71067f671a1d4d91931557bb0c3f0",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": "File observations only; user actual-speed and visual review pending. No GUI automation used.",
+  "warningsRecordedBeforeUserApproval": true
 }
