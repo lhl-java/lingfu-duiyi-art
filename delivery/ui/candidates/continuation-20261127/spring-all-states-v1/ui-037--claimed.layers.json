@@ -1,0 +1,133 @@
+{
+  "schema": "lingfu-duiyi.spring-ui-layer-composition.v1",
+  "recordedAt": "2026-11-30T11:44:32.755071+00:00",
+  "id": "ui-037::claimed",
+  "name": "成就",
+  "state": "claimed",
+  "canvas": [
+    1920,
+    1080
+  ],
+  "coordinateOrigin": "top-left",
+  "sourceStateSnapshots": {
+    "screenManifest": {
+      "file": "records/continuation-20261127/spring-ui-all-states-v1/source-snapshots/screen-manifest.json",
+      "sha256": "d52e1ec91013cca3605edc18a0b7600f53d8b0000601937131eaaea1b6b34ce7"
+    },
+    "inventoryUISubset": {
+      "file": "records/continuation-20261127/spring-ui-all-states-v1/source-snapshots/ui-inventory.json",
+      "sha256": "bfd22de7cf8e47882cf7fe3c74d466f66a7e4d7d3cffc617ee500c333d445ff7"
+    },
+    "themeAcceptanceIndex": {
+      "file": "records/continuation-20261127/spring-ui-all-states-v1/source-snapshots/theme-acceptance-index.json",
+      "sha256": "ceb9d661a44c111283893de500b7c130f5a79070f72960d56a34f19c74dce1ab"
+    },
+    "exceptionPlan": {
+      "file": "records/continuation-20261127/spring-ui-exception-placement-plan-v1.json",
+      "sha256": "baa730e7109838d05c1838914ba78f907da3bc36f8df1e061f553e1fbfcf9a4f"
+    }
+  },
+  "base": {
+    "file": "delivery/ui/screens/achievements--claimed.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\screens\\achievements--claimed.png",
+    "sha256": "225163ac5f35b22f9d59757e23d5fcba29238340b778380d8fa4a5debfb50c4a",
+    "layout": "delivery/ui/screens/achievements--claimed.layout.json",
+    "layoutSha256": "df55e9641a1d92400dc61af8e21abcd49f05990d0625ce0821c09b5c88aa2e54",
+    "artAcceptance": "accepted",
+    "layoutAcceptance": "accepted"
+  },
+  "baseArtAcceptance": "accepted",
+  "themeArtAcceptance": "candidate_pending_user_review",
+  "themePending": true,
+  "inheritedHumanApproval": null,
+  "dependencies": {
+    "nativeArtDependencies": [],
+    "uncompletedNativeArtDependencies": [],
+    "unadoptedNativeArtDependencies": []
+  },
+  "ornament": {
+    "file": "delivery/ui/candidates/continuation-20261127/spring-ornaments/lantern-knot-v1-display-110x126.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\candidates\\continuation-20261127\\spring-ornaments\\lantern-knot-v1-display-110x126.png",
+    "sha256": "edf4ecd5f0fd3aa9762164f2534feaa4cab9d565d5a4633c60949838fe58bbcf",
+    "processingRecord": "delivery/ui/candidates/continuation-20261127/spring-ornaments/lantern-knot-v1-display-110x126.png.processing.json",
+    "processingRecordSha256": "c1d95a45626d0be2b9f6be4e2a6486e97e33bb38af5f205ad54bb3b314f8ad36",
+    "nativeOriginal": "art/ui/spring-ornaments/lantern-knot-v1.png",
+    "nativeOriginalCanvas": [
+      1131,
+      1391
+    ],
+    "actualAIReferences": [
+      {
+        "file": "delivery/ui/controls/panel_main.png",
+        "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\controls\\panel_main.png",
+        "sha256": "501f9d1720a7a1575b393a15f3aa52c7d8d7e03d1a3397574813e4b845b14456",
+        "purpose": "Accepted same-project UI panel; ivory paper, jade and warm gold material family, hand-painted soft thick cloud trim. This reference is not a lantern silhouette.",
+        "originalAbsolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\controls\\panel_main.png"
+      },
+      {
+        "file": "references/art/continuation-20261127/spring-ui/team-ui-v2.png",
+        "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\spring-ui\\team-ui-v2.png",
+        "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+        "purpose": "User-provided UI style: rounded jade/gold/ivory cloud trim, soft painted volume and small red tassels; material and finish only, not claimed as Spring Festival motif.",
+        "originalAbsolutePath": "F:/work/image/designs/team-ui-v2/team-ui-v2.png"
+      },
+      {
+        "file": "references/art/continuation-20261127/spring-ui/client-19003-spring.png",
+        "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\spring-ui\\client-19003-spring.png",
+        "sha256": "9459b6c48bf3e8f505331231f5410332530286cd8772c8635ab7bf77e172992f",
+        "purpose": "Shared original Spring Festival reference: plump round vermilion lanterns, gold cloud caps, jade beads, red Chinese knots and short tassels. The source README explicitly defines spring as 春节. Use lantern/knot form only, not scene layout, text, food or stage.",
+        "originalAbsolutePath": "F:/work/image/designs/client-19003-festivals-20261123-v001/spring.png"
+      }
+    ],
+    "provenanceChain": "records/continuation-20261127/spring-ui-all-states-v1/ornament-input-chain-v1.json",
+    "provenanceChainSha256": "67b457ba8820890926526a065163bb769cbc097c8b5fe712e75662a80a4a30ea"
+  },
+  "slotXYWH": [
+    330,
+    24,
+    110,
+    126
+  ],
+  "ornamentNoAdditionalScale": true,
+  "maskAppliedToOrnamentRGB": false,
+  "actualRenderOrder": [
+    "existing_baked_base",
+    "unchanged_display_ornament"
+  ],
+  "preferredEditableLayerOrder": [
+    "existing_base",
+    "ornament"
+  ],
+  "mask": null,
+  "geometryCheck": {
+    "actualNonzeroAlphaBoundsXYXY": [
+      350,
+      24,
+      419,
+      150
+    ],
+    "changedPixelBoundsXYXY": [
+      350,
+      24,
+      419,
+      150
+    ],
+    "textActionAndNonContainerArtAlphaOverlaps": [],
+    "postMaskForegroundOverlaps": null
+  },
+  "compositeRGBAPixelSha256": "7444fd0cb5b22a9bb4ab45e40f72bd7f9139fee9b689cc7b401c0c52a7486c2f",
+  "preview": {
+    "file": "previews/continuation-20261127/spring-ui-all-states-v1/states/ui-037--claimed.png",
+    "sha256": "035c64f22f776fe56b545ac7b83126750c99e12e6d310cb0592de862fe09b8ee",
+    "canvas": [
+      960,
+      540
+    ],
+    "scale": 0.5,
+    "resampling": "LANCZOS"
+  },
+  "newImageGeneration": false,
+  "newHumanApprovalGranted": false,
+  "unityValidation": "not_started",
+  "allGameArtComplete": false
+}
