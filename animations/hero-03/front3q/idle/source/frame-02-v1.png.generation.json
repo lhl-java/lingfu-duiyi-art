@@ -118,9 +118,21 @@
     ]
   },
   "nativePixelsUnscaled": true,
-  "acceptance": "candidate_pending_user_review",
+  "acceptance": "source_frame_for_user_accepted_2D_action_art",
   "userReview": {
-    "status": "not_confirmed"
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 4 套旧批动作全部通过",
+    "evidence": "records/user-reviews/20261130/anim-hero-03-portrait-idle.json",
+    "evidenceSha256": "b314a40b508ed1c2c050034648a856ae3bae916c2234e585a107f6914183cdd4",
+    "observedAt": "2026-11-30T11:38:38.792091+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-03/front3q/idle/atlas.png",
+      "sha256": "f93e4019ea179a24615967024d172386cc23282f9540daed5d300105d66bbe79"
+    },
+    "reviewedSequenceSha256": "206a3bc638c7251e4589c033848845e69fe71067f671a1d4d91931557bb0c3f0",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
   },
   "unverifiedReason": "Host image tool exposes no model, quality or native-size selector; unknown fields are not inferred from prompt.",
   "entityId": "hero-03",
@@ -129,5 +141,6 @@
   "phase": "inhale",
   "durationMs": 420,
   "motionSource": "direct_ai_drawn_2d_keyframes",
-  "referenceObservation": "All actual inputs were opened through view_image before this call; no GUI."
+  "referenceObservation": "All actual inputs were opened through view_image before this call; no GUI.",
+  "userVisualReviewPending": false
 }
