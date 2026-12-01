@@ -61,7 +61,7 @@
         "path": "animations/hero-03/front3q/idle/source/frame-01-v1.png",
         "sha256": "79d38971782ff512514b0f436d29649d59a02784b71222aa6c270e66ca54a019",
         "generationRecord": "animations/hero-03/front3q/idle/source/frame-01-v1.png.generation.json",
-        "generationRecordSha256": "ecfed4789cb2d51978fc4029005196b590130c51c0a82064cebfc776624b7c2d",
+        "generationRecordSha256": "728eb6399d32c6ce331741e3a8d800270eab9d8ef0fd7236833d27fafe7ba5bd",
         "phase": "neutral",
         "visibleAlphaAbove8BBox": [
           187,
@@ -120,7 +120,7 @@
         "path": "animations/hero-03/front3q/idle/source/frame-02-v1.png",
         "sha256": "f11889fb41c4fe7634cd74059f014ba5197d7836af86f331e05768665ed37141",
         "generationRecord": "animations/hero-03/front3q/idle/source/frame-02-v1.png.generation.json",
-        "generationRecordSha256": "2a2b3f2192ab4ec43a8f8d54e15fb46043cd5e0cc120c65b82757a51d8d3346b",
+        "generationRecordSha256": "d143aadd2cc62619f7245fddeafd1085e82d0360a82a7a9b0047cc808d2839a9",
         "phase": "inhale",
         "visibleAlphaAbove8BBox": [
           147,
@@ -179,7 +179,7 @@
         "path": "animations/hero-03/front3q/idle/source/frame-03-v1.png",
         "sha256": "14d9cf6f07cda51569b90714dd285713b4b18a7de9897de3e6ff1ebc3ec83183",
         "generationRecord": "animations/hero-03/front3q/idle/source/frame-03-v1.png.generation.json",
-        "generationRecordSha256": "cb23c39aac0d45371f73865299f8a1eee82646f9ac42083310e41044e4115094",
+        "generationRecordSha256": "19311ded885e5ce0239c3209a4921b32900acca7b7ecd1f8fbcda5db11916c71",
         "phase": "blink",
         "visibleAlphaAbove8BBox": [
           186,
@@ -238,7 +238,7 @@
         "path": "animations/hero-03/front3q/idle/source/frame-04-v1.png",
         "sha256": "08a36f6447187e0670811bf65246d7bd64772e39b6f790eec36c98ec37d05c0f",
         "generationRecord": "animations/hero-03/front3q/idle/source/frame-04-v1.png.generation.json",
-        "generationRecordSha256": "1d84be5999fa480fe58c328994613402307b4ca5bf7dedb45551277bc5fa8569",
+        "generationRecordSha256": "d0ff6f3a3e98275f7f553de2d3451b3ec483c7a846dec622168c57e74b9fce37",
         "phase": "settle",
         "visibleAlphaAbove8BBox": [
           187,
@@ -281,8 +281,8 @@
     "file": "delivery/characters/hero-03/master.png",
     "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa"
   },
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "warnings": [
     "Frame1: Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified.",
@@ -303,5 +303,22 @@
     },
     "Atlas uses fixed untrimmed frames and16px gaps without edge extrusion; Unity filtering/compression remains unverified."
   ],
-  "qaRecord": "qa/continuation-20261127/hero-03-idle-candidate.json"
+  "qaRecord": "qa/continuation-20261127/hero-03-idle-candidate.json",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 4 套旧批动作全部通过",
+    "evidence": "records/user-reviews/20261130/anim-hero-03-portrait-idle.json",
+    "evidenceSha256": "b314a40b508ed1c2c050034648a856ae3bae916c2234e585a107f6914183cdd4",
+    "observedAt": "2026-11-30T11:38:38.792091+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-03/front3q/idle/atlas.png",
+      "sha256": "f93e4019ea179a24615967024d172386cc23282f9540daed5d300105d66bbe79"
+    },
+    "reviewedSequenceSha256": "206a3bc638c7251e4589c033848845e69fe71067f671a1d4d91931557bb0c3f0",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "acceptanceScope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity",
+  "warningsRecordedBeforeUserApproval": true
 }
