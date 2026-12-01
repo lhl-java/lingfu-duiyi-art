@@ -1,0 +1,195 @@
+{
+  "entityId": "collectible-f01-minion-03",
+  "actionId": "hurt",
+  "recordedAt": "2026-11-30T12:45:09.536900+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "actualViewedFiles": [
+    "art/characters/collectible-f01-minion-03-master-v1.png",
+    "qa/continuation-20261127/minion03-hurt-native-contact.png",
+    "qa/continuation-20261127/minion03-hurt-native-boot-grid.png"
+  ],
+  "inspectionKind": "Actual static light/dark native contact and fixed1to1 foot-grid inspection; not an original-speed GUI or Unity run.",
+  "sourceAnchorTopLeft": [
+    620,
+    1216
+  ],
+  "anchorTopLeft": [
+    665,
+    1261
+  ],
+  "notes": [
+    "Actual native master,320px light/dark contact and corrected fixed1:1 foot grid were opened. Four phases show wince/shoulder hunch, closed-eye backward upper-body articulation, softening and upright recovery.",
+    "Identity remains stocky bearded Daoist Q-version man with brown high bun, jade/ivory/gold/red pine robe, jade disc, two tassels and boots. One fully sheathed brown/gold sword remains viewer-right, held by anatomical left hand; right fist viewer-left. No drawn blade or second sword.",
+    "Frames1/2 preserve grounded-looking boot bottoms but left boot changes silhouette/position visibly toward viewer-left, strongest in recoil. Left bottom7px proxy378.5,356,388.5,388.5; accepted master391. Sole1220,1219,1217,1216 versus master1216. No source translation or scaling used to hide this.",
+    "Right toe-edge region narrowed tox930..985 avoids the scabbard for these drawings; its proxy movement is a local contour measure, not entire-foot tracking. Full boot contour and sword tip are visible in grid.",
+    "Frame2 tilts head backward and changes hair/ribbon, sleeve and tassel silhouettes. Head/body volume, wood/gold sheath decoration and belt ornament painting fluctuate slightly. Frame3 already has a small smile and near-ready torso, so soften->recover may feel abrupt at400ms.",
+    "The custom:recoil cue at160ms coincides with frame3 start in metadata. Actual-speed recovery and game runtime event have not been verified in Unity."
+  ],
+  "supportObservations": [
+    {
+      "xProxyRangeNativePx": [
+        356.0,
+        388.5
+      ],
+      "xSpanNativePx": 32.5,
+      "soleBottomYExclusiveRangeNativePx": [
+        1216,
+        1220
+      ],
+      "ySpanNativePx": 4,
+      "masterXProxy": 391.0,
+      "masterSoleBottomYExclusive": 1216,
+      "perFrameXProxy": [
+        378.5,
+        356.0,
+        388.5,
+        388.5
+      ],
+      "perFrameSoleBottomYExclusive": [
+        1220,
+        1219,
+        1217,
+        1216
+      ]
+    },
+    {
+      "xProxyRangeNativePx": [
+        939.0,
+        944.5
+      ],
+      "xSpanNativePx": 5.5,
+      "soleBottomYExclusiveRangeNativePx": [
+        1204,
+        1205
+      ],
+      "ySpanNativePx": 1,
+      "masterXProxy": 943.0,
+      "masterSoleBottomYExclusive": 1204,
+      "perFrameXProxy": [
+        939.0,
+        943.5,
+        944.0,
+        944.5
+      ],
+      "perFrameSoleBottomYExclusive": [
+        1204,
+        1205,
+        1205,
+        1205
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "id": "viewer_left_boot_support_variation",
+      "value": {
+        "xProxyRangeNativePx": [
+          356.0,
+          388.5
+        ],
+        "xSpanNativePx": 32.5,
+        "soleBottomYExclusiveRangeNativePx": [
+          1216,
+          1220
+        ],
+        "ySpanNativePx": 4,
+        "masterXProxy": 391.0,
+        "masterSoleBottomYExclusive": 1216,
+        "perFrameXProxy": [
+          378.5,
+          356.0,
+          388.5,
+          388.5
+        ],
+        "perFrameSoleBottomYExclusive": [
+          1220,
+          1219,
+          1217,
+          1216
+        ]
+      },
+      "threshold": "Planted support should remain visually stable. Fixed-region bottom7px proxy is not a whole-foot translation verdict; no art or runtime correction applied. Whole-action user approval remains pending.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "viewer_right_toe_edge_support_variation",
+      "value": {
+        "xProxyRangeNativePx": [
+          939.0,
+          944.5
+        ],
+        "xSpanNativePx": 5.5,
+        "soleBottomYExclusiveRangeNativePx": [
+          1204,
+          1205
+        ],
+        "ySpanNativePx": 1,
+        "masterXProxy": 943.0,
+        "masterSoleBottomYExclusive": 1204,
+        "perFrameXProxy": [
+          939.0,
+          943.5,
+          944.0,
+          944.5
+        ],
+        "perFrameSoleBottomYExclusive": [
+          1204,
+          1205,
+          1205,
+          1205
+        ]
+      },
+      "threshold": "Planted support should remain visually stable. Fixed-region bottom7px proxy is not a whole-foot translation verdict; no art or runtime correction applied. Whole-action user approval remains pending.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "hurt_grounded_left_boot_continuity_pending",
+      "value": "Native recoil left boot outline is visibly farther left than master/ready poses; bottom7px proxy356vs master391 (35px difference), and sole1219vs1216. Overall hurt left proxy span32.5px. No corrective per-frame move applied.",
+      "threshold": "User original-speed review must judge support/slide acceptability; if correction is required it must be a new anatomical source edit rather than image shifting.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "hurt_head_body_equipment_paint_continuity_pending",
+      "value": "Head/backward tilt, bun/ribbon envelope, shoulder volume and embroidered/gold sheath details vary across independently drawn phases; held side and sheathed ownership are preserved.",
+      "threshold": "User whole-action identity/volume/prop continuity approval required.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "hurt_recovery_transition_pending",
+      "value": "Frame3 soften already wears a slight smile and is close to ready posture. Impact70ms/recoil90ms/soften100ms/recover140ms and160ms cue need original-speed approval.",
+      "threshold": "No automatic recovery-rhythm/anatomy acceptance; Unity event/runtime validation remains not_started.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png"
+      ]
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "newAcceptedActions": 0
+}

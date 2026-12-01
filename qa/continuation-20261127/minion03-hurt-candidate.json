@@ -1,0 +1,523 @@
+{
+  "id": "anim-collectible-f01-minion-03-portrait-hurt",
+  "entityId": "collectible-f01-minion-03",
+  "entityName": "松纹剑侍",
+  "actionId": "hurt",
+  "recordedAt": "2026-11-30T12:45:17.312896+00:00",
+  "animation": "delivery/animations/collectible-f01-minion-03/front3q/hurt/animation.json",
+  "animationSha256": "6c2f08aecf24b85bcf0da36a0c64f7ca29004c1d1622a126864a8decfbcefd9a",
+  "sourceCount": 4,
+  "frameCount": 4,
+  "durationsMs": [
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 400,
+  "events": [
+    {
+      "name": "custom:recoil",
+      "atMs": 160
+    }
+  ],
+  "loop": false,
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "internalChecksOnly": true,
+  "unityValidation": "not_started",
+  "contactSheet": "delivery/animations/collectible-f01-minion-03/front3q/hurt/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/collectible-f01-minion-03/front3q/hurt/previews/hurt-light-512.gif",
+  "previews": [
+    "delivery/animations/collectible-f01-minion-03/front3q/hurt/previews/hurt-light-512.gif",
+    "delivery/animations/collectible-f01-minion-03/front3q/hurt/previews/hurt-light-128.gif",
+    "delivery/animations/collectible-f01-minion-03/front3q/hurt/previews/hurt-dark-512.gif",
+    "delivery/animations/collectible-f01-minion-03/front3q/hurt/previews/hurt-dark-128.gif",
+    "delivery/animations/collectible-f01-minion-03/front3q/hurt/previews/contact-light-dark.png",
+    "delivery/animations/collectible-f01-minion-03/front3q/hurt/previews/contact-128-light-dark.png",
+    "delivery/animations/collectible-f01-minion-03/front3q/hurt/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/collectible-f01-minion-03/front3q/hurt/previews/hurt-light-512.gif",
+      "sha256": "4dd2b5e721d616f55852868c378fbb5379551a952032814a3add694c5b61c994",
+      "canvas": [
+        512,
+        512
+      ],
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-03/front3q/hurt/previews/hurt-light-128.gif",
+      "sha256": "2f0c7ffd48d5f3a36879e36a02c5c6e0ca964198763c8363956625c504018e7e",
+      "canvas": [
+        128,
+        128
+      ],
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-03/front3q/hurt/previews/hurt-dark-512.gif",
+      "sha256": "0d45e7925e864c36b6a2778f350733f13942455503b86c167a612535ab5884f6",
+      "canvas": [
+        512,
+        512
+      ],
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-03/front3q/hurt/previews/hurt-dark-128.gif",
+      "sha256": "d8484235e52f978f008fd9514e7aaddcc99df72c8f46922729d9cbe367379d76",
+      "canvas": [
+        128,
+        128
+      ],
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "manualObservation": "qa/continuation-20261127/minion03-hurt-manual-observation.json",
+  "registration": "qa/continuation-20261127/minion03-hurt-registration.json",
+  "measurements": "qa/continuation-20261127/minion03-hurt-native-measurements.json",
+  "referenceList": "records/continuation-20261127/minion03-hurt-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/minion03-hurt-reference-list.md",
+  "perFrameActualReferences": [
+    {
+      "frame": 1,
+      "phase": "impact",
+      "outputSource": "animations/collectible-f01-minion-03/front3q/hurt/source/frame-01-v1.png",
+      "outputSourceAbsolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-03\\front3q\\hurt\\source\\frame-01-v1.png",
+      "outputSourceSha256": "9321e09731dd5f1052a4942b35166e2a7bbb9bb2095ae3e399427379f3e1f42e",
+      "actualPrompt": "prompts/continuation-20261127/minion03-hurt/native-frame-01-impact-v1.txt",
+      "actualPromptAbsolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\minion03-hurt\\native-frame-01-impact-v1.txt",
+      "promptSha256": "990b309dc3b41cc84a7faa44600f94fd6cdb04162280e0a22e7882526d6e508b",
+      "references": [
+        {
+          "path": "art/characters/collectible-f01-minion-03-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-03-master-v1.png",
+          "sha256": "0e065e7bb4c0ab46db07f181fee3bcfd28c8afb5cd13141a18239c2c6aac59f1",
+          "role": "PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one sheathed sword, right fist viewer-left waist; exact camera/framing/scale/material",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T12:32:37.743122+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "submittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-03-master-v1.png"
+        ]
+      },
+      "generationRecord": "animations/collectible-f01-minion-03/front3q/hurt/source/frame-01-v1.png.generation.json",
+      "generationRecordSha256": "f5093d92195a17ceae1e27c93a1b99ee5f436426a713c7f6b6ef4c4fa4bda8bc",
+      "referenceInputRecord": "records/continuation-20261127/minion03-hurt-native-frame-01-reference-inputs.json",
+      "receipt": "records/continuation-20261127/minion03-hurt-native-frame-01-imagegen-receipt.json",
+      "receiptSha256": "e5052cebac7598b4a5e2cee5424df2e491cff961a68ba5395bd361253a1b10d6",
+      "referenceComposite": null
+    },
+    {
+      "frame": 2,
+      "phase": "recoil",
+      "outputSource": "animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png",
+      "outputSourceAbsolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-03\\front3q\\hurt\\source\\frame-02-v1.png",
+      "outputSourceSha256": "a885fa94f8df5a248d242324c9381cde1ebc9c8825198930ea618a6aa8f66c54",
+      "actualPrompt": "prompts/continuation-20261127/minion03-hurt/native-frame-02-recoil-v1.txt",
+      "actualPromptAbsolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\minion03-hurt\\native-frame-02-recoil-v1.txt",
+      "promptSha256": "7682b8c2019c0b7eb1ab70056e7f43cd285dd2ed23021d7da73349d9f6a1fabc",
+      "references": [
+        {
+          "path": "art/characters/collectible-f01-minion-03-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-03-master-v1.png",
+          "sha256": "0e065e7bb4c0ab46db07f181fee3bcfd28c8afb5cd13141a18239c2c6aac59f1",
+          "role": "PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one sheathed sword, right fist viewer-left waist; exact camera/framing/scale/material",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T12:34:00.614051+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "submittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-03-master-v1.png"
+        ]
+      },
+      "generationRecord": "animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png.generation.json",
+      "generationRecordSha256": "a3fd4d314e107d57f21c98aae1c2e3e1e39b366c4ef1809453b19894ddc937e8",
+      "referenceInputRecord": "records/continuation-20261127/minion03-hurt-native-frame-02-reference-inputs.json",
+      "receipt": "records/continuation-20261127/minion03-hurt-native-frame-02-imagegen-receipt.json",
+      "receiptSha256": "c6ec79d9e7d34e8533287e0f4d97d94cdc469c3bb43eb4c92c13dda25c57864e",
+      "referenceComposite": null
+    },
+    {
+      "frame": 3,
+      "phase": "soften",
+      "outputSource": "animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png",
+      "outputSourceAbsolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-03\\front3q\\hurt\\source\\frame-03-v1.png",
+      "outputSourceSha256": "de5ce9f6682855b141f96b3b4bafeedf8260dab4fd49ecd44138a992cd50241a",
+      "actualPrompt": "prompts/continuation-20261127/minion03-hurt/native-frame-03-soften-v1.txt",
+      "actualPromptAbsolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\minion03-hurt\\native-frame-03-soften-v1.txt",
+      "promptSha256": "7d826b521704f9f47058688aad19e67f24c7200783d7804a1a4a37ac75343db0",
+      "references": [
+        {
+          "path": "art/characters/collectible-f01-minion-03-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-03-master-v1.png",
+          "sha256": "0e065e7bb4c0ab46db07f181fee3bcfd28c8afb5cd13141a18239c2c6aac59f1",
+          "role": "PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one sheathed sword, right fist viewer-left waist; exact camera/framing/scale/material",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T12:37:24.553586+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "submittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-03-master-v1.png"
+        ]
+      },
+      "generationRecord": "animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png.generation.json",
+      "generationRecordSha256": "e068f2ebce93d86932c55b52074d140dc884dada6bc469c449b88c4b7348b810",
+      "referenceInputRecord": "records/continuation-20261127/minion03-hurt-native-frame-03-reference-inputs.json",
+      "receipt": "records/continuation-20261127/minion03-hurt-native-frame-03-imagegen-receipt.json",
+      "receiptSha256": "e06aad39f506e21e75d6a079385f0959345f435f53ef0b1edf6523adef38866b",
+      "referenceComposite": null
+    },
+    {
+      "frame": 4,
+      "phase": "recover",
+      "outputSource": "animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png",
+      "outputSourceAbsolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-03\\front3q\\hurt\\source\\frame-04-v1.png",
+      "outputSourceSha256": "189d7cbb14e212f2ec67756a3b38e00d40456b33964df3a814ba52f8c01e7f20",
+      "actualPrompt": "prompts/continuation-20261127/minion03-hurt/native-frame-04-recover-v1.txt",
+      "actualPromptAbsolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\minion03-hurt\\native-frame-04-recover-v1.txt",
+      "promptSha256": "a6639d392e97b4c8f218429a18d630e867151823e3a666bdc6ca1afdbb8acf00",
+      "references": [
+        {
+          "path": "art/characters/collectible-f01-minion-03-master-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-03-master-v1.png",
+          "sha256": "0e065e7bb4c0ab46db07f181fee3bcfd28c8afb5cd13141a18239c2c6aac59f1",
+          "role": "PRIMARY accepted native full-body Songwen sword attendant identity, stocky middle-aged bearded Daoist chibi, brown high bun and gold ribbons, pine robe/jade chest disc, left hand viewer-right holding one sheathed sword, right fist viewer-left waist; exact camera/framing/scale/material",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T12:39:16.218172+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "submittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-03-master-v1.png"
+        ]
+      },
+      "generationRecord": "animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png.generation.json",
+      "generationRecordSha256": "c63a32b25e40720654cb898a3cfe1e1977551059317127c887cfdd6d132cdfc9",
+      "referenceInputRecord": "records/continuation-20261127/minion03-hurt-native-frame-04-reference-inputs.json",
+      "receipt": "records/continuation-20261127/minion03-hurt-native-frame-04-imagegen-receipt.json",
+      "receiptSha256": "a84606dfd51b31a3138f5db39c3f554648bc12fc36df176da4baf0720342f112",
+      "referenceComposite": null
+    }
+  ],
+  "actualModel": null,
+  "actualQuality": null,
+  "htmlLinkCount": 11,
+  "technicalChecks": {
+    "fourRealDistinctNativeGenerations": true,
+    "allActualPromptReferenceHashesVerified": true,
+    "allOriginalHostCacheHashesVerified": true,
+    "native1254RGBAOutput1344RGBA": true,
+    "onlyUniformAlpha8And45pxPadding": true,
+    "noPerFrameFitTranslationScaling": true,
+    "logicalRootIdenticalForAllFrames": true,
+    "atlasSlicesPixelExact": true,
+    "fourGifsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "allProtectedSourceHashesUnchanged": true
+  },
+  "warnings": [
+    {
+      "id": "viewer_left_boot_support_variation",
+      "value": {
+        "xProxyRangeNativePx": [
+          356.0,
+          388.5
+        ],
+        "xSpanNativePx": 32.5,
+        "soleBottomYExclusiveRangeNativePx": [
+          1216,
+          1220
+        ],
+        "ySpanNativePx": 4,
+        "masterXProxy": 391.0,
+        "masterSoleBottomYExclusive": 1216,
+        "perFrameXProxy": [
+          378.5,
+          356.0,
+          388.5,
+          388.5
+        ],
+        "perFrameSoleBottomYExclusive": [
+          1220,
+          1219,
+          1217,
+          1216
+        ]
+      },
+      "threshold": "Planted support should remain visually stable. Fixed-region bottom7px proxy is not a whole-foot translation verdict; no art or runtime correction applied. Whole-action user approval remains pending.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "viewer_right_toe_edge_support_variation",
+      "value": {
+        "xProxyRangeNativePx": [
+          939.0,
+          944.5
+        ],
+        "xSpanNativePx": 5.5,
+        "soleBottomYExclusiveRangeNativePx": [
+          1204,
+          1205
+        ],
+        "ySpanNativePx": 1,
+        "masterXProxy": 943.0,
+        "masterSoleBottomYExclusive": 1204,
+        "perFrameXProxy": [
+          939.0,
+          943.5,
+          944.0,
+          944.5
+        ],
+        "perFrameSoleBottomYExclusive": [
+          1204,
+          1205,
+          1205,
+          1205
+        ]
+      },
+      "threshold": "Planted support should remain visually stable. Fixed-region bottom7px proxy is not a whole-foot translation verdict; no art or runtime correction applied. Whole-action user approval remains pending.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "hurt_grounded_left_boot_continuity_pending",
+      "value": "Native recoil left boot outline is visibly farther left than master/ready poses; bottom7px proxy356vs master391 (35px difference), and sole1219vs1216. Overall hurt left proxy span32.5px. No corrective per-frame move applied.",
+      "threshold": "User original-speed review must judge support/slide acceptability; if correction is required it must be a new anatomical source edit rather than image shifting.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "hurt_head_body_equipment_paint_continuity_pending",
+      "value": "Head/backward tilt, bun/ribbon envelope, shoulder volume and embroidered/gold sheath details vary across independently drawn phases; held side and sheathed ownership are preserved.",
+      "threshold": "User whole-action identity/volume/prop continuity approval required.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "hurt_recovery_transition_pending",
+      "value": "Frame3 soften already wears a slight smile and is close to ready posture. Impact70ms/recoil90ms/soften100ms/recover140ms and160ms cue need original-speed approval.",
+      "threshold": "No automatic recovery-rhythm/anatomy acceptance; Unity event/runtime validation remains not_started.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "No ICC profile or sRGB tag in native PNG.",
+      "threshold": "Document encoding; no sRGB verification claimed.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "No ICC profile or sRGB tag in native PNG.",
+      "threshold": "Document encoding; no sRGB verification claimed.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "faint_native_alpha_edge",
+      "frame": 2,
+      "value": {
+        "rawNonzeroAlphaBBox": [
+          0,
+          19,
+          1236,
+          1254
+        ],
+        "visibleMargins": [
+          114,
+          70,
+          93,
+          35
+        ],
+        "alpha1To8Pixels": 31278
+      },
+      "threshold": "Visible alpha>8 stays at least4px inside; delivery uniformly clears only alpha<=8; native retained.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "No ICC profile or sRGB tag in native PNG.",
+      "threshold": "Document encoding; no sRGB verification claimed.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "faint_native_alpha_edge",
+      "frame": 3,
+      "value": {
+        "rawNonzeroAlphaBBox": [
+          0,
+          28,
+          1253,
+          1234
+        ],
+        "visibleMargins": [
+          215,
+          31,
+          174,
+          37
+        ],
+        "alpha1To8Pixels": 30751
+      },
+      "threshold": "Visible alpha>8 stays at least4px inside; delivery uniformly clears only alpha<=8; native retained.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "No ICC profile or sRGB tag in native PNG.",
+      "threshold": "Document encoding; no sRGB verification claimed.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "faint_native_alpha_edge",
+      "frame": 4,
+      "value": {
+        "rawNonzeroAlphaBBox": [
+          0,
+          18,
+          1232,
+          1222
+        ],
+        "visibleMargins": [
+          213,
+          20,
+          170,
+          38
+        ],
+        "alpha1To8Pixels": 23579
+      },
+      "threshold": "Visible alpha>8 stays at least4px inside; delivery uniformly clears only alpha<=8; native retained.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/hurt/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "atlas_filtering_unverified",
+      "value": "2720x2720 untrimmed2x2 atlas,8px outer padding,16px gaps,no extrusion.",
+      "threshold": "Unity filtering/compression and runtime import remain not_started.",
+      "files": [
+        "delivery/animations/collectible-f01-minion-03/front3q/hurt/atlas.png"
+      ]
+    }
+  ],
+  "visualReview": "Static native contact and boot grid actually inspected. User whole-action original-speed approval pending; no GUI/browser or Unity verification performed.",
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "remaining": [
+    "User complete-action original-speed approval",
+    "Possible true AI pose corrections after review",
+    "Unity import/runtime verification"
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "entityId": "collectible-f01-minion-03",
+  "actionId": "idle",
+  "recordedAt": "2026-11-30T12:45:09.535642+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "actualViewedFiles": [
+    "art/characters/collectible-f01-minion-03-master-v1.png",
+    "qa/continuation-20261127/minion03-idle-native-contact.png",
+    "qa/continuation-20261127/minion03-idle-native-boot-grid.png"
+  ],
+  "inspectionKind": "Actual static light/dark native contact and fixed1to1 foot-grid inspection; not an original-speed GUI or Unity run.",
+  "sourceAnchorTopLeft": [
+    620,
+    1216
+  ],
+  "anchorTopLeft": [
+    665,
+    1261
+  ],
+  "notes": [
+    "Actual native master and both320px light/dark contact rows were opened. Broad bearded face, single high bun, jade pine robe/ivory sleeves, single chest disc, two separate red tassels, boots and one sheathed sword stay recognizably the same identity.",
+    "Anatomical left hand remains on viewer-right sword handle; right fist stays at viewer-left waist. No visible silver blade, second sword, hand swap or mirror.",
+    "Frame2 inhale raises head/bun about9nativepx relative to accepted master silhouette top25vs34 and expands torso/ribbon/tassel envelope. Frame3 closes both eyes; frame4 reopens. Subtle shoulder/chest/cloth changes are real independent drawings.",
+    "Corrected fixed1:1 foot grid was actually opened after narrowing right-toe region tox930..985 to exclude scabbard from frame4. Left sole1216..1217 and right toe-edge1202..1204; no per-frame alignment.",
+    "4->1 forward loop seam and1600ms original rhythm await user original-speed review. Fine embroidery, sword fitting highlights, ribbon curvature and face/head volume vary slightly between paintings."
+  ],
+  "supportObservations": [
+    {
+      "xProxyRangeNativePx": [
+        390.5,
+        391.0
+      ],
+      "xSpanNativePx": 0.5,
+      "soleBottomYExclusiveRangeNativePx": [
+        1216,
+        1217
+      ],
+      "ySpanNativePx": 1,
+      "masterXProxy": 391.0,
+      "masterSoleBottomYExclusive": 1216,
+      "perFrameXProxy": [
+        390.5,
+        390.5,
+        391.0,
+        390.5
+      ],
+      "perFrameSoleBottomYExclusive": [
+        1216,
+        1216,
+        1216,
+        1217
+      ]
+    },
+    {
+      "xProxyRangeNativePx": [
+        943.5,
+        944.0
+      ],
+      "xSpanNativePx": 0.5,
+      "soleBottomYExclusiveRangeNativePx": [
+        1202,
+        1204
+      ],
+      "ySpanNativePx": 2,
+      "masterXProxy": 943.0,
+      "masterSoleBottomYExclusive": 1204,
+      "perFrameXProxy": [
+        943.5,
+        944.0,
+        944.0,
+        943.5
+      ],
+      "perFrameSoleBottomYExclusive": [
+        1204,
+        1202,
+        1204,
+        1204
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "id": "viewer_left_boot_support_variation",
+      "value": {
+        "xProxyRangeNativePx": [
+          390.5,
+          391.0
+        ],
+        "xSpanNativePx": 0.5,
+        "soleBottomYExclusiveRangeNativePx": [
+          1216,
+          1217
+        ],
+        "ySpanNativePx": 1,
+        "masterXProxy": 391.0,
+        "masterSoleBottomYExclusive": 1216,
+        "perFrameXProxy": [
+          390.5,
+          390.5,
+          391.0,
+          390.5
+        ],
+        "perFrameSoleBottomYExclusive": [
+          1216,
+          1216,
+          1216,
+          1217
+        ]
+      },
+      "threshold": "Planted support should remain visually stable. Fixed-region bottom7px proxy is not a whole-foot translation verdict; no art or runtime correction applied. Whole-action user approval remains pending.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/idle/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-03/front3q/idle/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-03/front3q/idle/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-03/front3q/idle/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "viewer_right_toe_edge_support_variation",
+      "value": {
+        "xProxyRangeNativePx": [
+          943.5,
+          944.0
+        ],
+        "xSpanNativePx": 0.5,
+        "soleBottomYExclusiveRangeNativePx": [
+          1202,
+          1204
+        ],
+        "ySpanNativePx": 2,
+        "masterXProxy": 943.0,
+        "masterSoleBottomYExclusive": 1204,
+        "perFrameXProxy": [
+          943.5,
+          944.0,
+          944.0,
+          943.5
+        ],
+        "perFrameSoleBottomYExclusive": [
+          1204,
+          1202,
+          1204,
+          1204
+        ]
+      },
+      "threshold": "Planted support should remain visually stable. Fixed-region bottom7px proxy is not a whole-foot translation verdict; no art or runtime correction applied. Whole-action user approval remains pending.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/idle/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-03/front3q/idle/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-03/front3q/idle/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-03/front3q/idle/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "idle_head_body_costume_paint_continuity_pending",
+      "value": "Frame2 head/bun silhouette rises9nativepx relative to native master; small head/body, ribbon, tassel, pine embroidery and gold fitting differences remain across drawings.",
+      "threshold": "User whole-action review must judge breathing amplitude, identity and painted-detail stability; static inspection does not grant acceptance.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/idle/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-03/front3q/idle/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-03/front3q/idle/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-03/front3q/idle/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "idle_blink_forward_loop_pending",
+      "value": "Frame3 has both eyelids closed; frame4 reopens. Loop seam4->1 and500/420/180/500ms actual-speed rhythm have not been user-approved.",
+      "threshold": "Complete original-speed action approval required; no automatic seam/anatomy PASS.",
+      "files": [
+        "animations/collectible-f01-minion-03/front3q/idle/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-03/front3q/idle/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-03/front3q/idle/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-03/front3q/idle/source/frame-04-v1.png"
+      ]
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "newAcceptedActions": 0
+}
