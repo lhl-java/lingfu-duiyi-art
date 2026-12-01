@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-11-30T11:31:23.096678+00:00",
+  "checkedAt": "2026-11-30T15:00:49.963020+00:00",
   "projectName": "灵符对弈",
   "projectDirectory": "E:\\work\\lingfu-duiyi-art",
   "summary": {
     "resourceRows": 487,
     "requiredVariantOutputs": 763,
-    "acceptedRows": 424,
-    "acceptedVariants": 648,
-    "unacceptedRows": 63,
-    "unacceptedVariants": 115,
+    "acceptedRows": 433,
+    "acceptedVariants": 657,
+    "unacceptedRows": 54,
+    "unacceptedVariants": 106,
     "byCategory": {
       "branding": 12,
       "ui-screen": 53,
@@ -35,8 +35,8 @@
     "cardArtAccepted": 121,
     "cardArtNeedsRevision": 0,
     "characterMastersRequired": 90,
-    "characterMastersAccepted": 81,
-    "characterMastersUnaccepted": 9,
+    "characterMastersAccepted": 90,
+    "characterMastersUnaccepted": 0,
     "heroMastersAccepted": 3,
     "uiRequiredSystems": 53,
     "uiRequiredStates": 248,
@@ -48,23 +48,25 @@
     "cardFrameStateFilesAccepted": 15,
     "staticCardUIPortraitsAccepted": 84,
     "cardPortraitAttackDerivativeAccepted": true,
-    "acceptedActionNativePoses": 122,
-    "acceptedActionFrameOutputFiles": 128,
+    "acceptedActionNativePoses": 160,
+    "acceptedActionFrameOutputFiles": 166,
     "backgroundPlatesGenerated": 6,
     "completeBoardPackagesAccepted": 0,
     "requiredActions": 456,
-    "completeActionsAccepted": 23,
-    "completeActionsProduced": 23,
-    "remainingUnacceptedActions": 433,
+    "completeActionsAccepted": 30,
+    "completeActionsProduced": 30,
+    "remainingUnacceptedActions": 426,
     "requiredFXSequences": 30,
     "acceptedFXSequences": 30,
     "wholeGameArtComplete": false,
     "readyForFinalSubmission": false,
     "countingNote": "用途变体包含复用/派生/适配与静态UI，不等于模型生成原画数；84个卡内肖像与动作帧另外列出，不重复增补清单行。",
-    "completeActionCandidatesProduced": 4,
-    "fullActionPackagesOnDisk": 27,
+    "completeActionCandidatesProduced": 11,
+    "fullActionPackagesOnDisk": 41,
     "uiSpringThemeRequiredStates": 248,
-    "uiSpringThemeAcceptedStates": 8
+    "uiSpringThemeAcceptedStates": 8,
+    "uiSpringControlRequiredStates": 81,
+    "uiSpringControlAcceptedStates": 0
   },
   "byCategory": {
     "branding": {
@@ -105,8 +107,8 @@
     "character-master": {
       "rows": 90,
       "requiredVariants": 90,
-      "acceptedRows": 81,
-      "acceptedVariants": 81,
+      "acceptedRows": 90,
+      "acceptedVariants": 90,
       "observedVariantFiles": 90
     },
     "portrait": {
@@ -193,19 +195,26 @@
     "qa/continuation-20261127/hero-01-victory-candidate.json",
     "qa/continuation-20261127/hero-01-defeat-candidate.json",
     "qa/continuation-20261127/hero-02-idle-candidate.json",
+    "qa/continuation-20261127/hero-02-enter-candidate.json",
     "qa/continuation-20261127/hero-02-cast-candidate.json",
     "qa/continuation-20261127/hero-02-hurt-candidate.json",
     "qa/continuation-20261127/hero-02-victory-candidate.json",
     "qa/continuation-20261127/hero-02-defeat-candidate.json",
+    "qa/continuation-20261127/hero-03-idle-candidate.json",
     "qa/continuation-20261127/hero-03-enter-candidate.json",
+    "qa/continuation-20261127/hero-03-cast-candidate.json",
+    "qa/continuation-20261127/hero-03-hurt-candidate.json",
     "qa/continuation-20261127/hero-03-victory-candidate.json",
     "qa/continuation-20261127/hero-03-defeat-candidate.json",
     "qa/continuation-20261127/collectible-f01-minion-01-idle-candidate.json",
+    "qa/continuation-20261127/tingfeng-enter-candidate.json",
+    "qa/continuation-20261127/tingfeng-attack-candidate.json",
     "qa/continuation-20261127/tingfeng-hurt-candidate.json",
     "qa/continuation-20261127/collectible-f01-minion-02-idle-candidate.json",
     "qa/continuation-20261127/qingzhu-enter-candidate.json",
     "qa/continuation-20261127/qingzhu-attack-candidate.json",
     "qa/continuation-20261127/collectible-f01-minion-02-hurt-candidate.json",
+    "qa/continuation-20261127/qingzhu-exit-candidate.json",
     "qa/hero01-attack-art-acceptance.json",
     "qa/continuation-20261127/hero-02-attack-candidate.json",
     "qa/continuation-20261127/hero-03-attack-candidate.json"
@@ -1843,198 +1852,9 @@
         "静态用途状态候选待用户审核",
         "待Unity接入验证"
       ]
-    },
-    {
-      "rowId": "master-classic-sanguo-guanyu",
-      "variantId": "master-classic-sanguo-guanyu::default",
-      "name": "关羽·经典人物扩展母图",
-      "category": "character-master",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/characters/classic-sanguo-guanyu/master.png",
-      "actualFile": "classic-expansion-20261129/guanyu-master-v1/master.png",
-      "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
-        "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
-      ]
-    },
-    {
-      "rowId": "master-classic-sanguo-zhangfei",
-      "variantId": "master-classic-sanguo-zhangfei::default",
-      "name": "张飞·经典人物扩展母图",
-      "category": "character-master",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/characters/classic-sanguo-zhangfei/master.png",
-      "actualFile": "classic-expansion-20261129/zhangfei-master-v1/master.png",
-      "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
-        "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
-      ]
-    },
-    {
-      "rowId": "master-classic-sanguo-zhugeliang",
-      "variantId": "master-classic-sanguo-zhugeliang::default",
-      "name": "诸葛亮·经典人物扩展母图",
-      "category": "character-master",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/characters/classic-sanguo-zhugeliang/master.png",
-      "actualFile": "classic-expansion-20261129/zhugeliang-master-v1/master.png",
-      "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
-        "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
-      ]
-    },
-    {
-      "rowId": "master-classic-shuihu-linchong",
-      "variantId": "master-classic-shuihu-linchong::default",
-      "name": "林冲·经典人物扩展母图",
-      "category": "character-master",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/characters/classic-shuihu-linchong/master.png",
-      "actualFile": "classic-expansion-20261129/linchong-master-v1/master.png",
-      "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
-        "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
-      ]
-    },
-    {
-      "rowId": "master-classic-shuihu-wusong",
-      "variantId": "master-classic-shuihu-wusong::default",
-      "name": "武松·经典人物扩展母图",
-      "category": "character-master",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/characters/classic-shuihu-wusong/master.png",
-      "actualFile": "classic-expansion-20261129/wusong-master-v1/master.png",
-      "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
-        "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
-      ]
-    },
-    {
-      "rowId": "master-classic-shuihu-luzhishen",
-      "variantId": "master-classic-shuihu-luzhishen::default",
-      "name": "鲁智深·经典人物扩展母图",
-      "category": "character-master",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/characters/classic-shuihu-luzhishen/master.png",
-      "actualFile": "classic-expansion-20261129/luzhishen-master-v1/master.png",
-      "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
-        "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
-      ]
-    },
-    {
-      "rowId": "master-classic-xiyou-sunwukong",
-      "variantId": "master-classic-xiyou-sunwukong::default",
-      "name": "孙悟空·经典人物扩展母图",
-      "category": "character-master",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/characters/classic-xiyou-sunwukong/master.png",
-      "actualFile": "classic-expansion-20261129/sunwukong-master-v1/master.png",
-      "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
-        "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
-      ]
-    },
-    {
-      "rowId": "master-classic-xiyou-zhubajie",
-      "variantId": "master-classic-xiyou-zhubajie::default",
-      "name": "猪八戒·经典人物扩展母图",
-      "category": "character-master",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/characters/classic-xiyou-zhubajie/master.png",
-      "actualFile": "classic-expansion-20261129/zhubajie-master-v1/master.png",
-      "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
-        "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
-      ]
-    },
-    {
-      "rowId": "master-classic-xiyou-tangsanzang",
-      "variantId": "master-classic-xiyou-tangsanzang::default",
-      "name": "唐僧·经典人物扩展母图",
-      "category": "character-master",
-      "state": "default",
-      "production": "processed",
-      "artAcceptance": "in_review",
-      "expectedFile": "delivery/characters/classic-xiyou-tangsanzang/master.png",
-      "actualFile": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
-      "gaps": [
-        "9位经典母图已有候选，等待用户逐图视觉验收",
-        "5动作仍缺本角色已验收母图，不能解锁或自动通过",
-        "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证"
-      ]
     }
   ],
   "missingActions": [
-    {
-      "id": "anim-hero-02-portrait-enter",
-      "entityId": "hero-02",
-      "action": "enter",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-hero-03-portrait-idle",
-      "entityId": "hero-03",
-      "action": "idle",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-hero-03-portrait-cast",
-      "entityId": "hero-03",
-      "action": "cast",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-hero-03-portrait-hurt",
-      "entityId": "hero-03",
-      "action": "hurt",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
     {
       "id": "anim-enemy-01-portrait-idle",
       "entityId": "enemy-01",
@@ -2306,35 +2126,8 @@
       ]
     },
     {
-      "id": "anim-collectible-f01-minion-01-portrait-enter",
-      "entityId": "collectible-f01-minion-01",
-      "action": "enter",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-01-portrait-attack",
-      "entityId": "collectible-f01-minion-01",
-      "action": "attack",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
       "id": "anim-collectible-f01-minion-01-portrait-exit",
       "entityId": "collectible-f01-minion-01",
-      "action": "exit",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-02-portrait-exit",
-      "entityId": "collectible-f01-minion-02",
       "action": "exit",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
@@ -5497,7 +5290,6 @@
       "action": "enter",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5507,7 +5299,6 @@
       "action": "idle",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5517,7 +5308,6 @@
       "action": "attack",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5527,7 +5317,6 @@
       "action": "hurt",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5537,7 +5326,6 @@
       "action": "exit",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5547,7 +5335,6 @@
       "action": "enter",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5557,7 +5344,6 @@
       "action": "idle",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5567,7 +5353,6 @@
       "action": "attack",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5577,7 +5362,6 @@
       "action": "hurt",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5587,7 +5371,6 @@
       "action": "exit",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5597,7 +5380,6 @@
       "action": "enter",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5607,7 +5389,6 @@
       "action": "idle",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5617,7 +5398,6 @@
       "action": "attack",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5627,7 +5407,6 @@
       "action": "hurt",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5637,7 +5416,6 @@
       "action": "exit",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5647,7 +5425,6 @@
       "action": "enter",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5657,7 +5434,6 @@
       "action": "idle",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5667,7 +5443,6 @@
       "action": "attack",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5677,7 +5452,6 @@
       "action": "hurt",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5687,7 +5461,6 @@
       "action": "exit",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5697,7 +5470,6 @@
       "action": "enter",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5707,7 +5479,6 @@
       "action": "idle",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5717,7 +5488,6 @@
       "action": "attack",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5727,7 +5497,6 @@
       "action": "hurt",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5737,7 +5506,6 @@
       "action": "exit",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5747,7 +5515,6 @@
       "action": "enter",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5757,7 +5524,6 @@
       "action": "idle",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5767,7 +5533,6 @@
       "action": "attack",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5777,7 +5542,6 @@
       "action": "hurt",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5787,7 +5551,6 @@
       "action": "exit",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5797,7 +5560,6 @@
       "action": "enter",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5807,7 +5569,6 @@
       "action": "idle",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5817,7 +5578,6 @@
       "action": "attack",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5827,7 +5587,6 @@
       "action": "hurt",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5837,7 +5596,6 @@
       "action": "exit",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5847,7 +5605,6 @@
       "action": "enter",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5857,7 +5614,6 @@
       "action": "idle",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5867,7 +5623,6 @@
       "action": "attack",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5877,7 +5632,6 @@
       "action": "hurt",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5887,7 +5641,6 @@
       "action": "exit",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5897,7 +5650,6 @@
       "action": "enter",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5907,7 +5659,6 @@
       "action": "idle",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5917,7 +5668,6 @@
       "action": "attack",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5927,7 +5677,6 @@
       "action": "hurt",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     },
@@ -5937,7 +5686,6 @@
       "action": "exit",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
-        "approved_character_master_missing",
         "direct_2d_keyframes_not_yet_generated"
       ]
     }
@@ -5954,7 +5702,7 @@
     "pushed": null,
     "publishReady": false,
     "historicalBoundaryIncident": "logs/boundary-incident.json",
-    "currentHead": "7788d012c5ef5e60d57855345e0f63041ae72090",
+    "currentHead": "c3dee6287dd9e69740fddf2765a4ba0d58305744",
     "currentBranch": "main",
     "pushEvidence": "Not inferred by index refresh; consult explicit save/push receipt.",
     "partialSaveAuthorized": true

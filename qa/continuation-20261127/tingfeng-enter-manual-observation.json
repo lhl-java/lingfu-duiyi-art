@@ -1,0 +1,120 @@
+{
+  "entityId": "collectible-f01-minion-01",
+  "actionId": "enter",
+  "recordedAt": "2026-11-30T11:52:22.010625+00:00",
+  "actualViewTool": "tools.view_image",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "actualViewedFiles": [
+    {
+      "path": "art/characters/collectible-f01-minion-01-master-v1.png",
+      "sha256": "cd4b12cd9807f0d21f671e70bef58f611cde825f7e32467a72c90a0d6088be11"
+    },
+    {
+      "path": "qa/continuation-20261127/tingfeng-enter-native-contact.png",
+      "sha256": "3601d4b539399263032e93b9536a8dfe978558b9d31f37d449bb1db2823ce0e4"
+    },
+    {
+      "path": "qa/continuation-20261127/tingfeng-enter-native-boot-grid.png",
+      "sha256": "44c611a89e820c9bef6b861dcf1d2a5309231bd5602632579b79059fad15a7e3"
+    }
+  ],
+  "anchorTopLeft": [
+    556,
+    1217
+  ],
+  "sourceAnchorTopLeft": [
+    511,
+    1172
+  ],
+  "sourceScale": 1,
+  "sourceToOutputOffset": [
+    45,
+    45
+  ],
+  "perFrameTranslation": [
+    0,
+    0
+  ],
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "observations": [
+    "One young brown-haired DaoistQ child; gold headband and ribbons, same layered jade/ivory/gold costume and two hands on one wooden sword remain present.",
+    "Six independently redrawn peaceful arrival poses; no duplicate, reverse, transform-only frame or extra magicFX.",
+    "All visible alpha>8 silhouettes remain inside original1254canvas. Low-alpha fringes are retained in raw and uniformly cleared only in delivery.",
+    "The grid is native1:1, not registered by per-frame foot locations. All output frames retain uniform45px padding and one logical root."
+  ],
+  "warnings": [
+    {
+      "id": "viewer_left_boot_support_variation",
+      "value": {
+        "bottom7pxSupportXProxyRangeNativePx": [
+          257.0,
+          279.5
+        ],
+        "xSpanNativePx": 22.5,
+        "soleBottomYExclusiveRangeNativePx": [
+          1174,
+          1188
+        ],
+        "ySpanNativePx": 14,
+        "masterSupportXProxy": 279.5,
+        "masterSoleBottomYExclusive": 1172
+      },
+      "threshold": "Observational support proxies, not an automatic whole-foot slide verdict. Frame4 has visibly shifted boot outlines; complete-action user review required. No per-frame correction is applied.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/enter/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-01/front3q/enter/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-01/front3q/enter/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-01/front3q/enter/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-01/front3q/enter/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-01/front3q/enter/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "viewer_right_boot_support_variation",
+      "value": {
+        "bottom7pxSupportXProxyRangeNativePx": [
+          730.0,
+          746.5
+        ],
+        "xSpanNativePx": 16.5,
+        "soleBottomYExclusiveRangeNativePx": [
+          1128,
+          1147
+        ],
+        "ySpanNativePx": 19,
+        "masterSupportXProxy": 742.0,
+        "masterSoleBottomYExclusive": 1127
+      },
+      "threshold": "Observational support proxies, not an automatic whole-foot slide verdict. Frame4 has visibly shifted boot outlines; complete-action user review required. No per-frame correction is applied.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/enter/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-01/front3q/enter/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-01/front3q/enter/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-01/front3q/enter/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-01/front3q/enter/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-01/front3q/enter/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "frame04_boot_outline_and_apparent_size_change",
+      "value": "Actual1:1 boot-grid inspection shows frame4 viewer-left boot farther left/down and viewer-right lower than other frames. The broader reveal drawing also varies apparent head/robe/boot volume.",
+      "threshold": "Human whole-action review, possibly true AI source correction after feedback; never patch with whole-frame scaling, per-frame shifts or foot snapping.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/enter/source/frame-04-v1.png",
+        "qa/continuation-20261127/tingfeng-enter-native-boot-grid.png"
+      ]
+    },
+    {
+      "id": "head_wooden_prop_costume_continuity_pending",
+      "value": "Single warm-brown peachwood sword, two hands, gold ribbons, jade/ivory/gold costume remain recognizable. Head outline/height, blade apparent length/angle, tassel sizes and embroidery folds vary across independent drawings. Frame1 gathered gaze is lowered; frames2–4 greet openly; frames5–6 return to readiness.",
+      "threshold": "User original-speed whole-action review at512 and128 required; identity consistency is an internal observation, not art acceptance.",
+      "files": [
+        "qa/continuation-20261127/tingfeng-enter-native-contact.png"
+      ]
+    }
+  ],
+  "visualAcceptanceGranted": false,
+  "allGameArtComplete": false
+}
