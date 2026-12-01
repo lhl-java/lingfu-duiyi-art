@@ -1,0 +1,27 @@
+{
+  "schema": "lingfu-duiyi.human-complete-2d-action-review.v1",
+  "actionId": "anim-collectible-f01-minion-01-portrait-attack",
+  "entityId": "collectible-f01-minion-01",
+  "decision": "approved",
+  "reviewerType": "human_user",
+  "explicitUserConfirmation": true,
+  "source": "user_message_in_current_chat",
+  "userQuote": "这 3 套新动作全部通过",
+  "userQuestion": "请审核这 3 套新完整动作：E:/work/lingfu-duiyi-art/previews/continuation-20261127/action-overview-v7.html。包含青竹剑客退场6帧560ms、听风剑童出场6帧560ms、普通攻击6帧640ms，均有明暗原速和128像素预览。是否全部通过，或哪些需要修改？逐帧实际参考绝对路径和用途见 E:/work/lingfu-duiyi-art/docs/actual-reference-inputs-20261127.md。本次仅审核这3套动作，Unity仍单独验证。",
+  "sourceQuestionCallId": "call_4e11e47099fe496e904e3f0830b9711d",
+  "receivedUserReply": "records/user-reviews/20261130/received-three-actions-v7-reply.json",
+  "receivedUserReplySha256": "1d07343b1b7a7d69dc5393197f4e52a8615720a9228d00b07413c147d0deaf66",
+  "observedAt": "2026-11-30T12:45:15.172742+00:00",
+  "timestampEvidence": "recorded_observation_time_not_message_service_time",
+  "messageId": null,
+  "reviewedOverview": "records/continuation-20261127/action-overview-v7.json",
+  "reviewedOverviewSha256": "634e4750fbd2bd5eda66d40ac17223e782cf7044493129fdeac1ef4154d662b1",
+  "reviewedManifestArchive": "records/user-reviews/20261130/action-manifests/anim-collectible-f01-minion-01-portrait-attack-before-approval.json",
+  "reviewedManifestSha256": "d4c9a33bb6c692cc1e2e62f075c05f17930815b41ecae1d7c0433892e13b5e1b",
+  "reviewedSequenceSha256": "4095176fe5ca19d097ab88228bb8b622ec881ce84938b77eb90b5d0629f7663a",
+  "candidate": {
+    "path": "delivery/animations/collectible-f01-minion-01/front3q/attack/atlas.png",
+    "sha256": "487ca0e4eaa2de306418b0ccc00d6fc91940c467382c3136af0234f7aec2cd63"
+  },
+  "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+}

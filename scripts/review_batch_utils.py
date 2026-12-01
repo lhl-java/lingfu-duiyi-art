@@ -113,6 +113,7 @@ def master_entry(qa_name, rows):
 def discover_pending():
     inventory = read("records/art-inventory.json")
     contract = read("animations/action-contract.json")
+    contract_actions = {action['id']: action for action in contract['actions']}
     accepted_actions = {(action['entityId'], action['actionId']) for action in contract['actions']
         if str(action.get('acceptanceStatus', '')).startswith('passed_')}
     rows = {row["id"]: row for row in inventory["items"]}
@@ -198,10 +199,24 @@ def discover_pending():
                         entry.update(animation=animation, animationSha256=sha(animation))
                         manifest = read(animation)
                         entry.setdefault("entityId", manifest.get("entityId"))
-                        entry.setdefault("actionId", manifest.get("actionId"))
+                        entry.setdefault("actionId", manifest.get("actionId", manifest.get("action")))
                         for key in ("frameCount", "durationsMs", "totalDurationMs", "exportCanvasSize", "loop"):
                             if key in manifest:
                                 entry[key] = manifest[key]
+                        if category == 'actions':
+                            canonical_id = manifest.get('contractActionId')
+                            if not canonical_id:
+                                matches = [a['id'] for a in contract['actions']
+                                    if a['entityId'] == entry.get('entityId') and a['actionId'] == entry.get('actionId')]
+                                if len(matches) != 1:
+                                    raise ValueError('Motion QA needs one unambiguous contract action')
+                                canonical_id = matches[0]
+                            action = contract_actions.get(canonical_id)
+                            if not action or (action['entityId'], action['actionId']) != (entry.get('entityId'), entry.get('actionId')):
+                                raise ValueError('Motion QA conflicts with its real animation manifest')
+                            # Plain producer QA can omit id. Bind before dedup so
+                            # it cannot duplicate the same explicit review item.
+                            entry['id'] = canonical_id
                     if category == 'actions' and (entry.get('entityId'), entry.get('actionId')) in accepted_actions:
                         continue
                     identity = (entry.get("id") or str(entry.get("entityId")) + "::" + str(entry.get("actionId")),

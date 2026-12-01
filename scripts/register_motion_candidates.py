@@ -16,7 +16,8 @@ for entry in queue['actions']:
     if not entry.get('animation') or entry.get('batchDate') != args.batch_date:
         continue
     manifest = read(entry['animation'])
-    action_id = manifest.get('contractActionId', entry['id'])
+    action_id = manifest.get('contractActionId') or entry.get('id')
+    assert action_id in actions, 'Candidate must identify an existing contract action'
     action = actions[action_id]
     assert not action.get('acceptanceStatus', '').startswith('passed_')
     assert action['entityId'] == manifest['entityId'] and action['actionId'] == manifest['actionId']

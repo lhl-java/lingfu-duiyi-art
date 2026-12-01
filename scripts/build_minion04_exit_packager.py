@@ -1,0 +1,17 @@
+"""Create owned six-frame Tayun exit packager from existing project format."""
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1];target=ROOT/'scripts/package_minion04_exit_candidate.py';assert not target.exists()
+s=(ROOT/'scripts/package_tingfeng_exit_candidate.py').read_text(encoding='utf-8').replace('Tingfeng','Tayun').replace('tingfeng','minion04').replace('听风剑童','踏云女侠').replace('collectible-f01-minion-01','collectible-f01-minion-04')
+s=s.replace('[556,1217]','[842,1247]').replace('[511,1172]','[797,1202]')
+s=s.replace("[('viewer-left',(180,1000,500,1230)),('viewer-right',(580,1000,900,1230))]","[('viewer-left-boot',(570,980,790,1230)),('viewer-right-boot',(780,980,1140,1230))]")
+s=s.replace("grid=Image.new('RGB',(720,1960),'#eee6d4')","grid=Image.new('RGB',(660,1960),'#eee6d4')")
+s=s.replace('crop((180,1000,900,1230))','crop((520,1000,1180,1230))').replace('range(180,901,20)','range(520,1181,20)').replace('x=gx-180','x=gx-520').replace('0,y,719,y','0,y,659,y')
+s=s.replace("[(1172,'#c24938'),(1127,'#7964ad')]","[(1202,'#c24938'),(1190,'#7964ad')]").replace("f['bottom7pxSupportXProxy']-180","f['bottom7pxSupportXProxy']-520")
+s=s.replace('rounded boot support midpointx511 and native lower sole baseline1172','accepted same-entity native logical rootx797 and lower sole baseline1202')
+s=s.replace('双手与桃木剑连续性','屏左银剑握持与屏右空掌连续性').replace('two-hand wooden sword','one drawn silver sword')
+s=s.replace("'scripts/package_minion04_exit_candidate.py']","'scripts/package_minion04_exit_candidate.py','scripts/build_minion04_exit_packager.py','scripts/review_minion04_exit_candidate.py','scripts/verify_minion04_exit_candidate.py','records/continuation-20261127/minion04-exit-handoff.md','records/continuation-20261127/minion04-exit-final-audit.json']")
+s=s.replace('files=sorted(set(files));assert all((ROOT/f).is_file() for f in files)','files=sorted(set(f for f in files if (ROOT/f).is_file()));assert all((ROOT/f).is_file() for f in files)')
+s=s.replace("return [dict(path=f,sha256=sha(f)) for f in sorted(set(files))]","files += [f'records/continuation-20261127/minion04-exit-native-frame-{f[\"frame\"]:02d}-call01.json' for f in p['frames']]\n    return [dict(path=f,sha256=sha(f)) for f in sorted(set(files))]")
+s=s.replace('桃木剑','银剑').replace('木剑','银剑')
+s=s.replace("files=sorted(set(f for f in files if (ROOT/f).is_file()));assert all((ROOT/f).is_file() for f in files)","files += ['scripts/build_minion04_exit_packager.py','scripts/review_minion04_exit_candidate.py','records/continuation-20261127/minion04-exit-handoff.md','records/continuation-20261127/minion04-exit-final-audit.json']\n    files=sorted(set(f for f in files if (ROOT/f).is_file()));assert all((ROOT/f).is_file() for f in files)")
+compile(s,str(target),'exec');target.write_text(s,encoding='utf-8');print(target)

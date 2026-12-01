@@ -298,6 +298,18 @@ def main():
                 '既有美术验收保留，新增春节统一层需要实际参考、整屏适配和全状态视觉验收，不能从旧版通过自动推定。'
                 +link(name,'春节UI制作与验收计划','docs/spring-ui-theme-production.md')+' · '
                 +link(name,'逐状态基图和制作门槛',spring_plan)+'。\n')
+        all_spring='records/continuation-20261127/spring-ui-all-states-v1/index-v1.json'
+        if within(all_spring).is_file():
+            theme_counts=read(all_spring)['counts']
+            content+=('\n已出'+str(theme_counts['layeredManifests'])+'份1920图层清单与'
+                +str(theme_counts['stored960Previews'])+'张实际960预览；8张原样例仅在1920RGBA像素完全一致后复用原通过证据，其他状态仍以当前人工验收索引为准。'
+                +link(name,'全部53系统／248状态春节预览','previews/continuation-20261127/spring-ui-all-states-v1/index.html')+' · '
+                +link(name,'逐状态实际参考','records/continuation-20261127/spring-ui-all-states-v1/references-v1.md')+'。\n')
+        control_review='records/continuation-20261127/spring-control-states-v1/review-v1.json'
+        if within(control_review).is_file():
+            content+=('\n33族／81控件状态的既有图像保留，已准备春节语境下的明暗同族对照；当前已通过'
+                +str(summary.get('uiSpringControlAcceptedStates',0))+'/81状态，其余等待适配审核。这不是81次新绘画。'
+                +link(name,'控件81状态对照','previews/continuation-20261127/spring-control-states-v1/index.html')+'。\n')
         write_preserving_endings(name, content)
     print(json.dumps(dict(updated=list(OUTPUTS), batchCandidates=len(candidate_reports),
         nextUnacceptedMaster=next_master, nextMissingSourceMaster=next_missing,

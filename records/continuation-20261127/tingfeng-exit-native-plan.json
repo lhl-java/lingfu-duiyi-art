@@ -1,0 +1,138 @@
+{
+  "entityId": "collectible-f01-minion-01",
+  "entityName": "听风剑童",
+  "actionId": "exit",
+  "contractActionId": "anim-collectible-f01-minion-01-portrait-exit",
+  "recordedAt": "2026-11-30T11:56:56.714312+00:00",
+  "artSource": "host_image",
+  "route": "builtin_image_gen",
+  "tool": "image_gen.imagegen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "art/characters/collectible-f01-minion-01-master-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-01-master-v1.png",
+    "sha256": "cd4b12cd9807f0d21f671e70bef58f611cde825f7e32467a72c90a0d6088be11",
+    "approval": "user_accepted_native_master"
+  },
+  "formalApprovedMaster": {
+    "path": "delivery/characters/collectible-f01-minion-01/master.png",
+    "sha256": "67ae7ba6c1a9e79c6f079386de38c683af9da61923f00241ffb726b5b54ba7a8",
+    "processingRecord": "delivery/characters/collectible-f01-minion-01/master.png.processing.json"
+  },
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "actualNativeSizePolicy": "Requested1254; tool has no size selector. Preserve and report actual returned dimensions; never resize source.",
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    511,
+    1172
+  ],
+  "anchorTopLeft": [
+    556,
+    1217
+  ],
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "lower",
+      "durationMs": 80,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/tingfeng-exit/native-frame-01-lower-v1.txt",
+      "promptSha256": "f17feb9905ab48a57b18bfbd5c9ee2150850c46b993837cb23118d8460d8b7b7",
+      "source": "animations/collectible-f01-minion-01/front3q/exit/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/tingfeng-exit-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "prepare",
+      "durationMs": 80,
+      "startMs": 80,
+      "prompt": "prompts/continuation-20261127/tingfeng-exit/native-frame-02-prepare-v1.txt",
+      "promptSha256": "8225e78afb408b60179880a9e1f9274c7327d2c06ecb664661f3f9b0ad1e0c1e",
+      "source": "animations/collectible-f01-minion-01/front3q/exit/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/tingfeng-exit-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "sidestep",
+      "durationMs": 80,
+      "startMs": 160,
+      "prompt": "prompts/continuation-20261127/tingfeng-exit/native-frame-03-sidestep-v1.txt",
+      "promptSha256": "83769893ad21ffb39af9e46fc8acc7cc53443f646009a15792eb743e7d1585ec",
+      "source": "animations/collectible-f01-minion-01/front3q/exit/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/tingfeng-exit-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "lookback",
+      "durationMs": 80,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/tingfeng-exit/native-frame-04-lookback-v1.txt",
+      "promptSha256": "c0f81261469beeb1ba73273fad5f274685252a21343f96bd73a42fb32f9e2548",
+      "source": "animations/collectible-f01-minion-01/front3q/exit/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/tingfeng-exit-native-frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "collect",
+      "durationMs": 80,
+      "startMs": 320,
+      "prompt": "prompts/continuation-20261127/tingfeng-exit/native-frame-05-collect-v1.txt",
+      "promptSha256": "e23289552265c8b7c5bacf5429db71d67087138998110ee0e4d11dabbaee072b",
+      "source": "animations/collectible-f01-minion-01/front3q/exit/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/tingfeng-exit-native-frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "settle",
+      "durationMs": 160,
+      "startMs": 400,
+      "prompt": "prompts/continuation-20261127/tingfeng-exit/native-frame-06-settle-v1.txt",
+      "promptSha256": "a63f9b66fa475063e2fa265963bd8dd739de6adf6e0901e1f729aa7be3fb6b40",
+      "source": "animations/collectible-f01-minion-01/front3q/exit/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/tingfeng-exit-native-frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    160
+  ],
+  "totalDurationMs": 560,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:leave",
+      "atMs": 400
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "notes": [
+    "Six real direct builtin-AI original poses. No copied/reversed frames or whole-sprite transforms.",
+    "Each call freshly views and attaches only this character accepted native master as primary.",
+    "Preserve each exact native tool result, receipt and generation record immediately in the same exec, before inline rendering.",
+    "No API/CLI/keys/GUI/browser or Git operation.",
+    "Only uniform alpha<=8 cleanup and45px padding in deliverable; fixed root is metadata, never foot fitting.",
+    "Character remains fully visible; custom:leave400 only runtime marker, independent FX/runtime handling unverified."
+  ]
+}
