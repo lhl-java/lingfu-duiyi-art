@@ -1,0 +1,129 @@
+{
+  "entityId": "classic-sanguo-zhugeliang",
+  "entityName": "诸葛亮",
+  "actionId": "exit",
+  "contractActionId": "anim-classic-sanguo-zhugeliang-portrait-exit",
+  "recordedAt": "2026-12-02T02:34:11.639264+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/zhugeliang-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhugeliang-master-v1\\source.png",
+    "sha256": "b8bc999cdce593c2c233d06af069e8efa92e87adb672a703e9fea995da417052"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/zhugeliang-master-v1/master.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhugeliang-master-v1\\master.png",
+    "sha256": "ce107268f063d8761b7f3a291548f53cbf54b310de61ccab5d77fb1a3edd34f4"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/zhugeliang-registration-plan.json",
+  "sharedRootRegistrationSha256": "ca1a812396c3476e8e8bda985401afd19195897ba7c476e3b78989614099ec66",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    586,
+    1216
+  ],
+  "anchorTopLeft": [
+    631,
+    1261
+  ],
+  "anchorBasis": "Independent own accepted native shoe-only bottom7px support midpoint and lower sole baseline. Different perspective soles preserved. Metadata never translates/snaps/fits art.",
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "lower",
+      "durationMs": 80,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/zhugeliang-exit/native-frame-01-lower-v1.txt",
+      "promptSha256": "4b96969da3d29abbdc5225c596f328b29cb87e7d1a2ebcd60206432ab79fd908",
+      "source": "animations/classic-sanguo-zhugeliang/front3q/exit/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhugeliang-exit-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "prepare",
+      "durationMs": 80,
+      "startMs": 80,
+      "prompt": "prompts/continuation-20261127/zhugeliang-exit/native-frame-02-prepare-v1.txt",
+      "promptSha256": "577c29e7d6276fc337f3418c4e2d856599511223c4a37b0d3bc27be708ef06bd",
+      "source": "animations/classic-sanguo-zhugeliang/front3q/exit/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhugeliang-exit-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "sidestep",
+      "durationMs": 80,
+      "startMs": 160,
+      "prompt": "prompts/continuation-20261127/zhugeliang-exit/native-frame-03-sidestep-v1.txt",
+      "promptSha256": "60d02b15f44dec0f6ab0d1b814972052d4d6ce2d4c2d86b31cc90566311127cc",
+      "source": "animations/classic-sanguo-zhugeliang/front3q/exit/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhugeliang-exit-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "farewell",
+      "durationMs": 80,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/zhugeliang-exit/native-frame-04-farewell-v1.txt",
+      "promptSha256": "bac9bb638c95d311f74a33e72de212f08277fab4dd84e6823252d5db0a628e61",
+      "source": "animations/classic-sanguo-zhugeliang/front3q/exit/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhugeliang-exit-native-frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "collect",
+      "durationMs": 80,
+      "startMs": 320,
+      "prompt": "prompts/continuation-20261127/zhugeliang-exit/native-frame-05-collect-v1.txt",
+      "promptSha256": "cb1613fa61aaaeeaeeacc0f2be304a780eb20f72d29209d09daf40a811340f0e",
+      "source": "animations/classic-sanguo-zhugeliang/front3q/exit/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhugeliang-exit-native-frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "settle",
+      "durationMs": 160,
+      "startMs": 400,
+      "prompt": "prompts/continuation-20261127/zhugeliang-exit/native-frame-06-settle-v1.txt",
+      "promptSha256": "b5f1d73bc10e1bd9f57e3cc72665d517f752e201d4ba1073e6ea73830c2e265e",
+      "source": "animations/classic-sanguo-zhugeliang/front3q/exit/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhugeliang-exit-native-frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    160
+  ],
+  "totalDurationMs": 560,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:leave",
+      "atMs": 400
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

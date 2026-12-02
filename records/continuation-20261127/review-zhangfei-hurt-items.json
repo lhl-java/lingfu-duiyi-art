@@ -1,0 +1,307 @@
+{
+  "recordedAt": "2026-12-02T01:51:14.875336+00:00",
+  "scope": "Exactly one own ZhangFei complete-action candidate. No acceptance or shared-index mutation.",
+  "actions": [
+    {
+      "id": "anim-classic-sanguo-zhangfei-portrait-hurt",
+      "name": "张飞受击",
+      "entityId": "classic-sanguo-zhangfei",
+      "entityName": "张飞",
+      "actionId": "hurt",
+      "category": "character-action",
+      "manifest": "delivery/animations/classic-sanguo-zhangfei/front3q/hurt/animation.json",
+      "animation": "delivery/animations/classic-sanguo-zhangfei/front3q/hurt/animation.json",
+      "animationSha256": "79ba117062b8babba24d3d35caf60be8ba8397b4f84683f4a1d3ac4d482a726d",
+      "file": "delivery/animations/classic-sanguo-zhangfei/front3q/hurt/atlas.png",
+      "sha256": "cb6e489d35768e955c21ce24afd6a9d7e1774bf13a8f7ea5e3b596d6d8076517",
+      "qaRecord": "qa/continuation-20261127/zhangfei-hurt-candidate.json",
+      "contactSheet": "delivery/animations/classic-sanguo-zhangfei/front3q/hurt/previews/contact-light-dark.png",
+      "playbackPreview": "delivery/animations/classic-sanguo-zhangfei/front3q/hurt/previews/hurt-light-512.gif",
+      "previews": [
+        "delivery/animations/classic-sanguo-zhangfei/front3q/hurt/previews/hurt-light-512.gif",
+        "delivery/animations/classic-sanguo-zhangfei/front3q/hurt/previews/hurt-light-128.gif",
+        "delivery/animations/classic-sanguo-zhangfei/front3q/hurt/previews/hurt-dark-512.gif",
+        "delivery/animations/classic-sanguo-zhangfei/front3q/hurt/previews/hurt-dark-128.gif",
+        "delivery/animations/classic-sanguo-zhangfei/front3q/hurt/previews/contact-light-dark.png",
+        "delivery/animations/classic-sanguo-zhangfei/front3q/hurt/previews/contact-128-light-dark.png",
+        "delivery/animations/classic-sanguo-zhangfei/front3q/hurt/previews/index.html"
+      ],
+      "referenceList": "records/continuation-20261127/zhangfei-hurt-reference-list.json",
+      "referenceListMarkdown": "records/continuation-20261127/zhangfei-hurt-reference-list.md",
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "events": [
+        {
+          "name": "custom:recoil",
+          "atMs": 160
+        }
+      ],
+      "loop": false,
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "actualModel": null,
+      "actualQuality": null,
+      "unityValidation": "not_started",
+      "warnings": [
+        {
+          "id": "viewer_left_boot_support_variation",
+          "value": {
+            "xProxyRangeNativePx": [
+              458.0,
+              464.5
+            ],
+            "xSpanNativePx": 6.5,
+            "soleBottomYExclusiveRangeNativePx": [
+              1188,
+              1190
+            ],
+            "ySpanNativePx": 2,
+            "masterXProxy": 464.0,
+            "masterSoleBottomYExclusive": 1187,
+            "perFrameXProxy": [
+              458.0,
+              463.0,
+              464.0,
+              464.5
+            ],
+            "perFrameSoleBottomYExclusive": [
+              1188,
+              1190,
+              1188,
+              1189
+            ]
+          },
+          "threshold": "Grounded support should appear stable. Own fixed lower-boot bottom7px proxy is contour evidence, not complete-foot tracking. No per-frame registration correction applied; original-speed user review pending.",
+          "files": [
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-01-v1.png",
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-02-v1.png",
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-03-v1.png",
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "viewer_right_boot_support_variation",
+          "value": {
+            "xProxyRangeNativePx": [
+              849.5,
+              859.0
+            ],
+            "xSpanNativePx": 9.5,
+            "soleBottomYExclusiveRangeNativePx": [
+              1182,
+              1185
+            ],
+            "ySpanNativePx": 3,
+            "masterXProxy": 858.0,
+            "masterSoleBottomYExclusive": 1180,
+            "perFrameXProxy": [
+              849.5,
+              855.5,
+              859.0,
+              857.5
+            ],
+            "perFrameSoleBottomYExclusive": [
+              1185,
+              1182,
+              1182,
+              1184
+            ]
+          },
+          "threshold": "Grounded support should appear stable. Own fixed lower-boot bottom7px proxy is contour evidence, not complete-foot tracking. No per-frame registration correction applied; original-speed user review pending.",
+          "files": [
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-01-v1.png",
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-02-v1.png",
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-03-v1.png",
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "hurt_recoil_direction_and_volume_pending",
+          "value": "Frame2 shows eyes closed, chin lifted and shoulder/cloth reaction; backward upper-torso articulation is not confirmed by static contact. Body/head/bun breadth and pose volume change.",
+          "threshold": "User complete-action original-speed pose-direction and volume approval required; any correction must redraw native source anatomy.",
+          "files": [
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-01-v1.png",
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-02-v1.png",
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-03-v1.png",
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "hurt_identity_snake_spear_cloth_continuity_pending",
+          "value": "Face/bun/headband envelope, shoulder gold cloud patterns, robe motifs, left-empty-hand fingers, belt/tassels and wavy spear/socket/ferrule contours vary. One right-hand viewer-left spear ownership is retained.",
+          "threshold": "User whole-action identity, hands, rigid prop and costume continuity approval required.",
+          "files": [
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-01-v1.png",
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-02-v1.png",
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-03-v1.png",
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "hurt_recovery_timing_event_pending",
+          "value": "Frame3 is partially open-eyed/neutral,frame4 smiling.70/90/100/140ms andcustom:recoil160ms not user-approved or Unity-tested.",
+          "threshold": "Original-speed user approval and Unity event/runtime validation required.",
+          "files": [
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-01-v1.png",
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-02-v1.png",
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-03-v1.png",
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 1,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-01-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 1,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              18,
+              1228,
+              1236
+            ],
+            "visibleMargins": [
+              177,
+              24,
+              198,
+              66
+            ],
+            "alpha1To8Pixels": 27901
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; delivery uniformly clears only alpha<=8; native retained.",
+          "files": [
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-01-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 2,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 2,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              24,
+              1224,
+              1220
+            ],
+            "visibleMargins": [
+              146,
+              26,
+              230,
+              64
+            ],
+            "alpha1To8Pixels": 26655
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; delivery uniformly clears only alpha<=8; native retained.",
+          "files": [
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 3,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-03-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 3,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              17,
+              1236,
+              1254
+            ],
+            "visibleMargins": [
+              192,
+              25,
+              266,
+              66
+            ],
+            "alpha1To8Pixels": 32064
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; delivery uniformly clears only alpha<=8; native retained.",
+          "files": [
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-03-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 4,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 4,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              20,
+              1234,
+              1240
+            ],
+            "visibleMargins": [
+              182,
+              23,
+              253,
+              65
+            ],
+            "alpha1To8Pixels": 29697
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; delivery uniformly clears only alpha<=8; native retained.",
+          "files": [
+            "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "atlas_filtering_unverified",
+          "value": "2720x2720 untrimmed2x2 atlas,8px outer padding,16px gaps,no extrusion.",
+          "threshold": "Unity filtering/compression and runtime import remain not_started.",
+          "files": [
+            "delivery/animations/classic-sanguo-zhangfei/front3q/hurt/atlas.png"
+          ]
+        }
+      ],
+      "finalTechnicalVerification": "records/continuation-20261127/zhangfei-idle-hurt-final-audit.json",
+      "postPackageVisualObservation": "qa/continuation-20261127/zhangfei-hurt-delivery-observation.json"
+    }
+  ],
+  "newAcceptedActions": 0,
+  "allGameArtComplete": false,
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

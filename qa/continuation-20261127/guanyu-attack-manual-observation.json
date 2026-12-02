@@ -1,0 +1,56 @@
+{
+  "entityId": "classic-sanguo-guanyu",
+  "actionId": "attack",
+  "recordedAt": "2026-12-02T01:55:32.210554+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/guanyu-attack-native-contact.png",
+    "qa/continuation-20261127/guanyu-attack-native-boot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    612,
+    1225
+  ],
+  "anchorTopLeft": [
+    657,
+    1270
+  ],
+  "basis": "Only own accepted GuanYu native boots431/1225 and793/1220, excluding far-left guandao finial. Shared own-character registration SHA05fd492a921e75f383b7d0cd5b5ad71d87703510b651f1c8580d619f558bd37b. Metadata only; no artwork movement.",
+  "motionObservation": "Ready -> bent-elbow diagonal windup -> extended down-left strike -> lower followthrough -> retract -> upright recovery. Right hand remains viewer-left on one continuous green guandao, left hand empty viewer-right. Red face, long beard, green cap, jade/ivory/gold robe retained; original-speed face/head/body/shaft continuity remains pending.",
+  "bladeEdgeObservation": {
+    "actuallyViewedNative1to1Crops": true,
+    "frame2": "qa/continuation-20261127/guanyu-attack-frame-02-blade-tip-native1to1-crop.png",
+    "frame3": "qa/continuation-20261127/guanyu-attack-frame-03-left-blade-native1to1-crop.png",
+    "finding": "Visible alpha>8 blade-tip and outer crescent contours are complete and close within native canvas. Frame2 top margin9px; frame3 left margin4px. All four external-edge alpha>8 pixel counts are zero. Faint alpha<=8 residuals touch external edges. Thin safe margins are established; actual canvas clipping is not established.",
+    "diagnosis": "qa/continuation-20261127/guanyu-attack-edge-diagnosis.json",
+    "actualClippingEstablished": false
+  },
+  "warnings": [
+    {
+      "id": "whole_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Actual static native contact and1:1 boot-grid inspection completed; whole-action original-speed continuity still requires user review."
+    },
+    {
+      "id": "source_alpha_encoding_unverified",
+      "severity": "review_required",
+      "value": "Native faint alpha<=8 speckle and missing ICC/sRGB tags are preserved in source; delivery uses the same uniform alpha<=8 cleanup. No native repaint or verified sRGB claim."
+    },
+    {
+      "id": "attack_boot_support_continuity_review",
+      "severity": "review_required",
+      "value": "The ready/windup/strike/followthrough native drawings change stance width and boot silhouette. Frame1 left/right contour support proxies363.5/882 vs master431/793, frame3 right957. This is observation, not proof of whole-foot translation; no frame was moved or snapped."
+    },
+    {
+      "id": "guandao_apparent_length_angle_review",
+      "severity": "review_required",
+      "value": "One complete guandao remains in the right hand viewer-left across the six fresh drawings. Apparent shaft length/foreshortening changes across diagonal cut and retract require original-speed review; no source scaling or pole-length repair was performed."
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false
+}

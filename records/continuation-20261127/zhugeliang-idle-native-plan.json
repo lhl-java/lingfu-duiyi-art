@@ -1,0 +1,102 @@
+{
+  "entityId": "classic-sanguo-zhugeliang",
+  "entityName": "诸葛亮",
+  "actionId": "idle",
+  "contractActionId": "anim-classic-sanguo-zhugeliang-portrait-idle",
+  "recordedAt": "2026-12-02T02:00:39.032898+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/zhugeliang-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhugeliang-master-v1\\source.png",
+    "sha256": "b8bc999cdce593c2c233d06af069e8efa92e87adb672a703e9fea995da417052"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/zhugeliang-master-v1/master.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhugeliang-master-v1\\master.png",
+    "sha256": "ce107268f063d8761b7f3a291548f53cbf54b310de61ccab5d77fb1a3edd34f4"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/zhugeliang-registration-plan.json",
+  "sharedRootRegistrationSha256": "ca1a812396c3476e8e8bda985401afd19195897ba7c476e3b78989614099ec66",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    586.0,
+    1216
+  ],
+  "anchorTopLeft": [
+    631.0,
+    1261
+  ],
+  "anchorBasis": "Independent own accepted native shoe-only bottom7px support midpoint and lower sole baseline. Different perspective soles preserved. Metadata never translates/snaps/fits art.",
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "rest",
+      "durationMs": 500,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/zhugeliang-idle/native-frame-01-rest-v1.txt",
+      "promptSha256": "1eb209188cd5f19490ad459434fc47a7082bab9475e949dbc5b7c8564a9b7ace",
+      "source": "animations/classic-sanguo-zhugeliang/front3q/idle/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhugeliang-idle-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "inhale",
+      "durationMs": 420,
+      "startMs": 500,
+      "prompt": "prompts/continuation-20261127/zhugeliang-idle/native-frame-02-inhale-v1.txt",
+      "promptSha256": "d23744914e1fb88deb7adee4350b7cb43e1ad19d3a984fb1924a2b31f48ee8df",
+      "source": "animations/classic-sanguo-zhugeliang/front3q/idle/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhugeliang-idle-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "blink",
+      "durationMs": 180,
+      "startMs": 920,
+      "prompt": "prompts/continuation-20261127/zhugeliang-idle/native-frame-03-blink-v1.txt",
+      "promptSha256": "170d2b576458f7796c6ad984b4d9ff4eddddc22886d5504a6505749d330dd7af",
+      "source": "animations/classic-sanguo-zhugeliang/front3q/idle/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhugeliang-idle-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "exhale",
+      "durationMs": 500,
+      "startMs": 1100,
+      "prompt": "prompts/continuation-20261127/zhugeliang-idle/native-frame-04-exhale-v1.txt",
+      "promptSha256": "efec3abf544bd7c9729748150efdb6b5a4dc0a778bed19d8ddb066cb1303b399",
+      "source": "animations/classic-sanguo-zhugeliang/front3q/idle/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhugeliang-idle-native-frame-04-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    500,
+    420,
+    180,
+    500
+  ],
+  "totalDurationMs": 1600,
+  "loop": true,
+  "events": [],
+  "maxAttemptsPerFrame": 2,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

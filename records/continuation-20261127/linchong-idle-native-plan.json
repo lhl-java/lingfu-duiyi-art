@@ -1,0 +1,102 @@
+{
+  "entityId": "classic-shuihu-linchong",
+  "entityName": "林冲",
+  "actionId": "idle",
+  "contractActionId": "anim-classic-shuihu-linchong-portrait-idle",
+  "recordedAt": "2026-12-02T02:50:17.232046+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/linchong-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\linchong-master-v1\\source.png",
+    "sha256": "98f34d62dc9a2a4eb331183e9ebaabc2f3a80d587f751382dc2f5f3f8b9aa6b4"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/linchong-master-v1/master.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\linchong-master-v1\\master.png",
+    "sha256": "e88c8c53dff8f118b8aff26eac510ef9fc86762cee915cf67fde610e2ee7aebf"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/linchong-registration-plan.json",
+  "sharedRootRegistrationSha256": "558e9423a68d0726553cdb600d59265bc9cba81f011a970f4bdbb6ca6dce8c0e",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    615.5,
+    1195
+  ],
+  "anchorTopLeft": [
+    660.5,
+    1240
+  ],
+  "anchorBasis": "Own accepted LinChong boot-only bottom7px support midpoint463/768 and lower sole baseline1195 (left sole1193,right1195). Retain half-pixel x615.5; metadata only, never translate/snap/fit art. Long green spear lower gold finial nearx380/y1186 is outside boot ROIs; cape hem ends far above boot soles and never defines ground.",
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "rest",
+      "durationMs": 500,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/linchong-idle/native-frame-01-rest-v1.txt",
+      "promptSha256": "e545d729b4bee0e7e773193ca95f5e89fc0141d12bd1fde285116a89f28bce7b",
+      "source": "animations/classic-shuihu-linchong/front3q/idle/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/linchong-idle-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "inhale",
+      "durationMs": 420,
+      "startMs": 500,
+      "prompt": "prompts/continuation-20261127/linchong-idle/native-frame-02-inhale-v1.txt",
+      "promptSha256": "c0aae592bd4f1c0c2c8ba0da3262aadca2f08c9192cea75f55a3edb6bc075f98",
+      "source": "animations/classic-shuihu-linchong/front3q/idle/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/linchong-idle-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "blink",
+      "durationMs": 180,
+      "startMs": 920,
+      "prompt": "prompts/continuation-20261127/linchong-idle/native-frame-03-blink-v1.txt",
+      "promptSha256": "7f0f07b0f235d80af8f6c66085d7d81330f7c72d7efee78ed9515d3d68df8710",
+      "source": "animations/classic-shuihu-linchong/front3q/idle/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/linchong-idle-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "exhale",
+      "durationMs": 500,
+      "startMs": 1100,
+      "prompt": "prompts/continuation-20261127/linchong-idle/native-frame-04-exhale-v1.txt",
+      "promptSha256": "6fceea2712d8b652f0e7b0aff494ac0def36e700f53f9b2dd234d1b22e2757ed",
+      "source": "animations/classic-shuihu-linchong/front3q/idle/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/linchong-idle-native-frame-04-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    500,
+    420,
+    180,
+    500
+  ],
+  "totalDurationMs": 1600,
+  "loop": true,
+  "events": [],
+  "maxAttemptsPerFrame": 2,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

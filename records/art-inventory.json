@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "projectName": "灵符对弈",
   "projectId": "lingfu-duiyi",
-  "updatedAt": "2026-11-30T15:00:49.963020+00:00",
+  "updatedAt": "2026-12-02T03:04:35.204925+00:00",
   "scopeStatus": "original_first_release_assumptions_no_game_source",
   "gameSourceRepository": null,
   "implementedFunctionStatus": "not_verified_no_source",
@@ -38,12 +38,12 @@
     "pending_native_resolution_and_layers": "背景存在；原生尺寸及完整分层/叠放未通过"
   },
   "summary": {
-    "resourceRows": 487,
-    "requiredVariantOutputs": 763,
+    "resourceRows": 496,
+    "requiredVariantOutputs": 772,
     "acceptedRows": 433,
     "acceptedVariants": 657,
-    "unacceptedRows": 54,
-    "unacceptedVariants": 106,
+    "unacceptedRows": 63,
+    "unacceptedVariants": 115,
     "byCategory": {
       "branding": 12,
       "ui-screen": 53,
@@ -51,7 +51,7 @@
       "card-art": 121,
       "card-component": 27,
       "character-master": 90,
-      "portrait": 13,
+      "portrait": 22,
       "icon": 53,
       "board-layer": 24,
       "scene-background": 6,
@@ -62,8 +62,8 @@
       "fx-sequence": 30,
       "font-support": 1
     },
-    "rowsWithAnyObservedOutput": 467,
-    "observedUseCaseVariants": 743,
+    "rowsWithAnyObservedOutput": 476,
+    "observedUseCaseVariants": 752,
     "unityValidatedRows": 0,
     "cardArtRequired": 121,
     "cardArtGenerated": 121,
@@ -89,19 +89,20 @@
     "completeBoardPackagesAccepted": 0,
     "requiredActions": 456,
     "completeActionsAccepted": 30,
-    "completeActionsProduced": 30,
+    "completeActionsProduced": 56,
     "remainingUnacceptedActions": 426,
     "requiredFXSequences": 30,
     "acceptedFXSequences": 30,
     "wholeGameArtComplete": false,
     "readyForFinalSubmission": false,
     "countingNote": "用途变体包含复用/派生/适配与静态UI，不等于模型生成原画数；84个卡内肖像与动作帧另外列出，不重复增补清单行。",
-    "completeActionCandidatesProduced": 11,
-    "fullActionPackagesOnDisk": 41,
+    "completeActionCandidatesProduced": 26,
+    "fullActionPackagesOnDisk": 56,
     "uiSpringThemeRequiredStates": 248,
     "uiSpringThemeAcceptedStates": 8,
     "uiSpringControlRequiredStates": 81,
-    "uiSpringControlAcceptedStates": 0
+    "uiSpringControlAcceptedStates": 0,
+    "actionCountingNote": "Produced counts existing complete packages, including candidates; Accepted requires actual human approval. A produced package is not final approval or Unity validation."
   },
   "notApplicable": [
     {
@@ -72648,6 +72649,1023 @@
       ],
       "actionRoot": null,
       "originalFormalOutputPath": "delivery/characters/classic-xiyou-tangsanzang/master.png"
+    },
+    {
+      "id": "avatar-classic-sanguo-guanyu",
+      "name": "关羽·静态头像",
+      "entityId": "classic-sanguo-guanyu",
+      "system": "characters/classic-literature/avatars",
+      "category": "portrait",
+      "basis": "user_requested_classic_character_expansion_and_applicable_avatar_assets",
+      "evidence": [
+        "records/continuation-20261127/review-classic-avatars-v1-items.json",
+        "records/user-instructions/20261130-daoist-q-spring-completion.json"
+      ],
+      "quantity": 1,
+      "usage": "经典角色静态UI头像；512主图与128显示核对，不代表新动作、卡牌规则或模型。",
+      "specification": {
+        "requestedCanvas": [
+          512,
+          512
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "format": "PNG",
+        "colorSpace": "source_encoding_unverified",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null
+      },
+      "sourceDesignPath": "classic-expansion-20261129/guanyu-master-v1/source.png",
+      "formalOutputPath": "delivery/characters/classic-sanguo-guanyu/portraits/candidates-v1/avatar-512.png",
+      "previewPath": "delivery/characters/classic-sanguo-guanyu/portraits/candidates-v1/avatar-128.png",
+      "runtimePreviewSha256": "0b81b8d3fbb20910a6a07d3bcfa4b7c3383a6a8f78253ae983203aa380a7a687",
+      "runtimePreviewCanvas": [
+        128,
+        128
+      ],
+      "directions": [
+        "front_3q"
+      ],
+      "actions": [],
+      "acceptanceScope": "candidate_only",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        512,
+        512
+      ],
+      "qaEvidence": [
+        "records/continuation-20261127/review-classic-avatars-v1-items.json",
+        "qa/continuation-20261127/classic-avatars-v1-visual-observation.json",
+        "records/continuation-20261127/classic-avatars-v1/classic-sanguo-guanyu-input-views.json",
+        "records/continuation-20261127/classic-avatars-v1/reference-source-list.json"
+      ],
+      "candidateReviewRecord": "records/continuation-20261127/review-classic-avatars-v1-items.json",
+      "candidateReviewRecordSha256": "b9992a2894da05e05aec5646e9e6ff8603920422f0a6e751a6bfe591d23271d0",
+      "cropRectTopLeftXYWH": [
+        300,
+        60,
+        850,
+        850
+      ],
+      "newAiCalls": 0,
+      "gaps": [
+        "512头像裁切和128像素显示待用户独立验收",
+        "待Unity实际头像框裁显验证"
+      ],
+      "production": "processed",
+      "artAcceptance": "in_review",
+      "unityValidation": "not_started",
+      "sha256": "47a19473aea535e8abffb42832006b3cc127e30987f0a00690f222292482b8b1",
+      "generationRecord": "classic-expansion-20261129/guanyu-master-v1/source.png.generation.json",
+      "processingRecord": "delivery/characters/classic-sanguo-guanyu/portraits/candidates-v1/avatar-512.png.processing.json",
+      "actualOutputPath": "delivery/characters/classic-sanguo-guanyu/portraits/candidates-v1/avatar-512.png",
+      "actualCanvas": [
+        512,
+        512
+      ],
+      "formalFileExists": true,
+      "mode": "RGBA",
+      "userVisualReviewPending": true,
+      "variants": [
+        {
+          "id": "avatar-classic-sanguo-guanyu::default",
+          "state": "default",
+          "outputPath": "delivery/characters/classic-sanguo-guanyu/portraits/candidates-v1/avatar-512.png",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "unityValidation": "not_started",
+          "sha256": "47a19473aea535e8abffb42832006b3cc127e30987f0a00690f222292482b8b1",
+          "generationRecord": "classic-expansion-20261129/guanyu-master-v1/source.png.generation.json",
+          "processingRecord": "delivery/characters/classic-sanguo-guanyu/portraits/candidates-v1/avatar-512.png.processing.json",
+          "actualOutputPath": "delivery/characters/classic-sanguo-guanyu/portraits/candidates-v1/avatar-512.png",
+          "actualCanvas": [
+            512,
+            512
+          ],
+          "formalFileExists": true,
+          "mode": "RGBA",
+          "userVisualReviewPending": true
+        }
+      ]
+    },
+    {
+      "id": "avatar-classic-sanguo-zhangfei",
+      "name": "张飞·静态头像",
+      "entityId": "classic-sanguo-zhangfei",
+      "system": "characters/classic-literature/avatars",
+      "category": "portrait",
+      "basis": "user_requested_classic_character_expansion_and_applicable_avatar_assets",
+      "evidence": [
+        "records/continuation-20261127/review-classic-avatars-v1-items.json",
+        "records/user-instructions/20261130-daoist-q-spring-completion.json"
+      ],
+      "quantity": 1,
+      "usage": "经典角色静态UI头像；512主图与128显示核对，不代表新动作、卡牌规则或模型。",
+      "specification": {
+        "requestedCanvas": [
+          512,
+          512
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "format": "PNG",
+        "colorSpace": "source_encoding_unverified",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null
+      },
+      "sourceDesignPath": "classic-expansion-20261129/zhangfei-master-v1/source.png",
+      "formalOutputPath": "delivery/characters/classic-sanguo-zhangfei/portraits/candidates-v1/avatar-512.png",
+      "previewPath": "delivery/characters/classic-sanguo-zhangfei/portraits/candidates-v1/avatar-128.png",
+      "runtimePreviewSha256": "737c0dcb7813bca93f3d56f522ec4d942ae325f6e80b3124f802aafa67b0ba06",
+      "runtimePreviewCanvas": [
+        128,
+        128
+      ],
+      "directions": [
+        "front_3q"
+      ],
+      "actions": [],
+      "acceptanceScope": "candidate_only",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        512,
+        512
+      ],
+      "qaEvidence": [
+        "records/continuation-20261127/review-classic-avatars-v1-items.json",
+        "qa/continuation-20261127/classic-avatars-v1-visual-observation.json",
+        "records/continuation-20261127/classic-avatars-v1/classic-sanguo-zhangfei-input-views.json",
+        "records/continuation-20261127/classic-avatars-v1/reference-source-list.json"
+      ],
+      "candidateReviewRecord": "records/continuation-20261127/review-classic-avatars-v1-items.json",
+      "candidateReviewRecordSha256": "b9992a2894da05e05aec5646e9e6ff8603920422f0a6e751a6bfe591d23271d0",
+      "cropRectTopLeftXYWH": [
+        330,
+        150,
+        700,
+        700
+      ],
+      "newAiCalls": 0,
+      "gaps": [
+        "512头像裁切和128像素显示待用户独立验收",
+        "待Unity实际头像框裁显验证"
+      ],
+      "production": "processed",
+      "artAcceptance": "in_review",
+      "unityValidation": "not_started",
+      "sha256": "9c645d92514340996883885d32ab8bef957ad7efafb900916d366745d8d5bc37",
+      "generationRecord": "classic-expansion-20261129/zhangfei-master-v1/source.png.generation.json",
+      "processingRecord": "delivery/characters/classic-sanguo-zhangfei/portraits/candidates-v1/avatar-512.png.processing.json",
+      "actualOutputPath": "delivery/characters/classic-sanguo-zhangfei/portraits/candidates-v1/avatar-512.png",
+      "actualCanvas": [
+        512,
+        512
+      ],
+      "formalFileExists": true,
+      "mode": "RGBA",
+      "userVisualReviewPending": true,
+      "variants": [
+        {
+          "id": "avatar-classic-sanguo-zhangfei::default",
+          "state": "default",
+          "outputPath": "delivery/characters/classic-sanguo-zhangfei/portraits/candidates-v1/avatar-512.png",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "unityValidation": "not_started",
+          "sha256": "9c645d92514340996883885d32ab8bef957ad7efafb900916d366745d8d5bc37",
+          "generationRecord": "classic-expansion-20261129/zhangfei-master-v1/source.png.generation.json",
+          "processingRecord": "delivery/characters/classic-sanguo-zhangfei/portraits/candidates-v1/avatar-512.png.processing.json",
+          "actualOutputPath": "delivery/characters/classic-sanguo-zhangfei/portraits/candidates-v1/avatar-512.png",
+          "actualCanvas": [
+            512,
+            512
+          ],
+          "formalFileExists": true,
+          "mode": "RGBA",
+          "userVisualReviewPending": true
+        }
+      ]
+    },
+    {
+      "id": "avatar-classic-sanguo-zhugeliang",
+      "name": "诸葛亮·静态头像",
+      "entityId": "classic-sanguo-zhugeliang",
+      "system": "characters/classic-literature/avatars",
+      "category": "portrait",
+      "basis": "user_requested_classic_character_expansion_and_applicable_avatar_assets",
+      "evidence": [
+        "records/continuation-20261127/review-classic-avatars-v1-items.json",
+        "records/user-instructions/20261130-daoist-q-spring-completion.json"
+      ],
+      "quantity": 1,
+      "usage": "经典角色静态UI头像；512主图与128显示核对，不代表新动作、卡牌规则或模型。",
+      "specification": {
+        "requestedCanvas": [
+          512,
+          512
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "format": "PNG",
+        "colorSpace": "source_encoding_unverified",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null
+      },
+      "sourceDesignPath": "classic-expansion-20261129/zhugeliang-master-v1/source.png",
+      "formalOutputPath": "delivery/characters/classic-sanguo-zhugeliang/portraits/candidates-v1/avatar-512.png",
+      "previewPath": "delivery/characters/classic-sanguo-zhugeliang/portraits/candidates-v1/avatar-128.png",
+      "runtimePreviewSha256": "96b0f600f88cbe19fa194d6d78259638d8936528210bcaff2530b10b75ed5d23",
+      "runtimePreviewCanvas": [
+        128,
+        128
+      ],
+      "directions": [
+        "front_3q"
+      ],
+      "actions": [],
+      "acceptanceScope": "candidate_only",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        512,
+        512
+      ],
+      "qaEvidence": [
+        "records/continuation-20261127/review-classic-avatars-v1-items.json",
+        "qa/continuation-20261127/classic-avatars-v1-visual-observation.json",
+        "records/continuation-20261127/classic-avatars-v1/classic-sanguo-zhugeliang-input-views.json",
+        "records/continuation-20261127/classic-avatars-v1/reference-source-list.json"
+      ],
+      "candidateReviewRecord": "records/continuation-20261127/review-classic-avatars-v1-items.json",
+      "candidateReviewRecordSha256": "b9992a2894da05e05aec5646e9e6ff8603920422f0a6e751a6bfe591d23271d0",
+      "cropRectTopLeftXYWH": [
+        170,
+        5,
+        950,
+        950
+      ],
+      "newAiCalls": 0,
+      "gaps": [
+        "512头像裁切和128像素显示待用户独立验收",
+        "待Unity实际头像框裁显验证"
+      ],
+      "production": "processed",
+      "artAcceptance": "in_review",
+      "unityValidation": "not_started",
+      "sha256": "75285fc354d394f4fdc10e2580df1d04353e3560e099f9df1d9505caa522e94d",
+      "generationRecord": "classic-expansion-20261129/zhugeliang-master-v1/source.png.generation.json",
+      "processingRecord": "delivery/characters/classic-sanguo-zhugeliang/portraits/candidates-v1/avatar-512.png.processing.json",
+      "actualOutputPath": "delivery/characters/classic-sanguo-zhugeliang/portraits/candidates-v1/avatar-512.png",
+      "actualCanvas": [
+        512,
+        512
+      ],
+      "formalFileExists": true,
+      "mode": "RGBA",
+      "userVisualReviewPending": true,
+      "variants": [
+        {
+          "id": "avatar-classic-sanguo-zhugeliang::default",
+          "state": "default",
+          "outputPath": "delivery/characters/classic-sanguo-zhugeliang/portraits/candidates-v1/avatar-512.png",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "unityValidation": "not_started",
+          "sha256": "75285fc354d394f4fdc10e2580df1d04353e3560e099f9df1d9505caa522e94d",
+          "generationRecord": "classic-expansion-20261129/zhugeliang-master-v1/source.png.generation.json",
+          "processingRecord": "delivery/characters/classic-sanguo-zhugeliang/portraits/candidates-v1/avatar-512.png.processing.json",
+          "actualOutputPath": "delivery/characters/classic-sanguo-zhugeliang/portraits/candidates-v1/avatar-512.png",
+          "actualCanvas": [
+            512,
+            512
+          ],
+          "formalFileExists": true,
+          "mode": "RGBA",
+          "userVisualReviewPending": true
+        }
+      ]
+    },
+    {
+      "id": "avatar-classic-shuihu-linchong",
+      "name": "林冲·静态头像",
+      "entityId": "classic-shuihu-linchong",
+      "system": "characters/classic-literature/avatars",
+      "category": "portrait",
+      "basis": "user_requested_classic_character_expansion_and_applicable_avatar_assets",
+      "evidence": [
+        "records/continuation-20261127/review-classic-avatars-v1-items.json",
+        "records/user-instructions/20261130-daoist-q-spring-completion.json"
+      ],
+      "quantity": 1,
+      "usage": "经典角色静态UI头像；512主图与128显示核对，不代表新动作、卡牌规则或模型。",
+      "specification": {
+        "requestedCanvas": [
+          512,
+          512
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "format": "PNG",
+        "colorSpace": "source_encoding_unverified",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null
+      },
+      "sourceDesignPath": "classic-expansion-20261129/linchong-master-v1/source.png",
+      "formalOutputPath": "delivery/characters/classic-shuihu-linchong/portraits/candidates-v1/avatar-512.png",
+      "previewPath": "delivery/characters/classic-shuihu-linchong/portraits/candidates-v1/avatar-128.png",
+      "runtimePreviewSha256": "f23b201c1e35cb2352e6bdf8bf0e3ac192e488ed92a3a0e5c44c5783692a7f71",
+      "runtimePreviewCanvas": [
+        128,
+        128
+      ],
+      "directions": [
+        "front_3q"
+      ],
+      "actions": [],
+      "acceptanceScope": "candidate_only",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        512,
+        512
+      ],
+      "qaEvidence": [
+        "records/continuation-20261127/review-classic-avatars-v1-items.json",
+        "qa/continuation-20261127/classic-avatars-v1-visual-observation.json",
+        "records/continuation-20261127/classic-avatars-v1/classic-shuihu-linchong-input-views.json",
+        "records/continuation-20261127/classic-avatars-v1/reference-source-list.json"
+      ],
+      "candidateReviewRecord": "records/continuation-20261127/review-classic-avatars-v1-items.json",
+      "candidateReviewRecordSha256": "b9992a2894da05e05aec5646e9e6ff8603920422f0a6e751a6bfe591d23271d0",
+      "cropRectTopLeftXYWH": [
+        330,
+        70,
+        720,
+        720
+      ],
+      "newAiCalls": 0,
+      "gaps": [
+        "512头像裁切和128像素显示待用户独立验收",
+        "待Unity实际头像框裁显验证"
+      ],
+      "production": "processed",
+      "artAcceptance": "in_review",
+      "unityValidation": "not_started",
+      "sha256": "4b81c061a0815637fe46ad4fa1f12742387554b811266d78c994abe9c23a97ca",
+      "generationRecord": "classic-expansion-20261129/linchong-master-v1/source.png.generation.json",
+      "processingRecord": "delivery/characters/classic-shuihu-linchong/portraits/candidates-v1/avatar-512.png.processing.json",
+      "actualOutputPath": "delivery/characters/classic-shuihu-linchong/portraits/candidates-v1/avatar-512.png",
+      "actualCanvas": [
+        512,
+        512
+      ],
+      "formalFileExists": true,
+      "mode": "RGBA",
+      "userVisualReviewPending": true,
+      "variants": [
+        {
+          "id": "avatar-classic-shuihu-linchong::default",
+          "state": "default",
+          "outputPath": "delivery/characters/classic-shuihu-linchong/portraits/candidates-v1/avatar-512.png",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "unityValidation": "not_started",
+          "sha256": "4b81c061a0815637fe46ad4fa1f12742387554b811266d78c994abe9c23a97ca",
+          "generationRecord": "classic-expansion-20261129/linchong-master-v1/source.png.generation.json",
+          "processingRecord": "delivery/characters/classic-shuihu-linchong/portraits/candidates-v1/avatar-512.png.processing.json",
+          "actualOutputPath": "delivery/characters/classic-shuihu-linchong/portraits/candidates-v1/avatar-512.png",
+          "actualCanvas": [
+            512,
+            512
+          ],
+          "formalFileExists": true,
+          "mode": "RGBA",
+          "userVisualReviewPending": true
+        }
+      ]
+    },
+    {
+      "id": "avatar-classic-shuihu-wusong",
+      "name": "武松·静态头像",
+      "entityId": "classic-shuihu-wusong",
+      "system": "characters/classic-literature/avatars",
+      "category": "portrait",
+      "basis": "user_requested_classic_character_expansion_and_applicable_avatar_assets",
+      "evidence": [
+        "records/continuation-20261127/review-classic-avatars-v1-items.json",
+        "records/user-instructions/20261130-daoist-q-spring-completion.json"
+      ],
+      "quantity": 1,
+      "usage": "经典角色静态UI头像；512主图与128显示核对，不代表新动作、卡牌规则或模型。",
+      "specification": {
+        "requestedCanvas": [
+          512,
+          512
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "format": "PNG",
+        "colorSpace": "source_encoding_unverified",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null
+      },
+      "sourceDesignPath": "classic-expansion-20261129/wusong-master-v1/source.png",
+      "formalOutputPath": "delivery/characters/classic-shuihu-wusong/portraits/candidates-v1/avatar-512.png",
+      "previewPath": "delivery/characters/classic-shuihu-wusong/portraits/candidates-v1/avatar-128.png",
+      "runtimePreviewSha256": "dc2e7b70221b88f2fc7b674dcd1114155ba39cad716fd59142d6c5ab21a16204",
+      "runtimePreviewCanvas": [
+        128,
+        128
+      ],
+      "directions": [
+        "front_3q"
+      ],
+      "actions": [],
+      "acceptanceScope": "candidate_only",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        512,
+        512
+      ],
+      "qaEvidence": [
+        "records/continuation-20261127/review-classic-avatars-v1-items.json",
+        "qa/continuation-20261127/classic-avatars-v1-visual-observation.json",
+        "records/continuation-20261127/classic-avatars-v1/classic-shuihu-wusong-input-views.json",
+        "records/continuation-20261127/classic-avatars-v1/reference-source-list.json"
+      ],
+      "candidateReviewRecord": "records/continuation-20261127/review-classic-avatars-v1-items.json",
+      "candidateReviewRecordSha256": "b9992a2894da05e05aec5646e9e6ff8603920422f0a6e751a6bfe591d23271d0",
+      "cropRectTopLeftXYWH": [
+        300,
+        5,
+        750,
+        750
+      ],
+      "newAiCalls": 0,
+      "gaps": [
+        "512头像裁切和128像素显示待用户独立验收",
+        "待Unity实际头像框裁显验证"
+      ],
+      "production": "processed",
+      "artAcceptance": "in_review",
+      "unityValidation": "not_started",
+      "sha256": "e5623d96e73abeeac20876202f4979d3b29138dc68fe6e0c43e488375a78db3d",
+      "generationRecord": "classic-expansion-20261129/wusong-master-v1/source.png.generation.json",
+      "processingRecord": "delivery/characters/classic-shuihu-wusong/portraits/candidates-v1/avatar-512.png.processing.json",
+      "actualOutputPath": "delivery/characters/classic-shuihu-wusong/portraits/candidates-v1/avatar-512.png",
+      "actualCanvas": [
+        512,
+        512
+      ],
+      "formalFileExists": true,
+      "mode": "RGBA",
+      "userVisualReviewPending": true,
+      "variants": [
+        {
+          "id": "avatar-classic-shuihu-wusong::default",
+          "state": "default",
+          "outputPath": "delivery/characters/classic-shuihu-wusong/portraits/candidates-v1/avatar-512.png",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "unityValidation": "not_started",
+          "sha256": "e5623d96e73abeeac20876202f4979d3b29138dc68fe6e0c43e488375a78db3d",
+          "generationRecord": "classic-expansion-20261129/wusong-master-v1/source.png.generation.json",
+          "processingRecord": "delivery/characters/classic-shuihu-wusong/portraits/candidates-v1/avatar-512.png.processing.json",
+          "actualOutputPath": "delivery/characters/classic-shuihu-wusong/portraits/candidates-v1/avatar-512.png",
+          "actualCanvas": [
+            512,
+            512
+          ],
+          "formalFileExists": true,
+          "mode": "RGBA",
+          "userVisualReviewPending": true
+        }
+      ]
+    },
+    {
+      "id": "avatar-classic-shuihu-luzhishen",
+      "name": "鲁智深·静态头像",
+      "entityId": "classic-shuihu-luzhishen",
+      "system": "characters/classic-literature/avatars",
+      "category": "portrait",
+      "basis": "user_requested_classic_character_expansion_and_applicable_avatar_assets",
+      "evidence": [
+        "records/continuation-20261127/review-classic-avatars-v1-items.json",
+        "records/user-instructions/20261130-daoist-q-spring-completion.json"
+      ],
+      "quantity": 1,
+      "usage": "经典角色静态UI头像；512主图与128显示核对，不代表新动作、卡牌规则或模型。",
+      "specification": {
+        "requestedCanvas": [
+          512,
+          512
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "format": "PNG",
+        "colorSpace": "source_encoding_unverified",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null
+      },
+      "sourceDesignPath": "classic-expansion-20261129/luzhishen-master-v1/source.png",
+      "formalOutputPath": "delivery/characters/classic-shuihu-luzhishen/portraits/candidates-v1/avatar-512.png",
+      "previewPath": "delivery/characters/classic-shuihu-luzhishen/portraits/candidates-v1/avatar-128.png",
+      "runtimePreviewSha256": "a361f0beaada80857a3fffd5a86c788ae9bc60151978ad3b8f1dcf52282f6b40",
+      "runtimePreviewCanvas": [
+        128,
+        128
+      ],
+      "directions": [
+        "front_3q"
+      ],
+      "actions": [],
+      "acceptanceScope": "candidate_only",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        512,
+        512
+      ],
+      "qaEvidence": [
+        "records/continuation-20261127/review-classic-avatars-v1-items.json",
+        "qa/continuation-20261127/classic-avatars-v1-visual-observation.json",
+        "records/continuation-20261127/classic-avatars-v1/classic-shuihu-luzhishen-input-views.json",
+        "records/continuation-20261127/classic-avatars-v1/reference-source-list.json"
+      ],
+      "candidateReviewRecord": "records/continuation-20261127/review-classic-avatars-v1-items.json",
+      "candidateReviewRecordSha256": "b9992a2894da05e05aec5646e9e6ff8603920422f0a6e751a6bfe591d23271d0",
+      "cropRectTopLeftXYWH": [
+        350,
+        60,
+        750,
+        750
+      ],
+      "newAiCalls": 0,
+      "gaps": [
+        "512头像裁切和128像素显示待用户独立验收",
+        "待Unity实际头像框裁显验证"
+      ],
+      "production": "processed",
+      "artAcceptance": "in_review",
+      "unityValidation": "not_started",
+      "sha256": "6c3392383d08b5e55a42be5006b81f77f81a59d825a62bdafddff3c1d99006e1",
+      "generationRecord": "classic-expansion-20261129/luzhishen-master-v1/source.png.generation.json",
+      "processingRecord": "delivery/characters/classic-shuihu-luzhishen/portraits/candidates-v1/avatar-512.png.processing.json",
+      "actualOutputPath": "delivery/characters/classic-shuihu-luzhishen/portraits/candidates-v1/avatar-512.png",
+      "actualCanvas": [
+        512,
+        512
+      ],
+      "formalFileExists": true,
+      "mode": "RGBA",
+      "userVisualReviewPending": true,
+      "variants": [
+        {
+          "id": "avatar-classic-shuihu-luzhishen::default",
+          "state": "default",
+          "outputPath": "delivery/characters/classic-shuihu-luzhishen/portraits/candidates-v1/avatar-512.png",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "unityValidation": "not_started",
+          "sha256": "6c3392383d08b5e55a42be5006b81f77f81a59d825a62bdafddff3c1d99006e1",
+          "generationRecord": "classic-expansion-20261129/luzhishen-master-v1/source.png.generation.json",
+          "processingRecord": "delivery/characters/classic-shuihu-luzhishen/portraits/candidates-v1/avatar-512.png.processing.json",
+          "actualOutputPath": "delivery/characters/classic-shuihu-luzhishen/portraits/candidates-v1/avatar-512.png",
+          "actualCanvas": [
+            512,
+            512
+          ],
+          "formalFileExists": true,
+          "mode": "RGBA",
+          "userVisualReviewPending": true
+        }
+      ]
+    },
+    {
+      "id": "avatar-classic-xiyou-sunwukong",
+      "name": "孙悟空·静态头像",
+      "entityId": "classic-xiyou-sunwukong",
+      "system": "characters/classic-literature/avatars",
+      "category": "portrait",
+      "basis": "user_requested_classic_character_expansion_and_applicable_avatar_assets",
+      "evidence": [
+        "records/continuation-20261127/review-classic-avatars-v1-items.json",
+        "records/user-instructions/20261130-daoist-q-spring-completion.json"
+      ],
+      "quantity": 1,
+      "usage": "经典角色静态UI头像；512主图与128显示核对，不代表新动作、卡牌规则或模型。",
+      "specification": {
+        "requestedCanvas": [
+          512,
+          512
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "format": "PNG",
+        "colorSpace": "source_encoding_unverified",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null
+      },
+      "sourceDesignPath": "classic-expansion-20261129/sunwukong-master-v1/source.png",
+      "formalOutputPath": "delivery/characters/classic-xiyou-sunwukong/portraits/candidates-v1/avatar-512.png",
+      "previewPath": "delivery/characters/classic-xiyou-sunwukong/portraits/candidates-v1/avatar-128.png",
+      "runtimePreviewSha256": "94e738cc0f2069239f6f61473b0702262a4541cd4441ed35ee542ceca9e37013",
+      "runtimePreviewCanvas": [
+        128,
+        128
+      ],
+      "directions": [
+        "front_3q"
+      ],
+      "actions": [],
+      "acceptanceScope": "candidate_only",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        512,
+        512
+      ],
+      "qaEvidence": [
+        "records/continuation-20261127/review-classic-avatars-v1-items.json",
+        "qa/continuation-20261127/classic-avatars-v1-visual-observation.json",
+        "records/continuation-20261127/classic-avatars-v1/classic-xiyou-sunwukong-input-views.json",
+        "records/continuation-20261127/classic-avatars-v1/reference-source-list.json"
+      ],
+      "candidateReviewRecord": "records/continuation-20261127/review-classic-avatars-v1-items.json",
+      "candidateReviewRecordSha256": "b9992a2894da05e05aec5646e9e6ff8603920422f0a6e751a6bfe591d23271d0",
+      "cropRectTopLeftXYWH": [
+        300,
+        20,
+        750,
+        750
+      ],
+      "newAiCalls": 0,
+      "gaps": [
+        "512头像裁切和128像素显示待用户独立验收",
+        "待Unity实际头像框裁显验证"
+      ],
+      "production": "processed",
+      "artAcceptance": "in_review",
+      "unityValidation": "not_started",
+      "sha256": "d9136bb58f4de4f81e336468c1633627859506c1eca81b18c9957f96e989f88b",
+      "generationRecord": "classic-expansion-20261129/sunwukong-master-v1/source.png.generation.json",
+      "processingRecord": "delivery/characters/classic-xiyou-sunwukong/portraits/candidates-v1/avatar-512.png.processing.json",
+      "actualOutputPath": "delivery/characters/classic-xiyou-sunwukong/portraits/candidates-v1/avatar-512.png",
+      "actualCanvas": [
+        512,
+        512
+      ],
+      "formalFileExists": true,
+      "mode": "RGBA",
+      "userVisualReviewPending": true,
+      "variants": [
+        {
+          "id": "avatar-classic-xiyou-sunwukong::default",
+          "state": "default",
+          "outputPath": "delivery/characters/classic-xiyou-sunwukong/portraits/candidates-v1/avatar-512.png",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "unityValidation": "not_started",
+          "sha256": "d9136bb58f4de4f81e336468c1633627859506c1eca81b18c9957f96e989f88b",
+          "generationRecord": "classic-expansion-20261129/sunwukong-master-v1/source.png.generation.json",
+          "processingRecord": "delivery/characters/classic-xiyou-sunwukong/portraits/candidates-v1/avatar-512.png.processing.json",
+          "actualOutputPath": "delivery/characters/classic-xiyou-sunwukong/portraits/candidates-v1/avatar-512.png",
+          "actualCanvas": [
+            512,
+            512
+          ],
+          "formalFileExists": true,
+          "mode": "RGBA",
+          "userVisualReviewPending": true
+        }
+      ]
+    },
+    {
+      "id": "avatar-classic-xiyou-zhubajie",
+      "name": "猪八戒·静态头像",
+      "entityId": "classic-xiyou-zhubajie",
+      "system": "characters/classic-literature/avatars",
+      "category": "portrait",
+      "basis": "user_requested_classic_character_expansion_and_applicable_avatar_assets",
+      "evidence": [
+        "records/continuation-20261127/review-classic-avatars-v1-items.json",
+        "records/user-instructions/20261130-daoist-q-spring-completion.json"
+      ],
+      "quantity": 1,
+      "usage": "经典角色静态UI头像；512主图与128显示核对，不代表新动作、卡牌规则或模型。",
+      "specification": {
+        "requestedCanvas": [
+          512,
+          512
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "format": "PNG",
+        "colorSpace": "source_encoding_unverified",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null
+      },
+      "sourceDesignPath": "classic-expansion-20261129/zhubajie-master-v1/source.png",
+      "formalOutputPath": "delivery/characters/classic-xiyou-zhubajie/portraits/candidates-v1/avatar-512.png",
+      "previewPath": "delivery/characters/classic-xiyou-zhubajie/portraits/candidates-v1/avatar-128.png",
+      "runtimePreviewSha256": "d900f3cc73fc954f6492758e8e095365304414d5785e9896f8f41ef86b72e2d6",
+      "runtimePreviewCanvas": [
+        128,
+        128
+      ],
+      "directions": [
+        "front_3q"
+      ],
+      "actions": [],
+      "acceptanceScope": "candidate_only",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        512,
+        512
+      ],
+      "qaEvidence": [
+        "records/continuation-20261127/review-classic-avatars-v1-items.json",
+        "qa/continuation-20261127/classic-avatars-v1-visual-observation.json",
+        "records/continuation-20261127/classic-avatars-v1/classic-xiyou-zhubajie-input-views.json",
+        "records/continuation-20261127/classic-avatars-v1/reference-source-list.json"
+      ],
+      "candidateReviewRecord": "records/continuation-20261127/review-classic-avatars-v1-items.json",
+      "candidateReviewRecordSha256": "b9992a2894da05e05aec5646e9e6ff8603920422f0a6e751a6bfe591d23271d0",
+      "cropRectTopLeftXYWH": [
+        300,
+        70,
+        850,
+        850
+      ],
+      "newAiCalls": 0,
+      "gaps": [
+        "512头像裁切和128像素显示待用户独立验收",
+        "待Unity实际头像框裁显验证"
+      ],
+      "production": "processed",
+      "artAcceptance": "in_review",
+      "unityValidation": "not_started",
+      "sha256": "a1a1b5bbb9dba88b2830ab8f7138d247139af00ebd1fc7ade1643d631eb4933a",
+      "generationRecord": "classic-expansion-20261129/zhubajie-master-v1/source.png.generation.json",
+      "processingRecord": "delivery/characters/classic-xiyou-zhubajie/portraits/candidates-v1/avatar-512.png.processing.json",
+      "actualOutputPath": "delivery/characters/classic-xiyou-zhubajie/portraits/candidates-v1/avatar-512.png",
+      "actualCanvas": [
+        512,
+        512
+      ],
+      "formalFileExists": true,
+      "mode": "RGBA",
+      "userVisualReviewPending": true,
+      "variants": [
+        {
+          "id": "avatar-classic-xiyou-zhubajie::default",
+          "state": "default",
+          "outputPath": "delivery/characters/classic-xiyou-zhubajie/portraits/candidates-v1/avatar-512.png",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "unityValidation": "not_started",
+          "sha256": "a1a1b5bbb9dba88b2830ab8f7138d247139af00ebd1fc7ade1643d631eb4933a",
+          "generationRecord": "classic-expansion-20261129/zhubajie-master-v1/source.png.generation.json",
+          "processingRecord": "delivery/characters/classic-xiyou-zhubajie/portraits/candidates-v1/avatar-512.png.processing.json",
+          "actualOutputPath": "delivery/characters/classic-xiyou-zhubajie/portraits/candidates-v1/avatar-512.png",
+          "actualCanvas": [
+            512,
+            512
+          ],
+          "formalFileExists": true,
+          "mode": "RGBA",
+          "userVisualReviewPending": true
+        }
+      ]
+    },
+    {
+      "id": "avatar-classic-xiyou-tangsanzang",
+      "name": "唐僧·静态头像",
+      "entityId": "classic-xiyou-tangsanzang",
+      "system": "characters/classic-literature/avatars",
+      "category": "portrait",
+      "basis": "user_requested_classic_character_expansion_and_applicable_avatar_assets",
+      "evidence": [
+        "records/continuation-20261127/review-classic-avatars-v1-items.json",
+        "records/user-instructions/20261130-daoist-q-spring-completion.json"
+      ],
+      "quantity": 1,
+      "usage": "经典角色静态UI头像；512主图与128显示核对，不代表新动作、卡牌规则或模型。",
+      "specification": {
+        "requestedCanvas": [
+          512,
+          512
+        ],
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "format": "PNG",
+        "colorSpace": "source_encoding_unverified",
+        "alphaRequired": true,
+        "noUpscaleClaim": true,
+        "unitySpriteType": "Single",
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "ppuSuggested": 100,
+        "filterSuggested": "Bilinear",
+        "wrapSuggested": "Clamp",
+        "mipmapsSuggested": false,
+        "nineSliceBorderLBRTPixels": null
+      },
+      "sourceDesignPath": "classic-expansion-20261129/tangsanzang-master-v1/source.png",
+      "formalOutputPath": "delivery/characters/classic-xiyou-tangsanzang/portraits/candidates-v1/avatar-512.png",
+      "previewPath": "delivery/characters/classic-xiyou-tangsanzang/portraits/candidates-v1/avatar-128.png",
+      "runtimePreviewSha256": "f7ab6a814192f48b4178f195fe4992aabcbeda8bdb3bf779592fe5f0b26e3eac",
+      "runtimePreviewCanvas": [
+        128,
+        128
+      ],
+      "directions": [
+        "front_3q"
+      ],
+      "actions": [],
+      "acceptanceScope": "candidate_only",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        512,
+        512
+      ],
+      "qaEvidence": [
+        "records/continuation-20261127/review-classic-avatars-v1-items.json",
+        "qa/continuation-20261127/classic-avatars-v1-visual-observation.json",
+        "records/continuation-20261127/classic-avatars-v1/classic-xiyou-tangsanzang-input-views.json",
+        "records/continuation-20261127/classic-avatars-v1/reference-source-list.json"
+      ],
+      "candidateReviewRecord": "records/continuation-20261127/review-classic-avatars-v1-items.json",
+      "candidateReviewRecordSha256": "b9992a2894da05e05aec5646e9e6ff8603920422f0a6e751a6bfe591d23271d0",
+      "cropRectTopLeftXYWH": [
+        300,
+        5,
+        750,
+        750
+      ],
+      "newAiCalls": 0,
+      "gaps": [
+        "512头像裁切和128像素显示待用户独立验收",
+        "待Unity实际头像框裁显验证"
+      ],
+      "production": "processed",
+      "artAcceptance": "in_review",
+      "unityValidation": "not_started",
+      "sha256": "06901d6f181990de98b8b1e9a51ee3ff8ba2fa41a2bddec49b4672e5a9d735a4",
+      "generationRecord": "classic-expansion-20261129/tangsanzang-master-v1/source.png.generation.json",
+      "processingRecord": "delivery/characters/classic-xiyou-tangsanzang/portraits/candidates-v1/avatar-512.png.processing.json",
+      "actualOutputPath": "delivery/characters/classic-xiyou-tangsanzang/portraits/candidates-v1/avatar-512.png",
+      "actualCanvas": [
+        512,
+        512
+      ],
+      "formalFileExists": true,
+      "mode": "RGBA",
+      "userVisualReviewPending": true,
+      "variants": [
+        {
+          "id": "avatar-classic-xiyou-tangsanzang::default",
+          "state": "default",
+          "outputPath": "delivery/characters/classic-xiyou-tangsanzang/portraits/candidates-v1/avatar-512.png",
+          "production": "processed",
+          "artAcceptance": "in_review",
+          "unityValidation": "not_started",
+          "sha256": "06901d6f181990de98b8b1e9a51ee3ff8ba2fa41a2bddec49b4672e5a9d735a4",
+          "generationRecord": "classic-expansion-20261129/tangsanzang-master-v1/source.png.generation.json",
+          "processingRecord": "delivery/characters/classic-xiyou-tangsanzang/portraits/candidates-v1/avatar-512.png.processing.json",
+          "actualOutputPath": "delivery/characters/classic-xiyou-tangsanzang/portraits/candidates-v1/avatar-512.png",
+          "actualCanvas": [
+            512,
+            512
+          ],
+          "formalFileExists": true,
+          "mode": "RGBA",
+          "userVisualReviewPending": true
+        }
+      ]
     }
   ],
   "reconciliation": {

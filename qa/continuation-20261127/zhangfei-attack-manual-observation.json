@@ -1,0 +1,304 @@
+{
+  "entityId": "classic-sanguo-zhangfei",
+  "actionId": "attack",
+  "recordedAt": "2026-12-02T02:53:54.028722+00:00",
+  "actualViewTool": "tools.view_image",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "actuallyInspectedNativeMaster": true,
+  "actuallyInspectedFormalMaster": true,
+  "actuallyOpenedAllSixNativeSources": false,
+  "viewedFiles": [
+    {
+      "path": "classic-expansion-20261129/zhangfei-master-v1/source.png",
+      "sha256": "6f459e03c5dabb880bbfb784f1e0d344f92f39ffd95324626bcc71fa850d96ac"
+    },
+    {
+      "path": "classic-expansion-20261129/zhangfei-master-v1/master.png",
+      "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403"
+    },
+    {
+      "path": "qa/continuation-20261127/zhangfei-attack-native-contact.png",
+      "sha256": "7e104253f0767e112752328803ddb3331c1af8967f58ab6f4b8e48f53aa98733"
+    },
+    {
+      "path": "qa/continuation-20261127/zhangfei-attack-native-boot-grid.png",
+      "sha256": "53c2387f01b43bbc9161fd13b0989b11f043141c355e1f93c04a2e548de0e245"
+    },
+    {
+      "path": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-04-v1.png",
+      "sha256": "0e9babe1f69f619241381a495109eaf484d807919f4b07ea5642da81c6060a10"
+    },
+    {
+      "path": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-04-v2.png",
+      "sha256": "78facbb8734bd935700708ef56d07a7a8d407427a4859f39da97feb6ef5a2052"
+    }
+  ],
+  "sourceAnchorTopLeft": [
+    661,
+    1187
+  ],
+  "anchorTopLeft": [
+    706,
+    1232
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "scale": 1,
+  "perFrameTranslation": [
+    0,
+    0
+  ],
+  "warnings": [
+    {
+      "id": "whole_action_original_speed_review_pending",
+      "value": "Six complete native poses and fixed1:1boot-grid actually inspected; no original-speed whole-action playback observed by root.",
+      "threshold": "Human original-speed approval is separate from static inspection.",
+      "files": [
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-01-v1.png",
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-02-v1.png",
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-03-v1.png",
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-04-v2.png",
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-05-v1.png",
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "attack_stance_body_hair_spear_continuity",
+      "value": "Ready widens stance. Windup turns the torso and tilts the single spear;strike extends right shoulder/elbow viewer-left into a broad lunge;followthrough rises and returns the pole diagonally. Foot silhouettes/support proxies,head/bun/beard volume,costume folds,tassel shapes and apparent rigid-pole length vary across native drawings.",
+      "threshold": "Original-speed human review must judge the full motion; no foot snapping,body fitting or source scaling.",
+      "files": [
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-01-v1.png",
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-02-v1.png",
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-03-v1.png",
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-04-v2.png",
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-05-v1.png",
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "frame04_true_ai_background_correction",
+      "value": "Original04-v1 contains visible gray-white fog/backdrop and is excluded from deliveredframes/atlas. One real builtin two-input correction04-v2 removes that backdrop;head/bun/torso silhouette,pole angle and folds are visibly redrawn and not pixel-locked to04-v1. Other5sources are unchanged original successes.",
+      "threshold": "Use selected-plan-v2,retain originalv1for diagnosis;no script removal of alpha>8gray. Review newframe4 motion continuity.",
+      "files": [
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-04-v1.png",
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-04-v2.png"
+      ]
+    },
+    {
+      "id": "native_margin_below_requested24",
+      "value": [
+        22,
+        140,
+        66,
+        53
+      ],
+      "threshold": "Visible silhouettes remain inside canvas;thinmargin requires original-speed art review,not padding as missing-pixel repair.",
+      "files": [
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "viewer_left_boot_observation",
+      "value": [
+        {
+          "file": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-01-v1.png",
+          "foot": {
+            "side": "viewer-left-boot-excluding-pole",
+            "region": [
+              300,
+              1080,
+              600,
+              1240
+            ],
+            "soleBottomYExclusive": 1206,
+            "bottom7pxSupportXProxy": 468.0
+          }
+        },
+        {
+          "file": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-02-v1.png",
+          "foot": {
+            "side": "viewer-left-boot-excluding-pole",
+            "region": [
+              300,
+              1080,
+              600,
+              1240
+            ],
+            "soleBottomYExclusive": 1191,
+            "bottom7pxSupportXProxy": 414.5
+          }
+        },
+        {
+          "file": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-03-v1.png",
+          "foot": {
+            "side": "viewer-left-boot-excluding-pole",
+            "region": [
+              300,
+              1080,
+              600,
+              1240
+            ],
+            "soleBottomYExclusive": 1201,
+            "bottom7pxSupportXProxy": 414.0
+          }
+        },
+        {
+          "file": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-04-v2.png",
+          "foot": {
+            "side": "viewer-left-boot-excluding-pole",
+            "region": [
+              300,
+              1080,
+              600,
+              1240
+            ],
+            "soleBottomYExclusive": 1192,
+            "bottom7pxSupportXProxy": 455.0
+          }
+        },
+        {
+          "file": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-05-v1.png",
+          "foot": {
+            "side": "viewer-left-boot-excluding-pole",
+            "region": [
+              300,
+              1080,
+              600,
+              1240
+            ],
+            "soleBottomYExclusive": 1189,
+            "bottom7pxSupportXProxy": 456.5
+          }
+        },
+        {
+          "file": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-06-v1.png",
+          "foot": {
+            "side": "viewer-left-boot-excluding-pole",
+            "region": [
+              300,
+              1080,
+              600,
+              1240
+            ],
+            "soleBottomYExclusive": 1190,
+            "bottom7pxSupportXProxy": 462.0
+          }
+        }
+      ],
+      "threshold": "Bottom7px contour support proxies are not whole-foot translations. Fixedroot6611187,pad7061232 never moves native pixels.",
+      "files": [
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-01-v1.png",
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-02-v1.png",
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-03-v1.png",
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-04-v2.png",
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-05-v1.png",
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "viewer_right_boot_observation",
+      "value": [
+        {
+          "file": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-01-v1.png",
+          "foot": {
+            "side": "viewer-right-boot",
+            "region": [
+              700,
+              1080,
+              1080,
+              1240
+            ],
+            "soleBottomYExclusive": 1198,
+            "bottom7pxSupportXProxy": 916.5
+          }
+        },
+        {
+          "file": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-02-v1.png",
+          "foot": {
+            "side": "viewer-right-boot",
+            "region": [
+              700,
+              1080,
+              1080,
+              1240
+            ],
+            "soleBottomYExclusive": 1186,
+            "bottom7pxSupportXProxy": 894.0
+          }
+        },
+        {
+          "file": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-03-v1.png",
+          "foot": {
+            "side": "viewer-right-boot",
+            "region": [
+              700,
+              1080,
+              1080,
+              1240
+            ],
+            "soleBottomYExclusive": 1177,
+            "bottom7pxSupportXProxy": 982.5
+          }
+        },
+        {
+          "file": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-04-v2.png",
+          "foot": {
+            "side": "viewer-right-boot",
+            "region": [
+              700,
+              1080,
+              1080,
+              1240
+            ],
+            "soleBottomYExclusive": 1185,
+            "bottom7pxSupportXProxy": 935.5
+          }
+        },
+        {
+          "file": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-05-v1.png",
+          "foot": {
+            "side": "viewer-right-boot",
+            "region": [
+              700,
+              1080,
+              1080,
+              1240
+            ],
+            "soleBottomYExclusive": 1185,
+            "bottom7pxSupportXProxy": 848.5
+          }
+        },
+        {
+          "file": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-06-v1.png",
+          "foot": {
+            "side": "viewer-right-boot",
+            "region": [
+              700,
+              1080,
+              1080,
+              1240
+            ],
+            "soleBottomYExclusive": 1185,
+            "bottom7pxSupportXProxy": 862.5
+          }
+        }
+      ],
+      "threshold": "Bottom7px contour support proxies are not whole-foot translations. Fixedroot6611187,pad7061232 never moves native pixels.",
+      "files": [
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-01-v1.png",
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-02-v1.png",
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-03-v1.png",
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-04-v2.png",
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-05-v1.png",
+        "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-06-v1.png"
+      ]
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "wholeActionOriginalSpeedPlaybackActuallyViewed": false,
+  "unityValidation": "not_started"
+}

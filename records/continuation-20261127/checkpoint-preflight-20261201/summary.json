@@ -1,0 +1,159 @@
+{
+  "schema": "lingfu-duiyi.checkpoint-readonly-preflight.v1",
+  "project": "E:\\work\\lingfu-duiyi-art",
+  "observationStartedAt": "2026-12-02T02:57:30.067155+00:00",
+  "hashReadEndedAt": "2026-12-02T02:57:42.197066+00:00",
+  "reportEndedAt": "2026-12-02T02:57:44.826750+00:00",
+  "cutoffNotFrozen": true,
+  "rootWillFreezeAndRecheck": true,
+  "baseline": {
+    "path": "PUBLICATION_MANIFEST.json",
+    "observedManifestSha256": "a6db2f25651e659c0de51cef48b0c32fce36875e272fd5c352b31234ffdb53d8",
+    "fileCount": 10508,
+    "bytes": 3470293404,
+    "manifestSelfExcluded": true,
+    "historicalVisibilityDeclaration": "public",
+    "currentRemoteVisibilityNotQueried": true
+  },
+  "enumeration": {
+    "method": "rg --files --hidden honouring .gitignore plus exact baseline path probes",
+    "initialRgPathCount": 11668,
+    "finalRgPathCount": 11668,
+    "appearedAfterInitialEnumeration": [],
+    "excludedDirectories": [
+      ".cache",
+      ".git",
+      ".venv",
+      ".work",
+      "__pycache__",
+      "library",
+      "node_modules",
+      "temp"
+    ],
+    "excludedPrefixes": [
+      "references/motion/agent-sprite-forge/",
+      "references/agent-sprite-forge/",
+      "reference/agent-sprite-forge/"
+    ],
+    "preflightOwnReportsExcluded": true
+  },
+  "counts": {
+    "added": 1176,
+    "addedBytes": 424338907,
+    "modified": 31,
+    "modifiedCurrentBytes": 11488604,
+    "modifiedBaselineBytes": 11210897,
+    "unchanged": 10460,
+    "missingBaselineAtObservation": 0,
+    "volatileOrIncompleteRead": 0,
+    "addedOrModified": 1207,
+    "addedOrModifiedCurrentBytes": 435827511,
+    "riskFindings": 0,
+    "newOrModifiedGenerationRecords": 65,
+    "generationPairsInspected": 65,
+    "sourceGenReceiptMissingAtObservation": 0,
+    "sourceGenReceiptMismatchAtObservation": 0,
+    "jsonWipOrParseIssues": 0,
+    "unconfirmedCallJournals": 0
+  },
+  "byTopDirectory": {
+    "animations": 131,
+    "delivery": 439,
+    "logs": 3,
+    "previews": 10,
+    "prompts": 62,
+    "qa": 157,
+    "records": 332,
+    "scripts": 69,
+    "README.md": 1,
+    "docs": 3
+  },
+  "riskFindings": [],
+  "baselineMissingFiles": [],
+  "volatileFiles": [],
+  "baselineExcludedOrUnsafeNotRead": [
+    {
+      "path": "references/agent-sprite-forge/LICENSE",
+      "category": "baseline_path_excluded_or_out_of_project_not_read"
+    },
+    {
+      "path": "references/agent-sprite-forge/README.md",
+      "category": "baseline_path_excluded_or_out_of_project_not_read"
+    },
+    {
+      "path": "references/agent-sprite-forge/docs/known-limitations.md",
+      "category": "baseline_path_excluded_or_out_of_project_not_read"
+    },
+    {
+      "path": "references/agent-sprite-forge/github-commit.json",
+      "category": "baseline_path_excluded_or_out_of_project_not_read"
+    },
+    {
+      "path": "references/agent-sprite-forge/github-tree.json",
+      "category": "baseline_path_excluded_or_out_of_project_not_read"
+    },
+    {
+      "path": "references/agent-sprite-forge/http-download-log.json",
+      "category": "baseline_path_excluded_or_out_of_project_not_read"
+    },
+    {
+      "path": "references/agent-sprite-forge/reference-files.json",
+      "category": "baseline_path_excluded_or_out_of_project_not_read"
+    },
+    {
+      "path": "references/agent-sprite-forge/skills/generate2dsprite/SKILL.md",
+      "category": "baseline_path_excluded_or_out_of_project_not_read"
+    },
+    {
+      "path": "references/agent-sprite-forge/skills/generate2dsprite/references/action-recipes.md",
+      "category": "baseline_path_excluded_or_out_of_project_not_read"
+    },
+    {
+      "path": "references/agent-sprite-forge/skills/generate2dsprite/references/engine-export.md",
+      "category": "baseline_path_excluded_or_out_of_project_not_read"
+    },
+    {
+      "path": "references/agent-sprite-forge/skills/generate2dsprite/references/master-still.md",
+      "category": "baseline_path_excluded_or_out_of_project_not_read"
+    },
+    {
+      "path": "references/agent-sprite-forge/skills/generate2dsprite/references/video-handoff.md",
+      "category": "baseline_path_excluded_or_out_of_project_not_read"
+    },
+    {
+      "path": "references/agent-sprite-forge/skills/video2dsprite/SKILL.md",
+      "category": "baseline_path_excluded_or_out_of_project_not_read"
+    },
+    {
+      "path": "references/agent-sprite-forge/skills/video2dsprite/references/animation-review.md",
+      "category": "baseline_path_excluded_or_out_of_project_not_read"
+    },
+    {
+      "path": "references/agent-sprite-forge/skills/video2dsprite/references/finishing.md",
+      "category": "baseline_path_excluded_or_out_of_project_not_read"
+    },
+    {
+      "path": "references/agent-sprite-forge/skills/video2dsprite/references/pipeline.md",
+      "category": "baseline_path_excluded_or_out_of_project_not_read"
+    },
+    {
+      "path": "references/agent-sprite-forge/skills/video2dsprite/references/sprite-set.md",
+      "category": "baseline_path_excluded_or_out_of_project_not_read"
+    }
+  ],
+  "classic180Unchanged": true,
+  "baselineGenerationOrReceiptChangedCount": 0,
+  "zhangfeiExitV1ActiveCount": 0,
+  "zhangfeiExitV2ActiveCount": 1,
+  "permissions": {
+    "gitCommands": 0,
+    "indexOrRefsReads": 0,
+    "artMutations": 0,
+    "sharedMetadataMutations": 0,
+    "readOutsideProject": false,
+    "excludedDirsRead": false,
+    "credentialContentsPrinted": false,
+    "writesOnly": "E:\\work\\lingfu-duiyi-art\\records\\continuation-20261127\\checkpoint-preflight-20261201"
+  },
+  "blockingVerdict": "Pre-cutoff observation only; actual missing/mismatch/risk rows require frozen recheck. User/Unity acceptance is not changed."
+}

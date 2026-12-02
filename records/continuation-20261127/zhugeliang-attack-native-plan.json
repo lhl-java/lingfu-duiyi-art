@@ -1,0 +1,140 @@
+{
+  "entityId": "classic-sanguo-zhugeliang",
+  "entityName": "诸葛亮",
+  "actionId": "attack",
+  "contractActionId": "anim-classic-sanguo-zhugeliang-portrait-attack",
+  "recordedAt": "2026-12-02T02:23:45.895473+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/zhugeliang-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhugeliang-master-v1\\source.png",
+    "sha256": "b8bc999cdce593c2c233d06af069e8efa92e87adb672a703e9fea995da417052",
+    "approval": "user_accepted_native_master"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/zhugeliang-master-v1/master.png",
+    "sha256": "ce107268f063d8761b7f3a291548f53cbf54b310de61ccab5d77fb1a3edd34f4"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/zhugeliang-registration-plan.json",
+  "sharedRootRegistrationSha256": "ca1a812396c3476e8e8bda985401afd19195897ba7c476e3b78989614099ec66",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    586,
+    1216
+  ],
+  "anchorTopLeft": [
+    631,
+    1261
+  ],
+  "anchorBasis": "Independent own accepted native shoe-only bottom7px support midpoint and lower sole baseline. Different perspective soles preserved. Metadata never translates/snaps/fits art.",
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "minNativeVisibleMarginPx": 24,
+  "perFrameTransformsForbidden": true,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "ready",
+      "durationMs": 100,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/zhugeliang-attack/native-frame-01-ready-v1.txt",
+      "promptSha256": "b755a91a909f5403da889fde9b0f4fca8474637d30e59ec570b1736f9c05a060",
+      "source": "animations/classic-sanguo-zhugeliang/front3q/attack/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhugeliang-attack-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "windup",
+      "durationMs": 140,
+      "startMs": 100,
+      "prompt": "prompts/continuation-20261127/zhugeliang-attack/native-frame-02-windup-v1.txt",
+      "promptSha256": "6428d21f8a061c7479445d4cd6868d40a751723a8fcf9b98f39c505fa0d5e05f",
+      "source": "animations/classic-sanguo-zhugeliang/front3q/attack/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhugeliang-attack-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "strike",
+      "durationMs": 70,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/zhugeliang-attack/native-frame-03-strike-v1.txt",
+      "promptSha256": "3763b7039778e8f04affb718255ef4802b005534fa2c55c1178a47fa61cc3c66",
+      "source": "animations/classic-sanguo-zhugeliang/front3q/attack/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhugeliang-attack-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "followthrough",
+      "durationMs": 90,
+      "startMs": 310,
+      "prompt": "prompts/continuation-20261127/zhugeliang-attack/native-frame-04-followthrough-v1.txt",
+      "promptSha256": "e62f89d43dd6c01ad32d3e719fe11323b6d0c24a967c3f5cba45982c748f3fab",
+      "source": "animations/classic-sanguo-zhugeliang/front3q/attack/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhugeliang-attack-native-frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "retract",
+      "durationMs": 100,
+      "startMs": 400,
+      "prompt": "prompts/continuation-20261127/zhugeliang-attack/native-frame-05-retract-v1.txt",
+      "promptSha256": "6550dc56ef657418ad6d9c1b0000e94b2652b1f1aafb6e3a21e9ef4f819cc88a",
+      "source": "animations/classic-sanguo-zhugeliang/front3q/attack/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhugeliang-attack-native-frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "recover",
+      "durationMs": 140,
+      "startMs": 500,
+      "prompt": "prompts/continuation-20261127/zhugeliang-attack/native-frame-06-recover-v1.txt",
+      "promptSha256": "c31aeafc088a8d52cb056c814da14dfcc8d09c5a55ebbded86f1e41151d35ac1",
+      "source": "animations/classic-sanguo-zhugeliang/front3q/attack/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhugeliang-attack-native-frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    100,
+    140,
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 640,
+  "loop": false,
+  "events": [
+    {
+      "name": "hit",
+      "atMs": 240
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "actualNativeFormalAndShoeGridViewedBeforePlanning": true,
+  "notes": [
+    "Own two separate shoes define root; central robehem1172notground; frozen actor root never changed.",
+    "Fresh view sole own accepted native before EACH builtin generation, actual absolute input path; no composite.",
+    "Sameexec immediate native+gen+receipt save before generatedImage; successful source never unnecessarily regenerate.",
+    "Onlyuniformalpha<=8cleanupwithRGBunchanged+45padding. No fit/scale/move/mirror/dupe.",
+    "OnlyNEWzhugeliangattackscope; NoGit/global/classic180/otheractions/APIkeys/CLIgen/GUI/CUA."
+  ]
+}

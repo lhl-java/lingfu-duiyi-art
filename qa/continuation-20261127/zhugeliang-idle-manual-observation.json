@@ -1,0 +1,55 @@
+{
+  "entityId": "classic-sanguo-zhugeliang",
+  "actionId": "idle",
+  "recordedAt": "2026-12-02T02:16:14.594803+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/zhugeliang-idle-native-contact.png",
+    "qa/continuation-20261127/zhugeliang-idle-native-boot-grid.png",
+    "qa/continuation-20261127/zhugeliang-master-lower-native1to1.png",
+    "qa/continuation-20261127/zhugeliang-master-shoe-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    586,
+    1216
+  ],
+  "anchorTopLeft": [
+    631,
+    1261
+  ],
+  "sharedRootRegistration": "records/continuation-20261127/zhugeliang-registration-plan.json",
+  "sharedRootRegistrationSha256": "ca1a812396c3476e8e8bda985401afd19195897ba7c476e3b78989614099ec66",
+  "rootObservation": "Own accepted ZhugeLiang left/right separate shoe sole supports424.5/747.5 and baselines1216/1214. Central robe hem ends1172. Root is independent of every other actor and never moves pixels.",
+  "motionObservation": "Four real fresh drawings: gentle resting hold, slight shoulder and wrist inhale with relaxed empty left fingers, bilateral closed-eye blink, eyes-open exhale/return. Right hand viewer-left continuously grips ONE complete white/pale-blue feather fan; opposite left hand viewer-right remains empty. Gentle fair face, short moustache/goatee, slate-blue folded scholar cap, pale-blue/ivory long robe and ivory tassel retained.",
+  "shoeObservation": "Fixed native shoe ROIs show left support proxies423.5..425 with sole1216..1217, right747.5..748.5 with sole1217 versus accepted left424.5/1216 right747.5/1214. Only contour/perspective observations; no translation/snapping applied. Own root586,1216 is metadata, not a fit target.",
+  "allNativeAlphaAbove8MarginsAtLeast24": true,
+  "noActualClippingObserved": true,
+  "warnings": [
+    {
+      "id": "complete_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Actual static native master/contact and1:1 shoe-grid inspection completed. Original-speed whole-action user approval remains pending."
+    },
+    {
+      "id": "faint_native_alpha_and_color_encoding_unverified",
+      "severity": "review_required",
+      "value": "Raw native faint alpha<=8 residuals remain intact. Delivery clears only alpha<=8 uniformly; RGB unchanged. Native PNGs have no verified ICC/sRGB declaration; no sRGB verification claimed."
+    },
+    {
+      "id": "unity_atlas_filtering_unverified",
+      "severity": "review_required",
+      "value": "Untrimmed2x2 2720x2720 atlas uses8px outer padding/16px gaps/no extrusion. Unity import/filtering/compression and runtime timing remain not_started."
+    },
+    {
+      "id": "idle_cycle_fan_tail_continuity_review",
+      "severity": "review_required",
+      "value": "The fan wrist, cap tails and wide sleeve contours vary slightly through four drawings. Original-speed cycle closure and head/body volume require user review; distinct hashes do not establish perceived motion quality."
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false
+}

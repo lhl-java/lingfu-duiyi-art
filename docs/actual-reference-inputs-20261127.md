@@ -1229,6 +1229,42 @@
 - 参考 3：`E:\work\lingfu-duiyi-art\references\art\continuation-20261127\spring-ui\client-19003-spring.png` — Shared original Spring Festival reference: plump round vermilion lanterns, gold cloud caps, jade beads, red Chinese knots and short tassels. The source README explicitly defines spring as 春节. Use lantern/knot form only, not scene layout, text, food or stage.
   原始指定来源：`F:/work/image/designs/client-19003-festivals-20261123-v001/spring.png`（本项目副本作为实际图像输入）。
 
+## animations/classic-sanguo-guanyu/front3q/attack/source/frame-01-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/attack/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-attack/native-frame-01-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted classic-package GuanYu native identity: red face, slanted brows, long black beard, green cloth cap with gold/jade band and right-flowing tails, jade-green/ivory/gold cloud robe and boots; anatomical right hand viewer-left grips one upright full green/silver crescent-blade guandao with gold dragon socket and long green shaft/gold tail, empty left hand viewer-right at waist; exact camera/native scale/soft daylight/material
+
+## animations/classic-sanguo-guanyu/front3q/attack/source/frame-02-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/attack/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-attack/native-frame-02-windup-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted classic-package GuanYu native identity: red face, slanted brows, long black beard, green cloth cap with gold/jade band and right-flowing tails, jade-green/ivory/gold cloud robe and boots; anatomical right hand viewer-left grips one upright full green/silver crescent-blade guandao with gold dragon socket and long green shaft/gold tail, empty left hand viewer-right at waist; exact camera/native scale/soft daylight/material
+
+## animations/classic-sanguo-guanyu/front3q/attack/source/frame-03-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/attack/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-attack/native-frame-03-strike-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted classic-package GuanYu native identity: red face, slanted brows, long black beard, green cloth cap with gold/jade band and right-flowing tails, jade-green/ivory/gold cloud robe and boots; anatomical right hand viewer-left grips one upright full green/silver crescent-blade guandao with gold dragon socket and long green shaft/gold tail, empty left hand viewer-right at waist; exact camera/native scale/soft daylight/material
+
+## animations/classic-sanguo-guanyu/front3q/attack/source/frame-04-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/attack/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-attack/native-frame-04-followthrough-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted classic-package GuanYu native identity: red face, slanted brows, long black beard, green cloth cap with gold/jade band and right-flowing tails, jade-green/ivory/gold cloud robe and boots; anatomical right hand viewer-left grips one upright full green/silver crescent-blade guandao with gold dragon socket and long green shaft/gold tail, empty left hand viewer-right at waist; exact camera/native scale/soft daylight/material
+
+## animations/classic-sanguo-guanyu/front3q/attack/source/frame-05-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/attack/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-attack/native-frame-05-retract-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted classic-package GuanYu native identity: red face, slanted brows, long black beard, green cloth cap with gold/jade band and right-flowing tails, jade-green/ivory/gold cloud robe and boots; anatomical right hand viewer-left grips one upright full green/silver crescent-blade guandao with gold dragon socket and long green shaft/gold tail, empty left hand viewer-right at waist; exact camera/native scale/soft daylight/material
+
+## animations/classic-sanguo-guanyu/front3q/attack/source/frame-06-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/attack/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-attack/native-frame-06-recover-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted classic-package GuanYu native identity: red face, slanted brows, long black beard, green cloth cap with gold/jade band and right-flowing tails, jade-green/ivory/gold cloud robe and boots; anatomical right hand viewer-left grips one upright full green/silver crescent-blade guandao with gold dragon socket and long green shaft/gold tail, empty left hand viewer-right at waist; exact camera/native scale/soft daylight/material
+
 ## animations/classic-sanguo-guanyu/front3q/enter/source/frame-01-v1.png
 
 来源：`animations/classic-sanguo-guanyu/front3q/enter/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-enter/native-frame-01-gather-v1.txt`。
@@ -1259,6 +1295,48 @@
 
 - 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted classic-package GuanYu native identity: red face, slanted brows, long black beard, green cloth cap with gold/jade band and right-flowing tails, jade-green/ivory/gold cloud robe and boots; anatomical right hand viewer-left grips one upright full green/silver crescent-blade guandao with gold dragon socket and long green shaft/gold tail, empty left hand viewer-right at waist; exact camera/native scale/soft daylight/material
 
+## animations/classic-sanguo-guanyu/front3q/enter/source/frame-06-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/enter/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-enter/native-frame-06-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted classic-package GuanYu native identity: red face, slanted brows, long black beard, green cloth cap with gold/jade band and right-flowing tails, jade-green/ivory/gold cloud robe and boots; anatomical right hand viewer-left grips one upright full green/silver crescent-blade guandao with gold dragon socket and long green shaft/gold tail, empty left hand viewer-right at waist; exact camera/native scale/soft daylight/material
+
+## animations/classic-sanguo-guanyu/front3q/exit/source/frame-01-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/exit/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-exit/native-frame-01-lower-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted classic-package GuanYu native identity: red face, slanted brows, long black beard, green cloth cap with gold/jade band and right-flowing tails, jade-green/ivory/gold cloud robe and boots; anatomical right hand viewer-left grips one upright full green/silver crescent-blade guandao with gold dragon socket and long green shaft/gold tail, empty left hand viewer-right at waist; exact camera/native scale/soft daylight/material
+
+## animations/classic-sanguo-guanyu/front3q/exit/source/frame-02-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/exit/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-exit/native-frame-02-prepare-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted classic-package GuanYu native identity: red face, slanted brows, long black beard, green cloth cap with gold/jade band and right-flowing tails, jade-green/ivory/gold cloud robe and boots; anatomical right hand viewer-left grips one upright full green/silver crescent-blade guandao with gold dragon socket and long green shaft/gold tail, empty left hand viewer-right at waist; exact camera/native scale/soft daylight/material
+
+## animations/classic-sanguo-guanyu/front3q/exit/source/frame-03-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/exit/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-exit/native-frame-03-sidestep-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted classic-package GuanYu native identity: red face, slanted brows, long black beard, green cloth cap with gold/jade band and right-flowing tails, jade-green/ivory/gold cloud robe and boots; anatomical right hand viewer-left grips one upright full green/silver crescent-blade guandao with gold dragon socket and long green shaft/gold tail, empty left hand viewer-right at waist; exact camera/native scale/soft daylight/material
+
+## animations/classic-sanguo-guanyu/front3q/exit/source/frame-04-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/exit/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-exit/native-frame-04-farewell-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted classic-package GuanYu native identity: red face, slanted brows, long black beard, green cloth cap with gold/jade band and right-flowing tails, jade-green/ivory/gold cloud robe and boots; anatomical right hand viewer-left grips one upright full green/silver crescent-blade guandao with gold dragon socket and long green shaft/gold tail, empty left hand viewer-right at waist; exact camera/native scale/soft daylight/material
+
+## animations/classic-sanguo-guanyu/front3q/exit/source/frame-05-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/exit/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-exit/native-frame-05-collect-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted classic-package GuanYu native identity: red face, slanted brows, long black beard, green cloth cap with gold/jade band and right-flowing tails, jade-green/ivory/gold cloud robe and boots; anatomical right hand viewer-left grips one upright full green/silver crescent-blade guandao with gold dragon socket and long green shaft/gold tail, empty left hand viewer-right at waist; exact camera/native scale/soft daylight/material
+
+## animations/classic-sanguo-guanyu/front3q/exit/source/frame-06-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/exit/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-exit/native-frame-06-settle-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted classic-package GuanYu native identity: red face, slanted brows, long black beard, green cloth cap with gold/jade band and right-flowing tails, jade-green/ivory/gold cloud robe and boots; anatomical right hand viewer-left grips one upright full green/silver crescent-blade guandao with gold dragon socket and long green shaft/gold tail, empty left hand viewer-right at waist; exact camera/native scale/soft daylight/material
+
 ## animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png
 
 来源：`animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-hurt/native-frame-01-impact-v1.txt`。
@@ -1268,6 +1346,18 @@
 ## animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png
 
 来源：`animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-hurt/native-frame-02-recoil-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted native GuanYu Daoist Q identity: red face/brown almond eyes/slanted brows, long black moustache/beard, green cloth cap and gold-jade front with right-flowing tails, green ivory gold cloud robe/trousers/white-toe boots, anatomical right hand viewer-left one upright green-shaft guandao with green silver crescent blade/gold dragon socket/red tassel/full lower ferrule, empty left hand viewer-right near belt; exact front3q camera/volume/material/soft daylight
+
+## animations/classic-sanguo-guanyu/front3q/hurt/source/frame-03-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/hurt/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-hurt/native-frame-03-soften-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted native GuanYu Daoist Q identity: red face/brown almond eyes/slanted brows, long black moustache/beard, green cloth cap and gold-jade front with right-flowing tails, green ivory gold cloud robe/trousers/white-toe boots, anatomical right hand viewer-left one upright green-shaft guandao with green silver crescent blade/gold dragon socket/red tassel/full lower ferrule, empty left hand viewer-right near belt; exact front3q camera/volume/material/soft daylight
+
+## animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png
+
+来源：`animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-hurt/native-frame-04-recover-v1.txt`。
 
 - 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted native GuanYu Daoist Q identity: red face/brown almond eyes/slanted brows, long black moustache/beard, green cloth cap and gold-jade front with right-flowing tails, green ivory gold cloud robe/trousers/white-toe boots, anatomical right hand viewer-left one upright green-shaft guandao with green silver crescent blade/gold dragon socket/red tassel/full lower ferrule, empty left hand viewer-right near belt; exact front3q camera/volume/material/soft daylight
 
@@ -1294,6 +1384,333 @@
 来源：`animations/classic-sanguo-guanyu/front3q/idle/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guanyu-idle/native-frame-04-exhale-v1.txt`。
 
 - 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\guanyu-master-v1\source.png` — PRIMARY accepted native GuanYu Daoist Q identity: red face/brown almond eyes/slanted brows, long black moustache/beard, green cloth cap and gold-jade front with right-flowing tails, green ivory gold cloud robe/trousers/white-toe boots, anatomical right hand viewer-left one upright green-shaft guandao with green silver crescent blade/gold dragon socket/red tassel/full lower ferrule, empty left hand viewer-right near belt; exact front3q camera/volume/material/soft daylight
+
+## animations/classic-sanguo-zhangfei/front3q/attack/source/frame-01-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/attack/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-attack/native-frame-01-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted ZhangFei native identity: thick black windswept hair/topknot, purple gold-cloud headband with two flowing tails, round brown fierce friendly eyes, thick raised brows, curled moustache and dense short black beard, stocky Q body; deep purple/charcoal/ivory warm-gold cloud robe, jade round belt and braided purple rope/two ivory tassels, purple gold jade boots. Anatomical right hand viewer-left holds exactly one full brown-shaft silver wavy snake-blade ZhangBa spear with gold collars, jade settings and purple weapon tassel, empty left fist viewer-right at waist; exact native front3q composition, scale, soft painted daylight and material
+
+## animations/classic-sanguo-zhangfei/front3q/attack/source/frame-02-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/attack/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-attack/native-frame-02-windup-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted ZhangFei native identity: thick black windswept hair/topknot, purple gold-cloud headband with two flowing tails, round brown fierce friendly eyes, thick raised brows, curled moustache and dense short black beard, stocky Q body; deep purple/charcoal/ivory warm-gold cloud robe, jade round belt and braided purple rope/two ivory tassels, purple gold jade boots. Anatomical right hand viewer-left holds exactly one full brown-shaft silver wavy snake-blade ZhangBa spear with gold collars, jade settings and purple weapon tassel, empty left fist viewer-right at waist; exact native front3q composition, scale, soft painted daylight and material
+
+## animations/classic-sanguo-zhangfei/front3q/attack/source/frame-03-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/attack/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-attack/native-frame-03-strike-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted ZhangFei native identity: thick black windswept hair/topknot, purple gold-cloud headband with two flowing tails, round brown fierce friendly eyes, thick raised brows, curled moustache and dense short black beard, stocky Q body; deep purple/charcoal/ivory warm-gold cloud robe, jade round belt and braided purple rope/two ivory tassels, purple gold jade boots. Anatomical right hand viewer-left holds exactly one full brown-shaft silver wavy snake-blade ZhangBa spear with gold collars, jade settings and purple weapon tassel, empty left fist viewer-right at waist; exact native front3q composition, scale, soft painted daylight and material
+
+## animations/classic-sanguo-zhangfei/front3q/attack/source/frame-04-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/attack/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-attack/native-frame-04-followthrough-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted ZhangFei native identity: thick black windswept hair/topknot, purple gold-cloud headband with two flowing tails, round brown fierce friendly eyes, thick raised brows, curled moustache and dense short black beard, stocky Q body; deep purple/charcoal/ivory warm-gold cloud robe, jade round belt and braided purple rope/two ivory tassels, purple gold jade boots. Anatomical right hand viewer-left holds exactly one full brown-shaft silver wavy snake-blade ZhangBa spear with gold collars, jade settings and purple weapon tassel, empty left fist viewer-right at waist; exact native front3q composition, scale, soft painted daylight and material
+
+## animations/classic-sanguo-zhangfei/front3q/attack/source/frame-04-v2.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/attack/source/frame-04-v2.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-attack/native-frame-04-followthrough-v2-remove-halo.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted ZhangFei native identity: thick black windswept hair/topknot, purple gold-cloud headband with two flowing tails, round brown fierce friendly eyes, thick raised brows, curled moustache and dense short black beard, stocky Q body; deep purple/charcoal/ivory warm-gold cloud robe, jade round belt and braided purple rope/two ivory tassels, purple gold jade boots. Anatomical right hand viewer-left holds exactly one full brown-shaft silver wavy snake-blade ZhangBa spear with gold collars, jade settings and purple weapon tassel, empty left fist viewer-right at waist; exact native front3q composition, scale, soft painted daylight and material
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\classic-sanguo-zhangfei\front3q\attack\source\frame-04-v1.png` — SECONDARY actual frame04-v1 EDIT TARGET for exact followthrough pose/camera/native body and spear coordinates/scale only; diagnosed gray-white halo is to be removed and is not a style reference.
+
+## animations/classic-sanguo-zhangfei/front3q/attack/source/frame-05-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/attack/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-attack/native-frame-05-retract-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted ZhangFei native identity: thick black windswept hair/topknot, purple gold-cloud headband with two flowing tails, round brown fierce friendly eyes, thick raised brows, curled moustache and dense short black beard, stocky Q body; deep purple/charcoal/ivory warm-gold cloud robe, jade round belt and braided purple rope/two ivory tassels, purple gold jade boots. Anatomical right hand viewer-left holds exactly one full brown-shaft silver wavy snake-blade ZhangBa spear with gold collars, jade settings and purple weapon tassel, empty left fist viewer-right at waist; exact native front3q composition, scale, soft painted daylight and material
+
+## animations/classic-sanguo-zhangfei/front3q/attack/source/frame-06-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/attack/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-attack/native-frame-06-recover-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted ZhangFei native identity: thick black windswept hair/topknot, purple gold-cloud headband with two flowing tails, round brown fierce friendly eyes, thick raised brows, curled moustache and dense short black beard, stocky Q body; deep purple/charcoal/ivory warm-gold cloud robe, jade round belt and braided purple rope/two ivory tassels, purple gold jade boots. Anatomical right hand viewer-left holds exactly one full brown-shaft silver wavy snake-blade ZhangBa spear with gold collars, jade settings and purple weapon tassel, empty left fist viewer-right at waist; exact native front3q composition, scale, soft painted daylight and material
+
+## animations/classic-sanguo-zhangfei/front3q/enter/source/frame-01-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/enter/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-enter/native-frame-01-gather-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted ZhangFei native identity: thick black windswept hair/topknot, purple gold-cloud headband with two flowing tails, round brown fierce friendly eyes, thick raised brows, curled moustache and dense short black beard, stocky Q body; deep purple/charcoal/ivory warm-gold cloud robe, jade round belt and braided purple rope/two ivory tassels, purple gold jade boots. Anatomical right hand viewer-left holds exactly one full brown-shaft silver wavy snake-blade ZhangBa spear with gold collars, jade settings and purple weapon tassel, empty left fist viewer-right at waist; exact native front3q composition, scale, soft painted daylight and material
+
+## animations/classic-sanguo-zhangfei/front3q/enter/source/frame-02-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/enter/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-enter/native-frame-02-step-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted ZhangFei native identity: thick black windswept hair/topknot, purple gold-cloud headband with two flowing tails, round brown fierce friendly eyes, thick raised brows, curled moustache and dense short black beard, stocky Q body; deep purple/charcoal/ivory warm-gold cloud robe, jade round belt and braided purple rope/two ivory tassels, purple gold jade boots. Anatomical right hand viewer-left holds exactly one full brown-shaft silver wavy snake-blade ZhangBa spear with gold collars, jade settings and purple weapon tassel, empty left fist viewer-right at waist; exact native front3q composition, scale, soft painted daylight and material
+
+## animations/classic-sanguo-zhangfei/front3q/enter/source/frame-03-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/enter/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-enter/native-frame-03-present-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted ZhangFei native identity: thick black windswept hair/topknot, purple gold-cloud headband with two flowing tails, round brown fierce friendly eyes, thick raised brows, curled moustache and dense short black beard, stocky Q body; deep purple/charcoal/ivory warm-gold cloud robe, jade round belt and braided purple rope/two ivory tassels, purple gold jade boots. Anatomical right hand viewer-left holds exactly one full brown-shaft silver wavy snake-blade ZhangBa spear with gold collars, jade settings and purple weapon tassel, empty left fist viewer-right at waist; exact native front3q composition, scale, soft painted daylight and material
+
+## animations/classic-sanguo-zhangfei/front3q/enter/source/frame-04-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/enter/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-enter/native-frame-04-reveal-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted ZhangFei native identity: thick black windswept hair/topknot, purple gold-cloud headband with two flowing tails, round brown fierce friendly eyes, thick raised brows, curled moustache and dense short black beard, stocky Q body; deep purple/charcoal/ivory warm-gold cloud robe, jade round belt and braided purple rope/two ivory tassels, purple gold jade boots. Anatomical right hand viewer-left holds exactly one full brown-shaft silver wavy snake-blade ZhangBa spear with gold collars, jade settings and purple weapon tassel, empty left fist viewer-right at waist; exact native front3q composition, scale, soft painted daylight and material
+
+## animations/classic-sanguo-zhangfei/front3q/enter/source/frame-05-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/enter/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-enter/native-frame-05-recover-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted ZhangFei native identity: thick black windswept hair/topknot, purple gold-cloud headband with two flowing tails, round brown fierce friendly eyes, thick raised brows, curled moustache and dense short black beard, stocky Q body; deep purple/charcoal/ivory warm-gold cloud robe, jade round belt and braided purple rope/two ivory tassels, purple gold jade boots. Anatomical right hand viewer-left holds exactly one full brown-shaft silver wavy snake-blade ZhangBa spear with gold collars, jade settings and purple weapon tassel, empty left fist viewer-right at waist; exact native front3q composition, scale, soft painted daylight and material
+
+## animations/classic-sanguo-zhangfei/front3q/enter/source/frame-06-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/enter/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-enter/native-frame-06-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted ZhangFei native identity: thick black windswept hair/topknot, purple gold-cloud headband with two flowing tails, round brown fierce friendly eyes, thick raised brows, curled moustache and dense short black beard, stocky Q body; deep purple/charcoal/ivory warm-gold cloud robe, jade round belt and braided purple rope/two ivory tassels, purple gold jade boots. Anatomical right hand viewer-left holds exactly one full brown-shaft silver wavy snake-blade ZhangBa spear with gold collars, jade settings and purple weapon tassel, empty left fist viewer-right at waist; exact native front3q composition, scale, soft painted daylight and material
+
+## animations/classic-sanguo-zhangfei/front3q/exit/source/frame-01-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/exit/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-exit/native-frame-01-lower-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted native ZhangFei Daoist Q identity: warm tan face, round brown eyes/thick angled brows, short dense black beard and wide moustache, wild tall bun and purple gold-cloud headband/right-flowing tails, purple ivory gold Daoist robe/puffed trousers, jade buckle/pendant and two ivory belt tassels, purple gold jade boots; anatomical right hand viewer-left holds ONE brown-shaft silver wavy snake spear with gold/jade socket/purple tassel/full lower gold jade ferrule, anatomical left hand viewer-right empty fist waist; exact native camera/volume/painting/light
+
+## animations/classic-sanguo-zhangfei/front3q/exit/source/frame-02-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/exit/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-exit/native-frame-02-prepare-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted native ZhangFei Daoist Q identity: warm tan face, round brown eyes/thick angled brows, short dense black beard and wide moustache, wild tall bun and purple gold-cloud headband/right-flowing tails, purple ivory gold Daoist robe/puffed trousers, jade buckle/pendant and two ivory belt tassels, purple gold jade boots; anatomical right hand viewer-left holds ONE brown-shaft silver wavy snake spear with gold/jade socket/purple tassel/full lower gold jade ferrule, anatomical left hand viewer-right empty fist waist; exact native camera/volume/painting/light
+
+## animations/classic-sanguo-zhangfei/front3q/exit/source/frame-03-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/exit/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-exit/native-frame-03-sidestep-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted native ZhangFei Daoist Q identity: warm tan face, round brown eyes/thick angled brows, short dense black beard and wide moustache, wild tall bun and purple gold-cloud headband/right-flowing tails, purple ivory gold Daoist robe/puffed trousers, jade buckle/pendant and two ivory belt tassels, purple gold jade boots; anatomical right hand viewer-left holds ONE brown-shaft silver wavy snake spear with gold/jade socket/purple tassel/full lower gold jade ferrule, anatomical left hand viewer-right empty fist waist; exact native camera/volume/painting/light
+
+## animations/classic-sanguo-zhangfei/front3q/exit/source/frame-04-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/exit/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-exit/native-frame-04-nod-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted native ZhangFei Daoist Q identity: warm tan face, round brown eyes/thick angled brows, short dense black beard and wide moustache, wild tall bun and purple gold-cloud headband/right-flowing tails, purple ivory gold Daoist robe/puffed trousers, jade buckle/pendant and two ivory belt tassels, purple gold jade boots; anatomical right hand viewer-left holds ONE brown-shaft silver wavy snake spear with gold/jade socket/purple tassel/full lower gold jade ferrule, anatomical left hand viewer-right empty fist waist; exact native camera/volume/painting/light
+
+## animations/classic-sanguo-zhangfei/front3q/exit/source/frame-05-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/exit/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-exit/native-frame-05-collect-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted native ZhangFei Daoist Q identity: warm tan face, round brown eyes/thick angled brows, short dense black beard and wide moustache, wild tall bun and purple gold-cloud headband/right-flowing tails, purple ivory gold Daoist robe/puffed trousers, jade buckle/pendant and two ivory belt tassels, purple gold jade boots; anatomical right hand viewer-left holds ONE brown-shaft silver wavy snake spear with gold/jade socket/purple tassel/full lower gold jade ferrule, anatomical left hand viewer-right empty fist waist; exact native camera/volume/painting/light
+
+## animations/classic-sanguo-zhangfei/front3q/exit/source/frame-05-v2.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/exit/source/frame-05-v2.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-exit/native-frame-05-collect-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted own ZhangFei native identity/style/proportions/material/native scale: tan round-eyed thick-browed short black beard/moustache, purple gold headband/bun/robe, ivory sleeves/trousers/two belt tassels, jade buckle, right-hand viewer-left SINGLE silver snake-spear; exact camera/painting.
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\classic-sanguo-zhangfei\front3q\exit\source\frame-05-v1.png` — SECONDARY unapproved old05v1 UPPER BODY collect/settling pose, head/torso/weapon ownership and composition ONLY. Its far-inward viewer-right boot is defective and excluded from pose authority.
+- 参考 3：`E:\work\lingfu-duiyi-art\animations\classic-sanguo-zhangfei\front3q\exit\source\frame-06-v1.png` — THIRD unapproved adjacent06v1 BOOT placement/stance width ONLY: viewer-left support near464/sole1187, viewer-right near858/sole1180..1184. Not identity/style authority.
+
+## animations/classic-sanguo-zhangfei/front3q/exit/source/frame-06-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/exit/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-exit/native-frame-06-settle-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted native ZhangFei Daoist Q identity: warm tan face, round brown eyes/thick angled brows, short dense black beard and wide moustache, wild tall bun and purple gold-cloud headband/right-flowing tails, purple ivory gold Daoist robe/puffed trousers, jade buckle/pendant and two ivory belt tassels, purple gold jade boots; anatomical right hand viewer-left holds ONE brown-shaft silver wavy snake spear with gold/jade socket/purple tassel/full lower gold jade ferrule, anatomical left hand viewer-right empty fist waist; exact native camera/volume/painting/light
+
+## animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-01-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-hurt/native-frame-01-impact-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted native ZhangFei Daoist Q identity: warm tan face, round brown eyes and thick angled brows, wide black moustache/short dense beard, wild tall bun/purple gold-cloud headband and right-flowing tails, purple ivory gold Daoist battle robe and trousers, jade buckle with two ivory tassels, purple gold jade boots; anatomical right hand viewer-left holds one brown-shaft silver wavy snake spear with ornate gold/jade socket and purple tassel/full lower ferrule, left hand viewer-right empty fist at waist; exact camera/volume/material/lighting
+
+## animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-02-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-hurt/native-frame-02-recoil-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted native ZhangFei Daoist Q identity: warm tan face, round brown eyes and thick angled brows, wide black moustache/short dense beard, wild tall bun/purple gold-cloud headband and right-flowing tails, purple ivory gold Daoist battle robe and trousers, jade buckle with two ivory tassels, purple gold jade boots; anatomical right hand viewer-left holds one brown-shaft silver wavy snake spear with ornate gold/jade socket and purple tassel/full lower ferrule, left hand viewer-right empty fist at waist; exact camera/volume/material/lighting
+
+## animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-03-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-hurt/native-frame-03-soften-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted native ZhangFei Daoist Q identity: warm tan face, round brown eyes and thick angled brows, wide black moustache/short dense beard, wild tall bun/purple gold-cloud headband and right-flowing tails, purple ivory gold Daoist battle robe and trousers, jade buckle with two ivory tassels, purple gold jade boots; anatomical right hand viewer-left holds one brown-shaft silver wavy snake spear with ornate gold/jade socket and purple tassel/full lower ferrule, left hand viewer-right empty fist at waist; exact camera/volume/material/lighting
+
+## animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-04-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-hurt/native-frame-04-recover-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted native ZhangFei Daoist Q identity: warm tan face, round brown eyes and thick angled brows, wide black moustache/short dense beard, wild tall bun/purple gold-cloud headband and right-flowing tails, purple ivory gold Daoist battle robe and trousers, jade buckle with two ivory tassels, purple gold jade boots; anatomical right hand viewer-left holds one brown-shaft silver wavy snake spear with ornate gold/jade socket and purple tassel/full lower ferrule, left hand viewer-right empty fist at waist; exact camera/volume/material/lighting
+
+## animations/classic-sanguo-zhangfei/front3q/idle/source/frame-01-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/idle/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-idle/native-frame-01-rest-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted native ZhangFei Daoist Q identity: warm tan face, round brown eyes and thick angled brows, wide black moustache/short dense beard, wild tall bun/purple gold-cloud headband and right-flowing tails, purple ivory gold Daoist battle robe and trousers, jade buckle with two ivory tassels, purple gold jade boots; anatomical right hand viewer-left holds one brown-shaft silver wavy snake spear with ornate gold/jade socket and purple tassel/full lower ferrule, left hand viewer-right empty fist at waist; exact camera/volume/material/lighting
+
+## animations/classic-sanguo-zhangfei/front3q/idle/source/frame-02-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/idle/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-idle/native-frame-02-inhale-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted native ZhangFei Daoist Q identity: warm tan face, round brown eyes and thick angled brows, wide black moustache/short dense beard, wild tall bun/purple gold-cloud headband and right-flowing tails, purple ivory gold Daoist battle robe and trousers, jade buckle with two ivory tassels, purple gold jade boots; anatomical right hand viewer-left holds one brown-shaft silver wavy snake spear with ornate gold/jade socket and purple tassel/full lower ferrule, left hand viewer-right empty fist at waist; exact camera/volume/material/lighting
+
+## animations/classic-sanguo-zhangfei/front3q/idle/source/frame-03-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/idle/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-idle/native-frame-03-blink-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted native ZhangFei Daoist Q identity: warm tan face, round brown eyes and thick angled brows, wide black moustache/short dense beard, wild tall bun/purple gold-cloud headband and right-flowing tails, purple ivory gold Daoist battle robe and trousers, jade buckle with two ivory tassels, purple gold jade boots; anatomical right hand viewer-left holds one brown-shaft silver wavy snake spear with ornate gold/jade socket and purple tassel/full lower ferrule, left hand viewer-right empty fist at waist; exact camera/volume/material/lighting
+
+## animations/classic-sanguo-zhangfei/front3q/idle/source/frame-04-v1.png
+
+来源：`animations/classic-sanguo-zhangfei/front3q/idle/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhangfei-idle/native-frame-04-exhale-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhangfei-master-v1\source.png` — PRIMARY accepted native ZhangFei Daoist Q identity: warm tan face, round brown eyes and thick angled brows, wide black moustache/short dense beard, wild tall bun/purple gold-cloud headband and right-flowing tails, purple ivory gold Daoist battle robe and trousers, jade buckle with two ivory tassels, purple gold jade boots; anatomical right hand viewer-left holds one brown-shaft silver wavy snake spear with ornate gold/jade socket and purple tassel/full lower ferrule, left hand viewer-right empty fist at waist; exact camera/volume/material/lighting
+
+## animations/classic-sanguo-zhugeliang/front3q/attack/source/frame-01-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/attack/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-attack/native-frame-01-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY HUMAN-ACCEPTED own native ZhugeLiang identity/style/camera/native scale: fair warm face, large brown eyes/thin brows, small upturned eight-character moustache/SHORT pointed goatee, slate-blue jade/gold scholar cloth cap/two right-flowing cloud tails, pale-blue ivory celadon-gold long robe/jade belt/ivory tassel, separate slate-blue cloud shoes; ONE blue-white layered FEATHER FAN in anatomical right hand VIEWER-LEFT by brown/gold handle and jade/gold collar, anatomical left hand viewer-right EMPTY near waist. Exact Daoist Q painting/soft light/festive palette
+
+## animations/classic-sanguo-zhugeliang/front3q/attack/source/frame-02-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/attack/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-attack/native-frame-02-windup-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY HUMAN-ACCEPTED own native ZhugeLiang identity/style/camera/native scale: fair warm face, large brown eyes/thin brows, small upturned eight-character moustache/SHORT pointed goatee, slate-blue jade/gold scholar cloth cap/two right-flowing cloud tails, pale-blue ivory celadon-gold long robe/jade belt/ivory tassel, separate slate-blue cloud shoes; ONE blue-white layered FEATHER FAN in anatomical right hand VIEWER-LEFT by brown/gold handle and jade/gold collar, anatomical left hand viewer-right EMPTY near waist. Exact Daoist Q painting/soft light/festive palette
+
+## animations/classic-sanguo-zhugeliang/front3q/attack/source/frame-03-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/attack/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-attack/native-frame-03-strike-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY HUMAN-ACCEPTED own native ZhugeLiang identity/style/camera/native scale: fair warm face, large brown eyes/thin brows, small upturned eight-character moustache/SHORT pointed goatee, slate-blue jade/gold scholar cloth cap/two right-flowing cloud tails, pale-blue ivory celadon-gold long robe/jade belt/ivory tassel, separate slate-blue cloud shoes; ONE blue-white layered FEATHER FAN in anatomical right hand VIEWER-LEFT by brown/gold handle and jade/gold collar, anatomical left hand viewer-right EMPTY near waist. Exact Daoist Q painting/soft light/festive palette
+
+## animations/classic-sanguo-zhugeliang/front3q/attack/source/frame-04-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/attack/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-attack/native-frame-04-followthrough-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY HUMAN-ACCEPTED own native ZhugeLiang identity/style/camera/native scale: fair warm face, large brown eyes/thin brows, small upturned eight-character moustache/SHORT pointed goatee, slate-blue jade/gold scholar cloth cap/two right-flowing cloud tails, pale-blue ivory celadon-gold long robe/jade belt/ivory tassel, separate slate-blue cloud shoes; ONE blue-white layered FEATHER FAN in anatomical right hand VIEWER-LEFT by brown/gold handle and jade/gold collar, anatomical left hand viewer-right EMPTY near waist. Exact Daoist Q painting/soft light/festive palette
+
+## animations/classic-sanguo-zhugeliang/front3q/attack/source/frame-05-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/attack/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-attack/native-frame-05-retract-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY HUMAN-ACCEPTED own native ZhugeLiang identity/style/camera/native scale: fair warm face, large brown eyes/thin brows, small upturned eight-character moustache/SHORT pointed goatee, slate-blue jade/gold scholar cloth cap/two right-flowing cloud tails, pale-blue ivory celadon-gold long robe/jade belt/ivory tassel, separate slate-blue cloud shoes; ONE blue-white layered FEATHER FAN in anatomical right hand VIEWER-LEFT by brown/gold handle and jade/gold collar, anatomical left hand viewer-right EMPTY near waist. Exact Daoist Q painting/soft light/festive palette
+
+## animations/classic-sanguo-zhugeliang/front3q/attack/source/frame-06-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/attack/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-attack/native-frame-06-recover-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY HUMAN-ACCEPTED own native ZhugeLiang identity/style/camera/native scale: fair warm face, large brown eyes/thin brows, small upturned eight-character moustache/SHORT pointed goatee, slate-blue jade/gold scholar cloth cap/two right-flowing cloud tails, pale-blue ivory celadon-gold long robe/jade belt/ivory tassel, separate slate-blue cloud shoes; ONE blue-white layered FEATHER FAN in anatomical right hand VIEWER-LEFT by brown/gold handle and jade/gold collar, anatomical left hand viewer-right EMPTY near waist. Exact Daoist Q painting/soft light/festive palette
+
+## animations/classic-sanguo-zhugeliang/front3q/enter/source/frame-01-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/enter/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-enter/native-frame-01-gather-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY user-accepted ZhugeLiang native identity, gentle fair face/short moustache and goatee/slate-blue gold-jade scholar cap and tails/pale-blue ivory celadon-gold wide robe/jade belt ivory tassel/two blue gold-rim shoes; anatomical RIGHT hand viewer-left holds exactly one white/pale-blue feather fan with dark-brown short handle gold-jade collar and gold end; EMPTY anatomical LEFT hand viewer-right. Exact camera/native scale/soft painted material.
+
+## animations/classic-sanguo-zhugeliang/front3q/enter/source/frame-02-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/enter/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-enter/native-frame-02-step-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY user-accepted ZhugeLiang native identity, gentle fair face/short moustache and goatee/slate-blue gold-jade scholar cap and tails/pale-blue ivory celadon-gold wide robe/jade belt ivory tassel/two blue gold-rim shoes; anatomical RIGHT hand viewer-left holds exactly one white/pale-blue feather fan with dark-brown short handle gold-jade collar and gold end; EMPTY anatomical LEFT hand viewer-right. Exact camera/native scale/soft painted material.
+
+## animations/classic-sanguo-zhugeliang/front3q/enter/source/frame-03-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/enter/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-enter/native-frame-03-present-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY user-accepted ZhugeLiang native identity, gentle fair face/short moustache and goatee/slate-blue gold-jade scholar cap and tails/pale-blue ivory celadon-gold wide robe/jade belt ivory tassel/two blue gold-rim shoes; anatomical RIGHT hand viewer-left holds exactly one white/pale-blue feather fan with dark-brown short handle gold-jade collar and gold end; EMPTY anatomical LEFT hand viewer-right. Exact camera/native scale/soft painted material.
+
+## animations/classic-sanguo-zhugeliang/front3q/enter/source/frame-04-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/enter/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-enter/native-frame-04-reveal-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY user-accepted ZhugeLiang native identity, gentle fair face/short moustache and goatee/slate-blue gold-jade scholar cap and tails/pale-blue ivory celadon-gold wide robe/jade belt ivory tassel/two blue gold-rim shoes; anatomical RIGHT hand viewer-left holds exactly one white/pale-blue feather fan with dark-brown short handle gold-jade collar and gold end; EMPTY anatomical LEFT hand viewer-right. Exact camera/native scale/soft painted material.
+
+## animations/classic-sanguo-zhugeliang/front3q/enter/source/frame-05-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/enter/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-enter/native-frame-05-recover-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY user-accepted ZhugeLiang native identity, gentle fair face/short moustache and goatee/slate-blue gold-jade scholar cap and tails/pale-blue ivory celadon-gold wide robe/jade belt ivory tassel/two blue gold-rim shoes; anatomical RIGHT hand viewer-left holds exactly one white/pale-blue feather fan with dark-brown short handle gold-jade collar and gold end; EMPTY anatomical LEFT hand viewer-right. Exact camera/native scale/soft painted material.
+
+## animations/classic-sanguo-zhugeliang/front3q/enter/source/frame-06-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/enter/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-enter/native-frame-06-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY user-accepted ZhugeLiang native identity, gentle fair face/short moustache and goatee/slate-blue gold-jade scholar cap and tails/pale-blue ivory celadon-gold wide robe/jade belt ivory tassel/two blue gold-rim shoes; anatomical RIGHT hand viewer-left holds exactly one white/pale-blue feather fan with dark-brown short handle gold-jade collar and gold end; EMPTY anatomical LEFT hand viewer-right. Exact camera/native scale/soft painted material.
+
+## animations/classic-sanguo-zhugeliang/front3q/exit/source/frame-01-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/exit/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-exit/native-frame-01-lower-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY user-accepted ZhugeLiang native identity, gentle fair face/short moustache and goatee/slate-blue gold-jade scholar cap and tails/pale-blue ivory celadon-gold wide robe/jade belt ivory tassel/two blue gold-rim shoes; anatomical RIGHT hand viewer-left holds exactly one white/pale-blue feather fan with dark-brown short handle gold-jade collar and gold end; EMPTY anatomical LEFT hand viewer-right. Exact camera/native scale/soft painted material.
+
+## animations/classic-sanguo-zhugeliang/front3q/exit/source/frame-02-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/exit/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-exit/native-frame-02-prepare-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY user-accepted ZhugeLiang native identity, gentle fair face/short moustache and goatee/slate-blue gold-jade scholar cap and tails/pale-blue ivory celadon-gold wide robe/jade belt ivory tassel/two blue gold-rim shoes; anatomical RIGHT hand viewer-left holds exactly one white/pale-blue feather fan with dark-brown short handle gold-jade collar and gold end; EMPTY anatomical LEFT hand viewer-right. Exact camera/native scale/soft painted material.
+
+## animations/classic-sanguo-zhugeliang/front3q/exit/source/frame-03-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/exit/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-exit/native-frame-03-sidestep-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY user-accepted ZhugeLiang native identity, gentle fair face/short moustache and goatee/slate-blue gold-jade scholar cap and tails/pale-blue ivory celadon-gold wide robe/jade belt ivory tassel/two blue gold-rim shoes; anatomical RIGHT hand viewer-left holds exactly one white/pale-blue feather fan with dark-brown short handle gold-jade collar and gold end; EMPTY anatomical LEFT hand viewer-right. Exact camera/native scale/soft painted material.
+
+## animations/classic-sanguo-zhugeliang/front3q/exit/source/frame-04-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/exit/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-exit/native-frame-04-farewell-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY user-accepted ZhugeLiang native identity, gentle fair face/short moustache and goatee/slate-blue gold-jade scholar cap and tails/pale-blue ivory celadon-gold wide robe/jade belt ivory tassel/two blue gold-rim shoes; anatomical RIGHT hand viewer-left holds exactly one white/pale-blue feather fan with dark-brown short handle gold-jade collar and gold end; EMPTY anatomical LEFT hand viewer-right. Exact camera/native scale/soft painted material.
+
+## animations/classic-sanguo-zhugeliang/front3q/exit/source/frame-05-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/exit/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-exit/native-frame-05-collect-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY user-accepted ZhugeLiang native identity, gentle fair face/short moustache and goatee/slate-blue gold-jade scholar cap and tails/pale-blue ivory celadon-gold wide robe/jade belt ivory tassel/two blue gold-rim shoes; anatomical RIGHT hand viewer-left holds exactly one white/pale-blue feather fan with dark-brown short handle gold-jade collar and gold end; EMPTY anatomical LEFT hand viewer-right. Exact camera/native scale/soft painted material.
+
+## animations/classic-sanguo-zhugeliang/front3q/exit/source/frame-06-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/exit/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-exit/native-frame-06-settle-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY user-accepted ZhugeLiang native identity, gentle fair face/short moustache and goatee/slate-blue gold-jade scholar cap and tails/pale-blue ivory celadon-gold wide robe/jade belt ivory tassel/two blue gold-rim shoes; anatomical RIGHT hand viewer-left holds exactly one white/pale-blue feather fan with dark-brown short handle gold-jade collar and gold end; EMPTY anatomical LEFT hand viewer-right. Exact camera/native scale/soft painted material.
+
+## animations/classic-sanguo-zhugeliang/front3q/hurt/source/frame-01-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/hurt/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-hurt/native-frame-01-impact-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY user-accepted ZhugeLiang native identity, gentle fair face/short moustache and goatee/slate-blue gold-jade scholar cap and tails/pale-blue ivory celadon-gold wide robe/jade belt ivory tassel/two blue gold-rim shoes; anatomical RIGHT hand viewer-left holds exactly one white/pale-blue feather fan with dark-brown short handle gold-jade collar and gold end; EMPTY anatomical LEFT hand viewer-right. Exact camera/native scale/soft painted material.
+
+## animations/classic-sanguo-zhugeliang/front3q/hurt/source/frame-02-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/hurt/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-hurt/native-frame-02-recoil-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY user-accepted ZhugeLiang native identity, gentle fair face/short moustache and goatee/slate-blue gold-jade scholar cap and tails/pale-blue ivory celadon-gold wide robe/jade belt ivory tassel/two blue gold-rim shoes; anatomical RIGHT hand viewer-left holds exactly one white/pale-blue feather fan with dark-brown short handle gold-jade collar and gold end; EMPTY anatomical LEFT hand viewer-right. Exact camera/native scale/soft painted material.
+
+## animations/classic-sanguo-zhugeliang/front3q/hurt/source/frame-03-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/hurt/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-hurt/native-frame-03-ease-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY user-accepted ZhugeLiang native identity, gentle fair face/short moustache and goatee/slate-blue gold-jade scholar cap and tails/pale-blue ivory celadon-gold wide robe/jade belt ivory tassel/two blue gold-rim shoes; anatomical RIGHT hand viewer-left holds exactly one white/pale-blue feather fan with dark-brown short handle gold-jade collar and gold end; EMPTY anatomical LEFT hand viewer-right. Exact camera/native scale/soft painted material.
+
+## animations/classic-sanguo-zhugeliang/front3q/hurt/source/frame-04-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/hurt/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-hurt/native-frame-04-recover-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY user-accepted ZhugeLiang native identity, gentle fair face/short moustache and goatee/slate-blue gold-jade scholar cap and tails/pale-blue ivory celadon-gold wide robe/jade belt ivory tassel/two blue gold-rim shoes; anatomical RIGHT hand viewer-left holds exactly one white/pale-blue feather fan with dark-brown short handle gold-jade collar and gold end; EMPTY anatomical LEFT hand viewer-right. Exact camera/native scale/soft painted material.
+
+## animations/classic-sanguo-zhugeliang/front3q/idle/source/frame-01-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/idle/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-idle/native-frame-01-rest-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY user-accepted ZhugeLiang native identity, gentle fair face/short moustache and goatee/slate-blue gold-jade scholar cap and tails/pale-blue ivory celadon-gold wide robe/jade belt ivory tassel/two blue gold-rim shoes; anatomical RIGHT hand viewer-left holds exactly one white/pale-blue feather fan with dark-brown short handle gold-jade collar and gold end; EMPTY anatomical LEFT hand viewer-right. Exact camera/native scale/soft painted material.
+
+## animations/classic-sanguo-zhugeliang/front3q/idle/source/frame-02-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/idle/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-idle/native-frame-02-inhale-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY user-accepted ZhugeLiang native identity, gentle fair face/short moustache and goatee/slate-blue gold-jade scholar cap and tails/pale-blue ivory celadon-gold wide robe/jade belt ivory tassel/two blue gold-rim shoes; anatomical RIGHT hand viewer-left holds exactly one white/pale-blue feather fan with dark-brown short handle gold-jade collar and gold end; EMPTY anatomical LEFT hand viewer-right. Exact camera/native scale/soft painted material.
+
+## animations/classic-sanguo-zhugeliang/front3q/idle/source/frame-03-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/idle/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-idle/native-frame-03-blink-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY user-accepted ZhugeLiang native identity, gentle fair face/short moustache and goatee/slate-blue gold-jade scholar cap and tails/pale-blue ivory celadon-gold wide robe/jade belt ivory tassel/two blue gold-rim shoes; anatomical RIGHT hand viewer-left holds exactly one white/pale-blue feather fan with dark-brown short handle gold-jade collar and gold end; EMPTY anatomical LEFT hand viewer-right. Exact camera/native scale/soft painted material.
+
+## animations/classic-sanguo-zhugeliang/front3q/idle/source/frame-04-v1.png
+
+来源：`animations/classic-sanguo-zhugeliang/front3q/idle/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/zhugeliang-idle/native-frame-04-exhale-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY user-accepted ZhugeLiang native identity, gentle fair face/short moustache and goatee/slate-blue gold-jade scholar cap and tails/pale-blue ivory celadon-gold wide robe/jade belt ivory tassel/two blue gold-rim shoes; anatomical RIGHT hand viewer-left holds exactly one white/pale-blue feather fan with dark-brown short handle gold-jade collar and gold end; EMPTY anatomical LEFT hand viewer-right. Exact camera/native scale/soft painted material.
 
 ## animations/collectible-f01-minion-01/front3q/attack/source/frame-01-v1.png
 

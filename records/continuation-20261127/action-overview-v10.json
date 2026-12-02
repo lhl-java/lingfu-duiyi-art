@@ -1,0 +1,1114 @@
+{
+  "recordedAt": "2026-12-02T01:37:56.143740+00:00",
+  "page": "previews/continuation-20261127/action-overview-v10.html",
+  "pageSha256": "4bfd113bfcf30e3dd7b81ffdfff171ff0ab01db5dbe4674f9eaac027e8de0957",
+  "actions": [
+    {
+      "id": "anim-classic-sanguo-guanyu-portrait-enter",
+      "entityId": "classic-sanguo-guanyu",
+      "entityName": "关羽",
+      "actionId": "enter",
+      "name": "关羽出场",
+      "category": "character-action",
+      "manifest": "delivery/animations/classic-sanguo-guanyu/front3q/enter/animation.json",
+      "animation": "delivery/animations/classic-sanguo-guanyu/front3q/enter/animation.json",
+      "animationSha256": "829d2b699808c162cbb23663336ac7c8c7c6c09ea1cf42e3803a42de89c94ffc",
+      "file": "delivery/animations/classic-sanguo-guanyu/front3q/enter/atlas.png",
+      "sha256": "9587cafbac23d2b6161dd8c46eb23d0ef0ed3ba540c4eb828e67ed7c7c947844",
+      "qaRecord": "qa/continuation-20261127/guanyu-enter-candidate.json",
+      "contactSheet": "delivery/animations/classic-sanguo-guanyu/front3q/enter/previews/contact-light-dark.png",
+      "playbackPreview": "delivery/animations/classic-sanguo-guanyu/front3q/enter/previews/enter-light-512.gif",
+      "previews": [
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/enter/atlas.png",
+          "sha256": "9587cafbac23d2b6161dd8c46eb23d0ef0ed3ba540c4eb828e67ed7c7c947844"
+        },
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/enter/previews/enter-light-512.gif",
+          "sha256": "464bbfb792167a27f38c90a862f28dd00a2c10732255ba0f98b9ee8ae192992d"
+        },
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/enter/previews/enter-light-128.gif",
+          "sha256": "1f0c931c2301b1d153a7454e3bc91d4cf481a9619d254d2c2eee0db0f3732701"
+        },
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/enter/previews/enter-dark-512.gif",
+          "sha256": "2d59a719f39401f19ac5fc5d8b3917415522b25dfd4536cce65c5fc8446d3c0d"
+        },
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/enter/previews/enter-dark-128.gif",
+          "sha256": "0fb852c59533e3617e23fd1c5dabfe93522ea86c9ef66701feea0de083364333"
+        },
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/enter/previews/contact-light-dark.png",
+          "sha256": "a00265c524bbd59f1e7466a0a7f587ada1ed2637a815533e2b0f1ea0f4902662"
+        },
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/enter/previews/contact-128-light-dark.png",
+          "sha256": "7ee636edba43e99e6ebf9be4f0c697df50939d2a66f1783a519f5538bbcac437"
+        },
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/enter/previews/index.html",
+          "sha256": "8b8719c48956e8cefa99d5db6addde2e016758b7b998886a0c1ec86e7f13e777"
+        }
+      ],
+      "referenceList": "records/continuation-20261127/guanyu-enter-reference-list.json",
+      "referenceListMarkdown": "records/continuation-20261127/guanyu-enter-reference-list.md",
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "events": [
+        {
+          "name": "custom:reveal",
+          "atMs": 240
+        }
+      ],
+      "loop": false,
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "actualModel": null,
+      "actualQuality": null,
+      "unityValidation": "not_started",
+      "warnings": [
+        {
+          "id": "entry_step_and_ground_support_continuity_pending",
+          "value": {
+            "observation": "Frame2 viewer-right boot moves inward while its knee/ankle turn; frame3 stance widens to both sides, then reveal returns near master. All changes are retained in native coordinates without fitting. Exact8px forward-only motion is not verified.",
+            "master": [
+              {
+                "side": "viewer-left-boot-excluding-pole",
+                "region": [
+                  350,
+                  1040,
+                  560,
+                  1240
+                ],
+                "soleBottomYExclusive": 1225,
+                "bottom7pxSupportXProxy": 431.0
+              },
+              {
+                "side": "viewer-right-boot",
+                "region": [
+                  650,
+                  1040,
+                  890,
+                  1240
+                ],
+                "soleBottomYExclusive": 1220,
+                "bottom7pxSupportXProxy": 793.0
+              }
+            ],
+            "frames": [
+              {
+                "frame": 1,
+                "feet": [
+                  {
+                    "side": "viewer-left-boot-excluding-pole",
+                    "region": [
+                      350,
+                      1040,
+                      560,
+                      1240
+                    ],
+                    "soleBottomYExclusive": 1225,
+                    "bottom7pxSupportXProxy": 429.0
+                  },
+                  {
+                    "side": "viewer-right-boot",
+                    "region": [
+                      650,
+                      1040,
+                      890,
+                      1240
+                    ],
+                    "soleBottomYExclusive": 1222,
+                    "bottom7pxSupportXProxy": 792.0
+                  }
+                ]
+              },
+              {
+                "frame": 2,
+                "feet": [
+                  {
+                    "side": "viewer-left-boot-excluding-pole",
+                    "region": [
+                      350,
+                      1040,
+                      560,
+                      1240
+                    ],
+                    "soleBottomYExclusive": 1224,
+                    "bottom7pxSupportXProxy": 431.0
+                  },
+                  {
+                    "side": "viewer-right-boot",
+                    "region": [
+                      650,
+                      1040,
+                      890,
+                      1240
+                    ],
+                    "soleBottomYExclusive": 1224,
+                    "bottom7pxSupportXProxy": 775.0
+                  }
+                ]
+              },
+              {
+                "frame": 3,
+                "feet": [
+                  {
+                    "side": "viewer-left-boot-excluding-pole",
+                    "region": [
+                      350,
+                      1040,
+                      560,
+                      1240
+                    ],
+                    "soleBottomYExclusive": 1227,
+                    "bottom7pxSupportXProxy": 412.5
+                  },
+                  {
+                    "side": "viewer-right-boot",
+                    "region": [
+                      650,
+                      1040,
+                      890,
+                      1240
+                    ],
+                    "soleBottomYExclusive": 1224,
+                    "bottom7pxSupportXProxy": 808.0
+                  }
+                ]
+              },
+              {
+                "frame": 4,
+                "feet": [
+                  {
+                    "side": "viewer-left-boot-excluding-pole",
+                    "region": [
+                      350,
+                      1040,
+                      560,
+                      1240
+                    ],
+                    "soleBottomYExclusive": 1225,
+                    "bottom7pxSupportXProxy": 429.0
+                  },
+                  {
+                    "side": "viewer-right-boot",
+                    "region": [
+                      650,
+                      1040,
+                      890,
+                      1240
+                    ],
+                    "soleBottomYExclusive": 1220,
+                    "bottom7pxSupportXProxy": 795.0
+                  }
+                ]
+              },
+              {
+                "frame": 5,
+                "feet": [
+                  {
+                    "side": "viewer-left-boot-excluding-pole",
+                    "region": [
+                      350,
+                      1040,
+                      560,
+                      1240
+                    ],
+                    "soleBottomYExclusive": 1224,
+                    "bottom7pxSupportXProxy": 431.0
+                  },
+                  {
+                    "side": "viewer-right-boot",
+                    "region": [
+                      650,
+                      1040,
+                      890,
+                      1240
+                    ],
+                    "soleBottomYExclusive": 1221,
+                    "bottom7pxSupportXProxy": 792.0
+                  }
+                ]
+              },
+              {
+                "frame": 6,
+                "feet": [
+                  {
+                    "side": "viewer-left-boot-excluding-pole",
+                    "region": [
+                      350,
+                      1040,
+                      560,
+                      1240
+                    ],
+                    "soleBottomYExclusive": 1226,
+                    "bottom7pxSupportXProxy": 430.5
+                  },
+                  {
+                    "side": "viewer-right-boot",
+                    "region": [
+                      650,
+                      1040,
+                      890,
+                      1240
+                    ],
+                    "soleBottomYExclusive": 1220,
+                    "bottom7pxSupportXProxy": 795.0
+                  }
+                ]
+              }
+            ]
+          },
+          "threshold": "Original-speed whole-action foot, weight-shift and anatomy review required. Fixed boot ROI contours are proxies, never root-registration instructions.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-01-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-02-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-03-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-04-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-05-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "head_beard_cap_tail_and_robe_volume_continuity_pending",
+          "value": {
+            "observation": "Gather lowers the face and narrows the cap-tail envelope; open/reveal phases broaden sleeves, beard and trailing cloth. Head, beard locks, cap folds, shoulder ornament and cloud patterns are independently redrawn. Neither static silhouettes nor fixed root metadata prove stable body volume.",
+            "silhouetteAlphaAbove8Areas": [
+              659964,
+              667705,
+              680178,
+              688142,
+              646631,
+              658613
+            ],
+            "visibleBBoxes": [
+              [
+                153,
+                32,
+                1045,
+                1225
+              ],
+              [
+                145,
+                31,
+                1111,
+                1224
+              ],
+              [
+                145,
+                28,
+                1115,
+                1227
+              ],
+              [
+                144,
+                31,
+                1148,
+                1225
+              ],
+              [
+                154,
+                31,
+                1087,
+                1224
+              ],
+              [
+                144,
+                32,
+                1100,
+                1226
+              ]
+            ]
+          },
+          "threshold": "Whole-action head/body/cloth/beard continuity and ready-to-idle transition remain unapproved.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-01-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-02-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-03-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-04-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-05-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "guandao_hand_and_rigid_prop_continuity_pending",
+          "value": "All six full native drawings retain one complete upright green/silver crescent guandao in anatomical right hand viewer-left and empty left hand viewer-right near belt. No extra arm, second weapon or cropped tip/finial seen. Grip fingers, dragon socket, curve, apparent shaft angle, tassel and opposite hand drawing vary.",
+          "threshold": "Original-speed hand anatomy and rigid-prop continuity remain pending; identity and completeness are static observations only.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-01-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-02-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-03-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-04-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-05-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "entry_reveal_and_recovery_rhythm_unvalidated",
+          "value": "Six frames80/80/80/120/100/100ms=560ms; reveal240 at frame4 start is an art cue. No external FX added. Static native inspection does not establish original-speed entrance/recovery rhythm or runtime event behavior.",
+          "threshold": "User complete-action original-speed review and Unity import/event/runtime checks remain pending.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-01-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-02-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-03-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-04-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-05-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 1,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-01-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 1,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              30,
+              1216,
+              1227
+            ],
+            "visibleMargins": [
+              153,
+              32,
+              209,
+              29
+            ],
+            "alpha1To8Pixels": 19273
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-01-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 2,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 2,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              29,
+              1208,
+              1228
+            ],
+            "visibleMargins": [
+              145,
+              31,
+              143,
+              30
+            ],
+            "alpha1To8Pixels": 22657
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 3,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-03-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 3,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              26,
+              1248,
+              1236
+            ],
+            "visibleMargins": [
+              145,
+              28,
+              139,
+              27
+            ],
+            "alpha1To8Pixels": 24415
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-03-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 4,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 5,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-05-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 5,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              22,
+              1240,
+              1246
+            ],
+            "visibleMargins": [
+              154,
+              31,
+              167,
+              30
+            ],
+            "alpha1To8Pixels": 28145
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-05-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 6,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 6,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              20,
+              1240,
+              1232
+            ],
+            "visibleMargins": [
+              144,
+              32,
+              154,
+              28
+            ],
+            "alpha1To8Pixels": 24622
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/enter/source/frame-06-v1.png"
+          ]
+        },
+        {
+          "id": "atlas_filtering_unverified",
+          "value": "4080x2720 untrimmed3x2 atlas,8px outer padding,16px gaps,no extrusion.",
+          "threshold": "Unity filtering/compression and runtime import remain not_started.",
+          "files": [
+            "delivery/animations/classic-sanguo-guanyu/front3q/enter/atlas.png"
+          ]
+        }
+      ],
+      "finalTechnicalVerification": "qa/continuation-20261127/guanyu-enter-final-verification.json",
+      "postPackageVisualObservation": "qa/continuation-20261127/guanyu-enter-post-package-visual-observation.json",
+      "unityValidatedActions": 0,
+      "batchDate": "20261127"
+    },
+    {
+      "id": "anim-classic-sanguo-guanyu-portrait-hurt",
+      "name": "关羽受击",
+      "entityId": "classic-sanguo-guanyu",
+      "entityName": "关羽",
+      "actionId": "hurt",
+      "category": "character-action",
+      "manifest": "delivery/animations/classic-sanguo-guanyu/front3q/hurt/animation.json",
+      "animation": "delivery/animations/classic-sanguo-guanyu/front3q/hurt/animation.json",
+      "animationSha256": "57a6ba51666e1b85b6ebaa1eb27081ee9a2346cd953b00e9cbfe40869056a6fc",
+      "file": "delivery/animations/classic-sanguo-guanyu/front3q/hurt/atlas.png",
+      "sha256": "a1c0a1b2e3084b98224a02844073e987581244e1984ea660b960261bebf8c2a6",
+      "qaRecord": "qa/continuation-20261127/guanyu-hurt-candidate.json",
+      "contactSheet": "delivery/animations/classic-sanguo-guanyu/front3q/hurt/previews/contact-light-dark.png",
+      "playbackPreview": "delivery/animations/classic-sanguo-guanyu/front3q/hurt/previews/hurt-light-512.gif",
+      "previews": [
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/hurt/atlas.png",
+          "sha256": "a1c0a1b2e3084b98224a02844073e987581244e1984ea660b960261bebf8c2a6"
+        },
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/hurt/previews/hurt-light-512.gif",
+          "sha256": "ab15dba05fa11ba57baff76323070e150ee233d471fed860b4ad2bc052abcda7"
+        },
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/hurt/previews/hurt-light-128.gif",
+          "sha256": "24c21153c771ce305f6ac565a17bb9a89b6e05031d97ad6921f9e8413ede2176"
+        },
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/hurt/previews/hurt-dark-512.gif",
+          "sha256": "4ad681e1c1ed76bc0131665799f15c45c4671b2ed3493ace860a64fba89d8cd6"
+        },
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/hurt/previews/hurt-dark-128.gif",
+          "sha256": "b575ae3d87579c5dcada575bc8be3c11d9596b71831cae6c6375c9c7d0c12c94"
+        },
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/hurt/previews/contact-light-dark.png",
+          "sha256": "9e62ed101297bf34377e38dc22f975e2ab4b4448f39c2fa50b2a77c0f0b16c61"
+        },
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/hurt/previews/contact-128-light-dark.png",
+          "sha256": "f45f27f21e2aefbc352367bde36c7301b94dd710c7302bd36b90f6bf0484f619"
+        },
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/hurt/previews/index.html",
+          "sha256": "18bd95880a43b8568fba1ee5d36a8d84faeccc4052387cab7a156ad7ef111905"
+        }
+      ],
+      "referenceList": "records/continuation-20261127/guanyu-hurt-reference-list.json",
+      "referenceListMarkdown": "records/continuation-20261127/guanyu-hurt-reference-list.md",
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "events": [
+        {
+          "name": "custom:recoil",
+          "atMs": 160
+        }
+      ],
+      "loop": false,
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "actualModel": null,
+      "actualQuality": null,
+      "unityValidation": "not_started",
+      "warnings": [
+        {
+          "id": "viewer_left_boot_support_variation",
+          "value": {
+            "xProxyRangeNativePx": [
+              425.0,
+              432.0
+            ],
+            "xSpanNativePx": 7.0,
+            "soleBottomYExclusiveRangeNativePx": [
+              1225,
+              1225
+            ],
+            "ySpanNativePx": 0,
+            "masterXProxy": 431.0,
+            "masterSoleBottomYExclusive": 1225,
+            "perFrameXProxy": [
+              430.0,
+              425.0,
+              432.0,
+              431.5
+            ],
+            "perFrameSoleBottomYExclusive": [
+              1225,
+              1225,
+              1225,
+              1225
+            ]
+          },
+          "threshold": "Grounded support should remain visually stable. Fixed-ROI bottom7px contour proxy is not whole-foot tracking; no per-frame alignment was applied. Original-speed user review remains pending.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-03-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "viewer_right_boot_support_variation",
+          "value": {
+            "xProxyRangeNativePx": [
+              789.5,
+              795.0
+            ],
+            "xSpanNativePx": 5.5,
+            "soleBottomYExclusiveRangeNativePx": [
+              1217,
+              1222
+            ],
+            "ySpanNativePx": 5,
+            "masterXProxy": 793.0,
+            "masterSoleBottomYExclusive": 1220,
+            "perFrameXProxy": [
+              793.0,
+              789.5,
+              795.0,
+              792.0
+            ],
+            "perFrameSoleBottomYExclusive": [
+              1220,
+              1217,
+              1220,
+              1222
+            ]
+          },
+          "threshold": "Grounded support should remain visually stable. Fixed-ROI bottom7px contour proxy is not whole-foot tracking; no per-frame alignment was applied. Original-speed user review remains pending.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-03-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "hurt_recoil_pose_direction_pending",
+          "value": "Frame2 has compressed shoulders/knees, squeezed eyes and upward-curled beard. It reads primarily as hunch/crouch; backward upper-torso articulation is not confirmed.",
+          "threshold": "User whole-action pose-direction and volume approval required. Any needed correction must redraw source anatomy rather than move the sprite.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-03-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "hurt_identity_weapon_cloth_continuity_pending",
+          "value": "Cap folds/tail envelope, face/head/shoulder volume, beard curls, empty-hand fingers, guandao dragon socket highlights and embroidered details vary across the four drawings. Ownership remains unchanged.",
+          "threshold": "Complete-action identity, hands, rigid guandao and costume review required.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-03-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "hurt_soften_recovery_rhythm_pending",
+          "value": "Frame3 already has near-ready open-eyed slight smile.70/90/100/140ms recovery andcustom:recoil160ms cue are not user-approved or Unity-tested.",
+          "threshold": "Original-speed user approval and Unity event/runtime validation remain required.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-03-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 1,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 2,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 2,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              15,
+              1238,
+              1246
+            ],
+            "visibleMargins": [
+              145,
+              26,
+              115,
+              29
+            ],
+            "alpha1To8Pixels": 30957
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; delivery uniformly clears only alpha<=8; native retained.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 3,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-03-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 4,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "atlas_filtering_unverified",
+          "value": "2720x2720 untrimmed2x2 atlas,8px outer padding,16px gaps,no extrusion.",
+          "threshold": "Unity filtering/compression and runtime import remain not_started.",
+          "files": [
+            "delivery/animations/classic-sanguo-guanyu/front3q/hurt/atlas.png"
+          ]
+        }
+      ],
+      "batchDate": "20261127"
+    },
+    {
+      "id": "anim-classic-sanguo-guanyu-portrait-idle",
+      "name": "关羽待机",
+      "entityId": "classic-sanguo-guanyu",
+      "entityName": "关羽",
+      "actionId": "idle",
+      "category": "character-action",
+      "manifest": "delivery/animations/classic-sanguo-guanyu/front3q/idle/animation.json",
+      "animation": "delivery/animations/classic-sanguo-guanyu/front3q/idle/animation.json",
+      "animationSha256": "4fd1168f0667e4aa74fba1fead84675ed59acbde20579934473e5e550bff8e71",
+      "file": "delivery/animations/classic-sanguo-guanyu/front3q/idle/atlas.png",
+      "sha256": "aa7020b24bd68b68694fb9749b3e95a94dcba8568ba174537e3e690a8f598a45",
+      "qaRecord": "qa/continuation-20261127/guanyu-idle-candidate.json",
+      "contactSheet": "delivery/animations/classic-sanguo-guanyu/front3q/idle/previews/contact-light-dark.png",
+      "playbackPreview": "delivery/animations/classic-sanguo-guanyu/front3q/idle/previews/idle-light-512.gif",
+      "previews": [
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/idle/atlas.png",
+          "sha256": "aa7020b24bd68b68694fb9749b3e95a94dcba8568ba174537e3e690a8f598a45"
+        },
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/idle/previews/idle-light-512.gif",
+          "sha256": "f3f10b6b9c9043f085001add5852be732d4fe2c338ac6dc104f735c796d54305"
+        },
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/idle/previews/idle-light-128.gif",
+          "sha256": "50924ee0b871b50c2d6f62b7b53fd081c6b315f8393f83e19b727d1e2789a2b8"
+        },
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/idle/previews/idle-dark-512.gif",
+          "sha256": "fc3fb46e822d5c8970411aa9c954c01a67b4a1b6a5d3e5c1ce1b1db757cd466c"
+        },
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/idle/previews/idle-dark-128.gif",
+          "sha256": "75e4b1382ba8fa5bc6dd7e7db188752496201a560f6f3345d94458e6ba3e383e"
+        },
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/idle/previews/contact-light-dark.png",
+          "sha256": "14978c1f9d711a03616b4e5fae40d5a1dc6f8aedb35995cf9d43b56c5b64e51f"
+        },
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/idle/previews/contact-128-light-dark.png",
+          "sha256": "3ebfe4c9342a23eb1a66e42ac6f23c315c098954411fa273918fc72bd93633f9"
+        },
+        {
+          "file": "delivery/animations/classic-sanguo-guanyu/front3q/idle/previews/index.html",
+          "sha256": "585b738fa57c5551949a16e13c8a5a3b9f4350667c3e8e7dd0a59f37d3ea340c"
+        }
+      ],
+      "referenceList": "records/continuation-20261127/guanyu-idle-reference-list.json",
+      "referenceListMarkdown": "records/continuation-20261127/guanyu-idle-reference-list.md",
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "events": [],
+      "loop": true,
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "actualModel": null,
+      "actualQuality": null,
+      "unityValidation": "not_started",
+      "warnings": [
+        {
+          "id": "viewer_left_boot_support_variation",
+          "value": {
+            "xProxyRangeNativePx": [
+              430.5,
+              431.0
+            ],
+            "xSpanNativePx": 0.5,
+            "soleBottomYExclusiveRangeNativePx": [
+              1225,
+              1227
+            ],
+            "ySpanNativePx": 2,
+            "masterXProxy": 431.0,
+            "masterSoleBottomYExclusive": 1225,
+            "perFrameXProxy": [
+              430.5,
+              431.0,
+              431.0,
+              431.0
+            ],
+            "perFrameSoleBottomYExclusive": [
+              1225,
+              1225,
+              1227,
+              1226
+            ]
+          },
+          "threshold": "Grounded support should remain visually stable. Fixed-ROI bottom7px contour proxy is not whole-foot tracking; no per-frame alignment was applied. Original-speed user review remains pending.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/idle/source/frame-01-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/idle/source/frame-02-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/idle/source/frame-03-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/idle/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "viewer_right_boot_support_variation",
+          "value": {
+            "xProxyRangeNativePx": [
+              793.5,
+              794.0
+            ],
+            "xSpanNativePx": 0.5,
+            "soleBottomYExclusiveRangeNativePx": [
+              1219,
+              1220
+            ],
+            "ySpanNativePx": 1,
+            "masterXProxy": 793.0,
+            "masterSoleBottomYExclusive": 1220,
+            "perFrameXProxy": [
+              794.0,
+              793.5,
+              794.0,
+              793.5
+            ],
+            "perFrameSoleBottomYExclusive": [
+              1220,
+              1219,
+              1220,
+              1220
+            ]
+          },
+          "threshold": "Grounded support should remain visually stable. Fixed-ROI bottom7px contour proxy is not whole-foot tracking; no per-frame alignment was applied. Original-speed user review remains pending.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/idle/source/frame-01-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/idle/source/frame-02-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/idle/source/frame-03-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/idle/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "idle_painted_identity_prop_continuity_pending",
+          "value": "Subtle head/shoulder volume, beard/cap-tail curves, gold cloud motifs, belt/weapon tassels and guandao socket highlights change between native poses.",
+          "threshold": "User must judge complete-action identity, rigid weapon and painted-detail stability at original speed.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/idle/source/frame-01-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/idle/source/frame-02-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/idle/source/frame-03-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/idle/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "idle_blink_forward_loop_pending",
+          "value": "Frame3 closes both eyes and frame4 reopens. Forward4->1 seam and500/420/180/500ms rhythm remain unapproved.",
+          "threshold": "Whole-action original-speed approval required; no automatic anatomy/seam acceptance.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/idle/source/frame-01-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/idle/source/frame-02-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/idle/source/frame-03-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/idle/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 1,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/idle/source/frame-01-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 2,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/idle/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 2,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              9,
+              1218,
+              1230
+            ],
+            "visibleMargins": [
+              150,
+              32,
+              154,
+              29
+            ],
+            "alpha1To8Pixels": 27427
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; delivery uniformly clears only alpha<=8; native retained.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/idle/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 3,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/idle/source/frame-03-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 3,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              4,
+              1238,
+              1254
+            ],
+            "visibleMargins": [
+              142,
+              32,
+              158,
+              27
+            ],
+            "alpha1To8Pixels": 35702
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; delivery uniformly clears only alpha<=8; native retained.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/idle/source/frame-03-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 4,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/idle/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 4,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              17,
+              1238,
+              1254
+            ],
+            "visibleMargins": [
+              155,
+              31,
+              150,
+              28
+            ],
+            "alpha1To8Pixels": 47262
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; delivery uniformly clears only alpha<=8; native retained.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/idle/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "atlas_filtering_unverified",
+          "value": "2720x2720 untrimmed2x2 atlas,8px outer padding,16px gaps,no extrusion.",
+          "threshold": "Unity filtering/compression and runtime import remain not_started.",
+          "files": [
+            "delivery/animations/classic-sanguo-guanyu/front3q/idle/atlas.png"
+          ]
+        }
+      ],
+      "batchDate": "20261127"
+    }
+  ],
+  "count": 3,
+  "excludedEarlierReviewRecords": [
+    "records/continuation-20261127/action-overview-v8.json",
+    "records/continuation-20261127/action-overview-v9.json"
+  ],
+  "excludedEarlierPendingIds": [
+    "anim-collectible-f01-minion-01-portrait-exit",
+    "anim-collectible-f01-minion-03-portrait-attack",
+    "anim-collectible-f01-minion-03-portrait-enter",
+    "anim-collectible-f01-minion-03-portrait-exit",
+    "anim-collectible-f01-minion-03-portrait-hurt",
+    "anim-collectible-f01-minion-03-portrait-idle",
+    "anim-collectible-f01-minion-04-portrait-attack",
+    "anim-collectible-f01-minion-04-portrait-enter",
+    "anim-collectible-f01-minion-04-portrait-exit",
+    "anim-collectible-f01-minion-04-portrait-hurt",
+    "anim-collectible-f01-minion-04-portrait-idle"
+  ],
+  "userReviewStatus": "pending",
+  "scope": "Only these complete character-motion packages, no board/UI/Unity acceptance.",
+  "allGameArtComplete": false
+}
