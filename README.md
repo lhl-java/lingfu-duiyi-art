@@ -1,12 +1,12 @@
 # 灵符对弈 · 独立美术制作
 
-**整款游戏美术尚未完成，Unity 尚未验证。** 当前记录截点：2026-11-30T10:00:49-05:00（America/New_York）。
+**整款游戏美术尚未完成，Unity 尚未验证。** 当前记录截点：2026-12-01T22:04:35-05:00（America/New_York）。
 
 唯一制作仓库：`E:/work/lingfu-duiyi-art`。当前分支 `main`；成果远端 [lhl-java/lingfu-duiyi-art](https://github.com/lhl-java/lingfu-duiyi-art)（public），`origin` 已配置为 `https://github.com/lhl-java/lingfu-duiyi-art.git`。用户已授权在本仓库正常 commit、push 及补全 pull；保存在制稿、部分验收成果和必要来源证据，与整款美术验收分别记录。发布范围见 [发布约定](docs/PUBLICATION_STATUS.json)，文件清单见 [PUBLICATION_MANIFEST.json](PUBLICATION_MANIFEST.json)。实际提交与 push 结果以具体保存回执为准。
 
 正式名“灵符对弈”，英文 Talisman Duel，稳定标识 `lingfu-duiyi`。功能源码与参照客户端尚未核验，首发范围按已记录的原创双人构筑卡牌设计假设推进；见 [内容合同](config/content-scope.json)、[玩法研究](docs/gameplay-research.md) 与 [命名依据](docs/naming.md)。
 
-资源总表 487 行、763 个用途变体；已验收 433 行、657 个用途变体。卡图 121/121，母图 90/90，动作 30/456，特效 30/30，完整棋盘 0/6。UI 布局通过 248 状态，既有静态美术通过 181/248 状态；春节组合已通过 8/248 状态，其他状态另行验收。
+资源总表 496 行、772 个用途变体；已验收 433 行、657 个用途变体。卡图 121/121，母图 90/90，动作 30/456，特效 30/30，完整棋盘 0/6。UI 布局通过 248 状态，既有静态美术通过 181/248 状态；春节组合已通过 8/248 状态，其他状态另行验收。
 
 ## 当前批次候选
 
@@ -19,7 +19,7 @@
 
 本批使用宿主内置 `image_gen.imagegen`，实际 model/quality 未披露，逐图记录为未知/null。原生像素、透明补边和任何加工分别记录；角色母图不计为动作完成。
 
-角色动作待审记录：11 项；仅在实际文件和JSON引用存在时列入审核页，部分帧或静图不算整项完成。
+角色动作待审记录：26 项；仅在实际文件和JSON引用存在时列入审核页，部分帧或静图不算整项完成。
 
 特效待审记录：0 项；仅在实际文件和JSON引用存在时列入审核页，部分帧或静图不算整项完成。
 
@@ -37,7 +37,7 @@
 
 ## 接续与边界
 
-- 角色母图仍有 0 张未验收；透明半身肖像还有 0 个用途变体未验收。
+- 角色母图仍有 0 张未验收；透明半身肖像还有 9 个用途变体未验收。
 - 角色动作仍有 426 段未验收，按独立绘制关键姿势、固定画布、时序与实际速度播放合同推进。
 - 透明序列特效仍有 0 项未验收，其中 0 项已有待审记录；完整棋盘仍为 0/6，背景、桌面、前景及交互物件按层验收。
 - UI 仍有 67 个静态状态未验收，含专用场景、教学节点物件、牌包等依赖；候选不计完成。
@@ -100,14 +100,6 @@
 <!-- spring-festival-elements:end -->
 
 
-## 春节主题全状态核对
-
-用户已要求全部界面、控件和状态继续采用道家Q版春节风格；人物保留身份与标志性道具并统一道家Q版。既有美术验收保留，新增春节统一层需要实际参考、整屏适配和全状态视觉验收，不能从旧版通过自动推定。[春节UI制作与验收计划](docs/spring-ui-theme-production.md) · [逐状态基图和制作门槛](records/continuation-20261127/spring-ui-theme-plan-v1.json)。
-
-已出248份1920图层清单与248张实际960预览；8张原样例仅在1920RGBA像素完全一致后复用原通过证据，其他状态仍以当前人工验收索引为准。[全部53系统／248状态春节预览](previews/continuation-20261127/spring-ui-all-states-v1/index.html) · [逐状态实际参考](records/continuation-20261127/spring-ui-all-states-v1/references-v1.md)。
-
-33族／81控件状态的既有图像保留，已准备春节语境下的明暗同族对照；当前已通过0/81状态，其余等待适配审核。这不是81次新绘画。[控件81状态对照](previews/continuation-20261127/spring-control-states-v1/index.html)。
-
 <!-- multiplatform-targets:start -->
 ## 全主流热门平台支持目标与 Unity 跨端规范
 
@@ -130,6 +122,7 @@
    - 登录、账号票据、好友邀请、支付、广告、云存档与上报统一收口至 `IPlatformService` 适配层，核心玩法与联机同步逻辑零平台耦合。
 <!-- multiplatform-targets:end -->
 
+
 <!-- fair-monetization-design:start -->
 ## 游戏体验红线与良心商业化方案（不肝、不氪、不像上班、随时玩）
 
@@ -147,6 +140,7 @@
 - **多人联机社交裂变**：联机房内一人拥有春节招财道场主题/队伍共鸣特效皮肤即可全队共享视觉氛围，并支持好友开黑拼团或外观赠礼，不破坏战力公平。
 <!-- fair-monetization-design:end -->
 
+
 <!-- fullstack-dev-workflow:start -->
 ## 全栈工程架构、AI 作图与换机无缝接续规范
 
@@ -161,3 +155,14 @@
    - 每完成一个独立功能、修复、图片产出或文档交付并验证后，立即正常 `git commit` + `git push`（先推子模块及 Git LFS 实图，再更新并推主控仓指针；禁止强推）。
    - 仓内一律使用相对路径并随仓维护进度、依赖说明与 `.generation.json` 回执，确保换新电脑 `git clone --recurse-submodules` 后可直接继续开发。
 <!-- fullstack-dev-workflow:end -->
+
+
+## 春节主题全状态核对
+
+用户已要求全部界面、控件和状态继续采用道家Q版春节风格；人物保留身份与标志性道具并统一道家Q版。既有美术验收保留，新增春节统一层需要实际参考、整屏适配和全状态视觉验收，不能从旧版通过自动推定。[春节UI制作与验收计划](docs/spring-ui-theme-production.md) · [逐状态基图和制作门槛](records/continuation-20261127/spring-ui-theme-plan-v1.json)。
+
+已出248份1920图层清单与248张实际960预览；8张原样例仅在1920RGBA像素完全一致后复用原通过证据，其他状态仍以当前人工验收索引为准。[全部53系统／248状态春节预览](previews/continuation-20261127/spring-ui-all-states-v1/index.html) · [逐状态实际参考](records/continuation-20261127/spring-ui-all-states-v1/references-v1.md)。
+
+33族／81控件状态的既有图像保留，已准备春节语境下的明暗同族对照；当前已通过0/81状态，其余等待适配审核。这不是81次新绘画。[控件81状态对照](previews/continuation-20261127/spring-control-states-v1/index.html)。
+
+[各批待审预览入口](previews/continuation-20261127/review-dashboard-v3/index.html)。
