@@ -7,7 +7,7 @@
       "path": "animations/classic-sanguo-guanyu/front3q/idle/source/frame-01-v1.png",
       "sha256": "4fb1e400f51587e9645b36d032f2ec8a148dbf867a8682b0f26d654582e4c0bb",
       "generationRecord": "animations/classic-sanguo-guanyu/front3q/idle/source/frame-01-v1.png.generation.json",
-      "generationRecordSha256": "675044057e76ef0fda3a5ba034a94dbd01fa926f1241ad2f280bd842ed6fb801",
+      "generationRecordSha256": "6bc8d1f24c0f91f974a1fa619289582af567a349369839343161e5972f1f5c76",
       "nativeCanvas": [
         1254,
         1254
@@ -78,8 +78,8 @@
   ],
   "actualModel": null,
   "actualQuality": null,
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "canvas": [
     1344,
@@ -90,5 +90,21 @@
     45
   ],
   "sourceScale": 1,
-  "upscaled": false
+  "upscaled": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 3 套关羽动作全部通过",
+    "evidence": "records/user-reviews/20261202/anim-classic-sanguo-guanyu-portrait-idle.json",
+    "evidenceSha256": "afa2d87829cf521a506c65364cdd97418c9011ff8566b6a078fa4b5add562085",
+    "observedAt": "2026-12-02T05:13:03.064641+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-sanguo-guanyu/front3q/idle/atlas.png",
+      "sha256": "aa7020b24bd68b68694fb9749b3e95a94dcba8568ba174537e3e690a8f598a45"
+    },
+    "reviewedSequenceSha256": "5ac1b277aeb222ab12b27b7f903179f8d874f1c5e4a59e85302dd4e8a4a0135f",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

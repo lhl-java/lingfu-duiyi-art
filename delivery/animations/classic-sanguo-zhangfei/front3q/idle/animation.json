@@ -58,7 +58,7 @@
         "path": "animations/classic-sanguo-zhangfei/front3q/idle/source/frame-01-v1.png",
         "sha256": "82e7c1529803c31147d7dae2e87adb3667d356395e73575e7a311925b1d98c5d",
         "generationRecord": "animations/classic-sanguo-zhangfei/front3q/idle/source/frame-01-v1.png.generation.json",
-        "generationRecordSha256": "d9945fcfd18c9891d677b9f8e30822c274efbc4a699fa440342cbdb08180aa01",
+        "generationRecordSha256": "b3b723daaf927946390c96af3221cb36486ad6fb23cdc2f172a0cc9c66e24bf3",
         "nativeCanvas": [
           1254,
           1254
@@ -171,7 +171,7 @@
         "path": "animations/classic-sanguo-zhangfei/front3q/idle/source/frame-02-v1.png",
         "sha256": "d109a87a4f14ca6cc9b68939a79776036dfd11e82bccf1b1037ebab4674416cd",
         "generationRecord": "animations/classic-sanguo-zhangfei/front3q/idle/source/frame-02-v1.png.generation.json",
-        "generationRecordSha256": "bdec8b4cab9458f6dcb80a3e06d567b70176b0173b50b3e2ced76b257c9a223a",
+        "generationRecordSha256": "380d40c3b290cb722fcea6cc416e08899b7728399f37f6749857e7f66a87292c",
         "nativeCanvas": [
           1254,
           1254
@@ -284,7 +284,7 @@
         "path": "animations/classic-sanguo-zhangfei/front3q/idle/source/frame-03-v1.png",
         "sha256": "312f8f32821de018b860f7208628cd881d2692b8c391f3b54d6d46d8f666cd9d",
         "generationRecord": "animations/classic-sanguo-zhangfei/front3q/idle/source/frame-03-v1.png.generation.json",
-        "generationRecordSha256": "44573da7cc7987fe1b521a4c4c8e0878b27581f4d11fee40d88d5acedf5403e4",
+        "generationRecordSha256": "ca6650144b1d18a479d43c335d4032f83ea0276ac2afece9c33e52582fdba29d",
         "nativeCanvas": [
           1254,
           1254
@@ -397,7 +397,7 @@
         "path": "animations/classic-sanguo-zhangfei/front3q/idle/source/frame-04-v1.png",
         "sha256": "314cfae57b3a21d787c403a99929384c5fe314d5f2a16c72e611982f01929098",
         "generationRecord": "animations/classic-sanguo-zhangfei/front3q/idle/source/frame-04-v1.png.generation.json",
-        "generationRecordSha256": "6b58a57ba5bb8e4bafee9897318906481e67786c2beb7a42c9170ad21517638a",
+        "generationRecordSha256": "b469236161bf9e5d2d864657a1f50d07f41e4f02f819f79fe02aba7623d74816",
         "nativeCanvas": [
           1254,
           1254
@@ -504,9 +504,9 @@
   "referenceListMarkdown": "records/continuation-20261127/zhangfei-idle-reference-list.md",
   "actualModel": null,
   "actualQuality": null,
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted_2d_action_art_stage",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "warnings": [
     {
@@ -749,5 +749,22 @@
       ]
     }
   ],
-  "qaRecord": "qa/continuation-20261127/zhangfei-idle-candidate.json"
+  "qaRecord": "qa/continuation-20261127/zhangfei-idle-candidate.json",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 3 套张飞动作全部通过",
+    "evidence": "records/user-reviews/20261202/anim-classic-sanguo-zhangfei-portrait-idle.json",
+    "evidenceSha256": "d5e92484efdeb42b044732e318464687d63cf2eaa7aba176d3285b18c4c343c5",
+    "observedAt": "2026-12-02T05:24:53.132851+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-sanguo-zhangfei/front3q/idle/atlas.png",
+      "sha256": "9a3f8c1c44db4209c3d5c2786adfb417285acc387cab096c1a24a6d51153c23b"
+    },
+    "reviewedSequenceSha256": "c7f00a76620be100585e7b3a2a8619e749450b4b8f7c2fc6c04c671c743eb4df",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "acceptanceScope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity",
+  "warningsRecordedBeforeUserApproval": true
 }

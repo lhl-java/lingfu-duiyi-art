@@ -63,7 +63,7 @@
         "path": "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png",
         "sha256": "452241eb3de0344368d87cb9bf3731d0b57e2e3c00cde89f6126cddade12ab76",
         "generationRecord": "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png.generation.json",
-        "generationRecordSha256": "bd38099f3f74b63066e4b0b007c40e3e44720bcdb2d50f9268c0d0f7b1544e22",
+        "generationRecordSha256": "bc48e182e537dd55214fe18c0470d8d899ccff6e4e5641a62f728146e51d8155",
         "nativeCanvas": [
           1254,
           1254
@@ -176,7 +176,7 @@
         "path": "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png",
         "sha256": "0c0169eeb79f3520d3c8aa91c6ede789084610c8f4d41c05bedcc217f105e963",
         "generationRecord": "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png.generation.json",
-        "generationRecordSha256": "ca87f2311160272d35e9b78acc3477ea029e6042b17700be7221db06b6c19011",
+        "generationRecordSha256": "e36c4cf55505e98aa2b0811d0a62487ea0b639c5cf8c566a5a4379f79373aba2",
         "nativeCanvas": [
           1254,
           1254
@@ -289,7 +289,7 @@
         "path": "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-03-v1.png",
         "sha256": "ebc2917c67ad29884cd570b5da70c70f6223aae56d889ff026e9fc0349eb7500",
         "generationRecord": "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-03-v1.png.generation.json",
-        "generationRecordSha256": "00d54f3ddfee0edb8e850046b1e79bc816c605ad272113e00a296d8e52c8a4f2",
+        "generationRecordSha256": "c4fbe0f4e4c8a016a40efb626563729243fbbcf77b86000ad7d5484b4c43e3e8",
         "nativeCanvas": [
           1254,
           1254
@@ -402,7 +402,7 @@
         "path": "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png",
         "sha256": "07c1391699b6eae9a8f71c6ad73852e417b9e41e61909537e52f99f1030f9c04",
         "generationRecord": "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png.generation.json",
-        "generationRecordSha256": "8d200d3736c6ebf0aa7687ab423564d4c624b6c633f059c835e49ffcfb8da9b7",
+        "generationRecordSha256": "c3679076a4ac5ce095147ff0f52c999951017daa391e33d0750f067acc8805db",
         "nativeCanvas": [
           1254,
           1254
@@ -509,9 +509,9 @@
   "referenceListMarkdown": "records/continuation-20261127/guanyu-hurt-reference-list.md",
   "actualModel": null,
   "actualQuality": null,
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted_2d_action_art_stage",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "warnings": [
     {
@@ -687,5 +687,22 @@
       ]
     }
   ],
-  "qaRecord": "qa/continuation-20261127/guanyu-hurt-candidate.json"
+  "qaRecord": "qa/continuation-20261127/guanyu-hurt-candidate.json",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 3 套关羽动作全部通过",
+    "evidence": "records/user-reviews/20261202/anim-classic-sanguo-guanyu-portrait-hurt.json",
+    "evidenceSha256": "72a651e9d12222cc8a5f964f0733e87c47a1ed16c63a3b15ef55cc106aa16981",
+    "observedAt": "2026-12-02T05:13:03.064641+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-sanguo-guanyu/front3q/hurt/atlas.png",
+      "sha256": "a1c0a1b2e3084b98224a02844073e987581244e1984ea660b960261bebf8c2a6"
+    },
+    "reviewedSequenceSha256": "cef2af6853f81ad3428efad5e284887f780bd7ff48be49990a521c9e2e73f2e8",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "acceptanceScope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity",
+  "warningsRecordedBeforeUserApproval": true
 }

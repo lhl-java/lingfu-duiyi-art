@@ -58,7 +58,7 @@
         "path": "animations/classic-sanguo-guanyu/front3q/idle/source/frame-01-v1.png",
         "sha256": "4fb1e400f51587e9645b36d032f2ec8a148dbf867a8682b0f26d654582e4c0bb",
         "generationRecord": "animations/classic-sanguo-guanyu/front3q/idle/source/frame-01-v1.png.generation.json",
-        "generationRecordSha256": "675044057e76ef0fda3a5ba034a94dbd01fa926f1241ad2f280bd842ed6fb801",
+        "generationRecordSha256": "6bc8d1f24c0f91f974a1fa619289582af567a349369839343161e5972f1f5c76",
         "nativeCanvas": [
           1254,
           1254
@@ -171,7 +171,7 @@
         "path": "animations/classic-sanguo-guanyu/front3q/idle/source/frame-02-v1.png",
         "sha256": "a4b01a4966caf00e5442e8ff60839f5d1981f32eccf34c87d8b47ad2bd1bb691",
         "generationRecord": "animations/classic-sanguo-guanyu/front3q/idle/source/frame-02-v1.png.generation.json",
-        "generationRecordSha256": "266d3aab45c2845e098ad27fd295fe4a10596c14dabcfd8f6e6df5bab67974b4",
+        "generationRecordSha256": "e3014c86f8d6e7013eeedc2a3beb01c2fd4eab6e65d86b006c8dffbb9c76dc18",
         "nativeCanvas": [
           1254,
           1254
@@ -284,7 +284,7 @@
         "path": "animations/classic-sanguo-guanyu/front3q/idle/source/frame-03-v1.png",
         "sha256": "da1c02111e2ddd39f6ccd044e0761bd2004f4ede9d678e58ff6b54b7b0b984b5",
         "generationRecord": "animations/classic-sanguo-guanyu/front3q/idle/source/frame-03-v1.png.generation.json",
-        "generationRecordSha256": "ae176dfd7f35a7596425482217d0c569e69e099a624e03b91a87d65092eba6b3",
+        "generationRecordSha256": "52f3f49829e39e4b48e6468d8581fbf333f636a072c433e471b95c895090a10f",
         "nativeCanvas": [
           1254,
           1254
@@ -397,7 +397,7 @@
         "path": "animations/classic-sanguo-guanyu/front3q/idle/source/frame-04-v1.png",
         "sha256": "b50601b51bdf06b02dadfc456f7c98ddffc89d248b0c07941811603668d06dbd",
         "generationRecord": "animations/classic-sanguo-guanyu/front3q/idle/source/frame-04-v1.png.generation.json",
-        "generationRecordSha256": "d319f45ca929c62634fd361b90cacd05fc78af9da4c9d640520e6e961df08923",
+        "generationRecordSha256": "8b29edb5b8c67e2f0ce0c7db03d5ac7576a04b3d15c4a1ba1fb64527a5272aeb",
         "nativeCanvas": [
           1254,
           1254
@@ -504,9 +504,9 @@
   "referenceListMarkdown": "records/continuation-20261127/guanyu-idle-reference-list.md",
   "actualModel": null,
   "actualQuality": null,
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted_2d_action_art_stage",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "warnings": [
     {
@@ -717,5 +717,22 @@
       ]
     }
   ],
-  "qaRecord": "qa/continuation-20261127/guanyu-idle-candidate.json"
+  "qaRecord": "qa/continuation-20261127/guanyu-idle-candidate.json",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 3 套关羽动作全部通过",
+    "evidence": "records/user-reviews/20261202/anim-classic-sanguo-guanyu-portrait-idle.json",
+    "evidenceSha256": "afa2d87829cf521a506c65364cdd97418c9011ff8566b6a078fa4b5add562085",
+    "observedAt": "2026-12-02T05:13:03.064641+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-sanguo-guanyu/front3q/idle/atlas.png",
+      "sha256": "aa7020b24bd68b68694fb9749b3e95a94dcba8568ba174537e3e690a8f598a45"
+    },
+    "reviewedSequenceSha256": "5ac1b277aeb222ab12b27b7f903179f8d874f1c5e4a59e85302dd4e8a4a0135f",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "acceptanceScope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity",
+  "warningsRecordedBeforeUserApproval": true
 }
