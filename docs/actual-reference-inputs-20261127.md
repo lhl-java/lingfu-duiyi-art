@@ -1712,6 +1712,188 @@
 
 - 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\zhugeliang-master-v1\source.png` — PRIMARY user-accepted ZhugeLiang native identity, gentle fair face/short moustache and goatee/slate-blue gold-jade scholar cap and tails/pale-blue ivory celadon-gold wide robe/jade belt ivory tassel/two blue gold-rim shoes; anatomical RIGHT hand viewer-left holds exactly one white/pale-blue feather fan with dark-brown short handle gold-jade collar and gold end; EMPTY anatomical LEFT hand viewer-right. Exact camera/native scale/soft painted material.
 
+## animations/classic-shuihu-linchong/front3q/attack/source/frame-01-v1.png
+
+来源：`animations/classic-shuihu-linchong/front3q/attack/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/linchong-attack/native-frame-01-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\linchong-master-v1\source.png` — PRIMARY user-accepted LinChong native identity, fair confident face, thin short moustache and pointed short goatee, dark wavy hair, forest-green folded warrior cap gold-cloud jade trim and tails, ivory gold-cloud robe/trousers, teal studded shoulder guards, green-gold cape, jade rope belt red tassel, two green ivory gold-rim boots. Anatomical RIGHT hand viewer-left holds exactly ONE complete long straight green-shaft silver pointed spear, gold jade socket red tassel and full gold lower finial. EMPTY anatomical LEFT hand viewer-right. Exact camera native scale and soft painted material
+
+## animations/classic-shuihu-linchong/front3q/attack/source/frame-02-v1.png
+
+来源：`animations/classic-shuihu-linchong/front3q/attack/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/linchong-attack/native-frame-02-windup-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\linchong-master-v1\source.png` — PRIMARY user-accepted LinChong native identity, fair confident face, thin short moustache and pointed short goatee, dark wavy hair, forest-green folded warrior cap gold-cloud jade trim and tails, ivory gold-cloud robe/trousers, teal studded shoulder guards, green-gold cape, jade rope belt red tassel, two green ivory gold-rim boots. Anatomical RIGHT hand viewer-left holds exactly ONE complete long straight green-shaft silver pointed spear, gold jade socket red tassel and full gold lower finial. EMPTY anatomical LEFT hand viewer-right. Exact camera native scale and soft painted material
+
+## animations/classic-shuihu-linchong/front3q/attack/source/frame-03-v1.png
+
+来源：`animations/classic-shuihu-linchong/front3q/attack/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/linchong-attack/native-frame-03-strike-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\linchong-master-v1\source.png` — PRIMARY user-accepted LinChong native identity, fair confident face, thin short moustache and pointed short goatee, dark wavy hair, forest-green folded warrior cap gold-cloud jade trim and tails, ivory gold-cloud robe/trousers, teal studded shoulder guards, green-gold cape, jade rope belt red tassel, two green ivory gold-rim boots. Anatomical RIGHT hand viewer-left holds exactly ONE complete long straight green-shaft silver pointed spear, gold jade socket red tassel and full gold lower finial. EMPTY anatomical LEFT hand viewer-right. Exact camera native scale and soft painted material
+
+## animations/classic-shuihu-linchong/front3q/attack/source/frame-04-v1.png
+
+来源：`animations/classic-shuihu-linchong/front3q/attack/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/linchong-attack/native-frame-04-followthrough-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\linchong-master-v1\source.png` — PRIMARY user-accepted LinChong native identity, fair confident face, thin short moustache and pointed short goatee, dark wavy hair, forest-green folded warrior cap gold-cloud jade trim and tails, ivory gold-cloud robe/trousers, teal studded shoulder guards, green-gold cape, jade rope belt red tassel, two green ivory gold-rim boots. Anatomical RIGHT hand viewer-left holds exactly ONE complete long straight green-shaft silver pointed spear, gold jade socket red tassel and full gold lower finial. EMPTY anatomical LEFT hand viewer-right. Exact camera native scale and soft painted material
+
+## animations/classic-shuihu-linchong/front3q/attack/source/frame-05-v1.png
+
+来源：`animations/classic-shuihu-linchong/front3q/attack/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/linchong-attack/native-frame-05-retract-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\linchong-master-v1\source.png` — PRIMARY user-accepted LinChong native identity, fair confident face, thin short moustache and pointed short goatee, dark wavy hair, forest-green folded warrior cap gold-cloud jade trim and tails, ivory gold-cloud robe/trousers, teal studded shoulder guards, green-gold cape, jade rope belt red tassel, two green ivory gold-rim boots. Anatomical RIGHT hand viewer-left holds exactly ONE complete long straight green-shaft silver pointed spear, gold jade socket red tassel and full gold lower finial. EMPTY anatomical LEFT hand viewer-right. Exact camera native scale and soft painted material
+
+## animations/classic-shuihu-linchong/front3q/attack/source/frame-05-v2.png
+
+来源：`animations/classic-shuihu-linchong/front3q/attack/source/frame-05-v2.png.generation.json`；提示词：`prompts/continuation-20261127/linchong-attack/native-frame-05-retract-v2-straight-spear.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\linchong-master-v1\source.png` — PRIMARY user-accepted native LinChong identity, costume, original straight complete green spear and painted Daoist Q-version style
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\classic-shuihu-linchong\front3q\attack\source\frame-05-v1.png` — EDIT TARGET actual failed attack retract frame05-v1: preserve pose and all body details, correct ONLY visibly bent lower spear into one straight continuous rigid pole
+
+## animations/classic-shuihu-linchong/front3q/attack/source/frame-06-v1.png
+
+来源：`animations/classic-shuihu-linchong/front3q/attack/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/linchong-attack/native-frame-06-recover-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\linchong-master-v1\source.png` — PRIMARY user-accepted LinChong native identity, fair confident face, thin short moustache and pointed short goatee, dark wavy hair, forest-green folded warrior cap gold-cloud jade trim and tails, ivory gold-cloud robe/trousers, teal studded shoulder guards, green-gold cape, jade rope belt red tassel, two green ivory gold-rim boots. Anatomical RIGHT hand viewer-left holds exactly ONE complete long straight green-shaft silver pointed spear, gold jade socket red tassel and full gold lower finial. EMPTY anatomical LEFT hand viewer-right. Exact camera native scale and soft painted material
+
+## animations/classic-shuihu-linchong/front3q/enter/source/frame-01-v1.png
+
+来源：`animations/classic-shuihu-linchong/front3q/enter/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/linchong-enter/native-frame-01-gather-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\linchong-master-v1\source.png` — PRIMARY user-accepted LinChong native identity, fair confident face, thin short moustache and pointed short goatee, dark wavy hair, forest-green folded warrior cap gold-cloud jade trim and tails, ivory gold-cloud robe/trousers, teal studded shoulder guards, green-gold cape, jade rope belt red tassel, two green ivory gold-rim boots. Anatomical RIGHT hand viewer-left holds exactly ONE complete long straight green-shaft silver pointed spear, gold jade socket red tassel and full gold lower finial. EMPTY anatomical LEFT hand viewer-right. Exact camera native scale and soft painted material
+
+## animations/classic-shuihu-linchong/front3q/enter/source/frame-02-v1.png
+
+来源：`animations/classic-shuihu-linchong/front3q/enter/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/linchong-enter/native-frame-02-step-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\linchong-master-v1\source.png` — PRIMARY user-accepted LinChong native identity, fair confident face, thin short moustache and pointed short goatee, dark wavy hair, forest-green folded warrior cap gold-cloud jade trim and tails, ivory gold-cloud robe/trousers, teal studded shoulder guards, green-gold cape, jade rope belt red tassel, two green ivory gold-rim boots. Anatomical RIGHT hand viewer-left holds exactly ONE complete long straight green-shaft silver pointed spear, gold jade socket red tassel and full gold lower finial. EMPTY anatomical LEFT hand viewer-right. Exact camera native scale and soft painted material
+
+## animations/classic-shuihu-linchong/front3q/enter/source/frame-03-v1.png
+
+来源：`animations/classic-shuihu-linchong/front3q/enter/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/linchong-enter/native-frame-03-present-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\linchong-master-v1\source.png` — PRIMARY user-accepted LinChong native identity, fair confident face, thin short moustache and pointed short goatee, dark wavy hair, forest-green folded warrior cap gold-cloud jade trim and tails, ivory gold-cloud robe/trousers, teal studded shoulder guards, green-gold cape, jade rope belt red tassel, two green ivory gold-rim boots. Anatomical RIGHT hand viewer-left holds exactly ONE complete long straight green-shaft silver pointed spear, gold jade socket red tassel and full gold lower finial. EMPTY anatomical LEFT hand viewer-right. Exact camera native scale and soft painted material
+
+## animations/classic-shuihu-linchong/front3q/enter/source/frame-04-v1.png
+
+来源：`animations/classic-shuihu-linchong/front3q/enter/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/linchong-enter/native-frame-04-reveal-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\linchong-master-v1\source.png` — PRIMARY user-accepted LinChong native identity, fair confident face, thin short moustache and pointed short goatee, dark wavy hair, forest-green folded warrior cap gold-cloud jade trim and tails, ivory gold-cloud robe/trousers, teal studded shoulder guards, green-gold cape, jade rope belt red tassel, two green ivory gold-rim boots. Anatomical RIGHT hand viewer-left holds exactly ONE complete long straight green-shaft silver pointed spear, gold jade socket red tassel and full gold lower finial. EMPTY anatomical LEFT hand viewer-right. Exact camera native scale and soft painted material
+
+## animations/classic-shuihu-linchong/front3q/enter/source/frame-05-v1.png
+
+来源：`animations/classic-shuihu-linchong/front3q/enter/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/linchong-enter/native-frame-05-recover-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\linchong-master-v1\source.png` — PRIMARY user-accepted LinChong native identity, fair confident face, thin short moustache and pointed short goatee, dark wavy hair, forest-green folded warrior cap gold-cloud jade trim and tails, ivory gold-cloud robe/trousers, teal studded shoulder guards, green-gold cape, jade rope belt red tassel, two green ivory gold-rim boots. Anatomical RIGHT hand viewer-left holds exactly ONE complete long straight green-shaft silver pointed spear, gold jade socket red tassel and full gold lower finial. EMPTY anatomical LEFT hand viewer-right. Exact camera native scale and soft painted material
+
+## animations/classic-shuihu-linchong/front3q/enter/source/frame-06-v1.png
+
+来源：`animations/classic-shuihu-linchong/front3q/enter/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/linchong-enter/native-frame-06-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\linchong-master-v1\source.png` — PRIMARY user-accepted LinChong native identity, fair confident face, thin short moustache and pointed short goatee, dark wavy hair, forest-green folded warrior cap gold-cloud jade trim and tails, ivory gold-cloud robe/trousers, teal studded shoulder guards, green-gold cape, jade rope belt red tassel, two green ivory gold-rim boots. Anatomical RIGHT hand viewer-left holds exactly ONE complete long straight green-shaft silver pointed spear, gold jade socket red tassel and full gold lower finial. EMPTY anatomical LEFT hand viewer-right. Exact camera native scale and soft painted material
+
+## animations/classic-shuihu-linchong/front3q/exit/source/frame-01-v1.png
+
+来源：`animations/classic-shuihu-linchong/front3q/exit/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/linchong-exit/native-frame-01-lower-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\linchong-master-v1\source.png` — PRIMARY user-accepted LinChong native identity, fair confident face, thin short moustache and pointed short goatee, dark wavy hair, forest-green folded warrior cap gold-cloud jade trim and tails, ivory gold-cloud robe/trousers, teal studded shoulder guards, green-gold cape, jade rope belt red tassel, two green ivory gold-rim boots. Anatomical RIGHT hand viewer-left holds exactly ONE complete long straight green-shaft silver pointed spear, gold jade socket red tassel and full gold lower finial. EMPTY anatomical LEFT hand viewer-right. Exact camera native scale and soft painted material
+
+## animations/classic-shuihu-linchong/front3q/exit/source/frame-02-v1.png
+
+来源：`animations/classic-shuihu-linchong/front3q/exit/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/linchong-exit/native-frame-02-prepare-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\linchong-master-v1\source.png` — PRIMARY user-accepted LinChong native identity, fair confident face, thin short moustache and pointed short goatee, dark wavy hair, forest-green folded warrior cap gold-cloud jade trim and tails, ivory gold-cloud robe/trousers, teal studded shoulder guards, green-gold cape, jade rope belt red tassel, two green ivory gold-rim boots. Anatomical RIGHT hand viewer-left holds exactly ONE complete long straight green-shaft silver pointed spear, gold jade socket red tassel and full gold lower finial. EMPTY anatomical LEFT hand viewer-right. Exact camera native scale and soft painted material
+
+## animations/classic-shuihu-linchong/front3q/exit/source/frame-03-v1.png
+
+来源：`animations/classic-shuihu-linchong/front3q/exit/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/linchong-exit/native-frame-03-sidestep-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\linchong-master-v1\source.png` — PRIMARY user-accepted LinChong native identity, fair confident face, thin short moustache and pointed short goatee, dark wavy hair, forest-green folded warrior cap gold-cloud jade trim and tails, ivory gold-cloud robe/trousers, teal studded shoulder guards, green-gold cape, jade rope belt red tassel, two green ivory gold-rim boots. Anatomical RIGHT hand viewer-left holds exactly ONE complete long straight green-shaft silver pointed spear, gold jade socket red tassel and full gold lower finial. EMPTY anatomical LEFT hand viewer-right. Exact camera native scale and soft painted material
+
+## animations/classic-shuihu-linchong/front3q/exit/source/frame-04-v1.png
+
+来源：`animations/classic-shuihu-linchong/front3q/exit/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/linchong-exit/native-frame-04-farewell-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\linchong-master-v1\source.png` — PRIMARY user-accepted LinChong native identity, fair confident face, thin short moustache and pointed short goatee, dark wavy hair, forest-green folded warrior cap gold-cloud jade trim and tails, ivory gold-cloud robe/trousers, teal studded shoulder guards, green-gold cape, jade rope belt red tassel, two green ivory gold-rim boots. Anatomical RIGHT hand viewer-left holds exactly ONE complete long straight green-shaft silver pointed spear, gold jade socket red tassel and full gold lower finial. EMPTY anatomical LEFT hand viewer-right. Exact camera native scale and soft painted material
+
+## animations/classic-shuihu-linchong/front3q/exit/source/frame-05-v1.png
+
+来源：`animations/classic-shuihu-linchong/front3q/exit/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/linchong-exit/native-frame-05-collect-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\linchong-master-v1\source.png` — PRIMARY user-accepted LinChong native identity, fair confident face, thin short moustache and pointed short goatee, dark wavy hair, forest-green folded warrior cap gold-cloud jade trim and tails, ivory gold-cloud robe/trousers, teal studded shoulder guards, green-gold cape, jade rope belt red tassel, two green ivory gold-rim boots. Anatomical RIGHT hand viewer-left holds exactly ONE complete long straight green-shaft silver pointed spear, gold jade socket red tassel and full gold lower finial. EMPTY anatomical LEFT hand viewer-right. Exact camera native scale and soft painted material
+
+## animations/classic-shuihu-linchong/front3q/exit/source/frame-05-v2.png
+
+来源：`animations/classic-shuihu-linchong/front3q/exit/source/frame-05-v2.png.generation.json`；提示词：`prompts/continuation-20261127/linchong-exit/native-frame-05-collect-v2-straight-spear.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\linchong-master-v1\source.png` — PRIMARY user-accepted native LinChong identity, costume, original straight complete green spear and painted Daoist Q-version style
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\classic-shuihu-linchong\front3q\exit\source\frame-05-v1.png` — EDIT TARGET actual failed exit collect frame05-v1: preserve pose and all body details, correct ONLY visibly bent lower spear into one straight continuous rigid pole
+
+## animations/classic-shuihu-linchong/front3q/exit/source/frame-06-v1.png
+
+来源：`animations/classic-shuihu-linchong/front3q/exit/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/linchong-exit/native-frame-06-settle-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\linchong-master-v1\source.png` — PRIMARY user-accepted LinChong native identity, fair confident face, thin short moustache and pointed short goatee, dark wavy hair, forest-green folded warrior cap gold-cloud jade trim and tails, ivory gold-cloud robe/trousers, teal studded shoulder guards, green-gold cape, jade rope belt red tassel, two green ivory gold-rim boots. Anatomical RIGHT hand viewer-left holds exactly ONE complete long straight green-shaft silver pointed spear, gold jade socket red tassel and full gold lower finial. EMPTY anatomical LEFT hand viewer-right. Exact camera native scale and soft painted material
+
+## animations/classic-shuihu-linchong/front3q/idle/source/frame-01-v1.png
+
+来源：`animations/classic-shuihu-linchong/front3q/idle/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/linchong-idle/native-frame-01-rest-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\linchong-master-v1\source.png` — PRIMARY accepted LinChong native identity: fair confident warrior face, short thin moustache/pointed goatee, loose dark hair, forest-green jade/gold warrior cap and tails, ivory/gold cloud robe/trousers, teal shoulder guards/green cape, green rope belt/jade buckle/red tassel, two green ivory gold boots. Anatomical RIGHT hand viewer-left holds ONE complete upright long green-shaft silver leaf/diamond-headed spear with gold/jade socket/red tassel/gold finial; empty LEFT hand viewer-right. Exact native camera/scale/material.
+
+## animations/classic-shuihu-linchong/front3q/idle/source/frame-02-v1.png
+
+来源：`animations/classic-shuihu-linchong/front3q/idle/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/linchong-idle/native-frame-02-inhale-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\linchong-master-v1\source.png` — PRIMARY accepted LinChong native identity: fair confident warrior face, short thin moustache/pointed goatee, loose dark hair, forest-green jade/gold warrior cap and tails, ivory/gold cloud robe/trousers, teal shoulder guards/green cape, green rope belt/jade buckle/red tassel, two green ivory gold boots. Anatomical RIGHT hand viewer-left holds ONE complete upright long green-shaft silver leaf/diamond-headed spear with gold/jade socket/red tassel/gold finial; empty LEFT hand viewer-right. Exact native camera/scale/material.
+
+## animations/classic-shuihu-wusong/front3q/hurt/source/frame-01-v1.png
+
+来源：`animations/classic-shuihu-wusong/front3q/hurt/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/wusong-hurt/native-frame-01-impact-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\wusong-master-v1\source.png` — PRIMARY user-accepted WuSong native Daoist Q identity, young heroic warm-fair tan face/brown eyes/heavy brows/tiny thin moustache-stubble/long shaggy dark-brown hair/green gold-medallion headband with two right-flowing tails/sleeveless green gold-cloud vest/ivory scarf and puffy trousers/white forearm wraps/large brown wooden prayer beads/jade pendant/green tassels/green gold boots with ivory toes; exactly TWO complete silver curved sabres with green wrapped handles, ornate gold guards and gold ring pommels: anatomical RIGHT hand viewer-left owns downward-outward left sabre, anatomical LEFT hand viewer-right owns downward-outward right sabre. Exact accepted camera/native scale/soft painted material
+
+## animations/classic-shuihu-wusong/front3q/hurt/source/frame-02-v1.png
+
+来源：`animations/classic-shuihu-wusong/front3q/hurt/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/wusong-hurt/native-frame-02-recoil-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\wusong-master-v1\source.png` — PRIMARY user-accepted WuSong native Daoist Q identity, young heroic warm-fair tan face/brown eyes/heavy brows/tiny thin moustache-stubble/long shaggy dark-brown hair/green gold-medallion headband with two right-flowing tails/sleeveless green gold-cloud vest/ivory scarf and puffy trousers/white forearm wraps/large brown wooden prayer beads/jade pendant/green tassels/green gold boots with ivory toes; exactly TWO complete silver curved sabres with green wrapped handles, ornate gold guards and gold ring pommels: anatomical RIGHT hand viewer-left owns downward-outward left sabre, anatomical LEFT hand viewer-right owns downward-outward right sabre. Exact accepted camera/native scale/soft painted material
+
+## animations/classic-shuihu-wusong/front3q/hurt/source/frame-03-v1.png
+
+来源：`animations/classic-shuihu-wusong/front3q/hurt/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/wusong-hurt/native-frame-03-ease-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\wusong-master-v1\source.png` — PRIMARY user-accepted WuSong native Daoist Q identity, young heroic warm-fair tan face/brown eyes/heavy brows/tiny thin moustache-stubble/long shaggy dark-brown hair/green gold-medallion headband with two right-flowing tails/sleeveless green gold-cloud vest/ivory scarf and puffy trousers/white forearm wraps/large brown wooden prayer beads/jade pendant/green tassels/green gold boots with ivory toes; exactly TWO complete silver curved sabres with green wrapped handles, ornate gold guards and gold ring pommels: anatomical RIGHT hand viewer-left owns downward-outward left sabre, anatomical LEFT hand viewer-right owns downward-outward right sabre. Exact accepted camera/native scale/soft painted material
+
+## animations/classic-shuihu-wusong/front3q/hurt/source/frame-04-v1.png
+
+来源：`animations/classic-shuihu-wusong/front3q/hurt/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/wusong-hurt/native-frame-04-recover-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\wusong-master-v1\source.png` — PRIMARY user-accepted WuSong native Daoist Q identity, young heroic warm-fair tan face/brown eyes/heavy brows/tiny thin moustache-stubble/long shaggy dark-brown hair/green gold-medallion headband with two right-flowing tails/sleeveless green gold-cloud vest/ivory scarf and puffy trousers/white forearm wraps/large brown wooden prayer beads/jade pendant/green tassels/green gold boots with ivory toes; exactly TWO complete silver curved sabres with green wrapped handles, ornate gold guards and gold ring pommels: anatomical RIGHT hand viewer-left owns downward-outward left sabre, anatomical LEFT hand viewer-right owns downward-outward right sabre. Exact accepted camera/native scale/soft painted material
+
+## animations/classic-shuihu-wusong/front3q/idle/source/frame-01-v1.png
+
+来源：`animations/classic-shuihu-wusong/front3q/idle/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/wusong-idle/native-frame-01-rest-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\wusong-master-v1\source.png` — PRIMARY user-accepted WuSong native Daoist Q identity, young heroic warm-fair tan face/brown eyes/heavy brows/tiny thin moustache-stubble/long shaggy dark-brown hair/green gold-medallion headband with two right-flowing tails/sleeveless green gold-cloud vest/ivory scarf and puffy trousers/white forearm wraps/large brown wooden prayer beads/jade pendant/green tassels/green gold boots with ivory toes; exactly TWO complete silver curved sabres with green wrapped handles, ornate gold guards and gold ring pommels: anatomical RIGHT hand viewer-left owns downward-outward left sabre, anatomical LEFT hand viewer-right owns downward-outward right sabre. Exact accepted camera/native scale/soft painted material
+
+## animations/classic-shuihu-wusong/front3q/idle/source/frame-02-v1.png
+
+来源：`animations/classic-shuihu-wusong/front3q/idle/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/wusong-idle/native-frame-02-inhale-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\wusong-master-v1\source.png` — PRIMARY user-accepted WuSong native Daoist Q identity, young heroic warm-fair tan face/brown eyes/heavy brows/tiny thin moustache-stubble/long shaggy dark-brown hair/green gold-medallion headband with two right-flowing tails/sleeveless green gold-cloud vest/ivory scarf and puffy trousers/white forearm wraps/large brown wooden prayer beads/jade pendant/green tassels/green gold boots with ivory toes; exactly TWO complete silver curved sabres with green wrapped handles, ornate gold guards and gold ring pommels: anatomical RIGHT hand viewer-left owns downward-outward left sabre, anatomical LEFT hand viewer-right owns downward-outward right sabre. Exact accepted camera/native scale/soft painted material
+
+## animations/classic-shuihu-wusong/front3q/idle/source/frame-03-v1.png
+
+来源：`animations/classic-shuihu-wusong/front3q/idle/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/wusong-idle/native-frame-03-blink-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\wusong-master-v1\source.png` — PRIMARY user-accepted WuSong native Daoist Q identity, young heroic warm-fair tan face/brown eyes/heavy brows/tiny thin moustache-stubble/long shaggy dark-brown hair/green gold-medallion headband with two right-flowing tails/sleeveless green gold-cloud vest/ivory scarf and puffy trousers/white forearm wraps/large brown wooden prayer beads/jade pendant/green tassels/green gold boots with ivory toes; exactly TWO complete silver curved sabres with green wrapped handles, ornate gold guards and gold ring pommels: anatomical RIGHT hand viewer-left owns downward-outward left sabre, anatomical LEFT hand viewer-right owns downward-outward right sabre. Exact accepted camera/native scale/soft painted material
+
+## animations/classic-shuihu-wusong/front3q/idle/source/frame-04-v1.png
+
+来源：`animations/classic-shuihu-wusong/front3q/idle/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/wusong-idle/native-frame-04-exhale-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\wusong-master-v1\source.png` — PRIMARY user-accepted WuSong native Daoist Q identity, young heroic warm-fair tan face/brown eyes/heavy brows/tiny thin moustache-stubble/long shaggy dark-brown hair/green gold-medallion headband with two right-flowing tails/sleeveless green gold-cloud vest/ivory scarf and puffy trousers/white forearm wraps/large brown wooden prayer beads/jade pendant/green tassels/green gold boots with ivory toes; exactly TWO complete silver curved sabres with green wrapped handles, ornate gold guards and gold ring pommels: anatomical RIGHT hand viewer-left owns downward-outward left sabre, anatomical LEFT hand viewer-right owns downward-outward right sabre. Exact accepted camera/native scale/soft painted material
+
 ## animations/collectible-f01-minion-01/front3q/attack/source/frame-01-v1.png
 
 来源：`animations/collectible-f01-minion-01/front3q/attack/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tingfeng-attack/native-frame-01-ready-v1.txt`。
