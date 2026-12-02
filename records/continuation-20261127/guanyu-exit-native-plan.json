@@ -1,0 +1,140 @@
+{
+  "entityId": "classic-sanguo-guanyu",
+  "entityName": "关羽",
+  "actionId": "exit",
+  "contractActionId": "anim-classic-sanguo-guanyu-portrait-exit",
+  "recordedAt": "2026-12-01T02:33:52.932869+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/guanyu-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\guanyu-master-v1\\source.png",
+    "sha256": "53291fe8b3a49a31d49c4771a4347318b173aa89edd49069eba10ee8dabcb717",
+    "approval": "user_accepted_native_master"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/guanyu-master-v1/master.png",
+    "sha256": "3a2a5956bb7a0385e836c1ada72660de7fba2dd00541944dfd0136a1a57608bc"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/guanyu-registration-plan.json",
+  "sharedRootRegistrationSha256": "05fd492a921e75f383b7d0cd5b5ad71d87703510b651f1c8580d619f558bd37b",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "actualNativeSizePolicy": "Preserve actual returned dimensions, never resize native.",
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    612,
+    1225
+  ],
+  "anchorTopLeft": [
+    657,
+    1270
+  ],
+  "anchorBasis": "Own accepted GuanYu native boot-only support: leftbottom7pxx431/sole1225, rightx793/sole1220; support midpointx612, lower boot baseline1225. Add45padding→6571270. Long guandao shaft endx~310/lowery~1200 is excluded, never treated as a boot. Perspective sole difference retained; root is metadata and never moves/fits a frame.",
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "lower",
+      "durationMs": 80,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/guanyu-exit/native-frame-01-lower-v1.txt",
+      "promptSha256": "46606ad51e7838fc15f7994d3df93a8ea6d7878f9862a20a393a9b175ef66120",
+      "source": "animations/classic-sanguo-guanyu/front3q/exit/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guanyu-exit-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "prepare",
+      "durationMs": 80,
+      "startMs": 80,
+      "prompt": "prompts/continuation-20261127/guanyu-exit/native-frame-02-prepare-v1.txt",
+      "promptSha256": "8a038df48fda4f327a8d28c65ba396883459d9ce659bc35f5ec4879cef854b73",
+      "source": "animations/classic-sanguo-guanyu/front3q/exit/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guanyu-exit-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "sidestep",
+      "durationMs": 80,
+      "startMs": 160,
+      "prompt": "prompts/continuation-20261127/guanyu-exit/native-frame-03-sidestep-v1.txt",
+      "promptSha256": "0f70248e5aede0f6e58fb64d96f681593dbfac3ca6386512695b62778d00cfdf",
+      "source": "animations/classic-sanguo-guanyu/front3q/exit/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guanyu-exit-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "farewell",
+      "durationMs": 80,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/guanyu-exit/native-frame-04-farewell-v1.txt",
+      "promptSha256": "fc8470edab0841fefd94e6cfd55d499667e814bb09c80fb76b43b0b321c04699",
+      "source": "animations/classic-sanguo-guanyu/front3q/exit/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guanyu-exit-native-frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "collect",
+      "durationMs": 80,
+      "startMs": 320,
+      "prompt": "prompts/continuation-20261127/guanyu-exit/native-frame-05-collect-v1.txt",
+      "promptSha256": "59fc75c84fd15e9581112ba440bf5b5d27b6b6ab2d3e4cf57905efa5464a01c9",
+      "source": "animations/classic-sanguo-guanyu/front3q/exit/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guanyu-exit-native-frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "settle",
+      "durationMs": 160,
+      "startMs": 400,
+      "prompt": "prompts/continuation-20261127/guanyu-exit/native-frame-06-settle-v1.txt",
+      "promptSha256": "b9e80934521550c34bd4fd15d3218afbc5954c05318968806bd46b448ba9ad94",
+      "source": "animations/classic-sanguo-guanyu/front3q/exit/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guanyu-exit-native-frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    160
+  ],
+  "totalDurationMs": 560,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:leave",
+      "atMs": 400
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "notes": [
+    "Actually view sole approved native before EACH call then attach actual absolute path. No composite.",
+    "Sameexec immediate byte-identical native capture+generation+receipt before generatedImage.",
+    "Successful source frames never redrawn/overwritten. At most2 genuine attempts/frame.",
+    "Only builtin imagegen, no API/keys/CLI/browser/CUA/Git or shared records edits.",
+    "Only alpha<=8 cleanup preserving RGB then uniform45padding. No fit/scale/mirror/warp/copies.",
+    "Candidate status only, whole-action user review/Unity pending."
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "entityId": "classic-sanguo-guanyu",
+  "actionId": "hurt",
+  "recordedAt": "2026-12-01T02:36:43.497544+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "actualViewedFiles": [
+    "classic-expansion-20261129/guanyu-master-v1/source.png",
+    "qa/continuation-20261127/guanyu-hurt-native-contact.png",
+    "qa/continuation-20261127/guanyu-hurt-native-boot-grid.png"
+  ],
+  "inspectionKind": "Actual static light/dark native contacts and1:1boot grids. No GUI/browser, original-speed play or Unity run claimed.",
+  "sourceAnchorTopLeft": [
+    612,
+    1225
+  ],
+  "anchorTopLeft": [
+    657,
+    1270
+  ],
+  "notes": [
+    "Actually opened the accepted native GuanYu master, both light/dark native-contact rows and the fixed 1:1 boot grid with tools.view_image. No composite was used as a generation reference.",
+    "Same stocky Daoist Q-version GuanYu: warm red face, broad brown almond eyes and slanted brows, long black moustache/beard, green cloth cap with jade/gold forehead and two right-flowing tails, green/ivory/gold cloud robe, jade belt/red tassel, green boots with white toe panels.",
+    "Exactly one upright green-shaft guandao remains in anatomical right hand at viewer-left. Broad green/silver crescent blade, gold dragon socket, jade beads/red weapon tassel and bottom gold ferrule remain visible. Empty anatomical left hand stays at viewer-right hip/belt. No mirror, second weapon or hand swap observed.",
+    "Fixed boot ROIs exclude the long guandao ferrule near x310/y1200. Metadata root stays native[612,1225], output[657,1270] after uniform45px padding; source paintings are never fitted, shifted, rotated, mirrored or scaled.",
+    "Impact winces with shoulders raised and head lowered. Recoil squeezes both eyes and curls the beard upward while changing shoulders/knees and pushing cap tails farther right. Soften reopens eyes and restores near-ready posture; recover settles to the accepted confident open-eyed stance.",
+    "Recoil reads as a hunch/crouch and beard/cloth recoil; a clear backward upper-torso lean is not confirmed by the static contact. Fine hat folds, head volume, shoulder/socket highlights, robe cloud motifs and tassel geometry vary.",
+    "Left bottom7px proxies430/425/432/431.5 with sole1225 each; right793/789.5/795/792 with soles1220/1217/1220/1222. Recoil boots change outline slightly toward viewer-left and right sole rises3px versus master; no source alignment hides it.",
+    "Soften already has near-ready smiling eyes/mouth. The70/90/100/140ms original-speed transition andcustom:recoil160ms event require user review and Unity validation."
+  ],
+  "supportObservations": [
+    {
+      "xProxyRangeNativePx": [
+        425.0,
+        432.0
+      ],
+      "xSpanNativePx": 7.0,
+      "soleBottomYExclusiveRangeNativePx": [
+        1225,
+        1225
+      ],
+      "ySpanNativePx": 0,
+      "masterXProxy": 431.0,
+      "masterSoleBottomYExclusive": 1225,
+      "perFrameXProxy": [
+        430.0,
+        425.0,
+        432.0,
+        431.5
+      ],
+      "perFrameSoleBottomYExclusive": [
+        1225,
+        1225,
+        1225,
+        1225
+      ]
+    },
+    {
+      "xProxyRangeNativePx": [
+        789.5,
+        795.0
+      ],
+      "xSpanNativePx": 5.5,
+      "soleBottomYExclusiveRangeNativePx": [
+        1217,
+        1222
+      ],
+      "ySpanNativePx": 5,
+      "masterXProxy": 793.0,
+      "masterSoleBottomYExclusive": 1220,
+      "perFrameXProxy": [
+        793.0,
+        789.5,
+        795.0,
+        792.0
+      ],
+      "perFrameSoleBottomYExclusive": [
+        1220,
+        1217,
+        1220,
+        1222
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "id": "viewer_left_boot_support_variation",
+      "value": {
+        "xProxyRangeNativePx": [
+          425.0,
+          432.0
+        ],
+        "xSpanNativePx": 7.0,
+        "soleBottomYExclusiveRangeNativePx": [
+          1225,
+          1225
+        ],
+        "ySpanNativePx": 0,
+        "masterXProxy": 431.0,
+        "masterSoleBottomYExclusive": 1225,
+        "perFrameXProxy": [
+          430.0,
+          425.0,
+          432.0,
+          431.5
+        ],
+        "perFrameSoleBottomYExclusive": [
+          1225,
+          1225,
+          1225,
+          1225
+        ]
+      },
+      "threshold": "Grounded support should remain visually stable. Fixed-ROI bottom7px contour proxy is not whole-foot tracking; no per-frame alignment was applied. Original-speed user review remains pending.",
+      "files": [
+        "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-03-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "viewer_right_boot_support_variation",
+      "value": {
+        "xProxyRangeNativePx": [
+          789.5,
+          795.0
+        ],
+        "xSpanNativePx": 5.5,
+        "soleBottomYExclusiveRangeNativePx": [
+          1217,
+          1222
+        ],
+        "ySpanNativePx": 5,
+        "masterXProxy": 793.0,
+        "masterSoleBottomYExclusive": 1220,
+        "perFrameXProxy": [
+          793.0,
+          789.5,
+          795.0,
+          792.0
+        ],
+        "perFrameSoleBottomYExclusive": [
+          1220,
+          1217,
+          1220,
+          1222
+        ]
+      },
+      "threshold": "Grounded support should remain visually stable. Fixed-ROI bottom7px contour proxy is not whole-foot tracking; no per-frame alignment was applied. Original-speed user review remains pending.",
+      "files": [
+        "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-03-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "hurt_recoil_pose_direction_pending",
+      "value": "Frame2 has compressed shoulders/knees, squeezed eyes and upward-curled beard. It reads primarily as hunch/crouch; backward upper-torso articulation is not confirmed.",
+      "threshold": "User whole-action pose-direction and volume approval required. Any needed correction must redraw source anatomy rather than move the sprite.",
+      "files": [
+        "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-03-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "hurt_identity_weapon_cloth_continuity_pending",
+      "value": "Cap folds/tail envelope, face/head/shoulder volume, beard curls, empty-hand fingers, guandao dragon socket highlights and embroidered details vary across the four drawings. Ownership remains unchanged.",
+      "threshold": "Complete-action identity, hands, rigid guandao and costume review required.",
+      "files": [
+        "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-03-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "hurt_soften_recovery_rhythm_pending",
+      "value": "Frame3 already has near-ready open-eyed slight smile.70/90/100/140ms recovery andcustom:recoil160ms cue are not user-approved or Unity-tested.",
+      "threshold": "Original-speed user approval and Unity event/runtime validation remain required.",
+      "files": [
+        "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-03-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png"
+      ]
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "newAcceptedActions": 0
+}

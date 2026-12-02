@@ -1,0 +1,185 @@
+{
+  "entityId": "classic-sanguo-guanyu",
+  "actionId": "idle",
+  "recordedAt": "2026-12-01T02:36:43.495485+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "actualViewedFiles": [
+    "classic-expansion-20261129/guanyu-master-v1/source.png",
+    "qa/continuation-20261127/guanyu-idle-native-contact.png",
+    "qa/continuation-20261127/guanyu-idle-native-boot-grid.png"
+  ],
+  "inspectionKind": "Actual static light/dark native contacts and1:1boot grids. No GUI/browser, original-speed play or Unity run claimed.",
+  "sourceAnchorTopLeft": [
+    612,
+    1225
+  ],
+  "anchorTopLeft": [
+    657,
+    1270
+  ],
+  "notes": [
+    "Actually opened the accepted native GuanYu master, both light/dark native-contact rows and the fixed 1:1 boot grid with tools.view_image. No composite was used as a generation reference.",
+    "Same stocky Daoist Q-version GuanYu: warm red face, broad brown almond eyes and slanted brows, long black moustache/beard, green cloth cap with jade/gold forehead and two right-flowing tails, green/ivory/gold cloud robe, jade belt/red tassel, green boots with white toe panels.",
+    "Exactly one upright green-shaft guandao remains in anatomical right hand at viewer-left. Broad green/silver crescent blade, gold dragon socket, jade beads/red weapon tassel and bottom gold ferrule remain visible. Empty anatomical left hand stays at viewer-right hip/belt. No mirror, second weapon or hand swap observed.",
+    "Fixed boot ROIs exclude the long guandao ferrule near x310/y1200. Metadata root stays native[612,1225], output[657,1270] after uniform45px padding; source paintings are never fitted, shifted, rotated, mirrored or scaled.",
+    "Four independent poses show rest, subtle chest/shoulder inhale, both eyelids closed, then open-eye exhale. No visible cropped blade, feet or cap tails. Beard strands, cloud motifs, cape folds, tassels and fine metallic highlights vary slightly between paintings.",
+    "Native left boot soles1225/1225/1227/1226 and right1220/1219/1220/1220. Left bottom7px proxy430.5..431, right793.5..794; grid shows close support footprints with small sole-contour differences.",
+    "Forward frame4->1 loop seam,500/420/180/500ms rhythm and small changes in head/body/prop painting require complete-action original-speed user approval. Static inspection does not approve the loop."
+  ],
+  "supportObservations": [
+    {
+      "xProxyRangeNativePx": [
+        430.5,
+        431.0
+      ],
+      "xSpanNativePx": 0.5,
+      "soleBottomYExclusiveRangeNativePx": [
+        1225,
+        1227
+      ],
+      "ySpanNativePx": 2,
+      "masterXProxy": 431.0,
+      "masterSoleBottomYExclusive": 1225,
+      "perFrameXProxy": [
+        430.5,
+        431.0,
+        431.0,
+        431.0
+      ],
+      "perFrameSoleBottomYExclusive": [
+        1225,
+        1225,
+        1227,
+        1226
+      ]
+    },
+    {
+      "xProxyRangeNativePx": [
+        793.5,
+        794.0
+      ],
+      "xSpanNativePx": 0.5,
+      "soleBottomYExclusiveRangeNativePx": [
+        1219,
+        1220
+      ],
+      "ySpanNativePx": 1,
+      "masterXProxy": 793.0,
+      "masterSoleBottomYExclusive": 1220,
+      "perFrameXProxy": [
+        794.0,
+        793.5,
+        794.0,
+        793.5
+      ],
+      "perFrameSoleBottomYExclusive": [
+        1220,
+        1219,
+        1220,
+        1220
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "id": "viewer_left_boot_support_variation",
+      "value": {
+        "xProxyRangeNativePx": [
+          430.5,
+          431.0
+        ],
+        "xSpanNativePx": 0.5,
+        "soleBottomYExclusiveRangeNativePx": [
+          1225,
+          1227
+        ],
+        "ySpanNativePx": 2,
+        "masterXProxy": 431.0,
+        "masterSoleBottomYExclusive": 1225,
+        "perFrameXProxy": [
+          430.5,
+          431.0,
+          431.0,
+          431.0
+        ],
+        "perFrameSoleBottomYExclusive": [
+          1225,
+          1225,
+          1227,
+          1226
+        ]
+      },
+      "threshold": "Grounded support should remain visually stable. Fixed-ROI bottom7px contour proxy is not whole-foot tracking; no per-frame alignment was applied. Original-speed user review remains pending.",
+      "files": [
+        "animations/classic-sanguo-guanyu/front3q/idle/source/frame-01-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/idle/source/frame-02-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/idle/source/frame-03-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/idle/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "viewer_right_boot_support_variation",
+      "value": {
+        "xProxyRangeNativePx": [
+          793.5,
+          794.0
+        ],
+        "xSpanNativePx": 0.5,
+        "soleBottomYExclusiveRangeNativePx": [
+          1219,
+          1220
+        ],
+        "ySpanNativePx": 1,
+        "masterXProxy": 793.0,
+        "masterSoleBottomYExclusive": 1220,
+        "perFrameXProxy": [
+          794.0,
+          793.5,
+          794.0,
+          793.5
+        ],
+        "perFrameSoleBottomYExclusive": [
+          1220,
+          1219,
+          1220,
+          1220
+        ]
+      },
+      "threshold": "Grounded support should remain visually stable. Fixed-ROI bottom7px contour proxy is not whole-foot tracking; no per-frame alignment was applied. Original-speed user review remains pending.",
+      "files": [
+        "animations/classic-sanguo-guanyu/front3q/idle/source/frame-01-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/idle/source/frame-02-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/idle/source/frame-03-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/idle/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "idle_painted_identity_prop_continuity_pending",
+      "value": "Subtle head/shoulder volume, beard/cap-tail curves, gold cloud motifs, belt/weapon tassels and guandao socket highlights change between native poses.",
+      "threshold": "User must judge complete-action identity, rigid weapon and painted-detail stability at original speed.",
+      "files": [
+        "animations/classic-sanguo-guanyu/front3q/idle/source/frame-01-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/idle/source/frame-02-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/idle/source/frame-03-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/idle/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "idle_blink_forward_loop_pending",
+      "value": "Frame3 closes both eyes and frame4 reopens. Forward4->1 seam and500/420/180/500ms rhythm remain unapproved.",
+      "threshold": "Whole-action original-speed approval required; no automatic anatomy/seam acceptance.",
+      "files": [
+        "animations/classic-sanguo-guanyu/front3q/idle/source/frame-01-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/idle/source/frame-02-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/idle/source/frame-03-v1.png",
+        "animations/classic-sanguo-guanyu/front3q/idle/source/frame-04-v1.png"
+      ]
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "newAcceptedActions": 0
+}
