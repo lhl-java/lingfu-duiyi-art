@@ -1,0 +1,31 @@
+{
+  "entityId": "classic-shuihu-linchong",
+  "actionId": "enter",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": ["qa/continuation-20261127/linchong-enter-native-contact.png", "qa/continuation-20261127/linchong-enter-native-boot-grid.png"],
+  "sourceAnchorTopLeft": [615.5, 1195],
+  "anchorTopLeft": [660.5, 1240],
+  "sharedRootRegistration": "records/continuation-20261127/linchong-registration-plan.json",
+  "sharedRootRegistrationSha256": "558e9423a68d0726553cdb600d59265bc9cba81f011a970f4bdbb6ca6dce8c0e",
+  "rootObservation": "Own frozen boot root retained as metadata. Spear gold lower finial and cape do not define ground. No source was moved, fitted, mirrored or scaled.",
+  "motionObservation": "Gather with lowered head and open empty hand -> actual viewer-left boot step -> both planted open-chest presentation -> nod/open-palm reveal -> hand lowers and spear collects -> ready. Anatomical right viewer-left holds one complete long green-shaft silver spear throughout, opposite left viewer-right remains empty. Fair face, short moustache and short pointed goatee, green warrior cloth cap, ivory gold-cloud robe, green-gold cape and two green ivory boots remain recognizable. Frame3 smiles with slightly parted lips. Frame5 is narrower in torso/cape and draws spear inward; frame6 opens out again.",
+  "noActualClippingObserved": true,
+  "nativeMargin24pxPassingFrames": 1,
+  "nativeMargin24pxFailingFrames": [2,3,4,5,6],
+  "minimumNativeVisibleMarginPx": 15,
+  "originalSpeedPlaybackActuallyViewed": false,
+  "postPackageContactsActuallyViewed": true,
+  "postPackageInspectedFiles": ["delivery/animations/classic-shuihu-linchong/front3q/enter/previews/contact-light-dark.png", "delivery/animations/classic-shuihu-linchong/front3q/enter/previews/contact-128-light-dark.png"],
+  "warnings": [
+    {"id":"whole_action_user_review_pending","severity":"review_required","value":"Static native master, six-frame cleaned light/dark contact and native1:1 boot grid actually viewed. Original-speed whole-action visual review remains pending; no GUI used."},
+    {"id":"actual_step_side_and_amplitude_differs_from_prompt","severity":"review_required","frame":2,"value":"Actual viewer-left boot lifts: sole1125 vs accepted1193, 68px higher; viewer-right sole1196 vs accepted1195. Prompt requested viewer-right about10px. Weapon hands stay correct. No mirror/translation applied."},
+    {"id":"native_spear_tip_thin_margin_complete","severity":"review_required","value":"Frames2..6 top margins16/16/15/18/21px below requested24; all six whole silver spear points remain visible with no alpha>8 external-edge contact. Raw sources preserved; padding does not repair clipping."},
+    {"id":"head_torso_cape_weapon_continuity_review","severity":"review_required","value":"Frame3 has slightly open smiling lips. Frame5 draws spear inward and presents narrower torso/cape silhouette; frame6 opens out again. Native1:1 final boot support proxies437.5/771 vs master463/768, soles1200/1197 vs1193/1195; no sudden152px last-frame inner jump observed. Original-speed volume/gesture continuity still requires user review."},
+    {"id":"unity_atlas_runtime_unverified","severity":"review_required","value":"3x2 4080x2720 atlas,8px outer padding16px gaps,no extrusion; Unity filtering/compression/foot pivot and reveal event240ms not_started."}
+  ],
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false
+}

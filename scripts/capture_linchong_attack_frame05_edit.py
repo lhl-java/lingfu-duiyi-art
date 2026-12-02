@@ -1,0 +1,32 @@
+"""One permitted precise edit for visibly bent spear; preserves initial birth capture."""
+import argparse,hashlib,json,shutil
+from pathlib import Path
+from datetime import datetime,timezone
+from PIL import Image
+ROOT=Path(__file__).resolve().parents[1];REC='records/continuation-20261127';PREFIX=f'{REC}/linchong-attack-native-frame-05-v2'
+def sha(p):return hashlib.sha256((ROOT/p).read_bytes()).hexdigest()
+def read(p):return json.loads((ROOT/p).read_text(encoding='utf-8'))
+def write(p,d):q=ROOT/p;q.parent.mkdir(parents=True,exist_ok=True);q.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+def stamp():return datetime.now(timezone.utc).isoformat()
+p=argparse.ArgumentParser();p.add_argument('--prepare',action='store_true');p.add_argument('--receipt-json');args=p.parse_args()
+runtime=f'{REC}/linchong-attack-runtime-plan-v2.json';birth=f'{REC}/linchong-attack-native-plan.json';source='animations/classic-shuihu-linchong/front3q/attack/source/frame-05-v2.png';prompt='prompts/continuation-20261127/linchong-attack/native-frame-05-retract-v2-straight-spear.txt';ri=PREFIX+'-reference-inputs.json';receipt=PREFIX+'-imagegen-receipt.json';call=PREFIX+'-call02.json'
+if args.prepare:
+ assert not (ROOT/runtime).exists() and not (ROOT/source).exists()
+ plan=read(birth);old=plan['frames'][4]['source'];master=plan['approvedMaster']['path']
+ text='Use case: precise-object-edit. ONE native1254x1254 RGBA full-body LinChong Daoist Q-version attack RETRACT frame. Image1 PRIMARY is the project user-approved LinChong native master: exact identity/costume/painted material/full ONE green-shaft silver spear. Image2 is the actual failed RETRACT frame to edit. Change ONLY its visibly bent spear shaft and lower gold finial position: make the full pole ONE RIGID STRAIGHT CONTINUOUS LINE from silver head through gold socket, anatomical RIGHT grip at viewer-left and all the way to the gold bottom finial. Continue the existing upper shaft angle downward toward viewer-right; the lower green pole must NOT bend back toward viewer-left, fork, curve, kink, split or shorten. Keep head and grip direction, place full lower finial safely inside canvas near lower trouser area if the straight pole naturally overlaps cloth. Preserve both hands, face, short moustache/goatee, cap/tails, robe/cape/belt/tassels, body scale, current two grounded boots and every other current pose detail exactly. Opposite anatomical LEFT hand viewer-right stays EMPTY. No camera or whole body change, translation, crop, fitting, mirror, scale or extra weapon. Full character and weapon with clean native transparency, no floor/shadow/FX/text/panels. Preserve source canvas1254square, no programmatic art. Single edited frame; every part complete and with comfortable margin.\n'
+ q=ROOT/prompt;q.write_text(text,encoding='utf-8')
+ refs=[]
+ for path,role in [(master,'PRIMARY user-accepted native LinChong identity, costume, original straight complete green spear and painted Daoist Q-version style'),(old,'EDIT TARGET actual failed attack retract frame05-v1: preserve pose and all body details, correct ONLY visibly bent lower spear into one straight continuous rigid pole')]:refs.append(dict(path=path,absolutePath=str(ROOT/path),sha256=sha(path),role=role,actuallyViewedBeforeCall=True,actuallyAttached=True,viewedAt=stamp(),viewTool='tools.view_image'))
+ write(ri,dict(entityId=plan['entityId'],actionId='attack',frame=5,referenceImages=refs,prompt=prompt,promptSha256=sha(prompt),recordedAt=stamp(),viewEvidence='Both native master and failed target actually opened with tools.view_image immediately before prepare; both absolute paths submitted.'))
+ plan.update(recordedAt=stamp(),runtimeSelectionVersion=2,sourceCaptureBirthPlan=birth,sourceCaptureBirthPlanSha256=sha(birth),revisionReason='One precise edit of visibly bent frame05 green spear; preserve v1 source and its capture plan.',supersededSources=[dict(path=old,sha256=sha(old),generationRecord=old+'.generation.json')])
+ f=plan['frames'][4];f.update(source=source,prompt=prompt,promptSha256=sha(prompt),referenceInputRecord=ri,sourceCapturePlan=runtime,sourceCaptureAttempt=2)
+ for f in plan['frames']:
+  if f['frame']!=5:f.update(sourceCapturePlan=birth,sourceCapturePlanSha256=sha(birth))
+ write(runtime,plan);write(call,dict(status='prepared_not_success',attempt=2,preparedAt=stamp(),tool='image_gen.imagegen',actualModel=None,actualQuality=None))
+ print(json.dumps(dict(action='attack',frame=5,prompt=text,referenced_image_paths=[r['absolutePath'] for r in refs],transparent_background=True)));raise SystemExit
+data=json.loads(args.receipt_json);assert read(call)['status']=='prepared_not_success';write(receipt,dict(**data,recordedAt=stamp(),target=source,actualModel=None,actualQuality=None))
+native=Path(data['nativeCacheFile']);target=ROOT/source;assert native.is_file() and not target.exists();shutil.copy2(native,target)
+with Image.open(target) as im:size=list(im.size);mode=im.mode;fmt=im.format
+refs=read(ri)['referenceImages'];g=dict(schemaVersion=1,entityId='classic-shuihu-linchong',entityName='林冲',actionId='attack',frame=5,phase='retract',file=source,sha256=sha(source),generatedAt=stamp(),timeEvidence='Captured immediately in same functions.exec as builtin return',tool='image_gen.imagegen',route='builtin',artSource='host_image',actualModel=None,actualQuality=None,modelQualityDisclosure='Host-managed; undisclosed',prompt=prompt,promptSha256=sha(prompt),actualPrompt=(ROOT/prompt).read_text(encoding='utf-8'),submittedParameters=dict(transparent_background=True,referenced_image_paths=[r['absolutePath'] for r in refs]),references=refs,referenceInputRecord=ri,generationPlan=runtime,generationPlanSha256=sha(runtime),sourceCaptureBirthPlan=birth,sourceCaptureBirthPlanSha256=sha(birth),evidence=dict(receipt=receipt,nativeCacheFile=str(native),outputHint=data['outputHint'],toolReturnKeys=data['toolReturnKeys']),nativeCanvas=size,width=size[0],height=size[1],mode=mode,format=fmt,outputKind='direct_ai_edited_original_keyframe',operation='byte_identical_copy_of_native_returned_image',editTarget=refs[1],artAcceptance='candidate_pending_user_review',userReviewConfirmed=False,unityValidation='not_started')
+g['actualPrompt']=g['actualPrompt'].strip();g['submittedPromptWhitespaceTrimmed']=True
+write(source+'.generation.json',g);write(call,{**read(call),'status':'success','source':source,'sourceSha256':sha(source),'receipt':receipt,'completedAt':stamp()});print(json.dumps(dict(source=source,size=size,mode=mode,sha256=sha(source))))

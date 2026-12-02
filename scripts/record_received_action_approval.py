@@ -60,6 +60,7 @@ for entry in overview['actions']:
                     'alpha_le8_cleanup_then_uniform45px_padding_no_scaling_no_perframe_registration',
                     'alpha_le8_cleanup_then_uniform45px_transparent_padding_no_scale_or_per_frame_fit',
                     'uniform_alpha_le8_cleanup_then45px_transparent_padding_only_no_fit_shift_scale',
+                    'uniform_alpha_le8_cleanup_then45px_transparent_padding_only',
                     'uniform_alpha_le8_cleanup_then45px_padding_only_no_fit_shift_scale',
                 }, 'Unknown declared native-alpha operation'
                 image.putalpha(image.getchannel('A').point(lambda p:0 if p<=8 else p))

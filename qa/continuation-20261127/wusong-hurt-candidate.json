@@ -1,0 +1,201 @@
+{
+  "entityId": "classic-shuihu-wusong",
+  "actionId": "hurt",
+  "recordedAt": "2026-12-02T03:53:44.651180+00:00",
+  "animation": "delivery/animations/classic-shuihu-wusong/front3q/hurt/animation.json",
+  "animationSha256": "c63eeb7e7c6d8f4795b88a78bcfa87ffa4c8b41471296226b1fde5ce6a94cf33",
+  "sourceCount": 4,
+  "frameCount": 4,
+  "durationsMs": [
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 400,
+  "events": [
+    {
+      "name": "custom:recoil",
+      "atMs": 160
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 0,
+  "warnings": [
+    {
+      "id": "complete_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Actual static native/contact/1:1 boot grids inspected. Whole action original-speed human review remains pending; no original-speed playback claim."
+    },
+    {
+      "id": "native_faint_alpha_and_color_encoding_unverified",
+      "severity": "review_required",
+      "value": "Native faint alpha<=8 pixels preserved in originals; delivery only clears alpha<=8 uniformly. Native has no ICC/sRGB declaration; no verified sRGB claim."
+    },
+    {
+      "id": "unity_atlas_filtering_unverified",
+      "severity": "review_required",
+      "value": "2x2 fixed2720 atlas, outer8/gap16/no extrusion; Unity filtering/compression/import and runtime timing not_started."
+    },
+    {
+      "id": "hurt_sabre_head_and_volume_continuity_review",
+      "severity": "review_required",
+      "value": "Recoil changes head tilt, shoulder contour and two sabre angles; ease/recovery settle back. Original-speed body/weapon volume and sole support continuity require whole-action human judgment. Distinct hashes alone do not establish animation quality."
+    },
+    {
+      "id": "hurt_recoil_boot_support_and_fast_ease_review",
+      "severity": "review_required",
+      "value": "Frame02 boot-only bottom7px proxies shift about23/31px left from own master; frame03 returns near master support and already shows open-eye small smile. Full original-speed reaction/support continuity needs user judgment. These proxies alone do not prove an entire foot translation. No source edit or programmatic alignment."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-wusong/front3q/hurt/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-wusong/front3q/hurt/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 3,
+      "severity": "review_required",
+      "value": [
+        48,
+        18,
+        49,
+        35
+      ],
+      "files": [
+        "animations/classic-shuihu-wusong/front3q/hurt/source/frame-03-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas hair/blade/boot pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-wusong/front3q/hurt/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 4,
+      "severity": "review_required",
+      "value": [
+        49,
+        21,
+        49,
+        36
+      ],
+      "files": [
+        "animations/classic-shuihu-wusong/front3q/hurt/source/frame-04-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas hair/blade/boot pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-wusong/front3q/hurt/source/frame-04-v1.png"
+      ]
+    }
+  ],
+  "measurements": "qa/continuation-20261127/wusong-hurt-native-measurements.json",
+  "manualObservation": "qa/continuation-20261127/wusong-hurt-manual-observation.json",
+  "registration": "qa/continuation-20261127/wusong-hurt-registration.json",
+  "referenceList": "records/continuation-20261127/wusong-hurt-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/wusong-hurt-reference-list.md",
+  "contactSheet": "delivery/animations/classic-shuihu-wusong/front3q/hurt/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/classic-shuihu-wusong/front3q/hurt/previews/hurt-light-512.gif",
+  "previews": [
+    "delivery/animations/classic-shuihu-wusong/front3q/hurt/previews/hurt-light-512.gif",
+    "delivery/animations/classic-shuihu-wusong/front3q/hurt/previews/hurt-light-128.gif",
+    "delivery/animations/classic-shuihu-wusong/front3q/hurt/previews/hurt-dark-512.gif",
+    "delivery/animations/classic-shuihu-wusong/front3q/hurt/previews/hurt-dark-128.gif",
+    "delivery/animations/classic-shuihu-wusong/front3q/hurt/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/classic-shuihu-wusong/front3q/hurt/previews/hurt-light-512.gif",
+      "sha256": "196f2209bb3c65dab5fa55b131d4f4c83f7122bd16e170e319226c06609c30bb",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-shuihu-wusong/front3q/hurt/previews/hurt-light-128.gif",
+      "sha256": "5a6e45d0b9f525db4f1067f19035528ae600d5426b016e840f55ac01c0aa6242",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-shuihu-wusong/front3q/hurt/previews/hurt-dark-512.gif",
+      "sha256": "76ef15c1f440911c9f3879fa615954dac6be639c7a246caf3e4afaa63d12bb47",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-shuihu-wusong/front3q/hurt/previews/hurt-dark-128.gif",
+      "sha256": "d7ce9be1afa97ea789be8c1a0444b52a634bfd5f8cbd8c2f0d178ebba388612f",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "technicalChecks": {
+    "fourDistinctNativeGenerations": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false
+}

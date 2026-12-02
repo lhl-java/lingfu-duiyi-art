@@ -28,9 +28,25 @@
       "sha256": "c1ac339e5567099911dce57c3230743c1551accc805ec7875453c4083939e53e"
     }
   ],
-  "artAcceptance": "candidate_pending_user_review",
+  "artAcceptance": "accepted_2d_action_art_stage",
   "userReviewConfirmed": false,
   "unityValidation": "not_started",
   "actualModel": null,
-  "actualQuality": null
+  "actualQuality": null,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 7 套动作全部通过",
+    "evidence": "records/user-reviews/20261201/anim-classic-sanguo-zhangfei-portrait-exit.json",
+    "evidenceSha256": "b37d2f82c144b4d871079ca869b3328d9e26cab6aa11a2b5e5c468c735cbdd48",
+    "observedAt": "2026-12-02T03:21:11.673153+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-sanguo-zhangfei/front3q/exit-v2/atlas.png",
+      "sha256": "8321cd0231e2688ae0004139ecd8faa7958b15c51ecf0ac4c9aac49dd328595b"
+    },
+    "reviewedSequenceSha256": "15cbcd70ba952983baacd699949125d53fde3524d8358bd56eecff0042c8259c",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

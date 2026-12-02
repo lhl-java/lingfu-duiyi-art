@@ -3,7 +3,7 @@
   "actionId": "enter",
   "recordedAt": "2026-12-02T02:31:08.405434+00:00",
   "animation": "delivery/animations/classic-sanguo-zhugeliang/front3q/enter/animation.json",
-  "animationSha256": "15477850b219f47529227a7b9892d90d9ff7a55cbe60cbbef9dd7fdda8183965",
+  "animationSha256": "1baaeb8e956d2348f4e99c76cce1c3e81bcf3028750f811e81075595ba4d9704",
   "sourceCount": 6,
   "frameCount": 6,
   "durationsMs": [
@@ -21,9 +21,9 @@
       "atMs": 240
     }
   ],
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "releaseReady": false,
   "releaseBlockerCount": 0,
@@ -215,5 +215,27 @@
   },
   "sharedInventoryModified": false,
   "actionContractModified": false,
-  "allGameArtComplete": false
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 7 套动作全部通过",
+    "evidence": "records/user-reviews/20261201/anim-classic-sanguo-zhugeliang-portrait-enter.json",
+    "evidenceSha256": "42abdc1382edb482e756180779445a0daba44935f2b207f6f094727239a79e78",
+    "observedAt": "2026-12-02T03:21:11.673153+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-sanguo-zhugeliang/front3q/enter/atlas.png",
+      "sha256": "697c56ccddb22fa48e2315e48058425f42d894b325a1e7ae3b1981ecd2a53b69"
+    },
+    "reviewedSequenceSha256": "22074316bdb644925935105499ca7876840f0b250702fcdc7cb0e50dbda6b489",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": null,
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "这 7 套动作全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "warningsRecordedBeforeUserApproval": true
 }

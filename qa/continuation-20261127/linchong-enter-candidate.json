@@ -1,0 +1,273 @@
+{
+  "entityId": "classic-shuihu-linchong",
+  "actionId": "enter",
+  "recordedAt": "2026-12-02T03:40:22.098062+00:00",
+  "animation": "delivery/animations/classic-shuihu-linchong/front3q/enter/animation.json",
+  "animationSha256": "e8f244d8c4b3716ac5ad5750b5300e4e7f81b5da17747e8deaa7b83d7661392e",
+  "sourceCount": 6,
+  "frameCount": 6,
+  "durationsMs": [
+    80,
+    80,
+    80,
+    120,
+    100,
+    100
+  ],
+  "totalDurationMs": 560,
+  "events": [
+    {
+      "name": "custom:reveal",
+      "atMs": 240
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 0,
+  "warnings": [
+    {
+      "id": "whole_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Static native master, six-frame cleaned light/dark contact and native1:1 boot grid actually viewed. Original-speed whole-action visual review remains pending; no GUI used."
+    },
+    {
+      "id": "actual_step_side_and_amplitude_differs_from_prompt",
+      "severity": "review_required",
+      "frame": 2,
+      "value": "Actual viewer-left boot lifts: sole1125 vs accepted1193, 68px higher; viewer-right sole1196 vs accepted1195. Prompt requested viewer-right about10px. Weapon hands stay correct. No mirror/translation applied."
+    },
+    {
+      "id": "native_spear_tip_thin_margin_complete",
+      "severity": "review_required",
+      "value": "Frames2..6 top margins16/16/15/18/21px below requested24; all six whole silver spear points remain visible with no alpha>8 external-edge contact. Raw sources preserved; padding does not repair clipping."
+    },
+    {
+      "id": "head_torso_cape_weapon_continuity_review",
+      "severity": "review_required",
+      "value": "Frame3 has slightly open smiling lips. Frame5 draws spear inward and presents narrower torso/cape silhouette; frame6 opens out again. Native1:1 final boot support proxies437.5/771 vs master463/768, soles1200/1197 vs1193/1195; no sudden152px last-frame inner jump observed. Original-speed volume/gesture continuity still requires user review."
+    },
+    {
+      "id": "unity_atlas_runtime_unverified",
+      "severity": "review_required",
+      "value": "3x2 4080x2720 atlas,8px outer padding16px gaps,no extrusion; Unity filtering/compression/foot pivot and reveal event240ms not_started."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-linchong/front3q/enter/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 2,
+      "severity": "review_required",
+      "value": [
+        267,
+        16,
+        242,
+        58
+      ],
+      "files": [
+        "animations/classic-shuihu-linchong/front3q/enter/source/frame-02-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-linchong/front3q/enter/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 3,
+      "severity": "review_required",
+      "value": [
+        217,
+        16,
+        238,
+        57
+      ],
+      "files": [
+        "animations/classic-shuihu-linchong/front3q/enter/source/frame-03-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-linchong/front3q/enter/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 4,
+      "severity": "review_required",
+      "value": [
+        259,
+        15,
+        235,
+        56
+      ],
+      "files": [
+        "animations/classic-shuihu-linchong/front3q/enter/source/frame-04-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-linchong/front3q/enter/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 5,
+      "severity": "review_required",
+      "value": [
+        332,
+        18,
+        272,
+        59
+      ],
+      "files": [
+        "animations/classic-shuihu-linchong/front3q/enter/source/frame-05-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 5,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-linchong/front3q/enter/source/frame-05-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 6,
+      "severity": "review_required",
+      "value": [
+        270,
+        21,
+        200,
+        54
+      ],
+      "files": [
+        "animations/classic-shuihu-linchong/front3q/enter/source/frame-06-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 6,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-linchong/front3q/enter/source/frame-06-v1.png"
+      ]
+    }
+  ],
+  "measurements": "qa/continuation-20261127/linchong-enter-native-measurements.json",
+  "manualObservation": "qa/continuation-20261127/linchong-enter-manual-observation.json",
+  "registration": "qa/continuation-20261127/linchong-enter-registration.json",
+  "referenceList": "records/continuation-20261127/linchong-enter-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/linchong-enter-reference-list.md",
+  "contactSheet": "delivery/animations/classic-shuihu-linchong/front3q/enter/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/classic-shuihu-linchong/front3q/enter/previews/enter-light-512.gif",
+  "previews": [
+    "delivery/animations/classic-shuihu-linchong/front3q/enter/previews/enter-light-512.gif",
+    "delivery/animations/classic-shuihu-linchong/front3q/enter/previews/enter-light-128.gif",
+    "delivery/animations/classic-shuihu-linchong/front3q/enter/previews/enter-dark-512.gif",
+    "delivery/animations/classic-shuihu-linchong/front3q/enter/previews/enter-dark-128.gif",
+    "delivery/animations/classic-shuihu-linchong/front3q/enter/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/classic-shuihu-linchong/front3q/enter/previews/enter-light-512.gif",
+      "sha256": "c839f2d089b31ab44482087a4ff3355fd26f0b2ef2f421f71204c8681c26ada4",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-shuihu-linchong/front3q/enter/previews/enter-light-128.gif",
+      "sha256": "2d4ec5c8f0f15f3d20fa333f644ed802ecb2db2166e961bb0aab7990bbc0d46e",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-shuihu-linchong/front3q/enter/previews/enter-dark-512.gif",
+      "sha256": "60d8a8fb5ab5e03754e4f805c17e2349aa8611363c77ee7c56499ec3ccc4597d",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-shuihu-linchong/front3q/enter/previews/enter-dark-128.gif",
+      "sha256": "3402b13b233a5d4c73a139ad591da5b0d5ee2f230361f0ec2cea499dd5fb96da",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "technicalChecks": {
+    "sixDistinctNativeGenerations": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false
+}
