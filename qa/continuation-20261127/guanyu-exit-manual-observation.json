@@ -1,0 +1,49 @@
+{
+  "entityId": "classic-sanguo-guanyu",
+  "actionId": "exit",
+  "recordedAt": "2026-12-02T01:55:32.211232+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/guanyu-exit-native-contact.png",
+    "qa/continuation-20261127/guanyu-exit-native-boot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    612,
+    1225
+  ],
+  "anchorTopLeft": [
+    657,
+    1270
+  ],
+  "basis": "Only own accepted GuanYu native boots431/1225 and793/1220, excluding far-left guandao finial. Shared own-character registration SHA05fd492a921e75f383b7d0cd5b5ad71d87703510b651f1c8580d619f558bd37b. Metadata only; no artwork movement.",
+  "motionObservation": "Lowered eyelids and empty left hand -> gaze/weight prepare -> visible lifted viewer-right boot sidestep -> open empty left farewell palm -> lowered hand/narrower collected stance -> upright settle. The entire blade and lower finial remain inside canvas; all six requested20px alpha>8 margin conditions pass.",
+  "bladeEdgeObservation": null,
+  "warnings": [
+    {
+      "id": "whole_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Actual static native contact and1:1 boot-grid inspection completed; whole-action original-speed continuity still requires user review."
+    },
+    {
+      "id": "source_alpha_encoding_unverified",
+      "severity": "review_required",
+      "value": "Native faint alpha<=8 speckle and missing ICC/sRGB tags are preserved in source; delivery uses the same uniform alpha<=8 cleanup. No native repaint or verified sRGB claim."
+    },
+    {
+      "id": "exit_body_volume_continuity_review",
+      "severity": "review_required",
+      "value": "Frame5 collection pose has narrower lower-body/robe stance than the accepted master and adjacent frames. Whole-action body-volume continuity requires user review; no fitting/translation/scale was applied."
+    },
+    {
+      "id": "exit_runtime_removal_unverified",
+      "severity": "review_required",
+      "value": "The final source is a fully painted settle pose. custom:leave@400ms is metadata for runtime removal; no Unity event, fade or runtime disappearance verification has occurred."
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false
+}

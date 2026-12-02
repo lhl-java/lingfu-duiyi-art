@@ -1,0 +1,192 @@
+{
+  "entityId": "classic-sanguo-guanyu",
+  "actionId": "exit",
+  "recordedAt": "2026-12-02T01:55:39.610843+00:00",
+  "animation": "delivery/animations/classic-sanguo-guanyu/front3q/exit/animation.json",
+  "animationSha256": "80b92d194a8b73e68a7926858d7041c8f717b8c0c56644eaf94de4cd484d3d86",
+  "sourceCount": 6,
+  "frameCount": 6,
+  "durationsMs": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    160
+  ],
+  "totalDurationMs": 560,
+  "events": [
+    {
+      "name": "custom:leave",
+      "atMs": 400
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 0,
+  "warnings": [
+    {
+      "id": "whole_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Actual static native contact and1:1 boot-grid inspection completed; whole-action original-speed continuity still requires user review."
+    },
+    {
+      "id": "source_alpha_encoding_unverified",
+      "severity": "review_required",
+      "value": "Native faint alpha<=8 speckle and missing ICC/sRGB tags are preserved in source; delivery uses the same uniform alpha<=8 cleanup. No native repaint or verified sRGB claim."
+    },
+    {
+      "id": "exit_body_volume_continuity_review",
+      "severity": "review_required",
+      "value": "Frame5 collection pose has narrower lower-body/robe stance than the accepted master and adjacent frames. Whole-action body-volume continuity requires user review; no fitting/translation/scale was applied."
+    },
+    {
+      "id": "exit_runtime_removal_unverified",
+      "severity": "review_required",
+      "value": "The final source is a fully painted settle pose. custom:leave@400ms is metadata for runtime removal; no Unity event, fade or runtime disappearance verification has occurred."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-sanguo-guanyu/front3q/exit/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-sanguo-guanyu/front3q/exit/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-sanguo-guanyu/front3q/exit/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-sanguo-guanyu/front3q/exit/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 5,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-sanguo-guanyu/front3q/exit/source/frame-05-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 6,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-sanguo-guanyu/front3q/exit/source/frame-06-v1.png"
+      ]
+    }
+  ],
+  "measurements": "qa/continuation-20261127/guanyu-exit-native-measurements.json",
+  "manualObservation": "qa/continuation-20261127/guanyu-exit-manual-observation.json",
+  "registration": "qa/continuation-20261127/guanyu-exit-registration.json",
+  "referenceList": "records/continuation-20261127/guanyu-exit-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/guanyu-exit-reference-list.md",
+  "contactSheet": "delivery/animations/classic-sanguo-guanyu/front3q/exit/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/classic-sanguo-guanyu/front3q/exit/previews/exit-light-512.gif",
+  "previews": [
+    "delivery/animations/classic-sanguo-guanyu/front3q/exit/previews/exit-light-512.gif",
+    "delivery/animations/classic-sanguo-guanyu/front3q/exit/previews/exit-light-128.gif",
+    "delivery/animations/classic-sanguo-guanyu/front3q/exit/previews/exit-dark-512.gif",
+    "delivery/animations/classic-sanguo-guanyu/front3q/exit/previews/exit-dark-128.gif",
+    "delivery/animations/classic-sanguo-guanyu/front3q/exit/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/classic-sanguo-guanyu/front3q/exit/previews/exit-light-512.gif",
+      "sha256": "6606212fbb394e3d022e08f6f093aba1fd2da20c9e2566d8ba4aa287d80952e6",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        160
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-sanguo-guanyu/front3q/exit/previews/exit-light-128.gif",
+      "sha256": "e58257d1e1b87be0c4b1e6a8dfd85ec93c524e57e641cd1b9bd4a6b1f5c335b8",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        160
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-sanguo-guanyu/front3q/exit/previews/exit-dark-512.gif",
+      "sha256": "c0f3c95107a3618b4e0936db4cb3a822234fbdfc120cc3befef91952310c9956",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        160
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-sanguo-guanyu/front3q/exit/previews/exit-dark-128.gif",
+      "sha256": "0350767296a828f33dab8747c607f45d7f926f75875c4319e02dc65210ea22c2",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        160
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "technicalChecks": {
+    "sixDistinctNativeGenerations": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false
+}
