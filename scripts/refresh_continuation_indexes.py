@@ -243,8 +243,10 @@ def main():
         uiSpringControlRequiredStates=len(control_variants), uiSpringControlAcceptedStates=len(control_theme),
         acceptedActionNativePoses=sum(a.get("actualFrames", 0) or 0 for a in accepted_actions),
         acceptedActionFrameOutputFiles=len(accepted_action_outputs),
-        requiredActions=len(contract["actions"]), completeActionsAccepted=len(accepted_actions), completeActionsProduced=len(accepted_actions),
+        requiredActions=len(contract["actions"]), completeActionsAccepted=len(accepted_actions),
+        completeActionsProduced=len(accepted_actions)+len(candidate_actions),
         completeActionCandidatesProduced=len(candidate_actions), fullActionPackagesOnDisk=len(accepted_actions)+len(candidate_actions),
+        actionCountingNote="Produced counts existing complete packages, including candidates; Accepted requires actual human approval. A produced package is not final approval or Unity validation.",
         remainingUnacceptedActions=len(missing_actions), requiredFXSequences=categories["fx-sequence"]["rows"],
         acceptedFXSequences=categories["fx-sequence"]["acceptedRows"], wholeGameArtComplete=False, readyForFinalSubmission=False)
     inventory.update(summary=summary, updatedAt=now)

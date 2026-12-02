@@ -56,7 +56,7 @@ def main():
     amap = read(BASE + '/atlas.json')
     assert sha(BASE + '/atlas.png') == amap['sha256']
     refs = read(REC + '/guanyu-enter-reference-list.json')
-    frames, caches, rows = [], [], []
+    frames, caches, rows, cache_probes = [], [], [], []
     for index, (f, p, ref) in enumerate(zip(animation['frames'], plan['frames'], refs['frames'])):
         source = p['source']
         g = read(source + '.generation.json')
@@ -73,8 +73,29 @@ def main():
         assert g['submittedParameters'] == {'transparent_background': True, 'referenced_image_paths': [expected_ref['absolutePath']]}
         assert receipt['captureSameExec'] and receipt['frame'] == index + 1 and receipt['target'] == source
         assert receipt['nativeCacheFile'] == g['evidence']['nativeCacheFile']
+        successful_calls = []
+        for callpath in (ROOT / REC).glob(f'guanyu-enter-native-frame-{index + 1:02d}-call*.json'):
+            call = read(callpath.relative_to(ROOT).as_posix())
+            if call.get('success') is True:
+                successful_calls.append((callpath.relative_to(ROOT).as_posix(), call))
+        assert len(successful_calls) == 1
+        callpath, call = successful_calls[0]
+        assert call['source'] == source and call['sourceSha256'] == g['sha256']
+        assert call['receipt'] == g['evidence']['receipt']
+        assert call['referenceInputRecord'] == p['referenceInputRecord']
+        # Host caches are historical capture locations, not required project
+        # files. A clone must verify from its saved source and success receipt.
         cache = Path(receipt['nativeCacheFile'])
-        assert cache.is_file() and hashlib.sha256(cache.read_bytes()).hexdigest() == g['sha256']
+        cache_hash, cache_error = None, None
+        try:
+            if cache.is_file():
+                cache_hash = hashlib.sha256(cache.read_bytes()).hexdigest()
+        except OSError as error:
+            cache_error = type(error).__name__
+        cache_probes.append(dict(frame=index + 1, historicalNativeCacheFile=str(cache),
+            currentCacheSha256=cache_hash, currentCacheMatchesSavedSource=cache_hash == g['sha256'],
+            probeError=cache_error, savedSuccessCall=callpath, savedSuccessCallSha256=sha(callpath),
+            savedSourceAndCaptureReceiptVerified=True, hostCacheRequiredForReproduction=False))
         caches.append(receipt['nativeCacheFile'])
         assert ref['deliveryFrame'] == BASE + '/' + f['file']
         assert g['actualModel'] is None and g['actualQuality'] is None
@@ -129,6 +150,9 @@ def main():
     report = dict(entityId=EID, actionId='enter', recordedAt=datetime.now(timezone.utc).isoformat(),
         animation=BASE + '/animation.json', animationSha256=sha(BASE + '/animation.json'),
         rows=rows, sourceCount=6, distinctSourceCachePaths=6, distinctOutputPixelHashes=6,
+        currentHostCacheProbes=cache_probes,
+        currentHostCachesMatchingSavedSources=sum(p['currentCacheMatchesSavedSource'] for p in cache_probes),
+        verificationUsesProjectSourcesAndSavedCaptureReceipts=True, historicalHostCachesRequired=False,
         allProtectedProvenanceHashesUnchanged=True, newBuiltinGenerationsThisBatch=6, generationCallsDuringPackaging=0,
         transformations='Only alpha<=8 to0 with RGB unchanged, then45px zeroRGBA padding. No fitting, translation, scale, mirroring, rotation or warp.',
         atlas=dict(path=BASE + '/atlas.png', sha256=sha(BASE + '/atlas.png'), dimensions=[4080, 2720],

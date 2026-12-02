@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import subprocess
 from collections import defaultdict
 from datetime import datetime
@@ -281,16 +282,22 @@ def main():
 [当前状态](current-delivery-status.md) · [总机器表](../records/art-inventory.json) · [文件审计](../qa/delivery-file-audit.json) · [总审计](../qa/current-delivery-audit.json) · [动作合同](action-production.md) · [来源及历史关联](image-reference-associations.md)。
 """
     for name, content in zip(OUTPUTS, (readme, status, progress)):
-        # The coordinator synchronizes this explicit direction independently.
-        # Preserve its exact bytes as text when refreshing generated handoff prose.
+        # The coordinator synchronizes marked project requirements independently.
+        # Preserve every complete block, including later platform/workflow rules.
         original = within(name).read_text(encoding='utf-8-sig') if within(name).is_file() else ''
-        block_start = '<!-- spring-festival-elements:start -->'
-        block_end = '<!-- spring-festival-elements:end -->'
-        if block_start in original or block_end in original:
-            assert original.count(block_start) == original.count(block_end) == 1
-            start, end = original.index(block_start), original.index(block_end)
-            assert start < end
-            content += '\n\n' + original[start:end + len(block_end)] + '\n'
+        markers = list(re.finditer(r'<!-- ([a-z0-9-]+):(start|end) -->', original))
+        active, seen = None, set()
+        for marker in markers:
+            label, edge = marker.groups()
+            if edge == 'start':
+                assert active is None and label not in seen, 'Duplicate or nested preserved project block'
+                active = (label, marker.start())
+            else:
+                assert active is not None and active[0] == label, 'Unmatched preserved project block'
+                content += '\n\n' + original[active[1]:marker.end()] + '\n'
+                seen.add(label)
+                active = None
+        assert active is None, 'Unclosed preserved project block'
         spring_plan='records/continuation-20261127/spring-ui-theme-plan-v1.json'
         if within(spring_plan).is_file():
             content+='\n\n## 春节主题全状态核对\n\n'
@@ -310,6 +317,11 @@ def main():
             content+=('\n33族／81控件状态的既有图像保留，已准备春节语境下的明暗同族对照；当前已通过'
                 +str(summary.get('uiSpringControlAcceptedStates',0))+'/81状态，其余等待适配审核。这不是81次新绘画。'
                 +link(name,'控件81状态对照','previews/continuation-20261127/spring-control-states-v1/index.html')+'。\n')
+        review_hubs = [path for path in within('previews/continuation-20261127').glob('review-dashboard-v*/index.html')
+            if re.fullmatch(r'review-dashboard-v\d+', path.parent.name)]
+        if review_hubs:
+            latest = max(review_hubs, key=lambda path: int(path.parent.name.rsplit('v', 1)[1]))
+            content += '\n' + link(name, '各批待审预览入口', latest.relative_to(ROOT).as_posix()) + '。\n'
         write_preserving_endings(name, content)
     print(json.dumps(dict(updated=list(OUTPUTS), batchCandidates=len(candidate_reports),
         nextUnacceptedMaster=next_master, nextMissingSourceMaster=next_missing,

@@ -27,6 +27,8 @@ def verify():
                 r.update(sha256=sha(source),confirmedSuccess=True)
             rows.append(r)
     d=read(JOURNAL) if JOURNAL.exists() else dict(entityId=EID,scope='Only idle/hurt files; no Git, global inventory, accepted master, enter or attack mutation.',attempts=[])
+    if 'verifiedFrames' in d:
+        d.setdefault('verificationHistory',[]).append(dict(lastVerifiedAt=d.get('lastVerifiedAt'),verifiedFrames=d['verifiedFrames'],status=d.get('status'),recoveryEvidence=d.get('recoveryEvidence'),preservedAt=stamp(),reason='Preserve the prior verification snapshot before refreshing actual on-disk source/receipt checks.'))
     d.update(lastVerifiedAt=stamp(),verifiedFrames=rows,recoveryEvidence='Fresh accepted GuanYu action plans; no historical idle/hurt sources, receipts or pending calls at start. Every call will have begin/finish evidence. Recover an unconfirmed same result before retry; no false network-failure or success claim.',status='resumed_work_in_progress',userReviewConfirmed=False,unityValidation='not_started')
     save(d);print(json.dumps(d,ensure_ascii=False))
 def begin(action,frame):
