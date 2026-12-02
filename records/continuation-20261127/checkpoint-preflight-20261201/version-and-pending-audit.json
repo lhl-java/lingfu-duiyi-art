@@ -1,0 +1,165 @@
+{
+  "pendingDiscovery": {
+    "observedAt": "2026-12-02T02:57:44.814751+00:00",
+    "counts": {
+      "masters": 0,
+      "uiStates": 18,
+      "actions": 26,
+      "fx": 0,
+      "boards": 4,
+      "props": 9
+    },
+    "zhangfeiActions": [
+      {
+        "id": "anim-classic-sanguo-zhangfei-portrait-attack",
+        "entityId": "classic-sanguo-zhangfei",
+        "actionId": "attack",
+        "animation": "delivery/animations/classic-sanguo-zhangfei/front3q/attack/animation.json",
+        "qaRecord": "qa/continuation-20261127/zhangfei-attack-candidate.json"
+      },
+      {
+        "id": "anim-classic-sanguo-zhangfei-portrait-enter",
+        "entityId": "classic-sanguo-zhangfei",
+        "actionId": "enter",
+        "animation": "delivery/animations/classic-sanguo-zhangfei/front3q/enter/animation.json",
+        "qaRecord": "qa/continuation-20261127/zhangfei-enter-candidate.json"
+      },
+      {
+        "id": "anim-classic-sanguo-zhangfei-portrait-exit",
+        "entityId": "classic-sanguo-zhangfei",
+        "actionId": "exit",
+        "animation": "delivery/animations/classic-sanguo-zhangfei/front3q/exit-v2/animation.json",
+        "qaRecord": "qa/continuation-20261127/zhangfei-exit-v2-candidate.json"
+      },
+      {
+        "id": "anim-classic-sanguo-zhangfei-portrait-hurt",
+        "entityId": "classic-sanguo-zhangfei",
+        "actionId": "hurt",
+        "animation": "delivery/animations/classic-sanguo-zhangfei/front3q/hurt/animation.json",
+        "qaRecord": "qa/continuation-20261127/zhangfei-hurt-candidate.json"
+      },
+      {
+        "id": "anim-classic-sanguo-zhangfei-portrait-idle",
+        "entityId": "classic-sanguo-zhangfei",
+        "actionId": "idle",
+        "animation": "delivery/animations/classic-sanguo-zhangfei/front3q/idle/animation.json",
+        "qaRecord": "qa/continuation-20261127/zhangfei-idle-candidate.json"
+      }
+    ],
+    "oldExitV1ActiveCount": 0,
+    "selectedExitV2ActiveCount": 1,
+    "readonlyDiscovery": true,
+    "bytecodeWritingDisabled": true
+  },
+  "specialVersions": {
+    "zhangfei_exit_v2": {
+      "plan": "records/continuation-20261127/zhangfei-exit-v2-selected-plan.json",
+      "observedError": null,
+      "frames": [
+        {
+          "frame": 1,
+          "source": "animations/classic-sanguo-zhangfei/front3q/exit/source/frame-01-v1.png",
+          "savedSourcePresent": true,
+          "savedGenerationPresent": true
+        },
+        {
+          "frame": 2,
+          "source": "animations/classic-sanguo-zhangfei/front3q/exit/source/frame-02-v1.png",
+          "savedSourcePresent": true,
+          "savedGenerationPresent": true
+        },
+        {
+          "frame": 3,
+          "source": "animations/classic-sanguo-zhangfei/front3q/exit/source/frame-03-v1.png",
+          "savedSourcePresent": true,
+          "savedGenerationPresent": true
+        },
+        {
+          "frame": 4,
+          "source": "animations/classic-sanguo-zhangfei/front3q/exit/source/frame-04-v1.png",
+          "savedSourcePresent": true,
+          "savedGenerationPresent": true
+        },
+        {
+          "frame": 5,
+          "source": "animations/classic-sanguo-zhangfei/front3q/exit/source/frame-05-v2.png",
+          "savedSourcePresent": true,
+          "savedGenerationPresent": true
+        },
+        {
+          "frame": 6,
+          "source": "animations/classic-sanguo-zhangfei/front3q/exit/source/frame-06-v1.png",
+          "savedSourcePresent": true,
+          "savedGenerationPresent": true
+        }
+      ]
+    },
+    "zhangfei_attack_v2": {
+      "plan": "records/continuation-20261127/zhangfei-attack-selected-plan-v2.json",
+      "observedError": null,
+      "frames": [
+        {
+          "frame": 1,
+          "source": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-01-v1.png",
+          "savedSourcePresent": true,
+          "savedGenerationPresent": true
+        },
+        {
+          "frame": 2,
+          "source": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-02-v1.png",
+          "savedSourcePresent": true,
+          "savedGenerationPresent": true
+        },
+        {
+          "frame": 3,
+          "source": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-03-v1.png",
+          "savedSourcePresent": true,
+          "savedGenerationPresent": true
+        },
+        {
+          "frame": 4,
+          "source": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-04-v2.png",
+          "savedSourcePresent": true,
+          "savedGenerationPresent": true
+        },
+        {
+          "frame": 5,
+          "source": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-05-v1.png",
+          "savedSourcePresent": true,
+          "savedGenerationPresent": true
+        },
+        {
+          "frame": 6,
+          "source": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-06-v1.png",
+          "savedSourcePresent": true,
+          "savedGenerationPresent": true
+        }
+      ]
+    },
+    "zhangfei_attack04_both_versions": [
+      {
+        "version": 1,
+        "source": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-04-v1.png",
+        "sourcePresent": true,
+        "generationPresent": true,
+        "receipt": "records/continuation-20261127/zhangfei-attack-native-frame-04-imagegen-receipt.json",
+        "receiptPresent": true
+      },
+      {
+        "version": 2,
+        "source": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-04-v2.png",
+        "sourcePresent": true,
+        "generationPresent": true,
+        "receipt": "records/continuation-20261127/zhangfei-attack-native-frame-04-v2-imagegen-receipt.json",
+        "receiptPresent": true
+      }
+    ]
+  },
+  "classic180": {
+    "baselineCount": 180,
+    "observedBaselineFileCount": 180,
+    "unchangedCount": 180,
+    "changedOrUnavailable": []
+  },
+  "immutableGenerationReceiptChanges": []
+}

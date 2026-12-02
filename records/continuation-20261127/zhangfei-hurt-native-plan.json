@@ -1,0 +1,118 @@
+{
+  "entityId": "classic-sanguo-zhangfei",
+  "entityName": "张飞",
+  "actionId": "hurt",
+  "contractActionId": "anim-classic-sanguo-zhangfei-portrait-hurt",
+  "recordedAt": "2026-12-02T01:34:33.114009+00:00",
+  "route": "builtin_image_gen",
+  "artSource": "host_image",
+  "tool": "image_gen.imagegen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/zhangfei-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhangfei-master-v1\\source.png",
+    "sha256": "6f459e03c5dabb880bbfb784f1e0d344f92f39ffd95324626bcc71fa850d96ac",
+    "approval": "user_accepted_native_master"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/zhangfei-master-v1/master.png",
+    "sha256": "2366cc0c47811c5e0124d49c9429722152ba4cf68be61423238afd6c911b6403",
+    "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhangfei-source-link.json",
+    "generationRecordSha256": "fbcb9bd40f1c0f7d6666d6f548eeac98f6d41e174fc25b76acd7048441f37e75",
+    "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-sanguo-zhangfei-processing.json",
+    "processingRecordSha256": "38b799258c0e0e631c8fd09260ec5530d2efed138769e3a0697988b3ac0123df"
+  },
+  "registrationPlan": "records/continuation-20261127/zhangfei-registration-plan.json",
+  "registrationPlanSha256": "0200758671baa32b42515096f31f6ef6c5cf0bb1c3d7f5a7ad8748473c772783",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    661,
+    1187
+  ],
+  "anchorTopLeft": [
+    706,
+    1232
+  ],
+  "anchorBasis": "Own ZhangFei native boot-only bottom7px support proxies x464/x858; sole1187/1180. Midpoint x661/lowerboot y1187; uniform45padding gives7061232. Snake-spear gold/jade ferrule ends above y1140 sole ROI and is excluded. Metadata never moves/fits source art.",
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "impact",
+      "durationMs": 70,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/zhangfei-hurt/native-frame-01-impact-v1.txt",
+      "promptSha256": "f2ac0068bd780f2f5e0fc5359ad01d5bf5405ed44219bd4a99b4f5f8b63d3210",
+      "source": "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhangfei-hurt-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "recoil",
+      "durationMs": 90,
+      "startMs": 70,
+      "prompt": "prompts/continuation-20261127/zhangfei-hurt/native-frame-02-recoil-v1.txt",
+      "promptSha256": "d124046956dbefd868ac1a93cf9329cc360313b09a0f079610c1bf7c55ef064f",
+      "source": "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhangfei-hurt-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "soften",
+      "durationMs": 100,
+      "startMs": 160,
+      "prompt": "prompts/continuation-20261127/zhangfei-hurt/native-frame-03-soften-v1.txt",
+      "promptSha256": "90f3deedef77071f5711e46fc8217eae9f0e88547686de6dea4970f7b6a95896",
+      "source": "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhangfei-hurt-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "recover",
+      "durationMs": 140,
+      "startMs": 260,
+      "prompt": "prompts/continuation-20261127/zhangfei-hurt/native-frame-04-recover-v1.txt",
+      "promptSha256": "b127c455e2da06567392481f6bc2d71fd57d0e6de0509c74e3b2f0bc8a839e11",
+      "source": "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhangfei-hurt-native-frame-04-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 400,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:recoil",
+      "atMs": 160
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "notes": [
+    "Native/formal ZhangFei actually viewed; own boot grid actually viewed and independent root measured excluding spear ferrule.",
+    "Freshly view own accepted native before each call and actually attach its absolute path; no composite.",
+    "Capture native bytecopy plus generation and receipt in same functions.exec before generatedImage. Recover unconfirmed results before new attempt.",
+    "Max2attempts/frame; successful sources never regenerate. Onlyalpha<=8cleanup+45padding; no fit/scale/translate/mirror/warp/copy/reverse.",
+    "Originalclassic180files immutable. No global/index/Git/GUI/CUA/paidAPI."
+  ]
+}

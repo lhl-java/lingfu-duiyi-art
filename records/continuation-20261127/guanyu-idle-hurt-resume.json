@@ -163,7 +163,7 @@
       "receipt": "records/continuation-20261127/guanyu-hurt-native-frame-04-imagegen-receipt.json"
     }
   ],
-  "lastVerifiedAt": "2026-12-01T02:32:07.834219+00:00",
+  "lastVerifiedAt": "2026-12-02T01:31:30.596643+00:00",
   "verifiedFrames": [
     {
       "action": "idle",
@@ -267,12 +267,135 @@
       "action": "hurt",
       "frame": 4,
       "source": "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png",
-      "sourceExists": false,
-      "receiptExists": false
+      "sourceExists": true,
+      "receiptExists": true,
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "sha256": "07c1391699b6eae9a8f71c6ad73852e417b9e41e61909537e52f99f1030f9c04",
+      "confirmedSuccess": true
     }
   ],
   "recoveryEvidence": "Fresh accepted GuanYu action plans; no historical idle/hurt sources, receipts or pending calls at start. Every call will have begin/finish evidence. Recover an unconfirmed same result before retry; no false network-failure or success claim.",
   "status": "resumed_work_in_progress",
   "userReviewConfirmed": false,
-  "unityValidation": "not_started"
+  "unityValidation": "not_started",
+  "verificationHistory": [
+    {
+      "lastVerifiedAt": "2026-12-01T02:32:07.834219+00:00",
+      "verifiedFrames": [
+        {
+          "action": "idle",
+          "frame": 1,
+          "source": "animations/classic-sanguo-guanyu/front3q/idle/source/frame-01-v1.png",
+          "sourceExists": true,
+          "receiptExists": true,
+          "nativeSize": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA",
+          "sha256": "4fb1e400f51587e9645b36d032f2ec8a148dbf867a8682b0f26d654582e4c0bb",
+          "confirmedSuccess": true
+        },
+        {
+          "action": "idle",
+          "frame": 2,
+          "source": "animations/classic-sanguo-guanyu/front3q/idle/source/frame-02-v1.png",
+          "sourceExists": true,
+          "receiptExists": true,
+          "nativeSize": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA",
+          "sha256": "a4b01a4966caf00e5442e8ff60839f5d1981f32eccf34c87d8b47ad2bd1bb691",
+          "confirmedSuccess": true
+        },
+        {
+          "action": "idle",
+          "frame": 3,
+          "source": "animations/classic-sanguo-guanyu/front3q/idle/source/frame-03-v1.png",
+          "sourceExists": true,
+          "receiptExists": true,
+          "nativeSize": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA",
+          "sha256": "da1c02111e2ddd39f6ccd044e0761bd2004f4ede9d678e58ff6b54b7b0b984b5",
+          "confirmedSuccess": true
+        },
+        {
+          "action": "idle",
+          "frame": 4,
+          "source": "animations/classic-sanguo-guanyu/front3q/idle/source/frame-04-v1.png",
+          "sourceExists": true,
+          "receiptExists": true,
+          "nativeSize": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA",
+          "sha256": "b50601b51bdf06b02dadfc456f7c98ddffc89d248b0c07941811603668d06dbd",
+          "confirmedSuccess": true
+        },
+        {
+          "action": "hurt",
+          "frame": 1,
+          "source": "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png",
+          "sourceExists": true,
+          "receiptExists": true,
+          "nativeSize": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA",
+          "sha256": "452241eb3de0344368d87cb9bf3731d0b57e2e3c00cde89f6126cddade12ab76",
+          "confirmedSuccess": true
+        },
+        {
+          "action": "hurt",
+          "frame": 2,
+          "source": "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png",
+          "sourceExists": true,
+          "receiptExists": true,
+          "nativeSize": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA",
+          "sha256": "0c0169eeb79f3520d3c8aa91c6ede789084610c8f4d41c05bedcc217f105e963",
+          "confirmedSuccess": true
+        },
+        {
+          "action": "hurt",
+          "frame": 3,
+          "source": "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-03-v1.png",
+          "sourceExists": true,
+          "receiptExists": true,
+          "nativeSize": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA",
+          "sha256": "ebc2917c67ad29884cd570b5da70c70f6223aae56d889ff026e9fc0349eb7500",
+          "confirmedSuccess": true
+        },
+        {
+          "action": "hurt",
+          "frame": 4,
+          "source": "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png",
+          "sourceExists": false,
+          "receiptExists": false
+        }
+      ],
+      "status": "resumed_work_in_progress",
+      "recoveryEvidence": "Fresh accepted GuanYu action plans; no historical idle/hurt sources, receipts or pending calls at start. Every call will have begin/finish evidence. Recover an unconfirmed same result before retry; no false network-failure or success claim.",
+      "preservedAt": "2026-12-02T01:31:30.596623+00:00",
+      "reason": "Preserve the prior verification snapshot before refreshing actual on-disk source/receipt checks."
+    }
+  ]
 }

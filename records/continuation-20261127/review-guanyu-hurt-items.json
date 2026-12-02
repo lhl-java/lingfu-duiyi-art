@@ -1,0 +1,236 @@
+{
+  "recordedAt": "2026-12-02T01:33:32.574359+00:00",
+  "scope": "Exactly one own GuanYu complete-action candidate. No acceptance or shared-index mutation.",
+  "actions": [
+    {
+      "id": "anim-classic-sanguo-guanyu-portrait-hurt",
+      "name": "关羽受击",
+      "entityId": "classic-sanguo-guanyu",
+      "entityName": "关羽",
+      "actionId": "hurt",
+      "category": "character-action",
+      "manifest": "delivery/animations/classic-sanguo-guanyu/front3q/hurt/animation.json",
+      "animation": "delivery/animations/classic-sanguo-guanyu/front3q/hurt/animation.json",
+      "animationSha256": "57a6ba51666e1b85b6ebaa1eb27081ee9a2346cd953b00e9cbfe40869056a6fc",
+      "file": "delivery/animations/classic-sanguo-guanyu/front3q/hurt/atlas.png",
+      "sha256": "a1c0a1b2e3084b98224a02844073e987581244e1984ea660b960261bebf8c2a6",
+      "qaRecord": "qa/continuation-20261127/guanyu-hurt-candidate.json",
+      "contactSheet": "delivery/animations/classic-sanguo-guanyu/front3q/hurt/previews/contact-light-dark.png",
+      "playbackPreview": "delivery/animations/classic-sanguo-guanyu/front3q/hurt/previews/hurt-light-512.gif",
+      "previews": [
+        "delivery/animations/classic-sanguo-guanyu/front3q/hurt/previews/hurt-light-512.gif",
+        "delivery/animations/classic-sanguo-guanyu/front3q/hurt/previews/hurt-light-128.gif",
+        "delivery/animations/classic-sanguo-guanyu/front3q/hurt/previews/hurt-dark-512.gif",
+        "delivery/animations/classic-sanguo-guanyu/front3q/hurt/previews/hurt-dark-128.gif",
+        "delivery/animations/classic-sanguo-guanyu/front3q/hurt/previews/contact-light-dark.png",
+        "delivery/animations/classic-sanguo-guanyu/front3q/hurt/previews/contact-128-light-dark.png",
+        "delivery/animations/classic-sanguo-guanyu/front3q/hurt/previews/index.html"
+      ],
+      "referenceList": "records/continuation-20261127/guanyu-hurt-reference-list.json",
+      "referenceListMarkdown": "records/continuation-20261127/guanyu-hurt-reference-list.md",
+      "status": "candidate_pending_user_review",
+      "artAcceptance": "candidate_pending_user_review",
+      "userReviewConfirmed": false,
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "events": [
+        {
+          "name": "custom:recoil",
+          "atMs": 160
+        }
+      ],
+      "loop": false,
+      "exportCanvasSize": [
+        1344,
+        1344
+      ],
+      "actualModel": null,
+      "actualQuality": null,
+      "unityValidation": "not_started",
+      "warnings": [
+        {
+          "id": "viewer_left_boot_support_variation",
+          "value": {
+            "xProxyRangeNativePx": [
+              425.0,
+              432.0
+            ],
+            "xSpanNativePx": 7.0,
+            "soleBottomYExclusiveRangeNativePx": [
+              1225,
+              1225
+            ],
+            "ySpanNativePx": 0,
+            "masterXProxy": 431.0,
+            "masterSoleBottomYExclusive": 1225,
+            "perFrameXProxy": [
+              430.0,
+              425.0,
+              432.0,
+              431.5
+            ],
+            "perFrameSoleBottomYExclusive": [
+              1225,
+              1225,
+              1225,
+              1225
+            ]
+          },
+          "threshold": "Grounded support should remain visually stable. Fixed-ROI bottom7px contour proxy is not whole-foot tracking; no per-frame alignment was applied. Original-speed user review remains pending.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-03-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "viewer_right_boot_support_variation",
+          "value": {
+            "xProxyRangeNativePx": [
+              789.5,
+              795.0
+            ],
+            "xSpanNativePx": 5.5,
+            "soleBottomYExclusiveRangeNativePx": [
+              1217,
+              1222
+            ],
+            "ySpanNativePx": 5,
+            "masterXProxy": 793.0,
+            "masterSoleBottomYExclusive": 1220,
+            "perFrameXProxy": [
+              793.0,
+              789.5,
+              795.0,
+              792.0
+            ],
+            "perFrameSoleBottomYExclusive": [
+              1220,
+              1217,
+              1220,
+              1222
+            ]
+          },
+          "threshold": "Grounded support should remain visually stable. Fixed-ROI bottom7px contour proxy is not whole-foot tracking; no per-frame alignment was applied. Original-speed user review remains pending.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-03-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "hurt_recoil_pose_direction_pending",
+          "value": "Frame2 has compressed shoulders/knees, squeezed eyes and upward-curled beard. It reads primarily as hunch/crouch; backward upper-torso articulation is not confirmed.",
+          "threshold": "User whole-action pose-direction and volume approval required. Any needed correction must redraw source anatomy rather than move the sprite.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-03-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "hurt_identity_weapon_cloth_continuity_pending",
+          "value": "Cap folds/tail envelope, face/head/shoulder volume, beard curls, empty-hand fingers, guandao dragon socket highlights and embroidered details vary across the four drawings. Ownership remains unchanged.",
+          "threshold": "Complete-action identity, hands, rigid guandao and costume review required.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-03-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "hurt_soften_recovery_rhythm_pending",
+          "value": "Frame3 already has near-ready open-eyed slight smile.70/90/100/140ms recovery andcustom:recoil160ms cue are not user-approved or Unity-tested.",
+          "threshold": "Original-speed user approval and Unity event/runtime validation remain required.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-03-v1.png",
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 1,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-01-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 2,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "faint_native_alpha_edge",
+          "frame": 2,
+          "value": {
+            "rawNonzeroAlphaBBox": [
+              0,
+              15,
+              1238,
+              1246
+            ],
+            "visibleMargins": [
+              145,
+              26,
+              115,
+              29
+            ],
+            "alpha1To8Pixels": 30957
+          },
+          "threshold": "Visible alpha>8 stays at least4px inside; delivery uniformly clears only alpha<=8; native retained.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-02-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 3,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-03-v1.png"
+          ]
+        },
+        {
+          "id": "source_color_encoding_unverified",
+          "frame": 4,
+          "value": "No ICC profile or sRGB tag in native PNG.",
+          "threshold": "Document encoding; no sRGB verification claimed.",
+          "files": [
+            "animations/classic-sanguo-guanyu/front3q/hurt/source/frame-04-v1.png"
+          ]
+        },
+        {
+          "id": "atlas_filtering_unverified",
+          "value": "2720x2720 untrimmed2x2 atlas,8px outer padding,16px gaps,no extrusion.",
+          "threshold": "Unity filtering/compression and runtime import remain not_started.",
+          "files": [
+            "delivery/animations/classic-sanguo-guanyu/front3q/hurt/atlas.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "newAcceptedActions": 0,
+  "allGameArtComplete": false,
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

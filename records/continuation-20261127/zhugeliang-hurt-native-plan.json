@@ -1,0 +1,107 @@
+{
+  "entityId": "classic-sanguo-zhugeliang",
+  "entityName": "诸葛亮",
+  "actionId": "hurt",
+  "contractActionId": "anim-classic-sanguo-zhugeliang-portrait-hurt",
+  "recordedAt": "2026-12-02T02:00:39.036438+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/zhugeliang-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhugeliang-master-v1\\source.png",
+    "sha256": "b8bc999cdce593c2c233d06af069e8efa92e87adb672a703e9fea995da417052"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/zhugeliang-master-v1/master.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhugeliang-master-v1\\master.png",
+    "sha256": "ce107268f063d8761b7f3a291548f53cbf54b310de61ccab5d77fb1a3edd34f4"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/zhugeliang-registration-plan.json",
+  "sharedRootRegistrationSha256": "ca1a812396c3476e8e8bda985401afd19195897ba7c476e3b78989614099ec66",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    586.0,
+    1216
+  ],
+  "anchorTopLeft": [
+    631.0,
+    1261
+  ],
+  "anchorBasis": "Independent own accepted native shoe-only bottom7px support midpoint and lower sole baseline. Different perspective soles preserved. Metadata never translates/snaps/fits art.",
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "impact",
+      "durationMs": 70,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/zhugeliang-hurt/native-frame-01-impact-v1.txt",
+      "promptSha256": "77b39f0df56c474523dc43630f0779f31cb78531181d067d0ca10c42afdc0e62",
+      "source": "animations/classic-sanguo-zhugeliang/front3q/hurt/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhugeliang-hurt-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "recoil",
+      "durationMs": 90,
+      "startMs": 70,
+      "prompt": "prompts/continuation-20261127/zhugeliang-hurt/native-frame-02-recoil-v1.txt",
+      "promptSha256": "201b81a64b29a82aacbdde5a23c618c8b53602676970b3148be162dedd43cce9",
+      "source": "animations/classic-sanguo-zhugeliang/front3q/hurt/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhugeliang-hurt-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "ease",
+      "durationMs": 100,
+      "startMs": 160,
+      "prompt": "prompts/continuation-20261127/zhugeliang-hurt/native-frame-03-ease-v1.txt",
+      "promptSha256": "583d809e81ba36a98531dd8ea58e27911efa4fa43e2bffea604377826f15b9d9",
+      "source": "animations/classic-sanguo-zhugeliang/front3q/hurt/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhugeliang-hurt-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "recover",
+      "durationMs": 140,
+      "startMs": 260,
+      "prompt": "prompts/continuation-20261127/zhugeliang-hurt/native-frame-04-recover-v1.txt",
+      "promptSha256": "5a5d4e7bd8f73496037e34f392aa47aef1bf2d7e42ad70a7874d499c90d25c46",
+      "source": "animations/classic-sanguo-zhugeliang/front3q/hurt/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhugeliang-hurt-native-frame-04-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 400,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:recoil",
+      "atMs": 160
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}
