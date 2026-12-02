@@ -5,7 +5,7 @@
   "actionId": "hurt",
   "recordedAt": "2026-12-02T01:51:14.870085+00:00",
   "animation": "delivery/animations/classic-sanguo-zhangfei/front3q/hurt/animation.json",
-  "animationSha256": "79ba117062b8babba24d3d35caf60be8ba8397b4f84683f4a1d3ac4d482a726d",
+  "animationSha256": "62773c4dbaeaf6d5e1016f2f8592eb3cdd041bf07f49479104e95b89051da03f",
   "sourceCount": 4,
   "frameCount": 4,
   "durationsMs": [
@@ -22,9 +22,9 @@
     }
   ],
   "loop": false,
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "internalChecksOnly": true,
   "unityValidation": "not_started",
   "contactSheet": "delivery/animations/classic-sanguo-zhangfei/front3q/hurt/previews/contact-light-dark.png",
@@ -537,7 +537,11 @@
       ]
     }
   ],
-  "visualReview": "Static native contact and boot grid actually inspected. User whole-action original-speed approval pending; no GUI/browser or Unity verification performed.",
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "这 3 套张飞动作全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
   "sharedInventoryModified": false,
   "actionContractModified": false,
   "allGameArtComplete": false,
@@ -547,5 +551,22 @@
     "Unity import/runtime verification"
   ],
   "finalTechnicalVerification": "records/continuation-20261127/zhangfei-idle-hurt-final-audit.json",
-  "postPackageVisualObservation": "qa/continuation-20261127/zhangfei-hurt-delivery-observation.json"
+  "postPackageVisualObservation": "qa/continuation-20261127/zhangfei-hurt-delivery-observation.json",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 3 套张飞动作全部通过",
+    "evidence": "records/user-reviews/20261202/anim-classic-sanguo-zhangfei-portrait-hurt.json",
+    "evidenceSha256": "6b79c9666e6797eecc82455864a516f71af259b3f50e53292f64bb4f523a9775",
+    "observedAt": "2026-12-02T05:24:53.132851+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-sanguo-zhangfei/front3q/hurt/atlas.png",
+      "sha256": "cb6e489d35768e955c21ce24afd6a9d7e1774bf13a8f7ea5e3b596d6d8076517"
+    },
+    "reviewedSequenceSha256": "a2cce7a18e31fa9a3a9ef7e71546e6bf5571bc280a39474221045296659b3a01",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": "Static native contact and boot grid actually inspected. User whole-action original-speed approval pending; no GUI/browser or Unity verification performed.",
+  "warningsRecordedBeforeUserApproval": true
 }
