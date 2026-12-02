@@ -1,0 +1,129 @@
+{
+  "entityId": "classic-shuihu-wusong",
+  "entityName": "武松",
+  "actionId": "enter",
+  "contractActionId": "anim-classic-shuihu-wusong-portrait-enter",
+  "recordedAt": "2026-12-02T04:35:41.326780+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/wusong-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\wusong-master-v1\\source.png",
+    "sha256": "a4170ec838d07c51404961a875c64c5b5af7c0f7be1b4bcc6a293bf9d9c33b3f"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/wusong-master-v1/master.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\wusong-master-v1\\master.png",
+    "sha256": "bbdaf45487e90c26dbf2650168796f02a3397c31e17cb73f656c22acef1dd091"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/wusong-registration-plan.json",
+  "sharedRootRegistrationSha256": "aa09a183cc83524077792e8a80b5335c5a95c224d3cb2cfb8b5fe702bdd3f13a",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    621.25,
+    1215
+  ],
+  "anchorTopLeft": [
+    666.25,
+    1260
+  ],
+  "anchorBasis": "Own WuSong lower-boot bottom7px supportsx401.5/841 and perspective soles1215/1208; support midpoint621.25/lowerbootbaseline1215. Uniform45padding→666.25,1260. Both curved blade tips and robe/trouser hems excluded; metadata never moves/fits source art.",
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "gather",
+      "durationMs": 80,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/wusong-enter/native-frame-01-gather-v1.txt",
+      "promptSha256": "3bccfd420d0c91b81a5c7ede78ee6ea047ebe0eb8fcbfad3ab6ccf2b63470686",
+      "source": "animations/classic-shuihu-wusong/front3q/enter/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/wusong-enter-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "prepare",
+      "durationMs": 80,
+      "startMs": 80,
+      "prompt": "prompts/continuation-20261127/wusong-enter/native-frame-02-prepare-v1.txt",
+      "promptSha256": "4465be751a60e4caebff3cd7214a369cc72cecc4e7994039d0c052cf1c27c354",
+      "source": "animations/classic-shuihu-wusong/front3q/enter/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/wusong-enter-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "open",
+      "durationMs": 80,
+      "startMs": 160,
+      "prompt": "prompts/continuation-20261127/wusong-enter/native-frame-03-open-v1.txt",
+      "promptSha256": "f9fcc9bdff1de57ba9e15e5adc23d440d8a256b65c2802ab19d5233b5b4496b6",
+      "source": "animations/classic-shuihu-wusong/front3q/enter/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/wusong-enter-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "reveal",
+      "durationMs": 120,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/wusong-enter/native-frame-04-reveal-v1.txt",
+      "promptSha256": "761c0f64b0e746455e5480eaebe69e5660bb78a9a80bc36e61434fa93b1949d9",
+      "source": "animations/classic-shuihu-wusong/front3q/enter/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/wusong-enter-native-frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "settle",
+      "durationMs": 100,
+      "startMs": 360,
+      "prompt": "prompts/continuation-20261127/wusong-enter/native-frame-05-settle-v1.txt",
+      "promptSha256": "f1b5907051728c4189534a347eb1681575dff90406981beebd39b0d89eb41c00",
+      "source": "animations/classic-shuihu-wusong/front3q/enter/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/wusong-enter-native-frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "guard",
+      "durationMs": 100,
+      "startMs": 460,
+      "prompt": "prompts/continuation-20261127/wusong-enter/native-frame-06-guard-v1.txt",
+      "promptSha256": "8dc565106ef6a43dc457dbcdbd6bc87ba33c047b0abc04ded1292e99bf47975d",
+      "source": "animations/classic-shuihu-wusong/front3q/enter/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/wusong-enter-native-frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    80,
+    80,
+    80,
+    120,
+    100,
+    100
+  ],
+  "totalDurationMs": 560,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:reveal",
+      "atMs": 240
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

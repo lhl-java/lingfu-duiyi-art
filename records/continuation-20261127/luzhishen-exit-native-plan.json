@@ -1,0 +1,129 @@
+{
+  "entityId": "classic-shuihu-luzhishen",
+  "entityName": "鲁智深",
+  "actionId": "exit",
+  "contractActionId": "anim-classic-shuihu-luzhishen-portrait-exit",
+  "recordedAt": "2026-12-02T04:37:21.326891+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/luzhishen-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\luzhishen-master-v1\\source.png",
+    "sha256": "78e0cf95852a00298a05a7c3928e4a6b64eb5c7036d5ba630520e8648c740abd"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/luzhishen-master-v1/master.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\luzhishen-master-v1\\master.png",
+    "sha256": "d1a13a758b90bb5222bb24728b60b389ad9d58f6128a6a00cae29b169c6672a9"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/luzhishen-registration-plan.json",
+  "sharedRootRegistrationSha256": "314ca269ab58b9c537d44864de91e101d3e261101829b5c87f743a35fca5f03c",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    640.5,
+    1224
+  ],
+  "anchorTopLeft": [
+    685.5,
+    1269
+  ],
+  "anchorBasis": "Own accepted LuZhiShen boot-only lower7px contour midpoint414/867 and lower sole baseline1224(left1224,right1223). Staff finial nearx268/y1201 and robe hem never ground. Metadata only, never move/snap/fit art; preserve half-pixelx640.5.",
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "lower",
+      "durationMs": 80,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/luzhishen-exit/native-frame-01-lower-v1.txt",
+      "promptSha256": "92dfcfee0729446933437d89a13bb7e25736cd1aeb788164be4f583efb146a10",
+      "source": "animations/classic-shuihu-luzhishen/front3q/exit/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/luzhishen-exit-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "prepare",
+      "durationMs": 80,
+      "startMs": 80,
+      "prompt": "prompts/continuation-20261127/luzhishen-exit/native-frame-02-prepare-v1.txt",
+      "promptSha256": "e239c46a378973947116620f8fe1070205b0a1aba641068b64146fb811734fa8",
+      "source": "animations/classic-shuihu-luzhishen/front3q/exit/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/luzhishen-exit-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "farewell",
+      "durationMs": 80,
+      "startMs": 160,
+      "prompt": "prompts/continuation-20261127/luzhishen-exit/native-frame-03-farewell-v1.txt",
+      "promptSha256": "b308481655ea03dc25ddebaa806489e15cf2e8924c487e9464251496abbabb72",
+      "source": "animations/classic-shuihu-luzhishen/front3q/exit/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/luzhishen-exit-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "collect",
+      "durationMs": 80,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/luzhishen-exit/native-frame-04-collect-v1.txt",
+      "promptSha256": "d44cd58a860673d0f89af60614c46b860ebfaea0ca5724c94926006e3809b45b",
+      "source": "animations/classic-shuihu-luzhishen/front3q/exit/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/luzhishen-exit-native-frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "leave",
+      "durationMs": 80,
+      "startMs": 320,
+      "prompt": "prompts/continuation-20261127/luzhishen-exit/native-frame-05-leave-v1.txt",
+      "promptSha256": "c64ce13f4bcbdd60839fcbf1767ba1317e4e0e5a5fae0057891ef1ea34ebce9b",
+      "source": "animations/classic-shuihu-luzhishen/front3q/exit/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/luzhishen-exit-native-frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "settle",
+      "durationMs": 160,
+      "startMs": 400,
+      "prompt": "prompts/continuation-20261127/luzhishen-exit/native-frame-06-settle-v1.txt",
+      "promptSha256": "4e4dc41c08b07b6394212fcea5c89ea13208eeb1a31fc79f2721b421d6c98df3",
+      "source": "animations/classic-shuihu-luzhishen/front3q/exit/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/luzhishen-exit-native-frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    160
+  ],
+  "totalDurationMs": 560,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:leave",
+      "atMs": 400
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

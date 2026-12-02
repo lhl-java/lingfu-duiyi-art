@@ -1,0 +1,137 @@
+{
+  "entityId": "classic-xiyou-tangsanzang",
+  "entityName": "唐三藏",
+  "actionId": "attack",
+  "contractActionId": "anim-classic-xiyou-tangsanzang-portrait-attack",
+  "recordedAt": "2026-12-02T04:52:16.284392+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/tangsanzang-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\tangsanzang-master-v1\\source.png",
+    "sha256": "8a47a66aefd1746a3dac772b04216c97f5c1889a76eb46a7b798245c75cdec58"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
+    "sha256": "0b944a82e0c1d7658d5c4c873d084f69bd774d1d9630d2f01070d2ad04ab72df"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/tangsanzang-registration-plan.json",
+  "sharedRootRegistrationSha256": "e42305304ba82b7fe7100e6f9ffb659e784936789f42f233d9e6391980d6a4ad",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    639.75,
+    1206
+  ],
+  "anchorTopLeft": [
+    684.75,
+    1251
+  ],
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "ready",
+      "durationMs": 100,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/tangsanzang-attack/native-frame-01-ready-v1.txt",
+      "promptSha256": "ec4f441d15a782b4977f983cb62914cee4cddd0bc858e41c0a359a154c77eec9",
+      "source": "animations/classic-xiyou-tangsanzang/front3q/attack/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/tangsanzang-attack-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "windup",
+      "durationMs": 140,
+      "startMs": 100,
+      "prompt": "prompts/continuation-20261127/tangsanzang-attack/native-frame-02-windup-v1.txt",
+      "promptSha256": "40a24cec4319af59e992771cfb399945cbbc671db2fbd01dd487f98905ba3ec2",
+      "source": "animations/classic-xiyou-tangsanzang/front3q/attack/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/tangsanzang-attack-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "strike",
+      "durationMs": 70,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/tangsanzang-attack/native-frame-03-strike-v1.txt",
+      "promptSha256": "afc547d026ca37e09abae7517b87653f9c30dde170c37560b9f46f45d1d9d7d2",
+      "source": "animations/classic-xiyou-tangsanzang/front3q/attack/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/tangsanzang-attack-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "followthrough",
+      "durationMs": 90,
+      "startMs": 310,
+      "prompt": "prompts/continuation-20261127/tangsanzang-attack/native-frame-04-followthrough-v1.txt",
+      "promptSha256": "7c936b1d2881337813d7c410ee6bcfbd459db51e86b099dbbd1aa62afb451d66",
+      "source": "animations/classic-xiyou-tangsanzang/front3q/attack/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/tangsanzang-attack-native-frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "retract",
+      "durationMs": 100,
+      "startMs": 400,
+      "prompt": "prompts/continuation-20261127/tangsanzang-attack/native-frame-05-retract-v1.txt",
+      "promptSha256": "9c26a80c13224a5923173d305d2f768b14ee5dac79e4476bc18341b861bf9410",
+      "source": "animations/classic-xiyou-tangsanzang/front3q/attack/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/tangsanzang-attack-native-frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "recover",
+      "durationMs": 140,
+      "startMs": 500,
+      "prompt": "prompts/continuation-20261127/tangsanzang-attack/native-frame-06-recover-v1.txt",
+      "promptSha256": "05034ba6a3c0c2dbad73ab956842c467b17447d035f593de20e2a2668f4a8dce",
+      "source": "animations/classic-xiyou-tangsanzang/front3q/attack/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/tangsanzang-attack-native-frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    100,
+    140,
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 640,
+  "loop": false,
+  "events": [
+    {
+      "name": "hit",
+      "atMs": 240
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "statusAtPlanCreation": "prompt_plan_only_no_generation_or_runtime_package",
+  "generationCallsAtPlanCreation": 0,
+  "actualImageInputsAtPlanCreation": [],
+  "recommendedReferenceImages": [
+    {
+      "path": "classic-expansion-20261129/tangsanzang-master-v1/source.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\tangsanzang-master-v1\\source.png",
+      "sha256": "8a47a66aefd1746a3dac772b04216c97f5c1889a76eb46a7b798245c75cdec58",
+      "purpose": "Same approved character identity,DaoistQ style,proportions,camera,costume and held props; actual fresh view and real tool attachment required per future call."
+    }
+  ],
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}
