@@ -1,0 +1,183 @@
+{
+  "entityId": "classic-shuihu-luzhishen",
+  "actionId": "hurt",
+  "recordedAt": "2026-12-02T04:55:24.557416+00:00",
+  "animation": "delivery/animations/classic-shuihu-luzhishen/front3q/hurt/animation.json",
+  "animationSha256": "e199487552f3e86e3e28ba1ea2e4a39420cccca5f9e6f21d33bacb28541bff2e",
+  "sourceCount": 4,
+  "frameCount": 4,
+  "durationsMs": [
+    80,
+    80,
+    100,
+    140
+  ],
+  "totalDurationMs": 400,
+  "events": [
+    {
+      "name": "custom:recoil",
+      "atMs": 160
+    }
+  ],
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 0,
+  "warnings": [
+    {
+      "id": "whole_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Native master, four-frame cleaned light/dark contact and native1:1 boot grid actually viewed. Original-speed400ms whole hurt/recovery review remains pending; no GUI used."
+    },
+    {
+      "id": "recoil_head_arc_torso_beads_and_recovery_review",
+      "severity": "review_required",
+      "value": "Frame2 leans head/shoulders farther viewer-right and lower than frame3 closed-eye wince. Both are actual joint-driven drawings with stable grounded boots, not translated stills. Head/beard/body/prayer-bead volume continuity, custom:recoil160ms peak and frame3-to4 recovery need user original-speed review."
+    },
+    {
+      "id": "unity_atlas_runtime_unverified",
+      "severity": "review_required",
+      "value": "Fixed2x2 2720x2720 atlas has four used1344 cells,8px outer padding/16px gaps,no extrusion. Unity import/filter/compression and custom:recoil160ms runtime event not_started."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/hurt/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/hurt/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/hurt/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/hurt/source/frame-04-v1.png"
+      ]
+    }
+  ],
+  "measurements": "qa/continuation-20261127/luzhishen-hurt-native-measurements.json",
+  "manualObservation": "qa/continuation-20261127/luzhishen-hurt-manual-observation.json",
+  "registration": "qa/continuation-20261127/luzhishen-hurt-registration.json",
+  "referenceList": "records/continuation-20261127/luzhishen-hurt-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/luzhishen-hurt-reference-list.md",
+  "contactSheet": "delivery/animations/classic-shuihu-luzhishen/front3q/hurt/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/classic-shuihu-luzhishen/front3q/hurt/previews/hurt-light-512.gif",
+  "previews": [
+    "delivery/animations/classic-shuihu-luzhishen/front3q/hurt/previews/hurt-light-512.gif",
+    "delivery/animations/classic-shuihu-luzhishen/front3q/hurt/previews/hurt-light-128.gif",
+    "delivery/animations/classic-shuihu-luzhishen/front3q/hurt/previews/hurt-dark-512.gif",
+    "delivery/animations/classic-shuihu-luzhishen/front3q/hurt/previews/hurt-dark-128.gif",
+    "delivery/animations/classic-shuihu-luzhishen/front3q/hurt/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/classic-shuihu-luzhishen/front3q/hurt/previews/hurt-light-512.gif",
+      "sha256": "d3036adeb9e766eb58833cd515e4b916e416af810a25fc0bd7ff25d45e0e17b3",
+      "frameCount": 4,
+      "durationsMs": [
+        80,
+        80,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-shuihu-luzhishen/front3q/hurt/previews/hurt-light-128.gif",
+      "sha256": "2a6e5fb62c1f7eaf87b1fb0544a8635a0f7b48b63de77882d241e61cb3293ff6",
+      "frameCount": 4,
+      "durationsMs": [
+        80,
+        80,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-shuihu-luzhishen/front3q/hurt/previews/hurt-dark-512.gif",
+      "sha256": "6e04d276f93982d7c21f5f4809ddebb154bc11c61b83066f53ed7e107a088777",
+      "frameCount": 4,
+      "durationsMs": [
+        80,
+        80,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-shuihu-luzhishen/front3q/hurt/previews/hurt-dark-128.gif",
+      "sha256": "dd3722ec17a266eb7af67f3748ff412fd7897aa88f9c64b0e9e7fa44316015e1",
+      "frameCount": 4,
+      "durationsMs": [
+        80,
+        80,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "technicalChecks": {
+    "allNativeGenerationsDistinct": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 4 套新动作全部通过",
+    "evidence": "records/user-reviews/20261202/anim-classic-shuihu-luzhishen-portrait-hurt.json",
+    "evidenceSha256": "f904ba6474ab91878090a7ef3f2acf9b7d1bda483b06969efe6ff6586bf39e02",
+    "observedAt": "2026-12-02T05:51:43.559728+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-shuihu-luzhishen/front3q/hurt/atlas.png",
+      "sha256": "b40942f919c9dde609a53ecc3fbc4518bbbc12ed59de2124632d93d537f052a0"
+    },
+    "reviewedSequenceSha256": "7f70d9a5eb910c887071d9eb84f1bdcd87eaf44b25994ea314765b566b20e8cf",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": null,
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "这 4 套新动作全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "warningsRecordedBeforeUserApproval": true
+}
