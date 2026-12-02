@@ -1,0 +1,157 @@
+{
+  "entityId": "classic-shuihu-wusong",
+  "actionId": "hurt",
+  "recordedAt": "2026-12-02T03:53:39.836358+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/wusong-hurt-native-contact.png",
+    "qa/continuation-20261127/wusong-hurt-native-boot-grid.png",
+    "qa/continuation-20261127/wusong-master-boot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    621.25,
+    1215
+  ],
+  "anchorTopLeft": [
+    666.25,
+    1260
+  ],
+  "sharedRootRegistration": "records/continuation-20261127/wusong-registration-plan.json",
+  "sharedRootRegistrationSha256": "aa09a183cc83524077792e8a80b5335c5a95c224d3cb2cfb8b5fe702bdd3f13a",
+  "rootObservation": "Own independently measured left/right lower-boot support x401.5/841 and sole1215/1208, root621.25,1215 plus45padding. Two sword tips and trouser/vest hems excluded. No other actor root used or pixels aligned/snapped.",
+  "motionObservation": "Four true fresh harmless flinch drawings viewed: impact, small upper-torso recoil and squint, halfway ease, confident open-eyed recovery. Both original hands retain their own complete curved sabres; green ring-hilt pair and youthful green-clad WuSong identity remain. No external injury/attacker/spell or added prop visible. Native light/dark contact and1:1 boots actually inspected. Frame3 ease visibly already has open brown eyes and a small confident smile close to recovery, rather than a long lingering wince. Review the fast160ms return to composure at actual speed.",
+  "shoeObservation": "1:1 boots viewed at own fixed ROIs; measured per-frame bottom7px support contour proxies below are observational, not whole-foot motion or exact matching claims. Actual own-master proxies x401.5/841; recoil02 x378.5/810 (about-23/-31px), while frames01/03/04 left400.5..402.5/right839..842.5. Actual1:1 boots show a recoil knee/ankle posture change; no claim of exact master footprints or no slipping. No fit/translation applied.",
+  "perFrameBootProxies": [
+    [
+      {
+        "side": "viewer-left-boot",
+        "region": [
+          320,
+          1140,
+          550,
+          1240
+        ],
+        "soleBottomYExclusive": 1217,
+        "bottom7pxSupportXProxy": 402.5
+      },
+      {
+        "side": "viewer-right-boot",
+        "region": [
+          700,
+          1140,
+          930,
+          1240
+        ],
+        "soleBottomYExclusive": 1214,
+        "bottom7pxSupportXProxy": 839.0
+      }
+    ],
+    [
+      {
+        "side": "viewer-left-boot",
+        "region": [
+          320,
+          1140,
+          550,
+          1240
+        ],
+        "soleBottomYExclusive": 1216,
+        "bottom7pxSupportXProxy": 378.5
+      },
+      {
+        "side": "viewer-right-boot",
+        "region": [
+          700,
+          1140,
+          930,
+          1240
+        ],
+        "soleBottomYExclusive": 1209,
+        "bottom7pxSupportXProxy": 810.0
+      }
+    ],
+    [
+      {
+        "side": "viewer-left-boot",
+        "region": [
+          320,
+          1140,
+          550,
+          1240
+        ],
+        "soleBottomYExclusive": 1219,
+        "bottom7pxSupportXProxy": 400.5
+      },
+      {
+        "side": "viewer-right-boot",
+        "region": [
+          700,
+          1140,
+          930,
+          1240
+        ],
+        "soleBottomYExclusive": 1212,
+        "bottom7pxSupportXProxy": 842.5
+      }
+    ],
+    [
+      {
+        "side": "viewer-left-boot",
+        "region": [
+          320,
+          1140,
+          550,
+          1240
+        ],
+        "soleBottomYExclusive": 1218,
+        "bottom7pxSupportXProxy": 400.5
+      },
+      {
+        "side": "viewer-right-boot",
+        "region": [
+          700,
+          1140,
+          930,
+          1240
+        ],
+        "soleBottomYExclusive": 1210,
+        "bottom7pxSupportXProxy": 841.0
+      }
+    ]
+  ],
+  "allNativeAlphaAbove8MarginsAtLeast24": false,
+  "noActualClippingObserved": true,
+  "warnings": [
+    {
+      "id": "complete_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Actual static native/contact/1:1 boot grids inspected. Whole action original-speed human review remains pending; no original-speed playback claim."
+    },
+    {
+      "id": "native_faint_alpha_and_color_encoding_unverified",
+      "severity": "review_required",
+      "value": "Native faint alpha<=8 pixels preserved in originals; delivery only clears alpha<=8 uniformly. Native has no ICC/sRGB declaration; no verified sRGB claim."
+    },
+    {
+      "id": "unity_atlas_filtering_unverified",
+      "severity": "review_required",
+      "value": "2x2 fixed2720 atlas, outer8/gap16/no extrusion; Unity filtering/compression/import and runtime timing not_started."
+    },
+    {
+      "id": "hurt_sabre_head_and_volume_continuity_review",
+      "severity": "review_required",
+      "value": "Recoil changes head tilt, shoulder contour and two sabre angles; ease/recovery settle back. Original-speed body/weapon volume and sole support continuity require whole-action human judgment. Distinct hashes alone do not establish animation quality."
+    },
+    {
+      "id": "hurt_recoil_boot_support_and_fast_ease_review",
+      "severity": "review_required",
+      "value": "Frame02 boot-only bottom7px proxies shift about23/31px left from own master; frame03 returns near master support and already shows open-eye small smile. Full original-speed reaction/support continuity needs user judgment. These proxies alone do not prove an entire foot translation. No source edit or programmatic alignment."
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false
+}

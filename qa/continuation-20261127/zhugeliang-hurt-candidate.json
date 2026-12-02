@@ -3,7 +3,7 @@
   "actionId": "hurt",
   "recordedAt": "2026-12-02T02:16:19.307210+00:00",
   "animation": "delivery/animations/classic-sanguo-zhugeliang/front3q/hurt/animation.json",
-  "animationSha256": "14c84ddebdbee46aa28d8ff4b1b629af6be5e549d9f1146d0395a8ea28b06a74",
+  "animationSha256": "3f30126be9e913b84857fe8fe0468c9c66bad0ef340bc4357c633176ae0e9db6",
   "sourceCount": 4,
   "frameCount": 4,
   "durationsMs": [
@@ -19,9 +19,9 @@
       "atMs": 160
     }
   ],
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "releaseReady": false,
   "releaseBlockerCount": 0,
@@ -162,5 +162,27 @@
   },
   "sharedInventoryModified": false,
   "actionContractModified": false,
-  "allGameArtComplete": false
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 7 套动作全部通过",
+    "evidence": "records/user-reviews/20261201/anim-classic-sanguo-zhugeliang-portrait-hurt.json",
+    "evidenceSha256": "cdfcd3371eb1f22391e4f43c758cc7d1b852f38f2ab826527ce82b1503cbade3",
+    "observedAt": "2026-12-02T03:21:11.673153+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-sanguo-zhugeliang/front3q/hurt/atlas.png",
+      "sha256": "83dd6c9315ccef89370cbd2342ff99133e7a212dc727a0f0495c1b07be2f3d88"
+    },
+    "reviewedSequenceSha256": "42c828fe6b7879816aea7fed58268e7252b9536f3dd31fc5463fd84360711cfa",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": null,
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "这 7 套动作全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "warningsRecordedBeforeUserApproval": true
 }

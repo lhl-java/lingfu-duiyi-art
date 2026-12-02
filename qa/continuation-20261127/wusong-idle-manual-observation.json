@@ -1,0 +1,152 @@
+{
+  "entityId": "classic-shuihu-wusong",
+  "actionId": "idle",
+  "recordedAt": "2026-12-02T03:47:23.470227+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/wusong-idle-native-contact.png",
+    "qa/continuation-20261127/wusong-idle-native-boot-grid.png",
+    "qa/continuation-20261127/wusong-master-boot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    621.25,
+    1215
+  ],
+  "anchorTopLeft": [
+    666.25,
+    1260
+  ],
+  "sharedRootRegistration": "records/continuation-20261127/wusong-registration-plan.json",
+  "sharedRootRegistrationSha256": "aa09a183cc83524077792e8a80b5335c5a95c224d3cb2cfb8b5fe702bdd3f13a",
+  "rootObservation": "Own independently measured left/right lower-boot support x401.5/841 and sole1215/1208, root621.25,1215 plus45padding. Two sword tips and trouser/vest hems excluded. No other actor root used or pixels aligned/snapped.",
+  "motionObservation": "Four true fresh drawings viewed: relaxed guard-rest; shoulder inhale and slightly inward elbow/wrist angles; bilateral closed-eye blink; open-eyed exhale/settling. Same young heroic tiny-stubble face, shaggy dark hair/green medallion headband/two tails, green sleeveless gold-cloud vest/ivory scarf-trousers/wooden neck beads/jade tassels. Exactly two curved silver sabres with green grips/gold guards/ring pommels remain complete in each own hand, right hand viewer-left down-left and left hand viewer-right down-right. No grey wash/FX seen in light/dark static contacts.",
+  "shoeObservation": "1:1 boots viewed at own fixed ROIs; measured per-frame bottom7px support contour proxies below are observational, not whole-foot motion or exact matching claims.",
+  "perFrameBootProxies": [
+    [
+      {
+        "side": "viewer-left-boot",
+        "region": [
+          320,
+          1140,
+          550,
+          1240
+        ],
+        "soleBottomYExclusive": 1218,
+        "bottom7pxSupportXProxy": 400.5
+      },
+      {
+        "side": "viewer-right-boot",
+        "region": [
+          700,
+          1140,
+          930,
+          1240
+        ],
+        "soleBottomYExclusive": 1208,
+        "bottom7pxSupportXProxy": 842.0
+      }
+    ],
+    [
+      {
+        "side": "viewer-left-boot",
+        "region": [
+          320,
+          1140,
+          550,
+          1240
+        ],
+        "soleBottomYExclusive": 1218,
+        "bottom7pxSupportXProxy": 401.0
+      },
+      {
+        "side": "viewer-right-boot",
+        "region": [
+          700,
+          1140,
+          930,
+          1240
+        ],
+        "soleBottomYExclusive": 1211,
+        "bottom7pxSupportXProxy": 840.0
+      }
+    ],
+    [
+      {
+        "side": "viewer-left-boot",
+        "region": [
+          320,
+          1140,
+          550,
+          1240
+        ],
+        "soleBottomYExclusive": 1217,
+        "bottom7pxSupportXProxy": 400.5
+      },
+      {
+        "side": "viewer-right-boot",
+        "region": [
+          700,
+          1140,
+          930,
+          1240
+        ],
+        "soleBottomYExclusive": 1211,
+        "bottom7pxSupportXProxy": 841.0
+      }
+    ],
+    [
+      {
+        "side": "viewer-left-boot",
+        "region": [
+          320,
+          1140,
+          550,
+          1240
+        ],
+        "soleBottomYExclusive": 1217,
+        "bottom7pxSupportXProxy": 401.0
+      },
+      {
+        "side": "viewer-right-boot",
+        "region": [
+          700,
+          1140,
+          930,
+          1240
+        ],
+        "soleBottomYExclusive": 1210,
+        "bottom7pxSupportXProxy": 840.5
+      }
+    ]
+  ],
+  "allNativeAlphaAbove8MarginsAtLeast24": false,
+  "noActualClippingObserved": true,
+  "warnings": [
+    {
+      "id": "complete_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Actual static native/contact/1:1 boot grids inspected. Whole action original-speed human review remains pending; no original-speed playback claim."
+    },
+    {
+      "id": "native_faint_alpha_and_color_encoding_unverified",
+      "severity": "review_required",
+      "value": "Native faint alpha<=8 pixels preserved in originals; delivery only clears alpha<=8 uniformly. Native has no ICC/sRGB declaration; no verified sRGB claim."
+    },
+    {
+      "id": "unity_atlas_filtering_unverified",
+      "severity": "review_required",
+      "value": "2x2 fixed2720 atlas, outer8/gap16/no extrusion; Unity filtering/compression/import and runtime timing not_started."
+    },
+    {
+      "id": "idle_sabre_angles_tail_and_volume_continuity_review",
+      "severity": "review_required",
+      "value": "Inhale draws both elbows inward and narrows blade span; blink and exhale return toward the accepted span. Headband tails, shoulder volume and blade angles vary. Static contacts retain identity, but original-speed motion/cycle closure and perceived volume must be reviewed by user."
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false
+}

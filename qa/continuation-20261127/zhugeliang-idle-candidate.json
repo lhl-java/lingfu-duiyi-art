@@ -3,7 +3,7 @@
   "actionId": "idle",
   "recordedAt": "2026-12-02T02:16:16.965121+00:00",
   "animation": "delivery/animations/classic-sanguo-zhugeliang/front3q/idle/animation.json",
-  "animationSha256": "b59b6d48e157b28c5c69dbb7419966649de969887baf4e037757dea75fb7c8bc",
+  "animationSha256": "2abf52ae0d667f9dc9b584fa93c9a0b02c989287f5863291512432858a03cce4",
   "sourceCount": 4,
   "frameCount": 4,
   "durationsMs": [
@@ -14,9 +14,9 @@
   ],
   "totalDurationMs": 1600,
   "events": [],
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "releaseReady": false,
   "releaseBlockerCount": 0,
@@ -157,5 +157,27 @@
   },
   "sharedInventoryModified": false,
   "actionContractModified": false,
-  "allGameArtComplete": false
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 7 套动作全部通过",
+    "evidence": "records/user-reviews/20261201/anim-classic-sanguo-zhugeliang-portrait-idle.json",
+    "evidenceSha256": "6e662db134868aedcbdea21214bb613e80a2ed4215678095847c2939bbd4e56e",
+    "observedAt": "2026-12-02T03:21:11.673153+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-sanguo-zhugeliang/front3q/idle/atlas.png",
+      "sha256": "90d6ab358bfa23b7a3dc243e96c6ef390aa697a570ac6e740513c049ad34beda"
+    },
+    "reviewedSequenceSha256": "a664d5ad9e1df91e0df18bf62ef15f802dde96b9aaa168ac4883b4e5ede6de4c",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": null,
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "这 7 套动作全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "warningsRecordedBeforeUserApproval": true
 }
