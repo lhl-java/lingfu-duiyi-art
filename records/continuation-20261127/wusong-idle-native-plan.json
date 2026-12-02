@@ -1,0 +1,102 @@
+{
+  "entityId": "classic-shuihu-wusong",
+  "entityName": "武松",
+  "actionId": "idle",
+  "contractActionId": "anim-classic-shuihu-wusong-portrait-idle",
+  "recordedAt": "2026-12-02T03:40:54.106103+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/wusong-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\wusong-master-v1\\source.png",
+    "sha256": "a4170ec838d07c51404961a875c64c5b5af7c0f7be1b4bcc6a293bf9d9c33b3f"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/wusong-master-v1/master.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\wusong-master-v1\\master.png",
+    "sha256": "bbdaf45487e90c26dbf2650168796f02a3397c31e17cb73f656c22acef1dd091"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/wusong-registration-plan.json",
+  "sharedRootRegistrationSha256": "aa09a183cc83524077792e8a80b5335c5a95c224d3cb2cfb8b5fe702bdd3f13a",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    621.25,
+    1215
+  ],
+  "anchorTopLeft": [
+    666.25,
+    1260
+  ],
+  "anchorBasis": "Own WuSong lower-boot bottom7px supportsx401.5/841 and perspective soles1215/1208; support midpoint621.25/lowerbootbaseline1215. Uniform45padding→666.25,1260. Both curved blade tips and robe/trouser hems excluded; metadata never moves/fits source art.",
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "rest",
+      "durationMs": 500,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/wusong-idle/native-frame-01-rest-v1.txt",
+      "promptSha256": "72d9224cc0dee47659d80ada009bb655743eb21bbcc69d6a9ef0940dc75e2eba",
+      "source": "animations/classic-shuihu-wusong/front3q/idle/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/wusong-idle-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "inhale",
+      "durationMs": 420,
+      "startMs": 500,
+      "prompt": "prompts/continuation-20261127/wusong-idle/native-frame-02-inhale-v1.txt",
+      "promptSha256": "651b1b9d97d88960cdfdac8c3441dd38062a84b2a9d10d95a3de0debf6b0438d",
+      "source": "animations/classic-shuihu-wusong/front3q/idle/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/wusong-idle-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "blink",
+      "durationMs": 180,
+      "startMs": 920,
+      "prompt": "prompts/continuation-20261127/wusong-idle/native-frame-03-blink-v1.txt",
+      "promptSha256": "3835e9f469edd92e0c4063c755b6f2b7a9f27a5ce5bc1d264211a04c73d5d714",
+      "source": "animations/classic-shuihu-wusong/front3q/idle/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/wusong-idle-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "exhale",
+      "durationMs": 500,
+      "startMs": 1100,
+      "prompt": "prompts/continuation-20261127/wusong-idle/native-frame-04-exhale-v1.txt",
+      "promptSha256": "94dd05ce109eac875b7d2c0cd4e81d3c13a3abbd9ae5af219297d8d8b9845640",
+      "source": "animations/classic-shuihu-wusong/front3q/idle/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/wusong-idle-native-frame-04-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    500,
+    420,
+    180,
+    500
+  ],
+  "totalDurationMs": 1600,
+  "loop": true,
+  "events": [],
+  "maxAttemptsPerFrame": 2,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

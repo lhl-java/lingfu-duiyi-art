@@ -1,0 +1,129 @@
+{
+  "entityId": "classic-shuihu-linchong",
+  "entityName": "林冲",
+  "actionId": "attack",
+  "contractActionId": "anim-classic-shuihu-linchong-portrait-attack",
+  "recordedAt": "2026-12-02T03:30:39.904449+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/linchong-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\linchong-master-v1\\source.png",
+    "sha256": "98f34d62dc9a2a4eb331183e9ebaabc2f3a80d587f751382dc2f5f3f8b9aa6b4"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/linchong-master-v1/master.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\linchong-master-v1\\master.png",
+    "sha256": "e88c8c53dff8f118b8aff26eac510ef9fc86762cee915cf67fde610e2ee7aebf"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/linchong-registration-plan.json",
+  "sharedRootRegistrationSha256": "558e9423a68d0726553cdb600d59265bc9cba81f011a970f4bdbb6ca6dce8c0e",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    615.5,
+    1195
+  ],
+  "anchorTopLeft": [
+    660.5,
+    1240
+  ],
+  "anchorBasis": "Own accepted LinChong boot-only bottom7px support midpoint463/768 and lower sole baseline1195 (left sole1193,right1195). Retain half-pixel x615.5; metadata only, never translate/snap/fit art. Long green spear lower gold finial nearx380/y1186 is outside boot ROIs; cape hem ends far above boot soles and never defines ground.",
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "ready",
+      "durationMs": 100,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/linchong-attack/native-frame-01-ready-v1.txt",
+      "promptSha256": "f07b8261022c3692d2185fa65926b9728129f33c8b3e47911a43aae8ea217737",
+      "source": "animations/classic-shuihu-linchong/front3q/attack/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/linchong-attack-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "windup",
+      "durationMs": 140,
+      "startMs": 100,
+      "prompt": "prompts/continuation-20261127/linchong-attack/native-frame-02-windup-v1.txt",
+      "promptSha256": "51231760f47c11e0f8721ea726b2af5cfb1623b33b8c13b1c14c6024cc3c30cf",
+      "source": "animations/classic-shuihu-linchong/front3q/attack/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/linchong-attack-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "strike",
+      "durationMs": 70,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/linchong-attack/native-frame-03-strike-v1.txt",
+      "promptSha256": "cb5e3490459344dbc321a69e44b5dddf4cc7ccc93adaf0c59984478483d20b55",
+      "source": "animations/classic-shuihu-linchong/front3q/attack/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/linchong-attack-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "followthrough",
+      "durationMs": 90,
+      "startMs": 310,
+      "prompt": "prompts/continuation-20261127/linchong-attack/native-frame-04-followthrough-v1.txt",
+      "promptSha256": "77606308e07ec76f16b536bf2fc76d281ac32be5628a40d680afa06a33cfe3d9",
+      "source": "animations/classic-shuihu-linchong/front3q/attack/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/linchong-attack-native-frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "retract",
+      "durationMs": 100,
+      "startMs": 400,
+      "prompt": "prompts/continuation-20261127/linchong-attack/native-frame-05-retract-v1.txt",
+      "promptSha256": "817e5bc84e11f3a4b22e12523dfe07f159f40e50d326b6690c2ad95049f933c2",
+      "source": "animations/classic-shuihu-linchong/front3q/attack/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/linchong-attack-native-frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "recover",
+      "durationMs": 140,
+      "startMs": 500,
+      "prompt": "prompts/continuation-20261127/linchong-attack/native-frame-06-recover-v1.txt",
+      "promptSha256": "6077021f9e7ae20f862253c4539ae5731f51c2dc21495345f4fdd119f0b68da9",
+      "source": "animations/classic-shuihu-linchong/front3q/attack/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/linchong-attack-native-frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    100,
+    140,
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 640,
+  "loop": false,
+  "events": [
+    {
+      "name": "hit",
+      "atMs": 240
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

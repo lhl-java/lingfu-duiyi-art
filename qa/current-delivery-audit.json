@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T03:04:35.204925+00:00",
+  "checkedAt": "2026-12-02T04:13:31.926732+00:00",
   "projectName": "灵符对弈",
   "projectDirectory": "E:\\work\\lingfu-duiyi-art",
   "summary": {
@@ -48,21 +48,21 @@
     "cardFrameStateFilesAccepted": 15,
     "staticCardUIPortraitsAccepted": 84,
     "cardPortraitAttackDerivativeAccepted": true,
-    "acceptedActionNativePoses": 160,
-    "acceptedActionFrameOutputFiles": 166,
+    "acceptedActionNativePoses": 198,
+    "acceptedActionFrameOutputFiles": 204,
     "backgroundPlatesGenerated": 6,
     "completeBoardPackagesAccepted": 0,
     "requiredActions": 456,
-    "completeActionsAccepted": 30,
-    "completeActionsProduced": 56,
-    "remainingUnacceptedActions": 426,
+    "completeActionsAccepted": 37,
+    "completeActionsProduced": 61,
+    "remainingUnacceptedActions": 419,
     "requiredFXSequences": 30,
     "acceptedFXSequences": 30,
     "wholeGameArtComplete": false,
     "readyForFinalSubmission": false,
     "countingNote": "用途变体包含复用/派生/适配与静态UI，不等于模型生成原画数；84个卡内肖像与动作帧另外列出，不重复增补清单行。",
-    "completeActionCandidatesProduced": 26,
-    "fullActionPackagesOnDisk": 56,
+    "completeActionCandidatesProduced": 24,
+    "fullActionPackagesOnDisk": 61,
     "uiSpringThemeRequiredStates": 248,
     "uiSpringThemeAcceptedStates": 8,
     "uiSpringControlRequiredStates": 81,
@@ -218,7 +218,14 @@
     "qa/continuation-20261127/qingzhu-exit-candidate.json",
     "qa/hero01-attack-art-acceptance.json",
     "qa/continuation-20261127/hero-02-attack-candidate.json",
-    "qa/continuation-20261127/hero-03-attack-candidate.json"
+    "qa/continuation-20261127/hero-03-attack-candidate.json",
+    "qa/continuation-20261127/zhangfei-attack-candidate.json",
+    "qa/continuation-20261127/zhangfei-exit-v2-candidate.json",
+    "qa/continuation-20261127/zhugeliang-enter-candidate.json",
+    "qa/continuation-20261127/zhugeliang-idle-candidate.json",
+    "qa/continuation-20261127/zhugeliang-attack-candidate.json",
+    "qa/continuation-20261127/zhugeliang-hurt-candidate.json",
+    "qa/continuation-20261127/zhugeliang-exit-candidate.json"
   ],
   "animationPortraitDerivativeReview": "qa/hero01-attack-portrait-acceptance.json",
   "missingStaticUseCaseVariants": [
@@ -5484,72 +5491,9 @@
       ]
     },
     {
-      "id": "anim-classic-sanguo-zhangfei-portrait-attack",
-      "entityId": "classic-sanguo-zhangfei",
-      "action": "attack",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
       "id": "anim-classic-sanguo-zhangfei-portrait-hurt",
       "entityId": "classic-sanguo-zhangfei",
       "action": "hurt",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-sanguo-zhangfei-portrait-exit",
-      "entityId": "classic-sanguo-zhangfei",
-      "action": "exit",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-sanguo-zhugeliang-portrait-enter",
-      "entityId": "classic-sanguo-zhugeliang",
-      "action": "enter",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-sanguo-zhugeliang-portrait-idle",
-      "entityId": "classic-sanguo-zhugeliang",
-      "action": "idle",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-sanguo-zhugeliang-portrait-attack",
-      "entityId": "classic-sanguo-zhugeliang",
-      "action": "attack",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-sanguo-zhugeliang-portrait-hurt",
-      "entityId": "classic-sanguo-zhugeliang",
-      "action": "hurt",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-sanguo-zhugeliang-portrait-exit",
-      "entityId": "classic-sanguo-zhugeliang",
-      "action": "exit",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
         "direct_2d_keyframes_not_yet_generated"
@@ -5838,7 +5782,7 @@
     "pushed": null,
     "publishReady": false,
     "historicalBoundaryIncident": "logs/boundary-incident.json",
-    "currentHead": "c2b6566f5c4f7942491d9912b88c6de459dfe361",
+    "currentHead": "e14d87e2e653f6d79e5105915aadaa52a3d929d6",
     "currentBranch": "main",
     "pushEvidence": "Not inferred by index refresh; consult explicit save/push receipt.",
     "partialSaveAuthorized": true
