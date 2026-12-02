@@ -64,7 +64,24 @@
   "format": "PNG",
   "outputKind": "direct_ai_drawn_original_keyframe",
   "operation": "byte_identical_copy_of_native_returned_image",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
-  "unityValidation": "not_started"
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "acceptance": "source_frame_for_user_accepted_2D_action_art",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 2 套林冲动作全部通过",
+    "evidence": "records/user-reviews/20261202/anim-classic-shuihu-linchong-portrait-attack.json",
+    "evidenceSha256": "506c49638ac6fccb1dbf8c4312fc624135e5276c5b7c08fbfb8b80c7dc8ef46d",
+    "observedAt": "2026-12-02T05:51:41.064042+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-shuihu-linchong/front3q/attack/atlas.png",
+      "sha256": "3dc202ab35343d8894ec5732d30e60c0b7c529dfb6a8aa9d6e71245eda172508"
+    },
+    "reviewedSequenceSha256": "6bcaee448155cbd799a3af86b34fc6a43fe0b559ddcf3bf905840e4043545ce4",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }
