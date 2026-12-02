@@ -5,7 +5,7 @@
   "actionId": "enter",
   "recordedAt": "2026-12-02T01:52:54.227969+00:00",
   "animation": "delivery/animations/classic-sanguo-zhangfei/front3q/enter/animation.json",
-  "animationSha256": "05d2dbccfd9f94eeaa42d744d63cac2ef6d97f2ce873621251d3fb39fe6aa243",
+  "animationSha256": "4fe057528639a1db012c9a73cffe49523ae0e01632d5e28803f250f803c70ace",
   "sourceCount": 6,
   "frameCount": 6,
   "durationsMs": [
@@ -24,9 +24,9 @@
     }
   ],
   "loop": false,
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "internalChecksOnly": true,
   "unityValidation": "not_started",
   "contactSheet": "delivery/animations/classic-sanguo-zhangfei/front3q/enter/previews/contact-light-dark.png",
@@ -841,7 +841,11 @@
       ]
     }
   ],
-  "visualReview": "Actually tools.view_image inspected accepted native/formal master, all-six native light/dark contact, native1:1 boot grid, and exported512/128 light/dark contacts. Original-speed user action review and Unity verification remain pending; no GUI/browser used.",
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "这 3 套张飞动作全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
   "sharedInventoryModified": false,
   "actionContractModified": false,
   "allGameArtComplete": false,
@@ -852,5 +856,22 @@
   ],
   "finalTechnicalVerification": "qa/continuation-20261127/zhangfei-enter-final-verification.json",
   "postPackageVisualObservation": "qa/continuation-20261127/zhangfei-enter-post-package-visual-observation.json",
-  "unityValidatedActions": 0
+  "unityValidatedActions": 0,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 3 套张飞动作全部通过",
+    "evidence": "records/user-reviews/20261202/anim-classic-sanguo-zhangfei-portrait-enter.json",
+    "evidenceSha256": "d7997efb1f33cfbc25309b1ee8eb9038a0fc9e729e6070257dfaabe6aeb3963d",
+    "observedAt": "2026-12-02T05:24:53.132851+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-sanguo-zhangfei/front3q/enter/atlas.png",
+      "sha256": "982871ecdeb70c1e1834e5b2b383d578f8e825db3ba88962edfb8834aab2cd58"
+    },
+    "reviewedSequenceSha256": "65f04acee64ee07e359254bb3786addbc3c04fa73393d209e883bb0dadba729c",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": "Actually tools.view_image inspected accepted native/formal master, all-six native light/dark contact, native1:1 boot grid, and exported512/128 light/dark contacts. Original-speed user action review and Unity verification remain pending; no GUI/browser used.",
+  "warningsRecordedBeforeUserApproval": true
 }

@@ -1,0 +1,160 @@
+{
+  "file": "animations/hero-01/front3q/enter/source/frame-01-v1.png",
+  "sha256": "a5a8a01cb5c96541e4c3e0f7d0f41e9a7f727e4331fb8cecbd474d41f4c00d0f",
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "format": "PNG",
+  "alpha": {
+    "thresholdExclusive": 0,
+    "extrema": [
+      0,
+      255
+    ],
+    "fullyTransparentPixels": 1015707,
+    "fullyOpaquePixels": 1054,
+    "partiallyTransparentPixels": 555755,
+    "bboxLTRBExclusive": [
+      0,
+      23,
+      1242,
+      1230
+    ],
+    "marginsLTRBPixels": [
+      0,
+      23,
+      12,
+      24
+    ]
+  },
+  "visibleAlphaAbove8": {
+    "thresholdExclusive": 8,
+    "extrema": [
+      0,
+      255
+    ],
+    "fullyTransparentPixels": 1015707,
+    "fullyOpaquePixels": 1054,
+    "partiallyTransparentPixels": 555755,
+    "bboxLTRBExclusive": [
+      63,
+      25,
+      1191,
+      1216
+    ],
+    "marginsLTRBPixels": [
+      63,
+      25,
+      63,
+      38
+    ]
+  },
+  "imageMetadataKeys": [],
+  "colorEncoding": {
+    "iccPresent": false,
+    "sRGBChunkPresent": false,
+    "verified": false
+  },
+  "entityId": "hero-01",
+  "actionId": "enter",
+  "frame": 1,
+  "phase": "approach",
+  "prompt": "prompts/continuation-20261127/hero-01-enter/frame-01-approach-v1.txt",
+  "promptSha256": "fb6f692eacf8b7b2e1a61c76c415df08e173b86143ca3f352f80cf25d6eab185",
+  "references": [
+    {
+      "path": "delivery/characters/hero-01/master.png",
+      "role": "accepted hero01 identity, handedness, full-body scale and camera",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-01\\master.png",
+      "sha256": "a1b4172fed8a14f7a2c0a3669e824d3eb9bbc826ea02c3265439a38f196c6f39",
+      "inputImageIndex": 1,
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true
+    },
+    {
+      "path": "references/art/mail-ui.png",
+      "role": "primary Daoist jade/ivory/gold hand-painted palette and finish only",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "inputImageIndex": 2,
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "role": "primary rounded Daoist chibi materials and edge finish only",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "inputImageIndex": 3,
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true
+    }
+  ],
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "art_source": "host_image",
+  "motionSource": "direct_ai_drawn_2d_keyframes",
+  "callId": "exec-12440f21-c719-4b96-959f-8dbb1ae5858e",
+  "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a22234-677b-73f2-a9e7-b8a6d8174b62\\exec-12440f21-c719-4b96-959f-8dbb1ae5858e.png",
+  "nativePixelsUnscaled": true,
+  "submittedParameters": {
+    "prompt": "Use case: identity-preserve.\nAsset type: ONE genuine independently redrawn full-body 2D animation key pose for 沈青岚 hero-01 in 灵符对弈, action enter, phase 1/6.\nActual image1 is the accepted hero01 master for identity, camera, materials and common body scale. Actual image2(mail UI) and image3(team UI) are primary Daoist hand-painted palette/finish references ONLY, never copy their other characters, UI, writing or icons.\nKeep exactly this same cute young male Daoist swordsman: large warm brown eyes, rounded face, black-brown high ponytail with jade/gold hair ring and two long jade ribbons flowing viewer-right; jade-teal short robe, ivory crossed inner shirt and loose trousers, delicate warm-gold cloud embroidery, broad ivory sleeve cuffs, round jade belt clasp, jade beads and red tassels at belt, jade/ivory boots with gold ankle ornaments. Exactly ONE peach-wood sword with carved cloud motifs, gold cloud guard, jade guard cabochon and red tassel is held in HIS RIGHT HAND on VIEWER-LEFT throughout. The other left hand is on VIEWER-RIGHT and never receives the sword. No sheath, silver sword, duplicate sword, beard, hat, new props or handedness swap.\nFixed front-three-quarter camera, same source1254-square magnification as image1. Keep adult-chibi body/head proportions, equipment sizes and hip registration consistent. Standing master boot support approximately viewer-left(530,1185), viewer-right(895,1185); body/root approximately(715,1185) in the1254 square. These are visual placement guidance, not rigid per-frame normalization; genuine knee bends, gestures and intentional arrival/defeat movement remain physically drawn. Do not translate, rescale, mirror, warp or bbox-fit a static image. Entire ponytail, both long ribbons, all fingers, sword tip/guard, tassels, hems, trousers and both boots must fit inside with at least24px clear visible margin, including raised sword poses. Slightly compact the natural arm gesture if needed to keep the sword whole, never shrink the whole character.\nStyle: match the accepted master high-definition hand-painted rounded Daoist chibi finish, detailed silk cloth, polished carved wood, jade and warm gold, coherent soft light. One whole character only on truly transparent RGBA, all gaps transparent, no floor/base/shadow/background, no magical aura or external FX, no text/logos/captions/grid/spritesheet/watermark. Request1254x1254 native square or1344x1344; minimum1024 native, no upscaling.\nRequested phase (80ms): APPROACH STEP. Right foot (viewer-left) forward and planted near its final position; left foot (viewer-right) lifted slightly behind with knee bent, visible complete boot. Torso leans a little forward, eyes alert with a small eager smile. Right hand carries wooden sword low diagonally down-left safely away from legs, left arm counterbalances. A character physically arriving, not a translated static figure.\nThis is a new articulated pose with coherent anatomy, expression and cloth folds, not a transform of the existing bitmap. Static-frame checking does not grant animation acceptance.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-01\\master.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png"
+    ],
+    "transparent_background": true
+  },
+  "requestObservedAt": "2026-11-28T13:02:13.936Z",
+  "responseObservedAt": "2026-11-28T13:03:29.929Z",
+  "recordedAt": "2026-11-28T13:16:34.429391+00:00",
+  "serviceGeneratedAt": null,
+  "generatedAtEvidence": "Local request/response observations; no service timestamp/model/quality returned.",
+  "actualModel": null,
+  "actualQuality": null,
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "output_hint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22234-677b-73f2-a9e7-b8a6d8174b62 as C:\\Users\\luyua\\.codex\\generated_images\\01a22234-677b-73f2-a9e7-b8a6d8174b62\\exec-12440f21-c719-4b96-959f-8dbb1ae5858e.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+  "hostReceipt": "records/continuation-20261127/hero01-host-receipts/enter-01.json",
+  "hostReceiptSha256": "a8f15df54290e51142a619964ebdc45a36df883e0d3259af754726e0e2802d3f",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "acceptance": "source_frame_for_user_accepted_2D_action_art",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261128/anim-hero-01-portrait-enter.json",
+    "evidenceSha256": "483aea34ed26985bde9d1149ddb6cb3e74898d2c8204db53922be728d0d8511f",
+    "observedAt": "2026-11-28T14:01:21.215249+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-01/front3q/enter/atlas.png",
+      "sha256": "61a49f1a10d17885f4a7cabf9c0fa2d27ce7026454b277462342382945fc0a1f"
+    },
+    "reviewedSequenceSha256": "ea485f0ee37e9878fcaac4a42010733aaccb38eade29bbf36b54451ae4168974",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
+}

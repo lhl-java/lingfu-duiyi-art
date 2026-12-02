@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T04:13:31.926732+00:00",
+  "checkedAt": "2026-12-02T10:18:42.762508+00:00",
   "projectName": "灵符对弈",
   "projectDirectory": "E:\\work\\lingfu-duiyi-art",
   "summary": {
@@ -48,21 +48,21 @@
     "cardFrameStateFilesAccepted": 15,
     "staticCardUIPortraitsAccepted": 84,
     "cardPortraitAttackDerivativeAccepted": true,
-    "acceptedActionNativePoses": 198,
-    "acceptedActionFrameOutputFiles": 204,
+    "acceptedActionNativePoses": 282,
+    "acceptedActionFrameOutputFiles": 288,
     "backgroundPlatesGenerated": 6,
     "completeBoardPackagesAccepted": 0,
     "requiredActions": 456,
-    "completeActionsAccepted": 37,
-    "completeActionsProduced": 61,
-    "remainingUnacceptedActions": 419,
+    "completeActionsAccepted": 54,
+    "completeActionsProduced": 68,
+    "remainingUnacceptedActions": 402,
     "requiredFXSequences": 30,
     "acceptedFXSequences": 30,
     "wholeGameArtComplete": false,
     "readyForFinalSubmission": false,
     "countingNote": "用途变体包含复用/派生/适配与静态UI，不等于模型生成原画数；84个卡内肖像与动作帧另外列出，不重复增补清单行。",
-    "completeActionCandidatesProduced": 24,
-    "fullActionPackagesOnDisk": 61,
+    "completeActionCandidatesProduced": 14,
+    "fullActionPackagesOnDisk": 68,
     "uiSpringThemeRequiredStates": 248,
     "uiSpringThemeAcceptedStates": 8,
     "uiSpringControlRequiredStates": 81,
@@ -219,13 +219,30 @@
     "qa/hero01-attack-art-acceptance.json",
     "qa/continuation-20261127/hero-02-attack-candidate.json",
     "qa/continuation-20261127/hero-03-attack-candidate.json",
+    "qa/continuation-20261127/guanyu-enter-candidate.json",
+    "qa/continuation-20261127/guanyu-idle-candidate.json",
+    "qa/continuation-20261127/guanyu-attack-candidate.json",
+    "qa/continuation-20261127/guanyu-hurt-candidate.json",
+    "qa/continuation-20261127/guanyu-exit-candidate.json",
+    "qa/continuation-20261127/zhangfei-enter-candidate.json",
+    "qa/continuation-20261127/zhangfei-idle-candidate.json",
     "qa/continuation-20261127/zhangfei-attack-candidate.json",
+    "qa/continuation-20261127/zhangfei-hurt-candidate.json",
     "qa/continuation-20261127/zhangfei-exit-v2-candidate.json",
     "qa/continuation-20261127/zhugeliang-enter-candidate.json",
     "qa/continuation-20261127/zhugeliang-idle-candidate.json",
     "qa/continuation-20261127/zhugeliang-attack-candidate.json",
     "qa/continuation-20261127/zhugeliang-hurt-candidate.json",
-    "qa/continuation-20261127/zhugeliang-exit-candidate.json"
+    "qa/continuation-20261127/zhugeliang-exit-candidate.json",
+    "qa/continuation-20261127/linchong-enter-candidate.json",
+    "qa/continuation-20261127/linchong-idle-candidate.json",
+    "qa/continuation-20261127/linchong-attack-candidate.json",
+    "qa/continuation-20261127/linchong-exit-candidate.json",
+    "qa/continuation-20261127/wusong-enter-candidate.json",
+    "qa/continuation-20261127/wusong-idle-candidate.json",
+    "qa/continuation-20261127/wusong-hurt-candidate.json",
+    "qa/continuation-20261127/luzhishen-idle-candidate.json",
+    "qa/continuation-20261127/luzhishen-hurt-candidate.json"
   ],
   "animationPortraitDerivativeReview": "qa/hero01-attack-portrait-acceptance.json",
   "missingStaticUseCaseVariants": [
@@ -5428,105 +5445,6 @@
       ]
     },
     {
-      "id": "anim-classic-sanguo-guanyu-portrait-enter",
-      "entityId": "classic-sanguo-guanyu",
-      "action": "enter",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-sanguo-guanyu-portrait-idle",
-      "entityId": "classic-sanguo-guanyu",
-      "action": "idle",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-sanguo-guanyu-portrait-attack",
-      "entityId": "classic-sanguo-guanyu",
-      "action": "attack",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-sanguo-guanyu-portrait-hurt",
-      "entityId": "classic-sanguo-guanyu",
-      "action": "hurt",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-sanguo-guanyu-portrait-exit",
-      "entityId": "classic-sanguo-guanyu",
-      "action": "exit",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-sanguo-zhangfei-portrait-enter",
-      "entityId": "classic-sanguo-zhangfei",
-      "action": "enter",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-sanguo-zhangfei-portrait-idle",
-      "entityId": "classic-sanguo-zhangfei",
-      "action": "idle",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-sanguo-zhangfei-portrait-hurt",
-      "entityId": "classic-sanguo-zhangfei",
-      "action": "hurt",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-shuihu-linchong-portrait-enter",
-      "entityId": "classic-shuihu-linchong",
-      "action": "enter",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-shuihu-linchong-portrait-idle",
-      "entityId": "classic-shuihu-linchong",
-      "action": "idle",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-shuihu-linchong-portrait-attack",
-      "entityId": "classic-shuihu-linchong",
-      "action": "attack",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
       "id": "anim-classic-shuihu-linchong-portrait-hurt",
       "entityId": "classic-shuihu-linchong",
       "action": "hurt",
@@ -5536,45 +5454,9 @@
       ]
     },
     {
-      "id": "anim-classic-shuihu-linchong-portrait-exit",
-      "entityId": "classic-shuihu-linchong",
-      "action": "exit",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-shuihu-wusong-portrait-enter",
-      "entityId": "classic-shuihu-wusong",
-      "action": "enter",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-shuihu-wusong-portrait-idle",
-      "entityId": "classic-shuihu-wusong",
-      "action": "idle",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
       "id": "anim-classic-shuihu-wusong-portrait-attack",
       "entityId": "classic-shuihu-wusong",
       "action": "attack",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-shuihu-wusong-portrait-hurt",
-      "entityId": "classic-shuihu-wusong",
-      "action": "hurt",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
         "direct_2d_keyframes_not_yet_generated"
@@ -5599,27 +5481,9 @@
       ]
     },
     {
-      "id": "anim-classic-shuihu-luzhishen-portrait-idle",
-      "entityId": "classic-shuihu-luzhishen",
-      "action": "idle",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
       "id": "anim-classic-shuihu-luzhishen-portrait-attack",
       "entityId": "classic-shuihu-luzhishen",
       "action": "attack",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-shuihu-luzhishen-portrait-hurt",
-      "entityId": "classic-shuihu-luzhishen",
-      "action": "hurt",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
         "direct_2d_keyframes_not_yet_generated"
@@ -5782,7 +5646,7 @@
     "pushed": null,
     "publishReady": false,
     "historicalBoundaryIncident": "logs/boundary-incident.json",
-    "currentHead": "e14d87e2e653f6d79e5105915aadaa52a3d929d6",
+    "currentHead": "ad9c60167d5169de3aef719394ad08d8dfc4a772",
     "currentBranch": "main",
     "pushEvidence": "Not inferred by index refresh; consult explicit save/push receipt.",
     "partialSaveAuthorized": true

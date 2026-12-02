@@ -1,0 +1,110 @@
+{
+  "entityId": "classic-xiyou-tangsanzang",
+  "entityName": "唐三藏",
+  "actionId": "idle",
+  "contractActionId": "anim-classic-xiyou-tangsanzang-portrait-idle",
+  "recordedAt": "2026-12-02T04:52:16.284392+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/tangsanzang-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\tangsanzang-master-v1\\source.png",
+    "sha256": "8a47a66aefd1746a3dac772b04216c97f5c1889a76eb46a7b798245c75cdec58"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
+    "sha256": "0b944a82e0c1d7658d5c4c873d084f69bd774d1d9630d2f01070d2ad04ab72df"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/tangsanzang-registration-plan.json",
+  "sharedRootRegistrationSha256": "e42305304ba82b7fe7100e6f9ffb659e784936789f42f233d9e6391980d6a4ad",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    639.75,
+    1206
+  ],
+  "anchorTopLeft": [
+    684.75,
+    1251
+  ],
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "rest",
+      "durationMs": 500,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/tangsanzang-idle/native-frame-01-rest-v1.txt",
+      "promptSha256": "43d6c1db5d838f0c11c76c152149c26d488511af78b2c0d828f4b793cd005e46",
+      "source": "animations/classic-xiyou-tangsanzang/front3q/idle/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/tangsanzang-idle-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "inhale",
+      "durationMs": 420,
+      "startMs": 500,
+      "prompt": "prompts/continuation-20261127/tangsanzang-idle/native-frame-02-inhale-v1.txt",
+      "promptSha256": "950c4351b5589295d401cde78c86a63e2e95f4216d6a577733ddfe725aa3f8f2",
+      "source": "animations/classic-xiyou-tangsanzang/front3q/idle/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/tangsanzang-idle-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "blink",
+      "durationMs": 180,
+      "startMs": 920,
+      "prompt": "prompts/continuation-20261127/tangsanzang-idle/native-frame-03-blink-v1.txt",
+      "promptSha256": "9083adbc6392742b2dc39e3e4b313694b1e1c09b2fa696bb0e7053480cba5348",
+      "source": "animations/classic-xiyou-tangsanzang/front3q/idle/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/tangsanzang-idle-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "exhale",
+      "durationMs": 500,
+      "startMs": 1100,
+      "prompt": "prompts/continuation-20261127/tangsanzang-idle/native-frame-04-exhale-v1.txt",
+      "promptSha256": "92cc5d6544492db0a1f592b5c2dfdb9cb5737f6970a3eef305ae2c691b6999f8",
+      "source": "animations/classic-xiyou-tangsanzang/front3q/idle/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/tangsanzang-idle-native-frame-04-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    500,
+    420,
+    180,
+    500
+  ],
+  "totalDurationMs": 1600,
+  "loop": true,
+  "events": [],
+  "maxAttemptsPerFrame": 2,
+  "statusAtPlanCreation": "prompt_plan_only_no_generation_or_runtime_package",
+  "generationCallsAtPlanCreation": 0,
+  "actualImageInputsAtPlanCreation": [],
+  "recommendedReferenceImages": [
+    {
+      "path": "classic-expansion-20261129/tangsanzang-master-v1/source.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\tangsanzang-master-v1\\source.png",
+      "sha256": "8a47a66aefd1746a3dac772b04216c97f5c1889a76eb46a7b798245c75cdec58",
+      "purpose": "Same approved character identity,DaoistQ style,proportions,camera,costume and held props; actual fresh view and real tool attachment required per future call."
+    }
+  ],
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

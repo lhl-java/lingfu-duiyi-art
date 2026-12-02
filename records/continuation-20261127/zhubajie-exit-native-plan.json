@@ -1,0 +1,137 @@
+{
+  "entityId": "classic-xiyou-zhubajie",
+  "entityName": "猪八戒",
+  "actionId": "exit",
+  "contractActionId": "anim-classic-xiyou-zhubajie-portrait-exit",
+  "recordedAt": "2026-12-02T04:52:16.284392+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/zhubajie-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhubajie-master-v1\\source.png",
+    "sha256": "a5fda772f0960cd2dc0bcda427fea2a5a9320a22c57a85fe2a61af1e4fce5055"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+    "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/zhubajie-registration-plan.json",
+  "sharedRootRegistrationSha256": "960d6046c61349cc71ec7425df24c487c8a6e9bb4d225cf7f6ae51e09a84f775",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    613.0,
+    1199
+  ],
+  "anchorTopLeft": [
+    658.0,
+    1244
+  ],
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "lower",
+      "durationMs": 80,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/zhubajie-exit/native-frame-01-lower-v1.txt",
+      "promptSha256": "a1c0164e3f353b7612ad9f8b28349d4595167b14a08cc007f8961b6de41b2a15",
+      "source": "animations/classic-xiyou-zhubajie/front3q/exit/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhubajie-exit-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "prepare",
+      "durationMs": 80,
+      "startMs": 80,
+      "prompt": "prompts/continuation-20261127/zhubajie-exit/native-frame-02-prepare-v1.txt",
+      "promptSha256": "eedd6ca7b4a9ea14eaec3daf53bbfb0309afa8c63933cbf0f2aa76d59601ebdb",
+      "source": "animations/classic-xiyou-zhubajie/front3q/exit/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhubajie-exit-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "acknowledge",
+      "durationMs": 80,
+      "startMs": 160,
+      "prompt": "prompts/continuation-20261127/zhubajie-exit/native-frame-03-acknowledge-v1.txt",
+      "promptSha256": "652e351f0f7a866cd54ef13693bb3f13de9e193e1fd1bb5dc863525b9a8d5a2a",
+      "source": "animations/classic-xiyou-zhubajie/front3q/exit/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhubajie-exit-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "farewell",
+      "durationMs": 80,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/zhubajie-exit/native-frame-04-farewell-v1.txt",
+      "promptSha256": "7c69806eddb0531d4373f37094358ea15b9ad8dcf0fa263ee7f510af77d3c890",
+      "source": "animations/classic-xiyou-zhubajie/front3q/exit/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhubajie-exit-native-frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "collect",
+      "durationMs": 80,
+      "startMs": 320,
+      "prompt": "prompts/continuation-20261127/zhubajie-exit/native-frame-05-collect-v1.txt",
+      "promptSha256": "fc1d4406040c88413c214804bc3813c5dba122cf69ee07b1e323e8e6c41d0d8b",
+      "source": "animations/classic-xiyou-zhubajie/front3q/exit/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhubajie-exit-native-frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "settle",
+      "durationMs": 160,
+      "startMs": 400,
+      "prompt": "prompts/continuation-20261127/zhubajie-exit/native-frame-06-settle-v1.txt",
+      "promptSha256": "a318e7ba0de39a3fec5dc87d9309f6d34f4d943c11b9dcb9aa52e46b1238d862",
+      "source": "animations/classic-xiyou-zhubajie/front3q/exit/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhubajie-exit-native-frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    160
+  ],
+  "totalDurationMs": 560,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:leave",
+      "atMs": 400
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "statusAtPlanCreation": "prompt_plan_only_no_generation_or_runtime_package",
+  "generationCallsAtPlanCreation": 0,
+  "actualImageInputsAtPlanCreation": [],
+  "recommendedReferenceImages": [
+    {
+      "path": "classic-expansion-20261129/zhubajie-master-v1/source.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhubajie-master-v1\\source.png",
+      "sha256": "a5fda772f0960cd2dc0bcda427fea2a5a9320a22c57a85fe2a61af1e4fce5055",
+      "purpose": "Same approved character identity,DaoistQ style,proportions,camera,costume and held props; actual fresh view and real tool attachment required per future call."
+    }
+  ],
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

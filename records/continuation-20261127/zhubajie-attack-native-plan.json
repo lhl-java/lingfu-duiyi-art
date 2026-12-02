@@ -1,0 +1,137 @@
+{
+  "entityId": "classic-xiyou-zhubajie",
+  "entityName": "猪八戒",
+  "actionId": "attack",
+  "contractActionId": "anim-classic-xiyou-zhubajie-portrait-attack",
+  "recordedAt": "2026-12-02T04:52:16.284392+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/zhubajie-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhubajie-master-v1\\source.png",
+    "sha256": "a5fda772f0960cd2dc0bcda427fea2a5a9320a22c57a85fe2a61af1e4fce5055"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+    "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/zhubajie-registration-plan.json",
+  "sharedRootRegistrationSha256": "960d6046c61349cc71ec7425df24c487c8a6e9bb4d225cf7f6ae51e09a84f775",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    613.0,
+    1199
+  ],
+  "anchorTopLeft": [
+    658.0,
+    1244
+  ],
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "ready",
+      "durationMs": 100,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/zhubajie-attack/native-frame-01-ready-v1.txt",
+      "promptSha256": "fd070ea68bd6e3dbc6e4fc4038c6ba77f5dd606bae4f0e41e44602274ecfba54",
+      "source": "animations/classic-xiyou-zhubajie/front3q/attack/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhubajie-attack-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "windup",
+      "durationMs": 140,
+      "startMs": 100,
+      "prompt": "prompts/continuation-20261127/zhubajie-attack/native-frame-02-windup-v1.txt",
+      "promptSha256": "6d07556b1f3d8019501b383e5894f6a25a6ff18b2315e600da2739fbefd490a5",
+      "source": "animations/classic-xiyou-zhubajie/front3q/attack/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhubajie-attack-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "strike",
+      "durationMs": 70,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/zhubajie-attack/native-frame-03-strike-v1.txt",
+      "promptSha256": "6f2dc603d8c2afd491640d7a2fb6b92df9b06ae9bc9a7b6251270f16186aca6a",
+      "source": "animations/classic-xiyou-zhubajie/front3q/attack/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhubajie-attack-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "followthrough",
+      "durationMs": 90,
+      "startMs": 310,
+      "prompt": "prompts/continuation-20261127/zhubajie-attack/native-frame-04-followthrough-v1.txt",
+      "promptSha256": "17faae1790311c8c2c02cafbe15f086f6fb0701ddd3fc7841969e7b820e1efab",
+      "source": "animations/classic-xiyou-zhubajie/front3q/attack/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhubajie-attack-native-frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "retract",
+      "durationMs": 100,
+      "startMs": 400,
+      "prompt": "prompts/continuation-20261127/zhubajie-attack/native-frame-05-retract-v1.txt",
+      "promptSha256": "4a72cffe310887a3397345269e207ddf4ac11034d6e5dd1abf321a218268c1a4",
+      "source": "animations/classic-xiyou-zhubajie/front3q/attack/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhubajie-attack-native-frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "recover",
+      "durationMs": 140,
+      "startMs": 500,
+      "prompt": "prompts/continuation-20261127/zhubajie-attack/native-frame-06-recover-v1.txt",
+      "promptSha256": "d86892f1f208fee73e16f560299a103c57bef8731aeb5944495022e5edde43f1",
+      "source": "animations/classic-xiyou-zhubajie/front3q/attack/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhubajie-attack-native-frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    100,
+    140,
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 640,
+  "loop": false,
+  "events": [
+    {
+      "name": "hit",
+      "atMs": 240
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "statusAtPlanCreation": "prompt_plan_only_no_generation_or_runtime_package",
+  "generationCallsAtPlanCreation": 0,
+  "actualImageInputsAtPlanCreation": [],
+  "recommendedReferenceImages": [
+    {
+      "path": "classic-expansion-20261129/zhubajie-master-v1/source.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhubajie-master-v1\\source.png",
+      "sha256": "a5fda772f0960cd2dc0bcda427fea2a5a9320a22c57a85fe2a61af1e4fce5055",
+      "purpose": "Same approved character identity,DaoistQ style,proportions,camera,costume and held props; actual fresh view and real tool attachment required per future call."
+    }
+  ],
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

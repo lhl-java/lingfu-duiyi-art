@@ -1,0 +1,107 @@
+{
+  "entityId": "classic-shuihu-luzhishen",
+  "entityName": "鲁智深",
+  "actionId": "hurt",
+  "contractActionId": "anim-classic-shuihu-luzhishen-portrait-hurt",
+  "recordedAt": "2026-12-02T04:37:21.312074+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/luzhishen-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\luzhishen-master-v1\\source.png",
+    "sha256": "78e0cf95852a00298a05a7c3928e4a6b64eb5c7036d5ba630520e8648c740abd"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/luzhishen-master-v1/master.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\luzhishen-master-v1\\master.png",
+    "sha256": "d1a13a758b90bb5222bb24728b60b389ad9d58f6128a6a00cae29b169c6672a9"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/luzhishen-registration-plan.json",
+  "sharedRootRegistrationSha256": "314ca269ab58b9c537d44864de91e101d3e261101829b5c87f743a35fca5f03c",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    640.5,
+    1224
+  ],
+  "anchorTopLeft": [
+    685.5,
+    1269
+  ],
+  "anchorBasis": "Own accepted LuZhiShen boot-only lower7px contour midpoint414/867 and lower sole baseline1224(left1224,right1223). Staff finial nearx268/y1201 and robe hem never ground. Metadata only, never move/snap/fit art; preserve half-pixelx640.5.",
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "touch",
+      "durationMs": 80,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/luzhishen-hurt/native-frame-01-touch-v1.txt",
+      "promptSha256": "2a5c7b07f3097255b3023b8a6322df6c652631d0b759aaf6a9cc0360aa5045d0",
+      "source": "animations/classic-shuihu-luzhishen/front3q/hurt/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/luzhishen-hurt-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "brace",
+      "durationMs": 80,
+      "startMs": 80,
+      "prompt": "prompts/continuation-20261127/luzhishen-hurt/native-frame-02-brace-v1.txt",
+      "promptSha256": "b4f612cf9fca6ba5d056a9a8a27751849a6aac266ea4231a1b9844afb51f7101",
+      "source": "animations/classic-shuihu-luzhishen/front3q/hurt/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/luzhishen-hurt-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "recoil",
+      "durationMs": 100,
+      "startMs": 160,
+      "prompt": "prompts/continuation-20261127/luzhishen-hurt/native-frame-03-recoil-v1.txt",
+      "promptSha256": "dc1092fe4935d5c0ef0a45528eb2dfae2ff57f4c0accf253d3abdc562bc758d3",
+      "source": "animations/classic-shuihu-luzhishen/front3q/hurt/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/luzhishen-hurt-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "recover",
+      "durationMs": 140,
+      "startMs": 260,
+      "prompt": "prompts/continuation-20261127/luzhishen-hurt/native-frame-04-recover-v1.txt",
+      "promptSha256": "cb4450d7b953781206275edb375bab4a1c6c58f54e035f008d84816300982e4b",
+      "source": "animations/classic-shuihu-luzhishen/front3q/hurt/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/luzhishen-hurt-native-frame-04-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    80,
+    80,
+    100,
+    140
+  ],
+  "totalDurationMs": 400,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:recoil",
+      "atMs": 160
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

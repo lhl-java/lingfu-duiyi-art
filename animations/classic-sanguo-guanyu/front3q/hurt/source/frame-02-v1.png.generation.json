@@ -63,7 +63,24 @@
   "format": "PNG",
   "outputKind": "direct_ai_drawn_original_keyframe",
   "operation": "byte_identical_copy_of_native_returned_image",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
-  "unityValidation": "not_started"
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "acceptance": "source_frame_for_user_accepted_2D_action_art",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 3 套关羽动作全部通过",
+    "evidence": "records/user-reviews/20261202/anim-classic-sanguo-guanyu-portrait-hurt.json",
+    "evidenceSha256": "72a651e9d12222cc8a5f964f0733e87c47a1ed16c63a3b15ef55cc106aa16981",
+    "observedAt": "2026-12-02T05:13:03.064641+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-sanguo-guanyu/front3q/hurt/atlas.png",
+      "sha256": "a1c0a1b2e3084b98224a02844073e987581244e1984ea660b960261bebf8c2a6"
+    },
+    "reviewedSequenceSha256": "cef2af6853f81ad3428efad5e284887f780bd7ff48be49990a521c9e2e73f2e8",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

@@ -1,0 +1,137 @@
+{
+  "entityId": "classic-xiyou-sunwukong",
+  "entityName": "孙悟空",
+  "actionId": "attack",
+  "contractActionId": "anim-classic-xiyou-sunwukong-portrait-attack",
+  "recordedAt": "2026-12-02T04:52:16.284392+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/sunwukong-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\sunwukong-master-v1\\source.png",
+    "sha256": "7aae99891cb8922abda03de2c6b9876fdf7fd48d6f587e29a7870fe285d4f31a"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/sunwukong-master-v1/master.png",
+    "sha256": "46da1647e507694db863140be42c19bdd11e1d93f907a7ca1efdfccae17ac5be"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/sunwukong-registration-plan.json",
+  "sharedRootRegistrationSha256": "b070a384b1e330981bfb7c5eef6087613033cd13869325100f96859f896b6161",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    637.0,
+    1196
+  ],
+  "anchorTopLeft": [
+    682.0,
+    1241
+  ],
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "ready",
+      "durationMs": 100,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/sunwukong-attack/native-frame-01-ready-v1.txt",
+      "promptSha256": "9b77c1f5f0f66f15f191b27c9c4489bbbd5158b1ac7edc8429be6fb92d4e8e14",
+      "source": "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/sunwukong-attack-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "windup",
+      "durationMs": 140,
+      "startMs": 100,
+      "prompt": "prompts/continuation-20261127/sunwukong-attack/native-frame-02-windup-v1.txt",
+      "promptSha256": "032068061b5d55927d6118a25d01d887453dd6ee636611567c9b6b76ae2504fc",
+      "source": "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/sunwukong-attack-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "strike",
+      "durationMs": 70,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/sunwukong-attack/native-frame-03-strike-v1.txt",
+      "promptSha256": "6e099b9b6f81efe62bd674f45e31d416e3bae7632e30d8a5705d578275ffec97",
+      "source": "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/sunwukong-attack-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "followthrough",
+      "durationMs": 90,
+      "startMs": 310,
+      "prompt": "prompts/continuation-20261127/sunwukong-attack/native-frame-04-followthrough-v1.txt",
+      "promptSha256": "12b1838007685718c96792d649f813c6269b6f7e353014103ddc45e06f0b462f",
+      "source": "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/sunwukong-attack-native-frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "retract",
+      "durationMs": 100,
+      "startMs": 400,
+      "prompt": "prompts/continuation-20261127/sunwukong-attack/native-frame-05-retract-v1.txt",
+      "promptSha256": "75165eb098c770f377c4bc700f9d19ffd44278788b3c9ae7055556b5db6b0283",
+      "source": "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/sunwukong-attack-native-frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "recover",
+      "durationMs": 140,
+      "startMs": 500,
+      "prompt": "prompts/continuation-20261127/sunwukong-attack/native-frame-06-recover-v1.txt",
+      "promptSha256": "cb10cb97cf106ab59342cf8f21eef92a38b9df853e1ae13f5ba2270ed07bd1a0",
+      "source": "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/sunwukong-attack-native-frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    100,
+    140,
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 640,
+  "loop": false,
+  "events": [
+    {
+      "name": "hit",
+      "atMs": 240
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "statusAtPlanCreation": "prompt_plan_only_no_generation_or_runtime_package",
+  "generationCallsAtPlanCreation": 0,
+  "actualImageInputsAtPlanCreation": [],
+  "recommendedReferenceImages": [
+    {
+      "path": "classic-expansion-20261129/sunwukong-master-v1/source.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\sunwukong-master-v1\\source.png",
+      "sha256": "7aae99891cb8922abda03de2c6b9876fdf7fd48d6f587e29a7870fe285d4f31a",
+      "purpose": "Same approved character identity,DaoistQ style,proportions,camera,costume and held props; actual fresh view and real tool attachment required per future call."
+    }
+  ],
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

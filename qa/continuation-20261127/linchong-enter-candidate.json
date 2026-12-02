@@ -3,7 +3,7 @@
   "actionId": "enter",
   "recordedAt": "2026-12-02T03:40:22.098062+00:00",
   "animation": "delivery/animations/classic-shuihu-linchong/front3q/enter/animation.json",
-  "animationSha256": "e8f244d8c4b3716ac5ad5750b5300e4e7f81b5da17747e8deaa7b83d7661392e",
+  "animationSha256": "202d1f99cfab79df2da9d6414f62b212d989382deaf11b392e41cb5b6b1d435d",
   "sourceCount": 6,
   "frameCount": 6,
   "durationsMs": [
@@ -21,9 +21,9 @@
       "atMs": 240
     }
   ],
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "releaseReady": false,
   "releaseBlockerCount": 0,
@@ -269,5 +269,27 @@
   },
   "sharedInventoryModified": false,
   "actionContractModified": false,
-  "allGameArtComplete": false
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 3 套新动作全部通过",
+    "evidence": "records/user-reviews/20261202/anim-classic-shuihu-linchong-portrait-enter.json",
+    "evidenceSha256": "0b6a2a7556b79f943565765407b53608ad6e40c7afc436d4f62f7d2e50cbdeb2",
+    "observedAt": "2026-12-02T05:24:58.004421+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-shuihu-linchong/front3q/enter/atlas.png",
+      "sha256": "ad760431f81278e627ec1961ea932679e7118e27ce470ec650baf724356bd49e"
+    },
+    "reviewedSequenceSha256": "3f8f1d8ea6de9cc93b8d139e3a0fbe68650b92194b1c7a924b343476dec0b181",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": null,
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "这 3 套新动作全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "warningsRecordedBeforeUserApproval": true
 }

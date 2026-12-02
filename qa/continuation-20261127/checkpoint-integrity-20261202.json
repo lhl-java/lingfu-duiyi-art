@@ -1,0 +1,328 @@
+{
+  "observedAtUTC": "2026-12-02T10:24:44.551104+00:00",
+  "auditKind": "read_only_integrity_verification_except_this_report",
+  "baselineCommit": "ad9c60167d5169de3aef719394ad08d8dfc4a772",
+  "counts": {
+    "requiredActions": 456,
+    "completePackages": 68,
+    "acceptedActions": 54,
+    "pendingCompletePackages": 14,
+    "missingCompletePackages": 388
+  },
+  "historicalAcceptedActionsChecked": [
+    "anim-hero-01-portrait-idle",
+    "anim-hero-01-portrait-enter",
+    "anim-hero-01-portrait-cast",
+    "anim-hero-01-portrait-hurt",
+    "anim-hero-01-portrait-victory",
+    "anim-hero-01-portrait-defeat",
+    "anim-hero-02-portrait-idle",
+    "anim-hero-02-portrait-enter",
+    "anim-hero-02-portrait-cast",
+    "anim-hero-02-portrait-hurt",
+    "anim-hero-02-portrait-victory",
+    "anim-hero-02-portrait-defeat",
+    "anim-hero-03-portrait-idle",
+    "anim-hero-03-portrait-enter",
+    "anim-hero-03-portrait-cast",
+    "anim-hero-03-portrait-hurt",
+    "anim-hero-03-portrait-victory",
+    "anim-hero-03-portrait-defeat",
+    "anim-collectible-f01-minion-01-portrait-idle",
+    "anim-collectible-f01-minion-01-portrait-enter",
+    "anim-collectible-f01-minion-01-portrait-attack",
+    "anim-collectible-f01-minion-01-portrait-hurt",
+    "anim-collectible-f01-minion-02-portrait-idle",
+    "anim-collectible-f01-minion-02-portrait-enter",
+    "anim-collectible-f01-minion-02-portrait-attack",
+    "anim-collectible-f01-minion-02-portrait-hurt",
+    "anim-collectible-f01-minion-02-portrait-exit",
+    "anim-hero-01-portrait-attack",
+    "anim-hero-02-portrait-attack",
+    "anim-hero-03-portrait-attack",
+    "anim-classic-sanguo-zhangfei-portrait-attack",
+    "anim-classic-sanguo-zhangfei-portrait-exit",
+    "anim-classic-sanguo-zhugeliang-portrait-enter",
+    "anim-classic-sanguo-zhugeliang-portrait-idle",
+    "anim-classic-sanguo-zhugeliang-portrait-attack",
+    "anim-classic-sanguo-zhugeliang-portrait-hurt",
+    "anim-classic-sanguo-zhugeliang-portrait-exit"
+  ],
+  "historicalRenderedSequencesAndTimingAndEventsAndHumanEvidenceUnchanged": true,
+  "legacyCanonicalReviewExceptions": [
+    "anim-hero-01-portrait-hurt",
+    "anim-hero-01-portrait-attack"
+  ],
+  "optionalHistoricalGenerationHashPinsAbsent": [
+    [
+      "anim-hero-01-portrait-hurt",
+      "animations/hero-01/front3q/hurt/source/frame-01-v1.png.generation.json"
+    ],
+    [
+      "anim-hero-01-portrait-hurt",
+      "animations/hero-01/front3q/hurt/source/frame-02-v1.png.generation.json"
+    ],
+    [
+      "anim-hero-01-portrait-hurt",
+      "animations/hero-01/front3q/hurt/source/frame-03-v1.png.generation.json"
+    ],
+    [
+      "anim-hero-01-portrait-hurt",
+      "animations/hero-01/front3q/hurt/source/frame-04-v1.png.generation.json"
+    ]
+  ],
+  "canonicalAcceptedProofsChecked": 52,
+  "trackedMediaChanges": [],
+  "staticAcceptedVariantHashesVerified": 657,
+  "acceptedMotherSourceAndFormalHashesVerified": 180,
+  "normalization": {
+    "report": "records/continuation-20261127/acceptance-metadata-alias-normalization-20261202-v1/report.json",
+    "reportSha256": "42be5c01721ee6144873307cace6230ff8d8ce49795a408b4ff22e95b023db7a",
+    "archivesHashVerified": 849,
+    "renderedFilesHashVerified": 788,
+    "renderedSequencesVerified": 41,
+    "onlyMetadataFieldsChanged": {
+      "/artAcceptance": 210,
+      "/userReviewConfirmed": 766,
+      "/status": 30,
+      "/derivedFrom/0/generationRecordSha256": 221,
+      "/frames/0/source/generationRecordSha256": 41,
+      "/frames/1/source/generationRecordSha256": 41,
+      "/frames/2/source/generationRecordSha256": 41,
+      "/frames/3/source/generationRecordSha256": 41,
+      "/animationSha256": 41,
+      "/frames/4/source/generationRecordSha256": 28,
+      "/frames/5/source/generationRecordSha256": 28,
+      "/derivedFrom/1/generationRecordSha256": 1,
+      "/derivedFrom/2/generationRecordSha256": 1,
+      "/derivedFrom/3/generationRecordSha256": 1,
+      "/derivedFrom/4/generationRecordSha256": 1,
+      "/derivedFrom/5/generationRecordSha256": 1
+    },
+    "normalizationContractAfterHashIndependentlyReconstructed": true,
+    "currentDiffersFromAfterHash": [
+      "animations/action-contract.json"
+    ],
+    "currentContractChangeReason": "Six later actions adopted from actual v16 and v17 human replies; remaining contract updates link/refresh pending packages and counts. All 52 canonical current approvals verified against real proof and rendered digest.",
+    "newApprovalsByNormalization": 0
+  },
+  "newNativeSourceCount": 34,
+  "newNativeSourceBindingsVerified": 34,
+  "newNativeSourcePins": [
+    {
+      "path": "animations/classic-shuihu-linchong/front3q/idle/source/frame-03-v1.png",
+      "sha256": "d365da1293d68dad418bbc590f63c64ffd2350bd2cb6b4aba617facc7e68db2c",
+      "generationRecordSha256": "72163daee3b6ce9a40de8c3e8c1b6d5eb9a3f132f97951a5549d2f374d7b1a39",
+      "planSha256": "dde74cb18536c60b578129e5f41dd24fb43fe07f903b0fdfc699044f9652b854"
+    },
+    {
+      "path": "animations/classic-shuihu-linchong/front3q/idle/source/frame-04-v1.png",
+      "sha256": "62a4e2aad906e569d27767535461cd12afb86a13418405c2b9b9908cd6374faa",
+      "generationRecordSha256": "5a1c6336457c21949fc3c4ef3d9e1bffd39da80bf6831c6fc333c389199e50cb",
+      "planSha256": "dde74cb18536c60b578129e5f41dd24fb43fe07f903b0fdfc699044f9652b854"
+    },
+    {
+      "path": "animations/classic-shuihu-luzhishen/front3q/enter/source/frame-01-v1.png",
+      "sha256": "f78258606e7ae185b7d7e93bca673df32d479ed8373f6b0f9bdea4d8c3215570",
+      "generationRecordSha256": "8b6aa0e7647fc4398085a779cda062612b0467d28cc103b4f6e280d30154d812",
+      "planSha256": "2a71a47551258bd0eff1aaac978cd4a4b743c2eaefe0e07abf4d58de0a9e1b9c"
+    },
+    {
+      "path": "animations/classic-shuihu-luzhishen/front3q/enter/source/frame-02-v1.png",
+      "sha256": "90721d47e7e2626b1a5790f0c5812c05e486e29ecb327173c36bfe81d551a311",
+      "generationRecordSha256": "524b17d31fd96cd491e5eb931f3214f34ada61627c2aa13988bc1af0edcc01c6",
+      "planSha256": "2a71a47551258bd0eff1aaac978cd4a4b743c2eaefe0e07abf4d58de0a9e1b9c"
+    },
+    {
+      "path": "animations/classic-shuihu-luzhishen/front3q/enter/source/frame-03-v1.png",
+      "sha256": "8b3256bed8bd92b0d1e3db069bd5c453f3c61fa5b47f0eb0f64795d102360683",
+      "generationRecordSha256": "5f75038fc11fb97525e52b2e0047becff29aef13fe674dc635b28029b5c8730a",
+      "planSha256": "2a71a47551258bd0eff1aaac978cd4a4b743c2eaefe0e07abf4d58de0a9e1b9c"
+    },
+    {
+      "path": "animations/classic-shuihu-luzhishen/front3q/enter/source/frame-04-v1.png",
+      "sha256": "c2e81e01e8130aee69aa374b834a108d024b18315b6f2c9a7404bcf9210e3854",
+      "generationRecordSha256": "70f2d4cccd96ea53a5e312fa355ae7dccd3ed4378049697f873fd1ae076a9a06",
+      "planSha256": "2a71a47551258bd0eff1aaac978cd4a4b743c2eaefe0e07abf4d58de0a9e1b9c"
+    },
+    {
+      "path": "animations/classic-shuihu-luzhishen/front3q/enter/source/frame-05-v1.png",
+      "sha256": "bb0ed2e9986332d7eea6156bcee49f13ef401d1a076070e48b7838ae5e42f137",
+      "generationRecordSha256": "6bd547cf5fa49fe207ce0c6dd2db5050080f38bbff6615568542be17f30c52b0",
+      "planSha256": "2a71a47551258bd0eff1aaac978cd4a4b743c2eaefe0e07abf4d58de0a9e1b9c"
+    },
+    {
+      "path": "animations/classic-shuihu-luzhishen/front3q/enter/source/frame-06-v1.png",
+      "sha256": "ce7a5affc2e69a00ac33275ea1d3851aceed55205d7642eea81b4985eb4aeb0c",
+      "generationRecordSha256": "6871805d4b57bd2932cd9bcd0412c4c3ab7b1a95405ca386f54f9a418905c756",
+      "planSha256": "2a71a47551258bd0eff1aaac978cd4a4b743c2eaefe0e07abf4d58de0a9e1b9c"
+    },
+    {
+      "path": "animations/classic-shuihu-luzhishen/front3q/hurt/source/frame-01-v1.png",
+      "sha256": "a8c5854463f43295a59340d4b16dd4d6227d8f8f174d318bf92b67b536ad3ebb",
+      "generationRecordSha256": "84e2973e65dc9216d1572460203d427be2beeee17fc0560e2efb7a826a38a921",
+      "planSha256": "19d21a923d099d6890962946e750c58a5430c3bd6f095b0271b8658decd70333"
+    },
+    {
+      "path": "animations/classic-shuihu-luzhishen/front3q/hurt/source/frame-02-v1.png",
+      "sha256": "5acd7c8bcbcbe187548d76a526d98499ee63451ec3c68fdbf9f9d128d2620f6d",
+      "generationRecordSha256": "194d55e283bc2835b61086a6020d41465a8905c02aacac08412ff5a6734be25e",
+      "planSha256": "19d21a923d099d6890962946e750c58a5430c3bd6f095b0271b8658decd70333"
+    },
+    {
+      "path": "animations/classic-shuihu-luzhishen/front3q/hurt/source/frame-03-v1.png",
+      "sha256": "c96d2375d607da65f5e234c9231764d172a73e15d43e0d4349ce7e8d5ce24539",
+      "generationRecordSha256": "18e584287a0305640d582d801524fb12d3484f33bfef7e3a85e144bc89bfcd0b",
+      "planSha256": "19d21a923d099d6890962946e750c58a5430c3bd6f095b0271b8658decd70333"
+    },
+    {
+      "path": "animations/classic-shuihu-luzhishen/front3q/hurt/source/frame-04-v1.png",
+      "sha256": "1508f8298c96c58c4e60ff2e2e5a6b1c8e1ec334bc7a48ffe6c6b6bf0a102bc4",
+      "generationRecordSha256": "d08640d324ba6bfb033fed6fe0c2183f4a668001d0831ffaf54b0fd013f597b7",
+      "planSha256": "19d21a923d099d6890962946e750c58a5430c3bd6f095b0271b8658decd70333"
+    },
+    {
+      "path": "animations/classic-shuihu-luzhishen/front3q/idle/source/frame-01-v1.png",
+      "sha256": "2227eb97c91cca7aee867a36ea66552ede4a3bab791c9d12a86b747dedb9c24e",
+      "generationRecordSha256": "5f5d6668ef0d5ae7efc0e6e0e9643a1ea6c0b73d62d4598d8982bc8b03db6908",
+      "planSha256": "dbef9af393117591b9313d88b9dbae08ff8b8f55f50304bed22695ec3275b67d"
+    },
+    {
+      "path": "animations/classic-shuihu-luzhishen/front3q/idle/source/frame-02-v1.png",
+      "sha256": "50ed13f1ac6c93e3a014c6c687a363416c21342e023edb5f59fcd743264a9879",
+      "generationRecordSha256": "5bb88b04e8512c59336ee743b2ae2b144f15b583f152dd253320350b8b362956",
+      "planSha256": "dbef9af393117591b9313d88b9dbae08ff8b8f55f50304bed22695ec3275b67d"
+    },
+    {
+      "path": "animations/classic-shuihu-luzhishen/front3q/idle/source/frame-03-v1.png",
+      "sha256": "f8e4e226bc67a3229ded5f634b9755c3fbce71889ec5f44127ef5d1c60bdb3d6",
+      "generationRecordSha256": "0a281d61508bb127dbf4d4d1ff7291986295174c06ea15e51c59fc42abe2f775",
+      "planSha256": "dbef9af393117591b9313d88b9dbae08ff8b8f55f50304bed22695ec3275b67d"
+    },
+    {
+      "path": "animations/classic-shuihu-luzhishen/front3q/idle/source/frame-04-v1.png",
+      "sha256": "18cb476d56355bbe0c613202c129ce670de679df0e69463c7098cad9e8fc000d",
+      "generationRecordSha256": "f7042912104d1b2e37b6265ea7128c8708a9d8b7e052fd551d096c289ad60205",
+      "planSha256": "dbef9af393117591b9313d88b9dbae08ff8b8f55f50304bed22695ec3275b67d"
+    },
+    {
+      "path": "animations/classic-shuihu-wusong/front3q/attack/source/frame-01-v1.png",
+      "sha256": "48fc5de6872f766fd6c502c28f55216261ac698828191b83022f8655d257d384",
+      "generationRecordSha256": "019a45a9901750d463841d7512b378bd9eb2e60e90e3887fbc7c9114bcb166c5",
+      "planSha256": "95f7200989939cc0e9375d67f888c78760d62f1b974be2bc28adea0acc82e760"
+    },
+    {
+      "path": "animations/classic-shuihu-wusong/front3q/attack/source/frame-02-v1.png",
+      "sha256": "cc984ab3db283f24ca424e9d0015373e4f15e2e9dc38860c2cd7f7908b84d1c3",
+      "generationRecordSha256": "28691f6277a980d1394518a853539b123d7c828102f01b9f9763dc903cd29560",
+      "planSha256": "95f7200989939cc0e9375d67f888c78760d62f1b974be2bc28adea0acc82e760"
+    },
+    {
+      "path": "animations/classic-shuihu-wusong/front3q/attack/source/frame-03-v1.png",
+      "sha256": "351e3c5d59cf5dd4aef33852fabfbd42f8e81b8536562abc68294e5ac563f8bb",
+      "generationRecordSha256": "4a646e8b7e584c3e113bb8ca1a7fe2834299d3edf5b5af4b3955d7aea4b33f11",
+      "planSha256": "95f7200989939cc0e9375d67f888c78760d62f1b974be2bc28adea0acc82e760"
+    },
+    {
+      "path": "animations/classic-shuihu-wusong/front3q/attack/source/frame-04-v1.png",
+      "sha256": "15181d3093ae677eb51a9b1d64975ce1dec18822a5a5418ac20f550e854728af",
+      "generationRecordSha256": "d15d4aee827d1204c4fdc59d0059c1ed18bff491fe304697f7eca5c1084e7f22",
+      "planSha256": "95f7200989939cc0e9375d67f888c78760d62f1b974be2bc28adea0acc82e760"
+    },
+    {
+      "path": "animations/classic-shuihu-wusong/front3q/attack/source/frame-05-v1.png",
+      "sha256": "9d8dd79cb2a1a0b33882d40593dc9f1925a5e1a7d46a65c8528380739c54cf2e",
+      "generationRecordSha256": "cbc621c680f36bd0be477841f43f31da61877009e939aaee78d12f2c63ecad09",
+      "planSha256": "95f7200989939cc0e9375d67f888c78760d62f1b974be2bc28adea0acc82e760"
+    },
+    {
+      "path": "animations/classic-shuihu-wusong/front3q/attack/source/frame-06-v1.png",
+      "sha256": "3c3d1d963be3e36c914ee904137837e835571683c69e60c084c04bdeb64a9a70",
+      "generationRecordSha256": "8af22852e15402d0367055613d1850d03f3eed990016db14d50a2ac9aeb24307",
+      "planSha256": "95f7200989939cc0e9375d67f888c78760d62f1b974be2bc28adea0acc82e760"
+    },
+    {
+      "path": "animations/classic-shuihu-wusong/front3q/enter/source/frame-01-v1.png",
+      "sha256": "c5b87ff052ab2b21b77f7372e8c429b4209f8aea425d670d9874f235b6fa1460",
+      "generationRecordSha256": "692128851c434bfa6967a32698f5eb8802fa04b063121e10b39d0937391d838e",
+      "planSha256": "e9dbc39732d10d27753355be972dd5fa87766acafda25248a31777b7f7caaacc"
+    },
+    {
+      "path": "animations/classic-shuihu-wusong/front3q/enter/source/frame-02-v1.png",
+      "sha256": "44a6e03eea237591f1108a627271a26bbbbd09e7f9b02aca3661b0b88ac83df0",
+      "generationRecordSha256": "75dfa850ac93efe155e4868c14eec50173d7f944598890e9f78c478b3124f61c",
+      "planSha256": "e9dbc39732d10d27753355be972dd5fa87766acafda25248a31777b7f7caaacc"
+    },
+    {
+      "path": "animations/classic-shuihu-wusong/front3q/enter/source/frame-03-v1.png",
+      "sha256": "adac2b5c1a0e652c7e377ae7ad000d17ed212e60994cbccd8f8cbe79262dbe1c",
+      "generationRecordSha256": "c01bcb47012e246519d81f88be656110ab63ab230a30b06f98ccf6bb59d9197b",
+      "planSha256": "e9dbc39732d10d27753355be972dd5fa87766acafda25248a31777b7f7caaacc"
+    },
+    {
+      "path": "animations/classic-shuihu-wusong/front3q/enter/source/frame-04-v1.png",
+      "sha256": "b8660c62cdb1d3eb55b39c7b72945ec9fd9338a0c8e0f923cfbfcb20b4386f81",
+      "generationRecordSha256": "299b88525be600af58865371c75a9b71c087e5d359dd2bfc43764b955b061a3e",
+      "planSha256": "e9dbc39732d10d27753355be972dd5fa87766acafda25248a31777b7f7caaacc"
+    },
+    {
+      "path": "animations/classic-shuihu-wusong/front3q/enter/source/frame-05-v1.png",
+      "sha256": "c580d1ef6d2c7702993a55cd3afba23853e376c3ff03ef13d5e9382a7c8bedf8",
+      "generationRecordSha256": "cf0afd938d1db1accec144346cf1132393bdbbcb962e9c46ce31d4af2d695170",
+      "planSha256": "e9dbc39732d10d27753355be972dd5fa87766acafda25248a31777b7f7caaacc"
+    },
+    {
+      "path": "animations/classic-shuihu-wusong/front3q/enter/source/frame-06-v1.png",
+      "sha256": "cd4c5e06a9f6c1cc2d3c1786223f222d1908542a17a76d3b335ff9d6a6045f5c",
+      "generationRecordSha256": "1a90befbe89bc1a6b3a906e09f7bed6a51a0bc427d049fb39966b238e2c73b3f",
+      "planSha256": "e9dbc39732d10d27753355be972dd5fa87766acafda25248a31777b7f7caaacc"
+    },
+    {
+      "path": "animations/classic-shuihu-wusong/front3q/exit/source/frame-01-v1.png",
+      "sha256": "d5b47550d7340d218e3692f174544d27168c04e445ff88510b139a47463aa43f",
+      "generationRecordSha256": "59813e488a8b17aec50b281b215ea942d9234f9b6ff55e3b79724dea1abe88d0",
+      "planSha256": "31d165a54f73e419de572f47bea8f6d8fdba5101ea2ab4b533c26dd59bfc3114"
+    },
+    {
+      "path": "animations/classic-shuihu-wusong/front3q/exit/source/frame-02-v1.png",
+      "sha256": "b3d8bc080eb60e697d4d0880612b8ac7542f12830e34b0c9013d5038d36b938c",
+      "generationRecordSha256": "2282e47719c2b4d4efecd310a0ccab50f9ff94a8f9743a5155488dbe6912404f",
+      "planSha256": "31d165a54f73e419de572f47bea8f6d8fdba5101ea2ab4b533c26dd59bfc3114"
+    },
+    {
+      "path": "animations/classic-shuihu-wusong/front3q/exit/source/frame-03-v1.png",
+      "sha256": "278c9c100704702ac5a5c3afc6cea8724a82609f47b92aa5dc2548365f6700bc",
+      "generationRecordSha256": "cf59376ebd157e77163773273cf0e31454ef9d1c4613b4e04fba3f571e8d5403",
+      "planSha256": "31d165a54f73e419de572f47bea8f6d8fdba5101ea2ab4b533c26dd59bfc3114"
+    },
+    {
+      "path": "animations/classic-shuihu-wusong/front3q/exit/source/frame-04-v1.png",
+      "sha256": "a716fe55540bbaab55f23a87fa89135fb43939be7df8ea75ad0c64d870528b74",
+      "generationRecordSha256": "dea495d39e7e6b78c1cf3961b5f8d228c91806e9dad8b56bd03c25557bbb7829",
+      "planSha256": "31d165a54f73e419de572f47bea8f6d8fdba5101ea2ab4b533c26dd59bfc3114"
+    },
+    {
+      "path": "animations/classic-shuihu-wusong/front3q/exit/source/frame-05-v1.png",
+      "sha256": "8fa551baa31d31bc0e3262845d5d1714fccf666dd92607c1fb7699b5bbd110b2",
+      "generationRecordSha256": "06f1c1d6ffaf343bf90f2cea0b44be2d391dc220870ae7f5e6294d68e93ddae8",
+      "planSha256": "31d165a54f73e419de572f47bea8f6d8fdba5101ea2ab4b533c26dd59bfc3114"
+    },
+    {
+      "path": "animations/classic-shuihu-wusong/front3q/exit/source/frame-06-v1.png",
+      "sha256": "87626df46a2c67c44b8a5854107269d410b12badc0062c69bdeab78a2039ac28",
+      "generationRecordSha256": "42854df9624769be25b305c7ec9b3883c3b027dd04139b82fd4a22b74d13997a",
+      "planSha256": "31d165a54f73e419de572f47bea8f6d8fdba5101ea2ab4b533c26dd59bfc3114"
+    }
+  ],
+  "scopeLimits": [
+    "No visual re-review or new human approval was performed by this audit.",
+    "Legacy portrait actions retain their existing noncanonical proof schema and four frame generation references without optional generationRecordSha256; unchanged from baseline.",
+    "Birth-plan and historical reviewedCandidatePackage pending flags remain immutable historical snapshots, not current acceptance state.",
+    "Whole game art incomplete; Unity and game-source integration remain unverified.",
+    "All 34 new raw prompt SHA bindings are exact; actualPrompt content comparison normalizes CRLF to LF because Python text-mode prompt reads normalize platform newlines.",
+    "New-source set is measured from immutable baseline git tree versus actual disk paths, independent of root staging while this audit ran."
+  ],
+  "errors": [],
+  "passed": true,
+  "gitIndexAndRefsModified": false
+}

@@ -1,0 +1,783 @@
+{
+  "id": "anim-hero-03-portrait-defeat",
+  "entityId": "hero-03",
+  "entityName": "胡百草",
+  "actionId": "defeat",
+  "recordedAt": "2026-11-30T09:01:21.439377+00:00",
+  "animation": "delivery/animations/hero-03/front3q/defeat/animation.json",
+  "animationSha256": "1d438db01fe1ece6be5e807c56ddf5cb79202755b311d264e6dc0df7f67b5984",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "status": "accepted",
+  "userReviewConfirmed": true,
+  "internalChecksOnly": true,
+  "sourceCount": 7,
+  "selectedSourceCount": 6,
+  "preservedSupersededCount": 1,
+  "frameCount": 6,
+  "durationsMs": [
+    120,
+    120,
+    120,
+    120,
+    120,
+    120
+  ],
+  "totalDurationMs": 720,
+  "events": [
+    {
+      "name": "custom:defeated",
+      "atMs": 480
+    }
+  ],
+  "loop": false,
+  "contactSheet": "delivery/animations/hero-03/front3q/defeat/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/hero-03/front3q/defeat/previews/defeat-light-512.gif",
+  "previews": [
+    "delivery/animations/hero-03/front3q/defeat/previews/defeat-light-512.gif",
+    "delivery/animations/hero-03/front3q/defeat/previews/defeat-light-128.gif",
+    "delivery/animations/hero-03/front3q/defeat/previews/defeat-dark-512.gif",
+    "delivery/animations/hero-03/front3q/defeat/previews/defeat-dark-128.gif",
+    "delivery/animations/hero-03/front3q/defeat/previews/contact-light-dark.png",
+    "delivery/animations/hero-03/front3q/defeat/previews/contact-128-light-dark.png",
+    "delivery/animations/hero-03/front3q/defeat/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/hero-03/front3q/defeat/previews/defeat-light-512.gif",
+      "sha256": "e322483f84e5179b4b04c1592e3da0c1b2c367bb56ffe4863657ef620a990922",
+      "canvas": [
+        512,
+        512
+      ],
+      "frameCount": 6,
+      "durationsMs": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120
+      ],
+      "totalDurationMs": 720,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/hero-03/front3q/defeat/previews/defeat-light-128.gif",
+      "sha256": "8648018b7e5fbfa2ec5ed8dd03890e319a6a1d57e8cbf440669ac8e62fcf466c",
+      "canvas": [
+        128,
+        128
+      ],
+      "frameCount": 6,
+      "durationsMs": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120
+      ],
+      "totalDurationMs": 720,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/hero-03/front3q/defeat/previews/defeat-dark-512.gif",
+      "sha256": "880c974049bf1e294f5fb90f6009101a026c4927fd8fa2df0aa462d8729a3c1a",
+      "canvas": [
+        512,
+        512
+      ],
+      "frameCount": 6,
+      "durationsMs": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120
+      ],
+      "totalDurationMs": 720,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/hero-03/front3q/defeat/previews/defeat-dark-128.gif",
+      "sha256": "c6efabff4654b5adc36709dd1a6e3a0e2be351c915d9b516a638a61b387f5688",
+      "canvas": [
+        128,
+        128
+      ],
+      "frameCount": 6,
+      "durationsMs": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120
+      ],
+      "totalDurationMs": 720,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "bootMeasurement": "qa/continuation-20261127/hero-03-defeat-observed-measurements.json",
+  "manualObservation": "qa/continuation-20261127/hero-03-defeat-manual-observation.json",
+  "sourceChain": "records/continuation-20261127/hero03-defeat-source-chain.json",
+  "perFrameActualReferences": [
+    {
+      "frame": 1,
+      "phase": "stunned",
+      "selectedForCandidate": true,
+      "outputSource": "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+      "outputSourceAbsolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-01-native-v1.png",
+      "outputSourceSha256": "ed5a6617b3415c412f33e11e9c5066638fd0a5c73469c7440b2e49e5586ffed9",
+      "actualPrompt": "prompts/continuation-20261127/hero-03-defeat/native-frame-01-stunned-v1.txt",
+      "actualPromptAbsolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-defeat\\native-frame-01-stunned-v1.txt",
+      "promptSha256": "f2569692a51590da235cbac18e032d29dd4eff68bcc76d4ad633e7c64bf63865",
+      "references": [
+        {
+          "path": "delivery/characters/hero-03/master.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "role": "accepted Hu Baicao full-body native identity, head/body volume, equipment ownership, robe, Daoist chibi 2D finish, fixed camera and scale",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T08:41:08.482728+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "submittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+        ]
+      },
+      "generationRecord": "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png.generation.json",
+      "generationRecordSha256": "2558952b560c0b395a625f2a430e89c60437bc8e04240959e35aae80354c1fc6",
+      "receipt": "animations/hero-03/front3q/defeat/source/frame-01-native-v1.imagegen-receipt.json",
+      "receiptSha256": "b57037b9a311bf2a47db2f47f89667faefd761804072f360227e75005dcbe43e",
+      "networkAttempt": 1,
+      "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b9a-d619-78e3-9695-c5fb3154ce45\\exec-76b43ab2-5f61-4722-af09-3be0629e0f9f.png",
+      "generationPlan": "records/continuation-20261127/hero03-defeat-native-plan.json",
+      "generationPlanSha256": "329b59720446e91d1d8f26d6076a4a07bc060475a3514ff05ad33879f052e73f",
+      "referenceComposite": null
+    },
+    {
+      "frame": 2,
+      "phase": "droop",
+      "selectedForCandidate": true,
+      "outputSource": "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+      "outputSourceAbsolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-02-native-v1.png",
+      "outputSourceSha256": "e3de3f5b2535ace0227691d6c41113746708f2636e1f3c6b9cd9e7bc9b5c08aa",
+      "actualPrompt": "prompts/continuation-20261127/hero-03-defeat/native-frame-02-droop-v1.txt",
+      "actualPromptAbsolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-defeat\\native-frame-02-droop-v1.txt",
+      "promptSha256": "0c52e428f809c19d3037fec469023b6edd42803ed39d083b1a341e1caed40796",
+      "references": [
+        {
+          "path": "delivery/characters/hero-03/master.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "role": "accepted Hu Baicao full-body native identity, head/body volume, equipment ownership, robe, Daoist chibi 2D finish, fixed camera and scale",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T08:42:34.826676+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "submittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+        ]
+      },
+      "generationRecord": "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png.generation.json",
+      "generationRecordSha256": "8f7e16ee1bb5d06a85052f304a1b65d67cbc9c30841c807daae3e14923402139",
+      "receipt": "animations/hero-03/front3q/defeat/source/frame-02-native-v1.imagegen-receipt.json",
+      "receiptSha256": "6205776235dcbf158f345cb036e9f4f3bddb651333b88de309bdf09b21fe6d33",
+      "networkAttempt": 1,
+      "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b9a-d619-78e3-9695-c5fb3154ce45\\exec-b5f95d47-9363-439f-9e98-1dd321e543f4.png",
+      "generationPlan": "records/continuation-20261127/hero03-defeat-native-plan.json",
+      "generationPlanSha256": "329b59720446e91d1d8f26d6076a4a07bc060475a3514ff05ad33879f052e73f",
+      "referenceComposite": null
+    },
+    {
+      "frame": 3,
+      "phase": "sink",
+      "selectedForCandidate": true,
+      "outputSource": "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+      "outputSourceAbsolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-03-native-v1.png",
+      "outputSourceSha256": "360c6ca8dfa87eaaef545a9bb7d738b953cd292f4d876e3f83875e43da89b2d9",
+      "actualPrompt": "prompts/continuation-20261127/hero-03-defeat/native-frame-03-sink-v1.txt",
+      "actualPromptAbsolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-defeat\\native-frame-03-sink-v1.txt",
+      "promptSha256": "1dce1b452c19646fe62818b119f2c203e98f02ad285dbd6733eb335ec2b5fc66",
+      "references": [
+        {
+          "path": "delivery/characters/hero-03/master.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "role": "accepted Hu Baicao full-body native identity, head/body volume, equipment ownership, robe, Daoist chibi 2D finish, fixed camera and scale",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T08:43:57.336645+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "submittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+        ]
+      },
+      "generationRecord": "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png.generation.json",
+      "generationRecordSha256": "ab1804f2abd02522e8cf438654ffbee70872e6b77c02bc8c08174c1f0532c0fe",
+      "receipt": "animations/hero-03/front3q/defeat/source/frame-03-native-v1.imagegen-receipt.json",
+      "receiptSha256": "1630554a7286cd610835175ad4acad246bae628f2750fac1a0f1dc98b1229801",
+      "networkAttempt": 1,
+      "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b9a-d619-78e3-9695-c5fb3154ce45\\exec-8dcbec6f-b49b-4fcf-b5c6-833daf10f081.png",
+      "generationPlan": "records/continuation-20261127/hero03-defeat-native-plan.json",
+      "generationPlanSha256": "329b59720446e91d1d8f26d6076a4a07bc060475a3514ff05ad33879f052e73f",
+      "referenceComposite": null
+    },
+    {
+      "frame": 4,
+      "phase": "crouch",
+      "selectedForCandidate": true,
+      "outputSource": "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+      "outputSourceAbsolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-04-native-v1.png",
+      "outputSourceSha256": "f0bb1b9fb71e237d3c9985c6f979645ff560a10250ed14e33722d464db9195b1",
+      "actualPrompt": "prompts/continuation-20261127/hero-03-defeat/native-frame-04-crouch-v1.txt",
+      "actualPromptAbsolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-defeat\\native-frame-04-crouch-v1.txt",
+      "promptSha256": "a783c1a6c7de87667faeb0b3cc5f8eaaf0c8171d0293e7eed21828e5126f9e51",
+      "references": [
+        {
+          "path": "delivery/characters/hero-03/master.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "role": "accepted Hu Baicao full-body native identity, head/body volume, equipment ownership, robe, Daoist chibi 2D finish, fixed camera and scale",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T08:45:32.286992+00:00",
+          "viewTool": "tools.view_image",
+          "sourceApproval": "accepted_master_identity",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "submittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png"
+        ]
+      },
+      "generationRecord": "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png.generation.json",
+      "generationRecordSha256": "b9eb55f90cfd294e8f81a70bc18e17eebc837a4dbd291afedd49881081711493",
+      "receipt": "animations/hero-03/front3q/defeat/source/frame-04-native-v1.imagegen-receipt.json",
+      "receiptSha256": "7c680d6bc872c4127b66dcd21605abfa9597324a5ec5a27da1fb0bd784646390",
+      "networkAttempt": 1,
+      "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b9a-d619-78e3-9695-c5fb3154ce45\\exec-cdd3f7a2-475d-4b4b-9280-7fad53199d8e.png",
+      "generationPlan": "records/continuation-20261127/hero03-defeat-native-plan.json",
+      "generationPlanSha256": "329b59720446e91d1d8f26d6076a4a07bc060475a3514ff05ad33879f052e73f",
+      "referenceComposite": null
+    },
+    {
+      "frame": 5,
+      "phase": "defeated",
+      "selectedForCandidate": true,
+      "outputSource": "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+      "outputSourceAbsolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-05-native-v2.png",
+      "outputSourceSha256": "58b52b16ef8f4c7528e9174c4b72b855a8f90f3b515eecc8b2c293835c37fc72",
+      "actualPrompt": "prompts/continuation-20261127/hero-03-defeat/native-frame-05-defeated-continuity-v2.txt",
+      "actualPromptAbsolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-defeat\\native-frame-05-defeated-continuity-v2.txt",
+      "promptSha256": "66d6a21aea76b0ab23e40e23b1e9740ec26270cd875962bb41b2002635b8af94",
+      "references": [
+        {
+          "path": "delivery/characters/hero-03/master.png",
+          "role": "accepted Hu Baicao full-body native identity, head/body volume, equipment ownership, robe, Daoist chibi 2D finish, fixed camera and scale",
+          "sourceApproval": "accepted_master_identity",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T08:50:18.180611+00:00",
+          "viewTool": "tools.view_image",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "path": "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+          "role": "unapproved candidate low-crouch frame4 pose continuity only: head volume and lowered height, boot registration, drooping gourd and lap censer positions; never identity acceptance",
+          "sourceApproval": "candidate_pending_user_review",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-04-native-v1.png",
+          "sha256": "f0bb1b9fb71e237d3c9985c6f979645ff560a10250ed14e33722d464db9195b1",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T08:50:18.182570+00:00",
+          "viewTool": "tools.view_image",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "submittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-04-native-v1.png"
+        ]
+      },
+      "generationRecord": "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png.generation.json",
+      "generationRecordSha256": "81fa43e5fa671de4b54d958ab7a7eb18df5d0306666ebc6272b98db122f0a8b2",
+      "receipt": "animations/hero-03/front3q/defeat/source/frame-05-native-v2.imagegen-receipt.json",
+      "receiptSha256": "cce73dc630d527ef66708e814c733e47535b63123f25e65d0acdc923ad44ce67",
+      "networkAttempt": 2,
+      "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b9a-d619-78e3-9695-c5fb3154ce45\\exec-9e7dd9f7-3a85-42a8-aeca-15ea7aa15493.png",
+      "generationPlan": "records\\continuation-20261127\\hero03-defeat-native-plan-v2.json",
+      "generationPlanSha256": "21c13eeaee0882e7f4d11482d296ca18989ecb8a9ffd8802f682405ed16bab7e",
+      "referenceComposite": null
+    },
+    {
+      "frame": 6,
+      "phase": "settle",
+      "selectedForCandidate": true,
+      "outputSource": "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png",
+      "outputSourceAbsolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-06-native-v1.png",
+      "outputSourceSha256": "7d3f2285a658d5d128a1ccfa461fc4f9a86a80448be1be45de179992c5a6f20d",
+      "actualPrompt": "prompts/continuation-20261127/hero-03-defeat/native-frame-06-settle-continuity-v1.txt",
+      "actualPromptAbsolutePath": "E:\\work\\lingfu-duiyi-art\\prompts\\continuation-20261127\\hero-03-defeat\\native-frame-06-settle-continuity-v1.txt",
+      "promptSha256": "32bf05b963929102985e26f35de184af7603e103b59b25d85c5eba9e73f34727",
+      "references": [
+        {
+          "path": "delivery/characters/hero-03/master.png",
+          "role": "accepted Hu Baicao full-body native identity, head/body volume, equipment ownership, robe, Daoist chibi 2D finish, fixed camera and scale",
+          "sourceApproval": "accepted_master_identity",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+          "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa",
+          "inputImageIndex": 1,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T08:54:26.023370+00:00",
+          "viewTool": "tools.view_image",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "path": "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+          "role": "unapproved candidate low-crouch frame4 pose continuity only: head volume and lowered height, boot registration, drooping gourd and lap censer positions; never identity acceptance",
+          "sourceApproval": "candidate_pending_user_review",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-04-native-v1.png",
+          "sha256": "f0bb1b9fb71e237d3c9985c6f979645ff560a10250ed14e33722d464db9195b1",
+          "inputImageIndex": 2,
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true,
+          "viewedAt": "2026-11-30T08:54:26.024930+00:00",
+          "viewTool": "tools.view_image",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "submittedParameters": {
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-03\\master.png",
+          "E:\\work\\lingfu-duiyi-art\\animations\\hero-03\\front3q\\defeat\\source\\frame-04-native-v1.png"
+        ]
+      },
+      "generationRecord": "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png.generation.json",
+      "generationRecordSha256": "a35f9389b505d552aa7ca69e5d50173ea5c82f5627e510bb3333d581541f882f",
+      "receipt": "animations/hero-03/front3q/defeat/source/frame-06-native-v1.imagegen-receipt.json",
+      "receiptSha256": "f88eaa0848e4eda2a14088830ea6c7ad8bd2faa45fdad20338031d0a3f58847e",
+      "networkAttempt": 1,
+      "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b9a-d619-78e3-9695-c5fb3154ce45\\exec-772523c1-54fa-448b-9b42-076a5df7a9e3.png",
+      "generationPlan": "records\\continuation-20261127\\hero03-defeat-native-plan-v2.json",
+      "generationPlanSha256": "21c13eeaee0882e7f4d11482d296ca18989ecb8a9ffd8802f682405ed16bab7e",
+      "referenceComposite": null
+    }
+  ],
+  "referenceList": "records/continuation-20261127/hero-03-defeat-native-reference-list.json",
+  "technicalChecks": {
+    "sixDistinctNativeGenerations": true,
+    "allSevenRealSourcesPreserved": true,
+    "promptsActualInputsAndHistoricalPlansHashVerified": true,
+    "source1254RGBAOutput1344RGBA": true,
+    "sourcePixelsByteIdenticalInsidePadding": true,
+    "uniformPadding45Only": true,
+    "noSourceScalingTranslationOrFit": true,
+    "noAlphaCleanup": true,
+    "atlasSlicesByteIdentical": true,
+    "allFourGIFsExact120msFrames": true,
+    "eventAtStartOfFifthFrame": true,
+    "minimumVisibleSourceMarginAtLeast4px": true,
+    "allHTMLLinksExist": true
+  },
+  "htmlLinkCount": 30,
+  "warnings": [
+    {
+      "id": "viewer_left_boot_support_drift",
+      "value": {
+        "supportXProxyRangeNativePx": [
+          369.0,
+          391.5
+        ],
+        "xSpanNativePx": 22.5,
+        "soleBottomRowRangeNativePx": [
+          1212,
+          1220
+        ],
+        "ySpanNativePx": 8,
+        "largestAbsXDeltaFromMasterNativePx": 24.0,
+        "largestAbsYDeltaFromMasterNativePx": 6
+      },
+      "threshold": "Intended planted boots have0px drift. Pixel support proxies are advisory; actual grid inspection shows toe/angle variation. No per-frame correction applied.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "viewer_right_boot_support_drift",
+      "value": {
+        "supportXProxyRangeNativePx": [
+          787.0,
+          841.0
+        ],
+        "xSpanNativePx": 54.0,
+        "soleBottomRowRangeNativePx": [
+          1212,
+          1217
+        ],
+        "ySpanNativePx": 5,
+        "largestAbsXDeltaFromMasterNativePx": 30.0,
+        "largestAbsYDeltaFromMasterNativePx": 4
+      },
+      "threshold": "Intended planted boots have0px drift. Pixel support proxies are advisory; actual grid inspection shows toe/angle variation. No per-frame correction applied.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "head_body_volume_and_lateral_continuity_pending",
+      "value": "Source contact visibly shows frame3 head toward viewer-right, broader hair/head in crouch frames, and different bow depth between frame5v2 and frame6; authentic redraws preserve broad Daoist chibi identity but exact head/body volume continuity remains unaccepted.",
+      "threshold": "Fixed camera, projection scale, head/body volume intended; whole-action original-speed user acceptance required.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "equipment_size_detail_and_wrist_continuity_pending",
+      "value": "One viewer-left green gourd and one viewer-right bronze censer observed throughout. Apparent object size, cloud motifs, wrist angles, tassel/robe patterns vary; terminal frame6 gourd tilts and frame5v2 censer is slightly lower.",
+      "threshold": "Same object ownership/count and stable apparent volume/detail intended; do not claim visual pass from hashes.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "facial_expression_and_terminal_settle_review_pending",
+      "value": "First worried open-eye pose changes to downcast/closed eyes; source frame3 sad mouth is open and frame5v2 is more deeply bowed than frame6. Final return of bow depth may read as a slight settling rise.",
+      "threshold": "Friendly, bloodless low-crouch terminal defeat with continuous original-speed read; requires user review.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "first_frame_top_margin_below_prompt_target",
+      "value": {
+        "frame": 1,
+        "alphaGT8TopMarginNativePx": 15
+      },
+      "threshold": "Prompt requested20px; technical minimum4px is met. Full visible hair bun remains inside canvas.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 1,
+      "value": "Native PNG has no sRGB chunk or ICC profile",
+      "threshold": "Document source encoding; Unity color import remains unverified.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png"
+      ]
+    },
+    {
+      "id": "low_alpha_edge_pixels_retained",
+      "frame": 1,
+      "value": {
+        "nonzeroAlphaBBox": [
+          0,
+          6,
+          1208,
+          1224
+        ],
+        "alpha1To8Pixels": 24556,
+        "visibleMargins": [
+          207,
+          15,
+          230,
+          35
+        ]
+      },
+      "threshold": "All original native alpha retained; visible alpha>8 must stay at least4px inside source edge.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 2,
+      "value": "Native PNG has no sRGB chunk or ICC profile",
+      "threshold": "Document source encoding; Unity color import remains unverified.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png"
+      ]
+    },
+    {
+      "id": "low_alpha_edge_pixels_retained",
+      "frame": 2,
+      "value": {
+        "nonzeroAlphaBBox": [
+          0,
+          21,
+          1240,
+          1254
+        ],
+        "alpha1To8Pixels": 28032,
+        "visibleMargins": [
+          179,
+          55,
+          200,
+          38
+        ]
+      },
+      "threshold": "All original native alpha retained; visible alpha>8 must stay at least4px inside source edge.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 3,
+      "value": "Native PNG has no sRGB chunk or ICC profile",
+      "threshold": "Document source encoding; Unity color import remains unverified.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png"
+      ]
+    },
+    {
+      "id": "low_alpha_edge_pixels_retained",
+      "frame": 3,
+      "value": {
+        "nonzeroAlphaBBox": [
+          0,
+          21,
+          1236,
+          1250
+        ],
+        "alpha1To8Pixels": 27425,
+        "visibleMargins": [
+          150,
+          53,
+          183,
+          32
+        ]
+      },
+      "threshold": "All original native alpha retained; visible alpha>8 must stay at least4px inside source edge.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 4,
+      "value": "Native PNG has no sRGB chunk or ICC profile",
+      "threshold": "Document source encoding; Unity color import remains unverified.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png"
+      ]
+    },
+    {
+      "id": "low_alpha_edge_pixels_retained",
+      "frame": 4,
+      "value": {
+        "nonzeroAlphaBBox": [
+          0,
+          15,
+          1254,
+          1254
+        ],
+        "alpha1To8Pixels": 25664,
+        "visibleMargins": [
+          114,
+          144,
+          151,
+          38
+        ]
+      },
+      "threshold": "All original native alpha retained; visible alpha>8 must stay at least4px inside source edge.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 5,
+      "value": "Native PNG has no sRGB chunk or ICC profile",
+      "threshold": "Document source encoding; Unity color import remains unverified.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png"
+      ]
+    },
+    {
+      "id": "low_alpha_edge_pixels_retained",
+      "frame": 5,
+      "value": {
+        "nonzeroAlphaBBox": [
+          0,
+          53,
+          1206,
+          1254
+        ],
+        "alpha1To8Pixels": 20175,
+        "visibleMargins": [
+          127,
+          156,
+          140,
+          33
+        ]
+      },
+      "threshold": "All original native alpha retained; visible alpha>8 must stay at least4px inside source edge.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 6,
+      "value": "Native PNG has no sRGB chunk or ICC profile",
+      "threshold": "Document source encoding; Unity color import remains unverified.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "low_alpha_edge_pixels_retained",
+      "frame": 6,
+      "value": {
+        "nonzeroAlphaBBox": [
+          0,
+          29,
+          1230,
+          1230
+        ],
+        "alpha1To8Pixels": 25181,
+        "visibleMargins": [
+          104,
+          143,
+          142,
+          37
+        ]
+      },
+      "threshold": "All original native alpha retained; visible alpha>8 must stay at least4px inside source edge.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "atlas_filtering_runtime_unverified",
+      "value": "16px gaps, minimum8px outer margin, no extrusion; Unity not run.",
+      "threshold": "Unity import/filter/compression/runtime verification required.",
+      "files": [
+        "delivery/animations/hero-03/front3q/defeat/atlas.png"
+      ]
+    }
+  ],
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "本页这 5 套动作全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unityValidation": "not_started",
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "remaining": [
+    "User whole-action original-speed visual review",
+    "Potential true AI fixes for foot/head/volume/equipment/terminal continuity after review",
+    "Unity import/runtime verification"
+  ],
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "本页这 5 套动作全部通过",
+    "evidence": "records/user-reviews/20261130/anim-hero-03-portrait-defeat.json",
+    "evidenceSha256": "61a7076c6cac99f4b0a7d53c7b68b492943573ca8a3e6c9146cbef2e55ef2586",
+    "observedAt": "2026-11-30T11:29:57.681180+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-03/front3q/defeat/atlas.png",
+      "sha256": "bf82554cffc6b2f7f39e00ec7fda01316db035f2e50ee5c6873c601e22fafb18"
+    },
+    "reviewedSequenceSha256": "14fdee856050a4730229c226f2410517b407091a956b83f97b038682b16d55c6",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": "Actual master/source/contact/native boot-grid inspection only; original-speed GUI playback, user whole-action acceptance and Unity runtime review have not happened. No automatic visual PASS.",
+  "warningsRecordedBeforeUserApproval": true
+}

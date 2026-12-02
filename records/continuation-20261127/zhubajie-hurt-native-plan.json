@@ -1,0 +1,115 @@
+{
+  "entityId": "classic-xiyou-zhubajie",
+  "entityName": "猪八戒",
+  "actionId": "hurt",
+  "contractActionId": "anim-classic-xiyou-zhubajie-portrait-hurt",
+  "recordedAt": "2026-12-02T04:52:16.284392+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/zhubajie-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhubajie-master-v1\\source.png",
+    "sha256": "a5fda772f0960cd2dc0bcda427fea2a5a9320a22c57a85fe2a61af1e4fce5055"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+    "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/zhubajie-registration-plan.json",
+  "sharedRootRegistrationSha256": "960d6046c61349cc71ec7425df24c487c8a6e9bb4d225cf7f6ae51e09a84f775",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    613.0,
+    1199
+  ],
+  "anchorTopLeft": [
+    658.0,
+    1244
+  ],
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "impact",
+      "durationMs": 70,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/zhubajie-hurt/native-frame-01-impact-v1.txt",
+      "promptSha256": "a7cc354a455febba80c7d9a3201cbf3853a022cdc4140a5ccaeda44126465eb9",
+      "source": "animations/classic-xiyou-zhubajie/front3q/hurt/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhubajie-hurt-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "recoil",
+      "durationMs": 90,
+      "startMs": 70,
+      "prompt": "prompts/continuation-20261127/zhubajie-hurt/native-frame-02-recoil-v1.txt",
+      "promptSha256": "48b0f5d3de732cdd6bc4aa45f0bb559985cb627dfbe5c03d9f9a55722be1709e",
+      "source": "animations/classic-xiyou-zhubajie/front3q/hurt/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhubajie-hurt-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "ease",
+      "durationMs": 100,
+      "startMs": 160,
+      "prompt": "prompts/continuation-20261127/zhubajie-hurt/native-frame-03-ease-v1.txt",
+      "promptSha256": "d271008ce9884bf623e6d7938a9ee9470e3e23d264330993f212d4ec53c58b5c",
+      "source": "animations/classic-xiyou-zhubajie/front3q/hurt/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhubajie-hurt-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "recover",
+      "durationMs": 140,
+      "startMs": 260,
+      "prompt": "prompts/continuation-20261127/zhubajie-hurt/native-frame-04-recover-v1.txt",
+      "promptSha256": "ee79b2c05b8720734dc5b7605b31639582314a6928454f10a24b8a6f1bc9f9fb",
+      "source": "animations/classic-xiyou-zhubajie/front3q/hurt/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhubajie-hurt-native-frame-04-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 400,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:recoil",
+      "atMs": 160
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "statusAtPlanCreation": "prompt_plan_only_no_generation_or_runtime_package",
+  "generationCallsAtPlanCreation": 0,
+  "actualImageInputsAtPlanCreation": [],
+  "recommendedReferenceImages": [
+    {
+      "path": "classic-expansion-20261129/zhubajie-master-v1/source.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhubajie-master-v1\\source.png",
+      "sha256": "a5fda772f0960cd2dc0bcda427fea2a5a9320a22c57a85fe2a61af1e4fce5055",
+      "purpose": "Same approved character identity,DaoistQ style,proportions,camera,costume and held props; actual fresh view and real tool attachment required per future call."
+    }
+  ],
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

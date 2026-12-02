@@ -1,0 +1,193 @@
+{
+  "entityId": "classic-shuihu-luzhishen",
+  "actionId": "enter",
+  "recordedAt": "2026-12-02T05:06:33.274683+00:00",
+  "animation": "delivery/animations/classic-shuihu-luzhishen/front3q/enter/animation.json",
+  "animationSha256": "7a5f61f7cca948bbf66cacb015bafeca134dc927d5baa97a1d2c853b27efeb97",
+  "sourceCount": 6,
+  "frameCount": 6,
+  "durationsMs": [
+    80,
+    80,
+    80,
+    120,
+    100,
+    100
+  ],
+  "totalDurationMs": 560,
+  "events": [
+    {
+      "name": "custom:reveal",
+      "atMs": 240
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 0,
+  "warnings": [
+    {
+      "id": "whole_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Native master, six-frame cleaned light/dark contact and native1:1 boot grid actually viewed. Original-speed560ms entry/reveal240ms visual review remains pending; no GUI used."
+    },
+    {
+      "id": "entry_staff_collect_open_gesture_volume_continuity_review",
+      "severity": "review_required",
+      "value": "Frames1/5 collect staff notably inward with gold finial near left boot, frame3 extends both arms wider, frame4 rotates open palm toward viewer. Staff stays complete/straight with three attached ring groups and correct right holder. Bald head/full beard/round torso, wood-bead spacing and gesture rhythm require original-speed user review."
+    },
+    {
+      "id": "final_boot_contour_variation_review",
+      "severity": "review_required",
+      "frame": 6,
+      "value": "Final left boot extends slightly farther viewer-left; partial lower7px proxy386.5 vs own master414 and previous411, right871.5 vs master867. Soles1224/1226 close to1224/1223. Actual lower crop viewed, no large last-frame inner jump, no proxy-based translation or redraw."
+    },
+    {
+      "id": "unity_atlas_runtime_unverified",
+      "severity": "review_required",
+      "value": "Fixed3x2 4080x2720 atlas,8px outer padding/16px gaps,no extrusion. Unity import/filter/compression and custom:reveal240ms event not_started."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/enter/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/enter/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/enter/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/enter/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 5,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/enter/source/frame-05-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 6,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/enter/source/frame-06-v1.png"
+      ]
+    }
+  ],
+  "measurements": "qa/continuation-20261127/luzhishen-enter-native-measurements.json",
+  "manualObservation": "qa/continuation-20261127/luzhishen-enter-manual-observation.json",
+  "registration": "qa/continuation-20261127/luzhishen-enter-registration.json",
+  "referenceList": "records/continuation-20261127/luzhishen-enter-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/luzhishen-enter-reference-list.md",
+  "contactSheet": "delivery/animations/classic-shuihu-luzhishen/front3q/enter/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/classic-shuihu-luzhishen/front3q/enter/previews/enter-light-512.gif",
+  "previews": [
+    "delivery/animations/classic-shuihu-luzhishen/front3q/enter/previews/enter-light-512.gif",
+    "delivery/animations/classic-shuihu-luzhishen/front3q/enter/previews/enter-light-128.gif",
+    "delivery/animations/classic-shuihu-luzhishen/front3q/enter/previews/enter-dark-512.gif",
+    "delivery/animations/classic-shuihu-luzhishen/front3q/enter/previews/enter-dark-128.gif",
+    "delivery/animations/classic-shuihu-luzhishen/front3q/enter/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/classic-shuihu-luzhishen/front3q/enter/previews/enter-light-512.gif",
+      "sha256": "dbf3710567f42fb377dc3489facc3ec70bb32bdf459410be7f2fa9c9e7ef6db3",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-shuihu-luzhishen/front3q/enter/previews/enter-light-128.gif",
+      "sha256": "34ef7398958c2b07eaa714a1269b1a34042e164f37a1a871199bc23ed945820e",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-shuihu-luzhishen/front3q/enter/previews/enter-dark-512.gif",
+      "sha256": "5f85c30546a48641968ca0ad2c38bdc53287a2131a95de9014f9eede06054d75",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-shuihu-luzhishen/front3q/enter/previews/enter-dark-128.gif",
+      "sha256": "f114cf4a212defa931a4cebb821a7e818f6d0373a2823fc8902296d06cbc342c",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "technicalChecks": {
+    "allNativeGenerationsDistinct": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false
+}

@@ -1,0 +1,188 @@
+{
+  "entityId": "classic-sanguo-zhugeliang",
+  "actionId": "hurt",
+  "recordedAt": "2026-12-02T02:16:19.307210+00:00",
+  "animation": "delivery/animations/classic-sanguo-zhugeliang/front3q/hurt/animation.json",
+  "animationSha256": "3f30126be9e913b84857fe8fe0468c9c66bad0ef340bc4357c633176ae0e9db6",
+  "sourceCount": 4,
+  "frameCount": 4,
+  "durationsMs": [
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 400,
+  "events": [
+    {
+      "name": "custom:recoil",
+      "atMs": 160
+    }
+  ],
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 0,
+  "warnings": [
+    {
+      "id": "complete_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Actual static native master/contact and1:1 shoe-grid inspection completed. Original-speed whole-action user approval remains pending."
+    },
+    {
+      "id": "faint_native_alpha_and_color_encoding_unverified",
+      "severity": "review_required",
+      "value": "Raw native faint alpha<=8 residuals remain intact. Delivery clears only alpha<=8 uniformly; RGB unchanged. Native PNGs have no verified ICC/sRGB declaration; no sRGB verification claimed."
+    },
+    {
+      "id": "unity_atlas_filtering_unverified",
+      "severity": "review_required",
+      "value": "Untrimmed2x2 2720x2720 atlas uses8px outer padding/16px gaps/no extrusion. Unity import/filtering/compression and runtime timing remain not_started."
+    },
+    {
+      "id": "hurt_head_fan_and_shoe_continuity_review",
+      "severity": "review_required",
+      "value": "Recoil frame head angle, fan angle and lower-robe folds change visibly; contact sheet suggests the intended flinch/ease/recover sequence. Check original-speed body/fan volume and shoe support continuity; not yet human accepted."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-sanguo-zhugeliang/front3q/hurt/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-sanguo-zhugeliang/front3q/hurt/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-sanguo-zhugeliang/front3q/hurt/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-sanguo-zhugeliang/front3q/hurt/source/frame-04-v1.png"
+      ]
+    }
+  ],
+  "measurements": "qa/continuation-20261127/zhugeliang-hurt-native-measurements.json",
+  "manualObservation": "qa/continuation-20261127/zhugeliang-hurt-manual-observation.json",
+  "registration": "qa/continuation-20261127/zhugeliang-hurt-registration.json",
+  "referenceList": "records/continuation-20261127/zhugeliang-hurt-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/zhugeliang-hurt-reference-list.md",
+  "contactSheet": "delivery/animations/classic-sanguo-zhugeliang/front3q/hurt/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/classic-sanguo-zhugeliang/front3q/hurt/previews/hurt-light-512.gif",
+  "previews": [
+    "delivery/animations/classic-sanguo-zhugeliang/front3q/hurt/previews/hurt-light-512.gif",
+    "delivery/animations/classic-sanguo-zhugeliang/front3q/hurt/previews/hurt-light-128.gif",
+    "delivery/animations/classic-sanguo-zhugeliang/front3q/hurt/previews/hurt-dark-512.gif",
+    "delivery/animations/classic-sanguo-zhugeliang/front3q/hurt/previews/hurt-dark-128.gif",
+    "delivery/animations/classic-sanguo-zhugeliang/front3q/hurt/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/classic-sanguo-zhugeliang/front3q/hurt/previews/hurt-light-512.gif",
+      "sha256": "8c6a206432afb85da5d8e8ceb8d850396057cfe1c5ed7ffeb713d975d21b7e6c",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-sanguo-zhugeliang/front3q/hurt/previews/hurt-light-128.gif",
+      "sha256": "11604d7bdac3060e99865b59322a10e3c49233ff2b4c6686447acd18cb195d7b",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-sanguo-zhugeliang/front3q/hurt/previews/hurt-dark-512.gif",
+      "sha256": "4f61f99017b708bdb874dcbb1e2998cc3d80694e1298b57f1632590d1b4737e7",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-sanguo-zhugeliang/front3q/hurt/previews/hurt-dark-128.gif",
+      "sha256": "2b0c93964311ee6ea76f3df7bbbec706d82a42bafb424fd622746ed15865528d",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "technicalChecks": {
+    "fourDistinctNativeGenerations": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 7 套动作全部通过",
+    "evidence": "records/user-reviews/20261201/anim-classic-sanguo-zhugeliang-portrait-hurt.json",
+    "evidenceSha256": "cdfcd3371eb1f22391e4f43c758cc7d1b852f38f2ab826527ce82b1503cbade3",
+    "observedAt": "2026-12-02T03:21:11.673153+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-sanguo-zhugeliang/front3q/hurt/atlas.png",
+      "sha256": "83dd6c9315ccef89370cbd2342ff99133e7a212dc727a0f0495c1b07be2f3d88"
+    },
+    "reviewedSequenceSha256": "42c828fe6b7879816aea7fed58268e7252b9536f3dd31fc5463fd84360711cfa",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": null,
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "这 7 套动作全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "warningsRecordedBeforeUserApproval": true
+}

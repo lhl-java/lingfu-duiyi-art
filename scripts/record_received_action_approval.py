@@ -5,6 +5,7 @@ from review_batch_utils import ROOT,read,write,sha,stamp,rel
 from check_user_review_batch import check_animation
 from motion_review_utils import media_path,sequence_digest
 from accept_continuation_master import json_bytes,apply_changes
+from action_review_metadata import synchronize_review_aliases
 
 import argparse
 import re
@@ -91,6 +92,7 @@ for entry in overview['actions']:
     for frame in manifest['frames']:
         source=frame['source'];generation=read(source['generationRecord'])
         generation.update(acceptance='source_frame_for_user_accepted_2D_action_art',userReview=deepcopy(review),userVisualReviewPending=False)
+        synchronize_review_aliases(generation,review)
         queue(source['generationRecord'],generation)
         import hashlib
         generation_hashes[source['generationRecord']]=hashlib.sha256(changes[ROOT/source['generationRecord']]).hexdigest()
@@ -103,9 +105,11 @@ for entry in overview['actions']:
             if dependency.get('generationRecord') in generation_hashes:
                 dependency['generationRecordSha256']=generation_hashes[dependency['generationRecord']]
         data.update(artAcceptance='accepted_2d_action_art_stage',userReview=deepcopy(review),userVisualReviewPending=False)
+        synchronize_review_aliases(data,review)
         queue(sidecar,data)
     manifest.update(artAcceptance='accepted_2d_action_art_stage',userReviewConfirmed=True,userReview=deepcopy(review),
         acceptanceScope=evidence['scope'],warningsRecordedBeforeUserApproval=True)
+    synchronize_review_aliases(manifest,review)
     assert sequence_digest(entry['animation'],manifest)==digest
     queue(entry['animation'],manifest)
     accepted_manifest_sha=hashlib.sha256(changes[ROOT/entry['animation']]).hexdigest()
@@ -113,6 +117,7 @@ for entry in overview['actions']:
     qa.update(artAcceptance='accepted_2d_action_art_stage',status='accepted',userReviewConfirmed=True,userReview=deepcopy(review),
         animationSha256=accepted_manifest_sha,preUserVisualReview=qa.get('visualReview'),
         visualReview=dict(source='user_message_in_current_chat',quote=quote,scope=evidence['scope']),warningsRecordedBeforeUserApproval=True)
+    synchronize_review_aliases(qa,review)
     queue(entry['qaRecord'],qa)
     if action.get('candidatePackage'): action['reviewedCandidatePackage']=action.pop('candidatePackage')
     previews=[p['file'] if isinstance(p,dict) else p for p in entry['previews']]

@@ -1,0 +1,1147 @@
+{
+  "entityId": "hero-03",
+  "entityName": "胡百草",
+  "actionId": "defeat",
+  "contractActionId": "anim-hero-03-portrait-defeat",
+  "view": "front3q",
+  "presentation": "full_body_direct_2d_keyframe_candidate",
+  "motionSource": "direct_ai_drawn_2d_keyframes",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "exportCanvasSize": [
+    1344,
+    1344
+  ],
+  "frameCount": 6,
+  "durationsMs": [
+    120,
+    120,
+    120,
+    120,
+    120,
+    120
+  ],
+  "totalDurationMs": 720,
+  "loop": false,
+  "timingMode": "integer_frame_durations",
+  "events": [
+    {
+      "name": "custom:defeated",
+      "atMs": 480
+    }
+  ],
+  "eventNote": "Planned custom:defeated at480ms, exactly start of frame5. Game event execution unverified; smoke/dissolve FX separate.",
+  "anchorTopLeft": [
+    648,
+    1262
+  ],
+  "pivotNormalizedBottomLeft": [
+    0.48214285714285715,
+    0.06101190476190477
+  ],
+  "registrationObservation": "qa/continuation-20261127/hero-03-defeat-manual-observation.json",
+  "frames": [
+    {
+      "frameIndex": 0,
+      "file": "frames/frame-00.png",
+      "sha256": "94b27b5e4d34881f3c45e158e7012ccb12ef181bde464a848d4c1c4a232e147d",
+      "phase": "stunned",
+      "durationMs": 120,
+      "startMs": 0,
+      "atlasRectTopLeft": [
+        8,
+        8,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        8,
+        1384,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+        "sha256": "ed5a6617b3415c412f33e11e9c5066638fd0a5c73469c7440b2e49e5586ffed9",
+        "generationRecord": "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png.generation.json",
+        "generationRecordSha256": "6a515c3df5b2ed0f4cb914cbd9cd3210a81025380f303d050d2087fc7ff2478f",
+        "receipt": "animations/hero-03/front3q/defeat/source/frame-01-native-v1.imagegen-receipt.json",
+        "receiptSha256": "b57037b9a311bf2a47db2f47f89667faefd761804072f360227e75005dcbe43e",
+        "phase": "stunned",
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "nativePixelHash": "e55731f484bd1525a2a98e8f0edfc4d65a8acb53bba6106612359d5158b2f454",
+        "measurement": {
+          "label": "1 stunned",
+          "path": "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+          "sha256": "ed5a6617b3415c412f33e11e9c5066638fd0a5c73469c7440b2e49e5586ffed9",
+          "nativeCanvas": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA",
+          "rawNonzeroAlphaBBox": [
+            0,
+            6,
+            1208,
+            1224
+          ],
+          "visibleAlphaGT8BBox": [
+            207,
+            15,
+            1024,
+            1219
+          ],
+          "visibleMarginsLTRBPx": [
+            207,
+            15,
+            230,
+            35
+          ],
+          "alpha0Pixels": 932571,
+          "alpha255Pixels": 376,
+          "alpha1To8Pixels": 24556,
+          "colorEncodingTagged": false,
+          "pngMetadataKeys": [],
+          "bootRegions": [
+            {
+              "name": "viewer-left",
+              "roi": [
+                290,
+                1090,
+                515,
+                1235
+              ],
+              "alpha128BBox": [
+                325,
+                1090,
+                515,
+                1217
+              ],
+              "bottomMostOpaqueRow": 1216,
+              "bottom8RowSupportXProxy": 391.5,
+              "note": "Rectangular pixel region proxy, not automatic semantic sole detection; inspect boot grid before selecting fixed root."
+            },
+            {
+              "name": "viewer-right",
+              "roi": [
+                660,
+                1090,
+                920,
+                1235
+              ],
+              "alpha128BBox": [
+                660,
+                1090,
+                876,
+                1215
+              ],
+              "bottomMostOpaqueRow": 1214,
+              "bottom8RowSupportXProxy": 804.5,
+              "note": "Rectangular pixel region proxy, not automatic semantic sole detection; inspect boot grid before selecting fixed root."
+            }
+          ]
+        },
+        "alphaCleanupChangedPixelCount": 0
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "perFrameTrim": false,
+        "alphaCleanup": false,
+        "anchorTopLeft": [
+          648,
+          1262
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.48214285714285715,
+          0.06101190476190477
+        ]
+      }
+    },
+    {
+      "frameIndex": 1,
+      "file": "frames/frame-01.png",
+      "sha256": "fcbf1ca8846064549b2b483ef8a5d591f53dda8ddbfddf9fcb86991aec5f08f3",
+      "phase": "droop",
+      "durationMs": 120,
+      "startMs": 120,
+      "atlasRectTopLeft": [
+        1368,
+        8,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        1368,
+        1384,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+        "sha256": "e3de3f5b2535ace0227691d6c41113746708f2636e1f3c6b9cd9e7bc9b5c08aa",
+        "generationRecord": "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png.generation.json",
+        "generationRecordSha256": "592c1dc7d3c0d6bba40e29f95613236a806f873d7e3fe5aa2bb9a61eefc4b315",
+        "receipt": "animations/hero-03/front3q/defeat/source/frame-02-native-v1.imagegen-receipt.json",
+        "receiptSha256": "6205776235dcbf158f345cb036e9f4f3bddb651333b88de309bdf09b21fe6d33",
+        "phase": "droop",
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "nativePixelHash": "4cd02243b2b0c8fcda024ec5e9e9e385f36c58a5ad1a6ceb0ef6a74b53d3e70e",
+        "measurement": {
+          "label": "2 droop",
+          "path": "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+          "sha256": "e3de3f5b2535ace0227691d6c41113746708f2636e1f3c6b9cd9e7bc9b5c08aa",
+          "nativeCanvas": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA",
+          "rawNonzeroAlphaBBox": [
+            0,
+            21,
+            1240,
+            1254
+          ],
+          "visibleAlphaGT8BBox": [
+            179,
+            55,
+            1054,
+            1216
+          ],
+          "visibleMarginsLTRBPx": [
+            179,
+            55,
+            200,
+            38
+          ],
+          "alpha0Pixels": 917429,
+          "alpha255Pixels": 180,
+          "alpha1To8Pixels": 28032,
+          "colorEncodingTagged": false,
+          "pngMetadataKeys": [],
+          "bootRegions": [
+            {
+              "name": "viewer-left",
+              "roi": [
+                290,
+                1090,
+                515,
+                1235
+              ],
+              "alpha128BBox": [
+                306,
+                1090,
+                515,
+                1215
+              ],
+              "bottomMostOpaqueRow": 1214,
+              "bottom8RowSupportXProxy": 387.5,
+              "note": "Rectangular pixel region proxy, not automatic semantic sole detection; inspect boot grid before selecting fixed root."
+            },
+            {
+              "name": "viewer-right",
+              "roi": [
+                660,
+                1090,
+                920,
+                1235
+              ],
+              "alpha128BBox": [
+                660,
+                1090,
+                920,
+                1214
+              ],
+              "bottomMostOpaqueRow": 1213,
+              "bottom8RowSupportXProxy": 800.5,
+              "note": "Rectangular pixel region proxy, not automatic semantic sole detection; inspect boot grid before selecting fixed root."
+            }
+          ]
+        },
+        "alphaCleanupChangedPixelCount": 0
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "perFrameTrim": false,
+        "alphaCleanup": false,
+        "anchorTopLeft": [
+          648,
+          1262
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.48214285714285715,
+          0.06101190476190477
+        ]
+      }
+    },
+    {
+      "frameIndex": 2,
+      "file": "frames/frame-02.png",
+      "sha256": "38c1c077a0a2055ba19924da9b6a6b7e50655e25c2a98d0b19834c2b0694cc9f",
+      "phase": "sink",
+      "durationMs": 120,
+      "startMs": 240,
+      "atlasRectTopLeft": [
+        2728,
+        8,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        2728,
+        1384,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+        "sha256": "360c6ca8dfa87eaaef545a9bb7d738b953cd292f4d876e3f83875e43da89b2d9",
+        "generationRecord": "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png.generation.json",
+        "generationRecordSha256": "3db273a690ddcf703adce057dee996289c61b7112946ecaa48b0c9543bc78dce",
+        "receipt": "animations/hero-03/front3q/defeat/source/frame-03-native-v1.imagegen-receipt.json",
+        "receiptSha256": "1630554a7286cd610835175ad4acad246bae628f2750fac1a0f1dc98b1229801",
+        "phase": "sink",
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "nativePixelHash": "07d459fdb93b6b44becfe80dc758c70f71e9e7c53cd73b97401258bdbbab415e",
+        "measurement": {
+          "label": "3 sink",
+          "path": "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+          "sha256": "360c6ca8dfa87eaaef545a9bb7d738b953cd292f4d876e3f83875e43da89b2d9",
+          "nativeCanvas": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA",
+          "rawNonzeroAlphaBBox": [
+            0,
+            21,
+            1236,
+            1250
+          ],
+          "visibleAlphaGT8BBox": [
+            150,
+            53,
+            1071,
+            1222
+          ],
+          "visibleMarginsLTRBPx": [
+            150,
+            53,
+            183,
+            32
+          ],
+          "alpha0Pixels": 886902,
+          "alpha255Pixels": 230,
+          "alpha1To8Pixels": 27425,
+          "colorEncodingTagged": false,
+          "pngMetadataKeys": [],
+          "bootRegions": [
+            {
+              "name": "viewer-left",
+              "roi": [
+                290,
+                1090,
+                515,
+                1235
+              ],
+              "alpha128BBox": [
+                290,
+                1090,
+                515,
+                1221
+              ],
+              "bottomMostOpaqueRow": 1220,
+              "bottom8RowSupportXProxy": 369.0,
+              "note": "Rectangular pixel region proxy, not automatic semantic sole detection; inspect boot grid before selecting fixed root."
+            },
+            {
+              "name": "viewer-right",
+              "roi": [
+                660,
+                1090,
+                920,
+                1235
+              ],
+              "alpha128BBox": [
+                660,
+                1090,
+                920,
+                1218
+              ],
+              "bottomMostOpaqueRow": 1217,
+              "bottom8RowSupportXProxy": 787.0,
+              "note": "Rectangular pixel region proxy, not automatic semantic sole detection; inspect boot grid before selecting fixed root."
+            }
+          ]
+        },
+        "alphaCleanupChangedPixelCount": 0
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "perFrameTrim": false,
+        "alphaCleanup": false,
+        "anchorTopLeft": [
+          648,
+          1262
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.48214285714285715,
+          0.06101190476190477
+        ]
+      }
+    },
+    {
+      "frameIndex": 3,
+      "file": "frames/frame-03.png",
+      "sha256": "77fb1eef5bdad2f99ec822c371fda308b445a27481362dfacb67e940767782f7",
+      "phase": "crouch",
+      "durationMs": 120,
+      "startMs": 360,
+      "atlasRectTopLeft": [
+        8,
+        1368,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        8,
+        24,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+        "sha256": "f0bb1b9fb71e237d3c9985c6f979645ff560a10250ed14e33722d464db9195b1",
+        "generationRecord": "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png.generation.json",
+        "generationRecordSha256": "b74c8d7d443a3889a64f0f99c84747086685779314f0d86263db091ccd0a795b",
+        "receipt": "animations/hero-03/front3q/defeat/source/frame-04-native-v1.imagegen-receipt.json",
+        "receiptSha256": "7c680d6bc872c4127b66dcd21605abfa9597324a5ec5a27da1fb0bd784646390",
+        "phase": "crouch",
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "nativePixelHash": "5a0ed863e1b618072e3a0caa5a67f18ab35dc3abba8d6972be9cbfbe98fcf6d1",
+        "measurement": {
+          "label": "4 crouch",
+          "path": "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+          "sha256": "f0bb1b9fb71e237d3c9985c6f979645ff560a10250ed14e33722d464db9195b1",
+          "nativeCanvas": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA",
+          "rawNonzeroAlphaBBox": [
+            0,
+            15,
+            1254,
+            1254
+          ],
+          "visibleAlphaGT8BBox": [
+            114,
+            144,
+            1103,
+            1216
+          ],
+          "visibleMarginsLTRBPx": [
+            114,
+            144,
+            151,
+            38
+          ],
+          "alpha0Pixels": 891336,
+          "alpha255Pixels": 279,
+          "alpha1To8Pixels": 25664,
+          "colorEncodingTagged": false,
+          "pngMetadataKeys": [],
+          "bootRegions": [
+            {
+              "name": "viewer-left",
+              "roi": [
+                290,
+                1090,
+                515,
+                1235
+              ],
+              "alpha128BBox": [
+                290,
+                1090,
+                515,
+                1213
+              ],
+              "bottomMostOpaqueRow": 1212,
+              "bottom8RowSupportXProxy": 370.0,
+              "note": "Rectangular pixel region proxy, not automatic semantic sole detection; inspect boot grid before selecting fixed root."
+            },
+            {
+              "name": "viewer-right",
+              "roi": [
+                660,
+                1090,
+                920,
+                1235
+              ],
+              "alpha128BBox": [
+                660,
+                1090,
+                920,
+                1213
+              ],
+              "bottomMostOpaqueRow": 1212,
+              "bottom8RowSupportXProxy": 830.0,
+              "note": "Rectangular pixel region proxy, not automatic semantic sole detection; inspect boot grid before selecting fixed root."
+            }
+          ]
+        },
+        "alphaCleanupChangedPixelCount": 0
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "perFrameTrim": false,
+        "alphaCleanup": false,
+        "anchorTopLeft": [
+          648,
+          1262
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.48214285714285715,
+          0.06101190476190477
+        ]
+      }
+    },
+    {
+      "frameIndex": 4,
+      "file": "frames/frame-04.png",
+      "sha256": "2c4be30194327ccea544b20eac4e8cac773e04043899c953569bfc9f8831ef68",
+      "phase": "defeated",
+      "durationMs": 120,
+      "startMs": 480,
+      "atlasRectTopLeft": [
+        1368,
+        1368,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        1368,
+        24,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+        "sha256": "58b52b16ef8f4c7528e9174c4b72b855a8f90f3b515eecc8b2c293835c37fc72",
+        "generationRecord": "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png.generation.json",
+        "generationRecordSha256": "40f148639b12ca5eeac083447cdd05a7dbb4ed46bc22f2101f06f6fa316d8ef7",
+        "receipt": "animations/hero-03/front3q/defeat/source/frame-05-native-v2.imagegen-receipt.json",
+        "receiptSha256": "cce73dc630d527ef66708e814c733e47535b63123f25e65d0acdc923ad44ce67",
+        "phase": "defeated",
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "nativePixelHash": "4bed11704dbf67dea8794dead028829b5c8b16ed17b79b8d594ff927924679b9",
+        "measurement": {
+          "label": "5 defeated",
+          "path": "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+          "sha256": "58b52b16ef8f4c7528e9174c4b72b855a8f90f3b515eecc8b2c293835c37fc72",
+          "nativeCanvas": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA",
+          "rawNonzeroAlphaBBox": [
+            0,
+            53,
+            1206,
+            1254
+          ],
+          "visibleAlphaGT8BBox": [
+            127,
+            156,
+            1114,
+            1221
+          ],
+          "visibleMarginsLTRBPx": [
+            127,
+            156,
+            140,
+            33
+          ],
+          "alpha0Pixels": 894493,
+          "alpha255Pixels": 242,
+          "alpha1To8Pixels": 20175,
+          "colorEncodingTagged": false,
+          "pngMetadataKeys": [],
+          "bootRegions": [
+            {
+              "name": "viewer-left",
+              "roi": [
+                290,
+                1090,
+                515,
+                1235
+              ],
+              "alpha128BBox": [
+                290,
+                1090,
+                515,
+                1215
+              ],
+              "bottomMostOpaqueRow": 1214,
+              "bottom8RowSupportXProxy": 373.0,
+              "note": "Rectangular pixel region proxy, not automatic semantic sole detection; inspect boot grid before selecting fixed root."
+            },
+            {
+              "name": "viewer-right",
+              "roi": [
+                660,
+                1090,
+                920,
+                1235
+              ],
+              "alpha128BBox": [
+                660,
+                1090,
+                920,
+                1215
+              ],
+              "bottomMostOpaqueRow": 1214,
+              "bottom8RowSupportXProxy": 841.0,
+              "note": "Rectangular pixel region proxy, not automatic semantic sole detection; inspect boot grid before selecting fixed root."
+            }
+          ]
+        },
+        "alphaCleanupChangedPixelCount": 0
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "perFrameTrim": false,
+        "alphaCleanup": false,
+        "anchorTopLeft": [
+          648,
+          1262
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.48214285714285715,
+          0.06101190476190477
+        ]
+      }
+    },
+    {
+      "frameIndex": 5,
+      "file": "frames/frame-05.png",
+      "sha256": "ede14a188a794b991553f9659449556549e6dfc4469a4e0ef2b834544d90317b",
+      "phase": "settle",
+      "durationMs": 120,
+      "startMs": 600,
+      "atlasRectTopLeft": [
+        2728,
+        1368,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        2728,
+        24,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png",
+        "sha256": "7d3f2285a658d5d128a1ccfa461fc4f9a86a80448be1be45de179992c5a6f20d",
+        "generationRecord": "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png.generation.json",
+        "generationRecordSha256": "61ec261c9952b5a27d874ebbd2766ff1735214a7b42b0d72f5203a3af1a22cdd",
+        "receipt": "animations/hero-03/front3q/defeat/source/frame-06-native-v1.imagegen-receipt.json",
+        "receiptSha256": "f88eaa0848e4eda2a14088830ea6c7ad8bd2faa45fdad20338031d0a3f58847e",
+        "phase": "settle",
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "nativePixelHash": "2fb37f04168e5c6db100ffc536c2fcbbad5adfa71e51979d15725968a80356a5",
+        "measurement": {
+          "label": "6 settle",
+          "path": "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png",
+          "sha256": "7d3f2285a658d5d128a1ccfa461fc4f9a86a80448be1be45de179992c5a6f20d",
+          "nativeCanvas": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA",
+          "rawNonzeroAlphaBBox": [
+            0,
+            29,
+            1230,
+            1230
+          ],
+          "visibleAlphaGT8BBox": [
+            104,
+            143,
+            1112,
+            1217
+          ],
+          "visibleMarginsLTRBPx": [
+            104,
+            143,
+            142,
+            37
+          ],
+          "alpha0Pixels": 884875,
+          "alpha255Pixels": 527,
+          "alpha1To8Pixels": 25181,
+          "colorEncodingTagged": false,
+          "pngMetadataKeys": [],
+          "bootRegions": [
+            {
+              "name": "viewer-left",
+              "roi": [
+                290,
+                1090,
+                515,
+                1235
+              ],
+              "alpha128BBox": [
+                290,
+                1090,
+                515,
+                1216
+              ],
+              "bottomMostOpaqueRow": 1215,
+              "bottom8RowSupportXProxy": 371.0,
+              "note": "Rectangular pixel region proxy, not automatic semantic sole detection; inspect boot grid before selecting fixed root."
+            },
+            {
+              "name": "viewer-right",
+              "roi": [
+                660,
+                1090,
+                920,
+                1235
+              ],
+              "alpha128BBox": [
+                660,
+                1090,
+                920,
+                1216
+              ],
+              "bottomMostOpaqueRow": 1215,
+              "bottom8RowSupportXProxy": 831.5,
+              "note": "Rectangular pixel region proxy, not automatic semantic sole detection; inspect boot grid before selecting fixed root."
+            }
+          ]
+        },
+        "alphaCleanupChangedPixelCount": 0
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "perFrameTrim": false,
+        "alphaCleanup": false,
+        "anchorTopLeft": [
+          648,
+          1262
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.48214285714285715,
+          0.06101190476190477
+        ]
+      }
+    }
+  ],
+  "atlas": "atlas.png",
+  "sliceMap": "atlas.json",
+  "approvedMaster": {
+    "file": "delivery/characters/hero-03/master.png",
+    "sha256": "b0105baf281882b63962c25c414f0c792c980fe97d4cbeac0091ccf7cbe1e6fa"
+  },
+  "generationPlan": "records/continuation-20261127/hero03-defeat-native-plan-v2.json",
+  "generationPlanSha256": "21c13eeaee0882e7f4d11482d296ca18989ecb8a9ffd8802f682405ed16bab7e",
+  "sourceChain": "records/continuation-20261127/hero03-defeat-source-chain.json",
+  "referenceList": "records/continuation-20261127/hero-03-defeat-native-reference-list.json",
+  "actualModel": null,
+  "actualQuality": null,
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "qaRecord": "qa/continuation-20261127/hero-03-defeat-candidate.json",
+  "warnings": [
+    {
+      "id": "viewer_left_boot_support_drift",
+      "value": {
+        "supportXProxyRangeNativePx": [
+          369.0,
+          391.5
+        ],
+        "xSpanNativePx": 22.5,
+        "soleBottomRowRangeNativePx": [
+          1212,
+          1220
+        ],
+        "ySpanNativePx": 8,
+        "largestAbsXDeltaFromMasterNativePx": 24.0,
+        "largestAbsYDeltaFromMasterNativePx": 6
+      },
+      "threshold": "Intended planted boots have0px drift. Pixel support proxies are advisory; actual grid inspection shows toe/angle variation. No per-frame correction applied.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "viewer_right_boot_support_drift",
+      "value": {
+        "supportXProxyRangeNativePx": [
+          787.0,
+          841.0
+        ],
+        "xSpanNativePx": 54.0,
+        "soleBottomRowRangeNativePx": [
+          1212,
+          1217
+        ],
+        "ySpanNativePx": 5,
+        "largestAbsXDeltaFromMasterNativePx": 30.0,
+        "largestAbsYDeltaFromMasterNativePx": 4
+      },
+      "threshold": "Intended planted boots have0px drift. Pixel support proxies are advisory; actual grid inspection shows toe/angle variation. No per-frame correction applied.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "head_body_volume_and_lateral_continuity_pending",
+      "value": "Source contact visibly shows frame3 head toward viewer-right, broader hair/head in crouch frames, and different bow depth between frame5v2 and frame6; authentic redraws preserve broad Daoist chibi identity but exact head/body volume continuity remains unaccepted.",
+      "threshold": "Fixed camera, projection scale, head/body volume intended; whole-action original-speed user acceptance required.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "equipment_size_detail_and_wrist_continuity_pending",
+      "value": "One viewer-left green gourd and one viewer-right bronze censer observed throughout. Apparent object size, cloud motifs, wrist angles, tassel/robe patterns vary; terminal frame6 gourd tilts and frame5v2 censer is slightly lower.",
+      "threshold": "Same object ownership/count and stable apparent volume/detail intended; do not claim visual pass from hashes.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "facial_expression_and_terminal_settle_review_pending",
+      "value": "First worried open-eye pose changes to downcast/closed eyes; source frame3 sad mouth is open and frame5v2 is more deeply bowed than frame6. Final return of bow depth may read as a slight settling rise.",
+      "threshold": "Friendly, bloodless low-crouch terminal defeat with continuous original-speed read; requires user review.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png",
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png",
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "first_frame_top_margin_below_prompt_target",
+      "value": {
+        "frame": 1,
+        "alphaGT8TopMarginNativePx": 15
+      },
+      "threshold": "Prompt requested20px; technical minimum4px is met. Full visible hair bun remains inside canvas.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 1,
+      "value": "Native PNG has no sRGB chunk or ICC profile",
+      "threshold": "Document source encoding; Unity color import remains unverified.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png"
+      ]
+    },
+    {
+      "id": "low_alpha_edge_pixels_retained",
+      "frame": 1,
+      "value": {
+        "nonzeroAlphaBBox": [
+          0,
+          6,
+          1208,
+          1224
+        ],
+        "alpha1To8Pixels": 24556,
+        "visibleMargins": [
+          207,
+          15,
+          230,
+          35
+        ]
+      },
+      "threshold": "All original native alpha retained; visible alpha>8 must stay at least4px inside source edge.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-01-native-v1.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 2,
+      "value": "Native PNG has no sRGB chunk or ICC profile",
+      "threshold": "Document source encoding; Unity color import remains unverified.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png"
+      ]
+    },
+    {
+      "id": "low_alpha_edge_pixels_retained",
+      "frame": 2,
+      "value": {
+        "nonzeroAlphaBBox": [
+          0,
+          21,
+          1240,
+          1254
+        ],
+        "alpha1To8Pixels": 28032,
+        "visibleMargins": [
+          179,
+          55,
+          200,
+          38
+        ]
+      },
+      "threshold": "All original native alpha retained; visible alpha>8 must stay at least4px inside source edge.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-02-native-v1.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 3,
+      "value": "Native PNG has no sRGB chunk or ICC profile",
+      "threshold": "Document source encoding; Unity color import remains unverified.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png"
+      ]
+    },
+    {
+      "id": "low_alpha_edge_pixels_retained",
+      "frame": 3,
+      "value": {
+        "nonzeroAlphaBBox": [
+          0,
+          21,
+          1236,
+          1250
+        ],
+        "alpha1To8Pixels": 27425,
+        "visibleMargins": [
+          150,
+          53,
+          183,
+          32
+        ]
+      },
+      "threshold": "All original native alpha retained; visible alpha>8 must stay at least4px inside source edge.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-03-native-v1.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 4,
+      "value": "Native PNG has no sRGB chunk or ICC profile",
+      "threshold": "Document source encoding; Unity color import remains unverified.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png"
+      ]
+    },
+    {
+      "id": "low_alpha_edge_pixels_retained",
+      "frame": 4,
+      "value": {
+        "nonzeroAlphaBBox": [
+          0,
+          15,
+          1254,
+          1254
+        ],
+        "alpha1To8Pixels": 25664,
+        "visibleMargins": [
+          114,
+          144,
+          151,
+          38
+        ]
+      },
+      "threshold": "All original native alpha retained; visible alpha>8 must stay at least4px inside source edge.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-04-native-v1.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 5,
+      "value": "Native PNG has no sRGB chunk or ICC profile",
+      "threshold": "Document source encoding; Unity color import remains unverified.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png"
+      ]
+    },
+    {
+      "id": "low_alpha_edge_pixels_retained",
+      "frame": 5,
+      "value": {
+        "nonzeroAlphaBBox": [
+          0,
+          53,
+          1206,
+          1254
+        ],
+        "alpha1To8Pixels": 20175,
+        "visibleMargins": [
+          127,
+          156,
+          140,
+          33
+        ]
+      },
+      "threshold": "All original native alpha retained; visible alpha>8 must stay at least4px inside source edge.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-05-native-v2.png"
+      ]
+    },
+    {
+      "id": "color_encoding_unverified",
+      "frame": 6,
+      "value": "Native PNG has no sRGB chunk or ICC profile",
+      "threshold": "Document source encoding; Unity color import remains unverified.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "low_alpha_edge_pixels_retained",
+      "frame": 6,
+      "value": {
+        "nonzeroAlphaBBox": [
+          0,
+          29,
+          1230,
+          1230
+        ],
+        "alpha1To8Pixels": 25181,
+        "visibleMargins": [
+          104,
+          143,
+          142,
+          37
+        ]
+      },
+      "threshold": "All original native alpha retained; visible alpha>8 must stay at least4px inside source edge.",
+      "files": [
+        "animations/hero-03/front3q/defeat/source/frame-06-native-v1.png"
+      ]
+    },
+    {
+      "id": "atlas_filtering_runtime_unverified",
+      "value": "16px gaps, minimum8px outer margin, no extrusion; Unity not run.",
+      "threshold": "Unity import/filter/compression/runtime verification required.",
+      "files": [
+        "delivery/animations/hero-03/front3q/defeat/atlas.png"
+      ]
+    }
+  ],
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "本页这 5 套动作全部通过",
+    "evidence": "records/user-reviews/20261130/anim-hero-03-portrait-defeat.json",
+    "evidenceSha256": "61a7076c6cac99f4b0a7d53c7b68b492943573ca8a3e6c9146cbef2e55ef2586",
+    "observedAt": "2026-11-30T11:29:57.681180+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-03/front3q/defeat/atlas.png",
+      "sha256": "bf82554cffc6b2f7f39e00ec7fda01316db035f2e50ee5c6873c601e22fafb18"
+    },
+    "reviewedSequenceSha256": "14fdee856050a4730229c226f2410517b407091a956b83f97b038682b16d55c6",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "acceptanceScope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity",
+  "warningsRecordedBeforeUserApproval": true
+}

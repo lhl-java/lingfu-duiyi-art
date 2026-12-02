@@ -1,0 +1,65 @@
+{
+  "recordedAt": "2026-11-30T06:51:48.426738+00:00",
+  "entityId": "hero-02",
+  "actionId": "defeat",
+  "frame": 1,
+  "phase": "startle",
+  "file": "animations/hero-02/front3q/defeat/source/frame-01-v2.png",
+  "absoluteSourcePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\defeat\\source\\frame-01-v2.png",
+  "sha256": "a42a0e44ee9a27537bcaabf9f336f1af4fb68f7ede5c7520871daa1eb0157b3a",
+  "sourcePixelSha256": "9fff133e950f756a1b3629ed7092175ef77371a839784bb51fef1799495dd765",
+  "nativeCanvas": [
+    1254,
+    1254
+  ],
+  "nativeMode": "RGBA",
+  "sourceOriginalToolOutput": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b36-79de-7ed1-a08e-288c161d766e\\exec-b7d7d0c7-a7fe-49c1-94d5-93d14c5f7107.png",
+  "sourceOriginalToolOutputSha256": "a42a0e44ee9a27537bcaabf9f336f1af4fb68f7ede5c7520871daa1eb0157b3a",
+  "sourceCopiedWithoutModification": true,
+  "motionSource": "direct_ai_drawn_2d_keyframes",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "prompt": "prompts/continuation-20261127/hero-02-defeat/frame-01-startle-v2.txt",
+  "promptSha256": "5cb99a45ebfb962d39853621508b3201ee8ceadfb59929107a049a22613eaa2e",
+  "references": [
+    {
+      "path": "art/characters/hero-02-master-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png",
+      "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+      "role": "已验收苏小铃原生母图；锁定道家Q版脸部、体型、配色、双黄符与原生持侧",
+      "inputImageIndex": 1,
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true
+    }
+  ],
+  "submittedParameters": {
+    "prompt": "Use case: stylized-concept. Asset type: ONE independently AI-redrawn full-body 2D defeat animation key pose for hero-02 Su Xiaoling in Lingfu Duiyi. Input1 is the accepted native master and absolute identity/costume/handedness authority. Identity invariants: same cute young girl, big amber eyes, dark brown twin round hair buns, straight bangs, jade rings and little gold flower hair ornaments, red hair tassels, two long jade-and-gold ribbons flowing to viewer RIGHT, ivory wide sleeves and trousers with gold cloud patterns, teal gold-trim sleeveless robe, round jade belt, red tassels, same two jade/gold boots. Her anatomical RIGHT hand remains on viewer LEFT holding exactly TWO yellow paper talismans with the existing abstract red decorative markings; never swap hands or mirror. Anatomical LEFT hand stays on viewer RIGHT. Directly redraw the actual articulated pose, changed hands/elbows/knees/face/cloth folds; no static-image translation, warping, duplicated body parts or mirrored frames. Keep front-three-quarter camera and illumination from upper left. Canvas: one1254x1254 native RGBA transparent PNG, all hair/boots/ribbons/fingers/talismans complete; no new weapon. Match the reference physical head/body size and original foot ground plane around source y1205; no per-frame recentering, no zooming or shrinking to fit. Keep at least24px visible clearance on every edge, use the same central body and floor plane. Real transparent alpha, no ground, cast shadow, backdrop, checkerboard, card frame, UI, labels, text, watermark, panel sheet, extra people, particles or separate FX. Detailed soft hand-painted Daoist Q-version, jade/ivory/warm gold/red accents, no photorealism or plastic3D. Action: defeat. Keyframe 1/6, phase startle. Required new pose: Nonviolent defeat reaction begins: shoulders draw inward, eyebrows lift at inner corners, small surprised mouth, eyes open looking forward. Both boots grounded, knees soften. RIGHT hand viewer LEFT draws exactly TWO talismans close to sternum; LEFT hand viewer RIGHT lowers its two-finger sign toward chest, fingers starting to relax. Not injured, no blood, no effects.\n Request output exactly1254x1254 square with genuine transparent RGBA alpha. SINGLE full-body pose only. Do not introduce the neutral ruyi used in another action. No magic light, mist, glow, platform, ground line or ground shadow.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\characters\\hero-02-master-v1.png"
+    ],
+    "transparent_background": true
+  },
+  "successfulBuiltinCallsForThisSource": 1,
+  "networkAttempt": 1,
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "acceptance": "source_frame_for_user_accepted_2D_action_art",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "4套全部通过",
+    "evidence": "records/user-reviews/20261130/anim-hero-02-portrait-defeat.json",
+    "evidenceSha256": "592c21056992420af67e262e7a1421ee90f7cd4843f0ac6e9533137b4b0d75a0",
+    "observedAt": "2026-11-30T08:30:08.289371+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-02/front3q/defeat/atlas.png",
+      "sha256": "b656a6418d6f4eda916fb4d34338007cbd8f76ef758d68c27e0683fb1e3b5a28"
+    },
+    "reviewedSequenceSha256": "bbf882092b023dfaa8f956004ebfb328d4596ba0a9c4b2daf198fc5978b586f3",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
+}

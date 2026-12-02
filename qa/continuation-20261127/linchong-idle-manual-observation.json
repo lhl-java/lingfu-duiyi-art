@@ -1,0 +1,225 @@
+{
+  "entityId": "classic-shuihu-linchong",
+  "actionId": "idle",
+  "recordedAt": "2026-12-02T05:22:02.275288+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/linchong-idle-native-contact.png",
+    "qa/continuation-20261127/linchong-idle-native-boot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    615.5,
+    1195
+  ],
+  "anchorTopLeft": [
+    660.5,
+    1240
+  ],
+  "sharedRootRegistration": "records/continuation-20261127/linchong-registration-plan.json",
+  "sharedRootRegistrationSha256": "558e9423a68d0726553cdb600d59265bc9cba81f011a970f4bdbb6ca6dce8c0e",
+  "rootObservation": "Own accepted LinChong boot-only support463/sole1193 and768/sole1195, x midpoint615.5. Half-pixel metadata retained. Spear finial nearx380 and cape hem excluded; no translation/snapping/fitting.",
+  "motionObservation": "Rest -> subtle inhale/chest and empty-hand articulation -> bilateral closed-eye blink -> eyes-open exhale. Green warrior cap/tails, fair confident young-warrior face, small moustache/goatee, ivory cloud robe/trousers, teal shoulder guards, jade rope belt/red tassel, green cape/boots and one complete upright green-shaft spear retained.",
+  "feetMeasurements": [
+    {
+      "frame": 0,
+      "feet": [
+        {
+          "side": "viewer-left-boot",
+          "region": [
+            400,
+            1060,
+            575,
+            1225
+          ],
+          "soleBottomYExclusive": 1193,
+          "bottom7pxSupportXProxy": 463.0
+        },
+        {
+          "side": "viewer-right-boot",
+          "region": [
+            650,
+            1060,
+            850,
+            1225
+          ],
+          "soleBottomYExclusive": 1195,
+          "bottom7pxSupportXProxy": 768.0
+        }
+      ]
+    },
+    {
+      "frame": 1,
+      "feet": [
+        {
+          "side": "viewer-left-boot",
+          "region": [
+            400,
+            1060,
+            575,
+            1225
+          ],
+          "soleBottomYExclusive": 1194,
+          "bottom7pxSupportXProxy": 463.0
+        },
+        {
+          "side": "viewer-right-boot",
+          "region": [
+            650,
+            1060,
+            850,
+            1225
+          ],
+          "soleBottomYExclusive": 1196,
+          "bottom7pxSupportXProxy": 769.5
+        }
+      ]
+    },
+    {
+      "frame": 2,
+      "feet": [
+        {
+          "side": "viewer-left-boot",
+          "region": [
+            400,
+            1060,
+            575,
+            1225
+          ],
+          "soleBottomYExclusive": 1196,
+          "bottom7pxSupportXProxy": 461.5
+        },
+        {
+          "side": "viewer-right-boot",
+          "region": [
+            650,
+            1060,
+            850,
+            1225
+          ],
+          "soleBottomYExclusive": 1199,
+          "bottom7pxSupportXProxy": 770.5
+        }
+      ]
+    },
+    {
+      "frame": 3,
+      "feet": [
+        {
+          "side": "viewer-left-boot",
+          "region": [
+            400,
+            1060,
+            575,
+            1225
+          ],
+          "soleBottomYExclusive": 1195,
+          "bottom7pxSupportXProxy": 462.5
+        },
+        {
+          "side": "viewer-right-boot",
+          "region": [
+            650,
+            1060,
+            850,
+            1225
+          ],
+          "soleBottomYExclusive": 1197,
+          "bottom7pxSupportXProxy": 768.5
+        }
+      ]
+    },
+    {
+      "frame": 4,
+      "feet": [
+        {
+          "side": "viewer-left-boot",
+          "region": [
+            400,
+            1060,
+            575,
+            1225
+          ],
+          "soleBottomYExclusive": 1196,
+          "bottom7pxSupportXProxy": 461.5
+        },
+        {
+          "side": "viewer-right-boot",
+          "region": [
+            650,
+            1060,
+            850,
+            1225
+          ],
+          "soleBottomYExclusive": 1197,
+          "bottom7pxSupportXProxy": 768.0
+        }
+      ]
+    }
+  ],
+  "nativeMargin24pxExceptions": [
+    {
+      "frame": 1,
+      "margins": [
+        284,
+        20,
+        244,
+        58
+      ]
+    },
+    {
+      "frame": 2,
+      "margins": [
+        273,
+        21,
+        203,
+        55
+      ]
+    },
+    {
+      "frame": 3,
+      "margins": [
+        281,
+        18,
+        250,
+        57
+      ]
+    },
+    {
+      "frame": 4,
+      "margins": [
+        287,
+        13,
+        242,
+        57
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "id": "whole_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Native light/dark contact and native1:1 boot grid actually viewed; original-speed whole-action human approval pending."
+    },
+    {
+      "id": "native_alpha_color_unverified",
+      "severity": "review_required",
+      "value": "Raw faint alpha<=8 residue retained. Delivery uniformly clears only alpha<=8 with RGB unchanged; native sRGB/ICC declaration unverified."
+    },
+    {
+      "id": "spear_cap_cape_volume_continuity_review",
+      "severity": "review_required",
+      "value": "Complete straight spear stays in anatomical right hand viewer-left, empty left hand viewer-right. Spear apparent length/point, headscarf/cape and boot contours require original-speed continuity review, even where static framing is complete."
+    },
+    {
+      "id": "unity_atlas_runtime_unverified",
+      "severity": "review_required",
+      "value": "Untrimmed2x2 2720x2720 atlas,8px outer padding/16px gaps/no extrusion; Unity import/filtering/compression and events not_started."
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false
+}

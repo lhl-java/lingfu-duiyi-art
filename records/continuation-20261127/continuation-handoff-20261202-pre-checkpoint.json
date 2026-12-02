@@ -1,0 +1,41 @@
+{
+  "observedAtUTC": "2026-12-02T10:22:00.197177+00:00",
+  "scope": "Resume after Dec2 checkpoint; stage backup is separate from whole-game final acceptance.",
+  "baseCommit": "ad9c60167d5169de3aef719394ad08d8dfc4a772",
+  "completeActionPackages": 68,
+  "humanAcceptedActions": 54,
+  "pendingCompleteActions": 14,
+  "requiredActions": 456,
+  "unproducedActions": 388,
+  "allProducersStoppedForCheckpoint": true,
+  "newSuccessfulNativeImages": 34,
+  "sourceBreakdown": {
+    "linchongIdle": 2,
+    "luzhishenIdleHurtEnter": 14,
+    "wusongEnterAttackExit": 18
+  },
+  "currentReviewDashboard": "previews/continuation-20261127/review-dashboard-v6/index.html",
+  "currentActionLibrary": "previews/continuation-20261127/character-action-library-v12/index.html",
+  "pendingActionPages": [
+    "previews/continuation-20261127/action-overview-v8.html",
+    "previews/continuation-20261127/action-overview-v9.html",
+    "previews/continuation-20261127/action-overview-v18.html"
+  ],
+  "nextIndependentProduction": [
+    "LinChong hurt: existing frozen plan and four prompts, zero native frames yet",
+    "LuZhiShen attack and exit: existing six-frame plans, zero native frames yet",
+    "SunWuKong five actions: existing frozen registration/plans/prompts, zero native frames yet"
+  ],
+  "futureXiyouPlanIndex": "records/continuation-20261127/xiyou-future-action-plans-v1.json",
+  "futurePlanningIsNotProducedArtwork": true,
+  "metadataNormalizationAudit": "records/continuation-20261127/acceptance-metadata-alias-normalization-20261202-v1/report.json",
+  "metadataNormalizationNewApprovals": 0,
+  "allHistoricalRenderedMediaUnchanged": true,
+  "historicalOwnedManifestDigestsMayPredateHumanApproval": true,
+  "generationRoute": "builtin image_gen.imagegen only",
+  "modelAndQualityDisclosed": false,
+  "requiredReferenceBehavior": "Fresh actual view_image and attach exact absolute selected reference paths before every call; save native return and source/gen/receipt in same exec; list paths and purposes per image.",
+  "gitRuleDuringPush": "Freeze main HEAD and index; no git status, staging or commits while uploader runs. Working-tree art only may continue after local checkpoint.",
+  "wholeGameArtComplete": false,
+  "unityValidation": "not_started"
+}

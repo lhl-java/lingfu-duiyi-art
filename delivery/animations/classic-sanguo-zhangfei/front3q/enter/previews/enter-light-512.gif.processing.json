@@ -30,8 +30,8 @@
   ],
   "actualModel": null,
   "actualQuality": null,
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "canvas": [
     512,
@@ -48,5 +48,21 @@
   ],
   "totalDurationMs": 560,
   "previewRepeats": true,
-  "clipLoop": false
+  "clipLoop": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 3 套张飞动作全部通过",
+    "evidence": "records/user-reviews/20261202/anim-classic-sanguo-zhangfei-portrait-enter.json",
+    "evidenceSha256": "d7997efb1f33cfbc25309b1ee8eb9038a0fc9e729e6070257dfaabe6aeb3963d",
+    "observedAt": "2026-12-02T05:24:53.132851+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-sanguo-zhangfei/front3q/enter/atlas.png",
+      "sha256": "982871ecdeb70c1e1834e5b2b383d578f8e825db3ba88962edfb8834aab2cd58"
+    },
+    "reviewedSequenceSha256": "65f04acee64ee07e359254bb3786addbc3c04fa73393d209e883bb0dadba729c",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

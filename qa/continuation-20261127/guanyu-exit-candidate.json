@@ -3,7 +3,7 @@
   "actionId": "exit",
   "recordedAt": "2026-12-02T01:55:39.610843+00:00",
   "animation": "delivery/animations/classic-sanguo-guanyu/front3q/exit/animation.json",
-  "animationSha256": "80b92d194a8b73e68a7926858d7041c8f717b8c0c56644eaf94de4cd484d3d86",
+  "animationSha256": "7b79c66b2a934646cb4416a4855df9b4e02a85391076a8181d80d0ce9597f6e1",
   "sourceCount": 6,
   "frameCount": 6,
   "durationsMs": [
@@ -21,9 +21,9 @@
       "atMs": 400
     }
   ],
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "releaseReady": false,
   "releaseBlockerCount": 0,
@@ -188,5 +188,27 @@
   },
   "sharedInventoryModified": false,
   "actionContractModified": false,
-  "allGameArtComplete": false
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 2 套关羽动作全部通过",
+    "evidence": "records/user-reviews/20261202/anim-classic-sanguo-guanyu-portrait-exit.json",
+    "evidenceSha256": "49a657c805f0c91f03277345308df72f42b957a550fb1c4a01df12fbff9a3865",
+    "observedAt": "2026-12-02T05:24:55.767488+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-sanguo-guanyu/front3q/exit/atlas.png",
+      "sha256": "483773de2acdb285d13195ee65ab7af09dccd301a3993c753d553bd940a4dfe9"
+    },
+    "reviewedSequenceSha256": "dc97364fc53914c12256e6d231d555123a7d7bec0cd8e32abe861ea6ddf360a8",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": null,
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "这 2 套关羽动作全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "warningsRecordedBeforeUserApproval": true
 }

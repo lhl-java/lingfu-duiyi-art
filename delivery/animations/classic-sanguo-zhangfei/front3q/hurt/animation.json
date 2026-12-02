@@ -63,7 +63,7 @@
         "path": "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-01-v1.png",
         "sha256": "cc25b1f785b9439e2f3f2db7319c5a3f143d82f376ded201873c9d277e94a85e",
         "generationRecord": "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-01-v1.png.generation.json",
-        "generationRecordSha256": "a6d7b1ff51f21b968e8485b7d00bca8f6e315b7e7ac137efe8b6544251143aaf",
+        "generationRecordSha256": "9c1e901fc0ab9e1aa60243c639f9b723d487ddb0afb6f7962548be653637991a",
         "nativeCanvas": [
           1254,
           1254
@@ -176,7 +176,7 @@
         "path": "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-02-v1.png",
         "sha256": "d0e642aa4fcbd53e80e29d326357c390759da2df60437ef1796b0f9070f51e52",
         "generationRecord": "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-02-v1.png.generation.json",
-        "generationRecordSha256": "9dbd70838725d5f77a16688e553aa84fe4b64a3fd98b88f2a3e21229b92c29ce",
+        "generationRecordSha256": "54ac9a245fce8810651d800df9f10b1721d415e634e038ce5184b1d9f8134ccf",
         "nativeCanvas": [
           1254,
           1254
@@ -289,7 +289,7 @@
         "path": "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-03-v1.png",
         "sha256": "282f9ad4efa9ced74f83e9aa165bea216a506476f6c448e827b7cef1397e2831",
         "generationRecord": "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-03-v1.png.generation.json",
-        "generationRecordSha256": "03d63fddcd1b2388216af2c09bc8f49cbf468650e8d5fcba5223dfe33089dba8",
+        "generationRecordSha256": "745981b78c3afa72a476f2b47099cc238441c8a62c7be23bda124f212c7ae0a4",
         "nativeCanvas": [
           1254,
           1254
@@ -402,7 +402,7 @@
         "path": "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-04-v1.png",
         "sha256": "b374d162b9cf3899084d162b45f0206d6c8f64e0175d1ad9d805a31aeb2fab04",
         "generationRecord": "animations/classic-sanguo-zhangfei/front3q/hurt/source/frame-04-v1.png.generation.json",
-        "generationRecordSha256": "6778cf540c7fadb0b994c392cc8fc0cd1ace31e715d2e6d16a7033d65034238d",
+        "generationRecordSha256": "d03927f8472f08b643784d96b66603dabf5655b7896bc076604a118156e2ce80",
         "nativeCanvas": [
           1254,
           1254
@@ -509,9 +509,9 @@
   "referenceListMarkdown": "records/continuation-20261127/zhangfei-hurt-reference-list.md",
   "actualModel": null,
   "actualQuality": null,
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted_2d_action_art_stage",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "warnings": [
     {
@@ -756,5 +756,22 @@
       ]
     }
   ],
-  "qaRecord": "qa/continuation-20261127/zhangfei-hurt-candidate.json"
+  "qaRecord": "qa/continuation-20261127/zhangfei-hurt-candidate.json",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 3 套张飞动作全部通过",
+    "evidence": "records/user-reviews/20261202/anim-classic-sanguo-zhangfei-portrait-hurt.json",
+    "evidenceSha256": "6b79c9666e6797eecc82455864a516f71af259b3f50e53292f64bb4f523a9775",
+    "observedAt": "2026-12-02T05:24:53.132851+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-sanguo-zhangfei/front3q/hurt/atlas.png",
+      "sha256": "cb6e489d35768e955c21ce24afd6a9d7e1774bf13a8f7ea5e3b596d6d8076517"
+    },
+    "reviewedSequenceSha256": "a2cce7a18e31fa9a3a9ef7e71546e6bf5571bc280a39474221045296659b3a01",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "acceptanceScope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity",
+  "warningsRecordedBeforeUserApproval": true
 }

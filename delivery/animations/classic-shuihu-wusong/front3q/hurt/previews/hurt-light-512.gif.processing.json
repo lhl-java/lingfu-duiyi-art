@@ -20,9 +20,25 @@
       "sha256": "01c1648c8eadc26fb8a981b0bf0feece69d91a6f280a7c7121727cd240e1da15"
     }
   ],
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "actualModel": null,
-  "actualQuality": null
+  "actualQuality": null,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 3 套新动作全部通过",
+    "evidence": "records/user-reviews/20261202/anim-classic-shuihu-wusong-portrait-hurt.json",
+    "evidenceSha256": "0d3cdcfa2e5732769ab0249f1bf3135710427a2d435aa20544303dc318a0cbbe",
+    "observedAt": "2026-12-02T05:24:58.004421+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-shuihu-wusong/front3q/hurt/atlas.png",
+      "sha256": "15b8197a4fbc51e1814e0745c7e1dd9d1e5fe472eccf1fc6bf3a4ca2a2d42134"
+    },
+    "reviewedSequenceSha256": "20ca18c8def0cfdb4803e4faf272e4d837f3d59e81cdbf8b8c156c7d67597492",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

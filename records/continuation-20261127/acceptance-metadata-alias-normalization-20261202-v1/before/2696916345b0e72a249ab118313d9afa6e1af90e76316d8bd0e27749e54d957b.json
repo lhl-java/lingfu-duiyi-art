@@ -1,0 +1,143 @@
+{
+  "file": "animations/hero-02/front3q/attack/source/frame-01-v1.png",
+  "sha256": "dd316c537360043cd9863471d2d7928f3575411d79178004b94f9bc8d607f16b",
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "format": "PNG",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "visibleAlphaAbove8BBox": [
+    236,
+    67,
+    1162,
+    1217
+  ],
+  "visibleMarginsLTRBPixels": [
+    236,
+    67,
+    92,
+    37
+  ],
+  "sourceColorProfilePresent": false,
+  "entityId": "hero-02",
+  "actionId": "attack",
+  "frame": 1,
+  "phase": "ready",
+  "prompt": "prompts/continuation-20261127/hero-02-attack/frame-01-ready-v1.txt",
+  "promptSha256": "5c24c9202aaae631ae82faa99ec7b3900247dc77c6e423715900bf7f4d7ccecf",
+  "references": [
+    {
+      "path": "delivery/characters/hero-02/master.png",
+      "role": "accepted hero02 identity, exact asymmetric talisman hand and costume",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-02\\master.png",
+      "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d",
+      "inputImageIndex": 1,
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true
+    },
+    {
+      "path": "animations/hero-02/front3q/idle/source/frame-01-v1.png",
+      "role": "accepted hero02 full-body idle camera, physical scale and feet baseline",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\idle\\source\\frame-01-v1.png",
+      "sha256": "47062cf459fb7638b1d5d4bf499b15bf34ce9b497355ddbb35d21621a61cf907",
+      "inputImageIndex": 2,
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true
+    },
+    {
+      "path": "references/art/mail-ui.png",
+      "role": "binding project Daoist chibi jade/ivory/gold painted palette and material finish",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "inputImageIndex": 3,
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true
+    },
+    {
+      "path": "references/art/team-ui.png",
+      "role": "binding rounded Daoist chibi cloth, jade and ornament finish",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "inputImageIndex": 4,
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true
+    },
+    {
+      "path": "delivery/cards/art/collectible-neutral-relic-02.png",
+      "role": "accepted neutral weapon 桃木如意 equipment design; physical melee weapon, not cast FX",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\collectible-neutral-relic-02.png",
+      "sha256": "ad670ee75c0f40c82eeb7c060ccc79f42b77b537f26a62df708adb140ed0dfc6",
+      "inputImageIndex": 5,
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true
+    }
+  ],
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "art_source": "host_image",
+  "motionSource": "direct_ai_drawn_2d_keyframes",
+  "nativePixelsUnscaled": true,
+  "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a2233c-a444-78d3-bd53-3fdb71288074\\exec-90a13406-4a78-4a85-8589-72ff895d3ac0.png",
+  "actualModel": null,
+  "actualQuality": null,
+  "callId": "exec-90a13406-4a78-4a85-8589-72ff895d3ac0",
+  "requestObservedAt": "2026-11-29 10:16:49 UTC",
+  "responseObservedAt": "2026-11-29T10:22:15.050064+00:00",
+  "recordedAt": "2026-11-29T10:22:15.050082+00:00",
+  "generatedAtEvidence": "Local request/response observation only; host disclosed no service generation timestamp/model/quality",
+  "submittedParameters": {
+    "prompt": "Use case: stylized-concept. Asset type: ONE independently redrawn full-body 2D animation key pose for hero-02 苏小铃 in 灵符对弈. Input1 is her accepted master identity. Input2 is her accepted idle full-body pose for exact camera, body scale and boot baseline, not a pose to copy. Inputs3/4 are binding project Daoist chibi painted palette/material references only; do not copy their interfaces or text. Identity invariants: same cute young girl, big amber eyes, dark brown twin round hair buns, straight bangs, jade rings and little gold flower hair ornaments, red hair tassels, two long jade-and-gold ribbons flowing to viewer RIGHT, ivory wide sleeves and trousers with gold cloud patterns, teal gold-trim sleeveless robe, round jade belt, red tassels, same two jade/gold boots. Her anatomical RIGHT hand remains on viewer LEFT holding exactly TWO yellow paper talismans with the existing abstract red decorative markings; never swap hands or mirror. Anatomical LEFT hand stays on viewer RIGHT. Directly redraw the actual articulated pose, changed hands/elbows/knees/face/cloth folds; no static-image translation, warping, duplicated body parts or mirrored frames. Keep front-three-quarter camera and illumination from upper left. Canvas: one1254x1254 native RGBA transparent PNG, all hair/boots/ribbons/fingers/talismans/weapon complete. Match input2 physical head/body size and foot baseline around source y1205; no per-frame recentering, no zooming or shrinking to fit. Keep at least24px visible clearance on every edge, use the same central body and floor plane. Real transparent alpha, no ground, cast shadow, backdrop, checkerboard, card frame, UI, labels, text, watermark, panel sheet, extra people, particles or separate FX. Detailed soft hand-painted Daoist Q-version, jade/ivory/warm gold/red accents, no photorealism or plastic3D. Input5 is the already accepted neutral 桃木如意 equipment design. This action EQUIPS that physical club in her anatomical LEFT hand on viewer RIGHT while preserving the RIGHT-hand two talismans. Ordinary attack must read as an actual club swing, not her existing cast action. Action: attack. Keyframe 1/6, phase ready. Required new pose: Ordinary equipped-weapon attack READY: her LEFT hand on viewer RIGHT physically grips the narrow lower handle of the peach-wood ruyi from input5. The red-gold wooden ruyi has the SAME rounded carved cloud head, jade medallion, gold collar and red tassel, kept at a reasonable small one-hand club scale. Hold it diagonally upright beside her viewer-right shoulder. Her RIGHT hand on viewer LEFT still holds exactly TWO yellow talismans, now safely tucked close to the chest. Both boots planted, alert determined closed mouth. This is an equipped melee strike, not casting.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\hero-02\\master.png",
+      "E:\\work\\lingfu-duiyi-art\\animations\\hero-02\\front3q\\idle\\source\\frame-01-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\mail-ui.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\team-ui.png",
+      "E:\\work\\lingfu-duiyi-art\\delivery\\cards\\art\\collectible-neutral-relic-02.png"
+    ],
+    "transparent_background": true
+  },
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-29",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "actual_entry": {
+      "tool": "image_gen.imagegen",
+      "model_selector_available": false,
+      "quality_selector_available": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "宿主管理；工具未披露实际型号和质量；配置目标不等于已锁定参数。"
+    }
+  },
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "acceptance": "source_frame_for_user_accepted_2D_action_art",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "都通过",
+    "evidence": "records/user-reviews/20261130/anim-hero-02-portrait-attack.json",
+    "evidenceSha256": "23888b2bbc9af8f0779627e794b9a6b5ff178bc5de70595a9e656de4f61752c4",
+    "observedAt": "2026-11-30T06:07:12.637300+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-02/front3q/attack/atlas.png",
+      "sha256": "db65e2c65f0233d9048c4c5cf283f0ff216a7866e01ccc693b5e8d0d4f20e2a2"
+    },
+    "reviewedSequenceSha256": "f8b61a91b678a7b9da35f511fd60d90d18cc56b00097b4c80a5c3639600c15ca",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
+}

@@ -5,7 +5,7 @@
   "actionId": "idle",
   "recordedAt": "2026-12-02T01:51:11.874600+00:00",
   "animation": "delivery/animations/classic-sanguo-zhangfei/front3q/idle/animation.json",
-  "animationSha256": "3c2a87dc9feb2d946a7a64df49b20e7f3f6623b9d198d756f08de56523333920",
+  "animationSha256": "957b168afa7a570b0141db9b0b974df07ee488f12f5598a5a74692544db9c0d3",
   "sourceCount": 4,
   "frameCount": 4,
   "durationsMs": [
@@ -17,9 +17,9 @@
   "totalDurationMs": 1600,
   "events": [],
   "loop": true,
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "internalChecksOnly": true,
   "unityValidation": "not_started",
   "contactSheet": "delivery/animations/classic-sanguo-zhangfei/front3q/idle/previews/contact-light-dark.png",
@@ -530,7 +530,11 @@
       ]
     }
   ],
-  "visualReview": "Static native contact and boot grid actually inspected. User whole-action original-speed approval pending; no GUI/browser or Unity verification performed.",
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "这 3 套张飞动作全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
   "sharedInventoryModified": false,
   "actionContractModified": false,
   "allGameArtComplete": false,
@@ -540,5 +544,22 @@
     "Unity import/runtime verification"
   ],
   "finalTechnicalVerification": "records/continuation-20261127/zhangfei-idle-hurt-final-audit.json",
-  "postPackageVisualObservation": "qa/continuation-20261127/zhangfei-idle-delivery-observation.json"
+  "postPackageVisualObservation": "qa/continuation-20261127/zhangfei-idle-delivery-observation.json",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 3 套张飞动作全部通过",
+    "evidence": "records/user-reviews/20261202/anim-classic-sanguo-zhangfei-portrait-idle.json",
+    "evidenceSha256": "d5e92484efdeb42b044732e318464687d63cf2eaa7aba176d3285b18c4c343c5",
+    "observedAt": "2026-12-02T05:24:53.132851+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-sanguo-zhangfei/front3q/idle/atlas.png",
+      "sha256": "9a3f8c1c44db4209c3d5c2786adfb417285acc387cab096c1a24a6d51153c23b"
+    },
+    "reviewedSequenceSha256": "c7f00a76620be100585e7b3a2a8619e749450b4b8f7c2fc6c04c671c743eb4df",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": "Static native contact and boot grid actually inspected. User whole-action original-speed approval pending; no GUI/browser or Unity verification performed.",
+  "warningsRecordedBeforeUserApproval": true
 }
