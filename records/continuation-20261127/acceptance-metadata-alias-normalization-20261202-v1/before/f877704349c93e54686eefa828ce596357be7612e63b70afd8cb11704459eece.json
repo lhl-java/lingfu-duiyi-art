@@ -1,0 +1,370 @@
+{
+  "entityId": "hero-02",
+  "entityName": "苏小铃",
+  "actionId": "hurt",
+  "contractActionId": "anim-hero-02-portrait-hurt",
+  "view": "front3q",
+  "presentation": "full_body_direct_2d_keyframe_candidate",
+  "motionSource": "direct_ai_drawn_2d_keyframes",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "exportCanvasSize": [
+    1344,
+    1344
+  ],
+  "anchorTopLeft": [
+    690,
+    1250
+  ],
+  "pivotNormalizedBottomLeft": [
+    0.5133928571428571,
+    0.06994047619047616
+  ],
+  "registrationObservation": "qa/continuation-20261127/hero-02-hurt-registration.json",
+  "frameCount": 4,
+  "durationsMs": [
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 400,
+  "loop": false,
+  "timingMode": "variable_integer_frame_durations",
+  "events": [
+    {
+      "name": "hurt_start",
+      "atMs": 0
+    },
+    {
+      "name": "custom:recoil",
+      "atMs": 160
+    }
+  ],
+  "eventNote": "The contract recoil marker at160ms is retained at the recoil-to-brace boundary; actual recoil pose displays70-160ms. Timing awaits user review.",
+  "frames": [
+    {
+      "frameIndex": 0,
+      "file": "frames/frame-00.png",
+      "sha256": "7a064f7440a4035b22f9ce408c7ed37c4f14dfff547df99c85a3a744790126fc",
+      "phase": "contact",
+      "durationMs": 70,
+      "startMs": 0,
+      "atlasRectTopLeft": [
+        8,
+        8,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        8,
+        1368,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-02/front3q/hurt/source/frame-01-v1.png",
+        "sha256": "03f949ae03319dc3ba256de7c3f0e4252a9a7beee96e144be59d6226573da977",
+        "generationRecord": "animations/hero-02/front3q/hurt/source/frame-01-v1.png.generation.json",
+        "generationRecordSha256": "100e16de163601af023e6c24a36f50daa797767bf74ce3cf279ea87eebae1a97",
+        "phase": "contact",
+        "visibleAlphaAbove8BBox": [
+          163,
+          65,
+          1048,
+          1219
+        ],
+        "visibleMarginsLTRBPixels": [
+          163,
+          65,
+          206,
+          35
+        ],
+        "alphaCleanupChangedPixelCount": 48726
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "anchorTopLeft": [
+          690,
+          1250
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.5133928571428571,
+          0.06994047619047616
+        ]
+      }
+    },
+    {
+      "frameIndex": 1,
+      "file": "frames/frame-01.png",
+      "sha256": "e0e4ead26a5b517c07422b669c8e895de1fec84339476dbd5cdef6918c9bcea9",
+      "phase": "recoil",
+      "durationMs": 90,
+      "startMs": 70,
+      "atlasRectTopLeft": [
+        1368,
+        8,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        1368,
+        1368,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-02/front3q/hurt/source/frame-02-v1.png",
+        "sha256": "d5ba6fcf6f71f8fe85ba7af92c080d6fad188f3946791e5383998848aad2fc30",
+        "generationRecord": "animations/hero-02/front3q/hurt/source/frame-02-v1.png.generation.json",
+        "generationRecordSha256": "4360300aa843d0600da637218ddd41c862de1c368f8e0ee651628bb8ed1cf4e8",
+        "phase": "recoil",
+        "visibleAlphaAbove8BBox": [
+          140,
+          64,
+          1120,
+          1227
+        ],
+        "visibleMarginsLTRBPixels": [
+          140,
+          64,
+          134,
+          27
+        ],
+        "alphaCleanupChangedPixelCount": 55070
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "anchorTopLeft": [
+          690,
+          1250
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.5133928571428571,
+          0.06994047619047616
+        ]
+      }
+    },
+    {
+      "frameIndex": 2,
+      "file": "frames/frame-02.png",
+      "sha256": "9ce59af1a55dc82fd398bf2ba06a8829ef92a891c058cd50dd84cebb62a27578",
+      "phase": "brace",
+      "durationMs": 100,
+      "startMs": 160,
+      "atlasRectTopLeft": [
+        8,
+        1368,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        8,
+        8,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-02/front3q/hurt/source/frame-03-v1.png",
+        "sha256": "f63179ba9944b49d9934198dc14d5f6c4dcb22fb8a340c7b8f875c9d16d75001",
+        "generationRecord": "animations/hero-02/front3q/hurt/source/frame-03-v1.png.generation.json",
+        "generationRecordSha256": "4aeae9111fcbba78bb6b915e153ca45eb514e6cf5e77fcc85ff209bd90195186",
+        "phase": "brace",
+        "visibleAlphaAbove8BBox": [
+          202,
+          68,
+          1140,
+          1217
+        ],
+        "visibleMarginsLTRBPixels": [
+          202,
+          68,
+          114,
+          37
+        ],
+        "alphaCleanupChangedPixelCount": 41672
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "anchorTopLeft": [
+          690,
+          1250
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.5133928571428571,
+          0.06994047619047616
+        ]
+      }
+    },
+    {
+      "frameIndex": 3,
+      "file": "frames/frame-03.png",
+      "sha256": "1342eece3cb59aefa81e45cdd633bd6685e5d94a6eafdf48edc0db1481f57779",
+      "phase": "regain_guard",
+      "durationMs": 140,
+      "startMs": 260,
+      "atlasRectTopLeft": [
+        1368,
+        1368,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        1368,
+        8,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/hero-02/front3q/hurt/source/frame-04-v1.png",
+        "sha256": "a1910300f4dd6bc1a29145bafe203934ac39d97f3ebab58b85702b39259b3ab2",
+        "generationRecord": "animations/hero-02/front3q/hurt/source/frame-04-v1.png.generation.json",
+        "generationRecordSha256": "ba329daa866519e4c35fc14b92adddcd2c521adaed0adeb28e371b7712019dba",
+        "phase": "regain_guard",
+        "visibleAlphaAbove8BBox": [
+          138,
+          49,
+          1074,
+          1217
+        ],
+        "visibleMarginsLTRBPixels": [
+          138,
+          49,
+          180,
+          37
+        ],
+        "alphaCleanupChangedPixelCount": 37266
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "anchorTopLeft": [
+          690,
+          1250
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.5133928571428571,
+          0.06994047619047616
+        ]
+      }
+    }
+  ],
+  "atlas": "atlas.png",
+  "sliceMap": "atlas.json",
+  "approvedMaster": {
+    "file": "delivery/characters/hero-02/master.png",
+    "sha256": "d7c89e4ad3b5952089014cbee1a47ade70dfbf2c030578cb13d7314ee5014b5d"
+  },
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "warnings": [
+    {
+      "id": "source_color_profile_unverified",
+      "frame": 1,
+      "file": "animations/hero-02/front3q/hurt/source/frame-01-v1.png",
+      "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+    },
+    {
+      "id": "faint_alpha_at_native_edge",
+      "frame": 1,
+      "file": "animations/hero-02/front3q/hurt/source/frame-01-v1.png",
+      "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+    },
+    {
+      "id": "source_color_profile_unverified",
+      "frame": 2,
+      "file": "animations/hero-02/front3q/hurt/source/frame-02-v1.png",
+      "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+    },
+    {
+      "id": "faint_alpha_at_native_edge",
+      "frame": 2,
+      "file": "animations/hero-02/front3q/hurt/source/frame-02-v1.png",
+      "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+    },
+    {
+      "id": "source_color_profile_unverified",
+      "frame": 3,
+      "file": "animations/hero-02/front3q/hurt/source/frame-03-v1.png",
+      "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+    },
+    {
+      "id": "faint_alpha_at_native_edge",
+      "frame": 3,
+      "file": "animations/hero-02/front3q/hurt/source/frame-03-v1.png",
+      "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+    },
+    {
+      "id": "source_color_profile_unverified",
+      "frame": 4,
+      "file": "animations/hero-02/front3q/hurt/source/frame-04-v1.png",
+      "detail": "Source has neither an sRGB chunk nor an ICC profile; sRGB encoding is unverified."
+    },
+    {
+      "id": "faint_alpha_at_native_edge",
+      "frame": 4,
+      "file": "animations/hero-02/front3q/hurt/source/frame-04-v1.png",
+      "detail": "Nonzero source alpha touches an edge; visible alpha above8 remains inside. Raw sources retained; only alpha<=8 is cleared in delivery frames."
+    },
+    {
+      "id": "manual_root_pending_user_review",
+      "detail": "Root[690,1250] is a project-specific manual suggestion from hero-02 stance observations; user motion review and Unity verification are still required."
+    },
+    {
+      "id": "native_foot_placement_drift",
+      "detail": "Manual crop observation estimates recoil viewer-left boot about60px left of contact/recovery, with roughly10px sole-height change. Uniform source offset preserves this native change; user must judge grounded-motion continuity."
+    }
+  ],
+  "qaRecord": "qa/continuation-20261127/hero-02-hurt-candidate.json",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261128/anim-hero-02-portrait-hurt.json",
+    "evidenceSha256": "e869621e7903ffe5af7b9acf33fb475397cad294b9b7dd3bc901f1f47570a60f",
+    "observedAt": "2026-11-28T14:01:21.215249+00:00",
+    "candidate": {
+      "path": "delivery/animations/hero-02/front3q/hurt/atlas.png",
+      "sha256": "ee12ab7e9e153659721bdcb177a1ebb4f256111f71fd12d0f25a2cb956394f01"
+    },
+    "reviewedSequenceSha256": "24e9843bff74d5a1bc0b4e2ed44c2654f95a4b0b9fef874ebc0deb612e1ac7a1",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "acceptanceScope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity",
+  "warningsRecordedBeforeUserApproval": true
+}

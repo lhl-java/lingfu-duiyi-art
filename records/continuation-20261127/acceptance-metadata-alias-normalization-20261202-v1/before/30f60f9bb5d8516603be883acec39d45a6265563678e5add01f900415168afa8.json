@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "entityId": "classic-sanguo-zhangfei",
+  "entityName": "张飞",
+  "actionId": "attack",
+  "frame": 4,
+  "phase": "followthrough",
+  "file": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-04-v2.png",
+  "sha256": "78facbb8734bd935700708ef56d07a7a8d407427a4859f39da97feb6ef5a2052",
+  "generatedAt": "2026-12-02T02:11:26.785684+00:00",
+  "timeEvidence": "captured immediately in the same functions.exec call as the builtin return; service generation timestamp undisclosed",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityDisclosure": "Host-managed; tool has no model or quality selector and discloses neither.",
+  "prompt": "prompts/continuation-20261127/zhangfei-attack/native-frame-04-followthrough-v2-remove-halo.txt",
+  "promptSha256": "c2c0f9ef1070ede67a452913a69d53ca5bc6ef6330632f8c843fa8a904b8216b",
+  "actualPrompt": "Use case: background-extraction\nAsset type: ONE corrected existing1254x1254 native RGBA full-body ZhangFei attack followthrough keyframe for the Daoist Q-version game 灵符对弈.\nImage1: PRIMARY HUMAN-ACCEPTED ZhangFei native identity/style reference. Preserve his wild black hair/high topknot, purple/gold headband tails, thick curled moustache/dense short beard, fierce friendly round eyes, purple/charcoal/ivory/gold cloud robe, jade rope belt/two ivory tassels and boots; one brown-shaft silver wavy ZhangBa snake spear held anatomical RIGHT hand at VIEWER-LEFT, opposite LEFT empty fist at viewer-right waist.\nImage2: SECONDARY EDIT TARGET, the actual already-drawn frame04-v1 followthrough pose. It is supplied ONLY to retain its exact body/limb posture, face expression, camera, native head/body size and coordinates, robe/tassel silhouette, complete single spear pose, brown shaft, silver wavy blade, gold/jade ferrule and grip ownership. It is NOT a background/style reference.\nCHANGE ONLY: remove ALL gray/white smoky painted backdrop, haze, mist, halo, ground glow, cast shadow, floor and every non-character background pixel. Every area outside the character/spear/cloth/hair/tassels must be truly transparent alpha0, including holes between body/arms/shaft and gaps among flying hair, tails and tassels. Do not replace with white/gray/black/color, vignette, shadow, circle, smoke or checkerboard pixels. Keep normal opaque painted character and weapon, with clean antialiased silhouette against actual transparency.\nINVARIANTS: retain frame04-v1 compact diagonal spear followthrough and all character/weapon placement and size. No changing pose to mother stance, shifting/fitting/scaling/rotating/mirroring the sprite, zooming camera, cropping/reconstructing tips, shortening spear, new weapon/hand, costume change, repainting identity, extra particles/FX, text, labels or multi-panel sheet. Preserve full original tip and ferrule inside1254square and two complete boots. Native output exactly1254x1254RGBA PNG. No manual threshold workaround or flattening; deliver true clean transparent image.\n",
+  "submittedParameters": {
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhangfei-master-v1\\source.png",
+      "E:\\work\\lingfu-duiyi-art\\animations\\classic-sanguo-zhangfei\\front3q\\attack\\source\\frame-04-v1.png"
+    ]
+  },
+  "references": [
+    {
+      "path": "classic-expansion-20261129/zhangfei-master-v1/source.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhangfei-master-v1\\source.png",
+      "sha256": "6f459e03c5dabb880bbfb784f1e0d344f92f39ffd95324626bcc71fa850d96ac",
+      "role": "PRIMARY accepted ZhangFei native identity: thick black windswept hair/topknot, purple gold-cloud headband with two flowing tails, round brown fierce friendly eyes, thick raised brows, curled moustache and dense short black beard, stocky Q body; deep purple/charcoal/ivory warm-gold cloud robe, jade round belt and braided purple rope/two ivory tassels, purple gold jade boots. Anatomical right hand viewer-left holds exactly one full brown-shaft silver wavy snake-blade ZhangBa spear with gold collars, jade settings and purple weapon tassel, empty left fist viewer-right at waist; exact native front3q composition, scale, soft painted daylight and material",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-02T02:09:41.709611+00:00",
+      "viewTool": "tools.view_image",
+      "sourceApproval": "accepted_master_identity",
+      "nativeSize": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "animations/classic-sanguo-zhangfei/front3q/attack/source/frame-04-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\classic-sanguo-zhangfei\\front3q\\attack\\source\\frame-04-v1.png",
+      "sha256": "0e9babe1f69f619241381a495109eaf484d807919f4b07ea5642da81c6060a10",
+      "role": "SECONDARY actual frame04-v1 EDIT TARGET for exact followthrough pose/camera/native body and spear coordinates/scale only; diagnosed gray-white halo is to be removed and is not a style reference.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-02T02:09:41.709611+00:00",
+      "viewTool": "tools.view_image",
+      "sourceApproval": "diagnostic_edit_target_not_accepted_art",
+      "nativeSize": [
+        1254,
+        1254
+      ]
+    }
+  ],
+  "referenceInputRecord": "records/continuation-20261127/zhangfei-attack-native-frame-04-v2-reference-inputs.json",
+  "generationPlan": "records/continuation-20261127/zhangfei-attack-selected-plan-v2.json",
+  "generationPlanSha256": "ce2471f996e0bb57e8f5b483b74b2613de4208f74cd390d1560d5473bfbc4324",
+  "evidence": {
+    "receipt": "records/continuation-20261127/zhangfei-attack-native-frame-04-v2-imagegen-receipt.json",
+    "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a2345d-9425-72b3-a70b-c7705248712b\\exec-197cfb6f-58ea-4c30-8adc-a9105606450e.png",
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a2345d-9425-72b3-a70b-c7705248712b as C:\\Users\\luyua\\.codex\\generated_images\\01a2345d-9425-72b3-a70b-c7705248712b\\exec-197cfb6f-58ea-4c30-8adc-a9105606450e.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "toolReturnKeys": [
+      "image_url",
+      "output_hint"
+    ],
+    "pngMetadataKeys": []
+  },
+  "nativeCanvas": [
+    1254,
+    1254
+  ],
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "format": "PNG",
+  "outputKind": "true_image_tool_transparent_background_correction_of_existing_followthrough",
+  "operation": "byte_identical_copy_of_native_returned_image",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "acceptance": "source_frame_for_user_accepted_2D_action_art",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 7 套动作全部通过",
+    "evidence": "records/user-reviews/20261201/anim-classic-sanguo-zhangfei-portrait-attack.json",
+    "evidenceSha256": "4a290a0d64a4986701172d0ef189ff9233d31de62f3091dd2b019337bbbee163",
+    "observedAt": "2026-12-02T03:21:11.673153+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-sanguo-zhangfei/front3q/attack/atlas.png",
+      "sha256": "989b7eed2c53d1b88f246aca929e716cab82aa900e1c1eeb8d9a76feb6c5f466"
+    },
+    "reviewedSequenceSha256": "9d77517a8ba0d03a7983f9207d5f891e4585baa57a741bc8fc71eb52f2f18964",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
+}

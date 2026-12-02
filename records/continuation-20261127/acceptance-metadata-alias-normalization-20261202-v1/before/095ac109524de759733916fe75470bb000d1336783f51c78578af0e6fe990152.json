@@ -1,0 +1,1014 @@
+{
+  "entityId": "collectible-f01-minion-01",
+  "entityName": "听风剑童",
+  "actionId": "attack",
+  "contractActionId": "anim-collectible-f01-minion-01-portrait-attack",
+  "view": "front3q",
+  "presentation": "full_body_direct_2d_keyframe_candidate",
+  "motionSource": "direct_ai_drawn_2d_keyframes",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "exportCanvasSize": [
+    1344,
+    1344
+  ],
+  "frameCount": 6,
+  "durationsMs": [
+    100,
+    140,
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 640,
+  "loop": false,
+  "timingMode": "variable_integer_frame_durations",
+  "events": [
+    {
+      "name": "hit",
+      "atMs": 240
+    }
+  ],
+  "eventNote": "hit at240ms, exactly start of frame3 contact; art cue only, runtime event unverified.",
+  "anchorTopLeft": [
+    556,
+    1217
+  ],
+  "pivotNormalizedBottomLeft": [
+    0.41369047619047616,
+    0.09449404761904767
+  ],
+  "registrationObservation": "qa/continuation-20261127/tingfeng-attack-registration.json",
+  "frames": [
+    {
+      "frameIndex": 0,
+      "file": "frames/frame-00.png",
+      "sha256": "256d91657d669ad3b5065a04b240902eafe05dc48aa4c26650407201d81b8429",
+      "phase": "ready",
+      "durationMs": 100,
+      "startMs": 0,
+      "atlasRectTopLeft": [
+        8,
+        8,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        8,
+        1384,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/collectible-f01-minion-01/front3q/attack/source/frame-01-v1.png",
+        "sha256": "47000a6996c195aa77560b763146b8bcc7811c41a3bf9e4a37922fde2bc1ee93",
+        "generationRecord": "animations/collectible-f01-minion-01/front3q/attack/source/frame-01-v1.png.generation.json",
+        "generationRecordSha256": "2479bf5c1b03ac602bba231c8148b70d9d74c9780c26edeb80a4403f35cb1556",
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "nativePixelHash": "6df675c6dbb661214e5272a72ba5caf5a62e5ad5d08f39202274873c4a209572",
+        "phase": "ready",
+        "measurement": {
+          "file": "animations/collectible-f01-minion-01/front3q/attack/source/frame-01-v1.png",
+          "sha256": "47000a6996c195aa77560b763146b8bcc7811c41a3bf9e4a37922fde2bc1ee93",
+          "canvas": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA",
+          "visibleAlphaAbove8BBox": [
+            168,
+            135,
+            1084,
+            1175
+          ],
+          "visibleMarginsLTRBPx": [
+            168,
+            135,
+            170,
+            79
+          ],
+          "rawNonzeroAlphaBBox": [
+            0,
+            28,
+            1222,
+            1254
+          ],
+          "alpha1To8Pixels": 32090,
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "fullyTransparentPixels": 1159641,
+          "fullyOpaquePixels": 610,
+          "colorEncodingTagged": false,
+          "feet": [
+            {
+              "side": "viewer-left",
+              "region": [
+                180,
+                1000,
+                500,
+                1230
+              ],
+              "soleBottomYExclusive": 1175,
+              "bottom7pxSupportXProxy": 278.5
+            },
+            {
+              "side": "viewer-right",
+              "region": [
+                600,
+                1000,
+                840,
+                1230
+              ],
+              "soleBottomYExclusive": 1129,
+              "bottom7pxSupportXProxy": 740.5
+            }
+          ]
+        },
+        "alphaCleanupChangedPixelCount": 32090
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "perFrameTrim": false,
+        "alphaCleanupThresholdInclusive": 8,
+        "anchorTopLeft": [
+          556,
+          1217
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.41369047619047616,
+          0.09449404761904767
+        ]
+      }
+    },
+    {
+      "frameIndex": 1,
+      "file": "frames/frame-01.png",
+      "sha256": "b1e1fb52d65c57aebfeece51aff4f0a7737be4f3eb01e2ac71a35f0f00c594dd",
+      "phase": "windup",
+      "durationMs": 140,
+      "startMs": 100,
+      "atlasRectTopLeft": [
+        1368,
+        8,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        1368,
+        1384,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/collectible-f01-minion-01/front3q/attack/source/frame-02-v1.png",
+        "sha256": "0579fe0234b376e8af209eab73dc4e0849ef37c59139fb1edf560a27ac9df1eb",
+        "generationRecord": "animations/collectible-f01-minion-01/front3q/attack/source/frame-02-v1.png.generation.json",
+        "generationRecordSha256": "b0fd393a95030e2df1c309d1d16d6670deec6fcf068a3a76b0f0e226805577ae",
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "nativePixelHash": "44a22448ce13c44c211c52c4620fdf9b045675025fdcbe6b774f22e61df03975",
+        "phase": "windup",
+        "measurement": {
+          "file": "animations/collectible-f01-minion-01/front3q/attack/source/frame-02-v1.png",
+          "sha256": "0579fe0234b376e8af209eab73dc4e0849ef37c59139fb1edf560a27ac9df1eb",
+          "canvas": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA",
+          "visibleAlphaAbove8BBox": [
+            158,
+            126,
+            1010,
+            1173
+          ],
+          "visibleMarginsLTRBPx": [
+            158,
+            126,
+            244,
+            81
+          ],
+          "rawNonzeroAlphaBBox": [
+            47,
+            23,
+            1204,
+            1230
+          ],
+          "alpha1To8Pixels": 25392,
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "fullyTransparentPixels": 1168061,
+          "fullyOpaquePixels": 925,
+          "colorEncodingTagged": false,
+          "feet": [
+            {
+              "side": "viewer-left",
+              "region": [
+                180,
+                1000,
+                500,
+                1230
+              ],
+              "soleBottomYExclusive": 1173,
+              "bottom7pxSupportXProxy": 280.0
+            },
+            {
+              "side": "viewer-right",
+              "region": [
+                600,
+                1000,
+                840,
+                1230
+              ],
+              "soleBottomYExclusive": 1128,
+              "bottom7pxSupportXProxy": 740.5
+            }
+          ]
+        },
+        "alphaCleanupChangedPixelCount": 25392
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "perFrameTrim": false,
+        "alphaCleanupThresholdInclusive": 8,
+        "anchorTopLeft": [
+          556,
+          1217
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.41369047619047616,
+          0.09449404761904767
+        ]
+      }
+    },
+    {
+      "frameIndex": 2,
+      "file": "frames/frame-02.png",
+      "sha256": "17bd3e943b2ddc06d3a156cc94d1dc224a24d7ef2c570ba575a1f47771dccfde",
+      "phase": "contact",
+      "durationMs": 70,
+      "startMs": 240,
+      "atlasRectTopLeft": [
+        2728,
+        8,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        2728,
+        1384,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/collectible-f01-minion-01/front3q/attack/source/frame-03-v1.png",
+        "sha256": "b1d247d2e243e4a235f96b11781f24b2cd0da49e97fdfd62ce1c946fd1d4c4b1",
+        "generationRecord": "animations/collectible-f01-minion-01/front3q/attack/source/frame-03-v1.png.generation.json",
+        "generationRecordSha256": "ae53b12d6a42ea93bac088b3f4a32360f1653519c425d5f3e8e3168a70bd6b25",
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "nativePixelHash": "2221484d65ca6d92d521e3bcbb1acb37dbc8853665aa09f690a1479b789d6f43",
+        "phase": "contact",
+        "measurement": {
+          "file": "animations/collectible-f01-minion-01/front3q/attack/source/frame-03-v1.png",
+          "sha256": "b1d247d2e243e4a235f96b11781f24b2cd0da49e97fdfd62ce1c946fd1d4c4b1",
+          "canvas": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA",
+          "visibleAlphaAbove8BBox": [
+            101,
+            131,
+            1188,
+            1177
+          ],
+          "visibleMarginsLTRBPx": [
+            101,
+            131,
+            66,
+            77
+          ],
+          "rawNonzeroAlphaBBox": [
+            0,
+            13,
+            1234,
+            1254
+          ],
+          "alpha1To8Pixels": 48672,
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "fullyTransparentPixels": 1098641,
+          "fullyOpaquePixels": 667,
+          "colorEncodingTagged": false,
+          "feet": [
+            {
+              "side": "viewer-left",
+              "region": [
+                180,
+                1000,
+                500,
+                1230
+              ],
+              "soleBottomYExclusive": 1177,
+              "bottom7pxSupportXProxy": 276.5
+            },
+            {
+              "side": "viewer-right",
+              "region": [
+                600,
+                1000,
+                840,
+                1230
+              ],
+              "soleBottomYExclusive": 1129,
+              "bottom7pxSupportXProxy": 740.5
+            }
+          ]
+        },
+        "alphaCleanupChangedPixelCount": 48672
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "perFrameTrim": false,
+        "alphaCleanupThresholdInclusive": 8,
+        "anchorTopLeft": [
+          556,
+          1217
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.41369047619047616,
+          0.09449404761904767
+        ]
+      }
+    },
+    {
+      "frameIndex": 3,
+      "file": "frames/frame-03.png",
+      "sha256": "ae2e67e845416f0a44b36dc6c50f61177d6b7d6ca3d138aa245f2aee4099ff6d",
+      "phase": "follow",
+      "durationMs": 90,
+      "startMs": 310,
+      "atlasRectTopLeft": [
+        8,
+        1368,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        8,
+        24,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/collectible-f01-minion-01/front3q/attack/source/frame-04-v1.png",
+        "sha256": "02c7f2515bb499f77a0d186e4780ba11bab79f07f1426aa71ca8c5ca22e1752e",
+        "generationRecord": "animations/collectible-f01-minion-01/front3q/attack/source/frame-04-v1.png.generation.json",
+        "generationRecordSha256": "8f42f130365a09553cc526f474bff7bea8d6c6d04ca7a0803002f841b032cea1",
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "nativePixelHash": "bcbc76a9e222edec8ec06a29e01e5160d3bab1b9772811e7d0c29117f5b10167",
+        "phase": "follow",
+        "measurement": {
+          "file": "animations/collectible-f01-minion-01/front3q/attack/source/frame-04-v1.png",
+          "sha256": "02c7f2515bb499f77a0d186e4780ba11bab79f07f1426aa71ca8c5ca22e1752e",
+          "canvas": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA",
+          "visibleAlphaAbove8BBox": [
+            160,
+            136,
+            1049,
+            1173
+          ],
+          "visibleMarginsLTRBPx": [
+            160,
+            136,
+            205,
+            81
+          ],
+          "rawNonzeroAlphaBBox": [
+            33,
+            39,
+            1232,
+            1198
+          ],
+          "alpha1To8Pixels": 27023,
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "fullyTransparentPixels": 1163484,
+          "fullyOpaquePixels": 822,
+          "colorEncodingTagged": false,
+          "feet": [
+            {
+              "side": "viewer-left",
+              "region": [
+                180,
+                1000,
+                500,
+                1230
+              ],
+              "soleBottomYExclusive": 1173,
+              "bottom7pxSupportXProxy": 279.5
+            },
+            {
+              "side": "viewer-right",
+              "region": [
+                600,
+                1000,
+                840,
+                1230
+              ],
+              "soleBottomYExclusive": 1127,
+              "bottom7pxSupportXProxy": 743.0
+            }
+          ]
+        },
+        "alphaCleanupChangedPixelCount": 27023
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "perFrameTrim": false,
+        "alphaCleanupThresholdInclusive": 8,
+        "anchorTopLeft": [
+          556,
+          1217
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.41369047619047616,
+          0.09449404761904767
+        ]
+      }
+    },
+    {
+      "frameIndex": 4,
+      "file": "frames/frame-04.png",
+      "sha256": "10b9411e496d55d5241b65031982894f2ba847e6298e2aeb4fa086d41c8efa69",
+      "phase": "retract",
+      "durationMs": 100,
+      "startMs": 400,
+      "atlasRectTopLeft": [
+        1368,
+        1368,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        1368,
+        24,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/collectible-f01-minion-01/front3q/attack/source/frame-05-v1.png",
+        "sha256": "48285d07242125098e9c747f3674fffa6c0aa0721a88eb0c6b5fb2ce7c9d6f5e",
+        "generationRecord": "animations/collectible-f01-minion-01/front3q/attack/source/frame-05-v1.png.generation.json",
+        "generationRecordSha256": "42a5f51335409638d3b1c1a2d033539f4caa1803b568cad1cc0d7a4cb0d823b0",
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "nativePixelHash": "b96b4adb01ff00d07b6ef2b1bbf82f11096b163f1e0ed7a4367237d8fbc9b66a",
+        "phase": "retract",
+        "measurement": {
+          "file": "animations/collectible-f01-minion-01/front3q/attack/source/frame-05-v1.png",
+          "sha256": "48285d07242125098e9c747f3674fffa6c0aa0721a88eb0c6b5fb2ce7c9d6f5e",
+          "canvas": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA",
+          "visibleAlphaAbove8BBox": [
+            177,
+            136,
+            1015,
+            1174
+          ],
+          "visibleMarginsLTRBPx": [
+            177,
+            136,
+            239,
+            80
+          ],
+          "rawNonzeroAlphaBBox": [
+            0,
+            9,
+            1202,
+            1176
+          ],
+          "alpha1To8Pixels": 26705,
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "fullyTransparentPixels": 1179241,
+          "fullyOpaquePixels": 811,
+          "colorEncodingTagged": false,
+          "feet": [
+            {
+              "side": "viewer-left",
+              "region": [
+                180,
+                1000,
+                500,
+                1230
+              ],
+              "soleBottomYExclusive": 1174,
+              "bottom7pxSupportXProxy": 279.0
+            },
+            {
+              "side": "viewer-right",
+              "region": [
+                600,
+                1000,
+                840,
+                1230
+              ],
+              "soleBottomYExclusive": 1129,
+              "bottom7pxSupportXProxy": 763.5
+            }
+          ]
+        },
+        "alphaCleanupChangedPixelCount": 26705
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "perFrameTrim": false,
+        "alphaCleanupThresholdInclusive": 8,
+        "anchorTopLeft": [
+          556,
+          1217
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.41369047619047616,
+          0.09449404761904767
+        ]
+      }
+    },
+    {
+      "frameIndex": 5,
+      "file": "frames/frame-05.png",
+      "sha256": "34e98f58c55079439787cd330d51b1ed578d03d84afba4e30b6096421baeef5c",
+      "phase": "settle",
+      "durationMs": 140,
+      "startMs": 500,
+      "atlasRectTopLeft": [
+        2728,
+        1368,
+        1344,
+        1344
+      ],
+      "atlasRectBottomLeft": [
+        2728,
+        24,
+        1344,
+        1344
+      ],
+      "source": {
+        "path": "animations/collectible-f01-minion-01/front3q/attack/source/frame-06-v1.png",
+        "sha256": "a2251f8232695bddbdea2440117f775464930711b73a78aae4728a2924d6e992",
+        "generationRecord": "animations/collectible-f01-minion-01/front3q/attack/source/frame-06-v1.png.generation.json",
+        "generationRecordSha256": "45bf86dbaf7277027112478f457f3f640928544eab38b8ae30c1271644e0268f",
+        "nativeCanvas": [
+          1254,
+          1254
+        ],
+        "nativePixelHash": "00ffa4ecdfbe47d3ea971ddf37a3fe11a64b6c2b2cc4c3ac8b349a9a45366ae9",
+        "phase": "settle",
+        "measurement": {
+          "file": "animations/collectible-f01-minion-01/front3q/attack/source/frame-06-v1.png",
+          "sha256": "a2251f8232695bddbdea2440117f775464930711b73a78aae4728a2924d6e992",
+          "canvas": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA",
+          "visibleAlphaAbove8BBox": [
+            159,
+            132,
+            1095,
+            1174
+          ],
+          "visibleMarginsLTRBPx": [
+            159,
+            132,
+            159,
+            80
+          ],
+          "rawNonzeroAlphaBBox": [
+            0,
+            25,
+            1234,
+            1254
+          ],
+          "alpha1To8Pixels": 37896,
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "fullyTransparentPixels": 1153729,
+          "fullyOpaquePixels": 640,
+          "colorEncodingTagged": false,
+          "feet": [
+            {
+              "side": "viewer-left",
+              "region": [
+                180,
+                1000,
+                500,
+                1230
+              ],
+              "soleBottomYExclusive": 1174,
+              "bottom7pxSupportXProxy": 278.5
+            },
+            {
+              "side": "viewer-right",
+              "region": [
+                600,
+                1000,
+                840,
+                1230
+              ],
+              "soleBottomYExclusive": 1130,
+              "bottom7pxSupportXProxy": 742.0
+            }
+          ]
+        },
+        "alphaCleanupChangedPixelCount": 37896
+      },
+      "registration": {
+        "sourceOffset": [
+          45,
+          45
+        ],
+        "sourceScale": 1,
+        "perFrameTranslation": [
+          0,
+          0
+        ],
+        "perFrameTrim": false,
+        "alphaCleanupThresholdInclusive": 8,
+        "anchorTopLeft": [
+          556,
+          1217
+        ],
+        "pivotNormalizedBottomLeft": [
+          0.41369047619047616,
+          0.09449404761904767
+        ]
+      }
+    }
+  ],
+  "atlas": "atlas.png",
+  "sliceMap": "atlas.json",
+  "approvedMaster": {
+    "file": "delivery/characters/collectible-f01-minion-01/master.png",
+    "sha256": "67ae7ba6c1a9e79c6f079386de38c683af9da61923f00241ffb726b5b54ba7a8"
+  },
+  "actualNativeMaster": {
+    "file": "art/characters/collectible-f01-minion-01-master-v1.png",
+    "sha256": "cd4b12cd9807f0d21f671e70bef58f611cde825f7e32467a72c90a0d6088be11"
+  },
+  "generationPlan": "records/continuation-20261127/tingfeng-attack-native-plan.json",
+  "generationPlanSha256": "f459acd194d0d21ffd7ac0dbc6933c7dce5f965f6e340424ee98ea7d6df9d52c",
+  "referenceList": "records/continuation-20261127/tingfeng-attack-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/tingfeng-attack-reference-list.md",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "warnings": [
+    {
+      "id": "viewer_left_boot_support_variation",
+      "value": {
+        "bottom7pxSupportXProxyRangeNativePx": [
+          276.5,
+          280.0
+        ],
+        "xSpanNativePx": 3.5,
+        "soleBottomYExclusiveRangeNativePx": [
+          1173,
+          1177
+        ],
+        "ySpanNativePx": 4,
+        "soleOffsetFromAcceptedNativeMasterPx": [
+          1,
+          5
+        ]
+      },
+      "threshold": "Grounded sword-practice contacts should look stable. The lowest7px support-band proxy responds to contour changes and does not measure entire-foot sliding. User original-speed review required.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "viewer_right_boot_support_variation",
+      "value": {
+        "bottom7pxSupportXProxyRangeNativePx": [
+          740.5,
+          763.5
+        ],
+        "xSpanNativePx": 23.0,
+        "soleBottomYExclusiveRangeNativePx": [
+          1127,
+          1130
+        ],
+        "ySpanNativePx": 3,
+        "soleOffsetFromAcceptedNativeMasterPx": [
+          0,
+          3
+        ]
+      },
+      "threshold": "Grounded sword-practice contacts should look stable. The lowest7px support-band proxy responds to contour changes and does not measure entire-foot sliding. User original-speed review required.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "head_body_volume_and_front3q_continuity_pending",
+      "value": "Same child identity and short Q proportions persist; frame3 lowers/turns the head and leans the shoulder into the practice cut. Small apparent head, sleeve, trouser and robe volumes change across independent drawings.",
+      "threshold": "User complete640ms action review must judge camera/volume continuity and intended knee/shoulder articulation. No automatic visual PASS.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "two_hand_peachwood_sword_continuity_pending",
+      "value": "All six show two hands together on one warm-brown wooden sword. Grip spacing, gold guard orientation, wooden blade angle/apparent length and tassel contour vary; frame2 blade is raised, frame3 extends right, frame4 drops, frame5 retracts and frame6 returns.",
+      "threshold": "User original-speed review must confirm hand anatomy, grip ownership, weapon volume and return timing. No hand/prop approval claimed.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "practice_cut_expression_and_pacing_pending",
+      "value": "100/140/70/90/100/140ms, hit@240ms at frame3 start. Frame2 has open cheerful mouth, frame3 determined exhale, frame4 open smile, frames1/5/6 closed-mouth smiles. The rapid70ms contact-to-follow transition may need human pacing judgment.",
+      "threshold": "Exact timing obeys the contract; subjective attack weight, expression changes and idle transition remain unapproved.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-01-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-02-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-03-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-04-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-05-v1.png",
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "No ICC profile or sRGB tag in native PNG.",
+      "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "faint_native_alpha_edge",
+      "frame": 1,
+      "value": {
+        "rawNonzeroAlphaBBox": [
+          0,
+          28,
+          1222,
+          1254
+        ],
+        "visibleMargins": [
+          168,
+          135,
+          170,
+          79
+        ],
+        "alpha1To8Pixels": 32090
+      },
+      "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "No ICC profile or sRGB tag in native PNG.",
+      "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "No ICC profile or sRGB tag in native PNG.",
+      "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "faint_native_alpha_edge",
+      "frame": 3,
+      "value": {
+        "rawNonzeroAlphaBBox": [
+          0,
+          13,
+          1234,
+          1254
+        ],
+        "visibleMargins": [
+          101,
+          131,
+          66,
+          77
+        ],
+        "alpha1To8Pixels": 48672
+      },
+      "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "No ICC profile or sRGB tag in native PNG.",
+      "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 5,
+      "value": "No ICC profile or sRGB tag in native PNG.",
+      "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-05-v1.png"
+      ]
+    },
+    {
+      "id": "faint_native_alpha_edge",
+      "frame": 5,
+      "value": {
+        "rawNonzeroAlphaBBox": [
+          0,
+          9,
+          1202,
+          1176
+        ],
+        "visibleMargins": [
+          177,
+          136,
+          239,
+          80
+        ],
+        "alpha1To8Pixels": 26705
+      },
+      "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-05-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 6,
+      "value": "No ICC profile or sRGB tag in native PNG.",
+      "threshold": "Color encoding should be documented; no sRGB verification claimed.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "faint_native_alpha_edge",
+      "frame": 6,
+      "value": {
+        "rawNonzeroAlphaBBox": [
+          0,
+          25,
+          1234,
+          1254
+        ],
+        "visibleMargins": [
+          159,
+          132,
+          159,
+          80
+        ],
+        "alpha1To8Pixels": 37896
+      },
+      "threshold": "Visible alpha>8 stays at least4px inside; only alpha<=8 is cleared uniformly in delivery. Raw native retained.",
+      "files": [
+        "animations/collectible-f01-minion-01/front3q/attack/source/frame-06-v1.png"
+      ]
+    },
+    {
+      "id": "atlas_filtering_unverified",
+      "value": "4096x2736 untrimmed3x2 atlas,8px outer padding,16px gaps,no extrusion.",
+      "threshold": "Unity filtering/compression and runtime import remain not_started.",
+      "files": [
+        "delivery/animations/collectible-f01-minion-01/front3q/attack/atlas.png"
+      ]
+    }
+  ],
+  "qaRecord": "qa/continuation-20261127/tingfeng-attack-candidate.json",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 3 套新动作全部通过",
+    "evidence": "records/user-reviews/20261130/anim-collectible-f01-minion-01-portrait-attack.json",
+    "evidenceSha256": "f4b211265de474492ad31d0abc9c9ed3d23a6dfd41b6a6ce2f1db87156292c91",
+    "observedAt": "2026-11-30T12:45:15.172742+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/attack/atlas.png",
+      "sha256": "487ca0e4eaa2de306418b0ccc00d6fc91940c467382c3136af0234f7aec2cd63"
+    },
+    "reviewedSequenceSha256": "4095176fe5ca19d097ab88228bb8b622ec881ce84938b77eb90b5d0629f7663a",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "acceptanceScope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity",
+  "warningsRecordedBeforeUserApproval": true
+}

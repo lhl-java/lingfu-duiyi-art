@@ -1,0 +1,90 @@
+{
+  "schema": "lingfu-duiyi.tingfeng-idle-generation.v1",
+  "preparedAt": "2026-11-30T08:47:50.162786+00:00",
+  "entityId": "collectible-f01-minion-01",
+  "actionId": "idle",
+  "frame": 3,
+  "phase": "blink",
+  "prompt": "prompts/continuation-20261127/tingfeng-idle/frame-03-blink-v1.txt",
+  "promptSha256": "d65346a1da00565a4c39b50c2e9d3abd34e8d2823d9a49eed195d1768eca2d94",
+  "submittedParameters": {
+    "prompt": "Use case: stylized-concept\nPurpose: original Daoist Q-version card game 灵符对弈, 听风剑童 full-body IDLE animation, independent keypose 3/4 (blink). One1254x1254 RGBA illustration only, truly transparent background.\nReference roles: Image1 is the USER-ACCEPTED native full-body identity master. Image2 is the actual first idle candidate, NOT user-approved, for exact same camera/stance/native registration.\nIDENTITY LOCK: youthful happy Daoist Q sword-child, large rounded head with brown hair high messy bun, golden cloud headband and two long golden trailing ribbons to image-right, jade-green and ivory robe with warm gold cloud embroidery, ivory puffed trousers, jade/gold boots. Exactly one short PEACHWOOD SWORD, warm honey-brown carved wood with gold cloud guard and a red tassel at the hilt, both hands on the same grip. No silver/metal blade, no bamboo hat or basket from other characters, no new equipment. Preserve all original left/right orientation, anatomy, head/body ratio, viewpoint, colors and painted materials.\nPOSE: Frame3 BLINK: genuinely redraw eyelids naturally CLOSED in a friendly blink at the breathing high phase. Same cheerful face identity, same camera, planted feet, sword/hand position, head size and costume. Do not duplicate or transform frame1; draw the eyelids, cheeks and subtle breathing cloth state independently.\nREGISTRATION: preserve the1254 square native composition. Do not enlarge or center-fit the character; keep the complete full-body silhouette at the same coordinates and scale as Image1. Keep the wider bent-knee stance and the differing perspective of its two boots, rather than flattening them onto a fake equal baseline. Only local breathing/eyelid/cloth drawing changes, not whole-image movement. Maintain generous clear space around the sword tip, ribbons, hair and boots; no clipping.\nSTYLE: cohesive polished hand-painted Daoist chibi fantasy, warm ivory/jade/gold, soft expressive face, readable clean folds. Match the accepted original, not any modern game or Three Kingdoms11 costume. Original full-body drawing, not portrait/card art.\nEXCLUDE: any background, floor, ground shadow, fog, haze, glow cloud, particles, skill effect, checkerboard, panel, frame, contact sheet, duplicate character, second weapon, text, numbers, logo, watermark. Keep native transparency. Do not animate by transforming/reversing/repeating a still; draw this keypose independently.\nTECHNICAL: request1254x1254 native transparent RGBA PNG. Actual host size/model/quality will be recorded honestly; no upscaling or per-frame fitting after generation.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-01-master-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-01\\front3q\\idle\\source\\frame-01-v1.png"
+    ],
+    "transparent_background": true
+  },
+  "references": [
+    {
+      "path": "art/characters/collectible-f01-minion-01-master-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-01-master-v1.png",
+      "sha256": "cd4b12cd9807f0d21f671e70bef58f611cde825f7e32467a72c90a0d6088be11",
+      "role": "Accepted same-character native full-body master: identity, Daoist Q proportions, costume and single wooden sword/handedness; primary authority.",
+      "inputImageIndex": 1,
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "approval": "user_accepted_master"
+    },
+    {
+      "path": "animations/collectible-f01-minion-01/front3q/idle/source/frame-01-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-01\\front3q\\idle\\source\\frame-01-v1.png",
+      "sha256": "2bb696a15e07458cfa345339fd1bc73a9db7b05498c3b71338462d217dfcade7",
+      "role": "Actual unapproved idle frame1 candidate, secondary pose/camera/native registration continuity only. Not a passed master.",
+      "inputImageIndex": 2,
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "approval": "candidate_not_user_approved"
+    }
+  ],
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "art_source": "host_image",
+  "requestedNativeSize": [
+    1254,
+    1254
+  ],
+  "actualModel": null,
+  "actualQuality": null,
+  "sourceScale": 1,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "file": "animations/collectible-f01-minion-01/front3q/idle/source/frame-03-v1.png",
+  "sha256": "2ae1068757631376d50300abc641ce40dd5162334b6cec248d1b08ddba7b1622",
+  "nativeSize": [
+    1254,
+    1254
+  ],
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "imageMetadataKeys": [],
+  "receipt": "records/continuation-20261127/tingfeng-idle/frame-03-v1-tool-receipt.json",
+  "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a1ce02-2be3-75b3-8d63-064587a3876d\\exec-843ba48d-1c18-43e6-bb12-8076ed12ce2b.png",
+  "recordedAt": "2026-11-30T08:49:03.974703+00:00",
+  "sourceByteCopy": true,
+  "nativeSourceManipulation": "none; original returned bytes copied unchanged",
+  "hostOriginalPreserved": true,
+  "resultId": "exec-843ba48d-1c18-43e6-bb12-8076ed12ce2b",
+  "acceptance": "source_frame_for_user_accepted_2D_action_art",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "本页这 5 套动作全部通过",
+    "evidence": "records/user-reviews/20261130/anim-collectible-f01-minion-01-portrait-idle.json",
+    "evidenceSha256": "73f6f942516b759d57f020b8715dac042b899602d197610bc2ad584db399f68c",
+    "observedAt": "2026-11-30T11:29:57.681180+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/idle/atlas.png",
+      "sha256": "c98cac86a111761b47ccfa12d25e3edec2c3a92cef4414d08720300fd6f4048d"
+    },
+    "reviewedSequenceSha256": "067f74dde95985a3e3c4217e90c3f9eadff4bfa4085c02c4db008fe0f58287dd",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
+}

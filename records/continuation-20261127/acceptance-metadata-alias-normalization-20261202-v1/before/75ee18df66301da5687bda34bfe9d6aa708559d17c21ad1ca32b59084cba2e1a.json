@@ -1,0 +1,241 @@
+{
+  "entityId": "classic-sanguo-zhugeliang",
+  "actionId": "enter",
+  "recordedAt": "2026-12-02T02:31:08.405434+00:00",
+  "animation": "delivery/animations/classic-sanguo-zhugeliang/front3q/enter/animation.json",
+  "animationSha256": "1baaeb8e956d2348f4e99c76cce1c3e81bcf3028750f811e81075595ba4d9704",
+  "sourceCount": 6,
+  "frameCount": 6,
+  "durationsMs": [
+    80,
+    80,
+    80,
+    120,
+    100,
+    100
+  ],
+  "totalDurationMs": 560,
+  "events": [
+    {
+      "name": "custom:reveal",
+      "atMs": 240
+    }
+  ],
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 0,
+  "warnings": [
+    {
+      "id": "whole_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Static native master, six-frame light/dark contact and native1:1 shoe grid were actually viewed. User original-speed whole-action review remains pending."
+    },
+    {
+      "id": "actual_step_side_and_amplitude_differs_from_prompt",
+      "severity": "review_required",
+      "frame": 2,
+      "value": "The actual drawing lifts viewer-left shoe and keeps viewer-right planted; prompt requested viewer-right about8px. Actual left sole proxy ends1178 vs master1216 (38px higher), fixed lower7px support x467.5 vs424.5 while rotated/lifted, right sole1216. Do not label exact requested step side/amplitude as passed. Hands/fan were not swapped; no source mirror/shift correction applied."
+    },
+    {
+      "id": "gather_cap_top_thin_margin",
+      "severity": "review_required",
+      "frame": 1,
+      "value": "Frame1 alpha>8bbox[217,22,1071,1219], top22px is2px below requested24px. Cap contour remains complete inside canvas, no alpha>8 external-edge contact. No claim of24px compliance for this frame, no padding-as-repair or successful-source regeneration."
+    },
+    {
+      "id": "fan_and_head_volume_continuity_review",
+      "severity": "review_required",
+      "value": "Fan moves from inward gather through broader presented surface/reveal to cheek-side recovery. The frame3 mouth opens slightly despite a general gentle smile request; original-speed fan/head/robe volume and expression continuity require human review."
+    },
+    {
+      "id": "faint_alpha_and_color_encoding_unverified",
+      "severity": "review_required",
+      "value": "Frame5 has41688 native alpha1..8 residue pixels, visibly more than adjacent frames in raw black display. Uniform alpha<=8-cleaned light/dark contact was actually viewed and does not show an external fog/halo effect. Only alpha<=8 is cleared, raw PNG/RGB preserved; no sRGB/ICC verification claimed."
+    },
+    {
+      "id": "unity_atlas_runtime_unverified",
+      "severity": "review_required",
+      "value": "3x2 4080x2720 atlas with8px outer padding/16px gaps/no extrusion. Unity import/filtering/compression and custom:reveal@240ms runtime event remain not_started."
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 1,
+      "severity": "review_required",
+      "value": [
+        217,
+        22,
+        183,
+        35
+      ],
+      "files": [
+        "animations/classic-sanguo-zhugeliang/front3q/enter/source/frame-01-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas feather pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-sanguo-zhugeliang/front3q/enter/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-sanguo-zhugeliang/front3q/enter/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-sanguo-zhugeliang/front3q/enter/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-sanguo-zhugeliang/front3q/enter/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 5,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-sanguo-zhugeliang/front3q/enter/source/frame-05-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 6,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-sanguo-zhugeliang/front3q/enter/source/frame-06-v1.png"
+      ]
+    }
+  ],
+  "measurements": "qa/continuation-20261127/zhugeliang-enter-native-measurements.json",
+  "manualObservation": "qa/continuation-20261127/zhugeliang-enter-manual-observation.json",
+  "registration": "qa/continuation-20261127/zhugeliang-enter-registration.json",
+  "referenceList": "records/continuation-20261127/zhugeliang-enter-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/zhugeliang-enter-reference-list.md",
+  "contactSheet": "delivery/animations/classic-sanguo-zhugeliang/front3q/enter/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/classic-sanguo-zhugeliang/front3q/enter/previews/enter-light-512.gif",
+  "previews": [
+    "delivery/animations/classic-sanguo-zhugeliang/front3q/enter/previews/enter-light-512.gif",
+    "delivery/animations/classic-sanguo-zhugeliang/front3q/enter/previews/enter-light-128.gif",
+    "delivery/animations/classic-sanguo-zhugeliang/front3q/enter/previews/enter-dark-512.gif",
+    "delivery/animations/classic-sanguo-zhugeliang/front3q/enter/previews/enter-dark-128.gif",
+    "delivery/animations/classic-sanguo-zhugeliang/front3q/enter/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/classic-sanguo-zhugeliang/front3q/enter/previews/enter-light-512.gif",
+      "sha256": "6069a83d7dbd61d9ece19112d0f0842f6720c400e896aa0911ef58888d1b5d62",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-sanguo-zhugeliang/front3q/enter/previews/enter-light-128.gif",
+      "sha256": "9308747c38d47dd483e21527d3c2137f1b3fd12305e587fc9940b41d71f164e5",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-sanguo-zhugeliang/front3q/enter/previews/enter-dark-512.gif",
+      "sha256": "1dbfe3b09177988554feb5b3fce7c8c191d458a440414ab56de4cd3ba59d5ffd",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-sanguo-zhugeliang/front3q/enter/previews/enter-dark-128.gif",
+      "sha256": "e1e899fc2a6c321c48b5ca103902fec78d69c7be4ebd01e22a0439cc427e0f1e",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "technicalChecks": {
+    "sixDistinctNativeGenerations": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 7 套动作全部通过",
+    "evidence": "records/user-reviews/20261201/anim-classic-sanguo-zhugeliang-portrait-enter.json",
+    "evidenceSha256": "42abdc1382edb482e756180779445a0daba44935f2b207f6f094727239a79e78",
+    "observedAt": "2026-12-02T03:21:11.673153+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-sanguo-zhugeliang/front3q/enter/atlas.png",
+      "sha256": "697c56ccddb22fa48e2315e48058425f42d894b325a1e7ae3b1981ecd2a53b69"
+    },
+    "reviewedSequenceSha256": "22074316bdb644925935105499ca7876840f0b250702fcdc7cb0e50dbda6b489",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": null,
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "这 7 套动作全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "warningsRecordedBeforeUserApproval": true
+}
