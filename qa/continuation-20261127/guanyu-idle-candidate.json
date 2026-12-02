@@ -5,7 +5,7 @@
   "actionId": "idle",
   "recordedAt": "2026-12-02T01:33:28.121820+00:00",
   "animation": "delivery/animations/classic-sanguo-guanyu/front3q/idle/animation.json",
-  "animationSha256": "4fd1168f0667e4aa74fba1fead84675ed59acbde20579934473e5e550bff8e71",
+  "animationSha256": "eb42f2411319c1c77ca702dbe51595babcfbfedbf1d86127b299b44e6344698e",
   "sourceCount": 4,
   "frameCount": 4,
   "durationsMs": [
@@ -17,9 +17,9 @@
   "totalDurationMs": 1600,
   "events": [],
   "loop": true,
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "internalChecksOnly": true,
   "unityValidation": "not_started",
   "contactSheet": "delivery/animations/classic-sanguo-guanyu/front3q/idle/previews/contact-light-dark.png",
@@ -495,7 +495,11 @@
       ]
     }
   ],
-  "visualReview": "Static native contact and boot grid actually inspected. User whole-action original-speed approval pending; no GUI/browser or Unity verification performed.",
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "这 3 套关羽动作全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
   "sharedInventoryModified": false,
   "actionContractModified": false,
   "allGameArtComplete": false,
@@ -503,5 +507,22 @@
     "User complete-action original-speed approval",
     "Possible true AI pose corrections after review",
     "Unity import/runtime verification"
-  ]
+  ],
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 3 套关羽动作全部通过",
+    "evidence": "records/user-reviews/20261202/anim-classic-sanguo-guanyu-portrait-idle.json",
+    "evidenceSha256": "afa2d87829cf521a506c65364cdd97418c9011ff8566b6a078fa4b5add562085",
+    "observedAt": "2026-12-02T05:13:03.064641+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-sanguo-guanyu/front3q/idle/atlas.png",
+      "sha256": "aa7020b24bd68b68694fb9749b3e95a94dcba8568ba174537e3e690a8f598a45"
+    },
+    "reviewedSequenceSha256": "5ac1b277aeb222ab12b27b7f903179f8d874f1c5e4a59e85302dd4e8a4a0135f",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": "Static native contact and boot grid actually inspected. User whole-action original-speed approval pending; no GUI/browser or Unity verification performed.",
+  "warningsRecordedBeforeUserApproval": true
 }

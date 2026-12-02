@@ -3,7 +3,7 @@
   "actionId": "exit",
   "recordedAt": "2026-12-02T04:05:11.140415+00:00",
   "animation": "delivery/animations/classic-shuihu-linchong/front3q/exit/animation.json",
-  "animationSha256": "729b4b661f78a5581fa547c8bcc2b9244faf9872b0b47de6387e96e43367b2ee",
+  "animationSha256": "5297788a85f40b17e38d4d9cf420300874fc83e3c54dc7c8b6385dec64ed47b7",
   "sourceCount": 6,
   "frameCount": 6,
   "durationsMs": [
@@ -21,9 +21,9 @@
       "atMs": 400
     }
   ],
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "releaseReady": false,
   "releaseBlockerCount": 0,
@@ -261,5 +261,27 @@
   },
   "sharedInventoryModified": false,
   "actionContractModified": false,
-  "allGameArtComplete": false
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 2 套林冲动作全部通过",
+    "evidence": "records/user-reviews/20261202/anim-classic-shuihu-linchong-portrait-exit.json",
+    "evidenceSha256": "18e00919b0c5ed37e45560d60537be02c3680482b7355fa976db1e0d41a371d4",
+    "observedAt": "2026-12-02T05:51:41.064042+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-shuihu-linchong/front3q/exit/atlas.png",
+      "sha256": "22f681abab65804b0bc9fb775d41395e4d403e9f5abe8e5a96b48f2994e2954e"
+    },
+    "reviewedSequenceSha256": "f7e34820c4b9d3e68d3678850325da1786f5eefd6f083110af96244c4ebb0d0e",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": null,
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "这 2 套林冲动作全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "warningsRecordedBeforeUserApproval": true
 }

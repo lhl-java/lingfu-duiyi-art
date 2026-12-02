@@ -5,7 +5,7 @@
   "actionId": "enter",
   "recordedAt": "2026-12-01T02:36:30.541906+00:00",
   "animation": "delivery/animations/classic-sanguo-guanyu/front3q/enter/animation.json",
-  "animationSha256": "829d2b699808c162cbb23663336ac7c8c7c6c09ea1cf42e3803a42de89c94ffc",
+  "animationSha256": "d1ebb66032b836f26f73c3bdf61ca568d06e5234390cfe17a90f8d20080d9249",
   "sourceCount": 6,
   "frameCount": 6,
   "durationsMs": [
@@ -24,9 +24,9 @@
     }
   ],
   "loop": false,
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "internalChecksOnly": true,
   "unityValidation": "not_started",
   "contactSheet": "delivery/animations/classic-sanguo-guanyu/front3q/enter/previews/contact-light-dark.png",
@@ -866,7 +866,11 @@
       ]
     }
   ],
-  "visualReview": "Actually tools.view_image inspected accepted native/formal master, all-six native light/dark contact, native1:1 boot grid, and exported512/128 light/dark contacts. Original-speed user action review and Unity verification remain pending; no GUI/browser used.",
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "这 3 套关羽动作全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
   "sharedInventoryModified": false,
   "actionContractModified": false,
   "allGameArtComplete": false,
@@ -877,5 +881,22 @@
   ],
   "finalTechnicalVerification": "qa/continuation-20261127/guanyu-enter-final-verification.json",
   "postPackageVisualObservation": "qa/continuation-20261127/guanyu-enter-post-package-visual-observation.json",
-  "unityValidatedActions": 0
+  "unityValidatedActions": 0,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "这 3 套关羽动作全部通过",
+    "evidence": "records/user-reviews/20261202/anim-classic-sanguo-guanyu-portrait-enter.json",
+    "evidenceSha256": "7fdc750cb9a566c3c556f8ac40f64571e077780b208fe32ec4d24b3a8def5f88",
+    "observedAt": "2026-12-02T05:13:03.064641+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-sanguo-guanyu/front3q/enter/atlas.png",
+      "sha256": "9587cafbac23d2b6161dd8c46eb23d0ef0ed3ba540c4eb828e67ed7c7c947844"
+    },
+    "reviewedSequenceSha256": "b2e3fdbf8eedac2a87ee8b1a18676022e3921dc554d770a8592ffe4d09a87209",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": "Actually tools.view_image inspected accepted native/formal master, all-six native light/dark contact, native1:1 boot grid, and exported512/128 light/dark contacts. Original-speed user action review and Unity verification remain pending; no GUI/browser used.",
+  "warningsRecordedBeforeUserApproval": true
 }

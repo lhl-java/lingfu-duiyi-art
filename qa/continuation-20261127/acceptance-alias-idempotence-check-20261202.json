@@ -1,0 +1,22 @@
+{
+  "observedAtUTC": "2026-12-02T10:22:00.197177+00:00",
+  "command": "python scripts/normalize_accepted_action_metadata.py --snapshot records/continuation-20261127/acceptance-alias-idempotence-dryrun-20261202-v1",
+  "actualExitCode": 0,
+  "result": {
+    "existingHumanAcceptedActions": 54,
+    "canonicalActionsChecked": 52,
+    "legacyActionsPreservedWithoutChanges": [
+      "anim-hero-01-portrait-hurt",
+      "anim-hero-01-portrait-attack"
+    ],
+    "changedJSONRecords": 0,
+    "reboundActionManifests": 0,
+    "renderedFilesPinned": 890,
+    "newApprovals": 0,
+    "pixelsOrTimingChanged": false,
+    "forcePushUsed": false,
+    "gitIndexOrRefsModified": false,
+    "dryRun": true
+  },
+  "dryrunSnapshotDirectoryCreated": false
+}
