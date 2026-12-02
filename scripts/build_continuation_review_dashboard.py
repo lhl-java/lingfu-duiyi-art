@@ -23,7 +23,9 @@ contract = read('animations/action-contract.json')
 passed = {a['id'] for a in contract['actions'] if a.get('acceptanceStatus', '').startswith('passed_')}
 summary = read('qa/current-delivery-audit.json')['summary']
 groups = []
-for version, title in [(16, '林冲：普通攻击、退场'),
+for version, title in [(18, '武松攻击与退场、鲁智深出场'),
+                       (17, '林冲待机、武松出场、鲁智深待机与受击'),
+                       (16, '林冲：普通攻击、退场'),
                        (15, '林冲出场、武松待机与受击'),
                        (14, '张飞攻击与退场修正版、诸葛亮五套'),
                        (13, '关羽：普通攻击、退场'), (11, '张飞：出场、待机、受击'),

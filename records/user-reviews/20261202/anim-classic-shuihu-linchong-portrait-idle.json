@@ -1,0 +1,27 @@
+{
+  "schema": "lingfu-duiyi.human-complete-2d-action-review.v1",
+  "actionId": "anim-classic-shuihu-linchong-portrait-idle",
+  "entityId": "classic-shuihu-linchong",
+  "decision": "approved",
+  "reviewerType": "human_user",
+  "explicitUserConfirmation": true,
+  "source": "user_message_in_current_chat",
+  "userQuote": "这 4 套新动作全部通过",
+  "userQuestion": "请审核这 4 套新完整动作：E:/work/lingfu-duiyi-art/previews/continuation-20261127/action-overview-v17.html。林冲待机4帧1600ms、武松出场6帧560ms、鲁智深待机4帧1600ms／受击4帧400ms，均含明暗原速与128像素预览。是否全部通过，或哪些需改？本页不重复已通过的 v10／v11／v13／v15，也不含仍另审的 v16。逐帧实际参考绝对路径及用途见 E:/work/lingfu-duiyi-art/docs/actual-reference-inputs-20261127.md；Unity另验。",
+  "sourceQuestionCallId": "call_aaefa216763544a184261da630299be3",
+  "receivedUserReply": "records/user-reviews/20261202/received-four-new-actions-v17-reply.json",
+  "receivedUserReplySha256": "1c22d305d420c8b684e13f9957008df9f412f4b42998f5fc6fd3297ac956cf38",
+  "observedAt": "2026-12-02T05:51:43.559728+00:00",
+  "timestampEvidence": "recorded_observation_time_not_message_service_time",
+  "messageId": null,
+  "reviewedOverview": "records/continuation-20261127/action-overview-v17.json",
+  "reviewedOverviewSha256": "ff4fcd0930250446446f3fcd3fca9527dd2a2f0300c9437187167b4c2a1c9703",
+  "reviewedManifestArchive": "records/user-reviews/20261202/action-manifests/anim-classic-shuihu-linchong-portrait-idle-before-approval.json",
+  "reviewedManifestSha256": "0f41a0d9b3fd0bb4bd7b64ed541654eca1cd595755fae29202e38aff8401c4df",
+  "reviewedSequenceSha256": "10f3521710c6883eeb764188bc6b9a37be3b68ee6e0f56ad1d54008534be9738",
+  "candidate": {
+    "path": "delivery/animations/classic-shuihu-linchong/front3q/idle/atlas.png",
+    "sha256": "ea12b1b8d05013a1a0e820eea6afcb76a6fb27fe80ba952cfe0621d396ffb90c"
+  },
+  "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+}

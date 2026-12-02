@@ -1,0 +1,27 @@
+{
+  "schema": "lingfu-duiyi.human-complete-2d-action-review.v1",
+  "actionId": "anim-classic-shuihu-linchong-portrait-attack",
+  "entityId": "classic-shuihu-linchong",
+  "decision": "approved",
+  "reviewerType": "human_user",
+  "explicitUserConfirmation": true,
+  "source": "user_message_in_current_chat",
+  "userQuote": "这 2 套林冲动作全部通过",
+  "userQuestion": "请审核林冲这 2 套新完整动作：E:/work/lingfu-duiyi-art/previews/continuation-20261127/action-overview-v16.html。普通攻击6帧640ms、退场6帧560ms；两套第5帧均已实际重绘修直枪杆，原版也有保留。有明暗原速、128像素和逐帧预览，是否全部通过，或哪些需改？本次不含 v15 的林冲出场、武松两套，也不包含 Unity。逐帧实际参考绝对路径与用途见 E:/work/lingfu-duiyi-art/docs/actual-reference-inputs-20261127.md。",
+  "sourceQuestionCallId": "call_8a09280d6b33462e8b7ccd3d2ba950b1",
+  "receivedUserReply": "records/user-reviews/20261202/received-two-linchong-actions-v16-reply.json",
+  "receivedUserReplySha256": "4e733a964e4cae5938d776b88ea5211a4e4729ff0634f702a27712b78ca2982c",
+  "observedAt": "2026-12-02T05:51:41.064042+00:00",
+  "timestampEvidence": "recorded_observation_time_not_message_service_time",
+  "messageId": null,
+  "reviewedOverview": "records/continuation-20261127/action-overview-v16.json",
+  "reviewedOverviewSha256": "238b84d4e36a9d109e6b45bffdfea016a7fc7a9ee2c2b7a2119160427916529e",
+  "reviewedManifestArchive": "records/user-reviews/20261202/action-manifests/anim-classic-shuihu-linchong-portrait-attack-before-approval.json",
+  "reviewedManifestSha256": "d5135f279426ee28a9418e25aa70f0a518dc80d4918f4f986a70b0cd3d5e36d2",
+  "reviewedSequenceSha256": "6bcaee448155cbd799a3af86b34fc6a43fe0b559ddcf3bf905840e4043545ce4",
+  "candidate": {
+    "path": "delivery/animations/classic-shuihu-linchong/front3q/attack/atlas.png",
+    "sha256": "3dc202ab35343d8894ec5732d30e60c0b7c529dfb6a8aa9d6e71245eda172508"
+  },
+  "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+}

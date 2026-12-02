@@ -8,12 +8,17 @@ parser.add_argument('--exclude-review-record', action='append', default=[],
     help='Keep earlier pending review snapshots separate; never accepts their actions.')
 parser.add_argument('--entity-id', action='append', default=[], help='Only these existing contract entities.')
 parser.add_argument('--action-id', action='append', default=[], help='Only these existing contract action names.')
+parser.add_argument('--contract-action-id', action='append', default=[],
+    help='Select these exact full contract action IDs; every requested package must be pending and present.')
 args=parser.parse_args()
 excluded={entry['id'] for name in args.exclude_review_record for entry in read(name)['actions']}
 entries=[entry for entry in discover_pending()['actions'] if entry['id'] not in excluded
     and (not args.entity_id or entry['entityId'] in args.entity_id)
-    and (not args.action_id or entry['actionId'] in args.action_id)];body=[]
+    and (not args.action_id or entry['actionId'] in args.action_id)
+    and (not args.contract_action_id or entry['id'] in args.contract_action_id)];body=[]
 assert entries
+if args.contract_action_id:
+    assert {entry['id'] for entry in entries} == set(args.contract_action_id), 'An exact requested action is not pending/present.'
 accepted_count = sum(action.get('acceptanceStatus', '').startswith('passed_')
     for action in read('animations/action-contract.json')['actions'])
 for entry in entries:
@@ -46,5 +51,6 @@ record=fresh_path('records/continuation-20261127/action-overview.json')
 write(record,dict(recordedAt=stamp(),page=rel(page),pageSha256=sha(page),actions=entries,count=len(entries),
     excludedEarlierReviewRecords=args.exclude_review_record, excludedEarlierPendingIds=sorted(excluded),
     includedEntityIds=args.entity_id, includedActionIds=args.action_id,
+    includedContractActionIds=args.contract_action_id,
     userReviewStatus='pending',scope='Only these complete character-motion packages, no board/UI/Unity acceptance.',allGameArtComplete=False))
 print({'page':rel(page),'record':rel(record),'completeCandidateActions':len(entries),'newAcceptances':0})
