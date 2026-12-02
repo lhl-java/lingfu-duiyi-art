@@ -1,0 +1,69 @@
+{
+  "entityId": "classic-sanguo-zhugeliang",
+  "actionId": "enter",
+  "recordedAt": "2026-12-02T02:31:04.250897+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/zhugeliang-enter-native-contact.png",
+    "qa/continuation-20261127/zhugeliang-enter-native-boot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    586,
+    1216
+  ],
+  "anchorTopLeft": [
+    631,
+    1261
+  ],
+  "sharedRootRegistration": "records/continuation-20261127/zhugeliang-registration-plan.json",
+  "sharedRootRegistrationSha256": "ca1a812396c3476e8e8bda985401afd19195897ba7c476e3b78989614099ec66",
+  "rootObservation": "Frozen own accepted ZhugeLiang shoe-only root; central robe hem is not ground. This group did not modify shared registration or idle/hurt. Root metadata never moves/fits artwork.",
+  "motionObservation": "Gather/downward gaze -> actual viewer-left lifted-shoe step -> both feet planted/open fan presentation -> empty left welcome palm reveal -> lowered-hand recovery -> composed ready. Anatomical right hand viewer-left holds exactly one complete blue-white feather fan throughout, opposite left hand viewer-right remains empty. Gentle fair face, short moustache/goatee, slate-blue folded scholar cap, pale-blue ivory gold/celadon robe and visible gold-rim shoes retained.",
+  "nativeMargin24pxPassingFrames": 5,
+  "nativeMargin24pxFailingFrames": [
+    1
+  ],
+  "minimumNativeVisibleMarginPx": 22,
+  "noActualClippingObserved": true,
+  "externalFXObservedInCleanedContact": false,
+  "warnings": [
+    {
+      "id": "whole_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Static native master, six-frame light/dark contact and native1:1 shoe grid were actually viewed. User original-speed whole-action review remains pending."
+    },
+    {
+      "id": "actual_step_side_and_amplitude_differs_from_prompt",
+      "severity": "review_required",
+      "frame": 2,
+      "value": "The actual drawing lifts viewer-left shoe and keeps viewer-right planted; prompt requested viewer-right about8px. Actual left sole proxy ends1178 vs master1216 (38px higher), fixed lower7px support x467.5 vs424.5 while rotated/lifted, right sole1216. Do not label exact requested step side/amplitude as passed. Hands/fan were not swapped; no source mirror/shift correction applied."
+    },
+    {
+      "id": "gather_cap_top_thin_margin",
+      "severity": "review_required",
+      "frame": 1,
+      "value": "Frame1 alpha>8bbox[217,22,1071,1219], top22px is2px below requested24px. Cap contour remains complete inside canvas, no alpha>8 external-edge contact. No claim of24px compliance for this frame, no padding-as-repair or successful-source regeneration."
+    },
+    {
+      "id": "fan_and_head_volume_continuity_review",
+      "severity": "review_required",
+      "value": "Fan moves from inward gather through broader presented surface/reveal to cheek-side recovery. The frame3 mouth opens slightly despite a general gentle smile request; original-speed fan/head/robe volume and expression continuity require human review."
+    },
+    {
+      "id": "faint_alpha_and_color_encoding_unverified",
+      "severity": "review_required",
+      "value": "Frame5 has41688 native alpha1..8 residue pixels, visibly more than adjacent frames in raw black display. Uniform alpha<=8-cleaned light/dark contact was actually viewed and does not show an external fog/halo effect. Only alpha<=8 is cleared, raw PNG/RGB preserved; no sRGB/ICC verification claimed."
+    },
+    {
+      "id": "unity_atlas_runtime_unverified",
+      "severity": "review_required",
+      "value": "3x2 4080x2720 atlas with8px outer padding/16px gaps/no extrusion. Unity import/filtering/compression and custom:reveal@240ms runtime event remain not_started."
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false
+}
