@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "entityId": "classic-shuihu-linchong",
+  "entityName": "林冲",
+  "actionId": "attack",
+  "frame": 5,
+  "phase": "retract",
+  "file": "animations/classic-shuihu-linchong/front3q/attack/source/frame-05-v2.png",
+  "sha256": "9b7fa359094004a9849a25904241f00cbf8f918a2b0d857c64fd7be061fd22e1",
+  "generatedAt": "2026-12-02T03:52:26.636260+00:00",
+  "timeEvidence": "Captured immediately in same functions.exec as builtin return",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityDisclosure": "Host-managed; undisclosed",
+  "prompt": "prompts/continuation-20261127/linchong-attack/native-frame-05-retract-v2-straight-spear.txt",
+  "promptSha256": "8a9ee961ada30b3f61a65a0d7b7a7fcb205f646ccfc49835b5af6179ef097d0a",
+  "actualPrompt": "Use case: precise-object-edit. ONE native1254x1254 RGBA full-body LinChong Daoist Q-version attack RETRACT frame. Image1 PRIMARY is the project user-approved LinChong native master: exact identity/costume/painted material/full ONE green-shaft silver spear. Image2 is the actual failed RETRACT frame to edit. Change ONLY its visibly bent spear shaft and lower gold finial position: make the full pole ONE RIGID STRAIGHT CONTINUOUS LINE from silver head through gold socket, anatomical RIGHT grip at viewer-left and all the way to the gold bottom finial. Continue the existing upper shaft angle downward toward viewer-right; the lower green pole must NOT bend back toward viewer-left, fork, curve, kink, split or shorten. Keep head and grip direction, place full lower finial safely inside canvas near lower trouser area if the straight pole naturally overlaps cloth. Preserve both hands, face, short moustache/goatee, cap/tails, robe/cape/belt/tassels, body scale, current two grounded boots and every other current pose detail exactly. Opposite anatomical LEFT hand viewer-right stays EMPTY. No camera or whole body change, translation, crop, fitting, mirror, scale or extra weapon. Full character and weapon with clean native transparency, no floor/shadow/FX/text/panels. Preserve source canvas1254square, no programmatic art. Single edited frame; every part complete and with comfortable margin.",
+  "submittedParameters": {
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\linchong-master-v1\\source.png",
+      "E:\\work\\lingfu-duiyi-art\\animations\\classic-shuihu-linchong\\front3q\\attack\\source\\frame-05-v1.png"
+    ]
+  },
+  "references": [
+    {
+      "path": "classic-expansion-20261129/linchong-master-v1/source.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\linchong-master-v1\\source.png",
+      "sha256": "98f34d62dc9a2a4eb331183e9ebaabc2f3a80d587f751382dc2f5f3f8b9aa6b4",
+      "role": "PRIMARY user-accepted native LinChong identity, costume, original straight complete green spear and painted Daoist Q-version style",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-02T03:51:31.933229+00:00",
+      "viewTool": "tools.view_image"
+    },
+    {
+      "path": "animations/classic-shuihu-linchong/front3q/attack/source/frame-05-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\classic-shuihu-linchong\\front3q\\attack\\source\\frame-05-v1.png",
+      "sha256": "3f45740c713c57e5f2d1640c7b6b87610a83af1443bf39aa056a5b502b5a865b",
+      "role": "EDIT TARGET actual failed attack retract frame05-v1: preserve pose and all body details, correct ONLY visibly bent lower spear into one straight continuous rigid pole",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-02T03:51:31.934256+00:00",
+      "viewTool": "tools.view_image"
+    }
+  ],
+  "referenceInputRecord": "records/continuation-20261127/linchong-attack-native-frame-05-v2-reference-inputs.json",
+  "generationPlan": "records/continuation-20261127/linchong-attack-runtime-plan-v2.json",
+  "generationPlanSha256": "1a277c8ff115ec6715ea5cda397a7e4092a72eed34ff3b7c9db45d328c397c99",
+  "sourceCaptureBirthPlan": "records/continuation-20261127/linchong-attack-native-plan.json",
+  "sourceCaptureBirthPlanSha256": "aec2b83330e3cc952014f6f3060180b4d19286b94349fbee189e2566ba6f0306",
+  "evidence": {
+    "receipt": "records/continuation-20261127/linchong-attack-native-frame-05-v2-imagegen-receipt.json",
+    "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a234cc-3c9c-7e93-80ed-c71dae99f760\\exec-5a9a69e9-22d8-499e-8f91-b41c6c2fdfc1.png",
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a234cc-3c9c-7e93-80ed-c71dae99f760 as C:\\Users\\luyua\\.codex\\generated_images\\01a234cc-3c9c-7e93-80ed-c71dae99f760\\exec-5a9a69e9-22d8-499e-8f91-b41c6c2fdfc1.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "toolReturnKeys": [
+      "image_url",
+      "output_hint"
+    ]
+  },
+  "nativeCanvas": [
+    1254,
+    1254
+  ],
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "format": "PNG",
+  "outputKind": "direct_ai_edited_original_keyframe",
+  "operation": "byte_identical_copy_of_native_returned_image",
+  "editTarget": {
+    "path": "animations/classic-shuihu-linchong/front3q/attack/source/frame-05-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\classic-shuihu-linchong\\front3q\\attack\\source\\frame-05-v1.png",
+    "sha256": "3f45740c713c57e5f2d1640c7b6b87610a83af1443bf39aa056a5b502b5a865b",
+    "role": "EDIT TARGET actual failed attack retract frame05-v1: preserve pose and all body details, correct ONLY visibly bent lower spear into one straight continuous rigid pole",
+    "actuallyViewedBeforeCall": true,
+    "actuallyAttached": true,
+    "viewedAt": "2026-12-02T03:51:31.934256+00:00",
+    "viewTool": "tools.view_image"
+  },
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "submittedPromptWhitespaceTrimmed": true,
+  "captureMetadataRepair": "PNG, receipt and generation were persisted in successful tool exec; call status write then failed duplicate status keyword. Corrected call status and exact whitespace-trimmed submitted prompt without any new image call."
+}
