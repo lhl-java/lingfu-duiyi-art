@@ -165,6 +165,13 @@ def main():
         if len(old_files) != len(manifest["files"]):
             raise ValueError("Prior publication manifest has duplicate file paths")
         files = {name: entry for name, entry in indexed.items() if name != MANIFEST}
+        historical_reference_docs = sorted(name for name in files
+            if any(name.startswith(prefix) for prefix in manifest.get('excludedPrefixes', [])))
+        manifest['historicallyTrackedReferenceDocuments'] = historical_reference_docs
+        manifest['historicalReferenceDocumentPolicy'] = (
+            'Listed pre-existing text/metadata/license mirrors are retained with original history. '
+            'Excluded prefixes prevent importing upstream clones; no upstream .git directory or new clone is included. '
+            'The explicit files array remains the authoritative exact snapshot.')
         added = sorted(set(files) - set(old_files))
         removed = sorted(set(old_files) - set(files))
         modified = sorted(name for name in set(files) & set(old_files)
@@ -187,13 +194,31 @@ def main():
             repository = visibility['repository']
             if (repository['id'] != 1448143844
                 or repository['fullName'] != 'lhl-java/lingfu-duiyi-art'
-                or repository['url'] != manifest['repository']
+                or repository['url'] != 'https://github.com/lhl-java/lingfu-duiyi-art'
                 or repository['visibility'] != 'public'
                 or repository['private'] is not False
                 or visibility['source']['url'] != 'https://api.github.com/repos/lhl-java/lingfu-duiyi-art'
                 or visibility['userInstruction']['reply'] != '改为公开仓库，所有人可查看'):
                 raise ValueError('Staged repository visibility evidence does not match this project')
-            manifest.update(visibility='public', visibilityEvidence=visibility_name)
+            manifest.update(historicalPublicVisibilityEvidence=visibility_name)
+        publication_name = 'docs/PUBLICATION_STATUS.json'
+        if publication_name in indexed:
+            publication = read_json(publication_name)
+            if publication.get('migrationBackup'):
+                if (publication['repository'] != 'https://github.com/luyuan-cpp/lingfu-duiyi-art-backup'
+                    or publication['visibility'] != 'private'
+                    or publication['branch'] != 'migration/lingfu-art-20261203'):
+                    raise ValueError('Migration publication target differs from explicit authorization')
+                authorization = read_json(publication['visibilityEvidence'])
+                if (authorization['target'] != publication['repository']
+                    or authorization['visibility'] != 'private'
+                    or authorization.get('subsequentPublicPushAttempted') is not False):
+                    raise ValueError('Migration authorization does not match the indexed private target')
+                manifest.update(repository=publication['repository'], visibility='private',
+                    branch=publication['branch'], visibilityEvidence=publication['visibilityEvidence'],
+                    historicalPublicRepository='https://github.com/lhl-java/lingfu-duiyi-art')
+            else:
+                manifest.update(visibility='public', visibilityEvidence=visibility_name)
 
         inventory_name = "records/art-inventory.json"
         if inventory_name in indexed:
@@ -402,6 +427,12 @@ def main():
         if prior_bytes.endswith(b"\n"):
             text += "\n"
         content = text.replace("\n", ending).encode("utf-8")
+        if len(content) > 16 * 1024 * 1024:
+            # Preserve every entry and evidence link while keeping the metadata
+            # file within the existing single-blob transport ceiling.
+            text = json.dumps(manifest, ensure_ascii=False, separators=(',', ':')) + '\n'
+            assert json.loads(text) == manifest
+            content = text.replace('\n', ending).encode('utf-8')
     finally:
         blobs.close()
     destination = ROOT / MANIFEST

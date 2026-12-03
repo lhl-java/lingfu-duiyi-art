@@ -1,0 +1,62 @@
+{
+  "motionObservation": "Actually inspected the final native light/dark contact and1:1 boot grid after real separate redraws of01/02. Gather crouches, prepare/present raise empty LEFT hand to greet, reveal opens palm, collect/ready recover. RIGHT hand holds travel-bag strap; one bag/bedroll and one fully sheathed sword stay attached. Friendly young male, costume, camera and painted material maintained. The crouch to greeting rises quickly in80ms and requires original-speed review. No actual full-speed playback claim.",
+  "rootObservation": "Own root [630.5,1221]→[675.5,1266] unchanged. Selected left support x451/478.5/468.5/466.5/466/466.5, y1219/1222/1221/1222/1221/1222; right x753.5/787.5/800/795.5/805/796, y1206/1207/1205/1204/1204/1204. True frame02 repair reduced first-to-second right boot jump69.5 to34px, and corrected sole displacement from17/24px to1/5px versus master. Frame01 remains crouched with right support40px from master and27.5/34px1to2 support variations; explicitly pending visual review, no pixel alignment. Full silhouettes retained with no visible edge contact. Native top margins66/13/19/21/18/24px; thin top margins recorded.",
+  "warnings": [
+    {
+      "id": "gather_to_prepare_boot_variation_after_real_repairs",
+      "severity": "review_required",
+      "frame": 2,
+      "value": {
+        "leftSupportDifferencePx": 27.5,
+        "rightSupportDifferencePx": 34,
+        "previousRightJumpPx": 69.5
+      },
+      "note": "Both first two frames have actual second-image corrections. Residual support/stance change and quick crouch-to-greeting rise remain for original-speed human review. No shifting or warping applied."
+    },
+    {
+      "id": "gather_crouch_stance_differs_from_master",
+      "severity": "review_required",
+      "frame": 1,
+      "value": {
+        "rightSupportXDifferenceFromMaster": -40,
+        "leftSupportXDifferenceFromMaster": -16
+      },
+      "note": "First gather pose crouches and retains narrower support after one genuine corrective edit. Preserve exact native image and disclose remaining difference."
+    },
+    {
+      "id": "greeting_recovery_fabric_volume_requires_playback",
+      "severity": "review_required",
+      "note": "Actual native contacts inspected. Hair/scarf/bag volume, fast first80ms rise and collect/ready recovery need original-speed human review."
+    }
+  ],
+  "entityId": "collectible-f01-minion-06",
+  "actionId": "enter",
+  "recordedAt": "2026-12-03T10:16:01.447723+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/guiyanjianshi-enter-runtime-v3-native-contact.png",
+    "qa/continuation-20261127/guiyanjianshi-enter-runtime-v3-native-foot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    630.5,
+    1221
+  ],
+  "anchorTopLeft": [
+    675.5,
+    1266
+  ],
+  "sharedRootRegistration": "records/continuation-20261127/guiyanjianshi-registration-plan.json",
+  "sharedRootRegistrationSha256": "c9a0916400a9fb7e7febb7069a48c71b2abbde9bf9d09b96f0024725eadabbdd",
+  "originalSpeedPlaybackActuallyViewed": false,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "postPackageContactsActuallyViewed": true,
+  "postPackageViewTool": "tools.view_image",
+  "postPackageInspectedFiles": [
+    "delivery/animations/collectible-f01-minion-06/front3q/enter/previews/contact-light-dark.png",
+    "delivery/animations/collectible-f01-minion-06/front3q/enter/previews/contact-128-light-dark.png"
+  ]
+}

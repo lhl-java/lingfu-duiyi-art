@@ -92,7 +92,24 @@
   "format": "PNG",
   "outputKind": "direct_ai_drawn_original_keyframe",
   "operation": "byte_identical_copy_of_native_returned_image",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
-  "unityValidation": "not_started"
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "acceptance": "source_frame_for_user_accepted_2D_action_art",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261203/anim-classic-xiyou-sunwukong-portrait-hurt.json",
+    "evidenceSha256": "a3742cebe47722c03aab63232f39f45a6da68005950e8a69e1665b94f8a9fe6d",
+    "observedAt": "2026-12-03T10:06:34.272844+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/atlas.png",
+      "sha256": "e8d5ed4086e0895d30a5c78419d4ad7ae0350991c1d21d8f97032993fcc2e310"
+    },
+    "reviewedSequenceSha256": "281b11e4155ee4f95dbbfaebafbcab049d3642b0e38cf830841d83d03ad90d35",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

@@ -64,7 +64,24 @@
   "format": "PNG",
   "outputKind": "direct_ai_drawn_original_keyframe",
   "operation": "byte_identical_copy_of_native_returned_image",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
-  "unityValidation": "not_started"
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "acceptance": "source_frame_for_user_accepted_2D_action_art",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261203/anim-classic-xiyou-tangsanzang-portrait-enter.json",
+    "evidenceSha256": "7b8489047a474ab574978e8e8835cb98b97fa10365164ac2278d74833d8649ce",
+    "observedAt": "2026-12-03T10:06:38.468941+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-xiyou-tangsanzang/front3q/enter/atlas.png",
+      "sha256": "2681dad96eda3bfbb591657aec64d60cf42e14abfbc0f4584900b114c7fade3a"
+    },
+    "reviewedSequenceSha256": "4b761fb78163f7c8ef726b3ac60ff94c60b63bdc7b4e562c5162b0d3c8f2101c",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

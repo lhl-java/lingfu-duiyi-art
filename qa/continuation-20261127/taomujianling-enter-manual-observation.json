@@ -1,0 +1,51 @@
+{
+  "motionObservation": "实际查看六帧原生明暗联系表：桃枝在胸前聚拢、准备、向外呈现、笑脸亮相、收枝、展开就绪。每帧均为独立新绘，圆脸玉眼、卷云护手、长握柄桃花、桃木剑身、两枝桃花、玉饰红穗青丝带和双圆木足完整，木剑体保持刚性，无人类肢体或手持剑。",
+  "rootObservation": "实际查看1:1木足grid，六帧足底Y分别1209/1209、1209/1210、1213/1213、1209/1209、1210/1209、1208/1208，相对母图1208最多5px。左foot proxy462.5/462/461/457/456.5/453，右684/689/689.5/686/684.5/699；末帧支撑略展开（相对母图-11/+13px），未见巨大跳脚或离地。固定native根574.25/1208→pad619.25/1253，无对齐、缩放或脚底吸附。",
+  "warnings": [
+    {
+      "id": "original_speed_enter_requires_human_review",
+      "severity": "review_required",
+      "note": "六帧联系表已实际看，未通过GUI看560ms原速；80/80/80/120/100/100ms与reveal@240ms须用户审核。"
+    },
+    {
+      "id": "branch_blossom_ribbon_volume_and_ready_transition_review",
+      "severity": "review_required",
+      "note": "聚枝/展开时花叶遮挡与丝带红穗体积变化、collect→ready过渡需整段人审；静态未见裁切或漏肢。"
+    },
+    {
+      "id": "ready_frame_support_width_variation",
+      "severity": "review_required",
+      "note": "第6帧双木足proxy相对母图约-11/+13px，底Y一致；保留真实原生支撑变化，需原速审核稳定性，未做程序吸附。"
+    }
+  ],
+  "entityId": "collectible-f01-minion-05",
+  "actionId": "enter",
+  "recordedAt": "2026-12-03T09:49:12.377319+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/taomujianling-enter-native-contact.png",
+    "qa/continuation-20261127/taomujianling-enter-native-foot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    574.25,
+    1208
+  ],
+  "anchorTopLeft": [
+    619.25,
+    1253
+  ],
+  "sharedRootRegistration": "records/continuation-20261127/taomujianling-registration-plan.json",
+  "sharedRootRegistrationSha256": "44d53f87209a0ef58c14910afbc6685a2299a4d9d91b15bc7cc3d273667e1fb6",
+  "originalSpeedPlaybackActuallyViewed": false,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "postPackageContactsActuallyViewed": true,
+  "postPackageViewTool": "tools.view_image",
+  "postPackageInspectedFiles": [
+    "delivery/animations/collectible-f01-minion-05/front3q/enter/previews/contact-light-dark.png",
+    "delivery/animations/collectible-f01-minion-05/front3q/enter/previews/contact-128-light-dark.png"
+  ]
+}

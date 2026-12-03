@@ -1,0 +1,52 @@
+{
+  "motionObservation": "Actually viewed the native light/dark contact and 1:1 boot grid. Four distinct stills show rest, small shoulder/chest inhale, both-eyes blink and exhale with half-open eyes. Young male identity, one ivory travel bag, one back bedroll and one sheathed left-hip sword remain; right hand retains the bag strap and left stays empty. Scarf, ponytail and tassels move modestly. Full original-speed playback has not been viewed.",
+  "rootObservation": "Frozen own native root [630.5,1221] and padded [675.5,1266]. Left boot support x across frames 467/466.5/468/468, y1222/1221/1221/1222; right x795/794.5/795.5/781, y1204/1204/1203/1204. Fourth right boot contour changes about14.5px from third, explicitly left for original-speed review, no pixel alignment applied. Top margins20/17/24/31px; all hair and ribbons visibly complete with no alpha>8 edge contact.",
+  "warnings": [
+    {
+      "id": "right_boot_contour_change_frame04",
+      "severity": "review_required",
+      "frame": 4,
+      "value": {
+        "previousX": 795.5,
+        "currentX": 781,
+        "differencePx": -14.5
+      },
+      "note": "Native boot contour/angle changes in exhale. No whole-frame alignment or warp applied; review at original speed and128px."
+    },
+    {
+      "id": "idle_loop_and_fabric_volume_requires_playback",
+      "severity": "review_required",
+      "note": "Native contact inspected; loop4to1, inhale volume and scarf/tassel continuity require actual original-speed user review. Agent does not claim playback acceptance."
+    }
+  ],
+  "entityId": "collectible-f01-minion-06",
+  "actionId": "idle",
+  "recordedAt": "2026-12-03T09:34:15.782211+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/guiyanjianshi-idle-native-contact.png",
+    "qa/continuation-20261127/guiyanjianshi-idle-native-foot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    630.5,
+    1221
+  ],
+  "anchorTopLeft": [
+    675.5,
+    1266
+  ],
+  "sharedRootRegistration": "records/continuation-20261127/guiyanjianshi-registration-plan.json",
+  "sharedRootRegistrationSha256": "c9a0916400a9fb7e7febb7069a48c71b2abbde9bf9d09b96f0024725eadabbdd",
+  "originalSpeedPlaybackActuallyViewed": false,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "postPackageContactsActuallyViewed": true,
+  "postPackageViewTool": "tools.view_image",
+  "postPackageInspectedFiles": [
+    "delivery/animations/collectible-f01-minion-06/front3q/idle/previews/contact-light-dark.png",
+    "delivery/animations/collectible-f01-minion-06/front3q/idle/previews/contact-128-light-dark.png"
+  ]
+}

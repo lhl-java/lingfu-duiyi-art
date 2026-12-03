@@ -7,7 +7,7 @@
       "path": "animations/classic-shuihu-luzhishen/front3q/exit/source/frame-06-v1.png",
       "sha256": "80968c1ce3a10bccabc25d2afd4d326247477718e9bb461a9cbba8aa18e94021",
       "generationRecord": "animations/classic-shuihu-luzhishen/front3q/exit/source/frame-06-v1.png.generation.json",
-      "generationRecordSha256": "b4c88ec1e6d8716bb6bdb3562b181ab8a03a7de23674f50a4bb6f5998b538bc4",
+      "generationRecordSha256": "d4e570dd90f65ae76a66060f7ff0f7e480ab3e4d88ac821eb7517a58cd71469b",
       "nativePixelHash": "a32d319008a21647211dda2b8b507c087ff712021b44e957b53df38ac7e72e58",
       "phase": "settle",
       "measurement": {
@@ -74,8 +74,8 @@
       "alphaCleanupChangedPixelCount": 38772
     }
   ],
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "actualModel": null,
   "actualQuality": null,
@@ -88,5 +88,21 @@
     45,
     45
   ],
-  "sourceScale": 1
+  "sourceScale": 1,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261203/anim-classic-shuihu-luzhishen-portrait-exit.json",
+    "evidenceSha256": "1e7f415faa68ec6e3408300e33558d63c00e0fd8de44bba89f5f2f694b0a4382",
+    "observedAt": "2026-12-03T10:06:34.272844+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-shuihu-luzhishen/front3q/exit/atlas.png",
+      "sha256": "6c7d4622c62310ddfa9ace848d5ec993735d5f536f25273aedb0affc7931fdb7"
+    },
+    "reviewedSequenceSha256": "8a7e4a6f005f86ca5c950739a6175ec2e9c06677f908b56e9395edbcbafa8366",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

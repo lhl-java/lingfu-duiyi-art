@@ -86,8 +86,8 @@
     "tokenMinions": 12,
     "viewsPerEntity": 1,
     "actions": 456,
-    "completed": 57,
-    "accepted": 57,
+    "completed": 69,
+    "accepted": 69,
     "heroActions": 21,
     "tutorialEnemyActions": 30,
     "minionAndTokenActions": 360,
@@ -11839,8 +11839,8 @@
       "entityId": "collectible-f01-minion-05",
       "viewId": "portrait-front-three-quarter",
       "actionId": "idle",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "designSpecification": {
         "kind": "cycle",
         "targetDurationMs": 1600,
@@ -11848,11 +11848,20 @@
         "events": [],
         "motion": "直接绘制4个有区别的呼吸/眨眼关键姿势，形成前向闭合循环；头脸、法器及比例稳定，禁止整体静图平移代替动作"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 4,
+      "actualDurationMs": 1600,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        619.25,
+        1253
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "delivery/characters/collectible-f01-minion-05/master.png",
@@ -11888,22 +11897,31 @@
         "unityValidation": "not_started"
       },
       "generatedClip": null,
-      "outputDirectory": "delivery/animations/collectible-f01-minion-05/portrait/idle",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "outputDirectory": "delivery/animations/collectible-f01-minion-05/front3q/idle",
+      "rgbaSequence": [
+        "delivery/animations/collectible-f01-minion-05/front3q/idle/frames/frame-00.png",
+        "delivery/animations/collectible-f01-minion-05/front3q/idle/frames/frame-01.png",
+        "delivery/animations/collectible-f01-minion-05/front3q/idle/frames/frame-02.png",
+        "delivery/animations/collectible-f01-minion-05/front3q/idle/frames/frame-03.png"
+      ],
+      "atlas": "delivery/animations/collectible-f01-minion-05/front3q/idle/atlas.png",
+      "sliceMap": "delivery/animations/collectible-f01-minion-05/front3q/idle/atlas.json",
+      "playbackPreview": "delivery/animations/collectible-f01-minion-05/front3q/idle/previews/idle-light-512.gif",
+      "generationRecord": [
+        "animations/collectible-f01-minion-05/front3q/idle/source/frame-01-v1.png.generation.json",
+        "animations/collectible-f01-minion-05/front3q/idle/source/frame-02-v1.png.generation.json",
+        "animations/collectible-f01-minion-05/front3q/idle/source/frame-03-v1.png.generation.json",
+        "animations/collectible-f01-minion-05/front3q/idle/source/frame-04-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "桃木剑灵",
       "masterAssetId": "master-collectible-f01-minion-05",
-      "candidatePackage": {
+      "candidateProduction": "art_accepted",
+      "reviewedCandidatePackage": {
         "animation": "delivery/animations/collectible-f01-minion-05/front3q/idle/animation.json",
         "sha256": "ce02ce59f286c6fb7e7352b759a7812d52b8f61d32a5e67954447a10ff52c782",
         "qaRecord": "qa/continuation-20261127/taomujianling-idle-candidate.json",
@@ -11924,7 +11942,46 @@
         "completedActionCount": 0,
         "batchDate": "20261127"
       },
-      "candidateProduction": "packaged_pending_user_review"
+      "frameDurationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/taomujianling-idle-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "通过",
+        "evidence": "records/user-reviews/20261203/anim-collectible-f01-minion-05-portrait-idle.json",
+        "evidenceSha256": "54a73d66cc339363edf3249d01429c6b93c055c4d75844586b60a1092f5a152f",
+        "observedAt": "2026-12-03T10:06:34.272844+00:00",
+        "candidate": {
+          "path": "delivery/animations/collectible-f01-minion-05/front3q/idle/atlas.png",
+          "sha256": "011df3f5ec49da0f7b953eabed465df2fb3177b5bb7d7145218a1270f117d06a"
+        },
+        "reviewedSequenceSha256": "33cfdbba1c1e4fdf05c616192abd6f6ab1bb32144fe8924d17ff726a4f349920",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "acceptedPackage": {
+        "animation": "delivery/animations/collectible-f01-minion-05/front3q/idle/animation.json",
+        "sha256": "79ee8a6d2b223e63994c4f4b8afe60ddc7986980c30c83c5323e5ebc5cabc750",
+        "reviewedSequenceSha256": "33cfdbba1c1e4fdf05c616192abd6f6ab1bb32144fe8924d17ff726a4f349920",
+        "previews": [
+          "delivery/animations/collectible-f01-minion-05/front3q/idle/atlas.png",
+          "delivery/animations/collectible-f01-minion-05/front3q/idle/previews/contact-light-dark.png",
+          "delivery/animations/collectible-f01-minion-05/front3q/idle/previews/idle-light-512.gif",
+          "delivery/animations/collectible-f01-minion-05/front3q/idle/previews/idle-light-128.gif",
+          "delivery/animations/collectible-f01-minion-05/front3q/idle/previews/idle-dark-512.gif",
+          "delivery/animations/collectible-f01-minion-05/front3q/idle/previews/idle-dark-128.gif",
+          "delivery/animations/collectible-f01-minion-05/front3q/idle/previews/contact-128-light-dark.png",
+          "delivery/animations/collectible-f01-minion-05/front3q/idle/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-collectible-f01-minion-05-portrait-enter",
@@ -11999,7 +12056,31 @@
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "桃木剑灵",
-      "masterAssetId": "master-collectible-f01-minion-05"
+      "masterAssetId": "master-collectible-f01-minion-05",
+      "candidatePackage": {
+        "animation": "delivery/animations/collectible-f01-minion-05/front3q/enter/animation.json",
+        "sha256": "8c3c00b1cacbc47a8fc6cbdcc68f94700ab74eaea69252d3817257b29ff4f9cd",
+        "qaRecord": "qa/continuation-20261127/taomujianling-enter-candidate.json",
+        "frameCount": 6,
+        "durationsMs": [
+          80,
+          80,
+          80,
+          120,
+          100,
+          100
+        ],
+        "totalDurationMs": 560,
+        "loop": false,
+        "canvas": [
+          1344,
+          1344
+        ],
+        "userReviewStatus": "pending",
+        "completedActionCount": 0,
+        "batchDate": "20261127"
+      },
+      "candidateProduction": "packaged_pending_user_review"
     },
     {
       "id": "anim-collectible-f01-minion-05-portrait-attack",
@@ -12074,15 +12155,39 @@
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "桃木剑灵",
-      "masterAssetId": "master-collectible-f01-minion-05"
+      "masterAssetId": "master-collectible-f01-minion-05",
+      "candidatePackage": {
+        "animation": "delivery/animations/collectible-f01-minion-05/front3q/attack/animation.json",
+        "sha256": "95d982e0fc51f20d7d5f5a73b13a739dd79e014a964387b82f5e2e52c54ecbec",
+        "qaRecord": "qa/continuation-20261127/taomujianling-attack-runtime-v2-candidate.json",
+        "frameCount": 6,
+        "durationsMs": [
+          100,
+          140,
+          70,
+          90,
+          100,
+          140
+        ],
+        "totalDurationMs": 640,
+        "loop": false,
+        "canvas": [
+          1344,
+          1344
+        ],
+        "userReviewStatus": "pending",
+        "completedActionCount": 0,
+        "batchDate": "20261127"
+      },
+      "candidateProduction": "packaged_pending_user_review"
     },
     {
       "id": "anim-collectible-f01-minion-05-portrait-hurt",
       "entityId": "collectible-f01-minion-05",
       "viewId": "portrait-front-three-quarter",
       "actionId": "hurt",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "designSpecification": {
         "kind": "oneshot",
         "targetDurationMs": 400,
@@ -12095,11 +12200,20 @@
         ],
         "motion": "直接绘制4帧受击、后挫、缓和、恢复，不只闪烁整张卡图"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 4,
+      "actualDurationMs": 400,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        619.25,
+        1253
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "delivery/characters/collectible-f01-minion-05/master.png",
@@ -12135,21 +12249,70 @@
         "unityValidation": "not_started"
       },
       "generatedClip": null,
-      "outputDirectory": "delivery/animations/collectible-f01-minion-05/portrait/hurt",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "outputDirectory": "delivery/animations/collectible-f01-minion-05/front3q/hurt",
+      "rgbaSequence": [
+        "delivery/animations/collectible-f01-minion-05/front3q/hurt/frames/frame-00.png",
+        "delivery/animations/collectible-f01-minion-05/front3q/hurt/frames/frame-01.png",
+        "delivery/animations/collectible-f01-minion-05/front3q/hurt/frames/frame-02.png",
+        "delivery/animations/collectible-f01-minion-05/front3q/hurt/frames/frame-03.png"
+      ],
+      "atlas": "delivery/animations/collectible-f01-minion-05/front3q/hurt/atlas.png",
+      "sliceMap": "delivery/animations/collectible-f01-minion-05/front3q/hurt/atlas.json",
+      "playbackPreview": "delivery/animations/collectible-f01-minion-05/front3q/hurt/previews/hurt-light-512.gif",
+      "generationRecord": [
+        "animations/collectible-f01-minion-05/front3q/hurt/source/frame-01-v2.png.generation.json",
+        "animations/collectible-f01-minion-05/front3q/hurt/source/frame-02-v2.png.generation.json",
+        "animations/collectible-f01-minion-05/front3q/hurt/source/frame-03-v1.png.generation.json",
+        "animations/collectible-f01-minion-05/front3q/hurt/source/frame-04-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "桃木剑灵",
-      "masterAssetId": "master-collectible-f01-minion-05"
+      "masterAssetId": "master-collectible-f01-minion-05",
+      "frameDurationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/taomujianling-hurt-runtime-v2-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "通过",
+        "evidence": "records/user-reviews/20261203/anim-collectible-f01-minion-05-portrait-hurt.json",
+        "evidenceSha256": "b1c1495b8c1d16822c50d7a499aac090fdf159410ef0151dad853af752c9a361",
+        "observedAt": "2026-12-03T10:06:38.468941+00:00",
+        "candidate": {
+          "path": "delivery/animations/collectible-f01-minion-05/front3q/hurt/atlas.png",
+          "sha256": "bf8ba9517aee67912af4fb6a19426b2d6939dae8cc037a47afd71b7ca25dc05a"
+        },
+        "reviewedSequenceSha256": "9c45f09118757edac115a62d8152941551bd2345132ca8dba73a7eacb99a3f3f",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "candidateProduction": "art_accepted",
+      "acceptedPackage": {
+        "animation": "delivery/animations/collectible-f01-minion-05/front3q/hurt/animation.json",
+        "sha256": "371592ccbde6107cd7f6abc5b4296e1d2b87c0d9d97e932a08da9973540f44f7",
+        "reviewedSequenceSha256": "9c45f09118757edac115a62d8152941551bd2345132ca8dba73a7eacb99a3f3f",
+        "previews": [
+          "delivery/animations/collectible-f01-minion-05/front3q/hurt/atlas.png",
+          "delivery/animations/collectible-f01-minion-05/front3q/hurt/previews/contact-light-dark.png",
+          "delivery/animations/collectible-f01-minion-05/front3q/hurt/previews/hurt-light-512.gif",
+          "delivery/animations/collectible-f01-minion-05/front3q/hurt/previews/hurt-light-128.gif",
+          "delivery/animations/collectible-f01-minion-05/front3q/hurt/previews/hurt-dark-512.gif",
+          "delivery/animations/collectible-f01-minion-05/front3q/hurt/previews/hurt-dark-128.gif",
+          "delivery/animations/collectible-f01-minion-05/front3q/hurt/previews/contact-128-light-dark.png",
+          "delivery/animations/collectible-f01-minion-05/front3q/hurt/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-collectible-f01-minion-05-portrait-exit",
@@ -12231,8 +12394,8 @@
       "entityId": "collectible-f01-minion-06",
       "viewId": "portrait-front-three-quarter",
       "actionId": "idle",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "designSpecification": {
         "kind": "cycle",
         "targetDurationMs": 1600,
@@ -12240,11 +12403,20 @@
         "events": [],
         "motion": "直接绘制4个有区别的呼吸/眨眼关键姿势，形成前向闭合循环；头脸、法器及比例稳定，禁止整体静图平移代替动作"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 4,
+      "actualDurationMs": 1600,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        675.5,
+        1266
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "delivery/characters/collectible-f01-minion-06/master.png",
@@ -12280,21 +12452,70 @@
         "unityValidation": "not_started"
       },
       "generatedClip": null,
-      "outputDirectory": "delivery/animations/collectible-f01-minion-06/portrait/idle",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "outputDirectory": "delivery/animations/collectible-f01-minion-06/front3q/idle",
+      "rgbaSequence": [
+        "delivery/animations/collectible-f01-minion-06/front3q/idle/frames/frame-00.png",
+        "delivery/animations/collectible-f01-minion-06/front3q/idle/frames/frame-01.png",
+        "delivery/animations/collectible-f01-minion-06/front3q/idle/frames/frame-02.png",
+        "delivery/animations/collectible-f01-minion-06/front3q/idle/frames/frame-03.png"
+      ],
+      "atlas": "delivery/animations/collectible-f01-minion-06/front3q/idle/atlas.png",
+      "sliceMap": "delivery/animations/collectible-f01-minion-06/front3q/idle/atlas.json",
+      "playbackPreview": "delivery/animations/collectible-f01-minion-06/front3q/idle/previews/idle-light-512.gif",
+      "generationRecord": [
+        "animations/collectible-f01-minion-06/front3q/idle/source/frame-01-v1.png.generation.json",
+        "animations/collectible-f01-minion-06/front3q/idle/source/frame-02-v1.png.generation.json",
+        "animations/collectible-f01-minion-06/front3q/idle/source/frame-03-v1.png.generation.json",
+        "animations/collectible-f01-minion-06/front3q/idle/source/frame-04-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "归雁剑士",
-      "masterAssetId": "master-collectible-f01-minion-06"
+      "masterAssetId": "master-collectible-f01-minion-06",
+      "frameDurationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/guiyanjianshi-idle-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "通过",
+        "evidence": "records/user-reviews/20261203/anim-collectible-f01-minion-06-portrait-idle.json",
+        "evidenceSha256": "5dbfeb78263445726cfe8e3dad97b1ef90a400063d037c7fb251967b5098211c",
+        "observedAt": "2026-12-03T10:06:38.468941+00:00",
+        "candidate": {
+          "path": "delivery/animations/collectible-f01-minion-06/front3q/idle/atlas.png",
+          "sha256": "771c15a230d9ba9c4531ece68ebc9ccda79156b7d6ae0e8c968f741ae44e017b"
+        },
+        "reviewedSequenceSha256": "77848a797f6bbb9b2facc04ad0641b4ca3a28438753885391e5e79355b972840",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "candidateProduction": "art_accepted",
+      "acceptedPackage": {
+        "animation": "delivery/animations/collectible-f01-minion-06/front3q/idle/animation.json",
+        "sha256": "985ac2c7dcb4c846c320d8a08d5db2303c744448fd9a000f201f03211d78671b",
+        "reviewedSequenceSha256": "77848a797f6bbb9b2facc04ad0641b4ca3a28438753885391e5e79355b972840",
+        "previews": [
+          "delivery/animations/collectible-f01-minion-06/front3q/idle/atlas.png",
+          "delivery/animations/collectible-f01-minion-06/front3q/idle/previews/contact-light-dark.png",
+          "delivery/animations/collectible-f01-minion-06/front3q/idle/previews/idle-light-512.gif",
+          "delivery/animations/collectible-f01-minion-06/front3q/idle/previews/idle-light-128.gif",
+          "delivery/animations/collectible-f01-minion-06/front3q/idle/previews/idle-dark-512.gif",
+          "delivery/animations/collectible-f01-minion-06/front3q/idle/previews/idle-dark-128.gif",
+          "delivery/animations/collectible-f01-minion-06/front3q/idle/previews/contact-128-light-dark.png",
+          "delivery/animations/collectible-f01-minion-06/front3q/idle/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-collectible-f01-minion-06-portrait-enter",
@@ -12369,7 +12590,31 @@
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "归雁剑士",
-      "masterAssetId": "master-collectible-f01-minion-06"
+      "masterAssetId": "master-collectible-f01-minion-06",
+      "candidatePackage": {
+        "animation": "delivery/animations/collectible-f01-minion-06/front3q/enter/animation.json",
+        "sha256": "04630252331d9869beb6ea522c41ec48b76510fd5516a5d3d123965cf146b057",
+        "qaRecord": "qa/continuation-20261127/guiyanjianshi-enter-runtime-v3-candidate.json",
+        "frameCount": 6,
+        "durationsMs": [
+          80,
+          80,
+          80,
+          120,
+          100,
+          100
+        ],
+        "totalDurationMs": 560,
+        "loop": false,
+        "canvas": [
+          1344,
+          1344
+        ],
+        "userReviewStatus": "pending",
+        "completedActionCount": 0,
+        "batchDate": "20261127"
+      },
+      "candidateProduction": "packaged_pending_user_review"
     },
     {
       "id": "anim-collectible-f01-minion-06-portrait-attack",
@@ -12451,8 +12696,8 @@
       "entityId": "collectible-f01-minion-06",
       "viewId": "portrait-front-three-quarter",
       "actionId": "hurt",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "designSpecification": {
         "kind": "oneshot",
         "targetDurationMs": 400,
@@ -12465,11 +12710,20 @@
         ],
         "motion": "直接绘制4帧受击、后挫、缓和、恢复，不只闪烁整张卡图"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 4,
+      "actualDurationMs": 400,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        675.5,
+        1266
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "delivery/characters/collectible-f01-minion-06/master.png",
@@ -12505,21 +12759,70 @@
         "unityValidation": "not_started"
       },
       "generatedClip": null,
-      "outputDirectory": "delivery/animations/collectible-f01-minion-06/portrait/hurt",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "outputDirectory": "delivery/animations/collectible-f01-minion-06/front3q/hurt",
+      "rgbaSequence": [
+        "delivery/animations/collectible-f01-minion-06/front3q/hurt/frames/frame-00.png",
+        "delivery/animations/collectible-f01-minion-06/front3q/hurt/frames/frame-01.png",
+        "delivery/animations/collectible-f01-minion-06/front3q/hurt/frames/frame-02.png",
+        "delivery/animations/collectible-f01-minion-06/front3q/hurt/frames/frame-03.png"
+      ],
+      "atlas": "delivery/animations/collectible-f01-minion-06/front3q/hurt/atlas.png",
+      "sliceMap": "delivery/animations/collectible-f01-minion-06/front3q/hurt/atlas.json",
+      "playbackPreview": "delivery/animations/collectible-f01-minion-06/front3q/hurt/previews/hurt-light-512.gif",
+      "generationRecord": [
+        "animations/collectible-f01-minion-06/front3q/hurt/source/frame-01-v1.png.generation.json",
+        "animations/collectible-f01-minion-06/front3q/hurt/source/frame-02-v1.png.generation.json",
+        "animations/collectible-f01-minion-06/front3q/hurt/source/frame-03-v1.png.generation.json",
+        "animations/collectible-f01-minion-06/front3q/hurt/source/frame-04-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "归雁剑士",
-      "masterAssetId": "master-collectible-f01-minion-06"
+      "masterAssetId": "master-collectible-f01-minion-06",
+      "frameDurationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/guiyanjianshi-hurt-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "通过",
+        "evidence": "records/user-reviews/20261203/anim-collectible-f01-minion-06-portrait-hurt.json",
+        "evidenceSha256": "9a20f12d9aed243776b8604fc3ba5b044dd337572cb1b391a857fee27abde0e6",
+        "observedAt": "2026-12-03T10:06:38.468941+00:00",
+        "candidate": {
+          "path": "delivery/animations/collectible-f01-minion-06/front3q/hurt/atlas.png",
+          "sha256": "f89116801fba44c6f15436f62e0563d78732f496328c646944ce65baedbb49b8"
+        },
+        "reviewedSequenceSha256": "9075b49e59a132e0fecd955ecc9d34fdfa41510393c8dff8b4be5b531a57d1b2",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "candidateProduction": "art_accepted",
+      "acceptedPackage": {
+        "animation": "delivery/animations/collectible-f01-minion-06/front3q/hurt/animation.json",
+        "sha256": "e434f1f0a6050ce97e4f44562fa51fe1047871b9e6c76dbd1b0413fab97e0176",
+        "reviewedSequenceSha256": "9075b49e59a132e0fecd955ecc9d34fdfa41510393c8dff8b4be5b531a57d1b2",
+        "previews": [
+          "delivery/animations/collectible-f01-minion-06/front3q/hurt/atlas.png",
+          "delivery/animations/collectible-f01-minion-06/front3q/hurt/previews/contact-light-dark.png",
+          "delivery/animations/collectible-f01-minion-06/front3q/hurt/previews/hurt-light-512.gif",
+          "delivery/animations/collectible-f01-minion-06/front3q/hurt/previews/hurt-light-128.gif",
+          "delivery/animations/collectible-f01-minion-06/front3q/hurt/previews/hurt-dark-512.gif",
+          "delivery/animations/collectible-f01-minion-06/front3q/hurt/previews/hurt-dark-128.gif",
+          "delivery/animations/collectible-f01-minion-06/front3q/hurt/previews/contact-128-light-dark.png",
+          "delivery/animations/collectible-f01-minion-06/front3q/hurt/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-collectible-f01-minion-06-portrait-exit",
@@ -12664,7 +12967,29 @@
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "霜眉剑师",
-      "masterAssetId": "master-collectible-f01-minion-07"
+      "masterAssetId": "master-collectible-f01-minion-07",
+      "candidatePackage": {
+        "animation": "delivery/animations/collectible-f01-minion-07/front3q/idle/animation.json",
+        "sha256": "b8bc8fbd1afcff9332682b4d8da2632753ce50850ee5467f5f877ef147d6d398",
+        "qaRecord": "qa/continuation-20261127/shuangmeijianshi-idle-runtime-v2-candidate.json",
+        "frameCount": 4,
+        "durationsMs": [
+          500,
+          420,
+          180,
+          500
+        ],
+        "totalDurationMs": 1600,
+        "loop": true,
+        "canvas": [
+          1344,
+          1344
+        ],
+        "userReviewStatus": "pending",
+        "completedActionCount": 0,
+        "batchDate": "20261127"
+      },
+      "candidateProduction": "packaged_pending_user_review"
     },
     {
       "id": "anim-collectible-f01-minion-07-portrait-enter",
@@ -12889,7 +13214,29 @@
       "unityValidation": "not_started",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "entityName": "霜眉剑师",
-      "masterAssetId": "master-collectible-f01-minion-07"
+      "masterAssetId": "master-collectible-f01-minion-07",
+      "candidatePackage": {
+        "animation": "delivery/animations/collectible-f01-minion-07/front3q/hurt/animation.json",
+        "sha256": "7df66f9aff3456dcf7478be49f1fa7f39ad5be63d07bc1f2ddae86f8920374a4",
+        "qaRecord": "qa/continuation-20261127/shuangmeijianshi-hurt-runtime-v2-candidate.json",
+        "frameCount": 4,
+        "durationsMs": [
+          70,
+          90,
+          100,
+          140
+        ],
+        "totalDurationMs": 400,
+        "loop": false,
+        "canvas": [
+          1344,
+          1344
+        ],
+        "userReviewStatus": "pending",
+        "completedActionCount": 0,
+        "batchDate": "20261127"
+      },
+      "candidateProduction": "packaged_pending_user_review"
     },
     {
       "id": "anim-collectible-f01-minion-07-portrait-exit",
@@ -42280,8 +42627,8 @@
       "scopeGroupId": "classic-literature-01",
       "viewId": "portrait-front-three-quarter",
       "actionId": "exit",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "designSpecification": {
         "kind": "oneshot",
@@ -42295,11 +42642,20 @@
         ],
         "motion": "直接绘制6帧角色收势退场，与独立烟云配合；非整张静图缩小淡出"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 6,
+      "actualDurationMs": 560,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        685.5,
+        1269
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "classic-expansion-20261129/luzhishen-master-v1/master.png",
@@ -42361,20 +42717,33 @@
       "generatedClip": null,
       "outputDirectory": "delivery/animations/classic-shuihu-luzhishen/front3q/exit",
       "workingSourceDirectory": "animations/classic-shuihu-luzhishen/front3q/exit/source",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "rgbaSequence": [
+        "delivery/animations/classic-shuihu-luzhishen/front3q/exit/frames/frame-00.png",
+        "delivery/animations/classic-shuihu-luzhishen/front3q/exit/frames/frame-01.png",
+        "delivery/animations/classic-shuihu-luzhishen/front3q/exit/frames/frame-02.png",
+        "delivery/animations/classic-shuihu-luzhishen/front3q/exit/frames/frame-03.png",
+        "delivery/animations/classic-shuihu-luzhishen/front3q/exit/frames/frame-04.png",
+        "delivery/animations/classic-shuihu-luzhishen/front3q/exit/frames/frame-05.png"
+      ],
+      "atlas": "delivery/animations/classic-shuihu-luzhishen/front3q/exit/atlas.png",
+      "sliceMap": "delivery/animations/classic-shuihu-luzhishen/front3q/exit/atlas.json",
+      "playbackPreview": "delivery/animations/classic-shuihu-luzhishen/front3q/exit/previews/exit-light-512.gif",
+      "generationRecord": [
+        "animations/classic-shuihu-luzhishen/front3q/exit/source/frame-01-v1.png.generation.json",
+        "animations/classic-shuihu-luzhishen/front3q/exit/source/frame-02-v1.png.generation.json",
+        "animations/classic-shuihu-luzhishen/front3q/exit/source/frame-03-v1.png.generation.json",
+        "animations/classic-shuihu-luzhishen/front3q/exit/source/frame-04-v1.png.generation.json",
+        "animations/classic-shuihu-luzhishen/front3q/exit/source/frame-05-v1.png.generation.json",
+        "animations/classic-shuihu-luzhishen/front3q/exit/source/frame-06-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "actualReferenceInputRecord": null,
       "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master",
-      "candidatePackage": {
+      "candidateProduction": "art_accepted",
+      "reviewedCandidatePackage": {
         "animation": "delivery/animations/classic-shuihu-luzhishen/front3q/exit/animation.json",
         "sha256": "a36a90f650b85649899b8cd80fd69b569073f0facb10dd9cc42091642f3da461",
         "qaRecord": "qa/continuation-20261127/luzhishen-exit-candidate.json",
@@ -42397,7 +42766,48 @@
         "completedActionCount": 0,
         "batchDate": "20261127"
       },
-      "candidateProduction": "packaged_pending_user_review"
+      "frameDurationsMs": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        160
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/luzhishen-exit-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "通过",
+        "evidence": "records/user-reviews/20261203/anim-classic-shuihu-luzhishen-portrait-exit.json",
+        "evidenceSha256": "1e7f415faa68ec6e3408300e33558d63c00e0fd8de44bba89f5f2f694b0a4382",
+        "observedAt": "2026-12-03T10:06:34.272844+00:00",
+        "candidate": {
+          "path": "delivery/animations/classic-shuihu-luzhishen/front3q/exit/atlas.png",
+          "sha256": "6c7d4622c62310ddfa9ace848d5ec993735d5f536f25273aedb0affc7931fdb7"
+        },
+        "reviewedSequenceSha256": "8a7e4a6f005f86ca5c950739a6175ec2e9c06677f908b56e9395edbcbafa8366",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "acceptedPackage": {
+        "animation": "delivery/animations/classic-shuihu-luzhishen/front3q/exit/animation.json",
+        "sha256": "942cca247307a7e40f16ae490425ec9de821210865e26752ad19682aeac29330",
+        "reviewedSequenceSha256": "8a7e4a6f005f86ca5c950739a6175ec2e9c06677f908b56e9395edbcbafa8366",
+        "previews": [
+          "delivery/animations/classic-shuihu-luzhishen/front3q/exit/atlas.png",
+          "delivery/animations/classic-shuihu-luzhishen/front3q/exit/previews/contact-light-dark.png",
+          "delivery/animations/classic-shuihu-luzhishen/front3q/exit/previews/exit-light-512.gif",
+          "delivery/animations/classic-shuihu-luzhishen/front3q/exit/previews/exit-light-128.gif",
+          "delivery/animations/classic-shuihu-luzhishen/front3q/exit/previews/exit-dark-512.gif",
+          "delivery/animations/classic-shuihu-luzhishen/front3q/exit/previews/exit-dark-128.gif",
+          "delivery/animations/classic-shuihu-luzhishen/front3q/exit/previews/contact-128-light-dark.png",
+          "delivery/animations/classic-shuihu-luzhishen/front3q/exit/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-classic-xiyou-sunwukong-portrait-enter",
@@ -42406,8 +42816,8 @@
       "scopeGroupId": "classic-literature-01",
       "viewId": "portrait-front-three-quarter",
       "actionId": "enter",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "designSpecification": {
         "kind": "oneshot",
@@ -42421,11 +42831,20 @@
         ],
         "motion": "直接绘制蓄势、亮相、展法器和收势等关键姿势；召唤光效另交付"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 6,
+      "actualDurationMs": 560,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        682.0,
+        1241
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "classic-expansion-20261129/sunwukong-master-v1/master.png",
@@ -42484,22 +42903,35 @@
       },
       "masterAssetId": "master-classic-xiyou-sunwukong",
       "generatedClip": null,
-      "outputDirectory": "delivery/animations/classic-xiyou-sunwukong/front3q/enter",
+      "outputDirectory": "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3",
       "workingSourceDirectory": "animations/classic-xiyou-sunwukong/front3q/enter/source",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "rgbaSequence": [
+        "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/frames/frame-00.png",
+        "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/frames/frame-01.png",
+        "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/frames/frame-02.png",
+        "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/frames/frame-03.png",
+        "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/frames/frame-04.png",
+        "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/frames/frame-05.png"
+      ],
+      "atlas": "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/atlas.png",
+      "sliceMap": "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/atlas.json",
+      "playbackPreview": "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/previews/enter-light-512.gif",
+      "generationRecord": [
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-01-v1.png.generation.json",
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-02-v2.png.generation.json",
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-03-v1.png.generation.json",
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-04-v1.png.generation.json",
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-05-v1.png.generation.json",
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-06-v2.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "actualReferenceInputRecord": null,
       "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master",
-      "candidatePackage": {
+      "candidateProduction": "art_accepted",
+      "reviewedCandidatePackage": {
         "animation": "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/animation.json",
         "sha256": "29214f666ff473005f9807928838369ee03986f5a181939a91beb6b1cf68ed1c",
         "qaRecord": "qa/continuation-20261127/sunwukong-enter-runtime-v3-candidate.json",
@@ -42522,7 +42954,48 @@
         "completedActionCount": 0,
         "batchDate": "20261127"
       },
-      "candidateProduction": "packaged_pending_user_review"
+      "frameDurationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/sunwukong-enter-runtime-v3-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "通过",
+        "evidence": "records/user-reviews/20261203/anim-classic-xiyou-sunwukong-portrait-enter.json",
+        "evidenceSha256": "5575fdc23e46716127aafb4d2b78f682011443c6991a955a06978a8fe0115d57",
+        "observedAt": "2026-12-03T10:06:34.272844+00:00",
+        "candidate": {
+          "path": "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/atlas.png",
+          "sha256": "7af62cb02f2f725e5a3e5bc57c7d7256cea6172977de5d97eb711feecf161599"
+        },
+        "reviewedSequenceSha256": "98f75c4bdaee37a9eb6f3c46d3423e988fa08e51fcd5ccd2396ec3dbca8abe6d",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "acceptedPackage": {
+        "animation": "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/animation.json",
+        "sha256": "338abb0f28e0d497623cadedce90fbb8255e370eaedb12b91b543efa44a1f26f",
+        "reviewedSequenceSha256": "98f75c4bdaee37a9eb6f3c46d3423e988fa08e51fcd5ccd2396ec3dbca8abe6d",
+        "previews": [
+          "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/atlas.png",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/previews/contact-light-dark.png",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/previews/enter-light-512.gif",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/previews/enter-light-128.gif",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/previews/enter-dark-512.gif",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/previews/enter-dark-128.gif",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/previews/contact-128-light-dark.png",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-classic-xiyou-sunwukong-portrait-idle",
@@ -42706,8 +43179,8 @@
       "scopeGroupId": "classic-literature-01",
       "viewId": "portrait-front-three-quarter",
       "actionId": "attack",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "designSpecification": {
         "kind": "oneshot",
@@ -42721,11 +43194,20 @@
         ],
         "motion": "直接绘制6帧准备、蓄力、攻击发力、跟随、回收、归位，保持镜头和持械侧；飞行弹道另交付"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 6,
+      "actualDurationMs": 640,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        682.0,
+        1241
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "classic-expansion-20261129/sunwukong-master-v1/master.png",
@@ -42784,21 +43266,76 @@
       },
       "masterAssetId": "master-classic-xiyou-sunwukong",
       "generatedClip": null,
-      "outputDirectory": "delivery/animations/classic-xiyou-sunwukong/front3q/attack",
+      "outputDirectory": "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3",
       "workingSourceDirectory": "animations/classic-xiyou-sunwukong/front3q/attack/source",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "rgbaSequence": [
+        "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/frames/frame-00.png",
+        "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/frames/frame-01.png",
+        "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/frames/frame-02.png",
+        "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/frames/frame-03.png",
+        "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/frames/frame-04.png",
+        "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/frames/frame-05.png"
+      ],
+      "atlas": "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/atlas.png",
+      "sliceMap": "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/atlas.json",
+      "playbackPreview": "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/previews/attack-light-512.gif",
+      "generationRecord": [
+        "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-01-v2.png.generation.json",
+        "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-02-v1.png.generation.json",
+        "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-03-v1.png.generation.json",
+        "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-04-v1.png.generation.json",
+        "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-05-v1.png.generation.json",
+        "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-06-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "actualReferenceInputRecord": null,
-      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master",
+      "frameDurationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/sunwukong-attack-runtime-v3-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "通过",
+        "evidence": "records/user-reviews/20261203/anim-classic-xiyou-sunwukong-portrait-attack.json",
+        "evidenceSha256": "d794d04771f9d46a55c8374c3ef822277ce841c5776238c07fc71483c82d3b3b",
+        "observedAt": "2026-12-03T10:06:38.468941+00:00",
+        "candidate": {
+          "path": "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/atlas.png",
+          "sha256": "fec5953cc1144087e5131774a14166b889c2f983976c7e16b91b634c66533125"
+        },
+        "reviewedSequenceSha256": "2e50149f782bfd5310082f40e18dbeddef1556d8e324ff34930d1829af805504",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "candidateProduction": "art_accepted",
+      "acceptedPackage": {
+        "animation": "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/animation.json",
+        "sha256": "91daa9771c2008d4f638ef1c5643fe6e31d2158a4cbd89dfb786666dea2ef635",
+        "reviewedSequenceSha256": "2e50149f782bfd5310082f40e18dbeddef1556d8e324ff34930d1829af805504",
+        "previews": [
+          "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/atlas.png",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/previews/contact-light-dark.png",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/previews/attack-light-512.gif",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/previews/attack-light-128.gif",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/previews/attack-dark-512.gif",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/previews/attack-dark-128.gif",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/previews/contact-128-light-dark.png",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-classic-xiyou-sunwukong-portrait-hurt",
@@ -42807,8 +43344,8 @@
       "scopeGroupId": "classic-literature-01",
       "viewId": "portrait-front-three-quarter",
       "actionId": "hurt",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "designSpecification": {
         "kind": "oneshot",
@@ -42822,11 +43359,20 @@
         ],
         "motion": "直接绘制4帧受击、后挫、缓和、恢复，不只闪烁整张卡图"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 4,
+      "actualDurationMs": 400,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        682.0,
+        1241
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "classic-expansion-20261129/sunwukong-master-v1/master.png",
@@ -42887,20 +43433,29 @@
       "generatedClip": null,
       "outputDirectory": "delivery/animations/classic-xiyou-sunwukong/front3q/hurt",
       "workingSourceDirectory": "animations/classic-xiyou-sunwukong/front3q/hurt/source",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "rgbaSequence": [
+        "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/frames/frame-00.png",
+        "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/frames/frame-01.png",
+        "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/frames/frame-02.png",
+        "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/frames/frame-03.png"
+      ],
+      "atlas": "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/atlas.png",
+      "sliceMap": "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/atlas.json",
+      "playbackPreview": "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/previews/hurt-light-512.gif",
+      "generationRecord": [
+        "animations/classic-xiyou-sunwukong/front3q/hurt/source/frame-01-v2.png.generation.json",
+        "animations/classic-xiyou-sunwukong/front3q/hurt/source/frame-02-v1.png.generation.json",
+        "animations/classic-xiyou-sunwukong/front3q/hurt/source/frame-03-v1.png.generation.json",
+        "animations/classic-xiyou-sunwukong/front3q/hurt/source/frame-04-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "actualReferenceInputRecord": null,
       "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master",
-      "candidatePackage": {
+      "candidateProduction": "art_accepted",
+      "reviewedCandidatePackage": {
         "animation": "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/animation.json",
         "sha256": "ca3c689fe360dde3729e58465420c48f22fd34a64786da0de67a62ffbf44a880",
         "qaRecord": "qa/continuation-20261127/sunwukong-hurt-runtime-v2-candidate.json",
@@ -42921,7 +43476,46 @@
         "completedActionCount": 0,
         "batchDate": "20261127"
       },
-      "candidateProduction": "packaged_pending_user_review"
+      "frameDurationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/sunwukong-hurt-runtime-v2-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "通过",
+        "evidence": "records/user-reviews/20261203/anim-classic-xiyou-sunwukong-portrait-hurt.json",
+        "evidenceSha256": "a3742cebe47722c03aab63232f39f45a6da68005950e8a69e1665b94f8a9fe6d",
+        "observedAt": "2026-12-03T10:06:34.272844+00:00",
+        "candidate": {
+          "path": "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/atlas.png",
+          "sha256": "e8d5ed4086e0895d30a5c78419d4ad7ae0350991c1d21d8f97032993fcc2e310"
+        },
+        "reviewedSequenceSha256": "281b11e4155ee4f95dbbfaebafbcab049d3642b0e38cf830841d83d03ad90d35",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "acceptedPackage": {
+        "animation": "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/animation.json",
+        "sha256": "f4885a13451958ab9a85ac100dc03730d15856749214b5f6ecc82c59891893e5",
+        "reviewedSequenceSha256": "281b11e4155ee4f95dbbfaebafbcab049d3642b0e38cf830841d83d03ad90d35",
+        "previews": [
+          "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/atlas.png",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/previews/contact-light-dark.png",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/previews/hurt-light-512.gif",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/previews/hurt-light-128.gif",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/previews/hurt-dark-512.gif",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/previews/hurt-dark-128.gif",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/previews/contact-128-light-dark.png",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-classic-xiyou-sunwukong-portrait-exit",
@@ -42930,8 +43524,8 @@
       "scopeGroupId": "classic-literature-01",
       "viewId": "portrait-front-three-quarter",
       "actionId": "exit",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "designSpecification": {
         "kind": "oneshot",
@@ -42945,11 +43539,20 @@
         ],
         "motion": "直接绘制6帧角色收势退场，与独立烟云配合；非整张静图缩小淡出"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 6,
+      "actualDurationMs": 560,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        682.0,
+        1241
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "classic-expansion-20261129/sunwukong-master-v1/master.png",
@@ -43010,19 +43613,74 @@
       "generatedClip": null,
       "outputDirectory": "delivery/animations/classic-xiyou-sunwukong/front3q/exit",
       "workingSourceDirectory": "animations/classic-xiyou-sunwukong/front3q/exit/source",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "rgbaSequence": [
+        "delivery/animations/classic-xiyou-sunwukong/front3q/exit/frames/frame-00.png",
+        "delivery/animations/classic-xiyou-sunwukong/front3q/exit/frames/frame-01.png",
+        "delivery/animations/classic-xiyou-sunwukong/front3q/exit/frames/frame-02.png",
+        "delivery/animations/classic-xiyou-sunwukong/front3q/exit/frames/frame-03.png",
+        "delivery/animations/classic-xiyou-sunwukong/front3q/exit/frames/frame-04.png",
+        "delivery/animations/classic-xiyou-sunwukong/front3q/exit/frames/frame-05.png"
+      ],
+      "atlas": "delivery/animations/classic-xiyou-sunwukong/front3q/exit/atlas.png",
+      "sliceMap": "delivery/animations/classic-xiyou-sunwukong/front3q/exit/atlas.json",
+      "playbackPreview": "delivery/animations/classic-xiyou-sunwukong/front3q/exit/previews/exit-light-512.gif",
+      "generationRecord": [
+        "animations/classic-xiyou-sunwukong/front3q/exit/source/frame-01-v1.png.generation.json",
+        "animations/classic-xiyou-sunwukong/front3q/exit/source/frame-02-v1.png.generation.json",
+        "animations/classic-xiyou-sunwukong/front3q/exit/source/frame-03-v1.png.generation.json",
+        "animations/classic-xiyou-sunwukong/front3q/exit/source/frame-04-v1.png.generation.json",
+        "animations/classic-xiyou-sunwukong/front3q/exit/source/frame-05-v1.png.generation.json",
+        "animations/classic-xiyou-sunwukong/front3q/exit/source/frame-06-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "actualReferenceInputRecord": null,
-      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master",
+      "frameDurationsMs": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        160
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/sunwukong-exit-runtime-v2-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "通过",
+        "evidence": "records/user-reviews/20261203/anim-classic-xiyou-sunwukong-portrait-exit.json",
+        "evidenceSha256": "25edd976a24c05eeb8f46adb205eba4e86a9ef7e93b8a86f9971f7c494d185bd",
+        "observedAt": "2026-12-03T10:06:38.468941+00:00",
+        "candidate": {
+          "path": "delivery/animations/classic-xiyou-sunwukong/front3q/exit/atlas.png",
+          "sha256": "501c1912917312dec4ab703a6a380a0fa409f480612805596e81d66b625b4957"
+        },
+        "reviewedSequenceSha256": "ae0a3670df5c73d7127768c7e83e75881fd0bf736cd95370fc024ffc179b0cae",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "candidateProduction": "art_accepted",
+      "acceptedPackage": {
+        "animation": "delivery/animations/classic-xiyou-sunwukong/front3q/exit/animation.json",
+        "sha256": "448f766c7992ed38ee986e01f98c4dcd0aabf932357b15e36c0d353dfdc78127",
+        "reviewedSequenceSha256": "ae0a3670df5c73d7127768c7e83e75881fd0bf736cd95370fc024ffc179b0cae",
+        "previews": [
+          "delivery/animations/classic-xiyou-sunwukong/front3q/exit/atlas.png",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/exit/previews/contact-light-dark.png",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/exit/previews/exit-light-512.gif",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/exit/previews/exit-light-128.gif",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/exit/previews/exit-dark-512.gif",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/exit/previews/exit-dark-128.gif",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/exit/previews/contact-128-light-dark.png",
+          "delivery/animations/classic-xiyou-sunwukong/front3q/exit/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-classic-xiyou-zhubajie-portrait-enter",
@@ -43575,8 +44233,8 @@
       "scopeGroupId": "classic-literature-01",
       "viewId": "portrait-front-three-quarter",
       "actionId": "enter",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "designSpecification": {
         "kind": "oneshot",
@@ -43590,11 +44248,20 @@
         ],
         "motion": "直接绘制蓄势、亮相、展法器和收势等关键姿势；召唤光效另交付"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 6,
+      "actualDurationMs": 560,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        684.75,
+        1251
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
@@ -43655,19 +44322,74 @@
       "generatedClip": null,
       "outputDirectory": "delivery/animations/classic-xiyou-tangsanzang/front3q/enter",
       "workingSourceDirectory": "animations/classic-xiyou-tangsanzang/front3q/enter/source",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "rgbaSequence": [
+        "delivery/animations/classic-xiyou-tangsanzang/front3q/enter/frames/frame-00.png",
+        "delivery/animations/classic-xiyou-tangsanzang/front3q/enter/frames/frame-01.png",
+        "delivery/animations/classic-xiyou-tangsanzang/front3q/enter/frames/frame-02.png",
+        "delivery/animations/classic-xiyou-tangsanzang/front3q/enter/frames/frame-03.png",
+        "delivery/animations/classic-xiyou-tangsanzang/front3q/enter/frames/frame-04.png",
+        "delivery/animations/classic-xiyou-tangsanzang/front3q/enter/frames/frame-05.png"
+      ],
+      "atlas": "delivery/animations/classic-xiyou-tangsanzang/front3q/enter/atlas.png",
+      "sliceMap": "delivery/animations/classic-xiyou-tangsanzang/front3q/enter/atlas.json",
+      "playbackPreview": "delivery/animations/classic-xiyou-tangsanzang/front3q/enter/previews/enter-light-512.gif",
+      "generationRecord": [
+        "animations/classic-xiyou-tangsanzang/front3q/enter/source/frame-01-v1.png.generation.json",
+        "animations/classic-xiyou-tangsanzang/front3q/enter/source/frame-02-v1.png.generation.json",
+        "animations/classic-xiyou-tangsanzang/front3q/enter/source/frame-03-v1.png.generation.json",
+        "animations/classic-xiyou-tangsanzang/front3q/enter/source/frame-04-v1.png.generation.json",
+        "animations/classic-xiyou-tangsanzang/front3q/enter/source/frame-05-v1.png.generation.json",
+        "animations/classic-xiyou-tangsanzang/front3q/enter/source/frame-06-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "actualReferenceInputRecord": null,
-      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master",
+      "frameDurationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/tangsanzang-enter-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "通过",
+        "evidence": "records/user-reviews/20261203/anim-classic-xiyou-tangsanzang-portrait-enter.json",
+        "evidenceSha256": "7b8489047a474ab574978e8e8835cb98b97fa10365164ac2278d74833d8649ce",
+        "observedAt": "2026-12-03T10:06:38.468941+00:00",
+        "candidate": {
+          "path": "delivery/animations/classic-xiyou-tangsanzang/front3q/enter/atlas.png",
+          "sha256": "2681dad96eda3bfbb591657aec64d60cf42e14abfbc0f4584900b114c7fade3a"
+        },
+        "reviewedSequenceSha256": "4b761fb78163f7c8ef726b3ac60ff94c60b63bdc7b4e562c5162b0d3c8f2101c",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "candidateProduction": "art_accepted",
+      "acceptedPackage": {
+        "animation": "delivery/animations/classic-xiyou-tangsanzang/front3q/enter/animation.json",
+        "sha256": "d466492352fce23a6ed588c8c15c006242044e2348d1fffd9ae88f95fde61fee",
+        "reviewedSequenceSha256": "4b761fb78163f7c8ef726b3ac60ff94c60b63bdc7b4e562c5162b0d3c8f2101c",
+        "previews": [
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/enter/atlas.png",
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/enter/previews/contact-light-dark.png",
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/enter/previews/enter-light-512.gif",
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/enter/previews/enter-light-128.gif",
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/enter/previews/enter-dark-512.gif",
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/enter/previews/enter-dark-128.gif",
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/enter/previews/contact-128-light-dark.png",
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/enter/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-classic-xiyou-tangsanzang-portrait-idle",
@@ -43676,8 +44398,8 @@
       "scopeGroupId": "classic-literature-01",
       "viewId": "portrait-front-three-quarter",
       "actionId": "idle",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "designSpecification": {
         "kind": "cycle",
@@ -43686,11 +44408,20 @@
         "events": [],
         "motion": "直接绘制4个有区别的呼吸/眨眼关键姿势，形成前向闭合循环；头脸、法器及比例稳定，禁止整体静图平移代替动作"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 4,
+      "actualDurationMs": 1600,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        684.75,
+        1251
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
@@ -43751,20 +44482,29 @@
       "generatedClip": null,
       "outputDirectory": "delivery/animations/classic-xiyou-tangsanzang/front3q/idle",
       "workingSourceDirectory": "animations/classic-xiyou-tangsanzang/front3q/idle/source",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "rgbaSequence": [
+        "delivery/animations/classic-xiyou-tangsanzang/front3q/idle/frames/frame-00.png",
+        "delivery/animations/classic-xiyou-tangsanzang/front3q/idle/frames/frame-01.png",
+        "delivery/animations/classic-xiyou-tangsanzang/front3q/idle/frames/frame-02.png",
+        "delivery/animations/classic-xiyou-tangsanzang/front3q/idle/frames/frame-03.png"
+      ],
+      "atlas": "delivery/animations/classic-xiyou-tangsanzang/front3q/idle/atlas.png",
+      "sliceMap": "delivery/animations/classic-xiyou-tangsanzang/front3q/idle/atlas.json",
+      "playbackPreview": "delivery/animations/classic-xiyou-tangsanzang/front3q/idle/previews/idle-light-512.gif",
+      "generationRecord": [
+        "animations/classic-xiyou-tangsanzang/front3q/idle/source/frame-01-v1.png.generation.json",
+        "animations/classic-xiyou-tangsanzang/front3q/idle/source/frame-02-v1.png.generation.json",
+        "animations/classic-xiyou-tangsanzang/front3q/idle/source/frame-03-v1.png.generation.json",
+        "animations/classic-xiyou-tangsanzang/front3q/idle/source/frame-04-v2.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "actualReferenceInputRecord": null,
       "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master",
-      "candidatePackage": {
+      "candidateProduction": "art_accepted",
+      "reviewedCandidatePackage": {
         "animation": "delivery/animations/classic-xiyou-tangsanzang/front3q/idle/animation.json",
         "sha256": "47ae27ecc64ff5ee01e61c48764684eabb871d3198e2fff93d7bc1acc9d98a54",
         "qaRecord": "qa/continuation-20261127/tangsanzang-idle-candidate.json",
@@ -43785,7 +44525,46 @@
         "completedActionCount": 0,
         "batchDate": "20261127"
       },
-      "candidateProduction": "packaged_pending_user_review"
+      "frameDurationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/tangsanzang-idle-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "通过",
+        "evidence": "records/user-reviews/20261203/anim-classic-xiyou-tangsanzang-portrait-idle.json",
+        "evidenceSha256": "59ac5fcd0caa9ea0c907f30c179b4c8d9f4c4b2025c505bd72b6f418d87d56df",
+        "observedAt": "2026-12-03T10:06:34.272844+00:00",
+        "candidate": {
+          "path": "delivery/animations/classic-xiyou-tangsanzang/front3q/idle/atlas.png",
+          "sha256": "d3e3a98e77530b07f77fe5c3e9c013058d18ae1933ebe44332937aca2b8f9a81"
+        },
+        "reviewedSequenceSha256": "0e36ed94fb0e1350bde11df63c281243a34e06a8198b63060af8bd0e249feec3",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "acceptedPackage": {
+        "animation": "delivery/animations/classic-xiyou-tangsanzang/front3q/idle/animation.json",
+        "sha256": "8485f451e348f326f3203163f9c6aa2ab6957293bbe4fd98a5ed8545a651864b",
+        "reviewedSequenceSha256": "0e36ed94fb0e1350bde11df63c281243a34e06a8198b63060af8bd0e249feec3",
+        "previews": [
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/idle/atlas.png",
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/idle/previews/contact-light-dark.png",
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/idle/previews/idle-light-512.gif",
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/idle/previews/idle-light-128.gif",
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/idle/previews/idle-dark-512.gif",
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/idle/previews/idle-dark-128.gif",
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/idle/previews/contact-128-light-dark.png",
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/idle/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-classic-xiyou-tangsanzang-portrait-attack",
@@ -43886,7 +44665,31 @@
       ],
       "unityValidation": "not_started",
       "actualReferenceInputRecord": null,
-      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master",
+      "candidatePackage": {
+        "animation": "delivery/animations/classic-xiyou-tangsanzang/front3q/attack/animation.json",
+        "sha256": "2b5ddaef7f4213deb9d06b1c773d79965b9594675942ef8f1e73b7cabdcb6968",
+        "qaRecord": "qa/continuation-20261127/tangsanzang-attack-candidate.json",
+        "frameCount": 6,
+        "durationsMs": [
+          100,
+          140,
+          70,
+          90,
+          100,
+          140
+        ],
+        "totalDurationMs": 640,
+        "loop": false,
+        "canvas": [
+          1344,
+          1344
+        ],
+        "userReviewStatus": "pending",
+        "completedActionCount": 0,
+        "batchDate": "20261127"
+      },
+      "candidateProduction": "packaged_pending_user_review"
     },
     {
       "id": "anim-classic-xiyou-tangsanzang-portrait-hurt",
@@ -43895,8 +44698,8 @@
       "scopeGroupId": "classic-literature-01",
       "viewId": "portrait-front-three-quarter",
       "actionId": "hurt",
-      "status": "pending_direct_2d_keyframes",
-      "acceptanceStatus": "not_reviewed",
+      "status": "completed_2d_keyframe_art",
+      "acceptanceStatus": "passed_stage_2d_keyframe_art_review_pending_unity",
       "motionSource": "direct_ai_drawn_2d_keyframes",
       "designSpecification": {
         "kind": "oneshot",
@@ -43910,11 +44713,20 @@
         ],
         "motion": "直接绘制4帧受击、后挫、缓和、恢复，不只闪烁整张卡图"
       },
-      "actualFrames": null,
-      "actualDurationMs": null,
-      "actualSourceCanvas": null,
-      "actualOutputCanvas": null,
-      "actualAnchor": null,
+      "actualFrames": 4,
+      "actualDurationMs": 400,
+      "actualSourceCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "actualAnchor": [
+        684.75,
+        1251
+      ],
       "actualFps": null,
       "approvedMaster": {
         "file": "classic-expansion-20261129/tangsanzang-master-v1/master.png",
@@ -43975,20 +44787,29 @@
       "generatedClip": null,
       "outputDirectory": "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt",
       "workingSourceDirectory": "animations/classic-xiyou-tangsanzang/front3q/hurt/source",
-      "rgbaSequence": null,
-      "atlas": null,
-      "sliceMap": null,
-      "playbackPreview": null,
-      "generationRecord": null,
+      "rgbaSequence": [
+        "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/frames/frame-00.png",
+        "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/frames/frame-01.png",
+        "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/frames/frame-02.png",
+        "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/frames/frame-03.png"
+      ],
+      "atlas": "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/atlas.png",
+      "sliceMap": "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/atlas.json",
+      "playbackPreview": "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/previews/hurt-light-512.gif",
+      "generationRecord": [
+        "animations/classic-xiyou-tangsanzang/front3q/hurt/source/frame-01-v1.png.generation.json",
+        "animations/classic-xiyou-tangsanzang/front3q/hurt/source/frame-02-v1.png.generation.json",
+        "animations/classic-xiyou-tangsanzang/front3q/hurt/source/frame-03-v1.png.generation.json",
+        "animations/classic-xiyou-tangsanzang/front3q/hurt/source/frame-04-v1.png.generation.json"
+      ],
       "model": null,
       "quality": null,
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ],
+      "blockers": [],
       "unityValidation": "not_started",
       "actualReferenceInputRecord": null,
       "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master",
-      "candidatePackage": {
+      "candidateProduction": "art_accepted",
+      "reviewedCandidatePackage": {
         "animation": "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/animation.json",
         "sha256": "ec5d22f1a456c12582982b0d649436c931e2ca802b19af268b512ae290580bb0",
         "qaRecord": "qa/continuation-20261127/tangsanzang-hurt-candidate.json",
@@ -44009,7 +44830,46 @@
         "completedActionCount": 0,
         "batchDate": "20261127"
       },
-      "candidateProduction": "packaged_pending_user_review"
+      "frameDurationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "actualPresentation": "full_body_2d_keyframe_master",
+      "timingMode": "variable_integer_frame_durations",
+      "acceptanceRecord": "qa/continuation-20261127/tangsanzang-hurt-candidate.json",
+      "portraitDerivativeStatus": "not_generated",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "quote": "通过",
+        "evidence": "records/user-reviews/20261203/anim-classic-xiyou-tangsanzang-portrait-hurt.json",
+        "evidenceSha256": "d3dd7053e0b95765aefb3c18d22dc27faecec6e1b768483d0c55dd358d667de4",
+        "observedAt": "2026-12-03T10:06:34.272844+00:00",
+        "candidate": {
+          "path": "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/atlas.png",
+          "sha256": "4c5afa735b613548c5646d9b08a267837c17c43b295a3943019b19dbe3facb0f"
+        },
+        "reviewedSequenceSha256": "ce391e4dd608c2982c87fc701b9d3868512f77cc779a50468e9184427464d50b",
+        "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+      },
+      "acceptedPackage": {
+        "animation": "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/animation.json",
+        "sha256": "5155a8346d6390e70d5a59afe34082c53a89a09ae0b9b9e799c77441a56a82eb",
+        "reviewedSequenceSha256": "ce391e4dd608c2982c87fc701b9d3868512f77cc779a50468e9184427464d50b",
+        "previews": [
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/atlas.png",
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/previews/contact-light-dark.png",
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/previews/hurt-light-512.gif",
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/previews/hurt-light-128.gif",
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/previews/hurt-dark-512.gif",
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/previews/hurt-dark-128.gif",
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/previews/contact-128-light-dark.png",
+          "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/previews/index.html"
+        ]
+      }
     },
     {
       "id": "anim-classic-xiyou-tangsanzang-portrait-exit",
@@ -44110,10 +44970,34 @@
       ],
       "unityValidation": "not_started",
       "actualReferenceInputRecord": null,
-      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+      "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master",
+      "candidatePackage": {
+        "animation": "delivery/animations/classic-xiyou-tangsanzang/front3q/exit/animation.json",
+        "sha256": "1243330afd679904c234206288f915a94754d956c68ce912ea3f5f6eb623a756",
+        "qaRecord": "qa/continuation-20261127/tangsanzang-exit-candidate.json",
+        "frameCount": 6,
+        "durationsMs": [
+          80,
+          80,
+          80,
+          80,
+          80,
+          160
+        ],
+        "totalDurationMs": 560,
+        "loop": false,
+        "canvas": [
+          1344,
+          1344
+        ],
+        "userReviewStatus": "pending",
+        "completedActionCount": 0,
+        "batchDate": "20261127"
+      },
+      "candidateProduction": "packaged_pending_user_review"
     }
   ],
-  "updatedAt": "2026-12-03T08:41:56.136284+00:00",
+  "updatedAt": "2026-12-03T15:46:12.711952+00:00",
   "motionSource": "direct_ai_drawn_2d_keyframes",
   "videoRequired": false,
   "historicalVideoRoute": {
@@ -44219,7 +45103,7 @@
       "characterMastersRequired": 81,
       "characterMastersAccepted": 81,
       "requiredActions": 411,
-      "acceptedActions": 30,
+      "acceptedActions": 34,
       "characterMastersProduced": 81,
       "characterMastersPendingUserReview": 0
     },
@@ -44239,7 +45123,7 @@
       "characterMastersRequired": 9,
       "characterMastersAccepted": 9,
       "requiredActions": 45,
-      "acceptedActions": 27,
+      "acceptedActions": 35,
       "suggestedKeyframes": 234,
       "cardArtRowsIncluded": 0,
       "characterMastersProduced": 9,

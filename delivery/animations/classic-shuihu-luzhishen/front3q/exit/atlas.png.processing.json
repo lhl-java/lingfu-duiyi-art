@@ -28,9 +28,25 @@
       "sha256": "a448a79f0126f79c6f498a7181cbb69a557fbe14478b7f8a2c3d4ade99839379"
     }
   ],
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "actualModel": null,
-  "actualQuality": null
+  "actualQuality": null,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261203/anim-classic-shuihu-luzhishen-portrait-exit.json",
+    "evidenceSha256": "1e7f415faa68ec6e3408300e33558d63c00e0fd8de44bba89f5f2f694b0a4382",
+    "observedAt": "2026-12-03T10:06:34.272844+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-shuihu-luzhishen/front3q/exit/atlas.png",
+      "sha256": "6c7d4622c62310ddfa9ace848d5ec993735d5f536f25273aedb0affc7931fdb7"
+    },
+    "reviewedSequenceSha256": "8a7e4a6f005f86ca5c950739a6175ec2e9c06677f908b56e9395edbcbafa8366",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

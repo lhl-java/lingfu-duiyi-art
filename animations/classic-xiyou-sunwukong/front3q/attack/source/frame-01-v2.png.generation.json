@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "entityId": "classic-xiyou-sunwukong",
+  "entityName": "孙悟空",
+  "actionId": "attack",
+  "frame": 1,
+  "phase": "ready",
+  "file": "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-01-v2.png",
+  "sha256": "1f71d4d24c1a0f9c65af3e134d87cb6b1790ab0d7390402416cfd92e7769882e",
+  "generatedAt": "2026-12-03T09:24:50.226424+00:00",
+  "timeEvidence": "Captured immediately in same functions.exec as builtin return; service timestamp undisclosed.",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityDisclosure": "Host-managed; undisclosed.",
+  "prompt": "prompts/continuation-20261127/sunwukong-attack/native-frame-01-ready-boots-v2.txt",
+  "promptSha256": "4faf0afd54589a1b39498918dfd48cf02581a5055b39eb8a0aae9e825e1f32cc",
+  "actualPrompt": "Use case: precise-object-edit\nAsset type: ONE native1254x1254 RGBA independent full-body DaoistQ SunWuKong ATTACK READY frame1/6, 100ms at0ms.\nImage1 PRIMARY: the human-approved SunWuKong master for exact golden monkey identity, body scale, camera, full costume and grounded boot positions. Image2 EDIT TARGET: original attack-ready frame1. Keep its alert grin, swept fur, head/circlet, upper-body readiness, right-hand staff grip, empty left hand and complete tail. Change only pelvis/knee/ankle articulation and lower-leg stance to remove the excessive viewer-left boot spread. Original viewer-left support is nearx317/y1203 and must be anatomically redrawn inward nearx458/y1196; viewer-right support nearx817/y1187. Keep complete boots in correct perspective with original volume, naturally connected knees and ivory trousers. No wide lunge, stepping or thin stretched legs. This is a real targeted anatomical redraw, never translate, scale, warp or crop the existing whole image. The next windup frame has feet nearx435 and781, so ready must not have the current 117px left-shoe hop. Match primary grounded stance while preserving original ready upper-body action.\nIdentity lock: golden-furred MONKEY warrior with large round monkey ears, brown eyes, small fangs, swept gold hair and double-scroll gold forehead circlet without feathers. Red scarf, gold/jade shoulder armor, ivory cloud robe and puffed trousers, teal sash/jade buckle/red tassel, brown/gold boots. Anatomical RIGHT hand at viewer-left holds ONE complete straight thick red shaft Ruyi staff with ornate gold endcaps. Anatomical LEFT hand viewer-right stays EMPTY in original ready gesture. ONE attached golden furry curled tail on viewer-right, complete base and tip. Preserve soft painted DaoistQ materials, colors and front3q proportions. No human face, priest costume, new props, duplicate staff/tail, swapped hands or missing fur.\nTransparent1254square RGBA, unchanged body scale, full hair/staff tips/tail/boots with24px safe margins. No floor, shadow disc, wash, FX, text, watermark, grid, fade or checkerboard. Native root[637,1196] is frozen metadata only. Draw ONE complete new ready keyframe; do not copy another action, reverse it or program-align pixels.\n",
+  "submittedParameters": {
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\sunwukong-master-v1\\source.png",
+      "E:\\work\\lingfu-duiyi-art\\animations\\classic-xiyou-sunwukong\\front3q\\attack\\source\\frame-01-v1.png"
+    ]
+  },
+  "references": [
+    {
+      "path": "classic-expansion-20261129/sunwukong-master-v1/source.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\sunwukong-master-v1\\source.png",
+      "sha256": "7aae99891cb8922abda03de2c6b9876fdf7fd48d6f587e29a7870fe285d4f31a",
+      "role": "PRIMARY approved native SunWuKong monkey identity, DaoistQ style, scale, front3q and boot-only positions; complete red gold staff and attached golden tail.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-03T09:23:33.639543+00:00",
+      "viewTool": "tools.view_image",
+      "nativeSize": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-01-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\classic-xiyou-sunwukong\\front3q\\attack\\source\\frame-01-v1.png",
+      "sha256": "146ac5d9cdb82a36ac3b99e9e2630319ac388a47df0bbc6a395ef06c9e47f442",
+      "role": "SECONDARY EDIT TARGET original attack-ready frame1; preserve alert ready upper-body expression and staff gesture, redraw excessive viewer-left boot spread only.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-03T09:23:33.640606+00:00",
+      "viewTool": "tools.view_image",
+      "nativeSize": [
+        1254,
+        1254
+      ]
+    }
+  ],
+  "editTarget": {
+    "path": "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-01-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\classic-xiyou-sunwukong\\front3q\\attack\\source\\frame-01-v1.png",
+    "sha256": "146ac5d9cdb82a36ac3b99e9e2630319ac388a47df0bbc6a395ef06c9e47f442",
+    "role": "SECONDARY EDIT TARGET original attack-ready frame1; preserve alert ready upper-body expression and staff gesture, redraw excessive viewer-left boot spread only.",
+    "actuallyViewedBeforeCall": true,
+    "actuallyAttached": true,
+    "viewedAt": "2026-12-03T09:23:33.640606+00:00",
+    "viewTool": "tools.view_image",
+    "nativeSize": [
+      1254,
+      1254
+    ]
+  },
+  "referenceInputRecord": "records/continuation-20261127/sunwukong-attack-native-frame-01-v2-reference-inputs.json",
+  "generationPlan": "records/continuation-20261127/sunwukong-attack-runtime-plan-v3.json",
+  "generationPlanSha256": "902446432df728ba066100e4baf27898a125d4940eaaa37f47b9567c114e89cb",
+  "evidence": {
+    "receipt": "records/continuation-20261127/sunwukong-attack-native-frame-01-v2-imagegen-receipt.json",
+    "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a23b1e-0f90-7cd3-a809-301a4b36c6fc\\exec-a6fba7d6-ecf0-4b92-92dc-afe0b4f9872f.png",
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a23b1e-0f90-7cd3-a809-301a4b36c6fc as C:\\Users\\luyua\\.codex\\generated_images\\01a23b1e-0f90-7cd3-a809-301a4b36c6fc\\exec-a6fba7d6-ecf0-4b92-92dc-afe0b4f9872f.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "toolReturnKeys": [
+      "image_url",
+      "output_hint"
+    ],
+    "pngMetadataKeys": []
+  },
+  "nativeCanvas": [
+    1254,
+    1254
+  ],
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "format": "PNG",
+  "outputKind": "direct_ai_drawn_original_keyframe",
+  "operation": "byte_identical_copy_of_native_returned_image",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "acceptance": "source_frame_for_user_accepted_2D_action_art",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261203/anim-classic-xiyou-sunwukong-portrait-attack.json",
+    "evidenceSha256": "d794d04771f9d46a55c8374c3ef822277ce841c5776238c07fc71483c82d3b3b",
+    "observedAt": "2026-12-03T10:06:38.468941+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/atlas.png",
+      "sha256": "fec5953cc1144087e5131774a14166b889c2f983976c7e16b91b634c66533125"
+    },
+    "reviewedSequenceSha256": "2e50149f782bfd5310082f40e18dbeddef1556d8e324ff34930d1829af805504",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
+}

@@ -55,7 +55,7 @@
         "path": "animations/collectible-f01-minion-05/front3q/idle/source/frame-01-v1.png",
         "sha256": "afffec50495253062abd49ebba51a201aeb83cfdae30aa93e4527f8d07217ba5",
         "generationRecord": "animations/collectible-f01-minion-05/front3q/idle/source/frame-01-v1.png.generation.json",
-        "generationRecordSha256": "2484e5b0b4a99d994a0aaf570d5ee52fbfdd036979fa88e84e32fbb1f126adc1",
+        "generationRecordSha256": "37aee86621e7a129851d05d6b9a9c5f60791f1fcbc12f399d69a29edb73e9221",
         "nativePixelHash": "16030a0540db10f39204ca664905072b7845272951956767fb15b06b0e9b3e27",
         "phase": "rest",
         "measurement": {
@@ -166,7 +166,7 @@
         "path": "animations/collectible-f01-minion-05/front3q/idle/source/frame-02-v1.png",
         "sha256": "ca348dfb822221b5fc1549e0aec6a3a8c3fdf01c6862bef9bef7093f46453fe9",
         "generationRecord": "animations/collectible-f01-minion-05/front3q/idle/source/frame-02-v1.png.generation.json",
-        "generationRecordSha256": "61cb44bc4d10df881170c7ad04a9e6889f32d50474671541585a16d0e44402b7",
+        "generationRecordSha256": "c90cbefcbf5dcf4469663309cab3e36a3e5210e7a2ce605fe067d9fecbbbe1d8",
         "nativePixelHash": "065e9eeeb09b3d073a3c4aa13d3e4342b871118cf2e0fbc693035f86f0f5251e",
         "phase": "inhale",
         "measurement": {
@@ -277,7 +277,7 @@
         "path": "animations/collectible-f01-minion-05/front3q/idle/source/frame-03-v1.png",
         "sha256": "fb8aa08488b7adeb60a1604d9a57ddcd04398668ded046d39b838c7eb2c4ca84",
         "generationRecord": "animations/collectible-f01-minion-05/front3q/idle/source/frame-03-v1.png.generation.json",
-        "generationRecordSha256": "f3552ab39a71e0a20f937c13a44fec86467f085e5de74cf31cf97cf9b6a63f1a",
+        "generationRecordSha256": "200a8c906eb81d960f5948ece0278a3746ffd53f26a90c5427f1d23712c8a8d7",
         "nativePixelHash": "3cae9b6f1514390733f16e14cec39cd94f7948365dd7c5cfb24986e7bdc626f0",
         "phase": "blink",
         "measurement": {
@@ -388,7 +388,7 @@
         "path": "animations/collectible-f01-minion-05/front3q/idle/source/frame-04-v1.png",
         "sha256": "4d7d29433c4af755e9ea156cbc361a373e243f18cad7b6c74ae0dba5628d724b",
         "generationRecord": "animations/collectible-f01-minion-05/front3q/idle/source/frame-04-v1.png.generation.json",
-        "generationRecordSha256": "728e7dd2962461cceafbab4c1a11df96f92778b9e0dbc4491acc7dc131c0c1d7",
+        "generationRecordSha256": "b2bcead1f059aec9b9f2c872dc944e308b107464972f13a8ea7fb0c7a077dfb4",
         "nativePixelHash": "306605c961fe27631a07b737f134018ebe6f49097bc1a7853585439585d6bf49",
         "phase": "exhale",
         "measurement": {
@@ -492,9 +492,9 @@
   "referenceListMarkdown": "records/continuation-20261127/taomujianling-idle-reference-list.md",
   "actualModel": null,
   "actualQuality": null,
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted_2d_action_art_stage",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "warnings": [
     {
@@ -604,5 +604,22 @@
   "releaseBlockerCount": 0,
   "qaRecord": "qa/continuation-20261127/taomujianling-idle-candidate.json",
   "sharedRootRegistration": "records/continuation-20261127/taomujianling-registration-plan.json",
-  "sharedRootRegistrationSha256": "44d53f87209a0ef58c14910afbc6685a2299a4d9d91b15bc7cc3d273667e1fb6"
+  "sharedRootRegistrationSha256": "44d53f87209a0ef58c14910afbc6685a2299a4d9d91b15bc7cc3d273667e1fb6",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261203/anim-collectible-f01-minion-05-portrait-idle.json",
+    "evidenceSha256": "54a73d66cc339363edf3249d01429c6b93c055c4d75844586b60a1092f5a152f",
+    "observedAt": "2026-12-03T10:06:34.272844+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-05/front3q/idle/atlas.png",
+      "sha256": "011df3f5ec49da0f7b953eabed465df2fb3177b5bb7d7145218a1270f117d06a"
+    },
+    "reviewedSequenceSha256": "33cfdbba1c1e4fdf05c616192abd6f6ab1bb32144fe8924d17ff726a4f349920",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "acceptanceScope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity",
+  "warningsRecordedBeforeUserApproval": true
 }

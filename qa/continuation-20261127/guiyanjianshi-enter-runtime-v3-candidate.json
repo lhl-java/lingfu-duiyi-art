@@ -1,0 +1,258 @@
+{
+  "entityId": "collectible-f01-minion-06",
+  "actionId": "enter",
+  "recordedAt": "2026-12-03T10:16:05.076101+00:00",
+  "animation": "delivery/animations/collectible-f01-minion-06/front3q/enter/animation.json",
+  "animationSha256": "04630252331d9869beb6ea522c41ec48b76510fd5516a5d3d123965cf146b057",
+  "sourceCount": 6,
+  "frameCount": 6,
+  "durationsMs": [
+    80,
+    80,
+    80,
+    120,
+    100,
+    100
+  ],
+  "totalDurationMs": 560,
+  "events": [
+    {
+      "name": "custom:reveal",
+      "atMs": 240
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 0,
+  "warnings": [
+    {
+      "id": "gather_to_prepare_boot_variation_after_real_repairs",
+      "severity": "review_required",
+      "frame": 2,
+      "value": {
+        "leftSupportDifferencePx": 27.5,
+        "rightSupportDifferencePx": 34,
+        "previousRightJumpPx": 69.5
+      },
+      "note": "Both first two frames have actual second-image corrections. Residual support/stance change and quick crouch-to-greeting rise remain for original-speed human review. No shifting or warping applied."
+    },
+    {
+      "id": "gather_crouch_stance_differs_from_master",
+      "severity": "review_required",
+      "frame": 1,
+      "value": {
+        "rightSupportXDifferenceFromMaster": -40,
+        "leftSupportXDifferenceFromMaster": -16
+      },
+      "note": "First gather pose crouches and retains narrower support after one genuine corrective edit. Preserve exact native image and disclose remaining difference."
+    },
+    {
+      "id": "greeting_recovery_fabric_volume_requires_playback",
+      "severity": "review_required",
+      "note": "Actual native contacts inspected. Hair/scarf/bag volume, fast first80ms rise and collect/ready recovery need original-speed human review."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/enter/source/frame-01-v2.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 2,
+      "severity": "review_required",
+      "value": [
+        136,
+        13,
+        255,
+        32
+      ],
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/enter/source/frame-02-v2.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/enter/source/frame-02-v2.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 3,
+      "severity": "review_required",
+      "value": [
+        181,
+        19,
+        258,
+        33
+      ],
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/enter/source/frame-03-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/enter/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 4,
+      "severity": "review_required",
+      "value": [
+        175,
+        21,
+        245,
+        32
+      ],
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/enter/source/frame-04-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/enter/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 5,
+      "severity": "review_required",
+      "value": [
+        175,
+        18,
+        245,
+        33
+      ],
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/enter/source/frame-05-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 5,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/enter/source/frame-05-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 6,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/enter/source/frame-06-v1.png"
+      ]
+    }
+  ],
+  "measurements": "qa/continuation-20261127/guiyanjianshi-enter-runtime-v3-native-measurements.json",
+  "manualObservation": "qa/continuation-20261127/guiyanjianshi-enter-runtime-v3-manual-observation.json",
+  "registration": "qa/continuation-20261127/guiyanjianshi-enter-runtime-v3-registration.json",
+  "referenceList": "records/continuation-20261127/guiyanjianshi-enter-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/guiyanjianshi-enter-reference-list.md",
+  "contactSheet": "delivery/animations/collectible-f01-minion-06/front3q/enter/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/collectible-f01-minion-06/front3q/enter/previews/enter-light-512.gif",
+  "previews": [
+    "delivery/animations/collectible-f01-minion-06/front3q/enter/previews/enter-light-512.gif",
+    "delivery/animations/collectible-f01-minion-06/front3q/enter/previews/enter-light-128.gif",
+    "delivery/animations/collectible-f01-minion-06/front3q/enter/previews/enter-dark-512.gif",
+    "delivery/animations/collectible-f01-minion-06/front3q/enter/previews/enter-dark-128.gif",
+    "delivery/animations/collectible-f01-minion-06/front3q/enter/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/collectible-f01-minion-06/front3q/enter/previews/enter-light-512.gif",
+      "sha256": "2757d0da06daf847cb19102a2a63186abd7ecbd77f4e0fab1a74bc081f0d07e6",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-06/front3q/enter/previews/enter-light-128.gif",
+      "sha256": "7b8e9fa2fe8df180c913af690b3c75f6ab1fe6068bd16a0645e8b3b8ab8e2851",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-06/front3q/enter/previews/enter-dark-512.gif",
+      "sha256": "cd890b6b9b5395e79c35276cf33e8d48e14809fcafd9d436a6ea7004e9b85391",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-06/front3q/enter/previews/enter-dark-128.gif",
+      "sha256": "0c74da0d3ca26af2c7bcc14558279d445492616d7558b04c89e040c7027f1181",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "technicalChecks": {
+    "allNativeGenerationsDistinct": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false
+}

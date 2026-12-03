@@ -1,13 +1,13 @@
 # 制作进度与接续
 
-当前记录截点：2026-12-03T03:41:56-05:00（America/New_York）。唯一制作仓库：`E:/work/lingfu-duiyi-art`。
+当前记录截点：2026-12-03T10:46:12-05:00（America/New_York）。唯一制作仓库：`E:/work/lingfu-duiyi-art`。
 
-资源总表 496 行、772 个用途变体；已验收 433 行、657 个用途变体。卡图 121/121，母图 90/90，动作 57/456，特效 30/30，完整棋盘 0/6。UI 布局通过 248 状态，既有静态美术通过 181/248 状态；春节组合已通过 8/248 状态，其他状态另行验收。
+资源总表 496 行、772 个用途变体；已验收 433 行、657 个用途变体。卡图 121/121，母图 90/90，动作 69/456，特效 30/30，完整棋盘 0/6。UI 布局通过 248 状态，既有静态美术通过 181/248 状态；春节组合已通过 8/248 状态，其他状态另行验收。
 
-待审队列含 0 张母图、18 个静态UI状态、22 个动作记录、0 个FX记录、4 个棋盘记录及 9 个物件/肖像用途状态，保留候选和技术记录，等待用户视觉审核。实际 model/quality 未披露；sRGB/ICC 警告见 [当前详细状态](current-delivery-status.md)。禁止 Computer Use/CUA/sky 等 GUI 操作；自动技术检查不能记作用户 PASS。请审核这一批。
+待审队列含 0 张母图、18 个静态UI状态、23 个动作记录、0 个FX记录、4 个棋盘记录及 9 个物件/肖像用途状态，保留候选和技术记录，等待用户视觉审核。实际 model/quality 未披露；sRGB/ICC 警告见 [当前详细状态](current-delivery-status.md)。禁止 Computer Use/CUA/sky 等 GUI 操作；自动技术检查不能记作用户 PASS。请审核这一批。
 
 - 角色母图仍有 0 张未验收；透明半身肖像还有 9 个用途变体未验收。
-- 角色动作仍有 399 段未验收，按独立绘制关键姿势、固定画布、时序与实际速度播放合同推进。
+- 角色动作仍有 387 段未验收，按独立绘制关键姿势、固定画布、时序与实际速度播放合同推进。
 - 透明序列特效仍有 0 项未验收，其中 0 项已有待审记录；完整棋盘仍为 0/6，背景、桌面、前景及交互物件按层验收。
 - UI 仍有 67 个静态状态未验收，含专用场景、教学节点物件、牌包等依赖；候选不计完成。
 - Unity 工程装配、导入/压缩、Animator/Prefab、输入和业务联调、设备显示与运行验收均未完成。
@@ -15,7 +15,7 @@
 
 完整逐项缺口见 [未完成清单](../delivery/uncompleted-assets.json)、[角色母图覆盖](../records/character-master-coverage.json) 和 [456 动作清单](../records/character-actions.csv)。批次保存是继续制作的断点。
 
-用户已授权在 [public 成果仓库](https://github.com/lhl-java/lingfu-duiyi-art) 正常 commit/push 及补全 pull，保存当前在制和部分成果；整款美术、动作和 Unity 验收继续分别记录。实际 Git 结果见具体回执。
+用户已授权在 [private 成果仓库](https://github.com/luyuan-cpp/lingfu-duiyi-art-backup) 正常 commit/push 及补全 pull，保存当前在制和部分成果；整款美术、动作和 Unity 验收继续分别记录。实际 Git 结果见具体回执。
 
 [当前状态](current-delivery-status.md) · [总机器表](../records/art-inventory.json) · [文件审计](../qa/delivery-file-audit.json) · [总审计](../qa/current-delivery-audit.json) · [动作合同](action-production.md) · [来源及历史关联](image-reference-associations.md)。
 
@@ -28,8 +28,10 @@
 
 33族／81控件状态的既有图像保留，已准备春节语境下的明暗同族对照；当前已通过0/81状态，其余等待适配审核。这不是81次新绘画。[控件81状态对照](../previews/continuation-20261127/spring-control-states-v1/index.html)。
 
-[各批待审预览入口](../previews/continuation-20261127/review-dashboard-v8/index.html)。
+[各批待审预览入口](../previews/continuation-20261127/review-dashboard-v9/index.html)。
 
-完整动作包79套，已验收57套，未验收22套（其中2套存在明确返修阻塞）；另有377套尚无完整包。
+完整动作包92套，已验收69套，未验收23套（其中2套存在明确返修阻塞）；另有364套尚无完整包。
+
+用户已确认棋盘允许原生图层／图块按1:1拼装至1920×1080，允许透明留边且禁止放大像素。此前每层必须单张原生1920的制作门槛按此次新决定调整；旧检查历史保留。这项决定不授予棋盘画面通过，接缝、透明边、层序和玩法净空仍须实际检查并目验。[棋盘制作规格实际确认记录](../records/user-reviews/20261203/board-native-assembly-method-confirmed.json)。
 
 猪八戒旧母图验收历史保留；实查旧耙头十齿与九齿设定冲突，旧待机/受击暂需返修。实际九齿重绘候选另待静态复审，不是新增角色，也不自动通过动作。[九齿修正版及逐图参考](../classic-expansion-20261129/zhubajie-master-v2-nine-tines/preview.html)。

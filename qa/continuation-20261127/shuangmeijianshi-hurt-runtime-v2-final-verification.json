@@ -1,0 +1,99 @@
+{
+  "entityId": "collectible-f01-minion-07",
+  "actionId": "hurt",
+  "recordedAt": "2026-12-03T10:08:37.471233+00:00",
+  "technicalPixelProvenanceAndTimingChecksPassed": true,
+  "sourceCount": 4,
+  "nativeSourceSHA256": [
+    "587815aca87bb714ae8561a87026ea55ca448e07a4f3cf6f0d23a25ca1b761e6",
+    "89ea4247a04ed7797c56320c9b0591b00933202a961feaa14de3c0148865fbd3",
+    "dcade05f581be38386c5457774116112150d9f92f59dec34845248679fde5133",
+    "d0bf1cded636626f705465e8734ddacda1d8827e474f46bdfb22464d4a6bbb2e"
+  ],
+  "sharedFrozenRegistrationSHA256": "697edf6d78d33874024ddbfb4496f4b2123d17d2eaac7134bcfad92aa309f339",
+  "nativeInputsUnchanged": true,
+  "allPromptReferenceAndBirthPlanHashesVerified": true,
+  "uniformAlphaLE8And45PaddingPixelExact": true,
+  "atlasSlicesPixelExact": true,
+  "fourGIFsIntegerTimingVerified": true,
+  "eventAtCorrectFrameStart": true,
+  "allHTMLStaticLinksExist": true,
+  "native24pxMarginExceptions": [
+    {
+      "frame": 2,
+      "margins": [
+        187,
+        35,
+        163,
+        21
+      ],
+      "requestedMinimumPx": 24,
+      "visibleEdgeContact": false
+    }
+  ],
+  "originalSpeedPlaybackActuallyViewed": false,
+  "postPackageContactsActuallyViewed": true,
+  "warnings": [
+    {
+      "id": "pending_user_original_speed_hurt_review",
+      "severity": "review_required",
+      "note": "未GUI观看400ms整段，需用户512/128明暗原速审核受击强度、缓解与恢复衔接；0自授人审，Unity未验证。"
+    },
+    {
+      "id": "fur_robe_and_recoil_volume_requires_review",
+      "severity": "review_required",
+      "note": "impact衣摆/毛领横向展开与head/shoulder反应保留为真实动作，需原速确认体积连贯。"
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/hurt/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 2,
+      "severity": "review_required",
+      "value": [
+        187,
+        35,
+        163,
+        21
+      ],
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/hurt/source/frame-02-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/hurt/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/hurt/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/hurt/source/frame-04-v1.png"
+      ]
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false
+}

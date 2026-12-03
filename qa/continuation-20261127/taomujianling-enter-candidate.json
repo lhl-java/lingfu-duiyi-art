@@ -1,0 +1,277 @@
+{
+  "entityId": "collectible-f01-minion-05",
+  "actionId": "enter",
+  "recordedAt": "2026-12-03T09:49:24.169288+00:00",
+  "animation": "delivery/animations/collectible-f01-minion-05/front3q/enter/animation.json",
+  "animationSha256": "8c3c00b1cacbc47a8fc6cbdcc68f94700ab74eaea69252d3817257b29ff4f9cd",
+  "sourceCount": 6,
+  "frameCount": 6,
+  "durationsMs": [
+    80,
+    80,
+    80,
+    120,
+    100,
+    100
+  ],
+  "totalDurationMs": 560,
+  "events": [
+    {
+      "name": "custom:reveal",
+      "atMs": 240
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 0,
+  "warnings": [
+    {
+      "id": "original_speed_enter_requires_human_review",
+      "severity": "review_required",
+      "note": "六帧联系表已实际看，未通过GUI看560ms原速；80/80/80/120/100/100ms与reveal@240ms须用户审核。"
+    },
+    {
+      "id": "branch_blossom_ribbon_volume_and_ready_transition_review",
+      "severity": "review_required",
+      "note": "聚枝/展开时花叶遮挡与丝带红穗体积变化、collect→ready过渡需整段人审；静态未见裁切或漏肢。"
+    },
+    {
+      "id": "ready_frame_support_width_variation",
+      "severity": "review_required",
+      "note": "第6帧双木足proxy相对母图约-11/+13px，底Y一致；保留真实原生支撑变化，需原速审核稳定性，未做程序吸附。"
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 1,
+      "severity": "review_required",
+      "value": [
+        326,
+        21,
+        157,
+        45
+      ],
+      "files": [
+        "animations/collectible-f01-minion-05/front3q/enter/source/frame-01-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-05/front3q/enter/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 2,
+      "severity": "review_required",
+      "value": [
+        329,
+        19,
+        161,
+        44
+      ],
+      "files": [
+        "animations/collectible-f01-minion-05/front3q/enter/source/frame-02-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-05/front3q/enter/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 3,
+      "severity": "review_required",
+      "value": [
+        174,
+        18,
+        142,
+        41
+      ],
+      "files": [
+        "animations/collectible-f01-minion-05/front3q/enter/source/frame-03-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-05/front3q/enter/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 4,
+      "severity": "review_required",
+      "value": [
+        166,
+        20,
+        157,
+        45
+      ],
+      "files": [
+        "animations/collectible-f01-minion-05/front3q/enter/source/frame-04-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-05/front3q/enter/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 5,
+      "severity": "review_required",
+      "value": [
+        318,
+        15,
+        157,
+        44
+      ],
+      "files": [
+        "animations/collectible-f01-minion-05/front3q/enter/source/frame-05-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 5,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-05/front3q/enter/source/frame-05-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 6,
+      "severity": "review_required",
+      "value": [
+        201,
+        20,
+        163,
+        46
+      ],
+      "files": [
+        "animations/collectible-f01-minion-05/front3q/enter/source/frame-06-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 6,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-05/front3q/enter/source/frame-06-v1.png"
+      ]
+    }
+  ],
+  "measurements": "qa/continuation-20261127/taomujianling-enter-native-measurements.json",
+  "manualObservation": "qa/continuation-20261127/taomujianling-enter-manual-observation.json",
+  "registration": "qa/continuation-20261127/taomujianling-enter-registration.json",
+  "referenceList": "records/continuation-20261127/taomujianling-enter-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/taomujianling-enter-reference-list.md",
+  "contactSheet": "delivery/animations/collectible-f01-minion-05/front3q/enter/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/collectible-f01-minion-05/front3q/enter/previews/enter-light-512.gif",
+  "previews": [
+    "delivery/animations/collectible-f01-minion-05/front3q/enter/previews/enter-light-512.gif",
+    "delivery/animations/collectible-f01-minion-05/front3q/enter/previews/enter-light-128.gif",
+    "delivery/animations/collectible-f01-minion-05/front3q/enter/previews/enter-dark-512.gif",
+    "delivery/animations/collectible-f01-minion-05/front3q/enter/previews/enter-dark-128.gif",
+    "delivery/animations/collectible-f01-minion-05/front3q/enter/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/collectible-f01-minion-05/front3q/enter/previews/enter-light-512.gif",
+      "sha256": "5c6e9ed38726e87c7e20b59e140261b667440172046f609e65780965e156ce4b",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-05/front3q/enter/previews/enter-light-128.gif",
+      "sha256": "7461fc680b5d8ab988007cc5ead31dec1e7c2ee7b44a3ded4fc94ecd821a4b39",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-05/front3q/enter/previews/enter-dark-512.gif",
+      "sha256": "ca81e3e4c293925baeb1996f4aed820459349de4921393ab4e308c8c8264a3b2",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-05/front3q/enter/previews/enter-dark-128.gif",
+      "sha256": "95ea6c2401e92b4b9e94b903be34bd83e2f02e4b77a6cc7f77e83be28ec0d833",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "technicalChecks": {
+    "allNativeGenerationsDistinct": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false
+}

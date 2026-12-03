@@ -3,7 +3,7 @@
   "actionId": "exit",
   "recordedAt": "2026-12-02T11:08:50.943564+00:00",
   "animation": "delivery/animations/classic-shuihu-luzhishen/front3q/exit/animation.json",
-  "animationSha256": "a36a90f650b85649899b8cd80fd69b569073f0facb10dd9cc42091642f3da461",
+  "animationSha256": "942cca247307a7e40f16ae490425ec9de821210865e26752ad19682aeac29330",
   "sourceCount": 6,
   "frameCount": 6,
   "durationsMs": [
@@ -21,9 +21,9 @@
       "atMs": 400
     }
   ],
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "releaseReady": false,
   "releaseBlockerCount": 0,
@@ -209,5 +209,27 @@
   },
   "sharedInventoryModified": false,
   "actionContractModified": false,
-  "allGameArtComplete": false
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261203/anim-classic-shuihu-luzhishen-portrait-exit.json",
+    "evidenceSha256": "1e7f415faa68ec6e3408300e33558d63c00e0fd8de44bba89f5f2f694b0a4382",
+    "observedAt": "2026-12-03T10:06:34.272844+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-shuihu-luzhishen/front3q/exit/atlas.png",
+      "sha256": "6c7d4622c62310ddfa9ace848d5ec993735d5f536f25273aedb0affc7931fdb7"
+    },
+    "reviewedSequenceSha256": "8a7e4a6f005f86ca5c950739a6175ec2e9c06677f908b56e9395edbcbafa8366",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": null,
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "warningsRecordedBeforeUserApproval": true
 }

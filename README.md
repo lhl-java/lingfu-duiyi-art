@@ -1,12 +1,12 @@
 # 灵符对弈 · 独立美术制作
 
-**整款游戏美术尚未完成，Unity 尚未验证。** 当前记录截点：2026-12-03T03:41:56-05:00（America/New_York）。
+**整款游戏美术尚未完成，Unity 尚未验证。** 当前记录截点：2026-12-03T10:46:12-05:00（America/New_York）。
 
-唯一制作仓库：`E:/work/lingfu-duiyi-art`。当前分支 `main`；成果远端 [lhl-java/lingfu-duiyi-art](https://github.com/lhl-java/lingfu-duiyi-art)（public），`origin` 已配置为 `https://github.com/lhl-java/lingfu-duiyi-art.git`。用户已授权在本仓库正常 commit、push 及补全 pull；保存在制稿、部分验收成果和必要来源证据，与整款美术验收分别记录。发布范围见 [发布约定](docs/PUBLICATION_STATUS.json)，文件清单见 [PUBLICATION_MANIFEST.json](PUBLICATION_MANIFEST.json)。实际提交与 push 结果以具体保存回执为准。
+唯一制作仓库：`E:/work/lingfu-duiyi-art`。当前本地分支 `main`；本次获准的私有换机备份为 [luyuan-cpp/lingfu-duiyi-art-backup](https://github.com/luyuan-cpp/lingfu-duiyi-art-backup)，远端分支 `migration/lingfu-art-20261203`。本地专用远端为 `migration-private`，旧 `origin` 仍是历史公开库，后续迁移成果只推指定私有目标。完整接续与恢复步骤见 [换机交接](docs/PRIVATE-MIGRATION-20261203.md)；制作已暂停，上传及独立取回验证以具体迁移回执为准，不代表整款终版。
 
 正式名“灵符对弈”，英文 Talisman Duel，稳定标识 `lingfu-duiyi`。功能源码与参照客户端尚未核验，首发范围按已记录的原创双人构筑卡牌设计假设推进；见 [内容合同](config/content-scope.json)、[玩法研究](docs/gameplay-research.md) 与 [命名依据](docs/naming.md)。
 
-资源总表 496 行、772 个用途变体；已验收 433 行、657 个用途变体。卡图 121/121，母图 90/90，动作 57/456，特效 30/30，完整棋盘 0/6。UI 布局通过 248 状态，既有静态美术通过 181/248 状态；春节组合已通过 8/248 状态，其他状态另行验收。
+资源总表 496 行、772 个用途变体；已验收 433 行、657 个用途变体。卡图 121/121，母图 90/90，动作 69/456，特效 30/30，完整棋盘 0/6。UI 布局通过 248 状态，既有静态美术通过 181/248 状态；春节组合已通过 8/248 状态，其他状态另行验收。
 
 ## 当前批次候选
 
@@ -19,7 +19,7 @@
 
 本批使用宿主内置 `image_gen.imagegen`，实际 model/quality 未披露，逐图记录为未知/null。原生像素、透明补边和任何加工分别记录；角色母图不计为动作完成。
 
-角色动作待审记录：22 项；仅在实际文件和JSON引用存在时列入审核页，部分帧或静图不算整项完成。
+角色动作待审记录：23 项；仅在实际文件和JSON引用存在时列入审核页，部分帧或静图不算整项完成。
 
 特效待审记录：0 项；仅在实际文件和JSON引用存在时列入审核页，部分帧或静图不算整项完成。
 
@@ -33,14 +33,14 @@
 
 [全部批次审核索引](records/pending-review-index.json)
 
-[打开本批统一审核页](previews/continuation-20261127/index-v29.html)
+[打开本批统一审核页](previews/continuation-20261127/index-v30.html)
 
 请审核这一批。通过后再按用户确认更新视觉验收，具体返修点继续留在未完成清单。
 
 ## 接续与边界
 
 - 角色母图仍有 0 张未验收；透明半身肖像还有 9 个用途变体未验收。
-- 角色动作仍有 399 段未验收，按独立绘制关键姿势、固定画布、时序与实际速度播放合同推进。
+- 角色动作仍有 387 段未验收，按独立绘制关键姿势、固定画布、时序与实际速度播放合同推进。
 - 透明序列特效仍有 0 项未验收，其中 0 项已有待审记录；完整棋盘仍为 0/6，背景、桌面、前景及交互物件按层验收。
 - UI 仍有 67 个静态状态未验收，含专用场景、教学节点物件、牌包等依赖；候选不计完成。
 - Unity 工程装配、导入/压缩、Animator/Prefab、输入和业务联调、设备显示与运行验收均未完成。
@@ -167,8 +167,10 @@
 
 33族／81控件状态的既有图像保留，已准备春节语境下的明暗同族对照；当前已通过0/81状态，其余等待适配审核。这不是81次新绘画。[控件81状态对照](previews/continuation-20261127/spring-control-states-v1/index.html)。
 
-[各批待审预览入口](previews/continuation-20261127/review-dashboard-v8/index.html)。
+[各批待审预览入口](previews/continuation-20261127/review-dashboard-v9/index.html)。
 
-完整动作包79套，已验收57套，未验收22套（其中2套存在明确返修阻塞）；另有377套尚无完整包。
+完整动作包92套，已验收69套，未验收23套（其中2套存在明确返修阻塞）；另有364套尚无完整包。
+
+用户已确认棋盘允许原生图层／图块按1:1拼装至1920×1080，允许透明留边且禁止放大像素。此前每层必须单张原生1920的制作门槛按此次新决定调整；旧检查历史保留。这项决定不授予棋盘画面通过，接缝、透明边、层序和玩法净空仍须实际检查并目验。[棋盘制作规格实际确认记录](records/user-reviews/20261203/board-native-assembly-method-confirmed.json)。
 
 猪八戒旧母图验收历史保留；实查旧耙头十齿与九齿设定冲突，旧待机/受击暂需返修。实际九齿重绘候选另待静态复审，不是新增角色，也不自动通过动作。[九齿修正版及逐图参考](classic-expansion-20261129/zhubajie-master-v2-nine-tines/preview.html)。

@@ -60,7 +60,7 @@
         "path": "animations/classic-xiyou-tangsanzang/front3q/hurt/source/frame-01-v1.png",
         "sha256": "2f694c1d5f3c26b9bc6ef390cb5860906eae43a515eef2c83121ed04d18802d5",
         "generationRecord": "animations/classic-xiyou-tangsanzang/front3q/hurt/source/frame-01-v1.png.generation.json",
-        "generationRecordSha256": "12fdbdadbd06bb9f60c43d7b7e661e9a024016bfaef7321fdf3ed0419c0d24ad",
+        "generationRecordSha256": "5d6a28e5893edd5eb6a58b45ff6dbe2daf28d24ba06d680224ac59fea8c970e4",
         "nativePixelHash": "9171a777f3c4bf5908b881799e97237b123f7886540158eaf4bfd15313f389f0",
         "phase": "impact",
         "measurement": {
@@ -171,7 +171,7 @@
         "path": "animations/classic-xiyou-tangsanzang/front3q/hurt/source/frame-02-v1.png",
         "sha256": "0d3330dcfcbc5eb31d0a5f876e870b1c855b92f95340ca0d571f95d0761d4278",
         "generationRecord": "animations/classic-xiyou-tangsanzang/front3q/hurt/source/frame-02-v1.png.generation.json",
-        "generationRecordSha256": "c9768548838e89ef720f682767e228a3407913be306bf735a5d489b159cc6be0",
+        "generationRecordSha256": "133ed6208e3959aac579809cce2e2431c8658e6cdbd3df8e417663a33762a749",
         "nativePixelHash": "83403f17a4449eb4bab87d332ded8f400df7aa8aeb97278a8c4185972a2d6010",
         "phase": "recoil",
         "measurement": {
@@ -282,7 +282,7 @@
         "path": "animations/classic-xiyou-tangsanzang/front3q/hurt/source/frame-03-v1.png",
         "sha256": "eaac09f6336472d2258587a260347a2981b939f39b494940f39893b86f80040c",
         "generationRecord": "animations/classic-xiyou-tangsanzang/front3q/hurt/source/frame-03-v1.png.generation.json",
-        "generationRecordSha256": "0d0ba7a4ab5dbeed53e8b9c45110167bc2cd3373396982d665be16e3c65f4378",
+        "generationRecordSha256": "1d3fceffc7429bc860afd1d2d0c64c0fc9ab359b7e45c5ec6bc58af6fc4dc5d2",
         "nativePixelHash": "c06f0d56b40ec7496511999687559fb754cb87b0250083f5496ded1deb8921fb",
         "phase": "ease",
         "measurement": {
@@ -393,7 +393,7 @@
         "path": "animations/classic-xiyou-tangsanzang/front3q/hurt/source/frame-04-v1.png",
         "sha256": "e25cbfd99e0b0c6b9923e63f4747edebc9406a82919463e0876eeb9305ed2ebd",
         "generationRecord": "animations/classic-xiyou-tangsanzang/front3q/hurt/source/frame-04-v1.png.generation.json",
-        "generationRecordSha256": "394902324f8ee1d79466d837c0e07f1b7ee5834a8db4ad26ac862757c7303020",
+        "generationRecordSha256": "2d37ce97ef70ddf6b25b65ff501a75a578450044da840453f4edb35aa4802780",
         "nativePixelHash": "ec6eb41c3fb63a52adfdbf15f2a1335e88a20835ad4078679df44bf8c68e2e11",
         "phase": "recover",
         "measurement": {
@@ -497,9 +497,9 @@
   "referenceListMarkdown": "records/continuation-20261127/tangsanzang-hurt-reference-list.md",
   "actualModel": null,
   "actualQuality": null,
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted_2d_action_art_stage",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "warnings": [
     {
@@ -598,5 +598,22 @@
   "releaseBlockerCount": 0,
   "qaRecord": "qa/continuation-20261127/tangsanzang-hurt-candidate.json",
   "sharedRootRegistration": "records/continuation-20261127/tangsanzang-registration-plan.json",
-  "sharedRootRegistrationSha256": "e42305304ba82b7fe7100e6f9ffb659e784936789f42f233d9e6391980d6a4ad"
+  "sharedRootRegistrationSha256": "e42305304ba82b7fe7100e6f9ffb659e784936789f42f233d9e6391980d6a4ad",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261203/anim-classic-xiyou-tangsanzang-portrait-hurt.json",
+    "evidenceSha256": "d3dd7053e0b95765aefb3c18d22dc27faecec6e1b768483d0c55dd358d667de4",
+    "observedAt": "2026-12-03T10:06:34.272844+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/atlas.png",
+      "sha256": "4c5afa735b613548c5646d9b08a267837c17c43b295a3943019b19dbe3facb0f"
+    },
+    "reviewedSequenceSha256": "ce391e4dd608c2982c87fc701b9d3868512f77cc779a50468e9184427464d50b",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "acceptanceScope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity",
+  "warningsRecordedBeforeUserApproval": true
 }

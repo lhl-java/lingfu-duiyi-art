@@ -28,9 +28,25 @@
       "sha256": "d8e4fadaf9141b1e2815c12f6ab98016a675d7f417d4d4c03bea60c9d0d536d5"
     }
   ],
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "actualModel": null,
-  "actualQuality": null
+  "actualQuality": null,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261203/anim-classic-xiyou-sunwukong-portrait-enter.json",
+    "evidenceSha256": "5575fdc23e46716127aafb4d2b78f682011443c6991a955a06978a8fe0115d57",
+    "observedAt": "2026-12-03T10:06:34.272844+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/atlas.png",
+      "sha256": "7af62cb02f2f725e5a3e5bc57c7d7256cea6172977de5d97eb711feecf161599"
+    },
+    "reviewedSequenceSha256": "98f75c4bdaee37a9eb6f3c46d3423e988fa08e51fcd5ccd2396ec3dbca8abe6d",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

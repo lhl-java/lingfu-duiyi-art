@@ -64,7 +64,24 @@
   "format": "PNG",
   "outputKind": "direct_ai_drawn_original_keyframe",
   "operation": "byte_identical_copy_of_native_returned_image",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
-  "unityValidation": "not_started"
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "acceptance": "source_frame_for_user_accepted_2D_action_art",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261203/anim-collectible-f01-minion-05-portrait-idle.json",
+    "evidenceSha256": "54a73d66cc339363edf3249d01429c6b93c055c4d75844586b60a1092f5a152f",
+    "observedAt": "2026-12-03T10:06:34.272844+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-05/front3q/idle/atlas.png",
+      "sha256": "011df3f5ec49da0f7b953eabed465df2fb3177b5bb7d7145218a1270f117d06a"
+    },
+    "reviewedSequenceSha256": "33cfdbba1c1e4fdf05c616192abd6f6ab1bb32144fe8924d17ff726a4f349920",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

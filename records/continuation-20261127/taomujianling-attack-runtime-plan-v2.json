@@ -1,0 +1,151 @@
+{
+  "entityId": "collectible-f01-minion-05",
+  "entityName": "桃木剑灵",
+  "actionId": "attack",
+  "contractActionId": "anim-collectible-f01-minion-05-portrait-attack",
+  "recordedAt": "2026-12-02T11:00:32.090522+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "art/characters/collectible-f01-minion-05-master-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-05-master-v1.png",
+    "sha256": "05ea5acf7b832c48156c792b49df15f79c0cc385781f68cf21a1cea6d2d87e79"
+  },
+  "formalApprovedMaster": {
+    "path": "delivery/characters/collectible-f01-minion-05/master.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-f01-minion-05\\master.png",
+    "sha256": "e5e9b1733a0567bf73d568e6030eb9b5021f92011c698504381503d4c11953f6"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/taomujianling-registration-plan.json",
+  "sharedRootRegistrationSha256": "44d53f87209a0ef58c14910afbc6685a2299a4d9d91b15bc7cc3d273667e1fb6",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    574.25,
+    1208
+  ],
+  "anchorTopLeft": [
+    619.25,
+    1253
+  ],
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "ready",
+      "durationMs": 100,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/taomujianling-attack/native-frame-01-ready-registered-v2.txt",
+      "promptSha256": "e063f8ae53e81d5d601a65c2d698fde63553eac3e3b118b1d3d1f579a6ce0ef6",
+      "source": "animations/collectible-f01-minion-05/front3q/attack/source/frame-01-v2.png",
+      "referenceInputRecord": "records/continuation-20261127/taomujianling-attack-native-frame-01-v2-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "windup",
+      "durationMs": 140,
+      "startMs": 100,
+      "prompt": "prompts/continuation-20261127/taomujianling-attack/native-frame-02-windup-registered-v2.txt",
+      "promptSha256": "c3068be658da6fcff5df0f1613c6fd5028b98834d0e5ac737627ea3c0eb1758e",
+      "source": "animations/collectible-f01-minion-05/front3q/attack/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/taomujianling-attack-native-frame-02-v2-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "strike",
+      "durationMs": 70,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/taomujianling-attack/native-frame-03-strike-registered-v2.txt",
+      "promptSha256": "b0955632005b74ee91c8db31df5c7b43e5a596037de0a4e7eb9e91a05fd902f4",
+      "source": "animations/collectible-f01-minion-05/front3q/attack/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/taomujianling-attack-native-frame-03-v2-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "followthrough",
+      "durationMs": 90,
+      "startMs": 310,
+      "prompt": "prompts/continuation-20261127/taomujianling-attack/native-frame-04-followthrough-registered-v2.txt",
+      "promptSha256": "015e656a35676aea954eb6f2c560b2105645c70541261acf9a12df9a259b9ab1",
+      "source": "animations/collectible-f01-minion-05/front3q/attack/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/taomujianling-attack-native-frame-04-v2-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "retract",
+      "durationMs": 100,
+      "startMs": 400,
+      "prompt": "prompts/continuation-20261127/taomujianling-attack/native-frame-05-retract-registered-v2.txt",
+      "promptSha256": "de95d0b9ff47d315148b5186822dd083312d627555d46479f6f9774d1e20a4b1",
+      "source": "animations/collectible-f01-minion-05/front3q/attack/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/taomujianling-attack-native-frame-05-v2-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "recover",
+      "durationMs": 140,
+      "startMs": 500,
+      "prompt": "prompts/continuation-20261127/taomujianling-attack/native-frame-06-recover-registered-v2.txt",
+      "promptSha256": "af2c2734191747186a256daeae6062e7d165d22ec6404c014f3aa9bebe4e9735",
+      "source": "animations/collectible-f01-minion-05/front3q/attack/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/taomujianling-attack-native-frame-06-v2-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    100,
+    140,
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 640,
+  "loop": false,
+  "events": [
+    {
+      "name": "hit",
+      "atMs": 240
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "statusAtPlanCreation": "prompt_plan_only_no_generation_or_runtime_package",
+  "generationCallsAtPlanCreation": 0,
+  "actualImageInputsAtPlanCreation": [],
+  "recommendedReferenceImages": [
+    {
+      "path": "art/characters/collectible-f01-minion-05-master-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-05-master-v1.png",
+      "sha256": "05ea5acf7b832c48156c792b49df15f79c0cc385781f68cf21a1cea6d2d87e79",
+      "purpose": "Same human-approved identity and DaoistQ style; fresh actual view/attachment mandatory per call."
+    }
+  ],
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "sourceCaptureBirthPlan": "records/continuation-20261127/taomujianling-attack-native-plan.json",
+  "sourceCaptureBirthPlanSha256": "c3ff43a88d57f7cb1d19f7861aca29af93af0d2f04c3fcfad9c686eef7825492",
+  "captureHelper": "scripts/capture_taomujianling_registered.py",
+  "supersededSources": [
+    {
+      "path": "animations/collectible-f01-minion-05/front3q/attack/source/frame-01-v1.png",
+      "sha256": "5fc0e1674288df22e22855ec19457013a9ad6c7b8ac83affd6d583680096c511",
+      "generationRecord": "animations/collectible-f01-minion-05/front3q/attack/source/frame-01-v1.png.generation.json",
+      "reason": "Excessive whole-body lean and displaced left log foot; targeted second successful native AI redraw."
+    }
+  ],
+  "runtimeCandidateOnly": true,
+  "planReason": "Refine future native prompts with concrete stable two-log-foot support and phase-only branch/face motion; preserve original frozen birth plan and all existing images."
+}

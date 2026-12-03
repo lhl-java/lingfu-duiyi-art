@@ -60,7 +60,7 @@
         "path": "animations/classic-xiyou-sunwukong/front3q/hurt/source/frame-01-v2.png",
         "sha256": "a92df4707861bba37a963580c37ffb4449799e190b5575a6a2ad05a070627a75",
         "generationRecord": "animations/classic-xiyou-sunwukong/front3q/hurt/source/frame-01-v2.png.generation.json",
-        "generationRecordSha256": "f5c0cc785fa3e49ab094a37d039689271f96f063ce394bd471df91d6f0f34747",
+        "generationRecordSha256": "b0241eda21c73222a5dc1ab8478c8ede1abe4af7af6965085328c6d5eb70030d",
         "nativePixelHash": "c832a8ed0da341d48b63e20817481d988b26d9d553c5fb46b8abb8eb10ceb4a9",
         "phase": "impact",
         "measurement": {
@@ -171,7 +171,7 @@
         "path": "animations/classic-xiyou-sunwukong/front3q/hurt/source/frame-02-v1.png",
         "sha256": "6d6c61f3446d6bd05a365c71efb8411ab796a4372a78bdfc683c5a3627c4e7d5",
         "generationRecord": "animations/classic-xiyou-sunwukong/front3q/hurt/source/frame-02-v1.png.generation.json",
-        "generationRecordSha256": "e1e04299a2c3339318bd37b16bcf69bd076241e5b29d3a3f5be341b0d928256d",
+        "generationRecordSha256": "da7f67cc887de2f1a7601075b2f321594a893260f73f63d418020c04eb8542a7",
         "nativePixelHash": "00e16bdc1d0b393164d83123e5c2223a3a65de0b579fbcffd14d2131a36c92ea",
         "phase": "recoil",
         "measurement": {
@@ -282,7 +282,7 @@
         "path": "animations/classic-xiyou-sunwukong/front3q/hurt/source/frame-03-v1.png",
         "sha256": "243db2767a3aadc90ac9d4c7e66136b6cc3eac163728bc625c87b16e7457b308",
         "generationRecord": "animations/classic-xiyou-sunwukong/front3q/hurt/source/frame-03-v1.png.generation.json",
-        "generationRecordSha256": "733c1ebba44fbe8feae0f30d3c3cfe6538e43eec5650b3b9fb0c644c0bd42e0d",
+        "generationRecordSha256": "8f524b097800c5ab402909911aff06172282d7663af55d9c9297b775eea8373a",
         "nativePixelHash": "f4a952ff90a2623e00cb5b936bb869ab380c6615bb85449fdf504f1bb852df91",
         "phase": "ease",
         "measurement": {
@@ -393,7 +393,7 @@
         "path": "animations/classic-xiyou-sunwukong/front3q/hurt/source/frame-04-v1.png",
         "sha256": "40e5b45b1a5b77dfee6ce25bfcf6f77825ab48a84b3c0c1fab7f45baed379fa9",
         "generationRecord": "animations/classic-xiyou-sunwukong/front3q/hurt/source/frame-04-v1.png.generation.json",
-        "generationRecordSha256": "bc5d55f6468ef7dc763a96d0010bea2793abdc8f083ade6d7bceb2ee34d3dd8c",
+        "generationRecordSha256": "1d71aac252bf19b046e9975a92166ff075c594bfd4f6e1b58352a460faf616db",
         "nativePixelHash": "72b09243dccce5f2bc492259abb7f36d14c1cf7777ba335d6e2017eaa03de65e",
         "phase": "recover",
         "measurement": {
@@ -497,9 +497,9 @@
   "referenceListMarkdown": "records/continuation-20261127/sunwukong-hurt-reference-list.md",
   "actualModel": null,
   "actualQuality": null,
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted_2d_action_art_stage",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "warnings": [
     {
@@ -560,5 +560,22 @@
   "releaseBlockerCount": 0,
   "qaRecord": "qa/continuation-20261127/sunwukong-hurt-runtime-v2-candidate.json",
   "sharedRootRegistration": "records/continuation-20261127/sunwukong-registration-plan.json",
-  "sharedRootRegistrationSha256": "b070a384b1e330981bfb7c5eef6087613033cd13869325100f96859f896b6161"
+  "sharedRootRegistrationSha256": "b070a384b1e330981bfb7c5eef6087613033cd13869325100f96859f896b6161",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261203/anim-classic-xiyou-sunwukong-portrait-hurt.json",
+    "evidenceSha256": "a3742cebe47722c03aab63232f39f45a6da68005950e8a69e1665b94f8a9fe6d",
+    "observedAt": "2026-12-03T10:06:34.272844+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/atlas.png",
+      "sha256": "e8d5ed4086e0895d30a5c78419d4ad7ae0350991c1d21d8f97032993fcc2e310"
+    },
+    "reviewedSequenceSha256": "281b11e4155ee4f95dbbfaebafbcab049d3642b0e38cf830841d83d03ad90d35",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "acceptanceScope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity",
+  "warningsRecordedBeforeUserApproval": true
 }

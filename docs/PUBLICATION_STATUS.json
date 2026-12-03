@@ -1,22 +1,32 @@
 {
   "schemaVersion": 1,
-  "authorizedAt": "2026-11-28",
-  "repository": "https://github.com/lhl-java/lingfu-duiyi-art",
-  "owner": "lhl-java",
-  "visibility": "public",
-  "branch": "main",
-  "scope": "Current work in progress, accepted partial assets, necessary source evidence, and unique current unfinished work.",
+  "authorizedAt": "2026-12-03",
+  "repository": "https://github.com/luyuan-cpp/lingfu-duiyi-art-backup",
+  "owner": "luyuan-cpp",
+  "visibility": "private",
+  "branch": "migration/lingfu-art-20261203",
+  "scope": "Full recoverable migration checkpoint including all current accepted, pending and unfinished artwork, exact input references, approvals, code/config/data and recovery instructions.",
   "gameArtComplete": false,
   "unityIntegrationComplete": false,
   "publicationIsFullArtAcceptance": false,
   "manifest": "PUBLICATION_MANIFEST.json",
-  "receiptLocalPath": ".work/publish-20261106/receipt.json",
-  "authorization": "User explicitly chose “改为公开仓库，所有人可查看” in this chat.",
+  "receiptLocalPath": "records/migration-20261203/remote-recovery-verification.json",
+  "authorization": "User explicitly supplied this existing owner-verified private migration repository and requested complete upload plus independent recovery verification.",
   "initialAuthorization": {
     "authorizedAt": "2026-11-06",
     "visibility": "private",
     "authorization": "User requested separate corresponding-account repositories, chose lhl-java, and accepted private repositories named after each game."
   },
-  "visibilityEvidence": "records/user-reviews/20261128/repository-visibility-change.json",
-  "visibilityVerifiedAt": "2026-11-28T13:42:01.729500+00:00"
+  "visibilityEvidence": "records/continuation-20261127/PRIVATE-MIGRATION-20261203-authorization.json",
+  "visibilityVerifiedAt": null,
+  "migrationBackup": true,
+  "localBackupRemote": "migration-private",
+  "visibilityVerificationSource": "Repository-owner verification explicitly relayed in the current user delegation; no independent API visibility result claimed.",
+  "historicalPublicRepository": {
+    "url": "https://github.com/lhl-java/lingfu-duiyi-art",
+    "lastVerifiedCommit": "23a28e373d525870bc2a073d26b6caae26573eaa",
+    "originalStatusArchive": "records/continuation-20261127/publication-status-before-private-migration-20261203.json"
+  },
+  "handoff": "docs/PRIVATE-MIGRATION-20261203.md",
+  "productionSuspended": true
 }

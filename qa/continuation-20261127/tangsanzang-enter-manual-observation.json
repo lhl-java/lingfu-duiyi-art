@@ -1,0 +1,64 @@
+{
+  "motionObservation": "Six independently generated keyframes: small knee/neck gather, left palm turns outward from chest, open palm presented, serene reveal hold at custom:reveal240ms, palm returns upright, balanced one-handed blessing rest. Full youthful clean-shaven monk identity, red-gold lotus crown/jade, ivory head covering/streamers, red-gold grid kasaya/ivory cloud robe and gold-rim shoes preserved. Anatomical right viewer-left keeps the complete straight wood/gold lotus round-ring Buddhist staff throughout; left viewer-right keeps the rosary. The entry is a calm card-game greeting, no spatial disappearance or new FX. Pose amplitude is small; exact560ms playback remains for user review.",
+  "rootObservation": "Actually inspected native light/dark contact and1:1 boot grid. Master shoe proxies496.5/784, soles1206/1204. Frames1–6 left soles1207/1205/1205/1206/1206/1205, right1206/1211/1205/1205/1204/1204. Left lower7 proxies490.5/486/497/494/500/495.5, right783.5/776/779.5/788.5/779/784. Frame2 shows a slightly more angled right shoe and contour shifts, not a whole-body spatial step; original grid retained and user must judge original-speed foot stability. Staff finial remains outside shoe ROIs. Frozen metadata root639.75/1206→684.75/1251 unchanged; no pixel snapping,translation,scale,warp,mirror or copied frame.",
+  "warnings": [
+    {
+      "id": "whole_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Native light/dark contact and1:1 boot grid truly inspected; whole560ms entry greeting with custom:reveal@240ms still needs user original-speed review. No GUI playback claim."
+    },
+    {
+      "id": "entry_face_robe_streamer_and_small_amplitude_continuity",
+      "severity": "review_required",
+      "value": "Fresh drawings show face/crown/robe-fold/streamer detail changes and small gesture amplitude. Review full560ms at512/128; no user acceptance inferred."
+    },
+    {
+      "id": "entry_frame02_native_shoe_contour_variation",
+      "severity": "review_required",
+      "frame": 2,
+      "value": "Native right shoe angles differently with sole1211 (master1204) and lower7 proxy776 (master784); left proxy486 (master496.5). Shoe-only grid actually viewed; no geometry correction or alignment applied. Original-speed planted-foot read needs user review."
+    },
+    {
+      "id": "entry_frame02_native_save_recovery",
+      "severity": "provenance_note",
+      "frame": 2,
+      "value": "Real builtin generation returned; receipt initially saved in generating exec. Cache-path regex included directory/as text, source-copy assertion failed. Same returned native PNG recovered unchanged in following exec, captureSameExec=false/recoveredInFollowingExec=true. Original mistaken receipt, old prepared call/ref and post-recovery call/ref snapshots retained; call02 pre-success raw bytes were not separately archived. Incident whitelist verifies source/cache/prompt/reference hashes. No extra generation and no service-failure claim.",
+      "incident": "records/continuation-20261127/tangsanzang-enter-native-frame-02-save-incident.json"
+    },
+    {
+      "id": "unity_atlas_runtime_unverified",
+      "severity": "review_required",
+      "value": "3x2atlas4080x2720,8px outerpadding/16px gaps,noextrusion; Unity import/filter/compression and one-shot560ms playback not_started."
+    }
+  ],
+  "entityId": "classic-xiyou-tangsanzang",
+  "actionId": "enter",
+  "recordedAt": "2026-12-03T09:31:06.054447+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/tangsanzang-enter-native-contact.png",
+    "qa/continuation-20261127/tangsanzang-enter-native-boot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    639.75,
+    1206
+  ],
+  "anchorTopLeft": [
+    684.75,
+    1251
+  ],
+  "sharedRootRegistration": "records/continuation-20261127/tangsanzang-registration-plan.json",
+  "sharedRootRegistrationSha256": "e42305304ba82b7fe7100e6f9ffb659e784936789f42f233d9e6391980d6a4ad",
+  "originalSpeedPlaybackActuallyViewed": false,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "postPackageContactsActuallyViewed": true,
+  "postPackageViewTool": "tools.view_image",
+  "postPackageInspectedFiles": [
+    "delivery/animations/classic-xiyou-tangsanzang/front3q/enter/previews/contact-light-dark.png",
+    "delivery/animations/classic-xiyou-tangsanzang/front3q/enter/previews/contact-128-light-dark.png"
+  ]
+}

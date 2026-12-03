@@ -3,7 +3,7 @@
   "actionId": "hurt",
   "recordedAt": "2026-12-02T10:56:24.194144+00:00",
   "animation": "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/animation.json",
-  "animationSha256": "ca3c689fe360dde3729e58465420c48f22fd34a64786da0de67a62ffbf44a880",
+  "animationSha256": "f4885a13451958ab9a85ac100dc03730d15856749214b5f6ecc82c59891893e5",
   "sourceCount": 4,
   "frameCount": 4,
   "durationsMs": [
@@ -19,9 +19,9 @@
       "atMs": 160
     }
   ],
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "releaseReady": false,
   "releaseBlockerCount": 0,
@@ -163,5 +163,27 @@
   },
   "sharedInventoryModified": false,
   "actionContractModified": false,
-  "allGameArtComplete": false
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261203/anim-classic-xiyou-sunwukong-portrait-hurt.json",
+    "evidenceSha256": "a3742cebe47722c03aab63232f39f45a6da68005950e8a69e1665b94f8a9fe6d",
+    "observedAt": "2026-12-03T10:06:34.272844+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/atlas.png",
+      "sha256": "e8d5ed4086e0895d30a5c78419d4ad7ae0350991c1d21d8f97032993fcc2e310"
+    },
+    "reviewedSequenceSha256": "281b11e4155ee4f95dbbfaebafbcab049d3642b0e38cf830841d83d03ad90d35",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": null,
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "warningsRecordedBeforeUserApproval": true
 }

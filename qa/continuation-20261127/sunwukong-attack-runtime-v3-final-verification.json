@@ -1,0 +1,117 @@
+{
+  "entityId": "classic-xiyou-sunwukong",
+  "actionId": "attack",
+  "recordedAt": "2026-12-03T09:26:33.302295+00:00",
+  "technicalPixelProvenanceAndTimingChecksPassed": true,
+  "sourceCount": 6,
+  "nativeSourceSHA256": [
+    "1f71d4d24c1a0f9c65af3e134d87cb6b1790ab0d7390402416cfd92e7769882e",
+    "f1704dc1a52b9c31511117cb64ed5326698591b95145cbd535649c6b3b30d3fa",
+    "590d1f5c472bc3a09974468cc1bc1c69ce83f405659883bae638c4a5472cd9a8",
+    "187158007b7fe8ab37535257b2a2d2c8e7cba41c7bf1b5283bafcac417d785a2",
+    "73bf29fba27d165c666a45ed48ed069de4055d31cddd8c2c14a0313ec548d84d",
+    "d26cdf389ec1b1e9f862a44ff64cf070bc8adbad2cbbf2a16a122bfbbb3da896"
+  ],
+  "sharedFrozenRegistrationSHA256": "b070a384b1e330981bfb7c5eef6087613033cd13869325100f96859f896b6161",
+  "nativeInputsUnchanged": true,
+  "allPromptReferenceAndBirthPlanHashesVerified": true,
+  "uniformAlphaLE8And45PaddingPixelExact": true,
+  "atlasSlicesPixelExact": true,
+  "fourGIFsIntegerTimingVerified": true,
+  "eventAtCorrectFrameStart": true,
+  "allHTMLStaticLinksExist": true,
+  "native24pxMarginExceptions": [],
+  "originalSpeedPlaybackActuallyViewed": false,
+  "postPackageContactsActuallyViewed": true,
+  "warnings": [
+    {
+      "id": "pending_user_full_speed_review",
+      "severity": "review_required",
+      "note": "待用户以512及128明暗原速预览审核整段连续性；未自授人审，Unity未验证。"
+    },
+    {
+      "id": "remaining_boot_and_body_motion_requires_review",
+      "severity": "review_required",
+      "frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "note": "已修复原frame1→2左靴117px跳动；仍有2→3完整左靴约39px及右靴36.5px横向变化与15px以内鞋底高低变化，须原速目验，不能称固定脚位通过。"
+    },
+    {
+      "id": "fixed_left_boot_roi_partially_crops_frame3",
+      "severity": "measurement_caveat",
+      "frame": 3,
+      "region": [
+        400,
+        1060,
+        570,
+        1245
+      ],
+      "supplementalBootOnlyRegion": [
+        180,
+        1060,
+        570,
+        1245
+      ],
+      "supplementalLeftSoleSupportXProxy": 395.5,
+      "note": "冻结ROI自动proxy只观测到部分左靴；此补充来自实际查看完整靴底grid及只读扩展观测，不用于移动图像。"
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-01-v2.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 5,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-05-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 6,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-06-v1.png"
+      ]
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false
+}

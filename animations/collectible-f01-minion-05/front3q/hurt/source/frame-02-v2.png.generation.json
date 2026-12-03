@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "entityId": "collectible-f01-minion-05",
+  "entityName": "桃木剑灵",
+  "actionId": "hurt",
+  "frame": 2,
+  "phase": "recoil",
+  "file": "animations/collectible-f01-minion-05/front3q/hurt/source/frame-02-v2.png",
+  "sha256": "998aeff8b04f761484f3b4a3081704a13abf1db1a6f85ea8913c14eb532c52bc",
+  "generatedAt": "2026-12-03T09:32:59.823022+00:00",
+  "timeEvidence": "Captured immediately in same functions.exec as builtin return; service timestamp undisclosed.",
+  "sourceCopySameExec": true,
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityDisclosure": "Host-managed; undisclosed.",
+  "prompt": "prompts/continuation-20261127/taomujianling-hurt/native-frame-02-recoil-support-v2.txt",
+  "promptSha256": "a52b76911b502d631a715e704de657d9932d6ccfbab5155a1e704077ec5047b6",
+  "actualPrompt": "Use case: precise-object-edit\nAsset: ONE independently AI-redrawn full-body transparent1254x1254 RGBA DaoistQ peachwood sword spirit hurt recoil frame2.\nImage1 PRIMARY is the approved SAME peachwood sword spirit master. Image2 EDIT TARGET is the original hurt frame2, which has excessive whole-body lean and displaced log feet. Correct the displacement by drawing the small hurt action on the PRIMARY master structure. Preserve Image2 hurt expression intent (small recoil wince: viewer-left eye closed, viewer-right jade eye open, worried brows and small open mouth) and a slight inward/upward flinch of both attached peach twig arms, but use Image1 rigid upright sword body, camera, scale and the two original round wooden feet. This is a tiny branch-and-face hurt reaction, not a step, hop, fall, body swing or wide lean.\nKeep the log foot silhouettes and their locations nearly identical to Image1: left foot spans aboutx390..535 with bottomy1208, right foot aboutx616..762 with bottomy1208; support centers aboutx464 and686. Both circular wood faces and gold bands must remain complete. No anatomical knees or humanoid hips. Body remains vertical and rigid, with pale friendly round face under carved cloud crossguard, jade eyes, pointed honeywood blade, long top grip/teal wrap/pink blossom, ivory-jade taiji medallion, chest charm, red tassel, teal ribbons and jade bead tassel. Exactly two attached peach-bud/leaf twig arms and two round log feet. Do not preserve the erroneous overall tilt/foot placements from Image2. Do not turn the blade into a handheld weapon. No humans, clothes, fingers or extra objects.\nPreserve the master height and front3q view, soft hand-painted DaoistQ wood/gold/jade/silk style, all blossoms and ribbon tips fully inside1254square with transparent background and preferably24px margins. No floor, shadows, detached petals, FX, labels, grid, watermark or checkerboard. Native fresh AI drawing only, never pixel fit, scale, translate, rotate, mirror, warp, sole snapping or procedural motion. Frozen native root[574.25,1208] is metadata only. Draw one complete frame, not an atlas.\n",
+  "submittedParameters": {
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-05-master-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-05\\front3q\\hurt\\source\\frame-02-v1.png"
+    ]
+  },
+  "references": [
+    {
+      "path": "art/characters/collectible-f01-minion-05-master-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-05-master-v1.png",
+      "sha256": "05ea5acf7b832c48156c792b49df15f79c0cc385781f68cf21a1cea6d2d87e79",
+      "role": "PRIMARY approved SAME peachwood sword spirit identity, DaoistQ style, upright rigid wooden body, complete accessories, native scale, camera and stable two-log-foot support.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-03T09:30:56.109515+00:00",
+      "viewTool": "tools.view_image",
+      "nativeSize": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "animations/collectible-f01-minion-05/front3q/hurt/source/frame-02-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-05\\front3q\\hurt\\source\\frame-02-v1.png",
+      "sha256": "b5b96e493a42516bf728f6db5f5007f061532a76f85dbec7dc337bce54e23978",
+      "role": "SECONDARY EDIT TARGET original hurt frame; preserve hurt expression and branch-arm flinch intent while redrawing excessive body lean and foot displacement against the primary master.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-03T09:30:56.110739+00:00",
+      "viewTool": "tools.view_image",
+      "nativeSize": [
+        1254,
+        1254
+      ]
+    }
+  ],
+  "editTarget": {
+    "path": "animations/collectible-f01-minion-05/front3q/hurt/source/frame-02-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-05\\front3q\\hurt\\source\\frame-02-v1.png",
+    "sha256": "b5b96e493a42516bf728f6db5f5007f061532a76f85dbec7dc337bce54e23978",
+    "role": "SECONDARY EDIT TARGET original hurt frame; preserve hurt expression and branch-arm flinch intent while redrawing excessive body lean and foot displacement against the primary master.",
+    "actuallyViewedBeforeCall": true,
+    "actuallyAttached": true,
+    "viewedAt": "2026-12-03T09:30:56.110739+00:00",
+    "viewTool": "tools.view_image",
+    "nativeSize": [
+      1254,
+      1254
+    ]
+  },
+  "referenceInputRecord": "records/continuation-20261127/taomujianling-hurt-native-frame-02-v2-reference-inputs.json",
+  "generationPlan": "records/continuation-20261127/taomujianling-hurt-runtime-plan-v2.json",
+  "generationPlanSha256": "2a4dcc2f8316c481ed053278598143bd6a97f17ee05a2032d56d814a8e400945",
+  "evidence": {
+    "receipt": "records/continuation-20261127/taomujianling-hurt-native-frame-02-v2-imagegen-receipt.json",
+    "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a23b1f-f0b5-7482-83c4-d1192f92a55b\\exec-e18d6d7a-1f67-4b84-892a-fe0c0fc3c0c7.png",
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a23b1f-f0b5-7482-83c4-d1192f92a55b as C:\\Users\\luyua\\.codex\\generated_images\\01a23b1f-f0b5-7482-83c4-d1192f92a55b\\exec-e18d6d7a-1f67-4b84-892a-fe0c0fc3c0c7.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "toolReturnKeys": [
+      "image_url",
+      "output_hint"
+    ],
+    "pngMetadataKeys": []
+  },
+  "nativeCanvas": [
+    1254,
+    1254
+  ],
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "format": "PNG",
+  "outputKind": "direct_ai_drawn_original_keyframe",
+  "operation": "byte_identical_copy_of_native_returned_image",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "acceptance": "source_frame_for_user_accepted_2D_action_art",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261203/anim-collectible-f01-minion-05-portrait-hurt.json",
+    "evidenceSha256": "b1c1495b8c1d16822c50d7a499aac090fdf159410ef0151dad853af752c9a361",
+    "observedAt": "2026-12-03T10:06:38.468941+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-05/front3q/hurt/atlas.png",
+      "sha256": "bf8ba9517aee67912af4fb6a19426b2d6939dae8cc037a47afd71b7ca25dc05a"
+    },
+    "reviewedSequenceSha256": "9c45f09118757edac115a62d8152941551bd2345132ca8dba73a7eacb99a3f3f",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
+}

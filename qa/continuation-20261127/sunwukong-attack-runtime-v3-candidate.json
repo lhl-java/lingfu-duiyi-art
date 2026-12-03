@@ -1,0 +1,231 @@
+{
+  "entityId": "classic-xiyou-sunwukong",
+  "actionId": "attack",
+  "recordedAt": "2026-12-03T09:26:17.246958+00:00",
+  "animation": "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/animation.json",
+  "animationSha256": "91daa9771c2008d4f638ef1c5643fe6e31d2158a4cbd89dfb786666dea2ef635",
+  "sourceCount": 6,
+  "frameCount": 6,
+  "durationsMs": [
+    100,
+    140,
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 640,
+  "events": [
+    {
+      "name": "hit",
+      "atMs": 240
+    }
+  ],
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 0,
+  "warnings": [
+    {
+      "id": "pending_user_full_speed_review",
+      "severity": "review_required",
+      "note": "待用户以512及128明暗原速预览审核整段连续性；未自授人审，Unity未验证。"
+    },
+    {
+      "id": "remaining_boot_and_body_motion_requires_review",
+      "severity": "review_required",
+      "frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "note": "已修复原frame1→2左靴117px跳动；仍有2→3完整左靴约39px及右靴36.5px横向变化与15px以内鞋底高低变化，须原速目验，不能称固定脚位通过。"
+    },
+    {
+      "id": "fixed_left_boot_roi_partially_crops_frame3",
+      "severity": "measurement_caveat",
+      "frame": 3,
+      "region": [
+        400,
+        1060,
+        570,
+        1245
+      ],
+      "supplementalBootOnlyRegion": [
+        180,
+        1060,
+        570,
+        1245
+      ],
+      "supplementalLeftSoleSupportXProxy": 395.5,
+      "note": "冻结ROI自动proxy只观测到部分左靴；此补充来自实际查看完整靴底grid及只读扩展观测，不用于移动图像。"
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-01-v2.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 5,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-05-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 6,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/attack/source/frame-06-v1.png"
+      ]
+    }
+  ],
+  "measurements": "qa/continuation-20261127/sunwukong-attack-runtime-v3-native-measurements.json",
+  "manualObservation": "qa/continuation-20261127/sunwukong-attack-runtime-v3-manual-observation.json",
+  "registration": "qa/continuation-20261127/sunwukong-attack-runtime-v3-registration.json",
+  "referenceList": "records/continuation-20261127/sunwukong-attack-v3-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/sunwukong-attack-v3-reference-list.md",
+  "contactSheet": "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/previews/attack-light-512.gif",
+  "previews": [
+    "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/previews/attack-light-512.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/previews/attack-light-128.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/previews/attack-dark-512.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/previews/attack-dark-128.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/previews/attack-light-512.gif",
+      "sha256": "7e14a5ff180a29c7d546c5f561adcc39b37959efe5d889568dd30eff217d418a",
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/previews/attack-light-128.gif",
+      "sha256": "d46aa37dcd0158382561c08531445f28cad71bd89f676f3f34059e3098b73a33",
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/previews/attack-dark-512.gif",
+      "sha256": "c2f8f0b7962978c9b0fdce914a9d5952dd199f0b14c0d9537087636c6adaf141",
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/previews/attack-dark-128.gif",
+      "sha256": "32355c5a4878fbdd3dd777f690cf052f886f1b5ea8699bd7e5c4ded908ec647a",
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "technicalChecks": {
+    "allNativeGenerationsDistinct": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261203/anim-classic-xiyou-sunwukong-portrait-attack.json",
+    "evidenceSha256": "d794d04771f9d46a55c8374c3ef822277ce841c5776238c07fc71483c82d3b3b",
+    "observedAt": "2026-12-03T10:06:38.468941+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-xiyou-sunwukong/front3q/attack/runtime-v3/atlas.png",
+      "sha256": "fec5953cc1144087e5131774a14166b889c2f983976c7e16b91b634c66533125"
+    },
+    "reviewedSequenceSha256": "2e50149f782bfd5310082f40e18dbeddef1556d8e324ff34930d1829af805504",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": null,
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "warningsRecordedBeforeUserApproval": true
+}

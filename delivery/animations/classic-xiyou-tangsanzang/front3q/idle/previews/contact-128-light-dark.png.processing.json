@@ -20,9 +20,25 @@
       "sha256": "177c62288927a4ae7c27408d9234d3ca6e2d86f7258e28321f02a43955e9a119"
     }
   ],
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "actualModel": null,
-  "actualQuality": null
+  "actualQuality": null,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261203/anim-classic-xiyou-tangsanzang-portrait-idle.json",
+    "evidenceSha256": "59ac5fcd0caa9ea0c907f30c179b4c8d9f4c4b2025c505bd72b6f418d87d56df",
+    "observedAt": "2026-12-03T10:06:34.272844+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-xiyou-tangsanzang/front3q/idle/atlas.png",
+      "sha256": "d3e3a98e77530b07f77fe5c3e9c013058d18ae1933ebe44332937aca2b8f9a81"
+    },
+    "reviewedSequenceSha256": "0e36ed94fb0e1350bde11df63c281243a34e06a8198b63060af8bd0e249feec3",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

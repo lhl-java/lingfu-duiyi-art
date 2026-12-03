@@ -1,0 +1,135 @@
+{
+  "entityId": "collectible-f01-minion-05",
+  "entityName": "桃木剑灵",
+  "actionId": "hurt",
+  "contractActionId": "anim-collectible-f01-minion-05-portrait-hurt",
+  "recordedAt": "2026-12-02T11:00:32.090522+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "art/characters/collectible-f01-minion-05-master-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-05-master-v1.png",
+    "sha256": "05ea5acf7b832c48156c792b49df15f79c0cc385781f68cf21a1cea6d2d87e79"
+  },
+  "formalApprovedMaster": {
+    "path": "delivery/characters/collectible-f01-minion-05/master.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-f01-minion-05\\master.png",
+    "sha256": "e5e9b1733a0567bf73d568e6030eb9b5021f92011c698504381503d4c11953f6"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/taomujianling-registration-plan.json",
+  "sharedRootRegistrationSha256": "44d53f87209a0ef58c14910afbc6685a2299a4d9d91b15bc7cc3d273667e1fb6",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    574.25,
+    1208
+  ],
+  "anchorTopLeft": [
+    619.25,
+    1253
+  ],
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "impact",
+      "durationMs": 70,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/taomujianling-hurt/native-frame-01-impact-support-v2.txt",
+      "promptSha256": "50434574dff813ab89bfaaaa1ad77a7355b8b68be923967df7d3f608e96c17e5",
+      "source": "animations/collectible-f01-minion-05/front3q/hurt/source/frame-01-v2.png",
+      "referenceInputRecord": "records/continuation-20261127/taomujianling-hurt-native-frame-01-v2-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "recoil",
+      "durationMs": 90,
+      "startMs": 70,
+      "prompt": "prompts/continuation-20261127/taomujianling-hurt/native-frame-02-recoil-support-v2.txt",
+      "promptSha256": "a52b76911b502d631a715e704de657d9932d6ccfbab5155a1e704077ec5047b6",
+      "source": "animations/collectible-f01-minion-05/front3q/hurt/source/frame-02-v2.png",
+      "referenceInputRecord": "records/continuation-20261127/taomujianling-hurt-native-frame-02-v2-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "ease",
+      "durationMs": 100,
+      "startMs": 160,
+      "prompt": "prompts/continuation-20261127/taomujianling-hurt/native-frame-03-ease-v1.txt",
+      "promptSha256": "35a48d5b155cf825fb676390be27f99220901bc37e92fc190edd8eecde85bcf5",
+      "source": "animations/collectible-f01-minion-05/front3q/hurt/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/taomujianling-hurt-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "recover",
+      "durationMs": 140,
+      "startMs": 260,
+      "prompt": "prompts/continuation-20261127/taomujianling-hurt/native-frame-04-recover-v1.txt",
+      "promptSha256": "72c2be62d0a46ab80870b3063d7ed8d007deaca63c6a9e259ff29cf3465e099f",
+      "source": "animations/collectible-f01-minion-05/front3q/hurt/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/taomujianling-hurt-native-frame-04-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 400,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:recoil",
+      "atMs": 160
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "statusAtPlanCreation": "prompt_plan_only_no_generation_or_runtime_package",
+  "generationCallsAtPlanCreation": 0,
+  "actualImageInputsAtPlanCreation": [],
+  "recommendedReferenceImages": [
+    {
+      "path": "art/characters/collectible-f01-minion-05-master-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-05-master-v1.png",
+      "sha256": "05ea5acf7b832c48156c792b49df15f79c0cc385781f68cf21a1cea6d2d87e79",
+      "purpose": "Same human-approved identity and DaoistQ style; fresh actual view/attachment mandatory per call."
+    }
+  ],
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "sourceCaptureBirthPlan": "records/continuation-20261127/taomujianling-hurt-native-plan.json",
+  "sourceCaptureBirthPlanSha256": "afd07642570302867aa0070ec2a3857f14de0d91cf61504aa476d48f3c8c190b",
+  "captureHelper": "scripts/capture_taomujianling_hurt_edit.py",
+  "supersededSources": [
+    {
+      "path": "animations/collectible-f01-minion-05/front3q/hurt/source/frame-01-v1.png",
+      "sha256": "cabbf5a48792b37a73173adeb67a37aa5cad92200a6d457a9309c9b0d721cf01",
+      "generationRecord": "animations/collectible-f01-minion-05/front3q/hurt/source/frame-01-v1.png.generation.json",
+      "reason": "Targeted AI redraw of excessive support displacement; original preserved and not runtime-selected."
+    },
+    {
+      "path": "animations/collectible-f01-minion-05/front3q/hurt/source/frame-02-v1.png",
+      "sha256": "b5b96e493a42516bf728f6db5f5007f061532a76f85dbec7dc337bce54e23978",
+      "generationRecord": "animations/collectible-f01-minion-05/front3q/hurt/source/frame-02-v1.png.generation.json",
+      "reason": "Targeted AI redraw of excessive support displacement; original preserved and not runtime-selected."
+    }
+  ],
+  "runtimeCandidateOnly": true,
+  "sourceCaptureIncident": "records/continuation-20261127/taomujianling-hurt-frame01-capture-incident-v1.json"
+}

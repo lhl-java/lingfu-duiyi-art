@@ -1,0 +1,52 @@
+{
+  "motionObservation": "实际查看原生明暗联系表：impact与recoil分别闭右眼、闭左眼并缩起桃枝，ease与recover重新睁眼并展开桃枝。桃木剑体保持刚性直立，护手下圆脸、玉眼、顶端长握柄桃花、两条桃枝、玉饰红穗青丝带和两只圆木足均完整；没有人类肢体或额外手持剑。01/02原v1有明显脚位漂移，已各用一次真实AI编辑至v2，原v1保留且不用于运行帧。",
+  "rootObservation": "已实际查看1:1木足grid。修后01/02足底Y为1209/1208与1209/1209，03/04为1209/1210和1211/1211，母图1208/1208；左足proxy466/461/458.5/460、右足685.5/687/691/686.5，与母图464/686仅数像素差。明确未用剑尖当脚底，未做任何逐帧平移缩放吸附。原01/02的71–82.5px左足偏移已由真实新绘修复。",
+  "warnings": [
+    {
+      "id": "original_speed_hurt_requires_human_review",
+      "severity": "review_required",
+      "note": "静态联系表已实看；未通过GUI观看400ms原速整段，70/90/100/140ms节奏及custom:recoil@160ms需用户审核。"
+    },
+    {
+      "id": "wood_branch_ribbon_volume_continuity_review",
+      "severity": "review_required",
+      "note": "桃枝缩展、交替闭眼、丝带与红穗微量形变需整段审核，静态未见漏肢或裁切。"
+    },
+    {
+      "id": "superseded_v1_frame01_capture_recovery_incident",
+      "severity": "review_required",
+      "note": "已弃用的hurt01-v1发生本地cache路径解析错误：同exec保存回执但source在后续exec恢复，sourceCopySameExec=false；原receipt.recordedAt被恢复helper覆盖，未保留其完整原字节。原outputHint、错误路径、原ref、缓存与source SHA一致均有incident；当前运行01-v2严格同exec复制。",
+      "incident": "records/continuation-20261127/taomujianling-hurt-frame01-capture-incident-v1.json"
+    }
+  ],
+  "entityId": "collectible-f01-minion-05",
+  "actionId": "hurt",
+  "recordedAt": "2026-12-03T09:34:14.842776+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/taomujianling-hurt-runtime-v2-native-contact.png",
+    "qa/continuation-20261127/taomujianling-hurt-runtime-v2-native-foot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    574.25,
+    1208
+  ],
+  "anchorTopLeft": [
+    619.25,
+    1253
+  ],
+  "sharedRootRegistration": "records/continuation-20261127/taomujianling-registration-plan.json",
+  "sharedRootRegistrationSha256": "44d53f87209a0ef58c14910afbc6685a2299a4d9d91b15bc7cc3d273667e1fb6",
+  "originalSpeedPlaybackActuallyViewed": false,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "postPackageContactsActuallyViewed": true,
+  "postPackageViewTool": "tools.view_image",
+  "postPackageInspectedFiles": [
+    "delivery/animations/collectible-f01-minion-05/front3q/hurt/previews/contact-light-dark.png",
+    "delivery/animations/collectible-f01-minion-05/front3q/hurt/previews/contact-128-light-dark.png"
+  ]
+}

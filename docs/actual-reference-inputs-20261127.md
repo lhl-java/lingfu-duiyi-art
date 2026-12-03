@@ -2221,6 +2221,13 @@
 
 - 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\sunwukong-master-v1\source.png` — PRIMARY user-accepted native SunWuKong identity and Daoist Q-version soft painted style: cheerful golden-furred monkey warrior, large round monkey ears, brown eyes, small fangs and swept orange-gold hair. Gold double-scroll forehead circlet without feathers, red neck scarf, gold/jade shoulder armor, ivory cloud robe and trousers, teal sash with jade buckle and red tassel, brown/gold boots. Anatomical RIGHT hand viewer-left holds ONE complete thick straight red-shaft Ruyi staff with gold endcaps. Anatomical LEFT hand viewer-right stays EMPTY near waist or specified gesture. ONE complete attached furry gold tail curls on viewer-right; preserve base and tip. Same native1254 body scale/front3q camera; no human face or priest costume.
 
+## animations/classic-xiyou-sunwukong/front3q/attack/source/frame-01-v2.png
+
+来源：`animations/classic-xiyou-sunwukong/front3q/attack/source/frame-01-v2.png.generation.json`；提示词：`prompts/continuation-20261127/sunwukong-attack/native-frame-01-ready-boots-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\sunwukong-master-v1\source.png` — PRIMARY approved native SunWuKong monkey identity, DaoistQ style, scale, front3q and boot-only positions; complete red gold staff and attached golden tail.
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\classic-xiyou-sunwukong\front3q\attack\source\frame-01-v1.png` — SECONDARY EDIT TARGET original attack-ready frame1; preserve alert ready upper-body expression and staff gesture, redraw excessive viewer-left boot spread only.
+
 ## animations/classic-xiyou-sunwukong/front3q/attack/source/frame-02-v1.png
 
 来源：`animations/classic-xiyou-sunwukong/front3q/attack/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/sunwukong-attack/native-frame-02-windup-compact-v2.txt`。
@@ -2230,6 +2237,24 @@
 ## animations/classic-xiyou-sunwukong/front3q/attack/source/frame-03-v1.png
 
 来源：`animations/classic-xiyou-sunwukong/front3q/attack/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/sunwukong-attack/native-frame-03-strike-compact-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\sunwukong-master-v1\source.png` — PRIMARY user-accepted native SunWuKong identity and Daoist Q-version soft painted style: cheerful golden-furred monkey warrior, large round monkey ears, brown eyes, small fangs and swept orange-gold hair. Gold double-scroll forehead circlet without feathers, red neck scarf, gold/jade shoulder armor, ivory cloud robe and trousers, teal sash with jade buckle and red tassel, brown/gold boots. Anatomical RIGHT hand viewer-left holds ONE complete thick straight red-shaft Ruyi staff with gold endcaps. Anatomical LEFT hand viewer-right stays EMPTY near waist or specified gesture. ONE complete attached furry gold tail curls on viewer-right; preserve base and tip. Same native1254 body scale/front3q camera; no human face or priest costume.
+
+## animations/classic-xiyou-sunwukong/front3q/attack/source/frame-04-v1.png
+
+来源：`animations/classic-xiyou-sunwukong/front3q/attack/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/sunwukong-attack/native-frame-04-followthrough-compact-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\sunwukong-master-v1\source.png` — PRIMARY user-accepted native SunWuKong identity and Daoist Q-version soft painted style: cheerful golden-furred monkey warrior, large round monkey ears, brown eyes, small fangs and swept orange-gold hair. Gold double-scroll forehead circlet without feathers, red neck scarf, gold/jade shoulder armor, ivory cloud robe and trousers, teal sash with jade buckle and red tassel, brown/gold boots. Anatomical RIGHT hand viewer-left holds ONE complete thick straight red-shaft Ruyi staff with gold endcaps. Anatomical LEFT hand viewer-right stays EMPTY near waist or specified gesture. ONE complete attached furry gold tail curls on viewer-right; preserve base and tip. Same native1254 body scale/front3q camera; no human face or priest costume.
+
+## animations/classic-xiyou-sunwukong/front3q/attack/source/frame-05-v1.png
+
+来源：`animations/classic-xiyou-sunwukong/front3q/attack/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/sunwukong-attack/native-frame-05-retract-compact-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\sunwukong-master-v1\source.png` — PRIMARY user-accepted native SunWuKong identity and Daoist Q-version soft painted style: cheerful golden-furred monkey warrior, large round monkey ears, brown eyes, small fangs and swept orange-gold hair. Gold double-scroll forehead circlet without feathers, red neck scarf, gold/jade shoulder armor, ivory cloud robe and trousers, teal sash with jade buckle and red tassel, brown/gold boots. Anatomical RIGHT hand viewer-left holds ONE complete thick straight red-shaft Ruyi staff with gold endcaps. Anatomical LEFT hand viewer-right stays EMPTY near waist or specified gesture. ONE complete attached furry gold tail curls on viewer-right; preserve base and tip. Same native1254 body scale/front3q camera; no human face or priest costume.
+
+## animations/classic-xiyou-sunwukong/front3q/attack/source/frame-06-v1.png
+
+来源：`animations/classic-xiyou-sunwukong/front3q/attack/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/sunwukong-attack/native-frame-06-recover-compact-v2.txt`。
 
 - 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\sunwukong-master-v1\source.png` — PRIMARY user-accepted native SunWuKong identity and Daoist Q-version soft painted style: cheerful golden-furred monkey warrior, large round monkey ears, brown eyes, small fangs and swept orange-gold hair. Gold double-scroll forehead circlet without feathers, red neck scarf, gold/jade shoulder armor, ivory cloud robe and trousers, teal sash with jade buckle and red tassel, brown/gold boots. Anatomical RIGHT hand viewer-left holds ONE complete thick straight red-shaft Ruyi staff with gold endcaps. Anatomical LEFT hand viewer-right stays EMPTY near waist or specified gesture. ONE complete attached furry gold tail curls on viewer-right; preserve base and tip. Same native1254 body scale/front3q camera; no human face or priest costume.
 
@@ -2283,6 +2308,42 @@
 
 - 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\sunwukong-master-v1\source.png` — PRIMARY approved native SunWuKong monkey identity, DaoistQ style, scale, front3q and boot-only positions; complete red gold staff and attached golden tail.
 - 参考 2：`E:\work\lingfu-duiyi-art\animations\classic-xiyou-sunwukong\front3q\enter\source\frame-06-v1.png` — SECONDARY EDIT TARGET original enter READY frame6; preserve pose/identity and remove unintended surrounding matte only.
+
+## animations/classic-xiyou-sunwukong/front3q/exit/source/frame-01-v1.png
+
+来源：`animations/classic-xiyou-sunwukong/front3q/exit/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/sunwukong-exit/native-frame-01-lower-compact-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\sunwukong-master-v1\source.png` — PRIMARY user-accepted native SunWuKong identity and Daoist Q-version soft painted style: cheerful golden-furred monkey warrior, large round monkey ears, brown eyes, small fangs and swept orange-gold hair. Gold double-scroll forehead circlet without feathers, red neck scarf, gold/jade shoulder armor, ivory cloud robe and trousers, teal sash with jade buckle and red tassel, brown/gold boots. Anatomical RIGHT hand viewer-left holds ONE complete thick straight red-shaft Ruyi staff with gold endcaps. Anatomical LEFT hand viewer-right stays EMPTY near waist or specified gesture. ONE complete attached furry gold tail curls on viewer-right; preserve base and tip. Same native1254 body scale/front3q camera; no human face or priest costume.
+
+## animations/classic-xiyou-sunwukong/front3q/exit/source/frame-02-v1.png
+
+来源：`animations/classic-xiyou-sunwukong/front3q/exit/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/sunwukong-exit/native-frame-02-prepare-compact-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\sunwukong-master-v1\source.png` — PRIMARY user-accepted native SunWuKong identity and Daoist Q-version soft painted style: cheerful golden-furred monkey warrior, large round monkey ears, brown eyes, small fangs and swept orange-gold hair. Gold double-scroll forehead circlet without feathers, red neck scarf, gold/jade shoulder armor, ivory cloud robe and trousers, teal sash with jade buckle and red tassel, brown/gold boots. Anatomical RIGHT hand viewer-left holds ONE complete thick straight red-shaft Ruyi staff with gold endcaps. Anatomical LEFT hand viewer-right stays EMPTY near waist or specified gesture. ONE complete attached furry gold tail curls on viewer-right; preserve base and tip. Same native1254 body scale/front3q camera; no human face or priest costume.
+
+## animations/classic-xiyou-sunwukong/front3q/exit/source/frame-03-v1.png
+
+来源：`animations/classic-xiyou-sunwukong/front3q/exit/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/sunwukong-exit/native-frame-03-acknowledge-compact-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\sunwukong-master-v1\source.png` — PRIMARY user-accepted native SunWuKong identity and Daoist Q-version soft painted style: cheerful golden-furred monkey warrior, large round monkey ears, brown eyes, small fangs and swept orange-gold hair. Gold double-scroll forehead circlet without feathers, red neck scarf, gold/jade shoulder armor, ivory cloud robe and trousers, teal sash with jade buckle and red tassel, brown/gold boots. Anatomical RIGHT hand viewer-left holds ONE complete thick straight red-shaft Ruyi staff with gold endcaps. Anatomical LEFT hand viewer-right stays EMPTY near waist or specified gesture. ONE complete attached furry gold tail curls on viewer-right; preserve base and tip. Same native1254 body scale/front3q camera; no human face or priest costume.
+
+## animations/classic-xiyou-sunwukong/front3q/exit/source/frame-04-v1.png
+
+来源：`animations/classic-xiyou-sunwukong/front3q/exit/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/sunwukong-exit/native-frame-04-farewell-compact-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\sunwukong-master-v1\source.png` — PRIMARY user-accepted native SunWuKong identity and Daoist Q-version soft painted style: cheerful golden-furred monkey warrior, large round monkey ears, brown eyes, small fangs and swept orange-gold hair. Gold double-scroll forehead circlet without feathers, red neck scarf, gold/jade shoulder armor, ivory cloud robe and trousers, teal sash with jade buckle and red tassel, brown/gold boots. Anatomical RIGHT hand viewer-left holds ONE complete thick straight red-shaft Ruyi staff with gold endcaps. Anatomical LEFT hand viewer-right stays EMPTY near waist or specified gesture. ONE complete attached furry gold tail curls on viewer-right; preserve base and tip. Same native1254 body scale/front3q camera; no human face or priest costume.
+
+## animations/classic-xiyou-sunwukong/front3q/exit/source/frame-05-v1.png
+
+来源：`animations/classic-xiyou-sunwukong/front3q/exit/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/sunwukong-exit/native-frame-05-collect-compact-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\sunwukong-master-v1\source.png` — PRIMARY user-accepted native SunWuKong identity and Daoist Q-version soft painted style: cheerful golden-furred monkey warrior, large round monkey ears, brown eyes, small fangs and swept orange-gold hair. Gold double-scroll forehead circlet without feathers, red neck scarf, gold/jade shoulder armor, ivory cloud robe and trousers, teal sash with jade buckle and red tassel, brown/gold boots. Anatomical RIGHT hand viewer-left holds ONE complete thick straight red-shaft Ruyi staff with gold endcaps. Anatomical LEFT hand viewer-right stays EMPTY near waist or specified gesture. ONE complete attached furry gold tail curls on viewer-right; preserve base and tip. Same native1254 body scale/front3q camera; no human face or priest costume.
+
+## animations/classic-xiyou-sunwukong/front3q/exit/source/frame-06-v1.png
+
+来源：`animations/classic-xiyou-sunwukong/front3q/exit/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/sunwukong-exit/native-frame-06-settle-compact-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\sunwukong-master-v1\source.png` — PRIMARY user-accepted native SunWuKong identity and Daoist Q-version soft painted style: cheerful golden-furred monkey warrior, large round monkey ears, brown eyes, small fangs and swept orange-gold hair. Gold double-scroll forehead circlet without feathers, red neck scarf, gold/jade shoulder armor, ivory cloud robe and trousers, teal sash with jade buckle and red tassel, brown/gold boots. Anatomical RIGHT hand viewer-left holds ONE complete thick straight red-shaft Ruyi staff with gold endcaps. Anatomical LEFT hand viewer-right stays EMPTY near waist or specified gesture. ONE complete attached furry gold tail curls on viewer-right; preserve base and tip. Same native1254 body scale/front3q camera; no human face or priest costume.
 
 ## animations/classic-xiyou-sunwukong/front3q/hurt/source/frame-01-v1.png
 
@@ -2339,9 +2400,111 @@
 
 - 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\sunwukong-master-v1\source.png` — PRIMARY user-accepted native SunWuKong identity and Daoist Q-version soft painted style: cheerful golden-furred monkey warrior, large round monkey ears, brown eyes, small fangs and swept orange-gold hair. Gold double-scroll forehead circlet without feathers, red neck scarf, gold/jade shoulder armor, ivory cloud robe and trousers, teal sash with jade buckle and red tassel, brown/gold boots. Anatomical RIGHT hand viewer-left holds ONE complete thick straight red-shaft Ruyi staff with gold endcaps. Anatomical LEFT hand viewer-right stays EMPTY near waist or specified gesture. ONE complete attached furry gold tail curls on viewer-right; preserve base and tip. Same native1254 body scale/front3q camera; no human face or priest costume.
 
+## animations/classic-xiyou-tangsanzang/front3q/attack/source/frame-01-v1.png
+
+来源：`animations/classic-xiyou-tangsanzang/front3q/attack/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tangsanzang-attack/native-frame-01-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\tangsanzang-master-v1\source.png` — PRIMARY user-accepted native TangSanZang gentle youthful clean-shaven monk, large warm brown eyes and soft smile; red gold lotus-panel Buddhist crown with central jade gem, ivory head covering and long ivory gold cloud-patterned streamers, red gold grid kasaya over ivory cloud robe and ivory gold shoes. Anatomical RIGHT hand viewer-left holds ONE complete straight dark wooden Buddhist staff with gold lotus/large ROUND ring head, hanging gold rings, green jade collar and full gold lower finial. Anatomical LEFT hand viewer-right keeps single-hand blessing/prayer and brown wood wrist rosary. Exact native scale front3q camera and painted Daoist Q-version style, Buddhist monk identity preserved; no beard/topknot/moon blade/sword or dropped staff.
+
+## animations/classic-xiyou-tangsanzang/front3q/attack/source/frame-02-v1.png
+
+来源：`animations/classic-xiyou-tangsanzang/front3q/attack/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tangsanzang-attack/native-frame-02-windup-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\tangsanzang-master-v1\source.png` — PRIMARY user-accepted native TangSanZang gentle youthful clean-shaven monk, large warm brown eyes and soft smile; red gold lotus-panel Buddhist crown with central jade gem, ivory head covering and long ivory gold cloud-patterned streamers, red gold grid kasaya over ivory cloud robe and ivory gold shoes. Anatomical RIGHT hand viewer-left holds ONE complete straight dark wooden Buddhist staff with gold lotus/large ROUND ring head, hanging gold rings, green jade collar and full gold lower finial. Anatomical LEFT hand viewer-right keeps single-hand blessing/prayer and brown wood wrist rosary. Exact native scale front3q camera and painted Daoist Q-version style, Buddhist monk identity preserved; no beard/topknot/moon blade/sword or dropped staff.
+
+## animations/classic-xiyou-tangsanzang/front3q/attack/source/frame-03-v1.png
+
+来源：`animations/classic-xiyou-tangsanzang/front3q/attack/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tangsanzang-attack/native-frame-03-strike-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\tangsanzang-master-v1\source.png` — PRIMARY user-accepted native TangSanZang gentle youthful clean-shaven monk, large warm brown eyes and soft smile; red gold lotus-panel Buddhist crown with central jade gem, ivory head covering and long ivory gold cloud-patterned streamers, red gold grid kasaya over ivory cloud robe and ivory gold shoes. Anatomical RIGHT hand viewer-left holds ONE complete straight dark wooden Buddhist staff with gold lotus/large ROUND ring head, hanging gold rings, green jade collar and full gold lower finial. Anatomical LEFT hand viewer-right keeps single-hand blessing/prayer and brown wood wrist rosary. Exact native scale front3q camera and painted Daoist Q-version style, Buddhist monk identity preserved; no beard/topknot/moon blade/sword or dropped staff.
+
+## animations/classic-xiyou-tangsanzang/front3q/attack/source/frame-04-v1.png
+
+来源：`animations/classic-xiyou-tangsanzang/front3q/attack/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tangsanzang-attack/native-frame-04-followthrough-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\tangsanzang-master-v1\source.png` — PRIMARY user-accepted native TangSanZang gentle youthful clean-shaven monk, large warm brown eyes and soft smile; red gold lotus-panel Buddhist crown with central jade gem, ivory head covering and long ivory gold cloud-patterned streamers, red gold grid kasaya over ivory cloud robe and ivory gold shoes. Anatomical RIGHT hand viewer-left holds ONE complete straight dark wooden Buddhist staff with gold lotus/large ROUND ring head, hanging gold rings, green jade collar and full gold lower finial. Anatomical LEFT hand viewer-right keeps single-hand blessing/prayer and brown wood wrist rosary. Exact native scale front3q camera and painted Daoist Q-version style, Buddhist monk identity preserved; no beard/topknot/moon blade/sword or dropped staff.
+
+## animations/classic-xiyou-tangsanzang/front3q/attack/source/frame-05-v1.png
+
+来源：`animations/classic-xiyou-tangsanzang/front3q/attack/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tangsanzang-attack/native-frame-05-retract-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\tangsanzang-master-v1\source.png` — PRIMARY user-accepted native TangSanZang gentle youthful clean-shaven monk, large warm brown eyes and soft smile; red gold lotus-panel Buddhist crown with central jade gem, ivory head covering and long ivory gold cloud-patterned streamers, red gold grid kasaya over ivory cloud robe and ivory gold shoes. Anatomical RIGHT hand viewer-left holds ONE complete straight dark wooden Buddhist staff with gold lotus/large ROUND ring head, hanging gold rings, green jade collar and full gold lower finial. Anatomical LEFT hand viewer-right keeps single-hand blessing/prayer and brown wood wrist rosary. Exact native scale front3q camera and painted Daoist Q-version style, Buddhist monk identity preserved; no beard/topknot/moon blade/sword or dropped staff.
+
+## animations/classic-xiyou-tangsanzang/front3q/attack/source/frame-06-v1.png
+
+来源：`animations/classic-xiyou-tangsanzang/front3q/attack/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tangsanzang-attack/native-frame-06-recover-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\tangsanzang-master-v1\source.png` — PRIMARY user-accepted native TangSanZang gentle youthful clean-shaven monk, large warm brown eyes and soft smile; red gold lotus-panel Buddhist crown with central jade gem, ivory head covering and long ivory gold cloud-patterned streamers, red gold grid kasaya over ivory cloud robe and ivory gold shoes. Anatomical RIGHT hand viewer-left holds ONE complete straight dark wooden Buddhist staff with gold lotus/large ROUND ring head, hanging gold rings, green jade collar and full gold lower finial. Anatomical LEFT hand viewer-right keeps single-hand blessing/prayer and brown wood wrist rosary. Exact native scale front3q camera and painted Daoist Q-version style, Buddhist monk identity preserved; no beard/topknot/moon blade/sword or dropped staff.
+
 ## animations/classic-xiyou-tangsanzang/front3q/enter/source/frame-01-v1.png
 
 来源：`animations/classic-xiyou-tangsanzang/front3q/enter/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tangsanzang-enter/native-frame-01-gather-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\tangsanzang-master-v1\source.png` — PRIMARY user-accepted native TangSanZang gentle youthful clean-shaven monk, large warm brown eyes and soft smile; red gold lotus-panel Buddhist crown with central jade gem, ivory head covering and long ivory gold cloud-patterned streamers, red gold grid kasaya over ivory cloud robe and ivory gold shoes. Anatomical RIGHT hand viewer-left holds ONE complete straight dark wooden Buddhist staff with gold lotus/large ROUND ring head, hanging gold rings, green jade collar and full gold lower finial. Anatomical LEFT hand viewer-right keeps single-hand blessing/prayer and brown wood wrist rosary. Exact native scale front3q camera and painted Daoist Q-version style, Buddhist monk identity preserved; no beard/topknot/moon blade/sword or dropped staff.
+
+## animations/classic-xiyou-tangsanzang/front3q/enter/source/frame-02-v1.png
+
+来源：`animations/classic-xiyou-tangsanzang/front3q/enter/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tangsanzang-enter/native-frame-02-prepare-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\tangsanzang-master-v1\source.png` — PRIMARY user-accepted native TangSanZang gentle youthful clean-shaven monk, large warm brown eyes and soft smile; red gold lotus-panel Buddhist crown with central jade gem, ivory head covering and long ivory gold cloud-patterned streamers, red gold grid kasaya over ivory cloud robe and ivory gold shoes. Anatomical RIGHT hand viewer-left holds ONE complete straight dark wooden Buddhist staff with gold lotus/large ROUND ring head, hanging gold rings, green jade collar and full gold lower finial. Anatomical LEFT hand viewer-right keeps single-hand blessing/prayer and brown wood wrist rosary. Exact native scale front3q camera and painted Daoist Q-version style, Buddhist monk identity preserved; no beard/topknot/moon blade/sword or dropped staff.
+
+## animations/classic-xiyou-tangsanzang/front3q/enter/source/frame-03-v1.png
+
+来源：`animations/classic-xiyou-tangsanzang/front3q/enter/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tangsanzang-enter/native-frame-03-present-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\tangsanzang-master-v1\source.png` — PRIMARY user-accepted native TangSanZang gentle youthful clean-shaven monk, large warm brown eyes and soft smile; red gold lotus-panel Buddhist crown with central jade gem, ivory head covering and long ivory gold cloud-patterned streamers, red gold grid kasaya over ivory cloud robe and ivory gold shoes. Anatomical RIGHT hand viewer-left holds ONE complete straight dark wooden Buddhist staff with gold lotus/large ROUND ring head, hanging gold rings, green jade collar and full gold lower finial. Anatomical LEFT hand viewer-right keeps single-hand blessing/prayer and brown wood wrist rosary. Exact native scale front3q camera and painted Daoist Q-version style, Buddhist monk identity preserved; no beard/topknot/moon blade/sword or dropped staff.
+
+## animations/classic-xiyou-tangsanzang/front3q/enter/source/frame-04-v1.png
+
+来源：`animations/classic-xiyou-tangsanzang/front3q/enter/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tangsanzang-enter/native-frame-04-reveal-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\tangsanzang-master-v1\source.png` — PRIMARY user-accepted native TangSanZang gentle youthful clean-shaven monk, large warm brown eyes and soft smile; red gold lotus-panel Buddhist crown with central jade gem, ivory head covering and long ivory gold cloud-patterned streamers, red gold grid kasaya over ivory cloud robe and ivory gold shoes. Anatomical RIGHT hand viewer-left holds ONE complete straight dark wooden Buddhist staff with gold lotus/large ROUND ring head, hanging gold rings, green jade collar and full gold lower finial. Anatomical LEFT hand viewer-right keeps single-hand blessing/prayer and brown wood wrist rosary. Exact native scale front3q camera and painted Daoist Q-version style, Buddhist monk identity preserved; no beard/topknot/moon blade/sword or dropped staff.
+
+## animations/classic-xiyou-tangsanzang/front3q/enter/source/frame-05-v1.png
+
+来源：`animations/classic-xiyou-tangsanzang/front3q/enter/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tangsanzang-enter/native-frame-05-recover-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\tangsanzang-master-v1\source.png` — PRIMARY user-accepted native TangSanZang gentle youthful clean-shaven monk, large warm brown eyes and soft smile; red gold lotus-panel Buddhist crown with central jade gem, ivory head covering and long ivory gold cloud-patterned streamers, red gold grid kasaya over ivory cloud robe and ivory gold shoes. Anatomical RIGHT hand viewer-left holds ONE complete straight dark wooden Buddhist staff with gold lotus/large ROUND ring head, hanging gold rings, green jade collar and full gold lower finial. Anatomical LEFT hand viewer-right keeps single-hand blessing/prayer and brown wood wrist rosary. Exact native scale front3q camera and painted Daoist Q-version style, Buddhist monk identity preserved; no beard/topknot/moon blade/sword or dropped staff.
+
+## animations/classic-xiyou-tangsanzang/front3q/enter/source/frame-06-v1.png
+
+来源：`animations/classic-xiyou-tangsanzang/front3q/enter/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tangsanzang-enter/native-frame-06-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\tangsanzang-master-v1\source.png` — PRIMARY user-accepted native TangSanZang gentle youthful clean-shaven monk, large warm brown eyes and soft smile; red gold lotus-panel Buddhist crown with central jade gem, ivory head covering and long ivory gold cloud-patterned streamers, red gold grid kasaya over ivory cloud robe and ivory gold shoes. Anatomical RIGHT hand viewer-left holds ONE complete straight dark wooden Buddhist staff with gold lotus/large ROUND ring head, hanging gold rings, green jade collar and full gold lower finial. Anatomical LEFT hand viewer-right keeps single-hand blessing/prayer and brown wood wrist rosary. Exact native scale front3q camera and painted Daoist Q-version style, Buddhist monk identity preserved; no beard/topknot/moon blade/sword or dropped staff.
+
+## animations/classic-xiyou-tangsanzang/front3q/exit/source/frame-01-v1.png
+
+来源：`animations/classic-xiyou-tangsanzang/front3q/exit/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tangsanzang-exit/native-frame-01-lower-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\tangsanzang-master-v1\source.png` — PRIMARY user-accepted native TangSanZang gentle youthful clean-shaven monk, large warm brown eyes and soft smile; red gold lotus-panel Buddhist crown with central jade gem, ivory head covering and long ivory gold cloud-patterned streamers, red gold grid kasaya over ivory cloud robe and ivory gold shoes. Anatomical RIGHT hand viewer-left holds ONE complete straight dark wooden Buddhist staff with gold lotus/large ROUND ring head, hanging gold rings, green jade collar and full gold lower finial. Anatomical LEFT hand viewer-right keeps single-hand blessing/prayer and brown wood wrist rosary. Exact native scale front3q camera and painted Daoist Q-version style, Buddhist monk identity preserved; no beard/topknot/moon blade/sword or dropped staff.
+
+## animations/classic-xiyou-tangsanzang/front3q/exit/source/frame-02-v1.png
+
+来源：`animations/classic-xiyou-tangsanzang/front3q/exit/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tangsanzang-exit/native-frame-02-prepare-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\tangsanzang-master-v1\source.png` — PRIMARY user-accepted native TangSanZang gentle youthful clean-shaven monk, large warm brown eyes and soft smile; red gold lotus-panel Buddhist crown with central jade gem, ivory head covering and long ivory gold cloud-patterned streamers, red gold grid kasaya over ivory cloud robe and ivory gold shoes. Anatomical RIGHT hand viewer-left holds ONE complete straight dark wooden Buddhist staff with gold lotus/large ROUND ring head, hanging gold rings, green jade collar and full gold lower finial. Anatomical LEFT hand viewer-right keeps single-hand blessing/prayer and brown wood wrist rosary. Exact native scale front3q camera and painted Daoist Q-version style, Buddhist monk identity preserved; no beard/topknot/moon blade/sword or dropped staff.
+
+## animations/classic-xiyou-tangsanzang/front3q/exit/source/frame-03-v1.png
+
+来源：`animations/classic-xiyou-tangsanzang/front3q/exit/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tangsanzang-exit/native-frame-03-acknowledge-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\tangsanzang-master-v1\source.png` — PRIMARY user-accepted native TangSanZang gentle youthful clean-shaven monk, large warm brown eyes and soft smile; red gold lotus-panel Buddhist crown with central jade gem, ivory head covering and long ivory gold cloud-patterned streamers, red gold grid kasaya over ivory cloud robe and ivory gold shoes. Anatomical RIGHT hand viewer-left holds ONE complete straight dark wooden Buddhist staff with gold lotus/large ROUND ring head, hanging gold rings, green jade collar and full gold lower finial. Anatomical LEFT hand viewer-right keeps single-hand blessing/prayer and brown wood wrist rosary. Exact native scale front3q camera and painted Daoist Q-version style, Buddhist monk identity preserved; no beard/topknot/moon blade/sword or dropped staff.
+
+## animations/classic-xiyou-tangsanzang/front3q/exit/source/frame-04-v1.png
+
+来源：`animations/classic-xiyou-tangsanzang/front3q/exit/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tangsanzang-exit/native-frame-04-farewell-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\tangsanzang-master-v1\source.png` — PRIMARY user-accepted native TangSanZang gentle youthful clean-shaven monk, large warm brown eyes and soft smile; red gold lotus-panel Buddhist crown with central jade gem, ivory head covering and long ivory gold cloud-patterned streamers, red gold grid kasaya over ivory cloud robe and ivory gold shoes. Anatomical RIGHT hand viewer-left holds ONE complete straight dark wooden Buddhist staff with gold lotus/large ROUND ring head, hanging gold rings, green jade collar and full gold lower finial. Anatomical LEFT hand viewer-right keeps single-hand blessing/prayer and brown wood wrist rosary. Exact native scale front3q camera and painted Daoist Q-version style, Buddhist monk identity preserved; no beard/topknot/moon blade/sword or dropped staff.
+
+## animations/classic-xiyou-tangsanzang/front3q/exit/source/frame-05-v1.png
+
+来源：`animations/classic-xiyou-tangsanzang/front3q/exit/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tangsanzang-exit/native-frame-05-collect-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\tangsanzang-master-v1\source.png` — PRIMARY user-accepted native TangSanZang gentle youthful clean-shaven monk, large warm brown eyes and soft smile; red gold lotus-panel Buddhist crown with central jade gem, ivory head covering and long ivory gold cloud-patterned streamers, red gold grid kasaya over ivory cloud robe and ivory gold shoes. Anatomical RIGHT hand viewer-left holds ONE complete straight dark wooden Buddhist staff with gold lotus/large ROUND ring head, hanging gold rings, green jade collar and full gold lower finial. Anatomical LEFT hand viewer-right keeps single-hand blessing/prayer and brown wood wrist rosary. Exact native scale front3q camera and painted Daoist Q-version style, Buddhist monk identity preserved; no beard/topknot/moon blade/sword or dropped staff.
+
+## animations/classic-xiyou-tangsanzang/front3q/exit/source/frame-06-v1.png
+
+来源：`animations/classic-xiyou-tangsanzang/front3q/exit/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/tangsanzang-exit/native-frame-06-settle-v1.txt`。
 
 - 参考 1：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\tangsanzang-master-v1\source.png` — PRIMARY user-accepted native TangSanZang gentle youthful clean-shaven monk, large warm brown eyes and soft smile; red gold lotus-panel Buddhist crown with central jade gem, ivory head covering and long ivory gold cloud-patterned streamers, red gold grid kasaya over ivory cloud robe and ivory gold shoes. Anatomical RIGHT hand viewer-left holds ONE complete straight dark wooden Buddhist staff with gold lotus/large ROUND ring head, hanging gold rings, green jade collar and full gold lower finial. Anatomical LEFT hand viewer-right keeps single-hand blessing/prayer and brown wood wrist rosary. Exact native scale front3q camera and painted Daoist Q-version style, Buddhist monk identity preserved; no beard/topknot/moon blade/sword or dropped staff.
 
@@ -3151,6 +3314,135 @@
 
 - 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-04-master-v1.png` — PRIMARY accepted native full-body Tayun swordswoman identity: youthful Daoist chibi, long blue-black high ponytail and gold-jade white-flower crown, jade ivory gold layered short robe/skirt and tall white boots, right hand viewer-left holding one drawn silver sword, left hand viewer-right open palm, separate sword and belt red tassels; exact identity/camera/framing/volume/light/material
 
+## animations/collectible-f01-minion-05/front3q/attack/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-05/front3q/attack/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/taomujianling-attack/native-frame-01-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-05-master-v1.png` — An anthropomorphic peachwood SWORD SPIRIT, not a human carrying a sword: one broad short pointed honey-brown carved wooden blade body, friendly pale round face inset below ornate cloud-scroll gold/wood crossguard, big teal-jade eyes, exactly two peach-bud/leaf twig arms and two round log feet. Grip rises above face with teal wrap and one pink peach blossom at pommel; jade/ivory taiji crossguard medallion, round jade chest charm, small ivory bead/red tassel, teal ribbons and jade-bead tassel remain complete. No human hair, skin limbs, clothing or extra held weapon.
+
+## animations/collectible-f01-minion-05/front3q/attack/source/frame-01-v2.png
+
+来源：`animations/collectible-f01-minion-05/front3q/attack/source/frame-01-v2.png.generation.json`；提示词：`prompts/continuation-20261127/taomujianling-attack/native-frame-01-ready-registered-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-05-master-v1.png` — PRIMARY approved SAME peachwood sword spirit identity, DaoistQ style, upright rigid wood sword, native framing/scale, stable two round log feet and complete blossoms/jade/ribbons/tassels.
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-05\front3q\attack\source\frame-01-v1.png` — SECONDARY EDIT TARGET original attack-ready frame01; retain branch/expression action intent but correct excessive whole-body lean and left log-foot displacement against primary.
+
+## animations/collectible-f01-minion-05/front3q/attack/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-05/front3q/attack/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/taomujianling-attack/native-frame-02-windup-registered-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-05-master-v1.png` — PRIMARY approved SAME peachwood sword spirit identity, DaoistQ style, upright rigid wood sword, native framing/scale, stable two round log feet and complete blossoms/jade/ribbons/tassels.
+
+## animations/collectible-f01-minion-05/front3q/attack/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-05/front3q/attack/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/taomujianling-attack/native-frame-03-strike-registered-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-05-master-v1.png` — PRIMARY approved SAME peachwood sword spirit identity, DaoistQ style, upright rigid wood sword, native framing/scale, stable two round log feet and complete blossoms/jade/ribbons/tassels.
+
+## animations/collectible-f01-minion-05/front3q/attack/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-05/front3q/attack/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/taomujianling-attack/native-frame-04-followthrough-registered-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-05-master-v1.png` — PRIMARY approved SAME peachwood sword spirit identity, DaoistQ style, upright rigid wood sword, native framing/scale, stable two round log feet and complete blossoms/jade/ribbons/tassels.
+
+## animations/collectible-f01-minion-05/front3q/attack/source/frame-05-v1.png
+
+来源：`animations/collectible-f01-minion-05/front3q/attack/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/taomujianling-attack/native-frame-05-retract-registered-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-05-master-v1.png` — PRIMARY approved SAME peachwood sword spirit identity, DaoistQ style, upright rigid wood sword, native framing/scale, stable two round log feet and complete blossoms/jade/ribbons/tassels.
+
+## animations/collectible-f01-minion-05/front3q/attack/source/frame-06-v1.png
+
+来源：`animations/collectible-f01-minion-05/front3q/attack/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/taomujianling-attack/native-frame-06-recover-registered-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-05-master-v1.png` — PRIMARY approved SAME peachwood sword spirit identity, DaoistQ style, upright rigid wood sword, native framing/scale, stable two round log feet and complete blossoms/jade/ribbons/tassels.
+
+## animations/collectible-f01-minion-05/front3q/enter/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-05/front3q/enter/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/taomujianling-enter/native-frame-01-gather-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-05-master-v1.png` — An anthropomorphic peachwood SWORD SPIRIT, not a human carrying a sword: one broad short pointed honey-brown carved wooden blade body, friendly pale round face inset below ornate cloud-scroll gold/wood crossguard, big teal-jade eyes, exactly two peach-bud/leaf twig arms and two round log feet. Grip rises above face with teal wrap and one pink peach blossom at pommel; jade/ivory taiji crossguard medallion, round jade chest charm, small ivory bead/red tassel, teal ribbons and jade-bead tassel remain complete. No human hair, skin limbs, clothing or extra held weapon.
+
+## animations/collectible-f01-minion-05/front3q/enter/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-05/front3q/enter/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/taomujianling-enter/native-frame-02-prepare-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-05-master-v1.png` — An anthropomorphic peachwood SWORD SPIRIT, not a human carrying a sword: one broad short pointed honey-brown carved wooden blade body, friendly pale round face inset below ornate cloud-scroll gold/wood crossguard, big teal-jade eyes, exactly two peach-bud/leaf twig arms and two round log feet. Grip rises above face with teal wrap and one pink peach blossom at pommel; jade/ivory taiji crossguard medallion, round jade chest charm, small ivory bead/red tassel, teal ribbons and jade-bead tassel remain complete. No human hair, skin limbs, clothing or extra held weapon.
+
+## animations/collectible-f01-minion-05/front3q/enter/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-05/front3q/enter/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/taomujianling-enter/native-frame-03-present-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-05-master-v1.png` — An anthropomorphic peachwood SWORD SPIRIT, not a human carrying a sword: one broad short pointed honey-brown carved wooden blade body, friendly pale round face inset below ornate cloud-scroll gold/wood crossguard, big teal-jade eyes, exactly two peach-bud/leaf twig arms and two round log feet. Grip rises above face with teal wrap and one pink peach blossom at pommel; jade/ivory taiji crossguard medallion, round jade chest charm, small ivory bead/red tassel, teal ribbons and jade-bead tassel remain complete. No human hair, skin limbs, clothing or extra held weapon.
+
+## animations/collectible-f01-minion-05/front3q/enter/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-05/front3q/enter/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/taomujianling-enter/native-frame-04-reveal-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-05-master-v1.png` — An anthropomorphic peachwood SWORD SPIRIT, not a human carrying a sword: one broad short pointed honey-brown carved wooden blade body, friendly pale round face inset below ornate cloud-scroll gold/wood crossguard, big teal-jade eyes, exactly two peach-bud/leaf twig arms and two round log feet. Grip rises above face with teal wrap and one pink peach blossom at pommel; jade/ivory taiji crossguard medallion, round jade chest charm, small ivory bead/red tassel, teal ribbons and jade-bead tassel remain complete. No human hair, skin limbs, clothing or extra held weapon.
+
+## animations/collectible-f01-minion-05/front3q/enter/source/frame-05-v1.png
+
+来源：`animations/collectible-f01-minion-05/front3q/enter/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/taomujianling-enter/native-frame-05-collect-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-05-master-v1.png` — An anthropomorphic peachwood SWORD SPIRIT, not a human carrying a sword: one broad short pointed honey-brown carved wooden blade body, friendly pale round face inset below ornate cloud-scroll gold/wood crossguard, big teal-jade eyes, exactly two peach-bud/leaf twig arms and two round log feet. Grip rises above face with teal wrap and one pink peach blossom at pommel; jade/ivory taiji crossguard medallion, round jade chest charm, small ivory bead/red tassel, teal ribbons and jade-bead tassel remain complete. No human hair, skin limbs, clothing or extra held weapon.
+
+## animations/collectible-f01-minion-05/front3q/enter/source/frame-06-v1.png
+
+来源：`animations/collectible-f01-minion-05/front3q/enter/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/taomujianling-enter/native-frame-06-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-05-master-v1.png` — An anthropomorphic peachwood SWORD SPIRIT, not a human carrying a sword: one broad short pointed honey-brown carved wooden blade body, friendly pale round face inset below ornate cloud-scroll gold/wood crossguard, big teal-jade eyes, exactly two peach-bud/leaf twig arms and two round log feet. Grip rises above face with teal wrap and one pink peach blossom at pommel; jade/ivory taiji crossguard medallion, round jade chest charm, small ivory bead/red tassel, teal ribbons and jade-bead tassel remain complete. No human hair, skin limbs, clothing or extra held weapon.
+
+## animations/collectible-f01-minion-05/front3q/exit/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-05/front3q/exit/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/taomujianling-exit/native-frame-01-lower-registered-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-05-master-v1.png` — PRIMARY approved SAME peachwood sword spirit identity, DaoistQ style, upright rigid wood sword, native framing/scale, stable two round log feet and complete blossoms/jade/ribbons/tassels.
+
+## animations/collectible-f01-minion-05/front3q/exit/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-05/front3q/exit/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/taomujianling-exit/native-frame-02-prepare-registered-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-05-master-v1.png` — PRIMARY approved SAME peachwood sword spirit identity, DaoistQ style, upright rigid wood sword, native framing/scale, stable two round log feet and complete blossoms/jade/ribbons/tassels.
+
+## animations/collectible-f01-minion-05/front3q/hurt/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-05/front3q/hurt/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/taomujianling-hurt/native-frame-01-impact-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-05-master-v1.png` — An anthropomorphic peachwood SWORD SPIRIT, not a human carrying a sword: one broad short pointed honey-brown carved wooden blade body, friendly pale round face inset below ornate cloud-scroll gold/wood crossguard, big teal-jade eyes, exactly two peach-bud/leaf twig arms and two round log feet. Grip rises above face with teal wrap and one pink peach blossom at pommel; jade/ivory taiji crossguard medallion, round jade chest charm, small ivory bead/red tassel, teal ribbons and jade-bead tassel remain complete. No human hair, skin limbs, clothing or extra held weapon.
+
+## animations/collectible-f01-minion-05/front3q/hurt/source/frame-01-v2.png
+
+来源：`animations/collectible-f01-minion-05/front3q/hurt/source/frame-01-v2.png.generation.json`；提示词：`prompts/continuation-20261127/taomujianling-hurt/native-frame-01-impact-support-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-05-master-v1.png` — PRIMARY approved SAME peachwood sword spirit identity, DaoistQ style, upright rigid wooden body, complete accessories, native scale, camera and stable two-log-foot support.
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-05\front3q\hurt\source\frame-01-v1.png` — SECONDARY EDIT TARGET original hurt frame; preserve hurt expression and branch-arm flinch intent while redrawing excessive body lean and foot displacement against the primary master.
+
+## animations/collectible-f01-minion-05/front3q/hurt/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-05/front3q/hurt/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/taomujianling-hurt/native-frame-02-recoil-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-05-master-v1.png` — An anthropomorphic peachwood SWORD SPIRIT, not a human carrying a sword: one broad short pointed honey-brown carved wooden blade body, friendly pale round face inset below ornate cloud-scroll gold/wood crossguard, big teal-jade eyes, exactly two peach-bud/leaf twig arms and two round log feet. Grip rises above face with teal wrap and one pink peach blossom at pommel; jade/ivory taiji crossguard medallion, round jade chest charm, small ivory bead/red tassel, teal ribbons and jade-bead tassel remain complete. No human hair, skin limbs, clothing or extra held weapon.
+
+## animations/collectible-f01-minion-05/front3q/hurt/source/frame-02-v2.png
+
+来源：`animations/collectible-f01-minion-05/front3q/hurt/source/frame-02-v2.png.generation.json`；提示词：`prompts/continuation-20261127/taomujianling-hurt/native-frame-02-recoil-support-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-05-master-v1.png` — PRIMARY approved SAME peachwood sword spirit identity, DaoistQ style, upright rigid wooden body, complete accessories, native scale, camera and stable two-log-foot support.
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-05\front3q\hurt\source\frame-02-v1.png` — SECONDARY EDIT TARGET original hurt frame; preserve hurt expression and branch-arm flinch intent while redrawing excessive body lean and foot displacement against the primary master.
+
+## animations/collectible-f01-minion-05/front3q/hurt/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-05/front3q/hurt/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/taomujianling-hurt/native-frame-03-ease-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-05-master-v1.png` — An anthropomorphic peachwood SWORD SPIRIT, not a human carrying a sword: one broad short pointed honey-brown carved wooden blade body, friendly pale round face inset below ornate cloud-scroll gold/wood crossguard, big teal-jade eyes, exactly two peach-bud/leaf twig arms and two round log feet. Grip rises above face with teal wrap and one pink peach blossom at pommel; jade/ivory taiji crossguard medallion, round jade chest charm, small ivory bead/red tassel, teal ribbons and jade-bead tassel remain complete. No human hair, skin limbs, clothing or extra held weapon.
+
+## animations/collectible-f01-minion-05/front3q/hurt/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-05/front3q/hurt/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/taomujianling-hurt/native-frame-04-recover-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-05-master-v1.png` — An anthropomorphic peachwood SWORD SPIRIT, not a human carrying a sword: one broad short pointed honey-brown carved wooden blade body, friendly pale round face inset below ornate cloud-scroll gold/wood crossguard, big teal-jade eyes, exactly two peach-bud/leaf twig arms and two round log feet. Grip rises above face with teal wrap and one pink peach blossom at pommel; jade/ivory taiji crossguard medallion, round jade chest charm, small ivory bead/red tassel, teal ribbons and jade-bead tassel remain complete. No human hair, skin limbs, clothing or extra held weapon.
+
 ## animations/collectible-f01-minion-05/front3q/idle/source/frame-01-v1.png
 
 来源：`animations/collectible-f01-minion-05/front3q/idle/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/taomujianling-idle/native-frame-01-rest-v1.txt`。
@@ -3174,6 +3466,170 @@
 来源：`animations/collectible-f01-minion-05/front3q/idle/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/taomujianling-idle/native-frame-04-exhale-v1.txt`。
 
 - 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-05-master-v1.png` — An anthropomorphic peachwood SWORD SPIRIT, not a human carrying a sword: one broad short pointed honey-brown carved wooden blade body, friendly pale round face inset below ornate cloud-scroll gold/wood crossguard, big teal-jade eyes, exactly two peach-bud/leaf twig arms and two round log feet. Grip rises above face with teal wrap and one pink peach blossom at pommel; jade/ivory taiji crossguard medallion, round jade chest charm, small ivory bead/red tassel, teal ribbons and jade-bead tassel remain complete. No human hair, skin limbs, clothing or extra held weapon.
+
+## animations/collectible-f01-minion-06/front3q/enter/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-06/front3q/enter/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guiyanjianshi-enter/native-frame-01-gather-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-06-master-v1.png` — Cheerful young male travelling swordsman with chestnut tousled hair/high ponytail, jade-gold hair tie/pale-teal ribbons, warm brown eyes and rounded youthful face. Pale-aqua cloud travel scarf, green/gold short robe, ivory cloud trousers/sleeves, jade/gold boots. One ivory gold-cloud travel bag/red tassel and one blue-grey bedroll across upper back. Anatomical RIGHT hand viewer-left holds bag strap; LEFT hand viewer-right near hip. Exactly one sheathed gold/brown sword at anatomical LEFT hip viewer-right, with jade bead/red tassel. No bird pet or second bag/sword.
+
+## animations/collectible-f01-minion-06/front3q/enter/source/frame-01-v2.png
+
+来源：`animations/collectible-f01-minion-06/front3q/enter/source/frame-01-v2.png.generation.json`；提示词：`prompts/continuation-20261127/guiyanjianshi-enter-runtime-v2/native-frame-01-gather-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-06-master-v1.png` — Cheerful young male travelling swordsman with chestnut tousled hair/high ponytail, jade-gold hair tie/pale-teal ribbons, warm brown eyes and rounded youthful face. Pale-aqua cloud travel scarf, green/gold short robe, ivory cloud trousers/sleeves, jade/gold boots. One ivory gold-cloud travel bag/red tassel and one blue-grey bedroll across upper back. Anatomical RIGHT hand viewer-left holds bag strap; LEFT hand viewer-right near hip. Exactly one sheathed gold/brown sword at anatomical LEFT hip viewer-right, with jade bead/red tassel. No bird pet or second bag/sword.
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-06\front3q\enter\source\frame-01-v1.png` — Actual edit target: retain this exact output phase, surprised joyful entrance and bag/weapon/face identity; correct only boot support and overly shifted stance against the approved master.
+
+## animations/collectible-f01-minion-06/front3q/enter/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-06/front3q/enter/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guiyanjianshi-enter-runtime-v2/native-frame-02-prepare-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-06-master-v1.png` — Cheerful young male travelling swordsman with chestnut tousled hair/high ponytail, jade-gold hair tie/pale-teal ribbons, warm brown eyes and rounded youthful face. Pale-aqua cloud travel scarf, green/gold short robe, ivory cloud trousers/sleeves, jade/gold boots. One ivory gold-cloud travel bag/red tassel and one blue-grey bedroll across upper back. Anatomical RIGHT hand viewer-left holds bag strap; LEFT hand viewer-right near hip. Exactly one sheathed gold/brown sword at anatomical LEFT hip viewer-right, with jade bead/red tassel. No bird pet or second bag/sword.
+
+## animations/collectible-f01-minion-06/front3q/enter/source/frame-02-v2.png
+
+来源：`animations/collectible-f01-minion-06/front3q/enter/source/frame-02-v2.png.generation.json`；提示词：`prompts/continuation-20261127/guiyanjianshi-enter-runtime-v3/native-frame-02-prepare-boot-correction.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-06-master-v1.png` — Cheerful young male travelling swordsman with chestnut tousled hair/high ponytail, jade-gold hair tie/pale-teal ribbons, warm brown eyes and rounded youthful face. Pale-aqua cloud travel scarf, green/gold short robe, ivory cloud trousers/sleeves, jade/gold boots. One ivory gold-cloud travel bag/red tassel and one blue-grey bedroll across upper back. Anatomical RIGHT hand viewer-left holds bag strap; LEFT hand viewer-right near hip. Exactly one sheathed gold/brown sword at anatomical LEFT hip viewer-right, with jade bead/red tassel. No bird pet or second bag/sword.
+- 参考 2：`E:\work\lingfu-duiyi-art\animations\collectible-f01-minion-06\front3q\enter\source\frame-02-v1.png` — Actual edit target: retain this exact output phase, surprised joyful entrance and bag/weapon/face identity; correct only boot support and overly shifted stance against the approved master.
+
+## animations/collectible-f01-minion-06/front3q/enter/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-06/front3q/enter/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guiyanjianshi-enter-runtime-v2/native-frame-03-present-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-06-master-v1.png` — Cheerful young male travelling swordsman with chestnut tousled hair/high ponytail, jade-gold hair tie/pale-teal ribbons, warm brown eyes and rounded youthful face. Pale-aqua cloud travel scarf, green/gold short robe, ivory cloud trousers/sleeves, jade/gold boots. One ivory gold-cloud travel bag/red tassel and one blue-grey bedroll across upper back. Anatomical RIGHT hand viewer-left holds bag strap; LEFT hand viewer-right near hip. Exactly one sheathed gold/brown sword at anatomical LEFT hip viewer-right, with jade bead/red tassel. No bird pet or second bag/sword.
+
+## animations/collectible-f01-minion-06/front3q/enter/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-06/front3q/enter/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guiyanjianshi-enter-runtime-v2/native-frame-04-reveal-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-06-master-v1.png` — Cheerful young male travelling swordsman with chestnut tousled hair/high ponytail, jade-gold hair tie/pale-teal ribbons, warm brown eyes and rounded youthful face. Pale-aqua cloud travel scarf, green/gold short robe, ivory cloud trousers/sleeves, jade/gold boots. One ivory gold-cloud travel bag/red tassel and one blue-grey bedroll across upper back. Anatomical RIGHT hand viewer-left holds bag strap; LEFT hand viewer-right near hip. Exactly one sheathed gold/brown sword at anatomical LEFT hip viewer-right, with jade bead/red tassel. No bird pet or second bag/sword.
+
+## animations/collectible-f01-minion-06/front3q/enter/source/frame-05-v1.png
+
+来源：`animations/collectible-f01-minion-06/front3q/enter/source/frame-05-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guiyanjianshi-enter-runtime-v2/native-frame-05-collect-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-06-master-v1.png` — Cheerful young male travelling swordsman with chestnut tousled hair/high ponytail, jade-gold hair tie/pale-teal ribbons, warm brown eyes and rounded youthful face. Pale-aqua cloud travel scarf, green/gold short robe, ivory cloud trousers/sleeves, jade/gold boots. One ivory gold-cloud travel bag/red tassel and one blue-grey bedroll across upper back. Anatomical RIGHT hand viewer-left holds bag strap; LEFT hand viewer-right near hip. Exactly one sheathed gold/brown sword at anatomical LEFT hip viewer-right, with jade bead/red tassel. No bird pet or second bag/sword.
+
+## animations/collectible-f01-minion-06/front3q/enter/source/frame-06-v1.png
+
+来源：`animations/collectible-f01-minion-06/front3q/enter/source/frame-06-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guiyanjianshi-enter-runtime-v2/native-frame-06-ready-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-06-master-v1.png` — Cheerful young male travelling swordsman with chestnut tousled hair/high ponytail, jade-gold hair tie/pale-teal ribbons, warm brown eyes and rounded youthful face. Pale-aqua cloud travel scarf, green/gold short robe, ivory cloud trousers/sleeves, jade/gold boots. One ivory gold-cloud travel bag/red tassel and one blue-grey bedroll across upper back. Anatomical RIGHT hand viewer-left holds bag strap; LEFT hand viewer-right near hip. Exactly one sheathed gold/brown sword at anatomical LEFT hip viewer-right, with jade bead/red tassel. No bird pet or second bag/sword.
+
+## animations/collectible-f01-minion-06/front3q/hurt/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-06/front3q/hurt/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guiyanjianshi-hurt/native-frame-01-impact-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-06-master-v1.png` — Cheerful young male travelling swordsman with chestnut tousled hair/high ponytail, jade-gold hair tie/pale-teal ribbons, warm brown eyes and rounded youthful face. Pale-aqua cloud travel scarf, green/gold short robe, ivory cloud trousers/sleeves, jade/gold boots. One ivory gold-cloud travel bag/red tassel and one blue-grey bedroll across upper back. Anatomical RIGHT hand viewer-left holds bag strap; LEFT hand viewer-right near hip. Exactly one sheathed gold/brown sword at anatomical LEFT hip viewer-right, with jade bead/red tassel. No bird pet or second bag/sword.
+
+## animations/collectible-f01-minion-06/front3q/hurt/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-06/front3q/hurt/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guiyanjianshi-hurt/native-frame-02-recoil-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-06-master-v1.png` — Cheerful young male travelling swordsman with chestnut tousled hair/high ponytail, jade-gold hair tie/pale-teal ribbons, warm brown eyes and rounded youthful face. Pale-aqua cloud travel scarf, green/gold short robe, ivory cloud trousers/sleeves, jade/gold boots. One ivory gold-cloud travel bag/red tassel and one blue-grey bedroll across upper back. Anatomical RIGHT hand viewer-left holds bag strap; LEFT hand viewer-right near hip. Exactly one sheathed gold/brown sword at anatomical LEFT hip viewer-right, with jade bead/red tassel. No bird pet or second bag/sword.
+
+## animations/collectible-f01-minion-06/front3q/hurt/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-06/front3q/hurt/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guiyanjianshi-hurt/native-frame-03-ease-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-06-master-v1.png` — Cheerful young male travelling swordsman with chestnut tousled hair/high ponytail, jade-gold hair tie/pale-teal ribbons, warm brown eyes and rounded youthful face. Pale-aqua cloud travel scarf, green/gold short robe, ivory cloud trousers/sleeves, jade/gold boots. One ivory gold-cloud travel bag/red tassel and one blue-grey bedroll across upper back. Anatomical RIGHT hand viewer-left holds bag strap; LEFT hand viewer-right near hip. Exactly one sheathed gold/brown sword at anatomical LEFT hip viewer-right, with jade bead/red tassel. No bird pet or second bag/sword.
+
+## animations/collectible-f01-minion-06/front3q/hurt/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-06/front3q/hurt/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guiyanjianshi-hurt/native-frame-04-recover-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-06-master-v1.png` — Cheerful young male travelling swordsman with chestnut tousled hair/high ponytail, jade-gold hair tie/pale-teal ribbons, warm brown eyes and rounded youthful face. Pale-aqua cloud travel scarf, green/gold short robe, ivory cloud trousers/sleeves, jade/gold boots. One ivory gold-cloud travel bag/red tassel and one blue-grey bedroll across upper back. Anatomical RIGHT hand viewer-left holds bag strap; LEFT hand viewer-right near hip. Exactly one sheathed gold/brown sword at anatomical LEFT hip viewer-right, with jade bead/red tassel. No bird pet or second bag/sword.
+
+## animations/collectible-f01-minion-06/front3q/idle/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-06/front3q/idle/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guiyanjianshi-idle/native-frame-01-rest-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-06-master-v1.png` — Cheerful young male travelling swordsman with chestnut tousled hair/high ponytail, jade-gold hair tie/pale-teal ribbons, warm brown eyes and rounded youthful face. Pale-aqua cloud travel scarf, green/gold short robe, ivory cloud trousers/sleeves, jade/gold boots. One ivory gold-cloud travel bag/red tassel and one blue-grey bedroll across upper back. Anatomical RIGHT hand viewer-left holds bag strap; LEFT hand viewer-right near hip. Exactly one sheathed gold/brown sword at anatomical LEFT hip viewer-right, with jade bead/red tassel. No bird pet or second bag/sword.
+
+## animations/collectible-f01-minion-06/front3q/idle/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-06/front3q/idle/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guiyanjianshi-idle/native-frame-02-inhale-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-06-master-v1.png` — Cheerful young male travelling swordsman with chestnut tousled hair/high ponytail, jade-gold hair tie/pale-teal ribbons, warm brown eyes and rounded youthful face. Pale-aqua cloud travel scarf, green/gold short robe, ivory cloud trousers/sleeves, jade/gold boots. One ivory gold-cloud travel bag/red tassel and one blue-grey bedroll across upper back. Anatomical RIGHT hand viewer-left holds bag strap; LEFT hand viewer-right near hip. Exactly one sheathed gold/brown sword at anatomical LEFT hip viewer-right, with jade bead/red tassel. No bird pet or second bag/sword.
+
+## animations/collectible-f01-minion-06/front3q/idle/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-06/front3q/idle/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guiyanjianshi-idle/native-frame-03-blink-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-06-master-v1.png` — Cheerful young male travelling swordsman with chestnut tousled hair/high ponytail, jade-gold hair tie/pale-teal ribbons, warm brown eyes and rounded youthful face. Pale-aqua cloud travel scarf, green/gold short robe, ivory cloud trousers/sleeves, jade/gold boots. One ivory gold-cloud travel bag/red tassel and one blue-grey bedroll across upper back. Anatomical RIGHT hand viewer-left holds bag strap; LEFT hand viewer-right near hip. Exactly one sheathed gold/brown sword at anatomical LEFT hip viewer-right, with jade bead/red tassel. No bird pet or second bag/sword.
+
+## animations/collectible-f01-minion-06/front3q/idle/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-06/front3q/idle/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/guiyanjianshi-idle/native-frame-04-exhale-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-06-master-v1.png` — Cheerful young male travelling swordsman with chestnut tousled hair/high ponytail, jade-gold hair tie/pale-teal ribbons, warm brown eyes and rounded youthful face. Pale-aqua cloud travel scarf, green/gold short robe, ivory cloud trousers/sleeves, jade/gold boots. One ivory gold-cloud travel bag/red tassel and one blue-grey bedroll across upper back. Anatomical RIGHT hand viewer-left holds bag strap; LEFT hand viewer-right near hip. Exactly one sheathed gold/brown sword at anatomical LEFT hip viewer-right, with jade bead/red tassel. No bird pet or second bag/sword.
+
+## animations/collectible-f01-minion-07/front3q/enter/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-07/front3q/enter/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/shuangmeijianshi-enter/native-frame-01-gather-grounded-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-07-master-v1.png` — Kind elderly FEMALE grandmother sword teacher, softly rounded wrinkled face, warm brown eyes, thick white frost eyebrows, no beard/moustache, silver-white compact high bun with gold-cloud jade hairpin/tiny ivory flowers and jade ribbons. Jade-green/ivory robe with thick ivory FUR collar/sleeves/hem, warm-gold clouds, dark-jade loose trousers, low dark-jade ivory-soled boots/gold-jade clasps, jade rings/green tassels. Two elderly feminine hands stack on ONE SHEATHED sword pommel slightly viewer-left in front. Long charcoal-jade gold-decorated scabbard, white-jade taiji charm, jade ornaments/green tassels. Never a man, young girl, cane, exposed blade or second sword.
+
+## animations/collectible-f01-minion-07/front3q/enter/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-07/front3q/enter/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/shuangmeijianshi-enter/native-frame-02-prepare-grounded-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-07-master-v1.png` — Kind elderly FEMALE grandmother sword teacher, softly rounded wrinkled face, warm brown eyes, thick white frost eyebrows, no beard/moustache, silver-white compact high bun with gold-cloud jade hairpin/tiny ivory flowers and jade ribbons. Jade-green/ivory robe with thick ivory FUR collar/sleeves/hem, warm-gold clouds, dark-jade loose trousers, low dark-jade ivory-soled boots/gold-jade clasps, jade rings/green tassels. Two elderly feminine hands stack on ONE SHEATHED sword pommel slightly viewer-left in front. Long charcoal-jade gold-decorated scabbard, white-jade taiji charm, jade ornaments/green tassels. Never a man, young girl, cane, exposed blade or second sword.
+
+## animations/collectible-f01-minion-07/front3q/enter/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-07/front3q/enter/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/shuangmeijianshi-enter/native-frame-03-present-grounded-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-07-master-v1.png` — Kind elderly FEMALE grandmother sword teacher, softly rounded wrinkled face, warm brown eyes, thick white frost eyebrows, no beard/moustache, silver-white compact high bun with gold-cloud jade hairpin/tiny ivory flowers and jade ribbons. Jade-green/ivory robe with thick ivory FUR collar/sleeves/hem, warm-gold clouds, dark-jade loose trousers, low dark-jade ivory-soled boots/gold-jade clasps, jade rings/green tassels. Two elderly feminine hands stack on ONE SHEATHED sword pommel slightly viewer-left in front. Long charcoal-jade gold-decorated scabbard, white-jade taiji charm, jade ornaments/green tassels. Never a man, young girl, cane, exposed blade or second sword.
+
+## animations/collectible-f01-minion-07/front3q/hurt/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-07/front3q/hurt/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/shuangmeijianshi-hurt/native-frame-01-impact-grounded-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-07-master-v1.png` — Kind elderly FEMALE grandmother sword teacher, softly rounded wrinkled face, warm brown eyes, thick white frost eyebrows, no beard/moustache, silver-white compact high bun with gold-cloud jade hairpin/tiny ivory flowers and jade ribbons. Jade-green/ivory robe with thick ivory FUR collar/sleeves/hem, warm-gold clouds, dark-jade loose trousers, low dark-jade ivory-soled boots/gold-jade clasps, jade rings/green tassels. Two elderly feminine hands stack on ONE SHEATHED sword pommel slightly viewer-left in front. Long charcoal-jade gold-decorated scabbard, white-jade taiji charm, jade ornaments/green tassels. Never a man, young girl, cane, exposed blade or second sword.
+
+## animations/collectible-f01-minion-07/front3q/hurt/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-07/front3q/hurt/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/shuangmeijianshi-hurt/native-frame-02-recoil-grounded-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-07-master-v1.png` — Kind elderly FEMALE grandmother sword teacher, softly rounded wrinkled face, warm brown eyes, thick white frost eyebrows, no beard/moustache, silver-white compact high bun with gold-cloud jade hairpin/tiny ivory flowers and jade ribbons. Jade-green/ivory robe with thick ivory FUR collar/sleeves/hem, warm-gold clouds, dark-jade loose trousers, low dark-jade ivory-soled boots/gold-jade clasps, jade rings/green tassels. Two elderly feminine hands stack on ONE SHEATHED sword pommel slightly viewer-left in front. Long charcoal-jade gold-decorated scabbard, white-jade taiji charm, jade ornaments/green tassels. Never a man, young girl, cane, exposed blade or second sword.
+
+## animations/collectible-f01-minion-07/front3q/hurt/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-07/front3q/hurt/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/shuangmeijianshi-hurt/native-frame-03-ease-grounded-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-07-master-v1.png` — Kind elderly FEMALE grandmother sword teacher, softly rounded wrinkled face, warm brown eyes, thick white frost eyebrows, no beard/moustache, silver-white compact high bun with gold-cloud jade hairpin/tiny ivory flowers and jade ribbons. Jade-green/ivory robe with thick ivory FUR collar/sleeves/hem, warm-gold clouds, dark-jade loose trousers, low dark-jade ivory-soled boots/gold-jade clasps, jade rings/green tassels. Two elderly feminine hands stack on ONE SHEATHED sword pommel slightly viewer-left in front. Long charcoal-jade gold-decorated scabbard, white-jade taiji charm, jade ornaments/green tassels. Never a man, young girl, cane, exposed blade or second sword.
+
+## animations/collectible-f01-minion-07/front3q/hurt/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-07/front3q/hurt/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/shuangmeijianshi-hurt/native-frame-04-recover-grounded-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-07-master-v1.png` — Kind elderly FEMALE grandmother sword teacher, softly rounded wrinkled face, warm brown eyes, thick white frost eyebrows, no beard/moustache, silver-white compact high bun with gold-cloud jade hairpin/tiny ivory flowers and jade ribbons. Jade-green/ivory robe with thick ivory FUR collar/sleeves/hem, warm-gold clouds, dark-jade loose trousers, low dark-jade ivory-soled boots/gold-jade clasps, jade rings/green tassels. Two elderly feminine hands stack on ONE SHEATHED sword pommel slightly viewer-left in front. Long charcoal-jade gold-decorated scabbard, white-jade taiji charm, jade ornaments/green tassels. Never a man, young girl, cane, exposed blade or second sword.
+
+## animations/collectible-f01-minion-07/front3q/idle/source/frame-01-v1.png
+
+来源：`animations/collectible-f01-minion-07/front3q/idle/source/frame-01-v1.png.generation.json`；提示词：`prompts/continuation-20261127/shuangmeijianshi-idle/native-frame-01-rest-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-07-master-v1.png` — Kind elderly FEMALE grandmother sword teacher, softly rounded wrinkled face, warm brown eyes, thick white frost eyebrows, no beard/moustache, silver-white compact high bun with gold-cloud jade hairpin/tiny ivory flowers and jade ribbons. Jade-green/ivory robe with thick ivory FUR collar/sleeves/hem, warm-gold clouds, dark-jade loose trousers, low dark-jade ivory-soled boots/gold-jade clasps, jade rings/green tassels. Two elderly feminine hands stack on ONE SHEATHED sword pommel slightly viewer-left in front. Long charcoal-jade gold-decorated scabbard, white-jade taiji charm, jade ornaments/green tassels. Never a man, young girl, cane, exposed blade or second sword.
+
+## animations/collectible-f01-minion-07/front3q/idle/source/frame-02-v1.png
+
+来源：`animations/collectible-f01-minion-07/front3q/idle/source/frame-02-v1.png.generation.json`；提示词：`prompts/continuation-20261127/shuangmeijianshi-idle/native-frame-02-inhale-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-07-master-v1.png` — Kind elderly FEMALE grandmother sword teacher, softly rounded wrinkled face, warm brown eyes, thick white frost eyebrows, no beard/moustache, silver-white compact high bun with gold-cloud jade hairpin/tiny ivory flowers and jade ribbons. Jade-green/ivory robe with thick ivory FUR collar/sleeves/hem, warm-gold clouds, dark-jade loose trousers, low dark-jade ivory-soled boots/gold-jade clasps, jade rings/green tassels. Two elderly feminine hands stack on ONE SHEATHED sword pommel slightly viewer-left in front. Long charcoal-jade gold-decorated scabbard, white-jade taiji charm, jade ornaments/green tassels. Never a man, young girl, cane, exposed blade or second sword.
+
+## animations/collectible-f01-minion-07/front3q/idle/source/frame-03-v1.png
+
+来源：`animations/collectible-f01-minion-07/front3q/idle/source/frame-03-v1.png.generation.json`；提示词：`prompts/continuation-20261127/shuangmeijianshi-idle/native-frame-03-blink-v1.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-07-master-v1.png` — Kind elderly FEMALE grandmother sword teacher, softly rounded wrinkled face, warm brown eyes, thick white frost eyebrows, no beard/moustache, silver-white compact high bun with gold-cloud jade hairpin/tiny ivory flowers and jade ribbons. Jade-green/ivory robe with thick ivory FUR collar/sleeves/hem, warm-gold clouds, dark-jade loose trousers, low dark-jade ivory-soled boots/gold-jade clasps, jade rings/green tassels. Two elderly feminine hands stack on ONE SHEATHED sword pommel slightly viewer-left in front. Long charcoal-jade gold-decorated scabbard, white-jade taiji charm, jade ornaments/green tassels. Never a man, young girl, cane, exposed blade or second sword.
+
+## animations/collectible-f01-minion-07/front3q/idle/source/frame-04-v1.png
+
+来源：`animations/collectible-f01-minion-07/front3q/idle/source/frame-04-v1.png.generation.json`；提示词：`prompts/continuation-20261127/shuangmeijianshi-idle/native-frame-04-exhale-grounded-v2.txt`。
+
+- 参考 1：`E:\work\lingfu-duiyi-art\art\characters\collectible-f01-minion-07-master-v1.png` — Kind elderly FEMALE grandmother sword teacher, softly rounded wrinkled face, warm brown eyes, thick white frost eyebrows, no beard/moustache, silver-white compact high bun with gold-cloud jade hairpin/tiny ivory flowers and jade ribbons. Jade-green/ivory robe with thick ivory FUR collar/sleeves/hem, warm-gold clouds, dark-jade loose trousers, low dark-jade ivory-soled boots/gold-jade clasps, jade rings/green tassels. Two elderly feminine hands stack on ONE SHEATHED sword pommel slightly viewer-left in front. Long charcoal-jade gold-decorated scabbard, white-jade taiji charm, jade ornaments/green tassels. Never a man, young girl, cane, exposed blade or second sword.
 
 ## animations/hero-01/front3q/cast/source/frame-01-v1.png
 

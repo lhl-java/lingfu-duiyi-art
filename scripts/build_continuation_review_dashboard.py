@@ -23,7 +23,9 @@ contract = read('animations/action-contract.json')
 passed = {a['id'] for a in contract['actions'] if a.get('acceptanceStatus', '').startswith('passed_')}
 summary = read('qa/current-delivery-audit.json')['summary']
 groups = []
-for version, title in [(21, '鲁智深退场、孙悟空受击与出场、唐三藏待机与受击、桃木剑灵待机'),
+for version, title in [(23, '唐三藏攻击与退场、桃木剑灵出场与攻击、归雁剑士出场、霜眉剑师待机与受击'),
+                       (22, '孙悟空攻击与退场、唐三藏出场、桃木剑灵受击、归雁剑士待机与受击'),
+                       (21, '鲁智深退场、孙悟空受击与出场、唐三藏待机与受击、桃木剑灵待机'),
                        (19, '林冲受击、鲁智深攻击、孙悟空待机'),
                        (18, '武松攻击与退场、鲁智深出场'),
                        (17, '林冲待机、武松出场、鲁智深待机与受击'),
@@ -69,8 +71,8 @@ groups.extend([
          scope='按页面各独立项验收；页面也保留上列动作，避免重复提交结论。'),
     dict(title='棋盘原生图块与分层拼装规格', pending=None, total=None,
          page='previews/continuation-20261127/board01-native-tiles/assembled-v1/index.html',
-         sourceRecord=None,
-         scope='制作规格仍待选择：1:1原生分层拼装，或每层必须有单张原生1920×1080源图。规格选择不等于棋盘美术通过。'),
+         sourceRecord='records/user-reviews/20261203/board-native-assembly-method-confirmed.json',
+         scope='用户已明确允许原生图层／图块按1:1拼装至1920×1080并保留透明留边，禁止放大像素。此项仅确认制作方法；六套棋盘画面、接缝、透明边及玩法净空仍逐套验收。'),
 ])
 body = []
 for group in groups:

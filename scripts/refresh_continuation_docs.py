@@ -139,6 +139,12 @@ def main():
             f"{summary.get('uiSpringThemeAcceptedStates', 0)}/{summary['uiRequiredStates']} 状态，其他状态另行验收。")
 
     def authorization(document):
+        if publication.get('migrationBackup'):
+            return (f"唯一制作仓库：`{ROOT.as_posix()}`。当前本地分支 `{branch}`；本次获准的私有换机备份为 "
+                f"[luyuan-cpp/lingfu-duiyi-art-backup]({repository})，远端分支 `{publication['branch']}`。"
+                "本地专用远端为 `migration-private`，旧 `origin` 仍是历史公开库，后续迁移成果只推指定私有目标。"
+                f"完整接续与恢复步骤见 {link(document, '换机交接', 'docs/PRIVATE-MIGRATION-20261203.md')}；"
+                "制作已暂停，上传及独立取回验证以具体迁移回执为准，不代表整款终版。")
         return (f"唯一制作仓库：`{ROOT.as_posix()}`。当前分支 `{branch}`；成果远端 "
             f"[lhl-java/lingfu-duiyi-art]({repository})（{publication['visibility']}），"
             f"`origin` 已配置为 `{origin or repository}`。用户已授权在本仓库正常 commit、push 及补全 pull；"
@@ -331,6 +337,12 @@ def main():
             +str(summary['completeActionCandidatesProduced'])+'套（其中'+str(len(blocked))
             +'套存在明确返修阻塞）；另有'
             +str(summary['requiredActions']-summary['fullActionPackagesOnDisk'])+'套尚无完整包。\n')
+        board_method='records/user-reviews/20261203/board-native-assembly-method-confirmed.json'
+        if within(board_method).is_file():
+            content += ('\n用户已确认棋盘允许原生图层／图块按1:1拼装至1920×1080，允许透明留边且禁止放大像素。'
+                '此前每层必须单张原生1920的制作门槛按此次新决定调整；旧检查历史保留。'
+                '这项决定不授予棋盘画面通过，接缝、透明边、层序和玩法净空仍须实际检查并目验。'
+                +link(name,'棋盘制作规格实际确认记录',board_method)+'。\n')
         nine_qa='classic-expansion-20261129/zhubajie-master-v2-nine-tines/qa.json'
         if within(nine_qa).is_file() and read(nine_qa).get('userReviewConfirmed') is not True:
             content += ('\n猪八戒旧母图验收历史保留；实查旧耙头十齿与九齿设定冲突，旧待机/受击暂需返修。'

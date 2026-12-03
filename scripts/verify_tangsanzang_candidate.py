@@ -4,7 +4,7 @@ from datetime import datetime,timezone
 from pathlib import Path
 from urllib.parse import unquote
 from PIL import Image
-from package_tangsanzang_candidate import ROOT,SPECS,paths,protected,read,write,sha,clean
+from package_tangsanzang_candidate import ROOT,SPECS,paths,protected,read,write,sha,clean,valid_capture_receipt
 p=argparse.ArgumentParser();p.add_argument('action',choices=list(SPECS));args=p.parse_args();action=args.action;spec=SPECS[action];ps=paths(action);m=read(ps['measure']);a=read(ps['output']+'/animation.json');plan=read(ps['plan']);refs=read(ps['refs']);N=len(plan['frames'])
 reg='records/continuation-20261127/tangsanzang-registration-plan.json';regsha=sha(reg);assert protected(action)==m['protectedSourceHashes'] and plan['sharedRootRegistrationSha256']==regsha
 assert read(reg)['sourceAnchorTopLeft']==[639.75,1206] and a['anchorTopLeft']==[684.75,1251]
@@ -20,7 +20,7 @@ with Image.open(ROOT/ps['output']/'atlas.png') as atlas:
   assert g['references'][0]['path']=='classic-expansion-20261129/tangsanzang-master-v1/source.png'
   for ref in g['references']:assert ref['actuallyViewedBeforeCall'] and ref['actuallyAttached'] and sha(ref['path'])==ref['sha256'] and Path(ref['absolutePath']).is_absolute()
   text=(ROOT/f['prompt']).read_text(encoding='utf-8');assert g['actualPrompt']==(text.strip() if g.get('submittedPromptWhitespaceTrimmed') else text) and sha(f['prompt'])==g['promptSha256'] and g['generationPlanSha256']==sha(g['generationPlan'])
-  assert g['submittedParameters']==dict(transparent_background=True,referenced_image_paths=[r['absolutePath'] for r in g['references']]) and rc['target']==f['source'] and rc['captureSameExec'] is True and g['actualModel'] is None and g['actualQuality'] is None
+  assert g['submittedParameters']==dict(transparent_background=True,referenced_image_paths=[r['absolutePath'] for r in g['references']]) and rc['target']==f['source'] and valid_capture_receipt(action,f,rc) and g['actualModel'] is None and g['actualQuality'] is None
   with Image.open(ROOT/f['source']) as src,Image.open(ROOT/ps['output']/e['file']) as out:
    assert src.size==(1254,1254) and src.mode=='RGBA' and out.size==(1344,1344) and out.mode=='RGBA' and out.crop((45,45,1299,1299)).tobytes()==clean(src).tobytes()
    for b in [(0,0,1344,45),(0,1299,1344,1344),(0,45,45,1299),(1299,45,1344,1299)]:assert out.crop(b).getchannel('A').getbbox() is None

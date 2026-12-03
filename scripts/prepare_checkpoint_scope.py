@@ -11,7 +11,8 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 ALLOWED = {'animations', 'art', 'branding', 'delivery', 'docs', 'logs', 'previews',
-           'prompts', 'qa', 'records', 'scripts', 'classic-expansion-20261129'}
+           'prompts', 'qa', 'records', 'scripts', 'classic-expansion-20261129',
+           'migration-recovery-20261203'}
 ENV = {**os.environ, 'GIT_OPTIONAL_LOCKS': '0'}
 
 

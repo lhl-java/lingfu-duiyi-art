@@ -1,0 +1,212 @@
+{
+  "entityId": "classic-xiyou-sunwukong",
+  "actionId": "exit",
+  "recordedAt": "2026-12-03T09:43:52.364539+00:00",
+  "animation": "delivery/animations/classic-xiyou-sunwukong/front3q/exit/animation.json",
+  "animationSha256": "448f766c7992ed38ee986e01f98c4dcd0aabf932357b15e36c0d353dfdc78127",
+  "sourceCount": 6,
+  "frameCount": 6,
+  "durationsMs": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    160
+  ],
+  "totalDurationMs": 560,
+  "events": [
+    {
+      "name": "custom:leave",
+      "atMs": 400
+    }
+  ],
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 0,
+  "warnings": [
+    {
+      "id": "pending_user_full_speed_review",
+      "severity": "review_required",
+      "note": "待用户以512及128明暗原速预览审核整段；只完成静态contact与靴底grid实际检查，未GUI播放，0自授人审，Unity未验证。"
+    },
+    {
+      "id": "native_head_fur_tail_volume_requires_playback_review",
+      "severity": "review_required",
+      "frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "note": "挥手期间头发上缘与卷尾轮廓有真实绘制差异；双靴稳定，仍须确认原速头身体积及挥手/收手衔接。"
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/exit/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/exit/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/exit/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/exit/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 5,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/exit/source/frame-05-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 6,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/exit/source/frame-06-v1.png"
+      ]
+    }
+  ],
+  "measurements": "qa/continuation-20261127/sunwukong-exit-runtime-v2-native-measurements.json",
+  "manualObservation": "qa/continuation-20261127/sunwukong-exit-runtime-v2-manual-observation.json",
+  "registration": "qa/continuation-20261127/sunwukong-exit-runtime-v2-registration.json",
+  "referenceList": "records/continuation-20261127/sunwukong-exit-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/sunwukong-exit-reference-list.md",
+  "contactSheet": "delivery/animations/classic-xiyou-sunwukong/front3q/exit/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/classic-xiyou-sunwukong/front3q/exit/previews/exit-light-512.gif",
+  "previews": [
+    "delivery/animations/classic-xiyou-sunwukong/front3q/exit/previews/exit-light-512.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/exit/previews/exit-light-128.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/exit/previews/exit-dark-512.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/exit/previews/exit-dark-128.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/exit/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/exit/previews/exit-light-512.gif",
+      "sha256": "f4a05b1d5bedef33c4d2a2ef3dff0be8cbf2a2a8e20bc646ed3f914d2e63de17",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        160
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/exit/previews/exit-light-128.gif",
+      "sha256": "7620419378a27d577f1ecb1508a843f7caa1762635e15fc2c22290d976ead878",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        160
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/exit/previews/exit-dark-512.gif",
+      "sha256": "2e1b6228d103ab2ec44d4332f75992ee5246dc19786dd73aa3baee6e90d3e6ad",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        160
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/exit/previews/exit-dark-128.gif",
+      "sha256": "1886bdafe4d766f939ff86334180615af472fe87553e81f3dfc1d9b5f1d24e12",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        160
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "technicalChecks": {
+    "allNativeGenerationsDistinct": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261203/anim-classic-xiyou-sunwukong-portrait-exit.json",
+    "evidenceSha256": "25edd976a24c05eeb8f46adb205eba4e86a9ef7e93b8a86f9971f7c494d185bd",
+    "observedAt": "2026-12-03T10:06:38.468941+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-xiyou-sunwukong/front3q/exit/atlas.png",
+      "sha256": "501c1912917312dec4ab703a6a380a0fa409f480612805596e81d66b625b4957"
+    },
+    "reviewedSequenceSha256": "ae0a3670df5c73d7127768c7e83e75881fd0bf736cd95370fc024ffc179b0cae",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": null,
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "warningsRecordedBeforeUserApproval": true
+}

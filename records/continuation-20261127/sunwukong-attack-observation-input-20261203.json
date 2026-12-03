@@ -1,0 +1,43 @@
+{
+  "motionObservation": "实际查看原生明暗contact及1:1靴底grid：ready→windup→strike→followthrough→retract→recover可区分，单一完整红金棒仅在画面左解剖右手，画面右空左手配合；金猴脸、金箍无羽冠、红巾金玉甲白裤青带及完整卷金尾保留。第1帧v2解剖重绘后，原先外跨的左脚回到身体下方。只完成静态联系表核查，未GUI观看原速整段。",
+  "rootObservation": "冻结native根[637,1196]仅元数据。第1帧原左靴support约317.5/y1203→v2约451.5/y1191；与第2帧完整左靴约434.5/y1206的横差由117px降到17px。完整左靴观察需扩展到x180..570，第3帧左鞋部分超出冻结x400..570ROI，原自动proxy423.5并非完整鞋底中心，扩展测量约395.5；第2→3左鞋横差约39px，右鞋781→817.5约36.5px。真实轻微站姿、鞋体积及头身位置变化保留为目验WARN；未平移、缩放或鞋底吸附。",
+  "warnings": [
+    {
+      "id": "pending_user_full_speed_review",
+      "severity": "review_required",
+      "note": "待用户以512及128明暗原速预览审核整段连续性；未自授人审，Unity未验证。"
+    },
+    {
+      "id": "remaining_boot_and_body_motion_requires_review",
+      "severity": "review_required",
+      "frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "note": "已修复原frame1→2左靴117px跳动；仍有2→3完整左靴约39px及右靴36.5px横向变化与15px以内鞋底高低变化，须原速目验，不能称固定脚位通过。"
+    },
+    {
+      "id": "fixed_left_boot_roi_partially_crops_frame3",
+      "severity": "measurement_caveat",
+      "frame": 3,
+      "region": [
+        400,
+        1060,
+        570,
+        1245
+      ],
+      "supplementalBootOnlyRegion": [
+        180,
+        1060,
+        570,
+        1245
+      ],
+      "supplementalLeftSoleSupportXProxy": 395.5,
+      "note": "冻结ROI自动proxy只观测到部分左靴；此补充来自实际查看完整靴底grid及只读扩展观测，不用于移动图像。"
+    }
+  ]
+}

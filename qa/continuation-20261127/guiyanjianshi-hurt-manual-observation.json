@@ -1,0 +1,64 @@
+{
+  "motionObservation": "Actually viewed native light/dark contact and1:1 boot grid. Impact opens mouth and leans back, recoil narrows one eye, ease returns quickly to a smile, final recovers. Young male travelling identity, ponytail, jade/teal/ivory materials, one bag/bedroll and sheathed sword remain. Right hand holds bag strap in all frames; empty left hand opens for balance then settles. Full-speed transition has not been inspected.",
+  "rootObservation": "Own frozen root unchanged [630.5,1221]→[675.5,1266], no per-frame shift. Left boot native proxy x439.5/458.5/468.5/468.5 and soleY1229/1223/1222/1221; right x763.5/766.5/797.5/794, soleY1201/1203/1204/1204. Impact leans with boot-shape/support difference about27.5/30px from master and recoil→ease right proxy31px; retained explicitly for original-speed review, no snapped roots. All tips complete, native top margins13/14/10/20px below requested24 but no alpha>8 edge contact.",
+  "warnings": [
+    {
+      "id": "impact_boot_support_variation",
+      "severity": "review_required",
+      "frame": 1,
+      "value": {
+        "leftXDifferenceFromMaster": -27.5,
+        "rightXDifferenceFromMaster": -30,
+        "leftSoleYDifferenceFromMaster": 8
+      },
+      "note": "Native reaction includes changed boot angles and support position; no image translation, scale or foot snapping. Requires original-speed review for sliding."
+    },
+    {
+      "id": "recoil_to_ease_right_boot_change",
+      "severity": "review_required",
+      "frame": 3,
+      "value": {
+        "previousX": 766.5,
+        "currentX": 797.5,
+        "differencePx": 31
+      },
+      "note": "Recovery changes right boot silhouette/support about31px. Native1:1 grid inspected; full-speed review still pending."
+    },
+    {
+      "id": "reaction_expression_returns_to_smile_on_ease",
+      "severity": "review_required",
+      "frame": 3,
+      "note": "Expression becomes cheerful at160ms ease onset, following surprised/winking impact/recoil. Check whether recovery feels too quick at original speed."
+    }
+  ],
+  "entityId": "collectible-f01-minion-06",
+  "actionId": "hurt",
+  "recordedAt": "2026-12-03T09:46:57.442094+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/guiyanjianshi-hurt-native-contact.png",
+    "qa/continuation-20261127/guiyanjianshi-hurt-native-foot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    630.5,
+    1221
+  ],
+  "anchorTopLeft": [
+    675.5,
+    1266
+  ],
+  "sharedRootRegistration": "records/continuation-20261127/guiyanjianshi-registration-plan.json",
+  "sharedRootRegistrationSha256": "c9a0916400a9fb7e7febb7069a48c71b2abbde9bf9d09b96f0024725eadabbdd",
+  "originalSpeedPlaybackActuallyViewed": false,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "postPackageContactsActuallyViewed": true,
+  "postPackageViewTool": "tools.view_image",
+  "postPackageInspectedFiles": [
+    "delivery/animations/collectible-f01-minion-06/front3q/hurt/previews/contact-light-dark.png",
+    "delivery/animations/collectible-f01-minion-06/front3q/hurt/previews/contact-128-light-dark.png"
+  ]
+}

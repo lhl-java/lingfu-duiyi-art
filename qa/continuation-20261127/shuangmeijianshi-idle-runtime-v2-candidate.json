@@ -1,0 +1,151 @@
+{
+  "entityId": "collectible-f01-minion-07",
+  "actionId": "idle",
+  "recordedAt": "2026-12-03T09:58:28.229548+00:00",
+  "animation": "delivery/animations/collectible-f01-minion-07/front3q/idle/animation.json",
+  "animationSha256": "b8bc8fbd1afcff9332682b4d8da2632753ce50850ee5467f5f877ef147d6d398",
+  "sourceCount": 4,
+  "frameCount": 4,
+  "durationsMs": [
+    500,
+    420,
+    180,
+    500
+  ],
+  "totalDurationMs": 1600,
+  "events": [],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 0,
+  "warnings": [
+    {
+      "id": "pending_user_original_speed_idle_cycle_review",
+      "severity": "review_required",
+      "note": "未GUI观看1600ms整段回环，需用户512/128明暗原速审核呼吸/眨眼/回环节奏；0自授人审，Unity未验证。"
+    },
+    {
+      "id": "native_hair_fur_ribbon_strokes_require_review",
+      "severity": "review_required",
+      "note": "各帧白发/毛边/丝带有真实绘制纹理细差，需原速确认128实际尺度体积与边缘稳定性。"
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/idle/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/idle/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/idle/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/idle/source/frame-04-v1.png"
+      ]
+    }
+  ],
+  "measurements": "qa/continuation-20261127/shuangmeijianshi-idle-runtime-v2-native-measurements.json",
+  "manualObservation": "qa/continuation-20261127/shuangmeijianshi-idle-runtime-v2-manual-observation.json",
+  "registration": "qa/continuation-20261127/shuangmeijianshi-idle-runtime-v2-registration.json",
+  "referenceList": "records/continuation-20261127/shuangmeijianshi-idle-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/shuangmeijianshi-idle-reference-list.md",
+  "contactSheet": "delivery/animations/collectible-f01-minion-07/front3q/idle/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/collectible-f01-minion-07/front3q/idle/previews/idle-light-512.gif",
+  "previews": [
+    "delivery/animations/collectible-f01-minion-07/front3q/idle/previews/idle-light-512.gif",
+    "delivery/animations/collectible-f01-minion-07/front3q/idle/previews/idle-light-128.gif",
+    "delivery/animations/collectible-f01-minion-07/front3q/idle/previews/idle-dark-512.gif",
+    "delivery/animations/collectible-f01-minion-07/front3q/idle/previews/idle-dark-128.gif",
+    "delivery/animations/collectible-f01-minion-07/front3q/idle/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/collectible-f01-minion-07/front3q/idle/previews/idle-light-512.gif",
+      "sha256": "2f4b92422b4e0bd98806a36856ebe967761b0c03dbfd7609dcb115f89f223284",
+      "frameCount": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "previewRepeats": true,
+      "clipLoop": true
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-07/front3q/idle/previews/idle-light-128.gif",
+      "sha256": "ebed418aaf45be342f1af1630b06b4827291d8306b71afaeb108c6351168ec26",
+      "frameCount": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "previewRepeats": true,
+      "clipLoop": true
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-07/front3q/idle/previews/idle-dark-512.gif",
+      "sha256": "2f3004013f210c3436cac79ae655ca27f588e372a8e949acd924e7b0d1925531",
+      "frameCount": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "previewRepeats": true,
+      "clipLoop": true
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-07/front3q/idle/previews/idle-dark-128.gif",
+      "sha256": "ed5b01830b72e8ca73ceb58c4cc5721ef75a30bbe2f9c4f017dccf5aa3e3d487",
+      "frameCount": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "previewRepeats": true,
+      "clipLoop": true
+    }
+  ],
+  "technicalChecks": {
+    "allNativeGenerationsDistinct": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false
+}

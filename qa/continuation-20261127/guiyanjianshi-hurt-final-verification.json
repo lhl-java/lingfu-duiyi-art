@@ -1,0 +1,195 @@
+{
+  "entityId": "collectible-f01-minion-06",
+  "actionId": "hurt",
+  "recordedAt": "2026-12-03T09:47:33.798829+00:00",
+  "technicalPixelProvenanceAndTimingChecksPassed": true,
+  "sourceCount": 4,
+  "nativeSourceSHA256": [
+    "ed5f6ca355ee9033854f0026cd149cba487860475bb8cc08612f24e22ce69ef0",
+    "6536def14a78245383692ae7b34e8c5f34e7bddb01511de028c9ad91a0298c8d",
+    "065acce58178031b74b127570fae1a6eb17f2e50a86e17972ea83861dda543d6",
+    "702675064edb5c7c1403ad79e7e8d6504d39510eefb06d80a38eeac8b9c6aaf3"
+  ],
+  "sharedFrozenRegistrationSHA256": "c9a0916400a9fb7e7febb7069a48c71b2abbde9bf9d09b96f0024725eadabbdd",
+  "nativeInputsUnchanged": true,
+  "allPromptReferenceAndBirthPlanHashesVerified": true,
+  "uniformAlphaLE8And45PaddingPixelExact": true,
+  "atlasSlicesPixelExact": true,
+  "fourGIFsIntegerTimingVerified": true,
+  "eventAtCorrectFrameStart": true,
+  "allHTMLStaticLinksExist": true,
+  "native24pxMarginExceptions": [
+    {
+      "frame": 1,
+      "margins": [
+        139,
+        13,
+        154,
+        25
+      ],
+      "requestedMinimumPx": 24,
+      "visibleEdgeContact": false
+    },
+    {
+      "frame": 2,
+      "margins": [
+        139,
+        14,
+        217,
+        31
+      ],
+      "requestedMinimumPx": 24,
+      "visibleEdgeContact": false
+    },
+    {
+      "frame": 3,
+      "margins": [
+        212,
+        10,
+        258,
+        32
+      ],
+      "requestedMinimumPx": 24,
+      "visibleEdgeContact": false
+    },
+    {
+      "frame": 4,
+      "margins": [
+        177,
+        20,
+        260,
+        33
+      ],
+      "requestedMinimumPx": 24,
+      "visibleEdgeContact": false
+    }
+  ],
+  "originalSpeedPlaybackActuallyViewed": false,
+  "postPackageContactsActuallyViewed": true,
+  "warnings": [
+    {
+      "id": "impact_boot_support_variation",
+      "severity": "review_required",
+      "frame": 1,
+      "value": {
+        "leftXDifferenceFromMaster": -27.5,
+        "rightXDifferenceFromMaster": -30,
+        "leftSoleYDifferenceFromMaster": 8
+      },
+      "note": "Native reaction includes changed boot angles and support position; no image translation, scale or foot snapping. Requires original-speed review for sliding."
+    },
+    {
+      "id": "recoil_to_ease_right_boot_change",
+      "severity": "review_required",
+      "frame": 3,
+      "value": {
+        "previousX": 766.5,
+        "currentX": 797.5,
+        "differencePx": 31
+      },
+      "note": "Recovery changes right boot silhouette/support about31px. Native1:1 grid inspected; full-speed review still pending."
+    },
+    {
+      "id": "reaction_expression_returns_to_smile_on_ease",
+      "severity": "review_required",
+      "frame": 3,
+      "note": "Expression becomes cheerful at160ms ease onset, following surprised/winking impact/recoil. Check whether recovery feels too quick at original speed."
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 1,
+      "severity": "review_required",
+      "value": [
+        139,
+        13,
+        154,
+        25
+      ],
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/hurt/source/frame-01-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/hurt/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 2,
+      "severity": "review_required",
+      "value": [
+        139,
+        14,
+        217,
+        31
+      ],
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/hurt/source/frame-02-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/hurt/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 3,
+      "severity": "review_required",
+      "value": [
+        212,
+        10,
+        258,
+        32
+      ],
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/hurt/source/frame-03-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/hurt/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 4,
+      "severity": "review_required",
+      "value": [
+        177,
+        20,
+        260,
+        33
+      ],
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/hurt/source/frame-04-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/hurt/source/frame-04-v1.png"
+      ]
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false
+}

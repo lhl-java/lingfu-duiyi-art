@@ -1,0 +1,24 @@
+{
+  "motionObservation": "已实际查看native明暗contact与1:1靴底grid：六帧依次为收神、抬空左手、掌心致意、小挥手峰值、收手、结束；姿势独立，单一完整红金如意棒始终在画面左解剖右手，画面右解剖左手为空。金猴脸、圆耳金箍无羽冠、红巾金玉甲白裤青带与完整附着卷金尾保留。没有用静态图平移、缩放、镜像、反放或伪动作。",
+  "rootObservation": "冻结native根[637,1196]→padding后[682,1241]只是元数据。原尺寸靴底grid观察：左靴support458..461（母458.5），sole1196..1198（母1196）；右靴support810.5..819（母816.5），sole1187..1190（母1187）。完整双靴位置基本稳定，真实轮廓差保留；未做鞋底吸附。头发上缘、面部表情和卷尾略有逐帧体积变化，须512/128原速目验。",
+  "warnings": [
+    {
+      "id": "pending_user_full_speed_review",
+      "severity": "review_required",
+      "note": "待用户以512及128明暗原速预览审核整段；只完成静态contact与靴底grid实际检查，未GUI播放，0自授人审，Unity未验证。"
+    },
+    {
+      "id": "native_head_fur_tail_volume_requires_playback_review",
+      "severity": "review_required",
+      "frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "note": "挥手期间头发上缘与卷尾轮廓有真实绘制差异；双靴稳定，仍须确认原速头身体积及挥手/收手衔接。"
+    }
+  ]
+}

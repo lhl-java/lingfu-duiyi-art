@@ -1,0 +1,46 @@
+{
+  "motionObservation": "已实际查看霜眉剑师native明暗contact与1:1靴底grid。四张为休息、轻微肩颈吸气、闭眼微笑眨眼、呼气恢复；白发白眉圆润皱纹老太太脸、无胡子，玉/象牙/金纹厚毛领服装保留。两只年长女性手全程叠握画面左前唯一完整黑金入鞘剑，白玉太极佩与绿穗齐全，没有拔刀、第二剑或拐杖。",
+  "rootObservation": "冻结native根[677.5,1225]→[722.5,1270]保持元数据。固定双靴ROI当前alpha>8/bottom7px观测：左support538.5..541.5/sole1212..1215，右817.5..819/1225..1228，母图同口径539.5/1212和818/1225；冻结登记使用bottom6px另口径，仍保留原537.5/1211、817.5/1224，不据此改根或对齐图像。可见鞋体与地面高度稳定，未平移/缩放/warp/镜像/鞋底吸附。",
+  "warnings": [
+    {
+      "id": "pending_user_original_speed_idle_cycle_review",
+      "severity": "review_required",
+      "note": "未GUI观看1600ms整段回环，需用户512/128明暗原速审核呼吸/眨眼/回环节奏；0自授人审，Unity未验证。"
+    },
+    {
+      "id": "native_hair_fur_ribbon_strokes_require_review",
+      "severity": "review_required",
+      "note": "各帧白发/毛边/丝带有真实绘制纹理细差，需原速确认128实际尺度体积与边缘稳定性。"
+    }
+  ],
+  "entityId": "collectible-f01-minion-07",
+  "actionId": "idle",
+  "recordedAt": "2026-12-03T09:58:24.847201+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/shuangmeijianshi-idle-runtime-v2-native-contact.png",
+    "qa/continuation-20261127/shuangmeijianshi-idle-runtime-v2-native-foot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    677.5,
+    1225
+  ],
+  "anchorTopLeft": [
+    722.5,
+    1270
+  ],
+  "sharedRootRegistration": "records/continuation-20261127/shuangmeijianshi-registration-plan.json",
+  "sharedRootRegistrationSha256": "697edf6d78d33874024ddbfb4496f4b2123d17d2eaac7134bcfad92aa309f339",
+  "originalSpeedPlaybackActuallyViewed": false,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "postPackageContactsActuallyViewed": true,
+  "postPackageViewTool": "tools.view_image",
+  "postPackageInspectedFiles": [
+    "delivery/animations/collectible-f01-minion-07/front3q/idle/previews/contact-light-dark.png",
+    "delivery/animations/collectible-f01-minion-07/front3q/idle/previews/contact-128-light-dark.png"
+  ]
+}

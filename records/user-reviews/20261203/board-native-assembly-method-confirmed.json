@@ -1,0 +1,25 @@
+{
+  "schema": "lingfu-duiyi.production-spec-decision.v1",
+  "source": "user_message_in_current_chat",
+  "reviewerType": "human_user",
+  "explicitUserConfirmation": true,
+  "sourceQuestionCallId": "call_5d4f0d8da60745a985bc8fe6d8f8faf2",
+  "questionItemId": "[\"request_user_input_async\",\"call_5d4f0d8da60745a985bc8fe6d8f8faf2\",0]",
+  "userQuestion": "为补齐 6 套棋盘，请确定 1920×1080 的制作规格：可采用原生图层／图块按 1:1 拼装、保留透明留边且不放大像素，还是每层都必须是单张原生 1920×1080？现有实际拼装预览：E:/work/lingfu-duiyi-art/previews/continuation-20261127/board01-native-tiles/assembled-v1/index.html。此次只确认制作规格，棋盘画面仍另行目验。",
+  "userQuote": "允许 1:1 原生图层／图块拼装（推荐）",
+  "observedAt": "2026-12-03T10:06:43.127387+00:00",
+  "timestampEvidence": "recorded_observation_time_not_message_service_time",
+  "decision": {
+    "outputCanvas": [
+      1920,
+      1080
+    ],
+    "nativePartsAssembledAtUnitScaleAllowed": true,
+    "transparentPaddingAllowed": true,
+    "upscalingAllowed": false,
+    "eachLayerSingleNative1920Required": false
+  },
+  "scope": "Production method authorization only; no visual acceptance of any board or scene.",
+  "newArtAcceptances": 0,
+  "unityValidation": "not_started"
+}

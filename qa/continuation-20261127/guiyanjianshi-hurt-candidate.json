@@ -1,0 +1,256 @@
+{
+  "entityId": "collectible-f01-minion-06",
+  "actionId": "hurt",
+  "recordedAt": "2026-12-03T09:47:00.517838+00:00",
+  "animation": "delivery/animations/collectible-f01-minion-06/front3q/hurt/animation.json",
+  "animationSha256": "e434f1f0a6050ce97e4f44562fa51fe1047871b9e6c76dbd1b0413fab97e0176",
+  "sourceCount": 4,
+  "frameCount": 4,
+  "durationsMs": [
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 400,
+  "events": [
+    {
+      "name": "custom:recoil",
+      "atMs": 160
+    }
+  ],
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 0,
+  "warnings": [
+    {
+      "id": "impact_boot_support_variation",
+      "severity": "review_required",
+      "frame": 1,
+      "value": {
+        "leftXDifferenceFromMaster": -27.5,
+        "rightXDifferenceFromMaster": -30,
+        "leftSoleYDifferenceFromMaster": 8
+      },
+      "note": "Native reaction includes changed boot angles and support position; no image translation, scale or foot snapping. Requires original-speed review for sliding."
+    },
+    {
+      "id": "recoil_to_ease_right_boot_change",
+      "severity": "review_required",
+      "frame": 3,
+      "value": {
+        "previousX": 766.5,
+        "currentX": 797.5,
+        "differencePx": 31
+      },
+      "note": "Recovery changes right boot silhouette/support about31px. Native1:1 grid inspected; full-speed review still pending."
+    },
+    {
+      "id": "reaction_expression_returns_to_smile_on_ease",
+      "severity": "review_required",
+      "frame": 3,
+      "note": "Expression becomes cheerful at160ms ease onset, following surprised/winking impact/recoil. Check whether recovery feels too quick at original speed."
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 1,
+      "severity": "review_required",
+      "value": [
+        139,
+        13,
+        154,
+        25
+      ],
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/hurt/source/frame-01-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/hurt/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 2,
+      "severity": "review_required",
+      "value": [
+        139,
+        14,
+        217,
+        31
+      ],
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/hurt/source/frame-02-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/hurt/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 3,
+      "severity": "review_required",
+      "value": [
+        212,
+        10,
+        258,
+        32
+      ],
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/hurt/source/frame-03-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/hurt/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 4,
+      "severity": "review_required",
+      "value": [
+        177,
+        20,
+        260,
+        33
+      ],
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/hurt/source/frame-04-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-06/front3q/hurt/source/frame-04-v1.png"
+      ]
+    }
+  ],
+  "measurements": "qa/continuation-20261127/guiyanjianshi-hurt-native-measurements.json",
+  "manualObservation": "qa/continuation-20261127/guiyanjianshi-hurt-manual-observation.json",
+  "registration": "qa/continuation-20261127/guiyanjianshi-hurt-registration.json",
+  "referenceList": "records/continuation-20261127/guiyanjianshi-hurt-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/guiyanjianshi-hurt-reference-list.md",
+  "contactSheet": "delivery/animations/collectible-f01-minion-06/front3q/hurt/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/collectible-f01-minion-06/front3q/hurt/previews/hurt-light-512.gif",
+  "previews": [
+    "delivery/animations/collectible-f01-minion-06/front3q/hurt/previews/hurt-light-512.gif",
+    "delivery/animations/collectible-f01-minion-06/front3q/hurt/previews/hurt-light-128.gif",
+    "delivery/animations/collectible-f01-minion-06/front3q/hurt/previews/hurt-dark-512.gif",
+    "delivery/animations/collectible-f01-minion-06/front3q/hurt/previews/hurt-dark-128.gif",
+    "delivery/animations/collectible-f01-minion-06/front3q/hurt/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/collectible-f01-minion-06/front3q/hurt/previews/hurt-light-512.gif",
+      "sha256": "5c5e11df24c38cc8ffbc633f23765074dd9601324633f8708495121569d0cf7d",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-06/front3q/hurt/previews/hurt-light-128.gif",
+      "sha256": "de689893277a1c85a048a480558c9e1a1a0a28033ef87d8f6fd458eca1cd2ae5",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-06/front3q/hurt/previews/hurt-dark-512.gif",
+      "sha256": "5dff5b106697386828303c9654cad248170983dcba9426f5bfcc3a077821a176",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-06/front3q/hurt/previews/hurt-dark-128.gif",
+      "sha256": "58622059fb456a3e85db30aeb26d7f0bf9fd7b4b5b4f76bc35393f4724cadc27",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "technicalChecks": {
+    "allNativeGenerationsDistinct": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261203/anim-collectible-f01-minion-06-portrait-hurt.json",
+    "evidenceSha256": "9a20f12d9aed243776b8604fc3ba5b044dd337572cb1b391a857fee27abde0e6",
+    "observedAt": "2026-12-03T10:06:38.468941+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-06/front3q/hurt/atlas.png",
+      "sha256": "f89116801fba44c6f15436f62e0563d78732f496328c646944ce65baedbb49b8"
+    },
+    "reviewedSequenceSha256": "9075b49e59a132e0fecd955ecc9d34fdfa41510393c8dff8b4be5b531a57d1b2",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": null,
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "warningsRecordedBeforeUserApproval": true
+}

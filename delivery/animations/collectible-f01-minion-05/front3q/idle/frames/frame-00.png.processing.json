@@ -7,7 +7,7 @@
       "path": "animations/collectible-f01-minion-05/front3q/idle/source/frame-01-v1.png",
       "sha256": "afffec50495253062abd49ebba51a201aeb83cfdae30aa93e4527f8d07217ba5",
       "generationRecord": "animations/collectible-f01-minion-05/front3q/idle/source/frame-01-v1.png.generation.json",
-      "generationRecordSha256": "2484e5b0b4a99d994a0aaf570d5ee52fbfdd036979fa88e84e32fbb1f126adc1",
+      "generationRecordSha256": "37aee86621e7a129851d05d6b9a9c5f60791f1fcbc12f399d69a29edb73e9221",
       "nativePixelHash": "16030a0540db10f39204ca664905072b7845272951956767fb15b06b0e9b3e27",
       "phase": "rest",
       "measurement": {
@@ -74,8 +74,8 @@
       "alphaCleanupChangedPixelCount": 39591
     }
   ],
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "actualModel": null,
   "actualQuality": null,
@@ -88,5 +88,21 @@
     45,
     45
   ],
-  "sourceScale": 1
+  "sourceScale": 1,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "通过",
+    "evidence": "records/user-reviews/20261203/anim-collectible-f01-minion-05-portrait-idle.json",
+    "evidenceSha256": "54a73d66cc339363edf3249d01429c6b93c055c4d75844586b60a1092f5a152f",
+    "observedAt": "2026-12-03T10:06:34.272844+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-05/front3q/idle/atlas.png",
+      "sha256": "011df3f5ec49da0f7b953eabed465df2fb3177b5bb7d7145218a1270f117d06a"
+    },
+    "reviewedSequenceSha256": "33cfdbba1c1e4fdf05c616192abd6f6ab1bb32144fe8924d17ff726a4f349920",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

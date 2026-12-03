@@ -1,0 +1,42 @@
+{
+  "scope": "Technical actor-specific capture/QA/packing code only; no image creation, pose transforms or acceptance.",
+  "sources": [
+    {
+      "input": "scripts/capture_taomujianling_native.py",
+      "inputCommit": "23a28e373d525870bc2a073d26b6caae26573eaa",
+      "inputSha256": "3166a3fe31d08cf401971c1b98dfcbc764c5da2a5648ae3a117e6007f35291b3",
+      "output": "scripts/capture_guiyanjianshi_native.py",
+      "outputSha256": "3bacdfc6580449a4a75ce57e57541054b04d9788c9d78f5429aae24191c35644"
+    },
+    {
+      "input": "scripts/package_taomujianling_candidate.py",
+      "inputCommit": "23a28e373d525870bc2a073d26b6caae26573eaa",
+      "inputSha256": "9412fe8bb9031e6f501a6854e13c94020a07d6f88bc924cf141b60f1155caf2b",
+      "output": "scripts/package_guiyanjianshi_candidate.py",
+      "outputSha256": "8c9e3e2991f2a53e676f40f47b632f7762c2795125d69f60c8a5035df6a94bde"
+    },
+    {
+      "input": "scripts/record_taomujianling_observation.py",
+      "inputCommit": "23a28e373d525870bc2a073d26b6caae26573eaa",
+      "inputSha256": "a1b81ba5d75640b2b4a20a44ecf802bda0238b9f2c002ac620f080354f1fbd9d",
+      "output": "scripts/record_guiyanjianshi_observation.py",
+      "outputSha256": "60d4668421bfea1310237a405fe6d5a6537460bab4497d1d54e5e0a8fb915926"
+    },
+    {
+      "input": "scripts/write_taomujianling_handoff.py",
+      "inputCommit": "23a28e373d525870bc2a073d26b6caae26573eaa",
+      "inputSha256": "9f570dd9fb2a7108a39e8b5b37f66a64ef4458de28d5866e3a484725ab56fce6",
+      "output": "scripts/write_guiyanjianshi_handoff.py",
+      "outputSha256": "a875b3f6b049497fa3900f16e62c953b57bc20d04b06bf57bc52b092da3e3a8c"
+    },
+    {
+      "input": "scripts/verify_taomujianling_candidate.py",
+      "inputCommit": "23a28e373d525870bc2a073d26b6caae26573eaa",
+      "inputSha256": "08e3eaef7de741532e4f93aac7d4a4369eccb9da8cdd338920ae11e710f8f25d",
+      "output": "scripts/verify_guiyanjianshi_candidate.py",
+      "outputSha256": "7b7a8764c73495dfa08f727fe28a0286a36c1f073416e935e7a2358a41475377"
+    }
+  ],
+  "newImageCalls": 0,
+  "newAcceptances": 0
+}

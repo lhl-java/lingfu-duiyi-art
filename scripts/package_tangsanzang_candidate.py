@@ -33,6 +33,24 @@ def paths(action):
  measure=prefix+'-native-measurements.json',obs=prefix+'-manual-observation.json',qa=prefix+'-candidate.json',reg=prefix+'-registration.json',
  refs=f'records/continuation-20261127/tangsanzang-{action}-reference-list.json',refmd=f'records/continuation-20261127/tangsanzang-{action}-reference-list.md',
  review=f'records/continuation-20261127/review-tangsanzang-{action}-items.json',owned=f'records/continuation-20261127/tangsanzang-{action}-owned-files.json')
+
+def valid_capture_receipt(action,f,rc):
+ """Strict normal capture; one documented enter02 cache-path recovery only."""
+ if rc.get('captureSameExec') is True:return True
+ incident='records/continuation-20261127/tangsanzang-enter-native-frame-02-save-incident.json'
+ assert action=='enter' and f['frame']==2 and f['source']=='animations/classic-xiyou-tangsanzang/front3q/enter/source/frame-02-v1.png'
+ expected='b7b98453e62d3c6f3bc5d06314229ffb45c454846978150b8f7266d7eaf6fa2f'
+ q=read(incident);old=read(q['failedSaveReceipt'])
+ assert q['captureSameExec'] is False and q['recoveredInFollowingExec'] is True and q['byteIdenticalNativeCacheCopy'] is True
+ assert q['source']==f['source'] and q['sourceSHA256']==q['cacheSHA256']==rc['sourceSHA256']==sha(f['source'])==expected
+ assert rc['captureSameExec'] is False and rc['recoveredInFollowingExec'] is True and rc['receiptWrittenSameExec'] is True and rc['recoveryIncident']==incident
+ assert rc['outputHint']==old['outputHint'] and re.search(r' as (.+\.png) by default',rc['outputHint']).group(1)==rc['nativeCacheFile']==q['nativeCacheFile']
+ assert q['receiptSHA256']==sha(q['receipt']) and q['failedSaveReceiptSHA256']==sha(q['failedSaveReceipt'])
+ assert q['prompt']==f['prompt'] and q['promptSHA256']==sha(f['prompt']) and q['referenceInputRecord']==f['referenceInputRecord'] and q['referenceInputSHA256']==sha(f['referenceInputRecord'])
+ for record in q['postRecoveryRawSnapshots']:assert sha(record['path'])==record['sha256']
+ cache=Path(rc['nativeCacheFile'])
+ if cache.is_file():assert hashlib.sha256(cache.read_bytes()).hexdigest()==expected and cache.read_bytes()==(ROOT/f['source']).read_bytes()
+ return True
 def protected(action):
  p=read(paths(action)['plan']); files=[paths(action)['plan'],p['sharedRootRegistration'],'scripts/capture_tangsanzang_native.py']
  if p.get('sourceCaptureBirthPlan'):
@@ -43,6 +61,7 @@ def protected(action):
   files += [rel(q) for q in (ROOT/'records/continuation-20261127').glob(f'tangsanzang-{action}-native-frame-{f["frame"]:02d}-call*.json')]
   if (ROOT/(f['source']+'.generation.json')).is_file():files += [read(f['source']+'.generation.json')['evidence']['receipt']]
  files += [rel(q) for q in (ROOT/'records/continuation-20261127').glob(f'tangsanzang-{action}-native-frame-*-v2-*.json')]
+ if action=='enter':files += [rel(q) for q in (ROOT/'records/continuation-20261127').glob('tangsanzang-enter-native-frame-02-*.json')]
  return [dict(path=f,sha256=sha(f)) for f in sorted(set(files))]
 def clean(im):
  im=im.copy();im.putalpha(im.getchannel('A').point(lambda v:0 if v<=8 else v));return im
@@ -101,7 +120,7 @@ def package(action):
   assert sha(g['generationPlan'])==g['generationPlanSha256'] and g['references']==ri['referenceImages'] and len(rr) in [1,2] and rr[0]['path']==MASTER and rr[0]['sha256']==sha(MASTER)
   assert all(r['actuallyViewedBeforeCall'] and r['actuallyAttached'] and sha(r['path'])==r['sha256'] for r in rr)
   if len(rr)==2:assert f['frame'] in range(1,N+1) and rr[1]['path']==f'animations/{EID}/front3q/{action}/source/frame-{f["frame"]:02d}-v1.png' and g['editTarget']==rr[1]
-  assert g['submittedParameters']==dict(transparent_background=True,referenced_image_paths=[r['absolutePath'] for r in rr]) and rc['captureSameExec'] and rc['target']==src
+  assert g['submittedParameters']==dict(transparent_background=True,referenced_image_paths=[r['absolutePath'] for r in rr]) and valid_capture_receipt(action,f,rc) and rc['target']==src
   assert g['actualModel'] is None and g['actualQuality'] is None and mm['fullyTransparentPixels']>0 and mm['fullyOpaquePixels']>0
   if not mm['requested24pxMarginSatisfied']:warnings.append(dict(id='native_visible_margin_below_requested24',frame=f['frame'],severity='release_blocker' if mm['visibleEdgeContact'] else 'review_required',value=mm['visibleMarginsLTRBPx'],files=[src],note='Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance.'))
   if not mm['colorEncodingTagged']:warnings.append(dict(id='source_color_encoding_unverified',frame=f['frame'],value='Native has no ICC/sRGB tag; no verified sRGB claim.',files=[src]))
@@ -131,11 +150,12 @@ def package(action):
     target,xy,fs=(contact,(i*512,ti*550),16) if size==512 else (small,(i*128,ti*160),10);target.paste(img,xy);ImageDraw.Draw(target).text((xy[0]+4,xy[1]+size+4),f'{i+1} {spec["phases"][i]} {dur[i]}ms',font=font(fs),fill=ink)
  for name,im in [('contact-light-dark.png',contact),('contact-128-light-dark.png',small)]:file=ps['output']+'/previews/'+name;im.save(ROOT/file);meta(file,'fixedcell_light_dark_contact_preview_only',derived)
  write(ps['refs'],dict(entityId=EID,actionId=action,recordedAt=stamp(),route='builtin_image_gen',actualModel=None,actualQuality=None,referenceCompositesUsed=False,frames=refs))
- lines=[f'# 唐三藏{spec["name"]}候选：逐图实际参考图','','每次均实际使用tools.view_image打开下列全部输入后，按所列顺序传入内置image_gen.imagegen。默认唯一输入是已验收唐三藏原生母图；仅确有可见问题的一次精准编辑额外实际传入本动作原失败帧作为edit target，逐帧列表按事实列明，其余帧未使用动作候选。原图、回执、generation同exec保存。无拼图，未使用其他角色。模型和质量由宿主管理，未披露，记录null。']
+ lines=[f'# 唐三藏{spec["name"]}候选：逐图实际参考图','','每次均实际使用tools.view_image打开下列全部输入后，按所列顺序传入内置image_gen.imagegen。默认唯一输入是已验收唐三藏原生母图；仅确有可见问题的一次精准编辑额外实际传入本动作原失败帧作为edit target，逐帧列表按事实列明，其余帧未使用动作候选。正常帧原图、回执、generation同exec保存；若有明确保存异常则在对应成图下披露。无拼图，未使用其他角色。模型和质量由宿主管理，未披露，记录null。']
  for f in refs:
   lines += ['',f'## 成图{f["frame"]} · {f["phase"]}','',f'- 原图：`{f["outputSourceAbsolutePath"]}`',f'- 交付帧：`{f["deliveryFrameAbsolutePath"]}`',f'- 提示词：`{f["promptAbsolutePath"]}`',f'- SHA-256：`{f["outputSourceSha256"]}`']
   for r in f['references']:lines += [f'- 参考图：`{r["absolutePath"]}`',f'- 用途：{r["role"]}']
   lines += ['- 拼图：未使用。']
+  if action=='enter' and f['frame']==2:lines += ['- 保存异常：回执先在生成exec落盘，首次缓存路径解析包含“ as ”导致copy断言失败。按同一回执的真实cache路径在后续exec立即原字节恢复；captureSameExec=false、recoveredInFollowingExec=true。非服务失败，无额外生图。原始错误回执、旧prepared/ref与恢复后call/ref快照均保留；call02预成功原字节未单独留存，不声称已留存。详见 `E:/work/lingfu-duiyi-art/records/continuation-20261127/tangsanzang-enter-native-frame-02-save-incident.json`。']
  (ROOT/ps['refmd']).write_text('\n'.join(lines)+'\n',encoding='utf-8')
  write(ps['reg'],dict(entityId=EID,actionId=action,sourceAnchorTopLeft=[639.75,1206],anchorTopLeft=ANCHOR,sourceOffset=list(OFFSET),sourceScale=1,perFrameTranslation=[0,0],anchorBasis=plan.get('anchorBasis',read(plan['sharedRootRegistration'])['anchorBasis']),measurement=ps['measure'],manualObservation=ps['obs'],artAcceptance=STATUS,userReviewConfirmed=False,unityValidation='not_started'))
  blockers=[w for w in warnings if w.get('severity')=='release_blocker'];manifest=dict(entityId=EID,entityName='唐三藏',actionId=action,contractActionId=f'anim-{EID}-portrait-{action}',view='front3q',motionSource='direct_ai_drawn_2d_keyframes',sourceNativeCanvas=list(NATIVE),exportCanvasSize=list(CANVAS),frameCount=N,durationsMs=dur,totalDurationMs=total,loop=spec['loop'],events=spec['events'],anchorTopLeft=ANCHOR,pivotNormalizedBottomLeft=pivot,frames=entries,atlas='atlas.png',sliceMap='atlas.json',approvedMaster=dict(file=FORMAL,sha256=sha(FORMAL)),actualNativeMaster=dict(file=MASTER,sha256=sha(MASTER)),generationPlan=ps['plan'],referenceList=ps['refs'],referenceListMarkdown=ps['refmd'],actualModel=None,actualQuality=None,status=STATUS,artAcceptance=STATUS,userReviewConfirmed=False,unityValidation='not_started',warnings=warnings,releaseReady=False,releaseBlockerCount=len(blockers),qaRecord=ps['qa'])

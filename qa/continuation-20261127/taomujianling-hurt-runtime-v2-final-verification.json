@@ -1,0 +1,199 @@
+{
+  "entityId": "collectible-f01-minion-05",
+  "actionId": "hurt",
+  "recordedAt": "2026-12-03T09:35:34.925274+00:00",
+  "technicalPixelProvenanceAndTimingChecksPassed": true,
+  "sourceCount": 4,
+  "nativeSourceSHA256": [
+    "3f310843efae7f9edf339dc8047ebfb97c5e7154fbfe3e9042c1cc935da55b4f",
+    "998aeff8b04f761484f3b4a3081704a13abf1db1a6f85ea8913c14eb532c52bc",
+    "9dec4a87737797ec289b14ceb35e3335b6efccb8c199b17d6e2225f483754523",
+    "95294a958a7a751681f4b8532cde97da8b9dc3723349ecf44512490b5f81aed6"
+  ],
+  "sharedFrozenRegistrationSHA256": "44d53f87209a0ef58c14910afbc6685a2299a4d9d91b15bc7cc3d273667e1fb6",
+  "nativeInputsUnchanged": true,
+  "allPromptReferenceAndBirthPlanHashesVerified": true,
+  "uniformAlphaLE8And45PaddingPixelExact": true,
+  "atlasSlicesPixelExact": true,
+  "fourGIFsIntegerTimingVerified": true,
+  "eventAtCorrectFrameStart": true,
+  "allHTMLStaticLinksExist": true,
+  "native24pxMarginExceptions": [
+    {
+      "frame": 1,
+      "margins": [
+        251,
+        22,
+        163,
+        45
+      ],
+      "requestedMinimumPx": 24,
+      "visibleEdgeContact": false
+    },
+    {
+      "frame": 2,
+      "margins": [
+        259,
+        20,
+        163,
+        45
+      ],
+      "requestedMinimumPx": 24,
+      "visibleEdgeContact": false
+    },
+    {
+      "frame": 3,
+      "margins": [
+        208,
+        23,
+        145,
+        44
+      ],
+      "requestedMinimumPx": 24,
+      "visibleEdgeContact": false
+    },
+    {
+      "frame": 4,
+      "margins": [
+        192,
+        21,
+        156,
+        43
+      ],
+      "requestedMinimumPx": 24,
+      "visibleEdgeContact": false
+    }
+  ],
+  "originalSpeedPlaybackActuallyViewed": false,
+  "postPackageContactsActuallyViewed": true,
+  "warnings": [
+    {
+      "id": "original_speed_hurt_requires_human_review",
+      "severity": "review_required",
+      "note": "静态联系表已实看；未通过GUI观看400ms原速整段，70/90/100/140ms节奏及custom:recoil@160ms需用户审核。"
+    },
+    {
+      "id": "wood_branch_ribbon_volume_continuity_review",
+      "severity": "review_required",
+      "note": "桃枝缩展、交替闭眼、丝带与红穗微量形变需整段审核，静态未见漏肢或裁切。"
+    },
+    {
+      "id": "superseded_v1_frame01_capture_recovery_incident",
+      "severity": "review_required",
+      "note": "已弃用的hurt01-v1发生本地cache路径解析错误：同exec保存回执但source在后续exec恢复，sourceCopySameExec=false；原receipt.recordedAt被恢复helper覆盖，未保留其完整原字节。原outputHint、错误路径、原ref、缓存与source SHA一致均有incident；当前运行01-v2严格同exec复制。",
+      "incident": "records/continuation-20261127/taomujianling-hurt-frame01-capture-incident-v1.json"
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 1,
+      "severity": "review_required",
+      "value": [
+        251,
+        22,
+        163,
+        45
+      ],
+      "files": [
+        "animations/collectible-f01-minion-05/front3q/hurt/source/frame-01-v2.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-05/front3q/hurt/source/frame-01-v2.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 2,
+      "severity": "review_required",
+      "value": [
+        259,
+        20,
+        163,
+        45
+      ],
+      "files": [
+        "animations/collectible-f01-minion-05/front3q/hurt/source/frame-02-v2.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-05/front3q/hurt/source/frame-02-v2.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 3,
+      "severity": "review_required",
+      "value": [
+        208,
+        23,
+        145,
+        44
+      ],
+      "files": [
+        "animations/collectible-f01-minion-05/front3q/hurt/source/frame-03-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-05/front3q/hurt/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 4,
+      "severity": "review_required",
+      "value": [
+        192,
+        21,
+        156,
+        43
+      ],
+      "files": [
+        "animations/collectible-f01-minion-05/front3q/hurt/source/frame-04-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-05/front3q/hurt/source/frame-04-v1.png"
+      ]
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "sourceCaptureExceptions": [
+    {
+      "incident": "records/continuation-20261127/taomujianling-hurt-frame01-capture-incident-v1.json",
+      "incidentSha256": "e47765362001a06b4c364c778be5fff5d78685d33c19a20417ba17ce1b51baee",
+      "scope": "Superseded original hurt frame01-v1 only; runtime frame01-v2 uses strict same-exec source copy.",
+      "source": "animations\\collectible-f01-minion-05\\front3q\\hurt\\source\\frame-01-v1.png",
+      "sourceSha256": "cabbf5a48792b37a73173adeb67a37aa5cad92200a6d457a9309c9b0d721cf01",
+      "sourceCopySameExec": false,
+      "recoveredInFollowingExec": true,
+      "initialReceiptRawBytesPreserved": false,
+      "allRuntimeSelectedSourcesStrictSameExec": true
+    }
+  ],
+  "allRuntimeSelectedSourcesStrictSameExec": true,
+  "supersededIncidentCacheAndSourceByteIdentical": true,
+  "supersededOriginalReceiptRawBytesUnavailable": true
+}

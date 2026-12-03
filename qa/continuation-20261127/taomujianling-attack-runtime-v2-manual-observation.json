@@ -1,0 +1,46 @@
+{
+  "motionObservation": "已实际查看六帧原生明暗contact：准备时左枝收胸、右枝展开，蓄力时右枝举向脸旁，打击时右桃枝短距离向前推并花叶透视放大，随后落枝、收回、双枝低位恢复。木剑身保持直立刚性，圆脸玉眼、云护手、柄顶桃花、两枝桃花叶、玉饰红穗青丝带及双木足完整；未加人形肢体或额外武器。01-v1明显身体倾斜/左足左移，已用母图+失败帧真实编辑至01-v2，其余02–06首次按新版本执行prompt新绘；原计划/原图保留。",
+  "rootObservation": "实际查看1:1木足grid：六帧左右soleY1208/1208、1208/1208、1208/1209、1209/1209、1209/1209、1209/1209，母图1208/1208；左proxy465.5/464.5/463.5/464.5/464/463.5，右687.5/683.5/687/685/687/688.5。双足最大X偏2.5px、底Y偏1px，没有程序平移缩放旋转镜像或吸附，未把木剑尖当脚底。",
+  "warnings": [
+    {
+      "id": "original_speed_attack_requires_human_review",
+      "severity": "review_required",
+      "note": "已实看静态contact，未通过GUI看640ms原速；100/140/70/90/100/140ms与hit@240ms需要用户审核。"
+    },
+    {
+      "id": "strike_blossom_foreshortening_and_branch_transition_review",
+      "severity": "review_required",
+      "note": "第3帧右枝花叶随前推透视放大，2→3→4花叶体积、左枝收放与随势需原速人审；静态完整未clip，不自动授予通过。"
+    }
+  ],
+  "entityId": "collectible-f01-minion-05",
+  "actionId": "attack",
+  "recordedAt": "2026-12-03T10:12:25.199913+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/taomujianling-attack-runtime-v2-native-contact.png",
+    "qa/continuation-20261127/taomujianling-attack-runtime-v2-native-foot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    574.25,
+    1208
+  ],
+  "anchorTopLeft": [
+    619.25,
+    1253
+  ],
+  "sharedRootRegistration": "records/continuation-20261127/taomujianling-registration-plan.json",
+  "sharedRootRegistrationSha256": "44d53f87209a0ef58c14910afbc6685a2299a4d9d91b15bc7cc3d273667e1fb6",
+  "originalSpeedPlaybackActuallyViewed": false,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "postPackageContactsActuallyViewed": true,
+  "postPackageViewTool": "tools.view_image",
+  "postPackageInspectedFiles": [
+    "delivery/animations/collectible-f01-minion-05/front3q/attack/previews/contact-light-dark.png",
+    "delivery/animations/collectible-f01-minion-05/front3q/attack/previews/contact-128-light-dark.png"
+  ]
+}

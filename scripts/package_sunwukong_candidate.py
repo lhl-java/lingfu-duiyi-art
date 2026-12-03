@@ -156,7 +156,7 @@ def package(action):
 
 def owned(action):
  ps=paths(action)
- files=['scripts/derive_sunwukong_helpers.py','scripts/capture_sunwukong_native.py','scripts/capture_sunwukong_hurt_edit.py','scripts/capture_sunwukong_enter_edit.py','scripts/capture_sunwukong_enter_frame02_edit.py','scripts/package_sunwukong_candidate.py','scripts/record_sunwukong_observation.py','scripts/write_sunwukong_handoff.py','scripts/verify_sunwukong_candidate.py',ps['plan'],ps['refs'],ps['refmd'],ps['review']]
+ files=['scripts/capture_sunwukong_compact_native.py','scripts/capture_sunwukong_transport_retry.py','scripts/capture_sunwukong_attack_frame01_edit.py','scripts/derive_sunwukong_helpers.py','scripts/capture_sunwukong_native.py','scripts/capture_sunwukong_hurt_edit.py','scripts/capture_sunwukong_enter_edit.py','scripts/capture_sunwukong_enter_frame02_edit.py','scripts/package_sunwukong_candidate.py','scripts/record_sunwukong_observation.py','scripts/write_sunwukong_handoff.py','scripts/verify_sunwukong_candidate.py',ps['plan'],ps['refs'],ps['refmd'],ps['review']]
  for folder in [ps['source'],ps['output'],f'prompts/continuation-20261127/sunwukong-{action}']:
   files += [rel(f) for f in (ROOT/folder).rglob('*') if f.is_file()]
  for folder in ['qa/continuation-20261127','records/continuation-20261127']:
