@@ -1,0 +1,235 @@
+{
+  "entityId": "classic-xiyou-zhubajie",
+  "actionId": "hurt",
+  "recordedAt": "2026-12-02T11:21:45.017739+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/zhubajie-hurt-native-contact.png",
+    "qa/continuation-20261127/zhubajie-hurt-native-boot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    613,
+    1199
+  ],
+  "anchorTopLeft": [
+    658,
+    1244
+  ],
+  "sharedRootRegistration": "records/continuation-20261127/zhubajie-registration-plan.json",
+  "sharedRootRegistrationSha256": "960d6046c61349cc71ec7425df24c487c8a6e9bb4d225cf7f6ae51e09a84f775",
+  "motionObservation": "Actually viewed native light/dark master+four-frame contact and native1:1 boot grid: impact closes both eyes with wide distressed mouth and splayed empty palm; recoil leans backward with one eye tightly shut, other eye open, shoulder and elbow articulation; ease brings torso more upright with one eye still squinted, attached brow sweat drop/cheek hatching and palm returning to belly; recover has open brown eyes/cheerful mouth and palm settled on bare belly. All retain rotund pink pig proportions, bare belly, floppy ears/snout/chin bristles, black gold jade cap/right ties, green open robe/ivory trousers/ochre apron/rope belt/brown shoes and viewer-right pink curl tail. One complete straight wooden-shaft gold broad curved rake remains in anatomical RIGHT hand viewer-left. No source clipping, wound/blood or second prop observed.",
+  "rootObservation": "Own accepted boot root[613,1199] remains frozen metadata. In impact/recoil the left shoe articulates strongly viewer-left and part of the toe lies outside frozen left ROI; rake ferrule also approaches/enters this ROI. Fixed-ROI contour proxies for frames1/2 are incomplete and may be ferrule-influenced, not valid full-sole support measurements. Native1:1 full lower crop actually viewed; never use these proxies for snapping or inferred whole-body motion.",
+  "feetMeasurements": [
+    {
+      "frame": 0,
+      "feet": [
+        {
+          "side": "viewer-left-boot",
+          "region": [
+            360,
+            1100,
+            570,
+            1245
+          ],
+          "soleBottomYExclusive": 1194,
+          "bottom7pxSupportXProxy": 425.5
+        },
+        {
+          "side": "viewer-right-boot",
+          "region": [
+            680,
+            1100,
+            910,
+            1245
+          ],
+          "soleBottomYExclusive": 1199,
+          "bottom7pxSupportXProxy": 801.5
+        }
+      ],
+      "caveat": "Observational contour proxy only."
+    },
+    {
+      "frame": 1,
+      "feet": [
+        {
+          "side": "viewer-left-boot",
+          "region": [
+            360,
+            1100,
+            570,
+            1245
+          ],
+          "soleBottomYExclusive": 1180,
+          "bottom7pxSupportXProxy": 367.0
+        },
+        {
+          "side": "viewer-right-boot",
+          "region": [
+            680,
+            1100,
+            910,
+            1245
+          ],
+          "soleBottomYExclusive": 1204,
+          "bottom7pxSupportXProxy": 815.0
+        }
+      ],
+      "caveat": "Fixed ROI may miss shifted left toe/include near rake ferrule for impact/recoil; inspect full lower crop."
+    },
+    {
+      "frame": 2,
+      "feet": [
+        {
+          "side": "viewer-left-boot",
+          "region": [
+            360,
+            1100,
+            570,
+            1245
+          ],
+          "soleBottomYExclusive": 1157,
+          "bottom7pxSupportXProxy": 368.5
+        },
+        {
+          "side": "viewer-right-boot",
+          "region": [
+            680,
+            1100,
+            910,
+            1245
+          ],
+          "soleBottomYExclusive": 1188,
+          "bottom7pxSupportXProxy": 757.0
+        }
+      ],
+      "caveat": "Fixed ROI may miss shifted left toe/include near rake ferrule for impact/recoil; inspect full lower crop."
+    },
+    {
+      "frame": 3,
+      "feet": [
+        {
+          "side": "viewer-left-boot",
+          "region": [
+            360,
+            1100,
+            570,
+            1245
+          ],
+          "soleBottomYExclusive": 1193,
+          "bottom7pxSupportXProxy": 426.0
+        },
+        {
+          "side": "viewer-right-boot",
+          "region": [
+            680,
+            1100,
+            910,
+            1245
+          ],
+          "soleBottomYExclusive": 1198,
+          "bottom7pxSupportXProxy": 802.5
+        }
+      ],
+      "caveat": "Observational contour proxy only."
+    },
+    {
+      "frame": 4,
+      "feet": [
+        {
+          "side": "viewer-left-boot",
+          "region": [
+            360,
+            1100,
+            570,
+            1245
+          ],
+          "soleBottomYExclusive": 1197,
+          "bottom7pxSupportXProxy": 429.5
+        },
+        {
+          "side": "viewer-right-boot",
+          "region": [
+            680,
+            1100,
+            910,
+            1245
+          ],
+          "soleBottomYExclusive": 1203,
+          "bottom7pxSupportXProxy": 808.5
+        }
+      ],
+      "caveat": "Observational contour proxy only."
+    }
+  ],
+  "warnings": [
+    {
+      "id": "whole_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Static native contacts/boot grid inspected;400ms original-speed whole-action human review pending."
+    },
+    {
+      "id": "hurt_ground_and_pose_amplitude_review",
+      "frames": [
+        1,
+        2
+      ],
+      "severity": "review_required",
+      "value": "Impact/recoil have visibly wider shifted shoe poses and stronger upper-body recoil than a minimal flinch. The left shoe toe is outside frozen ROI[360,1100,570,1245], and rake ferrule approaches/overlaps that ROI. Reported fixed-ROI sole/proxy values are incomplete/possibly ferrule-influenced; they must not be treated as actual whole-foot support or corrected by image translation. Full-action ground/volume continuity and small-recoil intent need human assessment."
+    },
+    {
+      "id": "frame03_unrequested_expression_accents",
+      "frame": 3,
+      "severity": "review_required",
+      "value": "Ease frame has one attached brow sweat drop and short cheek hatching absent from master/other frames. These are visible expression accents; human must decide whether consistent with the requested plain hurt action and Daoist Q-version finish. No auto-acceptance."
+    },
+    {
+      "id": "rake_tine_shape_and_count_continuity_review",
+      "severity": "review_required",
+      "value": "Full broad gold rake head/teeth and straight wooden shaft visible in all four static frames, same hand side. Exact nine-tine count readability/spacing and apparent head/shaft/ferrule size changes require human original-speed review."
+    },
+    {
+      "id": "pig_belly_ears_tail_volume_continuity_review",
+      "severity": "review_required",
+      "value": "Bare rotund belly, ears, ties and pink curl tail remain visible; volume/cloth/tail continuity needs whole-action review. No native transforms/alignment applied."
+    },
+    {
+      "id": "native_alpha_color_unverified",
+      "severity": "review_required",
+      "value": "Raw faint alpha<=8 residue retained; delivery only clears alpha<=8 with RGB unchanged. Native ICC/sRGB declaration unverified."
+    },
+    {
+      "id": "unity_atlas_runtime_unverified",
+      "severity": "review_required",
+      "value": "Untrimmed2x2 2720x2720 atlas,8px outer/16px inner gap,no extrusion; Unity import/filtering/compression/recoil event160ms validation not_started."
+    },
+    {
+      "id": "verified_ten_tines_vs_required_nine",
+      "severity": "release_blocker",
+      "requiredTines": 9,
+      "verifiedApprovedMotherTines": 10,
+      "allActionFramesNineTinesVerified": false,
+      "evidence": "records/continuation-20261127/zhubajie-rake-tip-count-audit.json",
+      "evidenceSha256": "4b41ce18b16a0b4d000c2553d5907ce5b82a6e2a2c1c857c9ae9460acb031d6a",
+      "value": "Root actually viewed the native1:1 annotated rake audit and confirmed TEN independent downward tips including both outer tips. Required classic prop is exactly NINE. This action was produced from that ten-tip mother and has no verified nine-tip correction. Exclude from current human approval batch; revise after the separate nine-tine mother candidate is reviewed. Original images/GIF/timing/source generation records remain untouched."
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "propCountReleaseBlocker": {
+    "id": "verified_ten_tines_vs_required_nine",
+    "severity": "release_blocker",
+    "requiredTines": 9,
+    "verifiedApprovedMotherTines": 10,
+    "allActionFramesNineTinesVerified": false,
+    "evidence": "records/continuation-20261127/zhubajie-rake-tip-count-audit.json",
+    "evidenceSha256": "4b41ce18b16a0b4d000c2553d5907ce5b82a6e2a2c1c857c9ae9460acb031d6a",
+    "value": "Root actually viewed the native1:1 annotated rake audit and confirmed TEN independent downward tips including both outer tips. Required classic prop is exactly NINE. This action was produced from that ten-tip mother and has no verified nine-tip correction. Exclude from current human approval batch; revise after the separate nine-tine mother candidate is reviewed. Original images/GIF/timing/source generation records remain untouched."
+  },
+  "reviewEligible": false,
+  "propRevisionStatus": "blocked_required_nine_tines",
+  "currentAnimationSha256": "2b5c5250e1b092bab28e4cffcf424fd00ac4e4abea3e702a0521b9d798f1385c"
+}
