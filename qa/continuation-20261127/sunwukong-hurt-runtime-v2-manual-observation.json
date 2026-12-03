@@ -1,0 +1,57 @@
+{
+  "motionObservation": "实际查看runtime-v2原生明暗联系表：impact闭眼咬牙、recoil闭眼张口后仰、ease单眼张开缓冲、recover重回睁眼笑脸。猴脸/圆耳/金箍无羽冠、红巾金玉甲白裤青带、单根红金棒和画右完整卷金尾保持，未复制/镜像/反放。唯一一次精准重绘为frame01-v2下肢，原v1与birthplan保留；v2实际母图+v1双输入均先打开。",
+  "rootObservation": "实际查看runtime-v2原生1:1靴底grid。原frame1-v1右靴支撑880到frame2 773的107px跳变，经一次重绘后frame1-v2为781，前两帧差8px。仍有frame2 773到ease814.5的41.5px真实脚位恢复、左右靴轮廓数px变化，未进行程序位移/缩放/鞋底吸附。v2对母图817附近目标仍约35.5px偏左，不能声称根点锁定已验收。",
+  "warnings": [
+    {
+      "id": "hurt_boot_support_recovery_drift",
+      "severity": "review_required",
+      "frames": [
+        1,
+        2,
+        3
+      ],
+      "rightBootProxyX": [
+        781,
+        773,
+        814.5
+      ],
+      "masterRightBootProxyX": 816.5,
+      "note": "单次真实重绘已消除原107px前两帧横跳，但前两帧右靴仍较母图偏左35.5/43.5px，ease恢复41.5px；需原速和游戏背景审核脚滑。未程序对齐，未自授通过。"
+    },
+    {
+      "id": "originalspeed_hurt_action_not_visually_reviewed",
+      "severity": "review_required",
+      "note": "400ms原时序四GIF技术验证不替代GUI观看/用户验收。custom:recoil按contract在160ms即ease起始，事件未擅改。"
+    }
+  ],
+  "entityId": "classic-xiyou-sunwukong",
+  "actionId": "hurt",
+  "recordedAt": "2026-12-02T10:56:14.788916+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/sunwukong-hurt-runtime-v2-native-contact.png",
+    "qa/continuation-20261127/sunwukong-hurt-runtime-v2-native-boot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    637.0,
+    1196
+  ],
+  "anchorTopLeft": [
+    682.0,
+    1241
+  ],
+  "sharedRootRegistration": "records/continuation-20261127/sunwukong-registration-plan.json",
+  "sharedRootRegistrationSha256": "b070a384b1e330981bfb7c5eef6087613033cd13869325100f96859f896b6161",
+  "originalSpeedPlaybackActuallyViewed": false,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "postPackageContactsActuallyViewed": true,
+  "postPackageViewTool": "tools.view_image",
+  "postPackageInspectedFiles": [
+    "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/previews/contact-light-dark.png",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/previews/contact-128-light-dark.png"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "motionObservation": "实际查看runtime-v3原生明暗contact与1:1靴底grid：保持六张gather→prepare→present→reveal→recover→ready。原第6帧宽幅晕染已由v2独立背景精修解决，保留6v2。主窗口授权额外针对第2帧脚位精准重绘，实际逐一打开并输入已批准母图、2v1编辑目标、1v1邻帧上下文；原2v1、6v1及runtime-v2/旧包全部保留。2v2仍为抬眼/空左手prepare，金猴脸、金箍无羽冠、单红金棒/完整卷尾和道家Q版材质一致。",
+  "rootObservation": "runtime-v3实际1:1观察：右靴proxy从2v1=872.5改为2v2=771.5，未完全命中785–815目标（比下限左13.5px）。前段785→771.5仅13.5px，原87.5px大跳已明显改善；其后771.5→811.5仍40px恢复，左靴463.5接近邻帧442.5/466；鞋底Y1196/1193，足体完整且无程序平移缩放。2v2有效alpha边界>=51px，6v2保持去晕染结果。当前不再存在原87.5/61px突跳，剩余足位变化需原速审查，不自授根点锁定或动作通过。",
+  "warnings": [
+    {
+      "id": "enter_residual_boot_support_recovery_after_targeted_redraw",
+      "severity": "review_required",
+      "frames": [
+        1,
+        2,
+        3
+      ],
+      "rightBootProxyX": [
+        785,
+        771.5,
+        811.5
+      ],
+      "masterRightBootProxyX": 816.5,
+      "requestedFrame2Range": [
+        785,
+        815
+      ],
+      "note": "真实重绘将原大跳87.5px减为13.5px，但frame2落点仍比目标下限左13.5px，随后40px脚位恢复。原速审核脚滑及屈膝站姿衔接；不以metadata或程序对齐隐藏变化。"
+    },
+    {
+      "id": "originalspeed_enter_action_not_visually_reviewed",
+      "severity": "review_required",
+      "note": "560ms六帧原生/交付静态contact已看，尚未GUI观看原速整段；Unity未验证，未自授通过。"
+    }
+  ],
+  "entityId": "classic-xiyou-sunwukong",
+  "actionId": "enter",
+  "recordedAt": "2026-12-02T11:30:48.336983+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/sunwukong-enter-runtime-v3-native-contact.png",
+    "qa/continuation-20261127/sunwukong-enter-runtime-v3-native-boot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    637.0,
+    1196
+  ],
+  "anchorTopLeft": [
+    682.0,
+    1241
+  ],
+  "sharedRootRegistration": "records/continuation-20261127/sunwukong-registration-plan.json",
+  "sharedRootRegistrationSha256": "b070a384b1e330981bfb7c5eef6087613033cd13869325100f96859f896b6161",
+  "originalSpeedPlaybackActuallyViewed": false,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "postPackageContactsActuallyViewed": true,
+  "postPackageViewTool": "tools.view_image",
+  "postPackageInspectedFiles": [
+    "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/previews/contact-light-dark.png",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/previews/contact-128-light-dark.png"
+  ]
+}
