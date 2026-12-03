@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "entityId": "classic-xiyou-sunwukong",
+  "entityName": "孙悟空",
+  "actionId": "enter",
+  "frame": 2,
+  "phase": "prepare",
+  "file": "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-02-v2.png",
+  "sha256": "2919aa84d8666b263b97e73e67bb91e28c95dc0efd6117a9bce711892a365c89",
+  "generatedAt": "2026-12-02T11:28:11.307467+00:00",
+  "timeEvidence": "Captured immediately in same functions.exec as builtin return; service timestamp undisclosed.",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityDisclosure": "Host-managed; undisclosed.",
+  "prompt": "prompts/continuation-20261127/sunwukong-enter/native-frame-02-prepare-boots-v2.txt",
+  "promptSha256": "9d6463a2c85e0e43185cf5b78507c71f75c348ac6f5dabb881c80d1e4e69a8ea",
+  "actualPrompt": "Use case: precise-object-edit\nAsset type: ONE native1254x1254 RGBA full-body SunWuKong ENTER frame2 PREPARE; true targeted anatomical redraw.\nImage1 PRIMARY: user-approved golden-monkey master for exact identity, DaoistQ hand-painted style, camera, native body/prop scale and brown/gold boot volume. Image2 EDIT TARGET: original ENTER prepare frame2. Keep its raised alert gaze, playful open-mouth grin and EMPTY anatomical LEFT hand (viewer-right) raised for greeting. Keep its upper-body preparation, red scarf and monkey face. Image3 ADJACENT CONTEXT: ENTER gather frame1 for nearby footwear positions, ground level and lower-leg volume; do not copy its crouch or upper-body pose.\nTARGETED FIX: original frame2 viewer-right boot is too far right at support proxyx872.5, causing87.5px jump from previous framex785. Redraw pelvis/knee/ankle joints and that lower leg so the COMPLETE viewer-right boot has bottom7px support nearx800 (acceptable785–815), and sole bottom neary1188–1193, matching natural progression from frame1 and next frame3 nearx811.5. Keep viewer-left boot complete with support aroundx450–470 and sole y1196–1201. Keep original boot height,width,volume and gold trim, no skinny boot or cut toe. Natural front3q perspective, both feet grounded, no step or slide. This is actual anatomical joint change, never move the entire character or resize/warp a still. Do not keep right boot atx872.5. Do not change the upper-body PREPARE phase into idle.\nLOCK: same golden furry MONKEY face, large round monkey ears, brown eyes, small fangs, swept golden hair, gold double-scroll circlet with no feathers; red scarf, gold/jade shoulder armor, ivory cloud robe and puffed trousers, teal sash/jade buckle/red tassel. Anatomical RIGHT hand viewer-left continuously holds ONE thick perfectly straight complete red-shaft Ruyi staff with ornate gold endcaps, same native length. Anatomical LEFT viewer-right stays EMPTY. ONE full attached gold furry tail curling on viewer-right, base and tip present. No human face, priest hat, swapped sides, duplicated props or detached tail.\nNative EXACT1254square RGBA with genuinely clear transparent background/holes and normal opaque character paint. Whole body,hair,both staff endcaps,tail,boots and cloth inside24px safe edge. No floor/shadow/fog/halo/FX/panels/text/checkerboard. No camera change, whole-image translation/scale/crop/fit/mirror/rotation or procedural deformation. Frozen root native[637,1196] is metadata only. One fresh corrected frame, no sheet.\n",
+  "submittedParameters": {
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\sunwukong-master-v1\\source.png",
+      "E:\\work\\lingfu-duiyi-art\\animations\\classic-xiyou-sunwukong\\front3q\\enter\\source\\frame-02-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\animations\\classic-xiyou-sunwukong\\front3q\\enter\\source\\frame-01-v1.png"
+    ]
+  },
+  "references": [
+    {
+      "path": "classic-expansion-20261129/sunwukong-master-v1/source.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\sunwukong-master-v1\\source.png",
+      "sha256": "7aae99891cb8922abda03de2c6b9876fdf7fd48d6f587e29a7870fe285d4f31a",
+      "role": "PRIMARY approved native SunWuKong monkey identity, DaoistQ style, scale, front3q and boot-only positions; complete red gold staff and attached golden tail.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-02T11:26:15.252448+00:00",
+      "viewTool": "tools.view_image",
+      "nativeSize": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-02-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\classic-xiyou-sunwukong\\front3q\\enter\\source\\frame-02-v1.png",
+      "sha256": "b21950a5ba432388a7666d0cfddd699364be3b1d27a867205e90e012da6c33a6",
+      "role": "SECONDARY EDIT TARGET original enter prepare frame2; preserve alert gaze and upper-body greeting, correct right boot spread only.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-02T11:26:15.254624+00:00",
+      "viewTool": "tools.view_image",
+      "nativeSize": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-01-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\classic-xiyou-sunwukong\\front3q\\enter\\source\\frame-01-v1.png",
+      "sha256": "7c74e642492619f8dd806e5ee025798bbd54563490726fed804463a1804c3c57",
+      "role": "TERTIARY previous enter gather frame1 for adjacent boot position, lower-leg volume and transition context; do not copy crouch or upper body.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-02T11:26:15.257168+00:00",
+      "viewTool": "tools.view_image",
+      "nativeSize": [
+        1254,
+        1254
+      ]
+    }
+  ],
+  "editTarget": {
+    "path": "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-02-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\classic-xiyou-sunwukong\\front3q\\enter\\source\\frame-02-v1.png",
+    "sha256": "b21950a5ba432388a7666d0cfddd699364be3b1d27a867205e90e012da6c33a6",
+    "role": "SECONDARY EDIT TARGET original enter prepare frame2; preserve alert gaze and upper-body greeting, correct right boot spread only.",
+    "actuallyViewedBeforeCall": true,
+    "actuallyAttached": true,
+    "viewedAt": "2026-12-02T11:26:15.254624+00:00",
+    "viewTool": "tools.view_image",
+    "nativeSize": [
+      1254,
+      1254
+    ]
+  },
+  "referenceInputRecord": "records/continuation-20261127/sunwukong-enter-native-frame-02-v2-reference-inputs.json",
+  "generationPlan": "records/continuation-20261127/sunwukong-enter-runtime-plan-v3.json",
+  "generationPlanSha256": "c0c83842fd9689e0942c950cd10fe5a304e46ac5e24e5949f6fbb501cbe8a934",
+  "evidence": {
+    "receipt": "records/continuation-20261127/sunwukong-enter-native-frame-02-v2-imagegen-receipt.json",
+    "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a23646-fee9-79d2-9486-3d6634c5fcfd\\exec-87a3ef20-18c8-4519-8c5d-6f1a6d523d9e.png",
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a23646-fee9-79d2-9486-3d6634c5fcfd as C:\\Users\\luyua\\.codex\\generated_images\\01a23646-fee9-79d2-9486-3d6634c5fcfd\\exec-87a3ef20-18c8-4519-8c5d-6f1a6d523d9e.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "toolReturnKeys": [
+      "image_url",
+      "output_hint"
+    ],
+    "pngMetadataKeys": []
+  },
+  "nativeCanvas": [
+    1254,
+    1254
+  ],
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "format": "PNG",
+  "outputKind": "direct_ai_drawn_original_keyframe",
+  "operation": "byte_identical_copy_of_native_returned_image",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}
