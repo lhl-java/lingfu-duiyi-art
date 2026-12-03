@@ -1,0 +1,8 @@
+"""Write factual SunWuKong candidate handoff including all warnings."""
+import argparse,json
+from package_sunwukong_candidate import ROOT,paths,read,sha
+p=argparse.ArgumentParser();p.add_argument('action');a=p.parse_args();ps=paths(a.action);q=read(ps['qa']);m=read(ps['output']+'/animation.json');o=read(ps['obs'])
+lines=[f'# 孙悟空 {a.action} 完整候选接续','',f"完整包：`{ps['output']}/animation.json`；审核预览：`{ps['output']}/previews/index.html`。原生独立新绘{m['frameCount']}张，时序{m['durationsMs']}ms，总{m['totalDurationMs']}ms，loop={m['loop']}，事件{m['events']}。",'',f"逐图实际参考图绝对路径、用途、提示词及回执：`{ps['refmd']}` 与 `{ps['refs']}`。每call前实际view_image母图，同一路径实际referenced_image_paths输入；返回同exec保存byte-identical源PNG、generation、receipt与successcall。内置image_gen；实际model/quality未披露null。无参考拼图。",'',r'唯一PRIMARY：`E:\work\lingfu-duiyi-art\classic-expansion-20261129\sunwukong-master-v1\source.png`。用途：用户已批准金猴身份、金箍无羽冠、红巾金玉甲白裤青带、画面左解剖右手一根完整红金如意棒、画面右空左手和完整卷金尾，以及道家Q版软绘风格。','',"1254原生RGBA只统一alpha≤8清理并加45px透明边到1344，scale1。boot-only根[637,1196]→[682,1241]为元数据；无逐帧平移、旋转、缩放、镜像、复制、反放或鞋底吸附。atlas固定单元无trim；四GIF为512/128明暗原时序预览。",'',f"实际查看native明暗contact、1:1靴底grid和交付512/128contact：{o.get('postPackageContactsActuallyViewed',False)}。未GUI观看原速整段，不声称原速验收；userReviewConfirmed=false，Unitynot_started，releaseReady=false。",'',f"技术核验：`{ps['prefix']}-final-verification.json`；精确文件和SHA：`{ps['owned']}`。Git和总索引由主窗口统一保存/Push，本工作者未操作。",'','## 实际观察','',o.get('motionObservation',''),'',o.get('rootObservation',''),'','## 全部WARN（原值）','']
+for w in q['warnings']:lines += ['```json',json.dumps(w,ensure_ascii=False,indent=2),'```','']
+suffix='-v3' if '/runtime-v3' in ps['output'] else ''
+f=f'records/continuation-20261127/sunwukong-{a.action}{suffix}-handoff.md';(ROOT/f).write_text('\n'.join(lines)+'\n',encoding='utf-8');print(f)

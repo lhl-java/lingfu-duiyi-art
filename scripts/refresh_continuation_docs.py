@@ -322,6 +322,20 @@ def main():
         if review_hubs:
             latest = max(review_hubs, key=lambda path: int(path.parent.name.rsplit('v', 1)[1]))
             content += '\n' + link(name, '各批待审预览入口', latest.relative_to(ROOT).as_posix()) + '。\n'
+        blocked = [action for action in contract['actions']
+            if not action.get('acceptanceStatus','').startswith('passed_')
+            and action.get('candidatePackage',{}).get('animation')
+            and read(action['candidatePackage']['animation']).get('releaseBlockerCount',0)>0]
+        content += ('\n完整动作包'+str(summary['fullActionPackagesOnDisk'])+'套，已验收'
+            +str(summary['completeActionsAccepted'])+'套，未验收'
+            +str(summary['completeActionCandidatesProduced'])+'套（其中'+str(len(blocked))
+            +'套存在明确返修阻塞）；另有'
+            +str(summary['requiredActions']-summary['fullActionPackagesOnDisk'])+'套尚无完整包。\n')
+        nine_qa='classic-expansion-20261129/zhubajie-master-v2-nine-tines/qa.json'
+        if within(nine_qa).is_file() and read(nine_qa).get('userReviewConfirmed') is not True:
+            content += ('\n猪八戒旧母图验收历史保留；实查旧耙头十齿与九齿设定冲突，旧待机/受击暂需返修。'
+                '实际九齿重绘候选另待静态复审，不是新增角色，也不自动通过动作。'
+                +link(name,'九齿修正版及逐图参考','classic-expansion-20261129/zhubajie-master-v2-nine-tines/preview.html')+'。\n')
         write_preserving_endings(name, content)
     print(json.dumps(dict(updated=list(OUTPUTS), batchCandidates=len(candidate_reports),
         nextUnacceptedMaster=next_master, nextMissingSourceMaster=next_missing,

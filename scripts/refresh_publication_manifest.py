@@ -277,17 +277,19 @@ def main():
         source_bindings_checked = 0
         def check_binding(path, digest, context):
             nonlocal source_bindings_checked
-            if isinstance(path, str) and context.startswith('classic-expansion-20261129/'):
-                # These immutable independent packages use package-relative
-                # sidecars and absolute project reference paths. Resolve only
-                # inside this explicit scope; all other records stay root-relative.
+            if isinstance(path, str):
+                # Some inspection sidecars retain an absolute project path.
+                # Canonicalize only inside this repository and still require
+                # the exact same staged blob; external paths remain forbidden.
                 local_path = Path(path)
                 if local_path.is_absolute():
                     resolved = local_path.resolve()
                     if not resolved.is_relative_to(ROOT):
                         raise ValueError(f'External staged binding in {context}: {path}')
                     path = resolved.relative_to(ROOT).as_posix()
-                elif path not in files:
+                elif context.startswith('classic-expansion-20261129/') and path not in files:
+                    # Only independent classic packages may use package-local
+                    # relative paths. Ordinary records remain root-relative.
                     parsed = PurePosixPath(path)
                     if '..' in parsed.parts or '\\' in path:
                         raise ValueError(f'Unsafe package-relative binding in {context}: {path}')

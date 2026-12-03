@@ -1,0 +1,27 @@
+{
+  "schema": "lingfu-duiyi.human-complete-2d-action-review.v1",
+  "actionId": "anim-classic-shuihu-luzhishen-portrait-attack",
+  "entityId": "classic-shuihu-luzhishen",
+  "decision": "approved",
+  "reviewerType": "human_user",
+  "explicitUserConfirmation": true,
+  "source": "user_message_in_current_chat",
+  "userQuote": "直接通过",
+  "userQuestion": "请审核这 3 套新完整动作：E:/work/lingfu-duiyi-art/previews/continuation-20261127/action-overview-v19.html。林冲受击4帧400ms、鲁智深普通攻击6帧640ms、孙悟空待机4帧1600ms，均有明暗原速和128像素预览。是否全部通过，或哪些需改？鲁智深第2/3帧站位较宽、3→4恢复偏快，页面保留提示供审核；林冲弯枪杆已真重绘修正。本次不含 v18 三套和孙悟空受击，Unity另验。逐帧实际参考绝对路径与用途：E:/work/lingfu-duiyi-art/docs/actual-reference-inputs-20261127.md。",
+  "sourceQuestionCallId": "call_cf99f574e33d46638da9f2523da9432c",
+  "receivedUserReply": "records/user-reviews/20261202/received-three-new-actions-v19-reply.json",
+  "receivedUserReplySha256": "5bd7242cb864e45d89a09b4b6dc3f54ce0e65938526cac4fd6e5ef92f7fb83e3",
+  "observedAt": "2026-12-02T11:04:44.590026+00:00",
+  "timestampEvidence": "recorded_observation_time_not_message_service_time",
+  "messageId": null,
+  "reviewedOverview": "records/continuation-20261127/action-overview-v19.json",
+  "reviewedOverviewSha256": "8f82ac08479e2e07091d571954b9ae5510d2a2e1424efcc2531f01bb368c55e7",
+  "reviewedManifestArchive": "records/user-reviews/20261202/action-manifests/anim-classic-shuihu-luzhishen-portrait-attack-before-approval.json",
+  "reviewedManifestSha256": "fb6658eadc1e94c403378546befd19859330b8d9a7bbccafb60633cf8fb637ff",
+  "reviewedSequenceSha256": "044596fe6d13810e589b8b7d18d107cf803eba844d5de9cbeeacfece5705808b",
+  "candidate": {
+    "path": "delivery/animations/classic-shuihu-luzhishen/front3q/attack/atlas.png",
+    "sha256": "292054a059b0047135de0fdcabb54623e61aeeffa98dd8b1fe7b88b1cec39e22"
+  },
+  "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+}
