@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "entityId": "classic-shuihu-linchong",
+  "entityName": "林冲",
+  "actionId": "hurt",
+  "frame": 1,
+  "phase": "impact",
+  "file": "animations/classic-shuihu-linchong/front3q/hurt/source/frame-01-v2.png",
+  "sha256": "c01d01fde552cbd39b50e97b1f6720d0436f0604fa4cce78cb4dbe2043161b62",
+  "generatedAt": "2026-12-02T10:45:14.412203+00:00",
+  "timeEvidence": "Captured immediately in same functions.exec as builtin return; service timestamp undisclosed.",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityDisclosure": "Host-managed; tool discloses neither actual model nor quality.",
+  "prompt": "prompts/continuation-20261127/linchong-hurt/native-frame-01-impact-v2-straight-spear.txt",
+  "promptSha256": "242b1d7de2757b58a1785f3e377ac366b624e53df3bbc11ec01f0fe6f4713c4d",
+  "actualPrompt": "Use case: precise-object-edit.\nAsset: ONE native1254x1254 RGBA full-body Daoist Q-version LinChong hurt IMPACT keyframe for 灵符对弈, duration70ms.\nImage1 PRIMARY STYLE/IDENTITY REFERENCE is the user-accepted native LinChong master. Image2 EDIT TARGET is the actual hurt frame01-v1 with a bent green spear. Preserve Image2 surprised wide brown eyes, pinched brow, tiny o mouth, short thin moustache/pointed goatee, fair face, green jade/gold warrior cloth cap and flowing tails, ivory/gold cloud robe and trousers, teal shoulders, green/gold cape, rope belt/jade buckle/red tassel, empty LEFT hand viewer-right open near waist, grounded two boots, body volume, camera, placement and painted materials.\nCHANGE ONLY THE SPEAR STRAIGHTNESS AND ITS GRIP ARTICULATION AS NEEDED. Render exactly ONE FULL RIGID STRAIGHT SPEAR: silver leaf tip, gold/jade socket, dark-green pole, anatomical RIGHT hand viewer-left around the pole, and gold lower finial must all lie on ONE SINGLE STRAIGHT AXIS. The entire green pole from just below gold socket through grip and to gold finial must be ruler-straight with parallel edges; no bend, bow, kink, S curve, elbow, disconnected section, duplicate shaft or pivot at hand. Prefer the nearly upright slight viewer-right downward slope of Image1. Keep the full original spear length and both ends safely inside square; adjust only wrist/elbow to meet this single axis if required, never curve pole to chase hand. The existing Image2 shaft bending viewer-right below grip then back viewer-left at the bottom is the defect to remove. ONE continuous pole should remain visibly straight even where it passes near the ivory trousers.\nBoth hands stay on current sides; opposite hand remains empty. Keep same grounded boots and original body scale. No whole-body/image translation, rotation, warp, scaling, crop, fit-to-frame, mirror or programmatic correction. Aim24px transparent margin, preserving whole silver point and gold lower finial without shortening. Genuine transparent background, full painted opacity, no backdrop/floor/shadow/FX/wound/particles/text/border/grid or extra item. One complete edited image, no panels.\n",
+  "submittedParameters": {
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\linchong-master-v1\\source.png",
+      "E:\\work\\lingfu-duiyi-art\\animations\\classic-shuihu-linchong\\front3q\\hurt\\source\\frame-01-v1.png"
+    ]
+  },
+  "references": [
+    {
+      "path": "classic-expansion-20261129/linchong-master-v1/source.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\linchong-master-v1\\source.png",
+      "sha256": "98f34d62dc9a2a4eb331183e9ebaabc2f3a80d587f751382dc2f5f3f8b9aa6b4",
+      "role": "PRIMARY user-accepted native LinChong identity, Daoist Q-version painted style, costume, full rigid straight green-shaft silver spear, native scale and camera",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-02T10:41:52.421310+00:00",
+      "viewTool": "tools.view_image"
+    },
+    {
+      "path": "animations/classic-shuihu-linchong/front3q/hurt/source/frame-01-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\classic-shuihu-linchong\\front3q\\hurt\\source\\frame-01-v1.png",
+      "sha256": "eff55dd51cea324a72d353dab3f412ee44c38526840d2c37e3306487e8f5c3ca",
+      "role": "EDIT TARGET actual hurt impact frame01-v1: preserve surprised impact pose, face, both hands and boots; correct visibly bent green spear into ONE complete rigid straight axis with minimal grip articulation",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-02T10:41:52.422424+00:00",
+      "viewTool": "tools.view_image"
+    }
+  ],
+  "referenceInputRecord": "records/continuation-20261127/linchong-hurt-native-frame-01-v2-reference-inputs.json",
+  "generationPlan": "records/continuation-20261127/linchong-hurt-runtime-plan-v2.json",
+  "generationPlanSha256": "ad1bc7698c2e2fbcce499a943ec81797a365e428174570570938edf4bdd94937",
+  "sourceCaptureBirthPlan": "records/continuation-20261127/linchong-hurt-native-plan.json",
+  "sourceCaptureBirthPlanSha256": "87e61a7ebb941591c1b1f3a6ed8f817c419e3fee623313fe8529b20723b3563a",
+  "evidence": {
+    "receipt": "records/continuation-20261127/linchong-hurt-native-frame-01-v2-imagegen-receipt.json",
+    "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a23647-6206-73d0-8f37-88f3acfa440e\\exec-4b61a55c-c7e0-4499-9977-ec3a34361d38.png",
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a23647-6206-73d0-8f37-88f3acfa440e as C:\\Users\\luyua\\.codex\\generated_images\\01a23647-6206-73d0-8f37-88f3acfa440e\\exec-4b61a55c-c7e0-4499-9977-ec3a34361d38.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "toolReturnKeys": [
+      "image_url",
+      "output_hint"
+    ],
+    "pngMetadataKeys": []
+  },
+  "nativeCanvas": [
+    1254,
+    1254
+  ],
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "format": "PNG",
+  "outputKind": "direct_ai_edited_original_keyframe",
+  "operation": "byte_identical_copy_of_native_returned_image",
+  "editTarget": {
+    "path": "animations/classic-shuihu-linchong/front3q/hurt/source/frame-01-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\classic-shuihu-linchong\\front3q\\hurt\\source\\frame-01-v1.png",
+    "sha256": "eff55dd51cea324a72d353dab3f412ee44c38526840d2c37e3306487e8f5c3ca",
+    "role": "EDIT TARGET actual hurt impact frame01-v1: preserve surprised impact pose, face, both hands and boots; correct visibly bent green spear into ONE complete rigid straight axis with minimal grip articulation",
+    "actuallyViewedBeforeCall": true,
+    "actuallyAttached": true,
+    "viewedAt": "2026-12-02T10:41:52.422424+00:00",
+    "viewTool": "tools.view_image"
+  },
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "acceptance": "source_frame_for_user_accepted_2D_action_art",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "直接通过",
+    "evidence": "records/user-reviews/20261202/anim-classic-shuihu-linchong-portrait-hurt.json",
+    "evidenceSha256": "8a7337ffd518ed92d706acf9282a408a24ed419de87d0c8f7a6bdcb174f88e8e",
+    "observedAt": "2026-12-02T11:04:44.590026+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-shuihu-linchong/front3q/hurt/atlas.png",
+      "sha256": "2a75d8c0c1a33f3c2c9d7d105c0c946d64b6203afd238c860deac393898c6f78"
+    },
+    "reviewedSequenceSha256": "54f01c219edddb3c22e0070560e85799b8058f8d3bb87bfbe3ced4393b169e23",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
+}
