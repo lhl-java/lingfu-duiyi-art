@@ -1,0 +1,241 @@
+{
+  "entityId": "classic-shuihu-luzhishen",
+  "actionId": "attack",
+  "recordedAt": "2026-12-02T10:53:01.078452+00:00",
+  "animation": "delivery/animations/classic-shuihu-luzhishen/front3q/attack/animation.json",
+  "animationSha256": "2467626231d7fe04813b337f5985c2e12cbb99e3504d41b50152811d65bad648",
+  "sourceCount": 6,
+  "frameCount": 6,
+  "durationsMs": [
+    100,
+    140,
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 640,
+  "events": [
+    {
+      "name": "hit",
+      "atMs": 240
+    }
+  ],
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 0,
+  "warnings": [
+    {
+      "id": "whole_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Native light/dark contact and native1:1 boot grid actually viewed. Original-speed640ms attack/hit240ms remains pending; no GUI playback claimed."
+    },
+    {
+      "id": "attack_widened_stance_and_fast_followthrough_review",
+      "severity": "review_required",
+      "frames": [
+        2,
+        3,
+        4
+      ],
+      "value": "Frames2/3 move left boot far viewer-left; frame2 widens right boot. Strike3 to followthrough4 rises and retracts empty palm quickly. Frozen-root metadata cannot remove this visible stance/volume/motion change. Review actual640ms sequence."
+    },
+    {
+      "id": "strike_staff_finial_contaminates_boot_roi",
+      "severity": "review_required",
+      "frame": 3,
+      "value": "Selected frame03-v1 straight staff gold bottom finial enters fixed left boot ROI330..560 and determines ROI lower contour. Reported left1225/proxy412.5 is not pure shoe support; actual boot sole and finial viewed separately. No root correction inferred."
+    },
+    {
+      "id": "single_redraw_rejected_curved_staff",
+      "severity": "review_required",
+      "frame": 3,
+      "value": "frame03-v2 is a genuinely newly drawn correction but introduces visible curved/kinked wooden pole despite restoring foot width. Preserved as unselected WIP; package-selection-v3 selects straight-staff v1. One correction used; no further call."
+    },
+    {
+      "id": "unity_atlas_runtime_unverified",
+      "severity": "review_required",
+      "value": "3x2 atlas4080x2720,8px outer padding/16px gaps,no extrusion; Unity import/filter/compression and hit240ms not_started."
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 1,
+      "severity": "review_required",
+      "value": [
+        131,
+        22,
+        140,
+        27
+      ],
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/attack/source/frame-01-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/attack/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/attack/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/attack/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/attack/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 5,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/attack/source/frame-05-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 6,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/attack/source/frame-06-v1.png"
+      ]
+    }
+  ],
+  "measurements": "qa/continuation-20261127/luzhishen-attack-native-measurements.json",
+  "manualObservation": "qa/continuation-20261127/luzhishen-attack-manual-observation.json",
+  "registration": "qa/continuation-20261127/luzhishen-attack-registration.json",
+  "referenceList": "records/continuation-20261127/luzhishen-attack-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/luzhishen-attack-reference-list.md",
+  "contactSheet": "delivery/animations/classic-shuihu-luzhishen/front3q/attack/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/classic-shuihu-luzhishen/front3q/attack/previews/attack-light-512.gif",
+  "previews": [
+    "delivery/animations/classic-shuihu-luzhishen/front3q/attack/previews/attack-light-512.gif",
+    "delivery/animations/classic-shuihu-luzhishen/front3q/attack/previews/attack-light-128.gif",
+    "delivery/animations/classic-shuihu-luzhishen/front3q/attack/previews/attack-dark-512.gif",
+    "delivery/animations/classic-shuihu-luzhishen/front3q/attack/previews/attack-dark-128.gif",
+    "delivery/animations/classic-shuihu-luzhishen/front3q/attack/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/classic-shuihu-luzhishen/front3q/attack/previews/attack-light-512.gif",
+      "sha256": "f50273c9d1706174fe551f3457adbff6a6ff868a1d8d2827632585b51de6c9dc",
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-shuihu-luzhishen/front3q/attack/previews/attack-light-128.gif",
+      "sha256": "66c7a51f7125e0ffe80b4b91ccfa11efb1f761452cbb5a48b494728fa2e04fe2",
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-shuihu-luzhishen/front3q/attack/previews/attack-dark-512.gif",
+      "sha256": "afeb85532666c0a8fd03fa046a2daf15a79b72816de9a786157ceec3ef152278",
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-shuihu-luzhishen/front3q/attack/previews/attack-dark-128.gif",
+      "sha256": "755b00e0b959ebb34c4f0e5bd770c08ab0d085bd788ebfe6e1cca7dd94a83ba1",
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "technicalChecks": {
+    "allNativeGenerationsDistinct": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "直接通过",
+    "evidence": "records/user-reviews/20261202/anim-classic-shuihu-luzhishen-portrait-attack.json",
+    "evidenceSha256": "0373bb14f0fc41ee59b4bce47277366381ac7cfd378e63ecdadc4501c109ddd5",
+    "observedAt": "2026-12-02T11:04:44.590026+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-shuihu-luzhishen/front3q/attack/atlas.png",
+      "sha256": "292054a059b0047135de0fdcabb54623e61aeeffa98dd8b1fe7b88b1cec39e22"
+    },
+    "reviewedSequenceSha256": "044596fe6d13810e589b8b7d18d107cf803eba844d5de9cbeeacfece5705808b",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": null,
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "直接通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "warningsRecordedBeforeUserApproval": true
+}

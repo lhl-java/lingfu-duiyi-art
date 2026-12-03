@@ -1,0 +1,179 @@
+{
+  "entityId": "classic-xiyou-zhubajie",
+  "actionId": "idle",
+  "recordedAt": "2026-12-02T11:03:19.876108+00:00",
+  "animation": "delivery/animations/classic-xiyou-zhubajie/front3q/idle/animation.json",
+  "animationSha256": "e6a6069e25bac861b061eb4c1bfd9a3d83ac25717dc7100527003c3f0cf9518d",
+  "sourceCount": 4,
+  "frameCount": 4,
+  "durationsMs": [
+    500,
+    420,
+    180,
+    500
+  ],
+  "totalDurationMs": 1600,
+  "events": [],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 1,
+  "warnings": [
+    {
+      "id": "whole_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Four independent native breathing poses actually inspected as static contacts; original-speed1600ms loop user approval remains pending."
+    },
+    {
+      "id": "rake_tine_shape_and_count_continuity_review",
+      "severity": "review_required",
+      "value": "Broad curved gold rake head and visible tine silhouette closely follow accepted mother in each static frame. Exact nine-tine readability and spacing, head/handle rigidity/volume continuity still require whole-action human review; no programmatic count or acceptance is asserted."
+    },
+    {
+      "id": "pig_belly_ears_tail_boot_volume_continuity_review",
+      "severity": "review_required",
+      "value": "Bare rotund belly, floppy ears and small viewer-right curl tail remain visible. Their breathing/cloth volume and shoe-ground contour stability require original-speed loop review; no frame alignment or root compensation applied."
+    },
+    {
+      "id": "native_alpha_color_unverified",
+      "severity": "review_required",
+      "value": "Raw faint alpha<=8 residue retained in native sources; delivery clears only alpha<=8, RGB unchanged. Native color ICC/sRGB declaration unverified."
+    },
+    {
+      "id": "unity_atlas_runtime_unverified",
+      "severity": "review_required",
+      "value": "2x2 untrimmed atlas2720x2720,8px outer/16px inner gap,no extrusion; Unity import/filtering/compression not_started."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-zhubajie/front3q/idle/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-zhubajie/front3q/idle/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-zhubajie/front3q/idle/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-zhubajie/front3q/idle/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "verified_ten_tines_vs_required_nine",
+      "severity": "release_blocker",
+      "requiredTines": 9,
+      "verifiedApprovedMotherTines": 10,
+      "allActionFramesNineTinesVerified": false,
+      "evidence": "records/continuation-20261127/zhubajie-rake-tip-count-audit.json",
+      "evidenceSha256": "4b41ce18b16a0b4d000c2553d5907ce5b82a6e2a2c1c857c9ae9460acb031d6a",
+      "value": "Root actually viewed the native1:1 annotated rake audit and confirmed TEN independent downward tips including both outer tips. Required classic prop is exactly NINE. This action was produced from that ten-tip mother and has no verified nine-tip correction. Exclude from current human approval batch; revise after the separate nine-tine mother candidate is reviewed. Original images/GIF/timing/source generation records remain untouched."
+    }
+  ],
+  "measurements": "qa/continuation-20261127/zhubajie-idle-native-measurements.json",
+  "manualObservation": "qa/continuation-20261127/zhubajie-idle-manual-observation.json",
+  "registration": "qa/continuation-20261127/zhubajie-idle-registration.json",
+  "referenceList": "records/continuation-20261127/zhubajie-idle-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/zhubajie-idle-reference-list.md",
+  "contactSheet": "delivery/animations/classic-xiyou-zhubajie/front3q/idle/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/classic-xiyou-zhubajie/front3q/idle/previews/idle-light-512.gif",
+  "previews": [
+    "delivery/animations/classic-xiyou-zhubajie/front3q/idle/previews/idle-light-512.gif",
+    "delivery/animations/classic-xiyou-zhubajie/front3q/idle/previews/idle-light-128.gif",
+    "delivery/animations/classic-xiyou-zhubajie/front3q/idle/previews/idle-dark-512.gif",
+    "delivery/animations/classic-xiyou-zhubajie/front3q/idle/previews/idle-dark-128.gif",
+    "delivery/animations/classic-xiyou-zhubajie/front3q/idle/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/classic-xiyou-zhubajie/front3q/idle/previews/idle-light-512.gif",
+      "sha256": "7d61b0104e31fa770b8c2803fb0e84d9bb6c29b9ad2ab3ace5def74f2b62343b",
+      "frameCount": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "previewRepeats": true,
+      "clipLoop": true
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-zhubajie/front3q/idle/previews/idle-light-128.gif",
+      "sha256": "a2277bee3ad005d8dfd5a602c22461bd5855c03756d6d3b2b59f9b11b8e31231",
+      "frameCount": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "previewRepeats": true,
+      "clipLoop": true
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-zhubajie/front3q/idle/previews/idle-dark-512.gif",
+      "sha256": "8776deea8cfc05c04d09dadeef9adb62d9586a4313e3edae406d80c5e49c03e3",
+      "frameCount": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "previewRepeats": true,
+      "clipLoop": true
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-zhubajie/front3q/idle/previews/idle-dark-128.gif",
+      "sha256": "f1b803be45d3994d4ae90e15becf0f029cc332158797f705eb128c920f5281bc",
+      "frameCount": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "previewRepeats": true,
+      "clipLoop": true
+    }
+  ],
+  "technicalChecks": {
+    "allSelectedNativeFramesDistinct": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "reviewEligible": false,
+  "propRevisionStatus": "blocked_required_nine_tines",
+  "propCountRevisionRecord": "records/continuation-20261127/prop-count-revisions/zhubajie-ten-vs-nine-v1/revision.json"
+}

@@ -1,0 +1,138 @@
+{
+  "entityId": "collectible-f01-minion-05",
+  "entityName": "桃木剑灵",
+  "actionId": "exit",
+  "contractActionId": "anim-collectible-f01-minion-05-portrait-exit",
+  "recordedAt": "2026-12-02T11:00:32.090522+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "art/characters/collectible-f01-minion-05-master-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-05-master-v1.png",
+    "sha256": "05ea5acf7b832c48156c792b49df15f79c0cc385781f68cf21a1cea6d2d87e79"
+  },
+  "formalApprovedMaster": {
+    "path": "delivery/characters/collectible-f01-minion-05/master.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-f01-minion-05\\master.png",
+    "sha256": "e5e9b1733a0567bf73d568e6030eb9b5021f92011c698504381503d4c11953f6"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/taomujianling-registration-plan.json",
+  "sharedRootRegistrationSha256": "44d53f87209a0ef58c14910afbc6685a2299a4d9d91b15bc7cc3d273667e1fb6",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    574.25,
+    1208
+  ],
+  "anchorTopLeft": [
+    619.25,
+    1253
+  ],
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "lower",
+      "durationMs": 80,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/taomujianling-exit/native-frame-01-lower-v1.txt",
+      "promptSha256": "989f9593abbac8e9a3873d4e2aa81a5628089272972b371be6b313b24bac18cc",
+      "source": "animations/collectible-f01-minion-05/front3q/exit/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/taomujianling-exit-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "prepare",
+      "durationMs": 80,
+      "startMs": 80,
+      "prompt": "prompts/continuation-20261127/taomujianling-exit/native-frame-02-prepare-v1.txt",
+      "promptSha256": "c14ae36a5c10b95527412d15f196a7561f1d7cfd2abcdcd44f3e0e585f012683",
+      "source": "animations/collectible-f01-minion-05/front3q/exit/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/taomujianling-exit-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "acknowledge",
+      "durationMs": 80,
+      "startMs": 160,
+      "prompt": "prompts/continuation-20261127/taomujianling-exit/native-frame-03-acknowledge-v1.txt",
+      "promptSha256": "0934fe8b4fe94b1384d78da99cc10e4e244fd69c69b68a33395a3c9c38471c2a",
+      "source": "animations/collectible-f01-minion-05/front3q/exit/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/taomujianling-exit-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "farewell",
+      "durationMs": 80,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/taomujianling-exit/native-frame-04-farewell-v1.txt",
+      "promptSha256": "0eb69fc3c620ed272874103e1f88a63c2ed969631d13f306290b816ce3f9b4f5",
+      "source": "animations/collectible-f01-minion-05/front3q/exit/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/taomujianling-exit-native-frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "collect",
+      "durationMs": 80,
+      "startMs": 320,
+      "prompt": "prompts/continuation-20261127/taomujianling-exit/native-frame-05-collect-v1.txt",
+      "promptSha256": "e21bf13da32594b0d692f365df8db43a11f96ce8322d926ea823aaac220adab5",
+      "source": "animations/collectible-f01-minion-05/front3q/exit/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/taomujianling-exit-native-frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "settle",
+      "durationMs": 160,
+      "startMs": 400,
+      "prompt": "prompts/continuation-20261127/taomujianling-exit/native-frame-06-settle-v1.txt",
+      "promptSha256": "6fc66e6b77250c371763a004ac66043b046d59bc37c2478b3e94ea50c65d7c41",
+      "source": "animations/collectible-f01-minion-05/front3q/exit/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/taomujianling-exit-native-frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    160
+  ],
+  "totalDurationMs": 560,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:leave",
+      "atMs": 400
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "statusAtPlanCreation": "prompt_plan_only_no_generation_or_runtime_package",
+  "generationCallsAtPlanCreation": 0,
+  "actualImageInputsAtPlanCreation": [],
+  "recommendedReferenceImages": [
+    {
+      "path": "art/characters/collectible-f01-minion-05-master-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-05-master-v1.png",
+      "sha256": "05ea5acf7b832c48156c792b49df15f79c0cc385781f68cf21a1cea6d2d87e79",
+      "purpose": "Same human-approved identity and DaoistQ style; fresh actual view/attachment mandatory per call."
+    }
+  ],
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

@@ -1,0 +1,57 @@
+{
+  "motionObservation": "实际查看runtime-v2原生明暗contact：六张从屈膝gather、抬眼prepare、空左掌present、自信reveal、收手recover到回稳ready，金猴脸/圆耳/金箍无羽冠/红巾金玉甲白裤青带保持；右手画左单根直红金棒、画右一条完整金尾与空左手无丢失。第6帧v1有非目标背景晕染，唯一一次真实母图+v1双输入背景精修生成v2，原v1/birthplan保留。v2明暗底未见原宽幅晕染。",
+  "rootObservation": "实际查看native1:1靴底grid。原frame6v1宽幅背景使alpha>8bbox触顶且污染鞋底统计，经v2纠正后有效alpha四边>=56/57px且鞋底1197/1190，未程序擦除或缩放。其余1→2右靴支撑785→872.5有87.5px横跳，2→3回811.5为61px；左靴442.5→472有29.5px变化。gather屈膝与prepare展姿造成明显脚位变化，不能声称固定根/无脚滑已通过；本套唯一纠正额度已用于透明底，继续保留并报告。",
+  "warnings": [
+    {
+      "id": "enter_boot_support_jump_requires_revision_or_explicit_review",
+      "severity": "release_blocker",
+      "frames": [
+        1,
+        2,
+        3
+      ],
+      "rightBootProxyX": [
+        785,
+        872.5,
+        811.5
+      ],
+      "masterRightBootProxyX": 816.5,
+      "note": "前两帧87.5px脚位变化和随后61px恢复在80ms节奏可能出现脚滑/跳位；唯一次精准修图已用于frame6非透明晕染，未再重绘/程序对齐，需后续修改或明确实际审核后再决定发布。"
+    },
+    {
+      "id": "originalspeed_enter_action_not_visually_reviewed",
+      "severity": "review_required",
+      "note": "560ms六帧仅实际查看静态原生与交付contact/grid；四GIF时序技术验证不代替原速整段或Unity。"
+    }
+  ],
+  "entityId": "classic-xiyou-sunwukong",
+  "actionId": "enter",
+  "recordedAt": "2026-12-02T11:20:27.426693+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/sunwukong-enter-runtime-v2-native-contact.png",
+    "qa/continuation-20261127/sunwukong-enter-runtime-v2-native-boot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    637.0,
+    1196
+  ],
+  "anchorTopLeft": [
+    682.0,
+    1241
+  ],
+  "sharedRootRegistration": "records/continuation-20261127/sunwukong-registration-plan.json",
+  "sharedRootRegistrationSha256": "b070a384b1e330981bfb7c5eef6087613033cd13869325100f96859f896b6161",
+  "originalSpeedPlaybackActuallyViewed": false,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "postPackageContactsActuallyViewed": true,
+  "postPackageViewTool": "tools.view_image",
+  "postPackageInspectedFiles": [
+    "delivery/animations/classic-xiyou-sunwukong/front3q/enter/previews/contact-light-dark.png",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/enter/previews/contact-128-light-dark.png"
+  ]
+}

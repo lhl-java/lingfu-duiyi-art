@@ -1,0 +1,197 @@
+{
+  "entityId": "classic-xiyou-sunwukong",
+  "actionId": "enter",
+  "recordedAt": "2026-12-02T11:31:24.483501+00:00",
+  "animation": "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/animation.json",
+  "animationSha256": "29214f666ff473005f9807928838369ee03986f5a181939a91beb6b1cf68ed1c",
+  "sourceCount": 6,
+  "frameCount": 6,
+  "durationsMs": [
+    80,
+    80,
+    80,
+    120,
+    100,
+    100
+  ],
+  "totalDurationMs": 560,
+  "events": [
+    {
+      "name": "custom:reveal",
+      "atMs": 240
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 0,
+  "warnings": [
+    {
+      "id": "enter_residual_boot_support_recovery_after_targeted_redraw",
+      "severity": "review_required",
+      "frames": [
+        1,
+        2,
+        3
+      ],
+      "rightBootProxyX": [
+        785,
+        771.5,
+        811.5
+      ],
+      "masterRightBootProxyX": 816.5,
+      "requestedFrame2Range": [
+        785,
+        815
+      ],
+      "note": "真实重绘将原大跳87.5px减为13.5px，但frame2落点仍比目标下限左13.5px，随后40px脚位恢复。原速审核脚滑及屈膝站姿衔接；不以metadata或程序对齐隐藏变化。"
+    },
+    {
+      "id": "originalspeed_enter_action_not_visually_reviewed",
+      "severity": "review_required",
+      "note": "560ms六帧原生/交付静态contact已看，尚未GUI观看原速整段；Unity未验证，未自授通过。"
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-02-v2.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 5,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-05-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 6,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-06-v2.png"
+      ]
+    }
+  ],
+  "measurements": "qa/continuation-20261127/sunwukong-enter-runtime-v3-native-measurements.json",
+  "manualObservation": "qa/continuation-20261127/sunwukong-enter-runtime-v3-manual-observation.json",
+  "registration": "qa/continuation-20261127/sunwukong-enter-runtime-v3-registration.json",
+  "referenceList": "records/continuation-20261127/sunwukong-enter-v3-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/sunwukong-enter-v3-reference-list.md",
+  "contactSheet": "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/previews/enter-light-512.gif",
+  "previews": [
+    "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/previews/enter-light-512.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/previews/enter-light-128.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/previews/enter-dark-512.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/previews/enter-dark-128.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/previews/enter-light-512.gif",
+      "sha256": "fe663707a9f33dc6b99d12efdf53deb8b0cfec0103b6da735989e42449b3bcce",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/previews/enter-light-128.gif",
+      "sha256": "b31f785e84e79dcb80c77df5bc1cbfa411c4f61f14b9ad0e64b221cacd44050b",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/previews/enter-dark-512.gif",
+      "sha256": "b8770c066ba2628a3eb1e1c52b0175fa5d99e313dc957ffbebd933938a831131",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/enter/runtime-v3/previews/enter-dark-128.gif",
+      "sha256": "9b5c217cbd7f4672ae96b8d714a0afa159bdadc1c7f93cf02af6c230f02875c9",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "technicalChecks": {
+    "allNativeGenerationsDistinct": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false
+}

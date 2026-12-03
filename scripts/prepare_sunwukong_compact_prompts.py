@@ -1,0 +1,32 @@
+"""Preserve birth prompts and make explicit joint/boot constraints for ungenerated attack/exit frames."""
+import json,hashlib
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1];REC='records/continuation-20261127'
+def sha(p):return hashlib.sha256((ROOT/p).read_bytes()).hexdigest()
+common='''
+PRODUCTION CLARIFICATION: Native1254 exact same approved front3q body scale. Use a COMPACT joint-driven gesture, no wide lunge or stepping. Keep both complete brown/gold boots PLANTED near master: viewer-left bottom7px supportx458/sole1196; viewer-right supportx817/sole1187. Keep supports nearx445–475 and800–830 respectively, exact boot volume/height, both knees can flex slightly but feet must not hop or slide apart. No whole-character translation, scaling, camera change or program alignment. Do not use staff endcap, tail or robe as ground. Keep ONE full rigid straight red/gold staff in anatomical RIGHT viewer-left hand, opposite anatomical LEFT viewer-right EMPTY. Full golden furry attached curled tail viewer-right with base and tip. Both monkey ears, furry monkey face, gold circlet no feathers, red scarf/gold-jade armor/ivory trousers/teal sash/red tassel invariant. No fog/halo/background wash: zero-alpha outside the complete opaque character and inside all empty holes. Transparent1254RGBA only.
+'''
+details={
+'attack':{
+2:'WINDUP: Slightly flex BOTH grounded knees and turn shoulder/hip only a few degrees. Right elbow gathers grip toward own viewer-left side; the staff remains full straight near upright with modest diagonal at most8degrees. Empty left fingers viewer-right open near waist for counterbalance. Focused lively monkey eyes; keep brow/face identity and full smile only slightly narrower. No wide leg stance or raised staff off the top.',
+3:'STRIKE hit240ms: Short compact forward-downward beat from right shoulder/elbow/wrist, staff only modest10degree diagonal toward viewer-left, no horizontal sweep, shortened pole or head raised beyond master. Both planted boots at the fixed supports, slight knee flexion and torso articulation. Empty left palm modestly outward viewer-right as balance, complete golden tail inside. No detached FX.',
+4:'FOLLOWTHROUGH: Continue that short beat through right elbow and small shoulder/knee release, full staff near modest10degree diagonal, perfectly collinear red shaft. Left empty palm begins to lower toward waist. Feet remain at master supports, no step, twisting shoe, lean/thin body or huge lunge.',
+5:'RETRACT: Actively recover right elbow to own side and turn the complete one-piece straight staff back to a5degree near-upright guard. Keep both grounded boots and original boot volume. Empty left hand lowers naturally near waist, monkey face eases to friendly grin. Fresh anatomical recovery, not copied/reversed strike.',
+6:'RECOVER: Settle to balanced friendly compact guard with upright full red/gold staff held solely by correct right hand viewer-left and empty left hand near waist. Both soles near original fixed supports, no final step. Golden tail complete, happy brown eyes and original furry monkey proportions. Fresh sixth drawing.'},
+'exit':{
+1:'LOWER: Calm withdrawal preparation with tiny lowered chin and shoulder release, cheerful smile a little quieter. Empty left hand viewer-right relaxes at waist, right hand viewer-left keeps complete full straight staff nearly upright. Both boots planted exactly near the approved supports.',
+2:'PREPARE: Small courteous nod from neck and slight elbow flexion, same front3q view. Empty left palm viewer-right begins modest farewell near lower chest; full straight staff remains stable in right viewer-left hand. Both boots stay grounded, no leaving stride or slide.',
+3:'ACKNOWLEDGE: Warm friendly acknowledgement, empty left palm viewer-right open modestly beside lower chest, eyes softly attentive and head tiny nod. Right hand viewer-left keeps full upright staff, complete tail stable and visible. Both boot positions/volume stable.',
+4:'FAREWELL: Peak small empty-left-hand farewell at viewer-right with friendly monkey grin; fingers open modestly, no huge wave. Neck/elbow joint motion only, planted boots remain at original supports. Full one-piece straight red/gold staff solely in right hand viewer-left, complete attached golden tail.',
+5:'COLLECT: Lower empty left palm halfway toward waist and gather elbow/shoulders back to calm. Right wrist keeps complete rigid staff near upright, no switching hands. Keep opaque whole character, both boots at master supports; fresh drawing, no reverse playback.',
+6:'SETTLE custom:leave400ms: Final quiet respectful collected monkey pose before runtime removal. Empty left hand rests near waist, right viewer-left hand holds full straight upright staff. Both boots remain near master and preceding frames. No fading, disappearance, shrink, off-canvas exit or particles. Distinct tiny head/wrist pose, not copied master/idle.'}}
+for action in ['attack','exit']:
+ birth=f'{REC}/sunwukong-{action}-native-plan.json';out=f'{REC}/sunwukong-{action}-runtime-plan-v2.json';assert not (ROOT/out).exists();plan=json.loads((ROOT/birth).read_text(encoding='utf-8'))
+ for f in plan['frames']:
+  if action=='attack' and f['frame']==1:continue
+  assert not (ROOT/f['source']).exists();old=f['prompt'];p=old.replace('-v1.txt','-compact-v2.txt');assert not (ROOT/p).exists();(ROOT/p).write_text((ROOT/old).read_text(encoding='utf-8')+common+'PHASE DRAWING: '+details[action][f['frame']]+'\n',encoding='utf-8');f.update(prompt=p,promptSha256=sha(p))
+ plan.update(sourceCaptureBirthPlan=birth,sourceCaptureBirthPlanSha256=sha(birth),captureHelper='scripts/capture_sunwukong_compact_native.py',supersededSources=[],runtimeCandidateOnly=True,productionClarification='Only ungenerated frames use sibling prompts with explicit planted-boot and compact-joint constraints; original birth plan/prompt and existing attack1 are unchanged.')
+ (ROOT/out).write_text(json.dumps(plan,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+s=(ROOT/'scripts/capture_sunwukong_native.py').read_text(encoding='utf-8');s=s.replace("planpath=f'{REC}/sunwukong-{args.action}-native-plan.json';plan=read(planpath)","planpath=f'{REC}/sunwukong-{args.action}-runtime-plan-v2.json';plan=read(planpath)")
+p=ROOT/'scripts/capture_sunwukong_compact_native.py';assert not p.exists();p.write_text(s,encoding='utf-8')
+print('Preserved birth plans/prompts; prepared guarded first-generation attack2–6 and exit1–6.')

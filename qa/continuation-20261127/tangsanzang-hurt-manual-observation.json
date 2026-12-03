@@ -1,0 +1,94 @@
+{
+  "rootObservation": "Actually inspected native1:1 boot grid. Master left/right soles1206/1204,proxies496.5/784; selected left soles1206/1198/1205/1206 and right1204/1198/1204/1204,proxies left508.5/467/488.5/496.5,right850/814/781.5/784.5. Impact1 rotates/right-shifts right shoe, recoil2 left shoe moves viewer-left and both contour soles lift6-8px, ease3 and recover4 return near master. Recoil staff gold finial overlaps front of left shoe within ROI but ends above its lower sole,so lower7 proxy is not forced by ferrule; separate shoe/finial actually viewed. Frozen root639.75/1206→684.75/1251 only metadata,no source fitting/snapping/scale/translation.",
+  "motionObservation": "Four fresh drawings: sudden impact with tilted crown/head,one eye shut/open mouth and small painted cheek sweat -> shoulder/joint recoil with stronger tilted complete staff -> ease with smaller mouth/less lean -> open-eyed calm recovery. Clean-shaven youthful monk identity,red-gold lotus crown/jade,ivory streamers,grid kasaya/ivory cloud robe/shoes and proper staff/rosary hands persist. First two frames shut viewer-left eye; ease3 shuts viewer-right instead,visible facial continuity issue. Staff remains one complete rigid dark wood pole with gold lotus/round ring head,hanging rings,jade collar/full ferrule. Recoil ferrule passes in front of left shoe; no new external FX or missing prop. Original400ms rhythm/cloth volume/foot lift needs user playback review.",
+  "frameObservations": [
+    {
+      "frame": 1,
+      "phase": "impact",
+      "observation": "Head/crown angle changes,viewer-left eye shuts,open distressed mouth and tiny cheek sweat;right shoe rotates outward, staff full and held correctly."
+    },
+    {
+      "frame": 2,
+      "phase": "recoil",
+      "observation": "Shoulder/head lean and straight staff tilt increase,streamers lift outward;both shoes slightly higher and left shoe farther left;gold ferrule overlaps shoe but above true sole."
+    },
+    {
+      "frame": 3,
+      "phase": "ease",
+      "observation": "More upright staff/torso,small open mouth and relaxed brow;closed eye switches to viewer-right;full shoes near master."
+    },
+    {
+      "frame": 4,
+      "phase": "recover",
+      "observation": "Calm open eyes/small smile,one-handed prayer with rosary,complete upright staff;shoe supports close to original."
+    }
+  ],
+  "noActualClippingObserved": true,
+  "nativeMargin24pxPassingFrames": 2,
+  "nativeMargin24pxFailingFrames": [
+    3,
+    4
+  ],
+  "minimumNativeVisibleMarginPx": 20,
+  "warnings": [
+    {
+      "id": "whole_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Native light/dark contact and1:1 boot grid actually viewed. Original400ms hurt/custom:recoil160ms visual review remains pending,no GUI playback claim."
+    },
+    {
+      "id": "hurt_expression_eye_side_and_cloth_continuity",
+      "severity": "review_required",
+      "frames": [
+        1,
+        2,
+        3
+      ],
+      "value": "Viewer-left eye shuts1/2 while viewer-right shuts3;small mouth/crown angle/streamer and robe folds change before calm4. Check expression continuity and400ms rhythm."
+    },
+    {
+      "id": "hurt_recoil_boot_and_staff_overlap_review",
+      "severity": "review_required",
+      "frames": [
+        1,
+        2
+      ],
+      "value": "Impact1 right boot rotates outward/right with lower7proxy850vs784;recoil2 boot soles1198/1198 lift6-8px,leftproxy467vs496.5. Gold ferrule overlaps left shoe but remains above its sole. No ground snapping or full-image transform."
+    },
+    {
+      "id": "unity_atlas_runtime_unverified",
+      "severity": "review_required",
+      "value": "2x2 atlas2720x2720,8px outerpadding/16px gaps,noextrusion;Unity import/filter/compression andcustom:recoil160ms not_started."
+    }
+  ],
+  "entityId": "classic-xiyou-tangsanzang",
+  "actionId": "hurt",
+  "recordedAt": "2026-12-02T12:03:03.319368+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/tangsanzang-hurt-native-contact.png",
+    "qa/continuation-20261127/tangsanzang-hurt-native-boot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    639.75,
+    1206
+  ],
+  "anchorTopLeft": [
+    684.75,
+    1251
+  ],
+  "sharedRootRegistration": "records/continuation-20261127/tangsanzang-registration-plan.json",
+  "sharedRootRegistrationSha256": "e42305304ba82b7fe7100e6f9ffb659e784936789f42f233d9e6391980d6a4ad",
+  "originalSpeedPlaybackActuallyViewed": false,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "postPackageContactsActuallyViewed": true,
+  "postPackageViewTool": "tools.view_image",
+  "postPackageInspectedFiles": [
+    "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/previews/contact-light-dark.png",
+    "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/previews/contact-128-light-dark.png"
+  ]
+}

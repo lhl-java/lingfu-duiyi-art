@@ -1,0 +1,168 @@
+{
+  "entityId": "classic-xiyou-sunwukong",
+  "actionId": "idle",
+  "recordedAt": "2026-12-02T10:41:17.849565+00:00",
+  "animation": "delivery/animations/classic-xiyou-sunwukong/front3q/idle/animation.json",
+  "animationSha256": "b79bba422cb23dc44d8ab697c2a109aa8cb0b9c2cc2b1a90e8701c53128f20db",
+  "sourceCount": 4,
+  "frameCount": 4,
+  "durationsMs": [
+    500,
+    420,
+    180,
+    500
+  ],
+  "totalDurationMs": 1600,
+  "events": [],
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 0,
+  "warnings": [
+    {
+      "id": "native_joint_volume_and_loop_need_originalspeed_review",
+      "severity": "review_required",
+      "note": "四帧原生contact/1:1grid已看；吸气肩胸与发梢略升、尾卷细节有独立笔触变化。尚未GUI观看1600ms整段，循环衔接、128游戏尺寸感知仍待用户原速审核。"
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/idle/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/idle/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/idle/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/idle/source/frame-04-v1.png"
+      ]
+    }
+  ],
+  "measurements": "qa/continuation-20261127/sunwukong-idle-native-measurements.json",
+  "manualObservation": "qa/continuation-20261127/sunwukong-idle-manual-observation.json",
+  "registration": "qa/continuation-20261127/sunwukong-idle-registration.json",
+  "referenceList": "records/continuation-20261127/sunwukong-idle-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/sunwukong-idle-reference-list.md",
+  "contactSheet": "delivery/animations/classic-xiyou-sunwukong/front3q/idle/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/classic-xiyou-sunwukong/front3q/idle/previews/idle-light-512.gif",
+  "previews": [
+    "delivery/animations/classic-xiyou-sunwukong/front3q/idle/previews/idle-light-512.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/idle/previews/idle-light-128.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/idle/previews/idle-dark-512.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/idle/previews/idle-dark-128.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/idle/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/idle/previews/idle-light-512.gif",
+      "sha256": "fdd1bbff8525c1f69def9027bb6abf4381c4e85637b6aaa2f98c5f915a3fb32f",
+      "frameCount": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "previewRepeats": true,
+      "clipLoop": true
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/idle/previews/idle-light-128.gif",
+      "sha256": "e3508b2840234b4c7da724946bfa4f07ee2bbd0114ca56ac3b81da40038a2772",
+      "frameCount": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "previewRepeats": true,
+      "clipLoop": true
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/idle/previews/idle-dark-512.gif",
+      "sha256": "d1641d10c87f319473e496142458f04a5a61e45fd7f7f1fd8d1a1d6493b79d22",
+      "frameCount": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "previewRepeats": true,
+      "clipLoop": true
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/idle/previews/idle-dark-128.gif",
+      "sha256": "1fd2b0b7a56bc50c8e0e820106be82d47a11e5495af153bdabe6e2f7bf7431e6",
+      "frameCount": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "previewRepeats": true,
+      "clipLoop": true
+    }
+  ],
+  "technicalChecks": {
+    "allNativeGenerationsDistinct": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "直接通过",
+    "evidence": "records/user-reviews/20261202/anim-classic-xiyou-sunwukong-portrait-idle.json",
+    "evidenceSha256": "414fe8a6c379b9629967dc6cfa12ee3d91ed8f217dc84d7be329d6389d17c2d5",
+    "observedAt": "2026-12-02T11:04:44.590026+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-xiyou-sunwukong/front3q/idle/atlas.png",
+      "sha256": "b99862f13f7ee149c8a36d718d560d09007534eeb04d6d80a22309a89b30d1ff"
+    },
+    "reviewedSequenceSha256": "42aaf02121b27b9838c98a60ccedbf7b4cb7e63cf6e58b81a0d1c7306151feaf",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": null,
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "直接通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "warningsRecordedBeforeUserApproval": true
+}

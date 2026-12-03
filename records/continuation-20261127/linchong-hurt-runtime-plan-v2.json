@@ -1,0 +1,127 @@
+{
+  "entityId": "classic-shuihu-linchong",
+  "entityName": "林冲",
+  "actionId": "hurt",
+  "contractActionId": "anim-classic-shuihu-linchong-portrait-hurt",
+  "recordedAt": "2026-12-02T10:41:52.422990+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/linchong-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\linchong-master-v1\\source.png",
+    "sha256": "98f34d62dc9a2a4eb331183e9ebaabc2f3a80d587f751382dc2f5f3f8b9aa6b4"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/linchong-master-v1/master.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\linchong-master-v1\\master.png",
+    "sha256": "e88c8c53dff8f118b8aff26eac510ef9fc86762cee915cf67fde610e2ee7aebf"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/linchong-registration-plan.json",
+  "sharedRootRegistrationSha256": "558e9423a68d0726553cdb600d59265bc9cba81f011a970f4bdbb6ca6dce8c0e",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    615.5,
+    1195
+  ],
+  "anchorTopLeft": [
+    660.5,
+    1240
+  ],
+  "anchorBasis": "Own accepted LinChong boot-only bottom7px support midpoint463/768 and lower sole baseline1195 (left sole1193,right1195). Retain half-pixel x615.5; metadata only, never translate/snap/fit art. Long green spear lower gold finial nearx380/y1186 is outside boot ROIs; cape hem ends far above boot soles and never defines ground.",
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "impact",
+      "durationMs": 70,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/linchong-hurt/native-frame-01-impact-v2-straight-spear.txt",
+      "promptSha256": "242b1d7de2757b58a1785f3e377ac366b624e53df3bbc11ec01f0fe6f4713c4d",
+      "source": "animations/classic-shuihu-linchong/front3q/hurt/source/frame-01-v2.png",
+      "referenceInputRecord": "records/continuation-20261127/linchong-hurt-native-frame-01-v2-reference-inputs.json",
+      "sourceCapturePlan": "records/continuation-20261127/linchong-hurt-runtime-plan-v2.json",
+      "sourceCaptureAttempt": 2
+    },
+    {
+      "frame": 2,
+      "phase": "recoil",
+      "durationMs": 90,
+      "startMs": 70,
+      "prompt": "prompts/continuation-20261127/linchong-hurt/native-frame-02-recoil-v1.txt",
+      "promptSha256": "7fc6cf623ba63e538149fbb598e5939501f534fa4e9972312a67c85cf83d646d",
+      "source": "animations/classic-shuihu-linchong/front3q/hurt/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/linchong-hurt-native-frame-02-reference-inputs.json",
+      "sourceCapturePlan": "records/continuation-20261127/linchong-hurt-native-plan.json",
+      "sourceCapturePlanSha256": "87e61a7ebb941591c1b1f3a6ed8f817c419e3fee623313fe8529b20723b3563a"
+    },
+    {
+      "frame": 3,
+      "phase": "ease",
+      "durationMs": 100,
+      "startMs": 160,
+      "prompt": "prompts/continuation-20261127/linchong-hurt/native-frame-03-ease-v1.txt",
+      "promptSha256": "074a3fcba9d397fe495b3180623f492e2ceb065ff774db014c5889f2f41e6409",
+      "source": "animations/classic-shuihu-linchong/front3q/hurt/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/linchong-hurt-native-frame-03-reference-inputs.json",
+      "sourceCapturePlan": "records/continuation-20261127/linchong-hurt-native-plan.json",
+      "sourceCapturePlanSha256": "87e61a7ebb941591c1b1f3a6ed8f817c419e3fee623313fe8529b20723b3563a"
+    },
+    {
+      "frame": 4,
+      "phase": "recover",
+      "durationMs": 140,
+      "startMs": 260,
+      "prompt": "prompts/continuation-20261127/linchong-hurt/native-frame-04-recover-v1.txt",
+      "promptSha256": "5a8bee0eb4a26d4b67acaf1309a0a504ca024c9f0501bea5dde00ee0270b8eea",
+      "source": "animations/classic-shuihu-linchong/front3q/hurt/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/linchong-hurt-native-frame-04-reference-inputs.json",
+      "sourceCapturePlan": "records/continuation-20261127/linchong-hurt-native-plan.json",
+      "sourceCapturePlanSha256": "87e61a7ebb941591c1b1f3a6ed8f817c419e3fee623313fe8529b20723b3563a"
+    }
+  ],
+  "durationsMs": [
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 400,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:recoil",
+      "atMs": 160
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "runtimeSelectionVersion": 2,
+  "sourceCaptureBirthPlan": "records/continuation-20261127/linchong-hurt-native-plan.json",
+  "sourceCaptureBirthPlanSha256": "87e61a7ebb941591c1b1f3a6ed8f817c419e3fee623313fe8529b20723b3563a",
+  "revisionReason": "One precise image edit of visibly bent hurt frame01 green spear; v1 image, prompt, receipt and birth capture plan preserved.",
+  "supersededSources": [
+    {
+      "path": "animations/classic-shuihu-linchong/front3q/hurt/source/frame-01-v1.png",
+      "sha256": "eff55dd51cea324a72d353dab3f412ee44c38526840d2c37e3306487e8f5c3ca",
+      "generationRecord": "animations/classic-shuihu-linchong/front3q/hurt/source/frame-01-v1.png.generation.json",
+      "reason": "Visibly curved green shaft; excluded from selected runtime frames."
+    }
+  ]
+}

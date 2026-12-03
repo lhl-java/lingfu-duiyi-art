@@ -1,0 +1,138 @@
+{
+  "entityId": "collectible-f01-minion-06",
+  "entityName": "归雁剑士",
+  "actionId": "exit",
+  "contractActionId": "anim-collectible-f01-minion-06-portrait-exit",
+  "recordedAt": "2026-12-02T11:00:32.090522+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "art/characters/collectible-f01-minion-06-master-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-06-master-v1.png",
+    "sha256": "710c96123b95945cc0e5d789cfbebec249a8488033a2c834ad638bfed5585153"
+  },
+  "formalApprovedMaster": {
+    "path": "delivery/characters/collectible-f01-minion-06/master.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-f01-minion-06\\master.png",
+    "sha256": "734f616c6ad13db89c89c0daa80e98a00378df831db83cc0da9c6f7cc8afe4d5"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/guiyanjianshi-registration-plan.json",
+  "sharedRootRegistrationSha256": "c9a0916400a9fb7e7febb7069a48c71b2abbde9bf9d09b96f0024725eadabbdd",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    630.5,
+    1221
+  ],
+  "anchorTopLeft": [
+    675.5,
+    1266
+  ],
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "lower",
+      "durationMs": 80,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/guiyanjianshi-exit/native-frame-01-lower-v1.txt",
+      "promptSha256": "928640eb2891c3275f14e3890e508040ad0e590345618dec82ca9f688ca9d3ab",
+      "source": "animations/collectible-f01-minion-06/front3q/exit/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guiyanjianshi-exit-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "prepare",
+      "durationMs": 80,
+      "startMs": 80,
+      "prompt": "prompts/continuation-20261127/guiyanjianshi-exit/native-frame-02-prepare-v1.txt",
+      "promptSha256": "b824a67fd539a6f8b01f0602a917ff7ce9c91e2ba187381c8171accb44e051c4",
+      "source": "animations/collectible-f01-minion-06/front3q/exit/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guiyanjianshi-exit-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "acknowledge",
+      "durationMs": 80,
+      "startMs": 160,
+      "prompt": "prompts/continuation-20261127/guiyanjianshi-exit/native-frame-03-acknowledge-v1.txt",
+      "promptSha256": "8fe77603971ae1607cd6df13fd7013ae81f93a1b6cb6fabb4b9d5f21a1ec8662",
+      "source": "animations/collectible-f01-minion-06/front3q/exit/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guiyanjianshi-exit-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "farewell",
+      "durationMs": 80,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/guiyanjianshi-exit/native-frame-04-farewell-v1.txt",
+      "promptSha256": "3e7e177fe09841d176539d418353c875e378fc8488b4c81d96c41d74169a1ae4",
+      "source": "animations/collectible-f01-minion-06/front3q/exit/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guiyanjianshi-exit-native-frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "collect",
+      "durationMs": 80,
+      "startMs": 320,
+      "prompt": "prompts/continuation-20261127/guiyanjianshi-exit/native-frame-05-collect-v1.txt",
+      "promptSha256": "060f589527e16d4f796ae93757ffbca58f0c5b7ba5be720e9937a58bdc0c4480",
+      "source": "animations/collectible-f01-minion-06/front3q/exit/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guiyanjianshi-exit-native-frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "settle",
+      "durationMs": 160,
+      "startMs": 400,
+      "prompt": "prompts/continuation-20261127/guiyanjianshi-exit/native-frame-06-settle-v1.txt",
+      "promptSha256": "704602d0c7b6d5ba2cd723dc8e8bf51d04775c93d10053cb4e6f5f53a200c87a",
+      "source": "animations/collectible-f01-minion-06/front3q/exit/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/guiyanjianshi-exit-native-frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    160
+  ],
+  "totalDurationMs": 560,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:leave",
+      "atMs": 400
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "statusAtPlanCreation": "prompt_plan_only_no_generation_or_runtime_package",
+  "generationCallsAtPlanCreation": 0,
+  "actualImageInputsAtPlanCreation": [],
+  "recommendedReferenceImages": [
+    {
+      "path": "art/characters/collectible-f01-minion-06-master-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-06-master-v1.png",
+      "sha256": "710c96123b95945cc0e5d789cfbebec249a8488033a2c834ad638bfed5585153",
+      "purpose": "Same human-approved identity and DaoistQ style; fresh actual view/attachment mandatory per call."
+    }
+  ],
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

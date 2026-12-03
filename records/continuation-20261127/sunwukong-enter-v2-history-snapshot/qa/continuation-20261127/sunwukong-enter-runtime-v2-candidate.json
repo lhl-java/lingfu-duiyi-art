@@ -1,0 +1,193 @@
+{
+  "entityId": "classic-xiyou-sunwukong",
+  "actionId": "enter",
+  "recordedAt": "2026-12-02T11:20:51.865071+00:00",
+  "animation": "delivery/animations/classic-xiyou-sunwukong/front3q/enter/animation.json",
+  "animationSha256": "7598d2833d0866285f2efbf2a021ef988a98822737d72efcc164640771d19c0d",
+  "sourceCount": 6,
+  "frameCount": 6,
+  "durationsMs": [
+    80,
+    80,
+    80,
+    120,
+    100,
+    100
+  ],
+  "totalDurationMs": 560,
+  "events": [
+    {
+      "name": "custom:reveal",
+      "atMs": 240
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 1,
+  "warnings": [
+    {
+      "id": "enter_boot_support_jump_requires_revision_or_explicit_review",
+      "severity": "release_blocker",
+      "frames": [
+        1,
+        2,
+        3
+      ],
+      "rightBootProxyX": [
+        785,
+        872.5,
+        811.5
+      ],
+      "masterRightBootProxyX": 816.5,
+      "note": "前两帧87.5px脚位变化和随后61px恢复在80ms节奏可能出现脚滑/跳位；唯一次精准修图已用于frame6非透明晕染，未再重绘/程序对齐，需后续修改或明确实际审核后再决定发布。"
+    },
+    {
+      "id": "originalspeed_enter_action_not_visually_reviewed",
+      "severity": "review_required",
+      "note": "560ms六帧仅实际查看静态原生与交付contact/grid；四GIF时序技术验证不代替原速整段或Unity。"
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 5,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-05-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 6,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-06-v2.png"
+      ]
+    }
+  ],
+  "measurements": "qa/continuation-20261127/sunwukong-enter-runtime-v2-native-measurements.json",
+  "manualObservation": "qa/continuation-20261127/sunwukong-enter-runtime-v2-manual-observation.json",
+  "registration": "qa/continuation-20261127/sunwukong-enter-runtime-v2-registration.json",
+  "referenceList": "records/continuation-20261127/sunwukong-enter-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/sunwukong-enter-reference-list.md",
+  "contactSheet": "delivery/animations/classic-xiyou-sunwukong/front3q/enter/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/classic-xiyou-sunwukong/front3q/enter/previews/enter-light-512.gif",
+  "previews": [
+    "delivery/animations/classic-xiyou-sunwukong/front3q/enter/previews/enter-light-512.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/enter/previews/enter-light-128.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/enter/previews/enter-dark-512.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/enter/previews/enter-dark-128.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/enter/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/enter/previews/enter-light-512.gif",
+      "sha256": "2c8022294a87c9698547191989ff5c46df0caaee29721c8ad8bc9bfc3995fc57",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/enter/previews/enter-light-128.gif",
+      "sha256": "b609014948b2792b89414d70f4c5d92d7018ee69ae226b21a414f3b9cc546830",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/enter/previews/enter-dark-512.gif",
+      "sha256": "4d41700235fc13f76bc23a93466b91dd0d7d65e419aa0cacaf56528d34280874",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/enter/previews/enter-dark-128.gif",
+      "sha256": "79d1ed58ceff6ebe224b238f5724366d27fac3d7f34269f5764074b4aa9be066",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "technicalChecks": {
+    "allNativeGenerationsDistinct": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false
+}

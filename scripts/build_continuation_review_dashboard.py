@@ -23,7 +23,9 @@ contract = read('animations/action-contract.json')
 passed = {a['id'] for a in contract['actions'] if a.get('acceptanceStatus', '').startswith('passed_')}
 summary = read('qa/current-delivery-audit.json')['summary']
 groups = []
-for version, title in [(18, '武松攻击与退场、鲁智深出场'),
+for version, title in [(21, '鲁智深退场、孙悟空受击与出场、唐三藏待机与受击、桃木剑灵待机'),
+                       (19, '林冲受击、鲁智深攻击、孙悟空待机'),
+                       (18, '武松攻击与退场、鲁智深出场'),
                        (17, '林冲待机、武松出场、鲁智深待机与受击'),
                        (16, '林冲：普通攻击、退场'),
                        (15, '林冲出场、武松待机与受击'),
@@ -38,6 +40,11 @@ for version, title in [(18, '武松攻击与退场、鲁智深出场'),
         page=batch['page'], sourceRecord=source, scope='仅这批完整2D动作美术；明暗原速和128像素。Unity另审。',
         references='docs/actual-reference-inputs-20261127.md'))
 avatar = read('records/continuation-20261127/review-classic-avatars-v1-items.json')
+groups.append(dict(title='猪八戒九齿修正版静态母图', pending=1, total=1,
+    page='classic-expansion-20261129/zhubajie-master-v2-nine-tines/preview.html',
+    sourceRecord='records/continuation-20261127/zhubajie-nine-tines-review-request.json',
+    scope='仅复审实际重绘的九齿静态母图。旧十齿待机/受击存在明确返修阻塞，不随此项通过；新参考用于后续真实改图。',
+    references='classic-expansion-20261129/zhubajie-master-v2-nine-tines/references.md'))
 rows = {row['id']: row for row in read('records/art-inventory.json')['items']}
 groups.append(dict(title='九位经典角色头像', pending=sum(rows[a['id']]['artAcceptance'] != 'accepted' for a in avatar['items']),
     total=9, page='previews/continuation-20261127/classic-avatars-v1/index.html',

@@ -1,0 +1,34 @@
+"""Single targeted removal of enter6 surrounding matte; preserves birth plan and v1."""
+import argparse,hashlib,json,shutil
+from pathlib import Path
+from datetime import datetime,timezone
+from PIL import Image
+ROOT=Path(__file__).resolve().parents[1];REC='records/continuation-20261127';ACTION='enter';NUM=6
+def sha(p):return hashlib.sha256((ROOT/p).read_bytes()).hexdigest()
+def read(p):return json.loads((ROOT/p).read_text(encoding='utf-8'))
+def write(p,d):q=ROOT/p;q.parent.mkdir(parents=True,exist_ok=True);q.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+def stamp():return datetime.now(timezone.utc).isoformat()
+PLAN=f'{REC}/sunwukong-enter-runtime-plan-v2.json';BIRTH=f'{REC}/sunwukong-enter-native-plan.json';CALL=f'{REC}/sunwukong-enter-native-frame-06-v2-call01.json';RECEIPT=f'{REC}/sunwukong-enter-native-frame-06-v2-imagegen-receipt.json'
+p=argparse.ArgumentParser();p.add_argument('--prepare',action='store_true');p.add_argument('--receipt-json');a=p.parse_args()
+if a.prepare:
+ assert not (ROOT/PLAN).exists() and not (ROOT/CALL).exists()
+ plan=read(BIRTH);old=plan['frames'][5].copy();f=plan['frames'][5];f['source']=old['source'].replace('-v1.png','-v2.png');f['prompt']='prompts/continuation-20261127/sunwukong-enter/native-frame-06-ready-alpha-v2.txt';f['referenceInputRecord']=f'{REC}/sunwukong-enter-native-frame-06-v2-reference-inputs.json'
+ prompt='''Use case: background-extraction
+Asset type: ONE native1254x1254 RGBA full-body DaoistQ SunWuKong enter frame6 READY. Precise image edit.
+Image1 PRIMARY approved native mother is the exact golden-monkey identity, camera, native body scale, color/material and clean transparent silhouette reference. Image2 EDIT TARGET is original enter READY frame6. Preserve its fresh confident monkey face, complete hair/ears/gold circlet without feathers, red scarf/gold jade armor/ivory trousers/teal sash/red tassel, anatomical RIGHT viewer-left hand holding ONE complete straight red/gold Ruyi staff, empty LEFT viewer-right hand near waist, both complete brown/gold boots and ONE complete attached golden curled tail at viewer-right.
+Change ONLY the unintended gray/beige fog or painted background around the character to genuine zero-alpha transparency. Every gap between staff and head/torso, under arms, between legs, around hair and tail must be truly clear, with crisp soft-painted natural alpha edges. No glow/halo/backdrop/floor/shadow/vignette/haze/checkerboard or residual low-opacity cloudy matte. Do not erase monkey fur, scarf tips, staff endcaps or tail hairs. Keep all real character content opaque and detailed. Do not copy another pose or turn this into idle; keep current frame6 pose and small wrist/head differences.
+Exact original1254square RGBA PNG. Whole monkey, hair, staff both gold ends, tail base/tip, cloth and boots complete with24px safe border. No zoom/crop/fit/scale/translation/rotation/warp/mirror. Native boot-only root[637,1196]→padding[682,1241] is metadata only. Use builtin transparent background. No added art objects or text. One frame only, no sheet.
+'''
+ (ROOT/f['prompt']).write_text(prompt,encoding='utf-8');f['promptSha256']=sha(f['prompt']);plan.update(sourceCaptureBirthPlan=BIRTH,sourceCaptureBirthPlanSha256=sha(BIRTH),captureHelper='scripts/capture_sunwukong_enter_edit.py',supersededSources=[dict(path=old['source'],sha256=sha(old['source']),generationRecord=old['source']+'.generation.json',reason='Single targeted background alpha correction; original preserved.')],runtimeCandidateOnly=True)
+ write(PLAN,plan);master=plan['approvedMaster'];refs=[]
+ for r,role in [(master,'PRIMARY approved native SunWuKong monkey identity, DaoistQ style, scale, front3q and boot-only positions; complete red gold staff and attached golden tail.'),(dict(path=old['source']),'SECONDARY EDIT TARGET original enter READY frame6; preserve pose/identity and remove unintended surrounding matte only.')]:
+  refs.append(dict(path=r['path'],absolutePath=str(ROOT/r['path']),sha256=sha(r['path']),role=role,actuallyViewedBeforeCall=True,actuallyAttached=True,viewedAt=stamp(),viewTool='tools.view_image',nativeSize=[1254,1254]))
+ write(f['referenceInputRecord'],dict(entityId=plan['entityId'],actionId=ACTION,frame=6,referenceImages=refs,prompt=f['prompt'],promptSha256=sha(f['prompt']),recordedAt=stamp(),viewEvidence='Both selected inputs actually viewed immediately before prepare and attached in order.'))
+ write(CALL,dict(frame=6,attempt=2,status='prepared_not_success',tool='image_gen.imagegen',actualModel=None,actualQuality=None,preparedAt=stamp(),referenceInputRecord=f['referenceInputRecord']))
+ print(json.dumps(dict(action=ACTION,frame=6,edit=True,prompt=prompt,referenced_image_paths=[r['absolutePath'] for r in refs],source=f['source']),ensure_ascii=False))
+else:
+ plan=read(PLAN);f=plan['frames'][5];payload=json.loads(a.receipt_json);assert read(CALL)['status']=='prepared_not_success'
+ write(RECEIPT,dict(**payload,entityId=plan['entityId'],actionId=ACTION,frame=6,target=f['source'],recordedAt=stamp(),actualModel=None,actualQuality=None));cache=Path(payload['nativeCacheFile']);target=ROOT/f['source'];assert cache.is_file() and not target.exists();shutil.copy2(cache,target);assert sha(f['source'])==hashlib.sha256(cache.read_bytes()).hexdigest()
+ with Image.open(target) as im:size=list(im.size);mode=im.mode;fmt=im.format;info=list(im.info)
+ refs=read(f['referenceInputRecord'])['referenceImages'];g=dict(schemaVersion=1,entityId=plan['entityId'],entityName='孙悟空',actionId=ACTION,frame=6,phase=f['phase'],file=f['source'],sha256=sha(f['source']),generatedAt=stamp(),timeEvidence='Captured immediately in same functions.exec as builtin return; service timestamp undisclosed.',tool='image_gen.imagegen',route='builtin',artSource='host_image',actualModel=None,actualQuality=None,modelQualityDisclosure='Host-managed; undisclosed.',prompt=f['prompt'],promptSha256=sha(f['prompt']),actualPrompt=(ROOT/f['prompt']).read_text(encoding='utf-8'),submittedParameters=dict(transparent_background=True,referenced_image_paths=[r['absolutePath'] for r in refs]),references=refs,editTarget=refs[1],referenceInputRecord=f['referenceInputRecord'],generationPlan=PLAN,generationPlanSha256=sha(PLAN),evidence=dict(receipt=RECEIPT,nativeCacheFile=str(cache),outputHint=payload['outputHint'],toolReturnKeys=payload['toolReturnKeys'],pngMetadataKeys=info),nativeCanvas=size,width=size[0],height=size[1],mode=mode,format=fmt,outputKind='direct_ai_drawn_original_keyframe',operation='byte_identical_copy_of_native_returned_image',artAcceptance='candidate_pending_user_review',userReviewConfirmed=False,unityValidation='not_started')
+ write(f['source']+'.generation.json',g);write(CALL,{**read(CALL),'status':'success','success':True,'completedAt':stamp(),'receipt':RECEIPT,'source':f['source'],'sourceSha256':sha(f['source'])});print(json.dumps(dict(file=f['source'],sha256=sha(f['source']),size=size,mode=mode)))

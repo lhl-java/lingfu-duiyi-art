@@ -1,0 +1,205 @@
+{
+  "entityId": "classic-xiyou-tangsanzang",
+  "actionId": "hurt",
+  "recordedAt": "2026-12-02T12:03:08.610321+00:00",
+  "animation": "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/animation.json",
+  "animationSha256": "ec5d22f1a456c12582982b0d649436c931e2ca802b19af268b512ae290580bb0",
+  "sourceCount": 4,
+  "frameCount": 4,
+  "durationsMs": [
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 400,
+  "events": [
+    {
+      "name": "custom:recoil",
+      "atMs": 160
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 0,
+  "warnings": [
+    {
+      "id": "whole_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Native light/dark contact and1:1 boot grid actually viewed. Original400ms hurt/custom:recoil160ms visual review remains pending,no GUI playback claim."
+    },
+    {
+      "id": "hurt_expression_eye_side_and_cloth_continuity",
+      "severity": "review_required",
+      "frames": [
+        1,
+        2,
+        3
+      ],
+      "value": "Viewer-left eye shuts1/2 while viewer-right shuts3;small mouth/crown angle/streamer and robe folds change before calm4. Check expression continuity and400ms rhythm."
+    },
+    {
+      "id": "hurt_recoil_boot_and_staff_overlap_review",
+      "severity": "review_required",
+      "frames": [
+        1,
+        2
+      ],
+      "value": "Impact1 right boot rotates outward/right with lower7proxy850vs784;recoil2 boot soles1198/1198 lift6-8px,leftproxy467vs496.5. Gold ferrule overlaps left shoe but remains above its sole. No ground snapping or full-image transform."
+    },
+    {
+      "id": "unity_atlas_runtime_unverified",
+      "severity": "review_required",
+      "value": "2x2 atlas2720x2720,8px outerpadding/16px gaps,noextrusion;Unity import/filter/compression andcustom:recoil160ms not_started."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-tangsanzang/front3q/hurt/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-tangsanzang/front3q/hurt/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 3,
+      "severity": "review_required",
+      "value": [
+        208,
+        23,
+        181,
+        49
+      ],
+      "files": [
+        "animations/classic-xiyou-tangsanzang/front3q/hurt/source/frame-03-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-tangsanzang/front3q/hurt/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 4,
+      "severity": "review_required",
+      "value": [
+        208,
+        20,
+        249,
+        48
+      ],
+      "files": [
+        "animations/classic-xiyou-tangsanzang/front3q/hurt/source/frame-04-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-tangsanzang/front3q/hurt/source/frame-04-v1.png"
+      ]
+    }
+  ],
+  "measurements": "qa/continuation-20261127/tangsanzang-hurt-native-measurements.json",
+  "manualObservation": "qa/continuation-20261127/tangsanzang-hurt-manual-observation.json",
+  "registration": "qa/continuation-20261127/tangsanzang-hurt-registration.json",
+  "referenceList": "records/continuation-20261127/tangsanzang-hurt-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/tangsanzang-hurt-reference-list.md",
+  "contactSheet": "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/previews/hurt-light-512.gif",
+  "previews": [
+    "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/previews/hurt-light-512.gif",
+    "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/previews/hurt-light-128.gif",
+    "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/previews/hurt-dark-512.gif",
+    "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/previews/hurt-dark-128.gif",
+    "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/previews/hurt-light-512.gif",
+      "sha256": "cfe0f480ca3802c46c602ae562c24d22b2566806b1032d2430fb9607318c6338",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/previews/hurt-light-128.gif",
+      "sha256": "25e2c84536a415bb98f1a5413d237d02f7abca96093350bcef42758e77185c2d",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/previews/hurt-dark-512.gif",
+      "sha256": "ef29233b2de0432416df5842d39ee54079455ebfca64fac9c312fc1644920bc8",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-tangsanzang/front3q/hurt/previews/hurt-dark-128.gif",
+      "sha256": "f121b453f368880dfba8454ef638410bebee2bf8a14d8b3d45b7042979be8b7b",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "technicalChecks": {
+    "allNativeGenerationsDistinct": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false
+}

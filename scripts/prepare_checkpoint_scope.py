@@ -11,7 +11,7 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 ALLOWED = {'animations', 'art', 'branding', 'delivery', 'docs', 'logs', 'previews',
-           'prompts', 'qa', 'records', 'scripts'}
+           'prompts', 'qa', 'records', 'scripts', 'classic-expansion-20261129'}
 ENV = {**os.environ, 'GIT_OPTIONAL_LOCKS': '0'}
 
 
@@ -25,6 +25,9 @@ def main():
     parser.add_argument('--base', required=True)
     parser.add_argument('--scope', required=True)
     parser.add_argument('--pathspec', required=True)
+    parser.add_argument('--integrity-audit', default='qa/continuation-20261127/checkpoint-integrity-20261202.json')
+    parser.add_argument('--scope-audit', default='qa/continuation-20261127/checkpoint-scope-audit-20261202.json')
+    parser.add_argument('--batch-check', default='qa/continuation-20261127/batch-file-check-v27.json')
     parser.add_argument('--refresh-staged-scope', action='store_true',
                         help='Refresh this still-uncommitted scope after correcting a preflight failure.')
     args = parser.parse_args()
@@ -50,7 +53,7 @@ def main():
             continue
         status, name = raw[:2].decode(), raw[3:].decode('utf-8')
         assert status in ({' M', '??', 'M ', 'A ', 'AM', 'MM'} if args.refresh_staged_scope else {' M', '??'}), (status, name)
-        if name == args.scope:
+        if name == args.scope or (args.refresh_staged_scope and name == 'PUBLICATION_MANIFEST.json'):
             continue
         assert name == 'README.md' or Path(name).parts[0] in ALLOWED, name
         assert name not in {'PUBLICATION_MANIFEST.json', args.scope}
@@ -83,9 +86,9 @@ def main():
         metadataRepairAudit='records/continuation-20261127/acceptance-metadata-alias-normalization-20261202-v1/report.json',
         acceptedMetadataMayChangeWithVerifiedHumanProof=True,
         priorAcceptedActionDictionariesClaimedUnchanged=False,
-        technicalIntegrityAudit='qa/continuation-20261127/checkpoint-integrity-20261202.json',
-        scopeAudit='qa/continuation-20261127/checkpoint-scope-audit-20261202.json',
-        latestTechnicalBatchCheck='qa/continuation-20261127/batch-file-check-v27.json',
+        technicalIntegrityAudit=args.integrity_audit,
+        scopeAudit=args.scope_audit,
+        latestTechnicalBatchCheck=args.batch_check,
         wholeGameArtComplete=False, unityValidation='not_started', files=files,
         listedFiles=len(files), listedBytes=sum(item['bytes'] for item in files),
         excludedFromRecursiveFileList=[args.scope, 'PUBLICATION_MANIFEST.json'])

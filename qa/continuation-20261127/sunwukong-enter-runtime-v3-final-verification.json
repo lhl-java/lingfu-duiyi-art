@@ -1,0 +1,105 @@
+{
+  "entityId": "classic-xiyou-sunwukong",
+  "actionId": "enter",
+  "recordedAt": "2026-12-02T11:34:21.283441+00:00",
+  "technicalPixelProvenanceAndTimingChecksPassed": true,
+  "sourceCount": 6,
+  "nativeSourceSHA256": [
+    "7c74e642492619f8dd806e5ee025798bbd54563490726fed804463a1804c3c57",
+    "2919aa84d8666b263b97e73e67bb91e28c95dc0efd6117a9bce711892a365c89",
+    "2aed63fcd2f5c595cb8f80d3f9cc1f5e28aa224d52e92f7c62557958b3fa01df",
+    "9830f2854870ab0df1c95442a77ce0756b9de8b18c0e01e3c0d3a31e7840b310",
+    "499fd9145dd2e02661617c8b289f48995b7c74142e8b2459983eb957f8defc45",
+    "6ac00636f2bd95f893b21780a6e4c52bf38817fc079aceea12c2f1e5adb2cd19"
+  ],
+  "sharedFrozenRegistrationSHA256": "b070a384b1e330981bfb7c5eef6087613033cd13869325100f96859f896b6161",
+  "nativeInputsUnchanged": true,
+  "allPromptReferenceAndBirthPlanHashesVerified": true,
+  "uniformAlphaLE8And45PaddingPixelExact": true,
+  "atlasSlicesPixelExact": true,
+  "fourGIFsIntegerTimingVerified": true,
+  "eventAtCorrectFrameStart": true,
+  "allHTMLStaticLinksExist": true,
+  "native24pxMarginExceptions": [],
+  "originalSpeedPlaybackActuallyViewed": false,
+  "postPackageContactsActuallyViewed": true,
+  "warnings": [
+    {
+      "id": "enter_residual_boot_support_recovery_after_targeted_redraw",
+      "severity": "review_required",
+      "frames": [
+        1,
+        2,
+        3
+      ],
+      "rightBootProxyX": [
+        785,
+        771.5,
+        811.5
+      ],
+      "masterRightBootProxyX": 816.5,
+      "requestedFrame2Range": [
+        785,
+        815
+      ],
+      "note": "真实重绘将原大跳87.5px减为13.5px，但frame2落点仍比目标下限左13.5px，随后40px脚位恢复。原速审核脚滑及屈膝站姿衔接；不以metadata或程序对齐隐藏变化。"
+    },
+    {
+      "id": "originalspeed_enter_action_not_visually_reviewed",
+      "severity": "review_required",
+      "note": "560ms六帧原生/交付静态contact已看，尚未GUI观看原速整段；Unity未验证，未自授通过。"
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-02-v2.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 5,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-05-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 6,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/enter/source/frame-06-v2.png"
+      ]
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "entityId": "classic-shuihu-luzhishen",
+  "entityName": "鲁智深",
+  "actionId": "attack",
+  "frame": 3,
+  "phase": "strike",
+  "file": "animations/classic-shuihu-luzhishen/front3q/attack/source/frame-03-v2.png",
+  "sha256": "32379286c4ce5fbdab63e37d999d1b59c9f4f5f57bd979cea2d92f1537635685",
+  "generatedAt": "2026-12-02T10:50:37.395247+00:00",
+  "timeEvidence": "Captured immediately in same functions.exec as builtin return",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityDisclosure": "Host-managed; undisclosed",
+  "prompt": "prompts/continuation-20261127/luzhishen-attack/native-frame-03-strike-v2-compact-grounded.txt",
+  "promptSha256": "4095f84377139585b5228dffb5994a33e53bf670fe3f07b62d84c6ae97235df1",
+  "actualPrompt": "Use case: precise-object-edit. ONE new native1254x1254 RGBA LuZhiShen attack STRIKE frame3 at hit240ms. Image1 PRIMARY is the project accepted native LuZhiShen identity/costume/scale/style and planted BOOT locations. Image2 is the current STRIKE edit target. Redraw the actual anatomical strike to correct its excessive wide stance and overlarge forward left palm. Retain the compact forward/downward staff beat with bent right elbow and mild knee flex; keep bald head, dense full dark beard, broad shoulders, ROUND belly and green-gold monk robe, ivory trousers, viewer-right white peony, large wood prayer beads and jade buckle/pendant/green tassel. Bring both boots close to Image1 actual footprints: viewer-left complete boot centered nearx414, viewer-right nearx867, both soles around1224; restore normal body scale through real hip/knee/ankle articulation, never translate/scale the image. Anatomical RIGHT viewer-left hand remains sole holder of ONE FULL straight dark wood staff with complete open-up gold crescent and THREE attached hanging ring groups and gold bottom finial. Staff tilt only modestly toward viewer-left, collinear pole through grip, full finial at viewer-left safely outside boot observation regionx330..560, not crossing left boot. Empty anatomical LEFT viewer-right palm counterbalances modestly near waist, do not extend toward far-right canvas. Preserve camera/front3q, paint, costume colors, volume and every identity invariant from Image1. Keep complete opaque character/weapon inside1254square, actual transparent margin preferably24px, no crop/fitting/mirror/rotation/whole-image shift, no shortening staff, no extra hand/weapon, no floor/shadow/FX/text/panels. Do not reproduce target stance or merely reverse another frame. Fresh anatomical correction only.",
+  "submittedParameters": {
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\luzhishen-master-v1\\source.png",
+      "E:\\work\\lingfu-duiyi-art\\animations\\classic-shuihu-luzhishen\\front3q\\attack\\source\\frame-03-v1.png"
+    ]
+  },
+  "references": [
+    {
+      "path": "classic-expansion-20261129/luzhishen-master-v1/source.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\luzhishen-master-v1\\source.png",
+      "sha256": "78e0cf95852a00298a05a7c3928e4a6b64eb5c7036d5ba630520e8648c740abd",
+      "role": "PRIMARY accepted native LuZhiShen monk identity, green gold ivory costume, dense beard, complete moon-crescent three-ring wooden staff, painted Daoist Q-version style, original scale and planted boot locations",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-02T10:49:17.219771+00:00",
+      "viewTool": "tools.view_image"
+    },
+    {
+      "path": "animations/classic-shuihu-luzhishen/front3q/attack/source/frame-03-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\classic-shuihu-luzhishen\\front3q\\attack\\source\\frame-03-v1.png",
+      "sha256": "92c65e36711506765ea48e98d45a203ca6f7d7ee3d300f901c4e700de6fae695",
+      "role": "EDIT TARGET actual attack STRIKE frame03-v1: correct excessive widened stance and large far-right empty palm into compact grounded strike; retain identity and full staff",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-02T10:49:17.221888+00:00",
+      "viewTool": "tools.view_image"
+    }
+  ],
+  "referenceInputRecord": "records/continuation-20261127/luzhishen-attack-native-frame-03-v2-reference-inputs.json",
+  "generationPlan": "records/continuation-20261127/luzhishen-attack-runtime-plan-v2.json",
+  "generationPlanSha256": "652650bb1a8bf37bc5a4925c2bdb9b139b72cc5729e41a6088e54b10759b0981",
+  "sourceCaptureBirthPlan": "records/continuation-20261127/luzhishen-attack-native-plan.json",
+  "sourceCaptureBirthPlanSha256": "c9908d2aac838b31a634cd48d79c0020a19ccae3573df757afccc39c8f94f4cb",
+  "evidence": {
+    "receipt": "records/continuation-20261127/luzhishen-attack-native-frame-03-v2-imagegen-receipt.json",
+    "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a2364a-7746-7360-ba6e-ac3d10ee3342\\exec-a46eba3a-4061-4fa5-8774-910484f2e411.png",
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a2364a-7746-7360-ba6e-ac3d10ee3342 as C:\\Users\\luyua\\.codex\\generated_images\\01a2364a-7746-7360-ba6e-ac3d10ee3342\\exec-a46eba3a-4061-4fa5-8774-910484f2e411.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "toolReturnKeys": [
+      "image_url",
+      "output_hint"
+    ]
+  },
+  "nativeCanvas": [
+    1254,
+    1254
+  ],
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "format": "PNG",
+  "outputKind": "direct_ai_edited_original_keyframe",
+  "operation": "byte_identical_copy_of_native_returned_image",
+  "editTarget": {
+    "path": "animations/classic-shuihu-luzhishen/front3q/attack/source/frame-03-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\classic-shuihu-luzhishen\\front3q\\attack\\source\\frame-03-v1.png",
+    "sha256": "92c65e36711506765ea48e98d45a203ca6f7d7ee3d300f901c4e700de6fae695",
+    "role": "EDIT TARGET actual attack STRIKE frame03-v1: correct excessive widened stance and large far-right empty palm into compact grounded strike; retain identity and full staff",
+    "actuallyViewedBeforeCall": true,
+    "actuallyAttached": true,
+    "viewedAt": "2026-12-02T10:49:17.221888+00:00",
+    "viewTool": "tools.view_image"
+  },
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "submittedPromptWhitespaceTrimmed": true
+}

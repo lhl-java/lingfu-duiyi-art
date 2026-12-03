@@ -1,0 +1,215 @@
+{
+  "entityId": "classic-xiyou-zhubajie",
+  "actionId": "idle",
+  "recordedAt": "2026-12-02T11:03:15.416394+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/zhubajie-idle-native-contact.png",
+    "qa/continuation-20261127/zhubajie-idle-native-boot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    613,
+    1199
+  ],
+  "anchorTopLeft": [
+    658,
+    1244
+  ],
+  "sharedRootRegistration": "records/continuation-20261127/zhubajie-registration-plan.json",
+  "sharedRootRegistrationSha256": "960d6046c61349cc71ec7425df24c487c8a6e9bb4d225cf7f6ae51e09a84f775",
+  "motionObservation": "Actually viewed native master+four-frame light/dark contact and native1:1 boot grid: rest cheerful open eyes/open mouth; small inhale lifts chin and round belly; blink closes BOTH eyes with cheerful mouth; exhale reopens eyes and eases head/belly. Same rotund pink pig, bare belly, snout/floppy ears/short chin bristles, black gold jade cap/right-streaming ties, dark green open robe, ivory trousers, rope belt/ochre apron/brown shoes. All four have complete broad gold rake head on one continuous straight wooden shaft in anatomical RIGHT hand viewer-left; LEFT hand viewer-right stays empty near belly, small pink curl tail visible on viewer-right. No floor/FX/extra object or clipping observed.",
+  "rootObservation": "Use own frozen two-shoe support425/801, soles1194/1199, native root[613,1199]. Rake ferrule/robe/tail excluded; contour proxies observational only, no snapping/transforms.",
+  "feetMeasurements": [
+    {
+      "frame": 0,
+      "feet": [
+        {
+          "side": "viewer-left-boot",
+          "region": [
+            360,
+            1100,
+            570,
+            1245
+          ],
+          "soleBottomYExclusive": 1194,
+          "bottom7pxSupportXProxy": 425.5
+        },
+        {
+          "side": "viewer-right-boot",
+          "region": [
+            680,
+            1100,
+            910,
+            1245
+          ],
+          "soleBottomYExclusive": 1199,
+          "bottom7pxSupportXProxy": 801.5
+        }
+      ]
+    },
+    {
+      "frame": 1,
+      "feet": [
+        {
+          "side": "viewer-left-boot",
+          "region": [
+            360,
+            1100,
+            570,
+            1245
+          ],
+          "soleBottomYExclusive": 1194,
+          "bottom7pxSupportXProxy": 426.0
+        },
+        {
+          "side": "viewer-right-boot",
+          "region": [
+            680,
+            1100,
+            910,
+            1245
+          ],
+          "soleBottomYExclusive": 1198,
+          "bottom7pxSupportXProxy": 802.5
+        }
+      ]
+    },
+    {
+      "frame": 2,
+      "feet": [
+        {
+          "side": "viewer-left-boot",
+          "region": [
+            360,
+            1100,
+            570,
+            1245
+          ],
+          "soleBottomYExclusive": 1194,
+          "bottom7pxSupportXProxy": 426.0
+        },
+        {
+          "side": "viewer-right-boot",
+          "region": [
+            680,
+            1100,
+            910,
+            1245
+          ],
+          "soleBottomYExclusive": 1199,
+          "bottom7pxSupportXProxy": 801.0
+        }
+      ]
+    },
+    {
+      "frame": 3,
+      "feet": [
+        {
+          "side": "viewer-left-boot",
+          "region": [
+            360,
+            1100,
+            570,
+            1245
+          ],
+          "soleBottomYExclusive": 1195,
+          "bottom7pxSupportXProxy": 425.5
+        },
+        {
+          "side": "viewer-right-boot",
+          "region": [
+            680,
+            1100,
+            910,
+            1245
+          ],
+          "soleBottomYExclusive": 1199,
+          "bottom7pxSupportXProxy": 801.0
+        }
+      ]
+    },
+    {
+      "frame": 4,
+      "feet": [
+        {
+          "side": "viewer-left-boot",
+          "region": [
+            360,
+            1100,
+            570,
+            1245
+          ],
+          "soleBottomYExclusive": 1197,
+          "bottom7pxSupportXProxy": 425.5
+        },
+        {
+          "side": "viewer-right-boot",
+          "region": [
+            680,
+            1100,
+            910,
+            1245
+          ],
+          "soleBottomYExclusive": 1202,
+          "bottom7pxSupportXProxy": 802.5
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "id": "whole_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Four independent native breathing poses actually inspected as static contacts; original-speed1600ms loop user approval remains pending."
+    },
+    {
+      "id": "rake_tine_shape_and_count_continuity_review",
+      "severity": "review_required",
+      "value": "Broad curved gold rake head and visible tine silhouette closely follow accepted mother in each static frame. Exact nine-tine readability and spacing, head/handle rigidity/volume continuity still require whole-action human review; no programmatic count or acceptance is asserted."
+    },
+    {
+      "id": "pig_belly_ears_tail_boot_volume_continuity_review",
+      "severity": "review_required",
+      "value": "Bare rotund belly, floppy ears and small viewer-right curl tail remain visible. Their breathing/cloth volume and shoe-ground contour stability require original-speed loop review; no frame alignment or root compensation applied."
+    },
+    {
+      "id": "native_alpha_color_unverified",
+      "severity": "review_required",
+      "value": "Raw faint alpha<=8 residue retained in native sources; delivery clears only alpha<=8, RGB unchanged. Native color ICC/sRGB declaration unverified."
+    },
+    {
+      "id": "unity_atlas_runtime_unverified",
+      "severity": "review_required",
+      "value": "2x2 untrimmed atlas2720x2720,8px outer/16px inner gap,no extrusion; Unity import/filtering/compression not_started."
+    },
+    {
+      "id": "verified_ten_tines_vs_required_nine",
+      "severity": "release_blocker",
+      "requiredTines": 9,
+      "verifiedApprovedMotherTines": 10,
+      "allActionFramesNineTinesVerified": false,
+      "evidence": "records/continuation-20261127/zhubajie-rake-tip-count-audit.json",
+      "evidenceSha256": "4b41ce18b16a0b4d000c2553d5907ce5b82a6e2a2c1c857c9ae9460acb031d6a",
+      "value": "Root actually viewed the native1:1 annotated rake audit and confirmed TEN independent downward tips including both outer tips. Required classic prop is exactly NINE. This action was produced from that ten-tip mother and has no verified nine-tip correction. Exclude from current human approval batch; revise after the separate nine-tine mother candidate is reviewed. Original images/GIF/timing/source generation records remain untouched."
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "propCountReleaseBlocker": {
+    "id": "verified_ten_tines_vs_required_nine",
+    "severity": "release_blocker",
+    "requiredTines": 9,
+    "verifiedApprovedMotherTines": 10,
+    "allActionFramesNineTinesVerified": false,
+    "evidence": "records/continuation-20261127/zhubajie-rake-tip-count-audit.json",
+    "evidenceSha256": "4b41ce18b16a0b4d000c2553d5907ce5b82a6e2a2c1c857c9ae9460acb031d6a",
+    "value": "Root actually viewed the native1:1 annotated rake audit and confirmed TEN independent downward tips including both outer tips. Required classic prop is exactly NINE. This action was produced from that ten-tip mother and has no verified nine-tip correction. Exclude from current human approval batch; revise after the separate nine-tine mother candidate is reviewed. Original images/GIF/timing/source generation records remain untouched."
+  },
+  "reviewEligible": false,
+  "propRevisionStatus": "blocked_required_nine_tines",
+  "currentAnimationSha256": "e6a6069e25bac861b061eb4c1bfd9a3d83ac25717dc7100527003c3f0cf9518d"
+}

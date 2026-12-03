@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "entityId": "classic-xiyou-tangsanzang",
+  "entityName": "唐三藏",
+  "actionId": "idle",
+  "frame": 4,
+  "phase": "exhale",
+  "file": "animations/classic-xiyou-tangsanzang/front3q/idle/source/frame-04-v2.png",
+  "sha256": "0ea6fe7ce35d868e0e78dffa51ee0108b96317d7cebc0d32f2b3539211ac1122",
+  "generatedAt": "2026-12-02T11:32:43.994351+00:00",
+  "timeEvidence": "Captured immediately in same functions.exec as builtin return",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityDisclosure": "Host-managed; undisclosed",
+  "prompt": "prompts/continuation-20261127/tangsanzang-idle/native-frame-04-exhale-v2-clean-alpha.txt",
+  "promptSha256": "093a602d98e4823b556dccfb5f322e575f1dbdc9b57eca4003ae420ac1365203",
+  "actualPrompt": "Use case: background-extraction. ONE native1254x1254 RGBA TangSanZang idle EXHALE frame4. Image1 is the approved native master for precise identity/style/costume/complete Buddhist staff and clean transparent edge. Image2 is the actual exhale frame4 to correct. Remove ONLY its unwanted pale gray/tan translucent halo/backdrop and scattered opaque/sem透明 residue around crown,staff,ribbons,robe,shoe gaps and outside silhouette, especially the strip reaching top edge. Make every background region and interior negative space truly alpha0, with normal painted opacity on character and weapon, clean natural antialiasing at actual edges. Preserve the entire same EXHALE pose,clean-shaven youthful monk face,open brown eyes,small calm smile,red gold lotus crown jade gem,ivory head streamers,red gold grid kasaya/ivory cloud robe/ivory gold boots,RIGHT viewer-left grip on one complete straight dark wood gold lotus/ROUND RING hanging-ring Buddhist staff,LEFT viewer-right single prayer hand and brown wrist rosary. Do not change subject body scale,shoe locations,root or framing, no shrinking/shift/fitting/cropping/mirror/warping; no dropped staff,no beard,moon crescent,extra hands or props. Keep1254square, complete figure with true transparent background, no scene,floor,shadow,glow,halo,haze,particles,text or checkerboard. Source only accurate new image edit, not programmatic masking.",
+  "submittedParameters": {
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\tangsanzang-master-v1\\source.png",
+      "E:\\work\\lingfu-duiyi-art\\animations\\classic-xiyou-tangsanzang\\front3q\\idle\\source\\frame-04-v1.png"
+    ]
+  },
+  "references": [
+    {
+      "path": "classic-expansion-20261129/tangsanzang-master-v1/source.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\tangsanzang-master-v1\\source.png",
+      "sha256": "8a47a66aefd1746a3dac772b04216c97f5c1889a76eb46a7b798245c75cdec58",
+      "role": "PRIMARY accepted TangSanZang native identity/style/costume,complete straight gold lotus round-ring Buddhist staff,correct held sides,native scale and clean transparent background",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-02T11:30:13.545394+00:00",
+      "viewTool": "tools.view_image"
+    },
+    {
+      "path": "animations/classic-xiyou-tangsanzang/front3q/idle/source/frame-04-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\classic-xiyou-tangsanzang\\front3q\\idle\\source\\frame-04-v1.png",
+      "sha256": "8a9538ec022e210080f27df37ccbd3ba06eae774ff7e25c3ea9797a2434e7783",
+      "role": "EDIT TARGET actual idle EXHALE frame04-v1: preserve entire pose/body/costume/staff and remove unwanted translucent background halo/residue including top-edge strip",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-02T11:30:13.549065+00:00",
+      "viewTool": "tools.view_image"
+    }
+  ],
+  "referenceInputRecord": "records/continuation-20261127/tangsanzang-idle-native-frame-04-v2-reference-inputs.json",
+  "generationPlan": "records/continuation-20261127/tangsanzang-idle-runtime-plan-v2.json",
+  "generationPlanSha256": "e9470217f57b195f575897ab78a086a4043ee39acf69bb3ac1c7b79377503531",
+  "sourceCaptureBirthPlan": "records/continuation-20261127/tangsanzang-idle-native-plan.json",
+  "sourceCaptureBirthPlanSha256": "001e5776dd86063c00749585d2935d90b6a2d49e681bba26bbf025d62613afd2",
+  "evidence": {
+    "receipt": "records/continuation-20261127/tangsanzang-idle-native-frame-04-v2-imagegen-receipt.json",
+    "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a2364a-7746-7360-ba6e-ac3d10ee3342\\exec-e02f2c30-d12f-46c8-a5ff-7b1516a377ba.png",
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a2364a-7746-7360-ba6e-ac3d10ee3342 as C:\\Users\\luyua\\.codex\\generated_images\\01a2364a-7746-7360-ba6e-ac3d10ee3342\\exec-e02f2c30-d12f-46c8-a5ff-7b1516a377ba.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "toolReturnKeys": [
+      "image_url",
+      "output_hint"
+    ]
+  },
+  "nativeCanvas": [
+    1254,
+    1254
+  ],
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "format": "PNG",
+  "outputKind": "direct_ai_edited_original_keyframe",
+  "operation": "byte_identical_copy_of_native_returned_image",
+  "editTarget": {
+    "path": "animations/classic-xiyou-tangsanzang/front3q/idle/source/frame-04-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\classic-xiyou-tangsanzang\\front3q\\idle\\source\\frame-04-v1.png",
+    "sha256": "8a9538ec022e210080f27df37ccbd3ba06eae774ff7e25c3ea9797a2434e7783",
+    "role": "EDIT TARGET actual idle EXHALE frame04-v1: preserve entire pose/body/costume/staff and remove unwanted translucent background halo/residue including top-edge strip",
+    "actuallyViewedBeforeCall": true,
+    "actuallyAttached": true,
+    "viewedAt": "2026-12-02T11:30:13.549065+00:00",
+    "viewTool": "tools.view_image"
+  },
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "submittedPromptWhitespaceTrimmed": true
+}

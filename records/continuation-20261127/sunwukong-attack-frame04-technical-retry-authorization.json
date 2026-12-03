@@ -1,0 +1,28 @@
+{
+  "entityId": "classic-xiyou-sunwukong",
+  "actionId": "attack",
+  "frame": 4,
+  "recordedAt": "2026-12-02T13:43:25.897981+00:00",
+  "authorizedBy": "root delegated task coordinator",
+  "authorizationQuote": "允许attack04在其它独立帧成功返回后再做一次额外技术重试：前两call都是连接失败无图，不计成成功原画。新建explicit technical-retry-authorization记录，保留birthplan max2不改；本帧transport-only thirdcall、0prior successful images。图像质量纠正两次上限不变。",
+  "scope": "One additional builtin transport-only third call after another independent frame succeeds; no API fallback.",
+  "priorSuccessfulImages": 0,
+  "failedCalls": [
+    {
+      "path": "records/continuation-20261127/sunwukong-attack-native-frame-04-call01.json",
+      "sha256": "d80f950bb1bd0d8c9ff3e2b533570d5bf994130b7b6bac287edb9dcdb78d5b7a",
+      "failure": "image generation failed: connection failed: error sending request; no image returned"
+    },
+    {
+      "path": "records/continuation-20261127/sunwukong-attack-native-frame-04-call02.json",
+      "sha256": "431f84c093bd83cbf791bea914446ae1b21cdee0de699aa5e7c610cf1996b7e7",
+      "failure": "image generation failed: connection failed: error sending request"
+    }
+  ],
+  "birthPlan": "records/continuation-20261127/sunwukong-attack-native-plan.json",
+  "birthPlanSha256": "6079eae7fd196488095214444afafbd57982248b0bac5379b8b9455d848ceb2d",
+  "birthMaxAttemptsUnchanged": 2,
+  "allowedTransportAttempt": 3,
+  "imageQualityCorrectionLimitUnchanged": true,
+  "status": "authorized_not_called"
+}

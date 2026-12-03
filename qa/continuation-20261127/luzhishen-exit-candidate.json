@@ -1,0 +1,213 @@
+{
+  "entityId": "classic-shuihu-luzhishen",
+  "actionId": "exit",
+  "recordedAt": "2026-12-02T11:08:50.943564+00:00",
+  "animation": "delivery/animations/classic-shuihu-luzhishen/front3q/exit/animation.json",
+  "animationSha256": "a36a90f650b85649899b8cd80fd69b569073f0facb10dd9cc42091642f3da461",
+  "sourceCount": 6,
+  "frameCount": 6,
+  "durationsMs": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    160
+  ],
+  "totalDurationMs": 560,
+  "events": [
+    {
+      "name": "custom:leave",
+      "atMs": 400
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 0,
+  "warnings": [
+    {
+      "id": "whole_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Actual native light/dark contact and1:1 boot grid viewed. Original-speed560ms exit/custom:leave400ms remains pending; no GUI playback claimed."
+    },
+    {
+      "id": "exit_staff_collect_head_and_palm_continuity_review",
+      "severity": "review_required",
+      "frames": [
+        2,
+        3,
+        4
+      ],
+      "value": "Frames2/4 draw full staff inward; frames1/3/5/6 hold farther left. Nod/palm opening/collect and head-shoulder volume/ring motion require original-speed review."
+    },
+    {
+      "id": "exit_prepare_boot_contour_variation",
+      "severity": "review_required",
+      "frame": 2,
+      "value": "Actual boot crop shows modest inward left boot shift then frame3 return; lower7px proxy440 vs master414, right880 vs867. Soles1223/1223. Metadata stays frozen; no snapping or corrective transform applied."
+    },
+    {
+      "id": "unity_atlas_runtime_unverified",
+      "severity": "review_required",
+      "value": "Fixed3x2 atlas4080x2720,8px outer padding/16px gaps,no extrusion. Unity import/filter/compression/custom:leave400ms not_started."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/exit/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 2,
+      "severity": "review_required",
+      "value": [
+        198,
+        15,
+        182,
+        31
+      ],
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/exit/source/frame-02-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/exit/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/exit/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/exit/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 5,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/exit/source/frame-05-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 6,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-shuihu-luzhishen/front3q/exit/source/frame-06-v1.png"
+      ]
+    }
+  ],
+  "measurements": "qa/continuation-20261127/luzhishen-exit-native-measurements.json",
+  "manualObservation": "qa/continuation-20261127/luzhishen-exit-manual-observation.json",
+  "registration": "qa/continuation-20261127/luzhishen-exit-registration.json",
+  "referenceList": "records/continuation-20261127/luzhishen-exit-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/luzhishen-exit-reference-list.md",
+  "contactSheet": "delivery/animations/classic-shuihu-luzhishen/front3q/exit/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/classic-shuihu-luzhishen/front3q/exit/previews/exit-light-512.gif",
+  "previews": [
+    "delivery/animations/classic-shuihu-luzhishen/front3q/exit/previews/exit-light-512.gif",
+    "delivery/animations/classic-shuihu-luzhishen/front3q/exit/previews/exit-light-128.gif",
+    "delivery/animations/classic-shuihu-luzhishen/front3q/exit/previews/exit-dark-512.gif",
+    "delivery/animations/classic-shuihu-luzhishen/front3q/exit/previews/exit-dark-128.gif",
+    "delivery/animations/classic-shuihu-luzhishen/front3q/exit/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/classic-shuihu-luzhishen/front3q/exit/previews/exit-light-512.gif",
+      "sha256": "085fb2df5724e5900554a00a6be70a9235f338dad80c2fad034ea1f4bb956ca9",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        160
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-shuihu-luzhishen/front3q/exit/previews/exit-light-128.gif",
+      "sha256": "92c1bccb2b7329eabb6dd240921fd8f1ad48d94f110733b9caded31daa2e3dfb",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        160
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-shuihu-luzhishen/front3q/exit/previews/exit-dark-512.gif",
+      "sha256": "fb942504292231781bba869e823f646923431c2a2baf7915241d01cbe9bc5a4a",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        160
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-shuihu-luzhishen/front3q/exit/previews/exit-dark-128.gif",
+      "sha256": "bf35cc133fec2360f528ec0e683894abd04c57b4781f505ec62acc707e785b61",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        160
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "technicalChecks": {
+    "allNativeGenerationsDistinct": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false
+}

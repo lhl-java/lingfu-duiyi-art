@@ -23,6 +23,7 @@ def font(size):return ImageFont.truetype(str(ROOT/'delivery/fonts/NotoSansSC-Var
 def paths(action):
  prefix=f'qa/continuation-20261127/luzhishen-{action}'
  runtime=f'records/continuation-20261127/luzhishen-{action}-runtime-plan-v2.json'
+ if action=='attack' and (ROOT/'records/continuation-20261127/luzhishen-attack-package-selection-v3.json').is_file():runtime='records/continuation-20261127/luzhishen-attack-package-selection-v3.json'
  return dict(plan=runtime if (ROOT/runtime).is_file() else f'records/continuation-20261127/luzhishen-{action}-native-plan.json',prefix=prefix,
  source=f'animations/{EID}/front3q/{action}/source',output=f'delivery/animations/{EID}/front3q/{action}',
  measure=prefix+'-native-measurements.json',obs=prefix+'-manual-observation.json',qa=prefix+'-candidate.json',reg=prefix+'-registration.json',
@@ -31,7 +32,7 @@ def paths(action):
 def protected(action):
  p=read(paths(action)['plan']); files=[paths(action)['plan'],p['sharedRootRegistration'],'scripts/prepare_luzhishen_native.py','scripts/capture_luzhishen_native.py']
  if p.get('sourceCaptureBirthPlan'):
-  files += [p['sourceCaptureBirthPlan'],f'scripts/capture_luzhishen_{action}_frame05_edit.py']
+  files += [p['sourceCaptureBirthPlan'],p.get('sourceCaptureScript',f'scripts/capture_luzhishen_{action}_frame05_edit.py')]
   for s in p.get('supersededSources',[]):files += [s['path'],s['generationRecord']]
  for f in p['frames']:
   files += [f['source'],f['source']+'.generation.json',f['prompt'],f['referenceInputRecord'],f'records/continuation-20261127/luzhishen-{action}-native-frame-{f["frame"]:02d}-imagegen-receipt.json']
@@ -150,6 +151,8 @@ def package(action):
 def owned(action):
  ps=paths(action);files=['scripts/prepare_luzhishen_native.py','scripts/capture_luzhishen_native.py','scripts/derive_luzhishen_packager.py','scripts/package_luzhishen_candidate.py','scripts/verify_luzhishen_candidate.py',ps['plan'],ps['refs'],ps['refmd'],ps['review']]
  if (ROOT/'scripts/capture_luzhishen_edit.py').is_file():files += ['scripts/capture_luzhishen_edit.py']
+ plan=read(ps['plan'])
+ if plan.get('sourceCaptureScript'):files += [plan['sourceCaptureScript'],plan['sourceCaptureBirthPlan']]
  for folder in [ps['source'],ps['output'],f'prompts/continuation-20261127/luzhishen-{action}']:
   files += [rel(f) for f in (ROOT/folder).rglob('*') if f.is_file()]
  files += [rel(f) for f in (ROOT/'qa/continuation-20261127').glob(f'luzhishen-{action}-*') if f.is_file()]

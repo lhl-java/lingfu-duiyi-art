@@ -1,0 +1,167 @@
+{
+  "entityId": "classic-xiyou-sunwukong",
+  "actionId": "hurt",
+  "recordedAt": "2026-12-02T10:56:24.194144+00:00",
+  "animation": "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/animation.json",
+  "animationSha256": "ca3c689fe360dde3729e58465420c48f22fd34a64786da0de67a62ffbf44a880",
+  "sourceCount": 4,
+  "frameCount": 4,
+  "durationsMs": [
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 400,
+  "events": [
+    {
+      "name": "custom:recoil",
+      "atMs": 160
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 0,
+  "warnings": [
+    {
+      "id": "hurt_boot_support_recovery_drift",
+      "severity": "review_required",
+      "frames": [
+        1,
+        2,
+        3
+      ],
+      "rightBootProxyX": [
+        781,
+        773,
+        814.5
+      ],
+      "masterRightBootProxyX": 816.5,
+      "note": "单次真实重绘已消除原107px前两帧横跳，但前两帧右靴仍较母图偏左35.5/43.5px，ease恢复41.5px；需原速和游戏背景审核脚滑。未程序对齐，未自授通过。"
+    },
+    {
+      "id": "originalspeed_hurt_action_not_visually_reviewed",
+      "severity": "review_required",
+      "note": "400ms原时序四GIF技术验证不替代GUI观看/用户验收。custom:recoil按contract在160ms即ease起始，事件未擅改。"
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/hurt/source/frame-01-v2.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/hurt/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/hurt/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-sunwukong/front3q/hurt/source/frame-04-v1.png"
+      ]
+    }
+  ],
+  "measurements": "qa/continuation-20261127/sunwukong-hurt-runtime-v2-native-measurements.json",
+  "manualObservation": "qa/continuation-20261127/sunwukong-hurt-runtime-v2-manual-observation.json",
+  "registration": "qa/continuation-20261127/sunwukong-hurt-runtime-v2-registration.json",
+  "referenceList": "records/continuation-20261127/sunwukong-hurt-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/sunwukong-hurt-reference-list.md",
+  "contactSheet": "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/previews/hurt-light-512.gif",
+  "previews": [
+    "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/previews/hurt-light-512.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/previews/hurt-light-128.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/previews/hurt-dark-512.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/previews/hurt-dark-128.gif",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/previews/hurt-light-512.gif",
+      "sha256": "a689f26777b98ef1112b0451295f79bb846c9f74ed4c11ab45a3e61aa953827c",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/previews/hurt-light-128.gif",
+      "sha256": "d96256ac84cff4247e3441c4ca38e6fdd349f3d71f60ccb4943a419eb9b471a8",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/previews/hurt-dark-512.gif",
+      "sha256": "f5c66c85b9baca438088371893357e38c5bc43bdc7bf1d8084c7da807f8bf1ac",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-sunwukong/front3q/hurt/previews/hurt-dark-128.gif",
+      "sha256": "4a110561a4c346bf908af86ea6ada45a91cd0f25fb44371b11c705b1c9ec8d4f",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "technicalChecks": {
+    "allNativeGenerationsDistinct": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false
+}

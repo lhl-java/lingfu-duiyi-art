@@ -1,0 +1,85 @@
+{
+  "rootObservation": "Actual native1:1 boots inspected. Master measured proxy496.5/784 with soles1206/1204; frozen authoritative registration preserves own root639.75/1206 and plan proxies496/783.5. Selected frame left soles1206/1206/1205/1205,right1204/1205/1202/1203; lower7 proxies left496.5/495.5/496.5/496.5,right782.5/787.5/783.5/783.5. Small contour changes only; boots remain planted near original supports with no final inward jump. Staff ferrule stays outside shoe ROIs. Metadata root unchanged; no alignment,transform or snapping.",
+  "motionObservation": "Four independently generated drawings selected: warm open-eye rest -> subtle raised chest/head inhale -> closed eyes brief blink with tiny lower shoulder shift -> eyes reopen and chest/head soften exhale. Full red-gold lotus crown/jade,ivory streamers,red-gold grid kasaya/ivory cloud robe/shoes,clean-shaven youthful face and both proper hands persist. Anatomical right viewer-left holds one straight complete gold lotus/round ring dark-wood Buddhist staff, left viewer-right single prayer hand with wood rosary. Motion amplitude deliberately small and face/cloth/streamer detail continuity must be judged in actual1600ms loop. First exhale4-v1 had low-alpha backdrop reaching top edge; one real correction4-v2 removed it while preserving silhouette and pose,selected via immutable runtime-v2; no second correction.",
+  "frameObservations": [
+    {
+      "frame": 1,
+      "phase": "rest",
+      "observation": "Calm open brown eyes and tiny smile, upright relaxed chest, one-handed prayer and separate right grip; complete staff/crown/shoes."
+    },
+    {
+      "frame": 2,
+      "phase": "inhale",
+      "observation": "Tiny upward head/chest expansion and streamer change, shoes stay near supports; crown top margin19px but full tip visible."
+    },
+    {
+      "frame": 3,
+      "phase": "blink",
+      "observation": "Both eyelids closed, soft smile and slight lower shoulder/chin, no merged prayer hands or missing staff."
+    },
+    {
+      "frame": 4,
+      "phase": "exhale",
+      "observation": "Selected4-v2 reopens eyes and softens chest/head. Native actual view shows gray halo removed; full straight staff and two separate hands,shoes unchanged in support."
+    }
+  ],
+  "noActualClippingObserved": true,
+  "nativeMargin24pxPassingFrames": 3,
+  "nativeMargin24pxFailingFrames": [
+    2
+  ],
+  "minimumNativeVisibleMarginPx": 19,
+  "warnings": [
+    {
+      "id": "whole_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Native light/dark contact and1:1 boot grid truly viewed. Actual1600ms breathing/blink loop remains user-review pending; no GUI playback claim."
+    },
+    {
+      "id": "idle_small_amplitude_face_cloth_and_crown_continuity",
+      "severity": "review_required",
+      "value": "Breathing is subtle,blink frame3 readable. Crown/eye/head contours,red kasaya folds,ivory streamer and rosary detail change across fresh drawings; review actual1600ms cycle at512 and128."
+    },
+    {
+      "id": "exhale_single_true_alpha_correction",
+      "severity": "review_required",
+      "frame": 4,
+      "value": "Original4-v1 retained as unselected WIP with translucent backdrop at top. One actual image edit using native master+target produced4-v2; halo removed in actual native view, runtime selectsv2. No procedural masking beyond standardalphaLE8."
+    },
+    {
+      "id": "unity_atlas_runtime_unverified",
+      "severity": "review_required",
+      "value": "2x2 atlas2720x2720,8px outerpadding/16px gaps,noextrusion; Unity import/filter/compression and loop1600ms not_started."
+    }
+  ],
+  "entityId": "classic-xiyou-tangsanzang",
+  "actionId": "idle",
+  "recordedAt": "2026-12-02T11:35:03.285578+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/tangsanzang-idle-native-contact.png",
+    "qa/continuation-20261127/tangsanzang-idle-native-boot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    639.75,
+    1206
+  ],
+  "anchorTopLeft": [
+    684.75,
+    1251
+  ],
+  "sharedRootRegistration": "records/continuation-20261127/tangsanzang-registration-plan.json",
+  "sharedRootRegistrationSha256": "e42305304ba82b7fe7100e6f9ffb659e784936789f42f233d9e6391980d6a4ad",
+  "originalSpeedPlaybackActuallyViewed": false,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "postPackageContactsActuallyViewed": true,
+  "postPackageViewTool": "tools.view_image",
+  "postPackageInspectedFiles": [
+    "delivery/animations/classic-xiyou-tangsanzang/front3q/idle/previews/contact-light-dark.png",
+    "delivery/animations/classic-xiyou-tangsanzang/front3q/idle/previews/contact-128-light-dark.png"
+  ]
+}
