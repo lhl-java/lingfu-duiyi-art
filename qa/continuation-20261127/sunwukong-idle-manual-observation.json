@@ -1,0 +1,41 @@
+{
+  "motionObservation": "实际查看原生明暗联系表：四张分别为睁眼安定、胸肩轻吸气、双眼闭合眨眼、睁眼呼气。金猴脸、圆耳、金箍无羽冠、红巾金玉甲白裤青带、单根红金如意棒、画右空左手和完整画右卷金尾均保持；吸气帧头发与胸肩略抬，不是复制或反向帧。",
+  "rootObservation": "实际查看原生1:1靴底网格：棕金左右靴完整，native鞋底围绕母图1196/1187只出现约1px轮廓差异，未做平移、缩放或鞋底吸附。四帧有效alpha边界离画布至少36px；无可见裁切。",
+  "warnings": [
+    {
+      "id": "native_joint_volume_and_loop_need_originalspeed_review",
+      "severity": "review_required",
+      "note": "四帧原生contact/1:1grid已看；吸气肩胸与发梢略升、尾卷细节有独立笔触变化。尚未GUI观看1600ms整段，循环衔接、128游戏尺寸感知仍待用户原速审核。"
+    }
+  ],
+  "entityId": "classic-xiyou-sunwukong",
+  "actionId": "idle",
+  "recordedAt": "2026-12-02T10:41:13.953215+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/sunwukong-idle-native-contact.png",
+    "qa/continuation-20261127/sunwukong-idle-native-boot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    637.0,
+    1196
+  ],
+  "anchorTopLeft": [
+    682.0,
+    1241
+  ],
+  "sharedRootRegistration": "records/continuation-20261127/sunwukong-registration-plan.json",
+  "sharedRootRegistrationSha256": "b070a384b1e330981bfb7c5eef6087613033cd13869325100f96859f896b6161",
+  "originalSpeedPlaybackActuallyViewed": false,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "postPackageContactsActuallyViewed": true,
+  "postPackageViewTool": "tools.view_image",
+  "postPackageInspectedFiles": [
+    "delivery/animations/classic-xiyou-sunwukong/front3q/idle/previews/contact-light-dark.png",
+    "delivery/animations/classic-xiyou-sunwukong/front3q/idle/previews/contact-128-light-dark.png"
+  ]
+}
