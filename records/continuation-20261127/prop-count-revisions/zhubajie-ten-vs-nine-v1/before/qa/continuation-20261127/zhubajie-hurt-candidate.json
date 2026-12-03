@@ -1,0 +1,186 @@
+{
+  "entityId": "classic-xiyou-zhubajie",
+  "actionId": "hurt",
+  "recordedAt": "2026-12-02T11:22:00.526232+00:00",
+  "animation": "delivery/animations/classic-xiyou-zhubajie/front3q/hurt/animation.json",
+  "animationSha256": "90a2fb9cc1c445d9f6a4115292cce49aa602f7c191e9000b655cd5685cd15e90",
+  "sourceCount": 4,
+  "frameCount": 4,
+  "durationsMs": [
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 400,
+  "events": [
+    {
+      "name": "custom:recoil",
+      "atMs": 160
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 0,
+  "warnings": [
+    {
+      "id": "whole_action_user_review_pending",
+      "severity": "review_required",
+      "value": "Static native contacts/boot grid inspected;400ms original-speed whole-action human review pending."
+    },
+    {
+      "id": "hurt_ground_and_pose_amplitude_review",
+      "frames": [
+        1,
+        2
+      ],
+      "severity": "review_required",
+      "value": "Impact/recoil have visibly wider shifted shoe poses and stronger upper-body recoil than a minimal flinch. The left shoe toe is outside frozen ROI[360,1100,570,1245], and rake ferrule approaches/overlaps that ROI. Reported fixed-ROI sole/proxy values are incomplete/possibly ferrule-influenced; they must not be treated as actual whole-foot support or corrected by image translation. Full-action ground/volume continuity and small-recoil intent need human assessment."
+    },
+    {
+      "id": "frame03_unrequested_expression_accents",
+      "frame": 3,
+      "severity": "review_required",
+      "value": "Ease frame has one attached brow sweat drop and short cheek hatching absent from master/other frames. These are visible expression accents; human must decide whether consistent with the requested plain hurt action and Daoist Q-version finish. No auto-acceptance."
+    },
+    {
+      "id": "rake_tine_shape_and_count_continuity_review",
+      "severity": "review_required",
+      "value": "Full broad gold rake head/teeth and straight wooden shaft visible in all four static frames, same hand side. Exact nine-tine count readability/spacing and apparent head/shaft/ferrule size changes require human original-speed review."
+    },
+    {
+      "id": "pig_belly_ears_tail_volume_continuity_review",
+      "severity": "review_required",
+      "value": "Bare rotund belly, ears, ties and pink curl tail remain visible; volume/cloth/tail continuity needs whole-action review. No native transforms/alignment applied."
+    },
+    {
+      "id": "native_alpha_color_unverified",
+      "severity": "review_required",
+      "value": "Raw faint alpha<=8 residue retained; delivery only clears alpha<=8 with RGB unchanged. Native ICC/sRGB declaration unverified."
+    },
+    {
+      "id": "unity_atlas_runtime_unverified",
+      "severity": "review_required",
+      "value": "Untrimmed2x2 2720x2720 atlas,8px outer/16px inner gap,no extrusion; Unity import/filtering/compression/recoil event160ms validation not_started."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-zhubajie/front3q/hurt/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-zhubajie/front3q/hurt/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-zhubajie/front3q/hurt/source/frame-03-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/classic-xiyou-zhubajie/front3q/hurt/source/frame-04-v1.png"
+      ]
+    }
+  ],
+  "measurements": "qa/continuation-20261127/zhubajie-hurt-native-measurements.json",
+  "manualObservation": "qa/continuation-20261127/zhubajie-hurt-manual-observation.json",
+  "registration": "qa/continuation-20261127/zhubajie-hurt-registration.json",
+  "referenceList": "records/continuation-20261127/zhubajie-hurt-reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261127/zhubajie-hurt-reference-list.md",
+  "contactSheet": "delivery/animations/classic-xiyou-zhubajie/front3q/hurt/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/classic-xiyou-zhubajie/front3q/hurt/previews/hurt-light-512.gif",
+  "previews": [
+    "delivery/animations/classic-xiyou-zhubajie/front3q/hurt/previews/hurt-light-512.gif",
+    "delivery/animations/classic-xiyou-zhubajie/front3q/hurt/previews/hurt-light-128.gif",
+    "delivery/animations/classic-xiyou-zhubajie/front3q/hurt/previews/hurt-dark-512.gif",
+    "delivery/animations/classic-xiyou-zhubajie/front3q/hurt/previews/hurt-dark-128.gif",
+    "delivery/animations/classic-xiyou-zhubajie/front3q/hurt/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/classic-xiyou-zhubajie/front3q/hurt/previews/hurt-light-512.gif",
+      "sha256": "be259ff20941cdb111a3ff0c5075047eb9b18bdd5037a4d90db34bf529b2758c",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-zhubajie/front3q/hurt/previews/hurt-light-128.gif",
+      "sha256": "621bf8036840e416bdfd6b6ced73287bba11c988a196d1a2b5abd36343f9081f",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-zhubajie/front3q/hurt/previews/hurt-dark-512.gif",
+      "sha256": "0a27e8b09b2b0f447c832a0ae16429367f729b1ea6cf310009c6b353f7e2a9fc",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/classic-xiyou-zhubajie/front3q/hurt/previews/hurt-dark-128.gif",
+      "sha256": "aad237012b2f96e15d67a9673c6560cfa85eb07540b99e93e75fe3d0c9cdbf1a",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "technicalChecks": {
+    "allSelectedNativeFramesDistinct": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false
+}

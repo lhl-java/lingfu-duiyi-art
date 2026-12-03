@@ -1,0 +1,57 @@
+{
+  "preparedAtUTC": "2026-12-02T10:37:00.050124+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "prepared_not_generated",
+  "prompt": "prompts/continuation-20261127/scene03-panorama-v3.txt",
+  "promptSha256": "c3865e62ae7ea883692702348d2f7e7ab13217fc2ebeb8fc6f2a210a181c69ea",
+  "submittedParameters": {
+    "prompt": "Edit Image 1 into ONE coherent continuous full-bleed opaque landscape painting for the original Daoist Q-version card game 灵符对弈, scene-03 paper-crane cloud-sea loading background. Image 2 is a visual style reference only, never a map/UI source.\nRepair the accidental vertical join at Image 1 x960 from top to bottom, especially the cut sky ribbon near y0..200, broken cloud lobe around y430..550 and discontinuous cloud banks y650..1080. Repaint continuous flowing cloud forms and lighting across the center so there is no straight vertical stripe or abrupt cloud termination. This request is an actual painted scene repair, not a comparison sheet or two separate tiles.\nPreserve the composition of Image 1: exactly ONE complete delicate ivory folded-paper crane with subtle gold cloud ornament in the upper-left; small rounded jade peaks and tiny gold-leaf trees at lower-left; a large quiet pale-jade/mint sky region through the center and right; rich warm ivory cloud sea across the bottom; soft honey-gold dawn rays from upper-left. Preserve the crane's entire beak, tail and wing tips, direction and approximate proportion. Match the existing gentle polished hand-painted Daoist Q environment, rounded compact forms, delicate clean edges, creamy depth and jade/ivory/gold palette; Image 2 reinforces this project's stylized materials and environment art.\nRequest actual native 1920x1080 opaque PNG with the same landscape 16:9 camera and complete composition. Paint the entire image at native resolution. No artificial enlargement, blur, framing, crop guides or padding. No extra crane, people, architecture, lantern UI, panels, cards, map markers, lettering, logos, signatures, watermarks, before/after layout or grid. The map reference's Chinese labels and frame must never appear. No Three Kingdoms 11 material.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\loading\\candidates\\background-native-tiles-v2.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png"
+    ],
+    "transparent_background": false
+  },
+  "references": [
+    {
+      "path": "delivery/scenes/loading/candidates/background-native-tiles-v2.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\scenes\\loading\\candidates\\background-native-tiles-v2.png",
+      "sha256": "f88c8e0eab6037afa2d3b971a96efaff8f2cdce8e8554e935bd71c670806a7a9",
+      "purpose": "Edit target and composition: actual 1920x1080 two-native-tile candidate, with a visible central cloud seam to repair. It is unapproved, not a single native AI source.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewTool": "tools.view_image",
+      "containedOriginals": [
+        {
+          "path": "art/scenes/scene-03-native-tiles/left-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\scene-03-native-tiles\\left-v1.png",
+          "sha256": "37ebacce6da536d221796429af3f509b7bece3166f1ecab140a293ac7ad2a239"
+        },
+        {
+          "path": "art/scenes/scene-03-native-tiles/right-v2.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\scene-03-native-tiles\\right-v2.png",
+          "sha256": "9fce3521304357260413bb1fc6dfba1081c76792ae357ac9eda8105989dcdb34"
+        }
+      ]
+    },
+    {
+      "path": "references/art/continuation-20261127/world-map-style.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+      "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+      "purpose": "User-selected Daoist Q environment style: rounded jade mountains, tiny gold-leaf trees, ivory/gold materials and warm soft light. Do not copy map layout, UI or lettering.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewTool": "tools.view_image",
+      "containedOriginals": []
+    }
+  ],
+  "requestedNativeCanvas": [
+    1920,
+    1080
+  ],
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

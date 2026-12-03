@@ -1,0 +1,153 @@
+{
+  "entityId": "classic-shuihu-luzhishen",
+  "entityName": "鲁智深",
+  "actionId": "attack",
+  "contractActionId": "anim-classic-shuihu-luzhishen-portrait-attack",
+  "recordedAt": "2026-12-02T10:49:17.223352+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/luzhishen-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\luzhishen-master-v1\\source.png",
+    "sha256": "78e0cf95852a00298a05a7c3928e4a6b64eb5c7036d5ba630520e8648c740abd"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/luzhishen-master-v1/master.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\luzhishen-master-v1\\master.png",
+    "sha256": "d1a13a758b90bb5222bb24728b60b389ad9d58f6128a6a00cae29b169c6672a9"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/luzhishen-registration-plan.json",
+  "sharedRootRegistrationSha256": "314ca269ab58b9c537d44864de91e101d3e261101829b5c87f743a35fca5f03c",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    640.5,
+    1224
+  ],
+  "anchorTopLeft": [
+    685.5,
+    1269
+  ],
+  "anchorBasis": "Own accepted LuZhiShen boot-only lower7px contour midpoint414/867 and lower sole baseline1224(left1224,right1223). Staff finial nearx268/y1201 and robe hem never ground. Metadata only, never move/snap/fit art; preserve half-pixelx640.5.",
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "ready",
+      "durationMs": 100,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/luzhishen-attack/native-frame-01-ready-v1.txt",
+      "promptSha256": "347078bf463cb4a673db7d7af8daa6f47a695adc07893a90259bdf2d2349de9d",
+      "source": "animations/classic-shuihu-luzhishen/front3q/attack/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/luzhishen-attack-native-frame-01-reference-inputs.json",
+      "sourceCapturePlan": "records/continuation-20261127/luzhishen-attack-native-plan.json",
+      "sourceCapturePlanSha256": "c9908d2aac838b31a634cd48d79c0020a19ccae3573df757afccc39c8f94f4cb"
+    },
+    {
+      "frame": 2,
+      "phase": "windup",
+      "durationMs": 140,
+      "startMs": 100,
+      "prompt": "prompts/continuation-20261127/luzhishen-attack/native-frame-02-windup-v1.txt",
+      "promptSha256": "0005bdf4af90e37aaf513954fa1305e1a465e69f9d829a8080ac400f6bc4a6cf",
+      "source": "animations/classic-shuihu-luzhishen/front3q/attack/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/luzhishen-attack-native-frame-02-reference-inputs.json",
+      "sourceCapturePlan": "records/continuation-20261127/luzhishen-attack-native-plan.json",
+      "sourceCapturePlanSha256": "c9908d2aac838b31a634cd48d79c0020a19ccae3573df757afccc39c8f94f4cb"
+    },
+    {
+      "frame": 3,
+      "phase": "strike",
+      "durationMs": 70,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261127/luzhishen-attack/native-frame-03-strike-v2-compact-grounded.txt",
+      "promptSha256": "4095f84377139585b5228dffb5994a33e53bf670fe3f07b62d84c6ae97235df1",
+      "source": "animations/classic-shuihu-luzhishen/front3q/attack/source/frame-03-v2.png",
+      "referenceInputRecord": "records/continuation-20261127/luzhishen-attack-native-frame-03-v2-reference-inputs.json",
+      "sourceCapturePlan": "records/continuation-20261127/luzhishen-attack-runtime-plan-v2.json",
+      "sourceCaptureAttempt": 2
+    },
+    {
+      "frame": 4,
+      "phase": "followthrough",
+      "durationMs": 90,
+      "startMs": 310,
+      "prompt": "prompts/continuation-20261127/luzhishen-attack/native-frame-04-followthrough-v1.txt",
+      "promptSha256": "5178bd1a203614a35da29e9d91b3bba1235b047e5b41ea157e9b218af6ed4ac6",
+      "source": "animations/classic-shuihu-luzhishen/front3q/attack/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/luzhishen-attack-native-frame-04-reference-inputs.json",
+      "sourceCapturePlan": "records/continuation-20261127/luzhishen-attack-native-plan.json",
+      "sourceCapturePlanSha256": "c9908d2aac838b31a634cd48d79c0020a19ccae3573df757afccc39c8f94f4cb"
+    },
+    {
+      "frame": 5,
+      "phase": "retract",
+      "durationMs": 100,
+      "startMs": 400,
+      "prompt": "prompts/continuation-20261127/luzhishen-attack/native-frame-05-retract-v1.txt",
+      "promptSha256": "156ca5e017c73557b4abbd58a702e6877b7eac57450b3a0042ccb239262b1678",
+      "source": "animations/classic-shuihu-luzhishen/front3q/attack/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/luzhishen-attack-native-frame-05-reference-inputs.json",
+      "sourceCapturePlan": "records/continuation-20261127/luzhishen-attack-native-plan.json",
+      "sourceCapturePlanSha256": "c9908d2aac838b31a634cd48d79c0020a19ccae3573df757afccc39c8f94f4cb"
+    },
+    {
+      "frame": 6,
+      "phase": "recover",
+      "durationMs": 140,
+      "startMs": 500,
+      "prompt": "prompts/continuation-20261127/luzhishen-attack/native-frame-06-recover-v1.txt",
+      "promptSha256": "5cc16d6afe00a9c2d2774c43277c86b71b0a281ab893a8e003200ab96a764f37",
+      "source": "animations/classic-shuihu-luzhishen/front3q/attack/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/luzhishen-attack-native-frame-06-reference-inputs.json",
+      "sourceCapturePlan": "records/continuation-20261127/luzhishen-attack-native-plan.json",
+      "sourceCapturePlanSha256": "c9908d2aac838b31a634cd48d79c0020a19ccae3573df757afccc39c8f94f4cb"
+    }
+  ],
+  "durationsMs": [
+    100,
+    140,
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 640,
+  "loop": false,
+  "events": [
+    {
+      "name": "hit",
+      "atMs": 240
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "runtimeSelectionVersion": 2,
+  "sourceCaptureBirthPlan": "records/continuation-20261127/luzhishen-attack-native-plan.json",
+  "sourceCaptureBirthPlanSha256": "c9908d2aac838b31a634cd48d79c0020a19ccae3573df757afccc39c8f94f4cb",
+  "revisionReason": "One targeted anatomical correction of excessive STRIKE stance and empty-palm extension; preserve every v1 source and immutable birth plan.",
+  "sourceCaptureScript": "scripts/capture_luzhishen_attack_frame03_edit.py",
+  "supersededSources": [
+    {
+      "path": "animations/classic-shuihu-luzhishen/front3q/attack/source/frame-03-v1.png",
+      "sha256": "92c65e36711506765ea48e98d45a203ca6f7d7ee3d300f901c4e700de6fae695",
+      "generationRecord": "animations/classic-shuihu-luzhishen/front3q/attack/source/frame-03-v1.png.generation.json"
+    }
+  ]
+}

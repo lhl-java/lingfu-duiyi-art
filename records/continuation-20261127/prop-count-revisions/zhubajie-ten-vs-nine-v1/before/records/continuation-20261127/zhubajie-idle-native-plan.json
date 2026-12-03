@@ -1,0 +1,110 @@
+{
+  "entityId": "classic-xiyou-zhubajie",
+  "entityName": "猪八戒",
+  "actionId": "idle",
+  "contractActionId": "anim-classic-xiyou-zhubajie-portrait-idle",
+  "recordedAt": "2026-12-02T04:52:16.284392+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "classic-expansion-20261129/zhubajie-master-v1/source.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhubajie-master-v1\\source.png",
+    "sha256": "a5fda772f0960cd2dc0bcda427fea2a5a9320a22c57a85fe2a61af1e4fce5055"
+  },
+  "formalApprovedMaster": {
+    "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+    "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/zhubajie-registration-plan.json",
+  "sharedRootRegistrationSha256": "960d6046c61349cc71ec7425df24c487c8a6e9bb4d225cf7f6ae51e09a84f775",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    613.0,
+    1199
+  ],
+  "anchorTopLeft": [
+    658.0,
+    1244
+  ],
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "rest",
+      "durationMs": 500,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/zhubajie-idle/native-frame-01-rest-v1.txt",
+      "promptSha256": "8bbec07c508d7b4fd8e314bc780063c2414848116487ccff881e83045df4f874",
+      "source": "animations/classic-xiyou-zhubajie/front3q/idle/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhubajie-idle-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "inhale",
+      "durationMs": 420,
+      "startMs": 500,
+      "prompt": "prompts/continuation-20261127/zhubajie-idle/native-frame-02-inhale-v1.txt",
+      "promptSha256": "685a69118fc9fdb8195b461485bc705851f594cfe0d014eb016e1e7f1fd66ac5",
+      "source": "animations/classic-xiyou-zhubajie/front3q/idle/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhubajie-idle-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "blink",
+      "durationMs": 180,
+      "startMs": 920,
+      "prompt": "prompts/continuation-20261127/zhubajie-idle/native-frame-03-blink-v1.txt",
+      "promptSha256": "cac78d2f680123a12e7e3c1a8b10ea8d5d7b80a3df324d9664d8be2114b9a118",
+      "source": "animations/classic-xiyou-zhubajie/front3q/idle/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhubajie-idle-native-frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "exhale",
+      "durationMs": 500,
+      "startMs": 1100,
+      "prompt": "prompts/continuation-20261127/zhubajie-idle/native-frame-04-exhale-v1.txt",
+      "promptSha256": "b53830313d267e8857fb38193f0705ff39fc38ef8e448f703fdd4160c3aa7afd",
+      "source": "animations/classic-xiyou-zhubajie/front3q/idle/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/zhubajie-idle-native-frame-04-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    500,
+    420,
+    180,
+    500
+  ],
+  "totalDurationMs": 1600,
+  "loop": true,
+  "events": [],
+  "maxAttemptsPerFrame": 2,
+  "statusAtPlanCreation": "prompt_plan_only_no_generation_or_runtime_package",
+  "generationCallsAtPlanCreation": 0,
+  "actualImageInputsAtPlanCreation": [],
+  "recommendedReferenceImages": [
+    {
+      "path": "classic-expansion-20261129/zhubajie-master-v1/source.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhubajie-master-v1\\source.png",
+      "sha256": "a5fda772f0960cd2dc0bcda427fea2a5a9320a22c57a85fe2a61af1e4fce5055",
+      "purpose": "Same approved character identity,DaoistQ style,proportions,camera,costume and held props; actual fresh view and real tool attachment required per future call."
+    }
+  ],
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}
