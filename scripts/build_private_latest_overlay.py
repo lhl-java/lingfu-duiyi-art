@@ -239,7 +239,9 @@ def create_commit(output, written, target):
                 raise ValueError('Git did not create a valid overlay blob.')
             update.append(b'100644 ' + oid.encode('ascii') + b'\t' + rel.encode('utf-8') + b'\0')
         git('update-index', '-z', '--index-info', data=b''.join(update), env=env)
-        tree = git('write-tree', env=env).decode('ascii').strip()
+        # Frozen payload blobs already exist in the private parent. A metadata-
+        # only source need not download them to keep those exact tree entries.
+        tree = git('write-tree', '--missing-ok', env=env).decode('ascii').strip()
         message = ('Preserve latest Lingfu artwork migration delta\n\n'
                    f'Exact recoverable project: {target}\n'
                    f'Frozen overlay parent retained: {OVERLAY_PARENT}\n'
