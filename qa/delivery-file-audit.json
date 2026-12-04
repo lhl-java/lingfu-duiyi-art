@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T15:46:12.941266+00:00",
+  "checkedAt": "2026-12-04T06:03:44.428432+00:00",
   "resourceRows": 496,
   "requiredVariants": 772,
   "byCategory": {
@@ -71,7 +71,7 @@
       "requiredVariants": 6,
       "acceptedRows": 0,
       "acceptedVariants": 0,
-      "observedVariantFiles": 1
+      "observedVariantFiles": 2
     },
     "map-prop": {
       "rows": 6,
@@ -8371,8 +8371,8 @@
     },
     {
       "id": "master-classic-xiyou-zhubajie::default",
-      "file": "classic-expansion-20261129/zhubajie-master-v1/master.png",
-      "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40",
+      "file": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/master.png",
+      "sha256": "9dc92bc836c2d253659146e1c15c9459103aba3f16307ec2d80fe219af117da8",
       "canvas": [
         1344,
         1344
@@ -9806,14 +9806,13 @@
       "name": "登录仙山牌亭",
       "category": "scene-background",
       "state": "default",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "expectedFile": "delivery/scenes/login/background.png",
-      "actualFile": null,
+      "actualFile": "delivery/scenes/login/candidates/background-native-tiles-20261204-v1.png",
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
+        "完整1920x1080登录背景由两张真实原生画作按1:1裁切/固定alpha衔接，画面和场景拼装方案待人审",
+        "待正式登录UI背景接入及Unity实际核验"
       ]
     },
     {
@@ -10171,7 +10170,7 @@
   "unityValidated": false,
   "note": "Use-case counts include aliases/derived outputs and do not equal native model images. File/metadata audit is not new visual approval.",
   "incrementalRefresh": {
-    "at": "2026-12-03T15:46:12.941266+00:00",
+    "at": "2026-12-04T06:03:44.428432+00:00",
     "unchangedAcceptedChecksReused": 657,
     "newlyCheckedVariantIds": [],
     "scope": "File metadata consistency only; per-asset visual warnings and limitations remain in referenced QA."

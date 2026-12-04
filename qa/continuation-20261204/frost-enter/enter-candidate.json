@@ -1,0 +1,210 @@
+{
+  "entityId": "collectible-f01-minion-07",
+  "actionId": "enter",
+  "recordedAt": "2026-12-04T05:34:27.052573+00:00",
+  "animation": "delivery/animations/collectible-f01-minion-07/front3q/enter/animation.json",
+  "animationSha256": "b141238ca298ea8d2c4ca6800ae3f3090c4c6f646a7b0de618aca91d2336d917",
+  "sourceCount": 6,
+  "frameCount": 6,
+  "durationsMs": [
+    80,
+    80,
+    80,
+    120,
+    100,
+    100
+  ],
+  "totalDurationMs": 560,
+  "events": [
+    {
+      "name": "custom:reveal",
+      "atMs": 240
+    }
+  ],
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 0,
+  "warnings": [
+    {
+      "id": "reveal_waist_ornament_variation",
+      "severity": "review_required",
+      "frames": [
+        3,
+        4,
+        5
+      ],
+      "note": "At frame4 greeting crest the gold waist clasp and chain folds vary visibly from neighboring drawings. Judge continuity at original speed; native art retained and no procedural repair was applied."
+    },
+    {
+      "id": "frame3_native_copy_after_path_parse_correction",
+      "severity": "provenance_disclosure",
+      "frame": 3,
+      "note": "Receipt written in actual generation exec; exact returned native PNG copied in next exec after correcting overbroad path parsing. captureSameExec=false remains explicit and exact SHA-bound exception documented."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/enter/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/enter/source/frame-02-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/enter/source/frame-03-v2.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/enter/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 5,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/enter/source/frame-05-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 6,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/enter/source/frame-06-v1.png"
+      ]
+    }
+  ],
+  "measurements": "qa/continuation-20261204/frost-enter/enter-native-measurements.json",
+  "manualObservation": "qa/continuation-20261204/frost-enter/enter-manual-observation.json",
+  "registration": "qa/continuation-20261204/frost-enter/enter-registration.json",
+  "referenceList": "records/continuation-20261204/frost-enter/reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261204/frost-enter/reference-list.md",
+  "contactSheet": "delivery/animations/collectible-f01-minion-07/front3q/enter/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/collectible-f01-minion-07/front3q/enter/previews/enter-light-512.gif",
+  "previews": [
+    "delivery/animations/collectible-f01-minion-07/front3q/enter/previews/enter-light-512.gif",
+    "delivery/animations/collectible-f01-minion-07/front3q/enter/previews/enter-light-128.gif",
+    "delivery/animations/collectible-f01-minion-07/front3q/enter/previews/enter-dark-512.gif",
+    "delivery/animations/collectible-f01-minion-07/front3q/enter/previews/enter-dark-128.gif",
+    "delivery/animations/collectible-f01-minion-07/front3q/enter/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/collectible-f01-minion-07/front3q/enter/previews/enter-light-512.gif",
+      "sha256": "ab6d9b42a65e79b420eea42de075913e74816e7e86480de67655e95487aca2ec",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-07/front3q/enter/previews/enter-light-128.gif",
+      "sha256": "de8ae3096c20247f871c081c5d9578f0bf18d1348051d6382010d48e002d3e9c",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-07/front3q/enter/previews/enter-dark-512.gif",
+      "sha256": "98678333acaac21da0f1ae904b7d940620b0548a292146a92bfebb05537c7d5d",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-07/front3q/enter/previews/enter-dark-128.gif",
+      "sha256": "d48d73def00be9f95124e9ab0d941d1a4e8dc9170e23fafbcf70dcdeb9ffa70b",
+      "frameCount": 6,
+      "durationsMs": [
+        80,
+        80,
+        80,
+        120,
+        100,
+        100
+      ],
+      "totalDurationMs": 560,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "technicalChecks": {
+    "allNativeGenerationsDistinct": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "2套全部通过",
+    "evidence": "records/user-reviews/20261204/anim-collectible-f01-minion-07-portrait-enter.json",
+    "evidenceSha256": "6fc5d11c0db4d84dfa89419aae8a53ff57f8811aed2fdef758c9f71ab4cb6e6e",
+    "observedAt": "2026-12-04T05:52:19.431579+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-07/front3q/enter/atlas.png",
+      "sha256": "0904505f579b6e4dfc2d32f9c89907bd43ee458ba5affe17dd67563fb7407c6b"
+    },
+    "reviewedSequenceSha256": "db0c5131717b6f186418c136dfedabce5d9e01cf10297c09b009a761f2c651f7",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": null,
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "2套全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "warningsRecordedBeforeUserApproval": true
+}

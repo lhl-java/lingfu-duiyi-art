@@ -5,7 +5,7 @@
   "actionId": "exit",
   "recordedAt": "2026-11-30T12:13:09.296789+00:00",
   "animation": "delivery/animations/collectible-f01-minion-01/front3q/exit/animation.json",
-  "animationSha256": "aed768faa51808143d401be8433ce39a4a42c25766df4e02a43fdfb9c7e4a410",
+  "animationSha256": "a2a69ef6c6acb0191f23f1bded1cb94921cea4d7f1c5299aaffb27f08008f311",
   "sourceCount": 6,
   "frameCount": 6,
   "durationsMs": [
@@ -24,9 +24,9 @@
     }
   ],
   "loop": false,
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "internalChecksOnly": true,
   "unityValidation": "not_started",
   "contactSheet": "delivery/animations/collectible-f01-minion-01/front3q/exit/previews/contact-light-dark.png",
@@ -804,7 +804,11 @@
       ]
     }
   ],
-  "visualReview": "Actual static master, native contact and fixed1:1 boot-grid inspection recorded. Original-speed whole-action user approval is still pending; no GUI/browser automation or Unity verification performed.",
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "14套全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
   "sharedInventoryModified": false,
   "actionContractModified": false,
   "allGameArtComplete": false,
@@ -812,5 +816,22 @@
     "User complete560ms action original-speed visual approval",
     "Potential true AI corrections for continuity after review",
     "Unity import/runtime verification"
-  ]
+  ],
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "14套全部通过",
+    "evidence": "records/user-reviews/20261204/anim-collectible-f01-minion-01-portrait-exit.json",
+    "evidenceSha256": "4c1fbe5da0aec3754ba6474690ded84e1bdd936f4f87b5795fa3014b8f66bc67",
+    "observedAt": "2026-12-04T05:52:06.386594+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/exit/atlas.png",
+      "sha256": "a24c9a8878851f2571c6c31f993fbe536e15dd613e12ce6c5906ad2031b98d82"
+    },
+    "reviewedSequenceSha256": "b8170bc1a119c181b9a25ce28b1caee04dec889654bef960beb2015bdec5b142",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": "Actual static master, native contact and fixed1:1 boot-grid inspection recorded. Original-speed whole-action user approval is still pending; no GUI/browser automation or Unity verification performed.",
+  "warningsRecordedBeforeUserApproval": true
 }

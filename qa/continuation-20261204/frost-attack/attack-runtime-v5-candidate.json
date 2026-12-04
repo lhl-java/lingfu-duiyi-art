@@ -1,0 +1,238 @@
+{
+  "entityId": "collectible-f01-minion-07",
+  "actionId": "attack",
+  "recordedAt": "2026-12-04T06:09:51.121880+00:00",
+  "animation": "delivery/animations/collectible-f01-minion-07/front3q/attack/animation.json",
+  "animationSha256": "44b8fbdbfd6a53710adf5402e3fa27d6be8659af4bdc06ec4a3da2897bc80f90",
+  "sourceCount": 6,
+  "frameCount": 6,
+  "durationsMs": [
+    100,
+    140,
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 640,
+  "events": [
+    {
+      "name": "hit",
+      "atMs": 240
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "releaseBlockerCount": 0,
+  "warnings": [
+    {
+      "id": "residual_native_attack_stance_variation",
+      "severity": "review_required",
+      "frames": [
+        2,
+        3,
+        4
+      ],
+      "note": "After actual boot-grounding redraws, attack middle poses still have a wider stance/support shift. Expanded boot-only support observation range is {'xRange': 61.0, 'yRange': 14}. Judge grounded feel and recovery at original speed. Source artwork retained, no sole snapping."
+    },
+    {
+      "id": "sword_arc_and_foreshortening_continuity",
+      "severity": "review_required",
+      "frames": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "note": "The single closed scabbard moves from backward load to forward-down teaching tap and back; apparent length and ornament/tassel folds vary with the drawn angle. Check the 140→70→90→100ms attack/recovery rhythm at original speed."
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 1,
+      "severity": "review_required",
+      "value": [
+        207,
+        16,
+        171,
+        28
+      ],
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/attack/source/frame-01-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 1,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/attack/source/frame-01-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 2,
+      "severity": "review_required",
+      "value": [
+        181,
+        16,
+        140,
+        26
+      ],
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/attack/source/frame-02-v2.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 2,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/attack/source/frame-02-v2.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 3,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/attack/source/frame-03-v2.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 4,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/attack/source/frame-04-v1.png"
+      ]
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 5,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/attack/source/frame-05-v1.png"
+      ]
+    },
+    {
+      "id": "native_visible_margin_below_requested24",
+      "frame": 6,
+      "severity": "review_required",
+      "value": [
+        220,
+        31,
+        173,
+        22
+      ],
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/attack/source/frame-06-v1.png"
+      ],
+      "note": "Raw source retained. Padding does not restore any off-canvas weapon or body pixels. No art acceptance."
+    },
+    {
+      "id": "source_color_encoding_unverified",
+      "frame": 6,
+      "value": "Native has no ICC/sRGB tag; no verified sRGB claim.",
+      "files": [
+        "animations/collectible-f01-minion-07/front3q/attack/source/frame-06-v1.png"
+      ]
+    }
+  ],
+  "measurements": "qa/continuation-20261204/frost-attack/attack-runtime-v5-native-measurements.json",
+  "manualObservation": "qa/continuation-20261204/frost-attack/attack-runtime-v5-manual-observation.json",
+  "registration": "qa/continuation-20261204/frost-attack/attack-runtime-v5-registration.json",
+  "referenceList": "records/continuation-20261204/frost-attack/reference-list.json",
+  "referenceListMarkdown": "records/continuation-20261204/frost-attack/reference-list.md",
+  "contactSheet": "delivery/animations/collectible-f01-minion-07/front3q/attack/previews/contact-light-dark.png",
+  "playbackPreview": "delivery/animations/collectible-f01-minion-07/front3q/attack/previews/attack-light-512.gif",
+  "previews": [
+    "delivery/animations/collectible-f01-minion-07/front3q/attack/previews/attack-light-512.gif",
+    "delivery/animations/collectible-f01-minion-07/front3q/attack/previews/attack-light-128.gif",
+    "delivery/animations/collectible-f01-minion-07/front3q/attack/previews/attack-dark-512.gif",
+    "delivery/animations/collectible-f01-minion-07/front3q/attack/previews/attack-dark-128.gif",
+    "delivery/animations/collectible-f01-minion-07/front3q/attack/previews/index.html"
+  ],
+  "gifTechnicalChecks": [
+    {
+      "file": "delivery/animations/collectible-f01-minion-07/front3q/attack/previews/attack-light-512.gif",
+      "sha256": "e05d4acaa1bb2a96ceb17e38e21c9b0da3e040e13c9281d3953f4f5f661d61fd",
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-07/front3q/attack/previews/attack-light-128.gif",
+      "sha256": "3c58a510f3292d5ba5b94f214623e4cbe956d2ee8556b3f4e262ae5443a4734f",
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-07/front3q/attack/previews/attack-dark-512.gif",
+      "sha256": "12f7a1334c33c89cbc4d9e9c4586b405ec26e291c2372ef60d0dbb40796d74c0",
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    },
+    {
+      "file": "delivery/animations/collectible-f01-minion-07/front3q/attack/previews/attack-dark-128.gif",
+      "sha256": "e99440243a6a710a7f6383a49c876f1d335ce820c0bd975cb70f2c00a72f5f1e",
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        140,
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 640,
+      "previewRepeats": true,
+      "clipLoop": false
+    }
+  ],
+  "technicalChecks": {
+    "allNativeGenerationsDistinct": true,
+    "allPromptReferenceAndReceiptHashesVerified": true,
+    "uniformAlpha8And45PaddingOnly": true,
+    "atlasSlicesPixelExact": true,
+    "fourGIFsExactIntegerTiming": true,
+    "allHTMLStaticLinksExist": true,
+    "nativeInputsUnchanged": true
+  },
+  "sharedInventoryModified": false,
+  "actionContractModified": false,
+  "allGameArtComplete": false
+}

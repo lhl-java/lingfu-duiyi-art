@@ -60,7 +60,7 @@
         "path": "animations/collectible-f01-minion-07/front3q/hurt/source/frame-01-v1.png",
         "sha256": "587815aca87bb714ae8561a87026ea55ca448e07a4f3cf6f0d23a25ca1b761e6",
         "generationRecord": "animations/collectible-f01-minion-07/front3q/hurt/source/frame-01-v1.png.generation.json",
-        "generationRecordSha256": "48602c373e0bb4fce611ed9bc130353dd80e779e9fcfe073e561b409c5c53dd0",
+        "generationRecordSha256": "a856e1df6a883821d2c6871bb60d51a0b1a8ca1b3c0cf11d824cc5231da2d301",
         "nativePixelHash": "61d9644c7a2cfffda925148bf1fe79a9eea461c6e4030c317d33ef2e9efa00f7",
         "phase": "impact",
         "measurement": {
@@ -171,7 +171,7 @@
         "path": "animations/collectible-f01-minion-07/front3q/hurt/source/frame-02-v1.png",
         "sha256": "89ea4247a04ed7797c56320c9b0591b00933202a961feaa14de3c0148865fbd3",
         "generationRecord": "animations/collectible-f01-minion-07/front3q/hurt/source/frame-02-v1.png.generation.json",
-        "generationRecordSha256": "723995c89ade2957a22d0287f53d7e9f33414fb0efcd283d1a813de2b576b0a2",
+        "generationRecordSha256": "e60f7afed9a7ab81c3176f2b328b5b14cfbaa3d87f52df89e7807af1cada9f50",
         "nativePixelHash": "ee9d653fc32eb15b6aacdbe312fb7df3618cdc04a0ae01e667a2fe8736718376",
         "phase": "recoil",
         "measurement": {
@@ -282,7 +282,7 @@
         "path": "animations/collectible-f01-minion-07/front3q/hurt/source/frame-03-v1.png",
         "sha256": "dcade05f581be38386c5457774116112150d9f92f59dec34845248679fde5133",
         "generationRecord": "animations/collectible-f01-minion-07/front3q/hurt/source/frame-03-v1.png.generation.json",
-        "generationRecordSha256": "33d5df5c5ca8783096f045231641dace65a85bfaffae320a41f02d74deecf19b",
+        "generationRecordSha256": "fa97831eee0fe5c5bf8c9c06c989ad923102747849c2b4d15745ed4a49125b9f",
         "nativePixelHash": "b62090b5898022101a37c9ce389b66e8e3aa435baa8dc561b06398a60b8d0427",
         "phase": "ease",
         "measurement": {
@@ -393,7 +393,7 @@
         "path": "animations/collectible-f01-minion-07/front3q/hurt/source/frame-04-v1.png",
         "sha256": "d0bf1cded636626f705465e8734ddacda1d8827e474f46bdfb22464d4a6bbb2e",
         "generationRecord": "animations/collectible-f01-minion-07/front3q/hurt/source/frame-04-v1.png.generation.json",
-        "generationRecordSha256": "be606a498d5dc8a69efde80892592bf04f294247fabf3a82e70e5b4b6dc122e8",
+        "generationRecordSha256": "e1da7326013fee999ec07c2db227eea81dd2fc854f57493aa39cf74554639f2b",
         "nativePixelHash": "cb10d2707ba99be213a5f7bebf90cc7a2be0d76a0b31a06c470a0175cd8ff6e3",
         "phase": "recover",
         "measurement": {
@@ -497,9 +497,9 @@
   "referenceListMarkdown": "records/continuation-20261127/shuangmeijianshi-hurt-reference-list.md",
   "actualModel": null,
   "actualQuality": null,
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted_2d_action_art_stage",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "warnings": [
     {
@@ -564,5 +564,22 @@
   "releaseBlockerCount": 0,
   "qaRecord": "qa/continuation-20261127/shuangmeijianshi-hurt-runtime-v2-candidate.json",
   "sharedRootRegistration": "records/continuation-20261127/shuangmeijianshi-registration-plan.json",
-  "sharedRootRegistrationSha256": "697edf6d78d33874024ddbfb4496f4b2123d17d2eaac7134bcfad92aa309f339"
+  "sharedRootRegistrationSha256": "697edf6d78d33874024ddbfb4496f4b2123d17d2eaac7134bcfad92aa309f339",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "7套全部通过",
+    "evidence": "records/user-reviews/20261204/anim-collectible-f01-minion-07-portrait-hurt.json",
+    "evidenceSha256": "eefc7d4955f620ad40c987abd9cc51fabfc1adb7a55a02a2319ce8cd13e526df",
+    "observedAt": "2026-12-04T05:25:55.589900+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-07/front3q/hurt/atlas.png",
+      "sha256": "ad91b0b13d0887ab137637518d9cc77ad641b6362916d160e61f743c4df96c33"
+    },
+    "reviewedSequenceSha256": "0819d25ccc3780db0607dd003f16e2031f92c246e29d6d0a73f885b9efc2583e",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "acceptanceScope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity",
+  "warningsRecordedBeforeUserApproval": true
 }

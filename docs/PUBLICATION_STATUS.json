@@ -4,7 +4,7 @@
   "repository": "https://github.com/luyuan-cpp/lingfu-duiyi-art-backup",
   "owner": "luyuan-cpp",
   "visibility": "private",
-  "branch": "migration/lingfu-art-20261203",
+  "branch": "migration/lingfu-art-20261204",
   "scope": "Full recoverable migration checkpoint including all current accepted, pending and unfinished artwork, exact input references, approvals, code/config/data and recovery instructions.",
   "gameArtComplete": false,
   "unityIntegrationComplete": false,
@@ -27,8 +27,8 @@
     "lastVerifiedCommit": "23a28e373d525870bc2a073d26b6caae26573eaa",
     "originalStatusArchive": "records/continuation-20261127/publication-status-before-private-migration-20261203.json"
   },
-  "handoff": "docs/PRIVATE-MIGRATION-20261203.md",
-  "productionSuspended": true,
+  "handoff": "docs/CONTINUATION-20261204.md",
+  "productionSuspended": false,
   "transport": "pinned_public_baseline_plus_private_frozen_overlay_and_latest_delta",
   "recoveryDependencies": {
     "publicBaselineRepository": "https://github.com/lhl-java/lingfu-duiyi-art",
@@ -36,5 +36,9 @@
     "privateFrozenOverlayCommit": "7a201dd1dd6bb4884f8ffdb358a4c8ed912809ee",
     "frozenProjectCommit": "df4aa7a9ae4252edb01666f34acde6a3747ab431",
     "latestOverlayRestoreScript": "restore-latest.py"
-  }
+  },
+  "deliveryResponsibility": "art_assets_exports_offline_QA_only",
+  "clientIntegrationResponsibility": "user_on_another_computer",
+  "clientIntegrationRequiredForThisWindowArtDelivery": false,
+  "scopeEvidence": "records/user-reviews/20261204/art-only-delivery-scope.json"
 }

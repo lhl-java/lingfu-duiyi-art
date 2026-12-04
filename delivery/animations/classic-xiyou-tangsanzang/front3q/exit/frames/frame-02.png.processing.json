@@ -7,7 +7,7 @@
       "path": "animations/classic-xiyou-tangsanzang/front3q/exit/source/frame-03-v1.png",
       "sha256": "d23c7521bf04eaba3c683ac5a9bbb5413fca6a8f289a80ac4f6d3dc20cc2abac",
       "generationRecord": "animations/classic-xiyou-tangsanzang/front3q/exit/source/frame-03-v1.png.generation.json",
-      "generationRecordSha256": "6707a45ea98c8d7fc36d410d5733c6167cc6063a72b5965e80b264aa4d30c571",
+      "generationRecordSha256": "ca445d8a15db61ecccdec090c6cccb146ad858e2e6f625ca2cc474f3fc833974",
       "nativePixelHash": "ee84e96ab487c7d64d903815bfef58f7dedfe021b650331b12d49db797d1b6a8",
       "phase": "acknowledge",
       "measurement": {
@@ -74,8 +74,8 @@
       "alphaCleanupChangedPixelCount": 21483
     }
   ],
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "actualModel": null,
   "actualQuality": null,
@@ -88,5 +88,21 @@
     45,
     45
   ],
-  "sourceScale": 1
+  "sourceScale": 1,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "7套全部通过",
+    "evidence": "records/user-reviews/20261204/anim-classic-xiyou-tangsanzang-portrait-exit.json",
+    "evidenceSha256": "2f0d2437863667ff44a0e8dbf15161e052646d43e569e4e1c4473a9e4d9f0fed",
+    "observedAt": "2026-12-04T05:25:55.589900+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-xiyou-tangsanzang/front3q/exit/atlas.png",
+      "sha256": "1b50f857a713512654d8b4628849843fdc651574fe32b8600f93d2621c2f672d"
+    },
+    "reviewedSequenceSha256": "23c8a3ce6437d5335f8197eee4391d98692e0e39d7e1aa4f7b62bbcf9d3b3bbf",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

@@ -58,7 +58,7 @@
         "path": "animations/collectible-f01-minion-03/front3q/idle/source/frame-01-v1.png",
         "sha256": "60792545e941b8462e5c293c10431bb54078acf75781c3e43a63bb3114384ecf",
         "generationRecord": "animations/collectible-f01-minion-03/front3q/idle/source/frame-01-v1.png.generation.json",
-        "generationRecordSha256": "8ac70362b838396914d01dc3d00709b6388f5170024754e7ec99af33bfca3f4a",
+        "generationRecordSha256": "6bd698936583c2466bacf672bafa433692a7c8e17fe75572bba496e46b859785",
         "nativeCanvas": [
           1254,
           1254
@@ -171,7 +171,7 @@
         "path": "animations/collectible-f01-minion-03/front3q/idle/source/frame-02-v1.png",
         "sha256": "05e617446c6add235f4ff6b86b8a7fe3d5a05e0cf5f04edce787ec7d94fe7efe",
         "generationRecord": "animations/collectible-f01-minion-03/front3q/idle/source/frame-02-v1.png.generation.json",
-        "generationRecordSha256": "9ba58e316696797b3d952ef42e36b4663d46da37f0740c724b70fdec7f9e6360",
+        "generationRecordSha256": "a47cdb296656fc9ac91fa53e78f244f0195a422466279a4d6f907103124c52e9",
         "nativeCanvas": [
           1254,
           1254
@@ -284,7 +284,7 @@
         "path": "animations/collectible-f01-minion-03/front3q/idle/source/frame-03-v1.png",
         "sha256": "a2aa3bcbd738e2946eeb164a156aa3eed9aba3228200083ee788e8d1cb5f443f",
         "generationRecord": "animations/collectible-f01-minion-03/front3q/idle/source/frame-03-v1.png.generation.json",
-        "generationRecordSha256": "985c3207a956e95bc74fc456e000b79343df691d09258e1abffb9ccbd4d300ad",
+        "generationRecordSha256": "8e6849ec6f4b4177ddabf71e27af859efae13a41aa49e20cb3d153e8c72d0d7b",
         "nativeCanvas": [
           1254,
           1254
@@ -397,7 +397,7 @@
         "path": "animations/collectible-f01-minion-03/front3q/idle/source/frame-04-v1.png",
         "sha256": "503590e136c82318e08927140515d8a5eca9f3b31b58cd09cadaa2863741c05b",
         "generationRecord": "animations/collectible-f01-minion-03/front3q/idle/source/frame-04-v1.png.generation.json",
-        "generationRecordSha256": "9afc973edee388dfeec14db8c1e8eec2d352a9e15ff58e189d31b7f970142183",
+        "generationRecordSha256": "1fc1d6e6468e665599993ba11f4f00a0ae3388ed70b5fdde5330dfd2795d0f41",
         "nativeCanvas": [
           1254,
           1254
@@ -504,9 +504,9 @@
   "referenceListMarkdown": "records/continuation-20261127/minion03-idle-reference-list.md",
   "actualModel": null,
   "actualQuality": null,
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted_2d_action_art_stage",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "warnings": [
     {
@@ -740,5 +740,22 @@
       ]
     }
   ],
-  "qaRecord": "qa/continuation-20261127/minion03-idle-candidate.json"
+  "qaRecord": "qa/continuation-20261127/minion03-idle-candidate.json",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "14套全部通过",
+    "evidence": "records/user-reviews/20261204/anim-collectible-f01-minion-03-portrait-idle.json",
+    "evidenceSha256": "943aeffff63e21757bf105dced779366098ab9714bfcb042d095cee80a8f3686",
+    "observedAt": "2026-12-04T05:52:06.386594+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-03/front3q/idle/atlas.png",
+      "sha256": "606402bad831fef1bb9b3c1bec8603bd9d66de48703a0e8944b85580c0a9d7e0"
+    },
+    "reviewedSequenceSha256": "fb7371d86af6fd81811868d67f68c41e57ffd6021556112e3c9e08269317e741",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "acceptanceScope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity",
+  "warningsRecordedBeforeUserApproval": true
 }

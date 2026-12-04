@@ -1,0 +1,54 @@
+{
+  "status": "actually_generated_and_captured",
+  "imagegenActuallyCalled": true,
+  "layer": "table",
+  "version": "v1",
+  "promptFile": "records/continuation-20261204/board02/table-v1-prompt.txt",
+  "promptSHA256": "f18ea93486073f095fbe476bfec641acb358be3800af22877c134c04126142ab",
+  "prompt": "Use case: stylized-concept; one isolated game-board TABLE LAYER for original Chinese Taoist chibi card game 灵符对弈, board02 桃溪渡 (Peach Creek Ferry).\nINPUTS: image1 is the exact existing 桃溪渡 background: peach blossoms, jade creek and ivory stone terrace in soft daylight. Image2 is the accepted same-project ivory-paper/jade/gold UI material reference. Image3 is the user's Daoist Q map drawing/color reference only. Preserve this rounded polished hand-painted fantasy language; do not copy their UI, text or scene layout.\nDRAW ONLY an independent broad pale warm-ivory limestone PLAYING SURFACE cutout. Quiet blush-ivory stone with extremely subtle large material texture; a restrained narrow peachwood/jade bevel immediately at the outer edge, tiny peach-bud or flowing-water carving only on that narrow edge. Match the original background terrace plane. The background already has an outside balustrade: DO NOT add a second large ornate golden frame, fence, building, scenery, water, plants, lanterns or props. This board is a NEW peach-creek tabletop, not a copy of the earlier courtyard board.\nFIXED GAME LAYOUT: landscape16:9 transparent canvas, prefer native1920x1080. In relative native image coordinates, surface footprint approximately x10%..90%, y15%..90%. Everything inside x12%..88%, y19%..87% is a continuous solid opaque quiet playable surface, with no ornaments, slots, symbols, petals, railings or holes. Gentle rounded rectangular silhouette, nearly top-down fixed elevated camera, not a receding perspective trapezoid. No legs, chairs or thick cast shadows.\nTECHNICAL: true RGBA TRANSPARENT background outside the tabletop silhouette. The tabletop interior must be opaque ivory stone; only outside is transparent. No colored background, no gray wash, no checkerboard, no mockup, no labels/text/numbers/cards/characters. Keep the whole isolated layer inside the canvas with clean alpha contours. Do not borrow the decorative frame/medallion from a different board. No bloom or haze outside the silhouette. Only this tabletop asset.",
+  "references": [
+    {
+      "path": "art/scenes/board-02-background-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-02-background-v1.png",
+      "sha256": "1a3d2d2a889183b0fa14197496e45d0753081df8f44f73fa9bf47c28a8792354",
+      "purpose": "Exact same-board peach-creek environment, light and ivory stone plane; candidate background retained without calling it accepted.",
+      "actuallyViewedBeforeCall": true,
+      "viewEvidence": "tools.view_image opened this exact image in this agent before preparation and generation"
+    },
+    {
+      "path": "delivery/ui/controls/panel_main.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\controls\\panel_main.png",
+      "sha256": "501f9d1720a7a1575b393a15f3aa52c7d8d7e03d1a3397574813e4b845b14456",
+      "purpose": "Accepted project paper/jade/warm-gold surface and soft rounded finish.",
+      "actuallyViewedBeforeCall": true,
+      "viewEvidence": "tools.view_image opened this exact image in this agent before preparation and generation"
+    },
+    {
+      "path": "references/art/continuation-20261127/world-map-style.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+      "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+      "purpose": "User-selected Daoist Q environment drawing, color and materials; no copying map labels or layout.",
+      "actuallyViewedBeforeCall": true,
+      "viewEvidence": "tools.view_image opened this exact image in this agent before preparation and generation"
+    }
+  ],
+  "transparent_background": true,
+  "actualModel": null,
+  "actualQuality": null,
+  "toolReceipt": "records/continuation-20261204/board02/table-v1-tool-receipt.json",
+  "sourceFile": "art/scenes/sources/board-02-table-v1-native.png",
+  "sourceSHA256": "b87dc98b7f238dd0e84d8d072b0dcff8548e3e7607731c08830f70d876563c4d",
+  "native": {
+    "size": [
+      1672,
+      941
+    ],
+    "mode": "RGBA",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "transparentPixels": 667363,
+    "actualNativeNoUpscale": true
+  }
+}

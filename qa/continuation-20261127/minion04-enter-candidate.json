@@ -5,7 +5,7 @@
   "actionId": "enter",
   "recordedAt": "2026-11-30T13:58:46.100672+00:00",
   "animation": "delivery/animations/collectible-f01-minion-04/front3q/enter/animation.json",
-  "animationSha256": "5410362048f8f0b891eae62c8f5bb6235e27afead8933de59756b03a4abc11d9",
+  "animationSha256": "f37db228b7ffe67feca8a159fe443404fa00abf23de27c50337e00103eb5abdd",
   "sourceCount": 6,
   "frameCount": 6,
   "durationsMs": [
@@ -24,9 +24,9 @@
     }
   ],
   "loop": false,
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "internalChecksOnly": true,
   "unityValidation": "not_started",
   "contactSheet": "delivery/animations/collectible-f01-minion-04/front3q/enter/previews/contact-light-dark.png",
@@ -803,7 +803,11 @@
       ]
     }
   ],
-  "visualReview": "Actually tools.view_image inspected accepted native/formal master, all-six native light/dark contact, native1:1 boot grid, and exported512/128 light/dark contacts. Original-speed user action review and Unity verification remain pending; no GUI/browser used.",
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "14套全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
   "sharedInventoryModified": false,
   "actionContractModified": false,
   "allGameArtComplete": false,
@@ -814,5 +818,22 @@
   ],
   "finalTechnicalVerification": "qa/continuation-20261127/minion04-enter-final-verification.json",
   "postPackageVisualObservation": "qa/continuation-20261127/minion04-enter-post-package-visual-observation.json",
-  "unityValidatedActions": 0
+  "unityValidatedActions": 0,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "14套全部通过",
+    "evidence": "records/user-reviews/20261204/anim-collectible-f01-minion-04-portrait-enter.json",
+    "evidenceSha256": "7c7412b74dc7c5aa9627b1722ee0d003ed5c3e53dc60bf9d48d84b2347374bc6",
+    "observedAt": "2026-12-04T05:52:06.386594+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-04/front3q/enter/atlas.png",
+      "sha256": "0b032cf241554a607454c96ed7e5b1419b1f35455f040e26702ddd1c4706e7f6"
+    },
+    "reviewedSequenceSha256": "014796f591f723a88972aad82b9e3f51beffd981ffe300150843620ca12c11bb",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": "Actually tools.view_image inspected accepted native/formal master, all-six native light/dark contact, native1:1 boot grid, and exported512/128 light/dark contacts. Original-speed user action review and Unity verification remain pending; no GUI/browser used.",
+  "warningsRecordedBeforeUserApproval": true
 }

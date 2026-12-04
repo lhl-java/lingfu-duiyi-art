@@ -20,9 +20,25 @@
       "sha256": "2e794f04ec08b9426da872b28788049bba957dbe6f02097eee59920aec213640"
     }
   ],
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "actualModel": null,
-  "actualQuality": null
+  "actualQuality": null,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "7套全部通过",
+    "evidence": "records/user-reviews/20261204/anim-collectible-f01-minion-07-portrait-idle.json",
+    "evidenceSha256": "ba210f35e358a5b541e015d88c94156955411f6580ed9c2d2e217337912f0a29",
+    "observedAt": "2026-12-04T05:25:55.589900+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-07/front3q/idle/atlas.png",
+      "sha256": "47a21c4a80e3a3fa1b69f3fadfb80d38be9117ed72a78157cbfb02984b583f75"
+    },
+    "reviewedSequenceSha256": "434f7f6e0b03f90237b40b0eed818b819bac452c16f46e68db0a625732528cd0",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

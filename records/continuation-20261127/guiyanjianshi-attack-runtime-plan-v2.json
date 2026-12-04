@@ -1,0 +1,149 @@
+{
+  "entityId": "collectible-f01-minion-06",
+  "entityName": "归雁剑士",
+  "actionId": "attack",
+  "contractActionId": "anim-collectible-f01-minion-06-portrait-attack",
+  "recordedAt": "2026-12-02T11:00:32.090522+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "art/characters/collectible-f01-minion-06-master-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-06-master-v1.png",
+    "sha256": "710c96123b95945cc0e5d789cfbebec249a8488033a2c834ad638bfed5585153"
+  },
+  "formalApprovedMaster": {
+    "path": "delivery/characters/collectible-f01-minion-06/master.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-f01-minion-06\\master.png",
+    "sha256": "734f616c6ad13db89c89c0daa80e98a00378df831db83cc0da9c6f7cc8afe4d5"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/guiyanjianshi-registration-plan.json",
+  "sharedRootRegistrationSha256": "c9a0916400a9fb7e7febb7069a48c71b2abbde9bf9d09b96f0024725eadabbdd",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    630.5,
+    1221
+  ],
+  "anchorTopLeft": [
+    675.5,
+    1266
+  ],
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "ready",
+      "durationMs": 100,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261204/guiyan-attack/native-frame-01-ready-v2.txt",
+      "promptSha256": "8036d4b0b9d6b77217d2ec01b5a570f88d5a80591ee60f2ea63421200d2afc40",
+      "source": "animations/collectible-f01-minion-06/front3q/attack/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261204/guiyan-attack/frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "windup",
+      "durationMs": 140,
+      "startMs": 100,
+      "prompt": "prompts/continuation-20261204/guiyan-attack/native-frame-02-windup-v2.txt",
+      "promptSha256": "87b535b3c790cbab01cecc19a4654309fb069cb643a06f834052ee643898f451",
+      "source": "animations/collectible-f01-minion-06/front3q/attack/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261204/guiyan-attack/frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "strike",
+      "durationMs": 70,
+      "startMs": 240,
+      "prompt": "prompts/continuation-20261204/guiyan-attack/native-frame-03-strike-v2.txt",
+      "promptSha256": "3937678414fcb2648125a0e93db00488b58163918b6e915f71071420bfbf9c2f",
+      "source": "animations/collectible-f01-minion-06/front3q/attack/source/frame-03-v1.png",
+      "referenceInputRecord": "records/continuation-20261204/guiyan-attack/frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "followthrough",
+      "durationMs": 90,
+      "startMs": 310,
+      "prompt": "prompts/continuation-20261204/guiyan-attack/native-frame-04-followthrough-v2.txt",
+      "promptSha256": "3055d5ec8a87c7f33b06cba9b8440429e579269dcd6d7407b075d4cd5d318ae4",
+      "source": "animations/collectible-f01-minion-06/front3q/attack/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261204/guiyan-attack/frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "retract",
+      "durationMs": 100,
+      "startMs": 400,
+      "prompt": "prompts/continuation-20261204/guiyan-attack/native-frame-05-retract-v2.txt",
+      "promptSha256": "5170e1e96a439cf3ef8c0e239689c12c257af2fdb1f0d5e3bd331aebca94d7f8",
+      "source": "animations/collectible-f01-minion-06/front3q/attack/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261204/guiyan-attack/frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "recover",
+      "durationMs": 140,
+      "startMs": 500,
+      "prompt": "prompts/continuation-20261204/guiyan-attack/native-frame-06-recover-v2.txt",
+      "promptSha256": "6e0667e12587c18a0abd3ad814146b27d6eb7158d3d2587a39b3138e05100bed",
+      "source": "animations/collectible-f01-minion-06/front3q/attack/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261204/guiyan-attack/frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    100,
+    140,
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 640,
+  "loop": false,
+  "events": [
+    {
+      "name": "hit",
+      "atMs": 240
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "statusAtPlanCreation": "prompt_plan_only_no_generation_or_runtime_package",
+  "generationCallsAtPlanCreation": 0,
+  "actualImageInputsAtPlanCreation": [],
+  "recommendedReferenceImages": [
+    {
+      "path": "art/characters/collectible-f01-minion-06-master-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-06-master-v1.png",
+      "sha256": "710c96123b95945cc0e5d789cfbebec249a8488033a2c834ad638bfed5585153",
+      "purpose": "PRIMARY approved identity, costume, weapon side and native registration."
+    },
+    {
+      "path": "animations/collectible-f01-minion-06/front3q/idle/source/frame-01-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-06\\front3q\\idle\\source\\frame-01-v1.png",
+      "sha256": "3b17874e9dd0f58fd5dfed856eee41be41f420a6545f8637f2d1477be683a8a1",
+      "purpose": "SECONDARY accepted idle native stance, scale, bag/bedroll and boot support."
+    }
+  ],
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "sourceCaptureBirthPlan": "records/continuation-20261127/guiyanjianshi-attack-native-plan.json",
+  "sourceCaptureBirthPlanSha256": "4c228eae1a0e6972095a50b3a720ef29a67651a8a3e5c96fd679a403d9cf887a",
+  "captureHelper": "scripts/capture_guiyan_dec4.py",
+  "runtimeCandidateOnly": true,
+  "planReason": "Refine phase-specific compact left-hand sword mechanics and own boot support; preserve frozen identity, original birth plan, duration/events and metadata root."
+}

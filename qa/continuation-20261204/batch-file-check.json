@@ -1,0 +1,392 @@
+{
+  "checkedAt": "2026-12-04T06:08:17.971680+00:00",
+  "batchRecord": "records/continuation-20261204/user-review-batch.json",
+  "scope": "Technical file/data consistency only; no GUI or user visual approval",
+  "candidateMastersChecked": [],
+  "uiStateFilesChecked": 18,
+  "mediaChecks": {
+    "actions": [
+      {
+        "id": "anim-collectible-f01-minion-06-portrait-attack",
+        "manifest": "delivery/animations/collectible-f01-minion-06/front3q/attack/animation.json",
+        "framesChecked": 6,
+        "canvas": [
+          1344,
+          1344
+        ],
+        "animationChecked": true,
+        "nativeSourcesChecked": 6,
+        "atlasSlicesChecked": true,
+        "gifTimingsChecked": 1,
+        "userVisualReviewStatus": "pending",
+        "scope": "File/timing consistency only; no real-speed visual acceptance"
+      },
+      {
+        "id": "anim-classic-xiyou-zhubajie-portrait-hurt",
+        "manifest": "delivery/animations/classic-xiyou-zhubajie/front3q/hurt/animation.json",
+        "framesChecked": 4,
+        "canvas": [
+          1344,
+          1344
+        ],
+        "animationChecked": true,
+        "nativeSourcesChecked": 4,
+        "atlasSlicesChecked": true,
+        "gifTimingsChecked": 1,
+        "userVisualReviewStatus": "pending",
+        "scope": "File/timing consistency only; no real-speed visual acceptance"
+      },
+      {
+        "id": "anim-classic-xiyou-zhubajie-portrait-idle",
+        "manifest": "delivery/animations/classic-xiyou-zhubajie/front3q/idle/animation.json",
+        "framesChecked": 4,
+        "canvas": [
+          1344,
+          1344
+        ],
+        "animationChecked": true,
+        "nativeSourcesChecked": 4,
+        "atlasSlicesChecked": true,
+        "gifTimingsChecked": 1,
+        "userVisualReviewStatus": "pending",
+        "scope": "File/timing consistency only; no real-speed visual acceptance"
+      }
+    ],
+    "fx": [],
+    "boards": [
+      {
+        "id": "board-01-background-v2",
+        "scope": "static_or_partial_media_only",
+        "animationChecked": false
+      },
+      {
+        "id": "board-01-table::default",
+        "scope": "static_or_partial_media_only",
+        "animationChecked": false
+      },
+      {
+        "id": "board-01-foreground::default",
+        "scope": "static_or_partial_media_only",
+        "animationChecked": false
+      },
+      {
+        "id": "board-01-props::default",
+        "scope": "static_or_partial_media_only",
+        "animationChecked": false
+      }
+    ],
+    "props": [
+      {
+        "id": "lesson-prop-01::available",
+        "scope": "static_or_partial_media_only",
+        "animationChecked": false
+      },
+      {
+        "id": "lesson-prop-01::selected",
+        "scope": "static_or_partial_media_only",
+        "animationChecked": false
+      },
+      {
+        "id": "lesson-prop-01::locked",
+        "scope": "static_or_partial_media_only",
+        "animationChecked": false
+      },
+      {
+        "id": "lesson-prop-01::completed",
+        "scope": "static_or_partial_media_only",
+        "animationChecked": false
+      },
+      {
+        "id": "lesson-prop-02::default",
+        "scope": "static_or_partial_media_only",
+        "animationChecked": false
+      },
+      {
+        "id": "lesson-prop-03::default",
+        "scope": "static_or_partial_media_only",
+        "animationChecked": false
+      },
+      {
+        "id": "lesson-prop-04::default",
+        "scope": "static_or_partial_media_only",
+        "animationChecked": false
+      },
+      {
+        "id": "lesson-prop-05::default",
+        "scope": "static_or_partial_media_only",
+        "animationChecked": false
+      },
+      {
+        "id": "lesson-prop-06::default",
+        "scope": "static_or_partial_media_only",
+        "animationChecked": false
+      }
+    ]
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "category": "boards",
+      "id": "board-01-background-v2",
+      "warning": "Native 1672x941 below required1920x1080"
+    },
+    {
+      "category": "boards",
+      "id": "board-01-background-v2",
+      "warning": "Other three board layers remain missing"
+    },
+    {
+      "category": "boards",
+      "id": "board-01-table::default",
+      "warning": {
+        "id": "native_canvas",
+        "status": "FAIL",
+        "value": [
+          1672,
+          941
+        ],
+        "threshold": [
+          1920,
+          1080
+        ],
+        "files": [
+          "art/scenes/sources/board-01-table-v1-native.png"
+        ]
+      }
+    },
+    {
+      "category": "boards",
+      "id": "board-01-table::default",
+      "warning": {
+        "id": "table_core_opaque",
+        "status": "WARN",
+        "value": {
+          "min": 252,
+          "median": 253.0,
+          "max": 254
+        },
+        "threshold": "all255 for fully opaque core",
+        "rectangle": [
+          350,
+          290,
+          1570,
+          800
+        ],
+        "files": [
+          "art/scenes/board-01-table-v1.png"
+        ]
+      }
+    },
+    {
+      "category": "boards",
+      "id": "board-01-table::default",
+      "warning": {
+        "id": "native_edge_color_fringe_review",
+        "status": "WARN",
+        "value": "Visible warm/yellow-green edge tint on dark preview; only alpha<=8 residue cleanup was applied. No color-key extraction or repaint.",
+        "threshold": "art review of light/dark edge quality",
+        "files": [
+          "art/scenes/board-01-table-v1.png"
+        ]
+      }
+    },
+    {
+      "category": "boards",
+      "id": "board-01-table::default",
+      "warning": {
+        "id": "client_slot_validation",
+        "status": "WARN",
+        "value": "not_started",
+        "threshold": "actual client two rows of seven, heroes, hand and relic/qi clearance validated",
+        "files": [
+          "art/scenes/board-01-table-v1.png"
+        ]
+      }
+    },
+    {
+      "category": "boards",
+      "id": "board-01-table::default",
+      "warning": {
+        "id": "color_encoding_and_actual_model_quality",
+        "status": "WARN",
+        "value": {
+          "colorEncodingVerified": false,
+          "actualModel": null,
+          "actualQuality": null
+        },
+        "threshold": "client color rendering verified; actual host model/quality not disclosed",
+        "files": [
+          "art/scenes/sources/board-01-table-v1-native.png"
+        ]
+      }
+    },
+    {
+      "category": "boards",
+      "id": "board-01-foreground::default",
+      "warning": "Native source remains1671x941, below the recorded1920x1080 source-canvas minimum."
+    },
+    {
+      "category": "boards",
+      "id": "board-01-foreground::default",
+      "warning": "Static foreground registration is not whole-board, background, style or Unity acceptance."
+    },
+    {
+      "category": "boards",
+      "id": "board-01-foreground::default",
+      "warning": "Original color fringes and alpha appearance remain for user review."
+    },
+    {
+      "category": "boards",
+      "id": "board-01-props::default",
+      "warning": {
+        "id": "native_canvas",
+        "status": "FAIL",
+        "value": [
+          1672,
+          941
+        ],
+        "threshold": [
+          1920,
+          1080
+        ],
+        "files": [
+          "art/scenes/sources/board-01-props-v1-native.png"
+        ]
+      }
+    },
+    {
+      "category": "boards",
+      "id": "board-01-props::default",
+      "warning": {
+        "id": "requested_viewport_gameplay_clearance",
+        "status": "WARN",
+        "value": 7870,
+        "threshold": 0,
+        "rectangle": [
+          230,
+          205,
+          1690,
+          940
+        ],
+        "note": "The smaller native source was padded, so its mapped guide differs from the originally requested full-viewport guide. Client slot validation is pending.",
+        "files": [
+          "art/scenes/board-01-props-v1.png"
+        ]
+      }
+    },
+    {
+      "category": "boards",
+      "id": "board-01-props::default",
+      "warning": {
+        "id": "props_requested_max_size",
+        "status": "WARN",
+        "value": [
+          {
+            "nativeBoundingBox": [
+              1527,
+              36,
+              1626,
+              232
+            ],
+            "pixels": 8010,
+            "widthFraction": 0.05921052631578947,
+            "heightFraction": 0.20828905419766205
+          },
+          {
+            "nativeBoundingBox": [
+              26,
+              52,
+              174,
+              185
+            ],
+            "pixels": 10972,
+            "widthFraction": 0.08851674641148326,
+            "heightFraction": 0.14133900106269925
+          }
+        ],
+        "threshold": "each bounding box width<9% and height<14% of native canvas",
+        "files": [
+          "art/scenes/sources/board-01-props-v1-native.png"
+        ]
+      }
+    },
+    {
+      "category": "boards",
+      "id": "board-01-props::default",
+      "warning": {
+        "id": "native_edge_color_fringe_review",
+        "status": "WARN",
+        "value": "Visible warm/yellow-green edge tint on dark preview; only alpha<=8 residue cleanup was applied. No color-key extraction or repaint.",
+        "threshold": "art review of light/dark edge quality",
+        "files": [
+          "art/scenes/board-01-props-v1.png"
+        ]
+      }
+    },
+    {
+      "category": "boards",
+      "id": "board-01-props::default",
+      "warning": {
+        "id": "client_slot_validation",
+        "status": "WARN",
+        "value": "not_started",
+        "threshold": "actual client two rows of seven, heroes, hand and relic/qi clearance validated",
+        "files": [
+          "art/scenes/board-01-props-v1.png"
+        ]
+      }
+    },
+    {
+      "category": "boards",
+      "id": "board-01-props::default",
+      "warning": {
+        "id": "color_encoding_and_actual_model_quality",
+        "status": "WARN",
+        "value": {
+          "colorEncodingVerified": false,
+          "actualModel": null,
+          "actualQuality": null
+        },
+        "threshold": "client color rendering verified; actual host model/quality not disclosed",
+        "files": [
+          "art/scenes/sources/board-01-props-v1-native.png"
+        ]
+      }
+    }
+  ],
+  "historicalAcceptedVariantIdsPreserved": 657,
+  "newlyUserApprovedVariantIds": [],
+  "totalAcceptedVariants": 657,
+  "actionContractCount": 456,
+  "authorizedAppendedActionIds": [],
+  "actionCompletionPropertiesUnchanged": false,
+  "historicalAcceptedActionCompletionPreserved": true,
+  "newlyHumanApprovedActions": [
+    "anim-collectible-f01-minion-01-portrait-exit",
+    "anim-collectible-f01-minion-03-portrait-idle",
+    "anim-collectible-f01-minion-03-portrait-enter",
+    "anim-collectible-f01-minion-03-portrait-attack",
+    "anim-collectible-f01-minion-03-portrait-hurt",
+    "anim-collectible-f01-minion-03-portrait-exit",
+    "anim-collectible-f01-minion-04-portrait-idle",
+    "anim-collectible-f01-minion-04-portrait-enter",
+    "anim-collectible-f01-minion-04-portrait-attack",
+    "anim-collectible-f01-minion-04-portrait-hurt",
+    "anim-collectible-f01-minion-04-portrait-exit",
+    "anim-collectible-f01-minion-05-portrait-enter",
+    "anim-collectible-f01-minion-05-portrait-attack",
+    "anim-collectible-f01-minion-05-portrait-exit",
+    "anim-collectible-f01-minion-06-portrait-enter",
+    "anim-collectible-f01-minion-07-portrait-idle",
+    "anim-collectible-f01-minion-07-portrait-enter",
+    "anim-collectible-f01-minion-07-portrait-hurt",
+    "anim-classic-shuihu-wusong-portrait-attack",
+    "anim-classic-shuihu-wusong-portrait-exit",
+    "anim-classic-shuihu-luzhishen-portrait-enter",
+    "anim-classic-xiyou-tangsanzang-portrait-attack",
+    "anim-classic-xiyou-tangsanzang-portrait-exit"
+  ],
+  "computerUseUsed": false,
+  "userVisualReviewStatus": "pending",
+  "allGameArtComplete": false
+}

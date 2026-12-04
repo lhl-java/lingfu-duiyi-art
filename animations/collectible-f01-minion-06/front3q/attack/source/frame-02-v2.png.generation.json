@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "entityId": "collectible-f01-minion-06",
+  "entityName": "归雁剑士",
+  "actionId": "attack",
+  "frame": 2,
+  "phase": "windup",
+  "file": "animations/collectible-f01-minion-06/front3q/attack/source/frame-02-v2.png",
+  "sha256": "e72a0ccecfb26515f8d83650f081367c91bdc483f92e29938396763e2b94f6cf",
+  "generatedAt": "2026-12-04T05:43:03.346354+00:00",
+  "timeEvidence": "Copied from exact returned native file in the same functions.exec as built-in return; service time undisclosed.",
+  "sourceCopySameExec": true,
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "prompt": "prompts/continuation-20261204/guiyan-attack/native-frame-02-windup-alpha-v3.txt",
+  "promptSha256": "25dd9a5e386cab19579eebd0642e65967c24c6e8b97ab96e86b914a448a84d8a",
+  "actualPrompt": "Use case: background-extraction / precise-object-edit\nImage1 PRIMARY is the approved Guiyan swordsman master. Image2 EDIT TARGET is the actual newly drawn attack WINDUP frame02. Keep Image2 exact character framing, native1254x1254 size, face, brown ponytail, scarf ribbons, travel bag/bedroll, right hand on strap, LEFT hand holding the one sword hilt with a SHORT silver blade section just drawn from its one LEFT-hip scabbard, and both boot positions. Make a true transparent-background re-render of this same complete windup pose.\nRemove ONLY the accidental gray semi-transparent cloud/wash outside the character silhouette around hair, ribbons, shoulders, bag, sides and legs. Exterior background and gaps between flowing ribbons must have genuinely transparent alpha0; no gray/white/black fill, gradient, glow, colored edge cloud or checkerboard. Preserve all real hair/ribbon/tassel contours, original native support and DaoistQ soft hand-painted texture. No crop, scale, translation, rotation, warp, mirrored geometry, omitted props, duplicate sword or altered pose. Point of sword stays partly sheathed as in Image2. Exact1254 squareRGBA, no floor/shadow/scene/FX/text/watermark. This is a real targeted second-success redraw, not procedural masking. Actual model/quality undisclosed null.\n",
+  "submittedParameters": {
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-06-master-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-06\\front3q\\attack\\source\\frame-02-v1.png"
+    ]
+  },
+  "references": [
+    {
+      "path": "art/characters/collectible-f01-minion-06-master-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-06-master-v1.png",
+      "sha256": "710c96123b95945cc0e5d789cfbebec249a8488033a2c834ad638bfed5585153",
+      "role": "PRIMARY approved same-character DaoistQ identity, costume, anatomical hand and weapon sides, native scale, camera and two-boot support.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-04T05:39:21.188076+00:00",
+      "viewTool": "tools.view_image",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "sourceApproval": "approved_master_identity"
+    },
+    {
+      "path": "animations/collectible-f01-minion-06/front3q/attack/source/frame-02-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-06\\front3q\\attack\\source\\frame-02-v1.png",
+      "sha256": "5d24ce7750d6e14e0b3597160956bb5f037c7040ace72d58395b94ddaf0d872e",
+      "role": "SECONDARY actual windup edit target: preserve exact pose, short partially drawn blade, bag/boots and character; remove only accidental exterior gray alpha wash.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-04T05:39:21.189607+00:00",
+      "viewTool": "tools.view_image",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "sourceApproval": "actual_edit_target_not_accepted"
+    }
+  ],
+  "referenceInputRecord": "records/continuation-20261204/guiyan-attack/frame-02-v2-reference-inputs.json",
+  "generationPlan": "records/continuation-20261127/guiyanjianshi-attack-runtime-plan-v3.json",
+  "generationPlanSha256": "f70e1770b5485a16eff39eb767f437684a261a6892082fc9f3d26a249a85d62a",
+  "evidence": {
+    "receipt": "records/continuation-20261204/guiyan-attack/frame-02-v2-imagegen-receipt.json",
+    "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a23f7a-2771-76f1-8a32-2ef40424a8ae\\exec-939dcc1b-55a2-4c19-9b8f-d7f45be75488.png",
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a23f7a-2771-76f1-8a32-2ef40424a8ae as C:\\Users\\luyua\\.codex\\generated_images\\01a23f7a-2771-76f1-8a32-2ef40424a8ae\\exec-939dcc1b-55a2-4c19-9b8f-d7f45be75488.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "toolReturnKeys": [
+      "image_url",
+      "output_hint"
+    ],
+    "pngMetadataKeys": []
+  },
+  "nativeCanvas": [
+    1254,
+    1254
+  ],
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "format": "PNG",
+  "outputKind": "direct_ai_drawn_original_keyframe",
+  "operation": "byte_identical_copy_of_native_returned_image",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

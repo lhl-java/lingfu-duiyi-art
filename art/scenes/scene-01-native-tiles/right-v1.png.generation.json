@@ -1,0 +1,67 @@
+{
+  "schema": "lingfu-duiyi.scene-native-call.v1",
+  "preparedAt": "2026-12-04T05:33:28.404177+00:00",
+  "assetId": "scene-01",
+  "part": "right-v1",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "status": "genuine_native_candidate_pending_assembly_and_user_review",
+  "imagegenActuallyCalled": true,
+  "outputProjectPath": "art/scenes/scene-01-native-tiles/right-v1.png",
+  "prompt": "prompts/continuation-20261204/scene01-native-tiles/right-v1.txt",
+  "promptSHA256": "dfbf07d6c0fe95e1610f95504f47a89d40c45034ad5b853f665f726a607ed16f",
+  "references": [
+    {
+      "path": "art/scenes/scene-01-native-tiles/left-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\scene-01-native-tiles\\left-v1.png",
+      "sha256": "d3caa1d9eb1b1e3ec9fa6805ce0a7c2d4f95fa2e57757c500864343006555300",
+      "purpose": "实际左原画：同场景云海高度/颜色/光照及原生重叠区衔接；候选非已验收",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true
+    },
+    {
+      "path": "references/art/continuation-20261127/world-map-style.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+      "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+      "purpose": "道家Q版地图画法及青玉/暖象牙/金色环境风格，禁止复制文字和UI",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true
+    }
+  ],
+  "submittedParameters": {
+    "prompt": "Use case: stylized-concept. Paint one genuine opaque native 1254x1254 square environment image: the RIGHT continuation tile of the Daoist Q-version login fairy-mountain pavilion backdrop. Image 1 is the actual LEFT source: use its pale mint/cream sky gradients, gentle honey dawn, creamy cloud depth, miniature painted jade-and-gold material language and cloud height as exact continuity guidance. Image 2 is the user-selected world-map STYLE only, no geography, labels or UI.\nContinue the EMPTY CLOUD AND SKY region at Image 1's right side; do not repeat its pavilion, golden tree or red lanterns. Upper half quiet pale sage/mint sky lit softly from upper left, lower half warm ivory/pale-peach layered clouds. Keep the whole LEFT TWO THIRDS and central area low-contrast diffuse mist, without hard cloud boundaries, architecture, circles or straight horizon. Near the OUTER RIGHT edge only, x1000..1210,y650..1020, paint a tiny distant rounded jade mountain shoulder and one very small golden-leaf tree, softened by cloud. Its scale is clearly far behind the pavilion, not another foreground island. No building or pavilion anywhere in this right tile. Crisp yet soft polished Daoist Q hand-painted game environment, spacious layout for login controls.\nThis source will be cropped y87..1167 at exactly 1:1 and placed at canvas x666 in a 1920x1080 composition with Image 1; the real-source overlap lies x0..588 in this tile. Fill that overlap with similar uninterrupted soft haze, matching Image1's x666..1254, especially its smooth sky colors and cloud heights. Do not include Image1 as a separate inset or redraw the whole panorama. Square1254x1254 full-bleed native painting, opaque PNG; no enlargement, padding, frames, transparency, grids, typography, signatures, watermarks, cards, people, packs, map paths or UI. Never use Three Kingdoms 11 material.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\scenes\\scene-01-native-tiles\\left-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png"
+    ],
+    "transparent_background": false
+  },
+  "requestedNativeSize": [
+    1254,
+    1254
+  ],
+  "targetAssembly": [
+    1920,
+    1080
+  ],
+  "nativeSourceScale": 1,
+  "single1920NativeImage": false,
+  "userReviewConfirmed": false,
+  "generatedAt": "2026-12-04T05:36:25.727249+00:00",
+  "actualModel": null,
+  "actualQuality": null,
+  "returnedNativePath": "C:\\Users\\luyua\\.codex\\generated_images\\01a1ce02-2be3-75b3-8d63-064587a3876d\\exec-10abc5c4-f589-4705-8147-0dcf6dd3319c.png",
+  "nativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "alphaExtrema": null,
+  "file": "art/scenes/scene-01-native-tiles/right-v1.png",
+  "sha256": "dd67fa02e098d822cf759eed96d5a0fd4f061f4a0dd41764da2698e68bc6dd43",
+  "receipt": "records/continuation-20261204/scene01-native-tiles/right-v1-tool-receipt.json",
+  "sourceByteCopy": true,
+  "sourcePixelsResized": false,
+  "unityValidation": "not_started",
+  "promptSha256": "dfbf07d6c0fe95e1610f95504f47a89d40c45034ad5b853f665f726a607ed16f"
+}

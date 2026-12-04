@@ -79,8 +79,8 @@
   "format": "PNG",
   "outputKind": "direct_ai_drawn_original_keyframe",
   "operation": "byte_identical_copy_of_native_returned_image",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "editTarget": {
     "path": "animations/collectible-f01-minion-06/front3q/enter/source/frame-01-v1.png",
@@ -95,5 +95,22 @@
       1254,
       1254
     ]
-  }
+  },
+  "acceptance": "source_frame_for_user_accepted_2D_action_art",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "7套全部通过",
+    "evidence": "records/user-reviews/20261204/anim-collectible-f01-minion-06-portrait-enter.json",
+    "evidenceSha256": "143ec15e8d37ad142360df0fb6c1354d2d178850507628a914c7f9402519e896",
+    "observedAt": "2026-12-04T05:25:55.589900+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-06/front3q/enter/atlas.png",
+      "sha256": "2b9d3946ac4299dd55320fcb1c70971eded44bb92b76d7b83064854fcfe03f69"
+    },
+    "reviewedSequenceSha256": "497c2af9c09318bc6f7420a92d63e01d0c9af17cbb449d06db589dce1ced9ac4",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

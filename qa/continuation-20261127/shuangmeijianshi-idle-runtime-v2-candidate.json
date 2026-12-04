@@ -3,7 +3,7 @@
   "actionId": "idle",
   "recordedAt": "2026-12-03T09:58:28.229548+00:00",
   "animation": "delivery/animations/collectible-f01-minion-07/front3q/idle/animation.json",
-  "animationSha256": "b8bc8fbd1afcff9332682b4d8da2632753ce50850ee5467f5f877ef147d6d398",
+  "animationSha256": "67da191ea14c579bbdc01f751abe43f6b49e9a6e88a599e13c0b4cdbb76fa620",
   "sourceCount": 4,
   "frameCount": 4,
   "durationsMs": [
@@ -14,9 +14,9 @@
   ],
   "totalDurationMs": 1600,
   "events": [],
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "releaseReady": false,
   "releaseBlockerCount": 0,
@@ -147,5 +147,27 @@
   },
   "sharedInventoryModified": false,
   "actionContractModified": false,
-  "allGameArtComplete": false
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "7套全部通过",
+    "evidence": "records/user-reviews/20261204/anim-collectible-f01-minion-07-portrait-idle.json",
+    "evidenceSha256": "ba210f35e358a5b541e015d88c94156955411f6580ed9c2d2e217337912f0a29",
+    "observedAt": "2026-12-04T05:25:55.589900+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-07/front3q/idle/atlas.png",
+      "sha256": "47a21c4a80e3a3fa1b69f3fadfb80d38be9117ed72a78157cbfb02984b583f75"
+    },
+    "reviewedSequenceSha256": "434f7f6e0b03f90237b40b0eed818b819bac452c16f46e68db0a625732528cd0",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": null,
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "7套全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "warningsRecordedBeforeUserApproval": true
 }

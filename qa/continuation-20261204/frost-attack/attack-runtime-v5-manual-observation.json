@@ -1,0 +1,127 @@
+{
+  "entityId": "collectible-f01-minion-07",
+  "entityName": "霜眉剑师",
+  "actionId": "attack",
+  "recordedAt": "2026-12-04T06:09:33.199216+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261204/frost-attack/attack-runtime-v5-native-contact.png",
+    "qa/continuation-20261204/frost-attack/attack-runtime-v5-native-foot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    677.5,
+    1225
+  ],
+  "anchorTopLeft": [
+    722.5,
+    1270
+  ],
+  "originalSpeedPlaybackActuallyViewed": false,
+  "sourceTransformsApplied": false,
+  "observations": [
+    "One complete sheathed black-gold sword is controlled by both hands throughout the six distinct ready/windup/strike/followthrough/retract/recover poses. No blade or second weapon.",
+    "Frames2/3 selected genuine boot-grounding edits v2; frame4 v2 rejected for broad background wash and top-edge contact, clean original frame4 v1 retained.",
+    "Both shoes retain complete natural forms and soles; middle attack poses still have lateral stance/support changes compared with ready/recover. No per-frame pixel alignment was applied."
+  ],
+  "supplementalBootOnlyObservations": [
+    {
+      "frame": 1,
+      "bootOnlyObservationROI": [
+        470,
+        1100,
+        650,
+        1250
+      ],
+      "soleBottomYExclusive": 1214,
+      "bottom7pxSupportXProxy": 514.5
+    },
+    {
+      "frame": 2,
+      "bootOnlyObservationROI": [
+        410,
+        1100,
+        650,
+        1250
+      ],
+      "soleBottomYExclusive": 1212,
+      "bottom7pxSupportXProxy": 492.5
+    },
+    {
+      "frame": 3,
+      "bootOnlyObservationROI": [
+        400,
+        1100,
+        650,
+        1250
+      ],
+      "soleBottomYExclusive": 1207,
+      "bottom7pxSupportXProxy": 481.5
+    },
+    {
+      "frame": 4,
+      "bootOnlyObservationROI": [
+        400,
+        1100,
+        650,
+        1250
+      ],
+      "soleBottomYExclusive": 1221,
+      "bottom7pxSupportXProxy": 486.0
+    },
+    {
+      "frame": 5,
+      "bootOnlyObservationROI": [
+        440,
+        1155,
+        650,
+        1250
+      ],
+      "soleBottomYExclusive": 1216,
+      "bottom7pxSupportXProxy": 501.5
+    },
+    {
+      "frame": 6,
+      "bootOnlyObservationROI": [
+        515,
+        1100,
+        650,
+        1250
+      ],
+      "soleBottomYExclusive": 1213,
+      "bottom7pxSupportXProxy": 542.5
+    }
+  ],
+  "supplementalBootRange": {
+    "xRange": 61.0,
+    "yRange": 14
+  },
+  "supplementalMeasurementCaveat": "Frozen shared actor root/ROI is unchanged. Expanded left-boot observation ROIs in middle poses exclude the relocated sheathed sword and expose residual lateral support variation; these are measurements only, never a transform.",
+  "warnings": [
+    {
+      "id": "residual_native_attack_stance_variation",
+      "severity": "review_required",
+      "frames": [
+        2,
+        3,
+        4
+      ],
+      "note": "After actual boot-grounding redraws, attack middle poses still have a wider stance/support shift. Expanded boot-only support observation range is {'xRange': 61.0, 'yRange': 14}. Judge grounded feel and recovery at original speed. Source artwork retained, no sole snapping."
+    },
+    {
+      "id": "sword_arc_and_foreshortening_continuity",
+      "severity": "review_required",
+      "frames": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "note": "The single closed scabbard moves from backward load to forward-down teaching tap and back; apparent length and ornament/tassel folds vary with the drawn angle. Check the 140→70→90→100ms attack/recovery rhythm at original speed."
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false
+}

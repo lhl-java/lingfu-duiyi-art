@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "entityId": "collectible-f01-minion-06",
+  "entityName": "归雁剑士",
+  "actionId": "exit",
+  "frame": 3,
+  "phase": "acknowledge",
+  "file": "animations/collectible-f01-minion-06/front3q/exit/source/frame-03-v1.png",
+  "sha256": "b0e222153588592b958ccb3a3fec055a3ae9e6976b3e5666e98e37aad051cb14",
+  "generatedAt": "2026-12-04T06:10:41.936750+00:00",
+  "timeEvidence": "Copied from exact returned native file in the same functions.exec as built-in return; service time undisclosed.",
+  "sourceCopySameExec": true,
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "prompt": "prompts/continuation-20261204/guiyan-exit/native-frame-03-acknowledge-v2.txt",
+  "promptSha256": "178cd430a6991eda8aedfad0ff0b32685633d0124b6ac9da520f66aa44673f11",
+  "actualPrompt": "Use case: identity-preserve\nAsset: ONE newly AI-drawn complete transparent1254x1254 RGBA DaoistQ Guiyan travelling swordsman exit frame3/6, phase acknowledge, duration80ms, start160ms.\nActual Image1 PRIMARY approved same-character master: lock youthful male identity, chestnut tousled high ponytail, jade/gold hair tie and pale-teal flowing ribbons, brown eyes, face, proportion, camera, robe/materials, one ivory cloud travel bag plus one blue-grey bedroll, two boots and single left-hip sword. Actual Image2 accepted same-character IDLE frame01: secondary native scale, boot stance, bag-strap side and same costume continuity. Preserve Image1 front3q camera and full-body size; do not copy a previous pose as the requested frame.\nEXACT CURRENT PHASE TO DRAW: ACKNOWLEDGE: tiny face/neck-only nod with gently lowered eyelids, EMPTY LEFT hand loosely gathered near waist. Whole body, head height and both boots stay at the same registration. RIGHT retains bag strap and sword remains fully sheathed.\nKeep the two original boots essentially at the same native positions and angles as Image1/Image2: viewer-left boot span aboutx408..532 and sole bottom aroundy1221; viewer-right span aboutx675..849 and sole bottom aroundy1202. Native foot-only ROI left[390,1060,550,1250], right[640,1060,870,1250]. The body stays upright, neither squatting nor stepping; knees and soles do not move for this compact arm action. Root[630.5,1221]→padded[675.5,1266] is metadata only, not permission for procedural shifts or deformations.\nRIGHT hand means anatomical right / viewer-left, holds ONE bag strap at chest throughout. LEFT hand means anatomical left / viewer-right, operates the one existing sword for attack or remains empty for farewell. One ivory/gold cloud bag with red tassel and ONE blue-grey bedroll across upper back stay complete. Sword at anatomical LEFT hip/viewer-right: single straight silver blade inside a gold/brown scabbard, gold/brown hilt, jade bead/red tassel. During drawing, one empty attached scabbard plus ONE sword in LEFT hand; never duplicate hilt, second sword, bird pet, bag, bedroll, fingers or limbs. Pale-aqua cloud scarf, green/gold short robe, ivory cloud sleeves/trousers, jade/gold boots; soft hand-painted ivory/jade/gold/wood/silk DaoistQ finish.\nNative1254square true transparent alpha, complete hair/ribbon/tassel/bag/sword/boot tips inside, preferably24px outer margin. Keep existing scale; no enlarged sweep or shrink-to-fit. No floor, shadow disc, scenery, trails/FX, text, watermark, checkerboard, grid or atlas. No Three Kingdoms11 material. One real new drawing only, never procedural translation/scale/rotate/mirror/warp/sole snapping or copied/reversed frames. Uniform45transparent padding later is technical only. Actual model/quality undisclosed null.\n",
+  "submittedParameters": {
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-06-master-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-06\\front3q\\idle\\source\\frame-01-v1.png"
+    ]
+  },
+  "references": [
+    {
+      "path": "art/characters/collectible-f01-minion-06-master-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-06-master-v1.png",
+      "sha256": "710c96123b95945cc0e5d789cfbebec249a8488033a2c834ad638bfed5585153",
+      "role": "PRIMARY approved same-character DaoistQ identity, costume, anatomical hand and weapon sides, native scale, camera and two-boot support.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-04T06:08:52.348298+00:00",
+      "viewTool": "tools.view_image",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "sourceApproval": "approved_master_identity"
+    },
+    {
+      "path": "animations/collectible-f01-minion-06/front3q/idle/source/frame-01-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-06\\front3q\\idle\\source\\frame-01-v1.png",
+      "sha256": "3b17874e9dd0f58fd5dfed856eee41be41f420a6545f8637f2d1477be683a8a1",
+      "role": "SECONDARY accepted same-character idle frame01 native stance, body scale, boots, one travel-bag/bedroll and right-hand strap continuity.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-04T06:08:52.349729+00:00",
+      "viewTool": "tools.view_image",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "sourceApproval": "accepted_idle_sequence_source"
+    }
+  ],
+  "referenceInputRecord": "records/continuation-20261204/guiyan-exit/frame-03-reference-inputs.json",
+  "generationPlan": "records/continuation-20261127/guiyanjianshi-exit-runtime-plan-v2.json",
+  "generationPlanSha256": "48c5768a2f7d685fca7bfc3095c84b17e7eed4b2d732e4df4434124856be93c4",
+  "evidence": {
+    "receipt": "records/continuation-20261204/guiyan-exit/frame-03-imagegen-receipt.json",
+    "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a23f7a-2771-76f1-8a32-2ef40424a8ae\\exec-240de621-7cc4-4fd6-bcba-8721903544ec.png",
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a23f7a-2771-76f1-8a32-2ef40424a8ae as C:\\Users\\luyua\\.codex\\generated_images\\01a23f7a-2771-76f1-8a32-2ef40424a8ae\\exec-240de621-7cc4-4fd6-bcba-8721903544ec.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "toolReturnKeys": [
+      "image_url",
+      "output_hint"
+    ],
+    "pngMetadataKeys": []
+  },
+  "nativeCanvas": [
+    1254,
+    1254
+  ],
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "format": "PNG",
+  "outputKind": "direct_ai_drawn_original_keyframe",
+  "operation": "byte_identical_copy_of_native_returned_image",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started"
+}

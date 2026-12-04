@@ -1,0 +1,46 @@
+{
+  "status": "actually_generated_and_captured",
+  "imagegenActuallyCalled": true,
+  "layer": "props",
+  "version": "v1",
+  "promptFile": "records/continuation-20261204/board02/props-v1-prompt.txt",
+  "promptSHA256": "d1a625405e3042bd846d76c56b12e79c9adbf7764f6bb29adc836cdc3ddc4900",
+  "prompt": "Use case: stylized-concept. ONE transparent PROPS LAYER for 桃溪渡, an original Daoist chibi card-game peach-creek ferry board.\nImage1 is the exact existing 桃溪渡 background: match the clear-day jade creek, ivory limestone, peach blossoms and softly shaded miniature scene. Image2 is the accepted project ivory/jade/gold material reference. Render friendly round hand-painted Daoist fantasy props with crisp painted edges, subdued gold, soft volume; not realistic photography or plastic.\nLandscape16:9 RGBA transparent canvas, prefer native1920x1080. Draw exactly TWO SMALL separated reusable decorative props at the upper OUTER corners only. Upper-left: a short rounded peachwood mooring post, one neatly looped tan rope coil and a tiny jade gourd charm tied with a blush-red cord; a compact single group. Upper-right: one small pale-jade folded paper boat on a modest peachwood display rest, with a restrained warm-gold fold edge, no inscription. Boat is a tiny magical ferry ornament, not a large ship. Distinct designs from the courtyard censer/bell; no censer, no bell, no big lamp.\nPlacement: left group within x1%..10%, y3%..20%; right group within x90%..99%, y3%..20%. Neither group larger than10% canvas width or18% canvas height. Leave all tips intact and fully inside canvas. Entire central x12%..88% area stays fully transparent; all areas besides these2 tiny props are fully transparent.\nNo base floor/grass/water/background, no tabletop, frame, railing, foreground branch, building, bridge, character, card, UI or text. No broad shadow, cloudy wash, glow, checkerboard, solid colored backdrop or edge-filling scenery. Real transparent alpha around each small object group.",
+  "references": [
+    {
+      "path": "art/scenes/board-02-background-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-02-background-v1.png",
+      "sha256": "1a3d2d2a889183b0fa14197496e45d0753081df8f44f73fa9bf47c28a8792354",
+      "purpose": "Exact same-board peach-creek setting, daylight and original miniature environment scale; no copied background content.",
+      "actuallyViewedBeforeCall": true,
+      "viewEvidence": "tools.view_image opened the exact path in this agent immediately before this preparation/call."
+    },
+    {
+      "path": "delivery/ui/controls/panel_main.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\controls\\panel_main.png",
+      "sha256": "501f9d1720a7a1575b393a15f3aa52c7d8d7e03d1a3397574813e4b845b14456",
+      "purpose": "Accepted Daoist Q ivory/jade/gold material finish; no copied panel silhouette or text.",
+      "actuallyViewedBeforeCall": true,
+      "viewEvidence": "tools.view_image opened the exact path in this agent immediately before this preparation/call."
+    }
+  ],
+  "transparent_background": true,
+  "actualModel": null,
+  "actualQuality": null,
+  "toolReceipt": "records/continuation-20261204/board02/props-v1-tool-receipt.json",
+  "sourceFile": "art/scenes/sources/board-02-props-v1-native.png",
+  "sourceSHA256": "af49d21143b38eb19ce35ab90c38fce5a48e574d6b98a6d06b6c14f6def41860",
+  "native": {
+    "size": [
+      1672,
+      941
+    ],
+    "mode": "RGBA",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "transparentPixels": 1520437,
+    "actualNativeNoUpscale": true
+  }
+}

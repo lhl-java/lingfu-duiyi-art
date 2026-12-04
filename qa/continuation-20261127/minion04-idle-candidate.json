@@ -5,7 +5,7 @@
   "actionId": "idle",
   "recordedAt": "2026-11-30T13:16:36.337523+00:00",
   "animation": "delivery/animations/collectible-f01-minion-04/front3q/idle/animation.json",
-  "animationSha256": "e983fa102858849478cde5438bc24039c152a2436ab7d6a43a9d2eda7a5358ae",
+  "animationSha256": "28b4aa3d96ff82b9aefbda5234de045a59380d5f6a79b5f86decdd0778a2a262",
   "sourceCount": 4,
   "frameCount": 4,
   "durationsMs": [
@@ -17,9 +17,9 @@
   "totalDurationMs": 1600,
   "events": [],
   "loop": true,
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "internalChecksOnly": true,
   "unityValidation": "not_started",
   "contactSheet": "delivery/animations/collectible-f01-minion-04/front3q/idle/previews/contact-light-dark.png",
@@ -518,7 +518,11 @@
       ]
     }
   ],
-  "visualReview": "Static native contact and boot grid actually inspected. User whole-action original-speed approval pending; no GUI/browser or Unity verification performed.",
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "14套全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
   "sharedInventoryModified": false,
   "actionContractModified": false,
   "allGameArtComplete": false,
@@ -526,5 +530,22 @@
     "User complete-action original-speed approval",
     "Possible true AI pose corrections after review",
     "Unity import/runtime verification"
-  ]
+  ],
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "14套全部通过",
+    "evidence": "records/user-reviews/20261204/anim-collectible-f01-minion-04-portrait-idle.json",
+    "evidenceSha256": "e8740dbdd7e8f3aa205b9f213b50f84fa2c4c0073802048335121d165a3130d5",
+    "observedAt": "2026-12-04T05:52:06.386594+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-04/front3q/idle/atlas.png",
+      "sha256": "2ef9341d4ebc08c94b018069067324a167f2c3a2d7ec2b1cbd177c64cf6125a0"
+    },
+    "reviewedSequenceSha256": "41b3e9978b4a8291729412363169bedd22d637ce9a16fa3de04e6a20a2cbe327",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": "Static native contact and boot grid actually inspected. User whole-action original-speed approval pending; no GUI/browser or Unity verification performed.",
+  "warningsRecordedBeforeUserApproval": true
 }

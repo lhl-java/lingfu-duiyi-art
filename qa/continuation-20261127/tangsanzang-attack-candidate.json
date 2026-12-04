@@ -3,7 +3,7 @@
   "actionId": "attack",
   "recordedAt": "2026-12-03T09:48:31.376647+00:00",
   "animation": "delivery/animations/classic-xiyou-tangsanzang/front3q/attack/animation.json",
-  "animationSha256": "2b5ddaef7f4213deb9d06b1c773d79965b9594675942ef8f1e73b7cabdcb6968",
+  "animationSha256": "23318bc7f9f27c99a6bd5e3ceb52c3411988a06ccfc7968ecc4374556d7157ef",
   "sourceCount": 6,
   "frameCount": 6,
   "durationsMs": [
@@ -21,9 +21,9 @@
       "atMs": 240
     }
   ],
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "releaseReady": false,
   "releaseBlockerCount": 0,
@@ -248,5 +248,27 @@
   },
   "sharedInventoryModified": false,
   "actionContractModified": false,
-  "allGameArtComplete": false
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "7套全部通过",
+    "evidence": "records/user-reviews/20261204/anim-classic-xiyou-tangsanzang-portrait-attack.json",
+    "evidenceSha256": "b12a9340110eb84a299d30eefe69bc9ac2209f618115655c1e092f4d1364554f",
+    "observedAt": "2026-12-04T05:25:55.589900+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-xiyou-tangsanzang/front3q/attack/atlas.png",
+      "sha256": "6ad08422e518f86e1e53846099df70160c8485fbd2a0ff470c9d87c8c63f5d7b"
+    },
+    "reviewedSequenceSha256": "9d3899bc3770dd3cd2db3ed3e9f3ccc1c0aaa290146c35a12fcc3c8cc664bc1a",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": null,
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "7套全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "warningsRecordedBeforeUserApproval": true
 }

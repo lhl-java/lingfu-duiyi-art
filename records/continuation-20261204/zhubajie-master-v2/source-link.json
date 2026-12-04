@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "entityId": "classic-xiyou-zhubajie",
+  "entityName": "猪八戒",
+  "candidate": "zhubajie-master-v2-nine-tines",
+  "attempt": 1,
+  "file": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/source.png",
+  "sha256": "01374d32ebaa9d6e617f840e0e21b2b8af5580e255fb22ccbcc56e12ee1fcd7b",
+  "generatedAt": "2026-12-02T12:48:25.766529+00:00",
+  "timeEvidence": "Native PNG/receipt/generation captured immediately in same functions.exec as builtin return; service timestamp undisclosed.",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityDisclosure": "Host-managed; actual model and quality undisclosed.",
+  "prompt": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/attempt-01/prompt.txt",
+  "promptSha256": "bf265b43e01e27d36010e5bf81beb8efc36f298254a543fff88460d90a127988",
+  "actualPrompt": "Use case: precise-object-edit.\nAsset: ONE original native1254x1254 RGBA full-body hand-painted Daoist Q-version Zhu Bajie master PROP REVISION candidate for 灵符对弈.\nINPUT1 EDIT TARGET: the project's accepted Zhu Bajie v1 full-body native master. Preserve its entire character identity, original pose, front-three-quarter camera, original body scale and framing. Its gold rake head currently has TEN separate downward pointed ends and is WRONG; do not copy that count.\nINPUT2 SUPPORTING DETAIL: an unmarked native1:1 crop of that SAME old ten-tip gold rake head, only to preserve gold/cloud decoration, material, curved tooth style, perspective and wooden-pole connection. This crop also shows the old WRONG count; it is NOT a nine-tooth pattern.\nMAKE ONE PRECISE CHANGE: redraw ONLY the broad GOLD RAKE HEAD so it has EXACTLY NINE downward-curved separate pointed teeth TOTAL, with EXACTLY EIGHT visible open gaps. Count both outermost descending hooks as actual teeth: LEFT OUTER TOOTH + SEVEN INNER TEETH + RIGHT OUTER TOOTH = NINE. The gold top crossbar must have only these nine downward tips. No extra tenth hook at either outer rim, no ornamental downward spur, no hidden duplicate/back row, no extra short tine beside the socket. Spread the nine teeth coherently across the original head width, same curved tips and solid warm-gold thickness. The two outer edges each terminate in ONE of the nine teeth. The old extra tenth downward outer hook must NOT survive as a border decoration. Make every one of the EIGHT inter-tooth gaps clearly visible so the nine separate sharp ends are countable. No numbers or counting labels in the artwork.\nPreserve the cloud-scroll crest/top gold knob and ornate gold socket; keep their identity and connection to ONE complete straight wooden shaft in anatomical RIGHT hand at VIEWER-LEFT. Do not bend, shorten, sever or duplicate the wood pole, change the hand side, add a weapon, or turn the rake into a spear/staff/fork. Opposite anatomical LEFT hand VIEWER-RIGHT stays EMPTY touching the belly in the existing pose.\nLOCK EVERYTHING ELSE TO INPUT1: very rotund soft pink pig; huge exposed round bare belly and navel, round cheeks, broad pig snout/two nostrils, two large floppy ears, big brown eyes, short sparse dark chin bristles, cheerful open mouth; black folded hat with warm-gold cloud band/round green jade and two black ties flowing viewer-right; dark jade-green gold-cloud OPEN robe with ivory lining, ivory puffy trousers, brown knotted rope sash, ochre/gold apron, brown/ivory gold-laced shoes; small pink CORKSCREW TAIL visible at viewer-right. Never slim the pig, turn him human, close the robe/cover belly, hide/drop tail, change fingers/feet, alter pose, shift head/body/camera or redraw costume.\nTECHNICAL: one complete full-body native1254square PNG, genuinely transparent background, normal painted opacity. Keep original body height and grounded shoes; full head/ties/ears/tail/feet/rake and comfortable transparent margins. No whole-image translation, rotation, scaling, warp, mirror, crop, fit-to-frame, montage or panels. No floor, shadow disk, glow, haze, particles, FX, extra person/object, text, labels, digits, watermark or border. Only the nine-tooth gold rake head is revised.\n",
+  "submittedParameters": {
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhubajie-master-v1\\source.png",
+      "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhubajie-master-v2-nine-tines\\references\\rake-head-native-crop.png"
+    ]
+  },
+  "references": [
+    {
+      "path": "classic-expansion-20261129/zhubajie-master-v1/source.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhubajie-master-v1\\source.png",
+      "sha256": "a5fda772f0960cd2dc0bcda427fea2a5a9320a22c57a85fe2a61af1e4fce5055",
+      "role": "EDIT TARGET accepted v1 same-actor Daoist Q-version identity/body/costume/native scale and pose; only its verified TEN-tip rake head is to be redrawn to exactly NINE, with v1 preserved.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-02T12:46:30.863100+00:00",
+      "viewTool": "tools.view_image"
+    },
+    {
+      "path": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/references/rake-head-native-crop.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\classic-expansion-20261129\\zhubajie-master-v2-nine-tines\\references\\rake-head-native-crop.png",
+      "sha256": "6e5ef9bce410374959f4ff4433ebdc75bfc8d051c403df51d98c14a49cbd69b4",
+      "role": "SUPPORTING unmarked native1:1 crop[80,100,500,390] of the same v1 ten-tip defect; gold/cloud style, tooth curvature, perspective and socket detail only, NOT a correct count template.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-02T12:46:30.863329+00:00",
+      "viewTool": "tools.view_image"
+    }
+  ],
+  "referenceInputRecord": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/attempt-01/reference-inputs.json",
+  "candidatePlan": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/candidate-plan.json",
+  "candidatePlanSha256": "a01730071360858ebc8f1e9d521d7eb1658d88484590444569bd8fc6a570f501",
+  "evidence": {
+    "receipt": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/attempt-01/imagegen-receipt.json",
+    "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a23647-6206-73d0-8f37-88f3acfa440e\\exec-f2793254-108f-49ea-b569-157a57e827ed.png",
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a23647-6206-73d0-8f37-88f3acfa440e as C:\\Users\\luyua\\.codex\\generated_images\\01a23647-6206-73d0-8f37-88f3acfa440e\\exec-f2793254-108f-49ea-b569-157a57e827ed.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "toolReturnKeys": [
+      "image_url",
+      "output_hint"
+    ],
+    "pngMetadataKeys": []
+  },
+  "nativeCanvas": [
+    1254,
+    1254
+  ],
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "format": "PNG",
+  "outputKind": "direct_ai_edited_prop_revision_candidate",
+  "operation": "byte_identical_selected_native_copy_no_additional_generation",
+  "status": "accepted_static_master_identity",
+  "artAcceptance": "accepted",
+  "userReviewConfirmed": true,
+  "releaseReady": false,
+  "unityValidation": "not_started",
+  "acceptedV1Modified": false,
+  "selectedAt": "2026-12-02T12:57:58.797651+00:00",
+  "actualNativeCaptureFile": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/attempt-01/source.png",
+  "actualNativeCaptureGenerationRecord": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/attempt-01/source.png.generation.json",
+  "selectedFrom": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/attempt-01/source.png",
+  "acceptance": "accepted_static_master_visual_scope",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "evidence": "records/user-reviews/20261204/approved-zhubajie-nine-tine-static-master.json",
+    "evidenceSha256": "c3afd1ff4a32f4388392b81e83d050153638b94bd9539f126666b1b0331f34e4",
+    "quote": "九齿母图修正版通过",
+    "questionItemId": "[\"request_user_input_async\",\"call_8465cd726daa4a23b04485fa7ec2938a\",2]",
+    "observedAt": "2026-12-04T05:52:06.207934+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "candidate": {
+      "path": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/master.png",
+      "sha256": "9dc92bc836c2d253659146e1c15c9459103aba3f16307ec2d80fe219af117da8"
+    }
+  },
+  "userVisualReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "evidence": "records/user-reviews/20261204/approved-zhubajie-nine-tine-static-master.json",
+    "evidenceSha256": "c3afd1ff4a32f4388392b81e83d050153638b94bd9539f126666b1b0331f34e4",
+    "quote": "九齿母图修正版通过",
+    "questionItemId": "[\"request_user_input_async\",\"call_8465cd726daa4a23b04485fa7ec2938a\",2]",
+    "observedAt": "2026-12-04T05:52:06.207934+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "candidate": {
+      "path": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/master.png",
+      "sha256": "9dc92bc836c2d253659146e1c15c9459103aba3f16307ec2d80fe219af117da8"
+    }
+  },
+  "userVisualReviewPending": false,
+  "immutableOriginalGenerationRecord": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/source.png.generation.json",
+  "immutableOriginalGenerationRecordSHA256": "4a9c377311637acedbfbfc07c051153c0023e20df700994c2278cd4c10269c0d"
+}

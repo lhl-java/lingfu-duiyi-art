@@ -172,7 +172,13 @@ def package(action):
         assert sha(g['generationPlan']) == g['generationPlanSha256'] and g['references'] == ri['referenceImages'] and (len(rr) in [1, 2]) and (rr[0]['path'] == MASTER) and (rr[0]['sha256'] == sha(MASTER))
         assert all((r['actuallyViewedBeforeCall'] and r['actuallyAttached'] and (sha(r['path']) == r['sha256']) for r in rr))
         if len(rr) == 2:
-            assert f['frame'] in range(1, N + 1) and rr[1]['path'] == f"animations/{EID}/front3q/{action}/source/frame-{f['frame']:02d}-v1.png" and (g['editTarget'] == rr[1])
+            if f.get('editTarget'):
+                assert rr[1]['path'] == f['editTarget']
+                assert g.get('editTarget', rr[1]) == rr[1]
+                assert rr[1]['path'] == f"animations/{EID}/front3q/{action}/source/frame-{f['frame']:02d}-v1.png"
+            else:
+                assert rr[1]['path'] == f"animations/{EID}/front3q/idle/source/frame-01-v1.png"
+                assert rr[1]['sourceApproval'] == 'accepted_idle_sequence_source'
         assert g['submittedParameters'] == dict(transparent_background=True, referenced_image_paths=[r['absolutePath'] for r in rr]) and rc['captureSameExec'] and (rc['target'] == src)
         assert g['actualModel'] is None and g['actualQuality'] is None and (mm['fullyTransparentPixels'] > 0) and (mm['fullyOpaquePixels'] > 0)
         if not mm['requested24pxMarginSatisfied']:

@@ -28,9 +28,25 @@
       "sha256": "03b2b92e43cb4f63431cc3aae1d935f4ba404d925bd54e09224b80514f8049fc"
     }
   ],
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "actualModel": null,
-  "actualQuality": null
+  "actualQuality": null,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "14套全部通过",
+    "evidence": "records/user-reviews/20261204/anim-classic-shuihu-wusong-portrait-exit.json",
+    "evidenceSha256": "8ec08349e6c1e8d82525fc2c7c8e4f19f94766bd7bf9feced9b57403743939c3",
+    "observedAt": "2026-12-04T05:52:06.386594+00:00",
+    "candidate": {
+      "path": "delivery/animations/classic-shuihu-wusong/front3q/exit/atlas.png",
+      "sha256": "f5e65f2fcb1c7caf174c5271c97f37d003d04dd1f9240247d72cc38c43fe0657"
+    },
+    "reviewedSequenceSha256": "2ae5d2908cd77fa6b03d22fe854f579369d2764521d5a9f24c281edadc332afa",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

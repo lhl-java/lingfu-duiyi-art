@@ -1,0 +1,161 @@
+{
+  "entityId": "collectible-f01-minion-07",
+  "entityName": "霜眉剑师",
+  "actionId": "enter",
+  "contractActionId": "anim-collectible-f01-minion-07-portrait-enter",
+  "recordedAt": "2026-12-02T11:00:32.090522+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "art/characters/collectible-f01-minion-07-master-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-07-master-v1.png",
+    "sha256": "cb4eb315c1013c6982aafc1429260f698ad15ff6417d83c06e6109e6e01a7934"
+  },
+  "formalApprovedMaster": {
+    "path": "delivery/characters/collectible-f01-minion-07/master.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-f01-minion-07\\master.png",
+    "sha256": "2f8ff59197e3ea09d40cff38a29d8c5a1d01cae9b4e9a5f26755b0608850a14c"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/shuangmeijianshi-registration-plan.json",
+  "sharedRootRegistrationSha256": "697edf6d78d33874024ddbfb4496f4b2123d17d2eaac7134bcfad92aa309f339",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    677.5,
+    1225
+  ],
+  "anchorTopLeft": [
+    722.5,
+    1270
+  ],
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "gather",
+      "durationMs": 80,
+      "startMs": 0,
+      "prompt": "prompts/continuation-20261127/shuangmeijianshi-enter/native-frame-01-gather-grounded-v2.txt",
+      "promptSha256": "382bb1a7f600e013f05b2f793c6e7ae706053d616bf521e2867951ac807f9c0d",
+      "source": "animations/collectible-f01-minion-07/front3q/enter/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/shuangmeijianshi-enter-native-frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "prepare",
+      "durationMs": 80,
+      "startMs": 80,
+      "prompt": "prompts/continuation-20261127/shuangmeijianshi-enter/native-frame-02-prepare-grounded-v2.txt",
+      "promptSha256": "e4292fb9774299aba86987b16b830a319d54334202d85e4ff4a0f3fe952b73a1",
+      "source": "animations/collectible-f01-minion-07/front3q/enter/source/frame-02-v1.png",
+      "referenceInputRecord": "records/continuation-20261127/shuangmeijianshi-enter-native-frame-02-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "present",
+      "durationMs": 80,
+      "startMs": 160,
+      "prompt": "records/continuation-20261204/frost-enter/frame-03-prompt.txt",
+      "promptSha256": "8e583fb8a1c31fe98e3c6d0b26ca894c734b5e4403acc427500c7f1b6a035a7f",
+      "source": "animations/collectible-f01-minion-07/front3q/enter/source/frame-03-v2.png",
+      "referenceInputRecord": "records/continuation-20261204/frost-enter/frame-03-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "reveal",
+      "durationMs": 120,
+      "startMs": 240,
+      "prompt": "records/continuation-20261204/frost-enter/frame-04-phase-specific-v2-prompt.txt",
+      "promptSha256": "c38488ee369c263dffea9a229c2bd24982d21de77cceebf3ac5bce46fce5ad34",
+      "source": "animations/collectible-f01-minion-07/front3q/enter/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261204/frost-enter/frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "collect",
+      "durationMs": 100,
+      "startMs": 360,
+      "prompt": "records/continuation-20261204/frost-enter/frame-05-phase-specific-v2-prompt.txt",
+      "promptSha256": "65bd41cb74d181ff16dd74232fdb3c0943e201cda463fe715d4cd1de99d1d364",
+      "source": "animations/collectible-f01-minion-07/front3q/enter/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261204/frost-enter/frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "ready",
+      "durationMs": 100,
+      "startMs": 460,
+      "prompt": "records/continuation-20261204/frost-enter/frame-06-prompt.txt",
+      "promptSha256": "011251ee14c98254773d2414cfd8838df592d7365b40737a812bb929e56a91a9",
+      "source": "animations/collectible-f01-minion-07/front3q/enter/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261204/frost-enter/frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    80,
+    80,
+    80,
+    120,
+    100,
+    100
+  ],
+  "totalDurationMs": 560,
+  "loop": false,
+  "events": [
+    {
+      "name": "custom:reveal",
+      "atMs": 240
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "statusAtPlanCreation": "Dec4_resume_real_call_needed",
+  "generationCallsAtPlanCreation": 0,
+  "actualImageInputsAtPlanCreation": [],
+  "recommendedReferenceImages": [
+    {
+      "path": "art/characters/collectible-f01-minion-07-master-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-07-master-v1.png",
+      "sha256": "cb4eb315c1013c6982aafc1429260f698ad15ff6417d83c06e6109e6e01a7934",
+      "purpose": "Same human-approved identity and DaoistQ style; fresh actual view/attachment mandatory per call."
+    }
+  ],
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "sourceCaptureBirthPlan": "records/continuation-20261127/shuangmeijianshi-enter-native-plan.json",
+  "sourceCaptureBirthPlanSha256": "803f31f46e66330fd25941228da06554d15ca0db0970644ac72413924f0f2593",
+  "captureHelper": "scripts/capture_frost_enter_dec4.py",
+  "supersededSources": [
+    {
+      "path": "animations/collectible-f01-minion-07/front3q/enter/source/frame-03-v1.png",
+      "sha256": "f4915435c2d00ac1711721df2cf79d50de8c775132e7ef6275a683cbee03afad",
+      "generationRecord": "animations/collectible-f01-minion-07/front3q/enter/source/frame-03-v1.png.generation.json",
+      "reason": "Large translucent background wash; one targeted AI alpha repair, original retained."
+    }
+  ],
+  "runtimeCandidateOnly": true,
+  "productionClarification": "Frames4/5 now explicitly describe the pre-existing greeting crest and hand return, preserving all original source bytes and frame3 birth plan.",
+  "framesWithGroundingClarification": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "predecessorRuntimePlan": "records/continuation-20261204/frost-enter/runtime-plan-v4.json",
+  "predecessorRuntimePlanSha256": "2ceb6a29856643134b4aeced844cdcad99aa59d12e9c52c9f262cd3e8b923eee"
+}

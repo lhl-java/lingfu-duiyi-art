@@ -1,0 +1,38 @@
+{
+  "status": "prepared_not_called",
+  "imagegenActuallyCalled": false,
+  "layer": "table",
+  "version": "v1",
+  "promptFile": "records/continuation-20261204/board03/table-v1-prompt.txt",
+  "promptSHA256": "4911bfe9032bafe20cdf3b1aeec33000c74b586847f3cfa2a639b8be7e3b1ae0",
+  "prompt": "Use case: stylized-concept. ONE isolated TABLE LAYER for board03 竹海丹房, an original Daoist chibi collectible-card game bamboo-garden alchemy terrace.\nImage1 is the exact existing bamboo-garden background: warm-ivory limestone, jade bamboo, rounded bronze cauldron and teal pharmacy pavilion, clear daylight. Image2 is accepted project ivory/jade/gold material finish. Image3 is the user Daoist Q environment painting style only. Match their polished rounded miniature hand painting; do not copy labels, UI or map layout.\nDraw a NEW broad pale warm-gray/ivory stone playing tabletop with a VERY NARROW pale-jade bevel, restrained warm-gold edge, and tiny carved bamboo-node details only at outside corners. No peach buds, blossoms, ropes or boat from another board. Central surface extremely quiet, almost flat low-contrast ivory stone with subtle soft material variation. The background already contains a terrace railing: no second ornate gold frame or balustrade, no repeated cauldron or pavilion.\nLandscape16:9 trueRGBA transparent canvas, prefer native1920x1080. Entire table silhouette inside canvas. Table footprint x9%..91%,y15%..90%; center x12%..88%,y19%..87% a continuous opaque stone surface. Gently rounded rectangular outline, fixed elevated nearly top-down tabletop camera, no perspective shrinking the far row. No legs or chairs.\nOnly the tabletop: outside its silhouette FULLY TRANSPARENT. No background fog, wash, glow, large cast shadow, floor, bamboo plants, grass, potion bottles, tools, steam, text, cards, slots, heroes, logos or checkerboard. Real alpha around a clean contour. Interior opaque and unmarked; decorative bamboo/gold detail stays at the narrow outer bevel.",
+  "references": [
+    {
+      "path": "art/scenes/board-03-background-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-03-background-v1.png",
+      "sha256": "9f600c9953cb6e85d16c6c026c750bae6cbd32e3e5f459f6ba813cc72f6b696f",
+      "purpose": "Exact same-board bamboo/alchemy daylight, stone plane and jade/bronze palette; a retained candidate background.",
+      "actuallyViewedBeforeCall": true,
+      "viewEvidence": "tools.view_image opened this exact file in this agent before this call."
+    },
+    {
+      "path": "delivery/ui/controls/panel_main.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\ui\\controls\\panel_main.png",
+      "sha256": "501f9d1720a7a1575b393a15f3aa52c7d8d7e03d1a3397574813e4b845b14456",
+      "purpose": "Accepted project rounded ivory/jade/gold workmanship, not panel silhouette.",
+      "actuallyViewedBeforeCall": true,
+      "viewEvidence": "tools.view_image opened this exact file in this agent before this call."
+    },
+    {
+      "path": "references/art/continuation-20261127/world-map-style.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+      "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+      "purpose": "User-chosen Daoist Q environment drawing/color style; no copied map layout or text.",
+      "actuallyViewedBeforeCall": true,
+      "viewEvidence": "tools.view_image opened this exact file in this agent before this call."
+    }
+  ],
+  "transparent_background": true,
+  "actualModel": null,
+  "actualQuality": null
+}

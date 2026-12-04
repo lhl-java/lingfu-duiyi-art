@@ -30,8 +30,8 @@
   ],
   "actualModel": null,
   "actualQuality": null,
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "canvas": [
     512,
@@ -48,5 +48,21 @@
   ],
   "totalDurationMs": 640,
   "previewRepeats": true,
-  "clipLoop": false
+  "clipLoop": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "14套全部通过",
+    "evidence": "records/user-reviews/20261204/anim-collectible-f01-minion-03-portrait-attack.json",
+    "evidenceSha256": "9120cf3a2ebebb005f5f217c80dd8769c1538f8d9e35f6736dabb7a2b928c94b",
+    "observedAt": "2026-12-04T05:52:06.386594+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-03/front3q/attack/atlas.png",
+      "sha256": "0f1db399145824c0b58a6917c5a9b1ff63de23dedf5fbb0836023d4748a65b8a"
+    },
+    "reviewedSequenceSha256": "b9555dace629738c7c7420e4cdd56c99e16fe2de562e57d03540b391a5f1e28d",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

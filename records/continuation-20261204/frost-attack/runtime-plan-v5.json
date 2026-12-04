@@ -1,0 +1,188 @@
+{
+  "entityId": "collectible-f01-minion-07",
+  "entityName": "霜眉剑师",
+  "actionId": "attack",
+  "contractActionId": "anim-collectible-f01-minion-07-portrait-attack",
+  "recordedAt": "2026-12-02T11:00:32.090522+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin_image_gen",
+  "actualModel": null,
+  "actualQuality": null,
+  "approvedMaster": {
+    "path": "art/characters/collectible-f01-minion-07-master-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-07-master-v1.png",
+    "sha256": "cb4eb315c1013c6982aafc1429260f698ad15ff6417d83c06e6109e6e01a7934"
+  },
+  "formalApprovedMaster": {
+    "path": "delivery/characters/collectible-f01-minion-07/master.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\delivery\\characters\\collectible-f01-minion-07\\master.png",
+    "sha256": "2f8ff59197e3ea09d40cff38a29d8c5a1d01cae9b4e9a5f26755b0608850a14c"
+  },
+  "sharedRootRegistration": "records/continuation-20261127/shuangmeijianshi-registration-plan.json",
+  "sharedRootRegistrationSha256": "697edf6d78d33874024ddbfb4496f4b2123d17d2eaac7134bcfad92aa309f339",
+  "sourceNativeCanvas": [
+    1254,
+    1254
+  ],
+  "deliveryCanvas": [
+    1344,
+    1344
+  ],
+  "sourceOffset": [
+    45,
+    45
+  ],
+  "sourceScale": 1,
+  "sourceAnchorTopLeft": [
+    677.5,
+    1225
+  ],
+  "anchorTopLeft": [
+    722.5,
+    1270
+  ],
+  "perFrameTransformsForbidden": true,
+  "uniformAlphaCleanupThresholdInclusive": 8,
+  "frames": [
+    {
+      "frame": 1,
+      "phase": "ready",
+      "durationMs": 100,
+      "startMs": 0,
+      "prompt": "records/continuation-20261204/frost-attack/frame-01-prompt.txt",
+      "promptSha256": "2d7d4cde8e2d3a30f4925281ac359328b12e6f03992a74b907e83a65718f1ef0",
+      "source": "animations/collectible-f01-minion-07/front3q/attack/source/frame-01-v1.png",
+      "referenceInputRecord": "records/continuation-20261204/frost-attack/frame-01-reference-inputs.json"
+    },
+    {
+      "frame": 2,
+      "phase": "windup",
+      "durationMs": 140,
+      "startMs": 100,
+      "prompt": "records/continuation-20261204/frost-attack/frame-02-grounding-edit-v2-prompt.txt",
+      "promptSha256": "4bd93839ca544da640d9aa5cbcfdb339197ab47706d550f806f5205793d50f88",
+      "source": "animations/collectible-f01-minion-07/front3q/attack/source/frame-02-v2.png",
+      "referenceInputRecord": "records/continuation-20261204/frost-attack/frame-02-v2-reference-inputs.json"
+    },
+    {
+      "frame": 3,
+      "phase": "strike",
+      "durationMs": 70,
+      "startMs": 240,
+      "prompt": "records/continuation-20261204/frost-attack/frame-03-grounding-edit-v2-prompt.txt",
+      "promptSha256": "1d0b1c8ac08d6167d93acda83479738a1462505ed6b4ec6f7f41280058ae3485",
+      "source": "animations/collectible-f01-minion-07/front3q/attack/source/frame-03-v2.png",
+      "referenceInputRecord": "records/continuation-20261204/frost-attack/frame-03-v2-reference-inputs.json"
+    },
+    {
+      "frame": 4,
+      "phase": "followthrough",
+      "durationMs": 90,
+      "startMs": 310,
+      "prompt": "records/continuation-20261204/frost-attack/frame-04-prompt.txt",
+      "promptSha256": "1e9a1128731c8948ec76ff91ba21bf27501d466f0fc6a993c00750c8fe73e2d5",
+      "source": "animations/collectible-f01-minion-07/front3q/attack/source/frame-04-v1.png",
+      "referenceInputRecord": "records/continuation-20261204/frost-attack/frame-04-reference-inputs.json"
+    },
+    {
+      "frame": 5,
+      "phase": "retract",
+      "durationMs": 100,
+      "startMs": 400,
+      "prompt": "records/continuation-20261204/frost-attack/frame-05-prompt.txt",
+      "promptSha256": "0c86b06cb28b993980711797e1e0c36d61318303ca0eab7540947a236deb247b",
+      "source": "animations/collectible-f01-minion-07/front3q/attack/source/frame-05-v1.png",
+      "referenceInputRecord": "records/continuation-20261204/frost-attack/frame-05-reference-inputs.json"
+    },
+    {
+      "frame": 6,
+      "phase": "recover",
+      "durationMs": 140,
+      "startMs": 500,
+      "prompt": "records/continuation-20261204/frost-attack/frame-06-prompt.txt",
+      "promptSha256": "fc879d494dda6cf4843e48c5c5d40d4b202857d948d73e7dc6cf68b2d29d0b27",
+      "source": "animations/collectible-f01-minion-07/front3q/attack/source/frame-06-v1.png",
+      "referenceInputRecord": "records/continuation-20261204/frost-attack/frame-06-reference-inputs.json"
+    }
+  ],
+  "durationsMs": [
+    100,
+    140,
+    70,
+    90,
+    100,
+    140
+  ],
+  "totalDurationMs": 640,
+  "loop": false,
+  "events": [
+    {
+      "name": "hit",
+      "atMs": 240
+    }
+  ],
+  "maxAttemptsPerFrame": 2,
+  "statusAtPlanCreation": "Dec4 actual generation required; no frame inferred from preparation",
+  "generationCallsAtPlanCreation": 0,
+  "actualImageInputsAtPlanCreation": [],
+  "recommendedReferenceImages": [
+    {
+      "path": "art/characters/collectible-f01-minion-07-master-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-07-master-v1.png",
+      "sha256": "cb4eb315c1013c6982aafc1429260f698ad15ff6417d83c06e6109e6e01a7934",
+      "purpose": "Same human-approved identity and DaoistQ style; fresh actual view/attachment mandatory per call."
+    }
+  ],
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "sourceCaptureBirthPlan": "records/continuation-20261127/shuangmeijianshi-attack-native-plan.json",
+  "sourceCaptureBirthPlanSha256": "d86734cfaa01749769c2c98a267e4ff1920af26402c52ec330cdb202c33c19b2",
+  "captureHelper": "scripts/capture_frost_actions_dec4.py",
+  "supersededSources": [
+    {
+      "path": "animations/collectible-f01-minion-07/front3q/attack/source/frame-02-v1.png",
+      "sha256": "a321a62cf19f2ce132be6688c465f3adc67953a244c95f77a5b8a970db7d075b",
+      "reason": "True targeted image edit to restore original grounded boot stance; old native source and generation evidence retained."
+    },
+    {
+      "path": "animations/collectible-f01-minion-07/front3q/attack/source/frame-03-v1.png",
+      "sha256": "44ded3442222f63ab83484c6e7f8482828daba0e1c85c23354a2ae3455ff1f4a",
+      "reason": "True targeted image edit to restore original grounded boot stance; old native source and generation evidence retained."
+    },
+    {
+      "path": "animations/collectible-f01-minion-07/front3q/attack/source/frame-04-v1.png",
+      "sha256": "35e9035416518c18da47af17f7a4b0ead31a513e62982fb6a86cb84d87b0036c",
+      "reason": "True targeted image edit to restore original grounded boot stance; old native source and generation evidence retained."
+    }
+  ],
+  "runtimeCandidateOnly": true,
+  "productionClarification": "Select actual boot-grounding edits02-v2/03-v2; keep original04-v1 after04-v2 developed a broad background wash. All attempted native images, prompts, receipts and v3/v4 birth plans retained. No procedural pose or foot transforms.",
+  "framesWithGroundingClarification": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "predecessorRuntimePlan": "records/continuation-20261204/frost-attack/runtime-plan-v4.json",
+  "predecessorRuntimePlanSha256": "3ac0b386a60d3f9a785f6cec2d8d9739ab5d5dbe743336980ccb4a50197f9e9c",
+  "editTargets": {
+    "2": "animations/collectible-f01-minion-07/front3q/attack/source/frame-02-v1.png",
+    "3": "animations/collectible-f01-minion-07/front3q/attack/source/frame-03-v1.png"
+  },
+  "rejectedCandidates": [
+    {
+      "path": "animations/collectible-f01-minion-07/front3q/attack/source/frame-04-v2.png",
+      "sha256": "3018be8c90e71af2b5b20c7508a98c78c551a2db5d2472902c2bb145fef61c07",
+      "generationRecord": "animations/collectible-f01-minion-07/front3q/attack/source/frame-04-v2.png.generation.json",
+      "reason": "Actual image edit returned a broad translucent backdrop wash around head/ribbons and a visible alpha>8 top-edge contact. Retain the original clean-alpha frame04-v1 instead. This is visual rejection, not a service-call failure.",
+      "visibleAlphaAbove8BBox": [
+        221,
+        0,
+        1056,
+        1228
+      ]
+    }
+  ]
+}

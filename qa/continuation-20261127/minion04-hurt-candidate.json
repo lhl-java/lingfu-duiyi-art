@@ -5,7 +5,7 @@
   "actionId": "hurt",
   "recordedAt": "2026-11-30T13:16:41.393254+00:00",
   "animation": "delivery/animations/collectible-f01-minion-04/front3q/hurt/animation.json",
-  "animationSha256": "08dd9c90be9be3755afebbc5e740d42d8f14b90bfaa6fbdfe8c7412812e6a247",
+  "animationSha256": "3752e61f54291c8567834b8f21a384c1d93575c8a851f3d4663bb3662469990d",
   "sourceCount": 4,
   "frameCount": 4,
   "durationsMs": [
@@ -22,9 +22,9 @@
     }
   ],
   "loop": false,
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "internalChecksOnly": true,
   "unityValidation": "not_started",
   "contactSheet": "delivery/animations/collectible-f01-minion-04/front3q/hurt/previews/contact-light-dark.png",
@@ -534,7 +534,11 @@
       ]
     }
   ],
-  "visualReview": "Static native contact and boot grid actually inspected. User whole-action original-speed approval pending; no GUI/browser or Unity verification performed.",
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "14套全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
   "sharedInventoryModified": false,
   "actionContractModified": false,
   "allGameArtComplete": false,
@@ -542,5 +546,22 @@
     "User complete-action original-speed approval",
     "Possible true AI pose corrections after review",
     "Unity import/runtime verification"
-  ]
+  ],
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "14套全部通过",
+    "evidence": "records/user-reviews/20261204/anim-collectible-f01-minion-04-portrait-hurt.json",
+    "evidenceSha256": "5273c01f79acca2404e10969f78aa091addc238b0a0fb69c1cc7836cd8652fd7",
+    "observedAt": "2026-12-04T05:52:06.386594+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-04/front3q/hurt/atlas.png",
+      "sha256": "83fd71e387e33220adf9da76cde5312227d9afeaa98d54f4f75c166574c3de75"
+    },
+    "reviewedSequenceSha256": "1870369d8f4ea4a5c68bde91cf9291c9ae8e690ef3e6e29a0f34e155521790af",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": "Static native contact and boot grid actually inspected. User whole-action original-speed approval pending; no GUI/browser or Unity verification performed.",
+  "warningsRecordedBeforeUserApproval": true
 }

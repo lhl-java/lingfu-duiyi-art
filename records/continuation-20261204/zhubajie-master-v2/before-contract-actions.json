@@ -1,0 +1,546 @@
+[
+  {
+    "id": "anim-classic-xiyou-zhubajie-portrait-enter",
+    "entityId": "classic-xiyou-zhubajie",
+    "entityName": "猪八戒",
+    "scopeGroupId": "classic-literature-01",
+    "viewId": "portrait-front-three-quarter",
+    "actionId": "enter",
+    "status": "pending_direct_2d_keyframes",
+    "acceptanceStatus": "not_reviewed",
+    "motionSource": "direct_ai_drawn_2d_keyframes",
+    "designSpecification": {
+      "kind": "oneshot",
+      "targetDurationMs": 560,
+      "targetFrames": 6,
+      "events": [
+        {
+          "name": "custom:reveal",
+          "atMs": 240
+        }
+      ],
+      "motion": "直接绘制蓄势、亮相、展法器和收势等关键姿势；召唤光效另交付"
+    },
+    "actualFrames": null,
+    "actualDurationMs": null,
+    "actualSourceCanvas": null,
+    "actualOutputCanvas": null,
+    "actualAnchor": null,
+    "actualFps": null,
+    "approvedMaster": {
+      "file": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+      "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40",
+      "source": "classic-expansion-20261129/zhubajie-master-v1/source.png",
+      "sourceSha256": "a5fda772f0960cd2dc0bcda427fea2a5a9320a22c57a85fe2a61af1e4fce5055",
+      "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-source-link.json",
+      "generationRecordSha256": "05d02942845194ddd8e9a76fb75744ad862e8269d4005226b363f993bad10915",
+      "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-processing.json",
+      "processingRecordSha256": "b529342b1400197dafb425cd2b57909b082494cfd91c30bd254455651b54f41f",
+      "qaRecord": "qa/continuation-20261127/classic-xiyou-zhubajie-master.json",
+      "originalPackageManifest": "classic-expansion-20261129/zhubajie-master-v1/package-manifest.json",
+      "originalPackageManifestSha256": "24e2f5c82eb7307b6ae155b9e36b93abaa62d8e188dcde28e82654b9f8646793",
+      "originalPackageIsPreApprovalHistoricalSnapshot": true,
+      "canvas": [
+        1344,
+        1344
+      ],
+      "sourceNativeSize": [
+        1254,
+        1254
+      ],
+      "sourceOffset": [
+        45,
+        45
+      ],
+      "sourceScale": 1,
+      "pivotNormalized": [
+        0.5,
+        0.5
+      ],
+      "pivotScope": "static_master_center_only",
+      "actionRoot": null,
+      "actionRootMeasured": false,
+      "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
+        "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+          "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+        }
+      },
+      "warnings": [
+        "Source contains neither declared sRGB chunk nor ICC; sRGB encoding remains unverified.",
+        "Native nonzero alpha touches an outer edge; inspect faint residue. No alpha cleanup was applied."
+      ],
+      "unityValidation": "not_started"
+    },
+    "masterAssetId": "master-classic-xiyou-zhubajie",
+    "generatedClip": null,
+    "outputDirectory": "delivery/animations/classic-xiyou-zhubajie/front3q/enter",
+    "workingSourceDirectory": "animations/classic-xiyou-zhubajie/front3q/enter/source",
+    "rgbaSequence": null,
+    "atlas": null,
+    "sliceMap": null,
+    "playbackPreview": null,
+    "generationRecord": null,
+    "model": null,
+    "quality": null,
+    "blockers": [
+      "direct_2d_keyframes_not_yet_generated"
+    ],
+    "unityValidation": "not_started",
+    "actualReferenceInputRecord": null,
+    "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+  },
+  {
+    "id": "anim-classic-xiyou-zhubajie-portrait-idle",
+    "entityId": "classic-xiyou-zhubajie",
+    "entityName": "猪八戒",
+    "scopeGroupId": "classic-literature-01",
+    "viewId": "portrait-front-three-quarter",
+    "actionId": "idle",
+    "status": "pending_direct_2d_keyframes",
+    "acceptanceStatus": "not_reviewed",
+    "motionSource": "direct_ai_drawn_2d_keyframes",
+    "designSpecification": {
+      "kind": "cycle",
+      "targetDurationMs": 1600,
+      "targetFrames": 4,
+      "events": [],
+      "motion": "直接绘制4个有区别的呼吸/眨眼关键姿势，形成前向闭合循环；头脸、法器及比例稳定，禁止整体静图平移代替动作"
+    },
+    "actualFrames": null,
+    "actualDurationMs": null,
+    "actualSourceCanvas": null,
+    "actualOutputCanvas": null,
+    "actualAnchor": null,
+    "actualFps": null,
+    "approvedMaster": {
+      "file": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+      "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40",
+      "source": "classic-expansion-20261129/zhubajie-master-v1/source.png",
+      "sourceSha256": "a5fda772f0960cd2dc0bcda427fea2a5a9320a22c57a85fe2a61af1e4fce5055",
+      "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-source-link.json",
+      "generationRecordSha256": "05d02942845194ddd8e9a76fb75744ad862e8269d4005226b363f993bad10915",
+      "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-processing.json",
+      "processingRecordSha256": "b529342b1400197dafb425cd2b57909b082494cfd91c30bd254455651b54f41f",
+      "qaRecord": "qa/continuation-20261127/classic-xiyou-zhubajie-master.json",
+      "originalPackageManifest": "classic-expansion-20261129/zhubajie-master-v1/package-manifest.json",
+      "originalPackageManifestSha256": "24e2f5c82eb7307b6ae155b9e36b93abaa62d8e188dcde28e82654b9f8646793",
+      "originalPackageIsPreApprovalHistoricalSnapshot": true,
+      "canvas": [
+        1344,
+        1344
+      ],
+      "sourceNativeSize": [
+        1254,
+        1254
+      ],
+      "sourceOffset": [
+        45,
+        45
+      ],
+      "sourceScale": 1,
+      "pivotNormalized": [
+        0.5,
+        0.5
+      ],
+      "pivotScope": "static_master_center_only",
+      "actionRoot": null,
+      "actionRootMeasured": false,
+      "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
+        "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+          "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+        }
+      },
+      "warnings": [
+        "Source contains neither declared sRGB chunk nor ICC; sRGB encoding remains unverified.",
+        "Native nonzero alpha touches an outer edge; inspect faint residue. No alpha cleanup was applied."
+      ],
+      "unityValidation": "not_started"
+    },
+    "masterAssetId": "master-classic-xiyou-zhubajie",
+    "generatedClip": null,
+    "outputDirectory": "delivery/animations/classic-xiyou-zhubajie/front3q/idle",
+    "workingSourceDirectory": "animations/classic-xiyou-zhubajie/front3q/idle/source",
+    "rgbaSequence": null,
+    "atlas": null,
+    "sliceMap": null,
+    "playbackPreview": null,
+    "generationRecord": null,
+    "model": null,
+    "quality": null,
+    "blockers": [
+      "direct_2d_keyframes_not_yet_generated"
+    ],
+    "unityValidation": "not_started",
+    "actualReferenceInputRecord": null,
+    "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master",
+    "candidatePackage": {
+      "animation": "delivery/animations/classic-xiyou-zhubajie/front3q/idle/animation.json",
+      "sha256": "e6a6069e25bac861b061eb4c1bfd9a3d83ac25717dc7100527003c3f0cf9518d",
+      "qaRecord": "qa/continuation-20261127/zhubajie-idle-candidate.json",
+      "frameCount": 4,
+      "durationsMs": [
+        500,
+        420,
+        180,
+        500
+      ],
+      "totalDurationMs": 1600,
+      "loop": true,
+      "canvas": [
+        1344,
+        1344
+      ],
+      "userReviewStatus": "pending",
+      "completedActionCount": 0,
+      "batchDate": "20261127"
+    },
+    "candidateProduction": "packaged_pending_user_review"
+  },
+  {
+    "id": "anim-classic-xiyou-zhubajie-portrait-attack",
+    "entityId": "classic-xiyou-zhubajie",
+    "entityName": "猪八戒",
+    "scopeGroupId": "classic-literature-01",
+    "viewId": "portrait-front-three-quarter",
+    "actionId": "attack",
+    "status": "pending_direct_2d_keyframes",
+    "acceptanceStatus": "not_reviewed",
+    "motionSource": "direct_ai_drawn_2d_keyframes",
+    "designSpecification": {
+      "kind": "oneshot",
+      "targetDurationMs": 640,
+      "targetFrames": 6,
+      "events": [
+        {
+          "name": "hit",
+          "atMs": 240
+        }
+      ],
+      "motion": "直接绘制6帧准备、蓄力、攻击发力、跟随、回收、归位，保持镜头和持械侧；飞行弹道另交付"
+    },
+    "actualFrames": null,
+    "actualDurationMs": null,
+    "actualSourceCanvas": null,
+    "actualOutputCanvas": null,
+    "actualAnchor": null,
+    "actualFps": null,
+    "approvedMaster": {
+      "file": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+      "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40",
+      "source": "classic-expansion-20261129/zhubajie-master-v1/source.png",
+      "sourceSha256": "a5fda772f0960cd2dc0bcda427fea2a5a9320a22c57a85fe2a61af1e4fce5055",
+      "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-source-link.json",
+      "generationRecordSha256": "05d02942845194ddd8e9a76fb75744ad862e8269d4005226b363f993bad10915",
+      "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-processing.json",
+      "processingRecordSha256": "b529342b1400197dafb425cd2b57909b082494cfd91c30bd254455651b54f41f",
+      "qaRecord": "qa/continuation-20261127/classic-xiyou-zhubajie-master.json",
+      "originalPackageManifest": "classic-expansion-20261129/zhubajie-master-v1/package-manifest.json",
+      "originalPackageManifestSha256": "24e2f5c82eb7307b6ae155b9e36b93abaa62d8e188dcde28e82654b9f8646793",
+      "originalPackageIsPreApprovalHistoricalSnapshot": true,
+      "canvas": [
+        1344,
+        1344
+      ],
+      "sourceNativeSize": [
+        1254,
+        1254
+      ],
+      "sourceOffset": [
+        45,
+        45
+      ],
+      "sourceScale": 1,
+      "pivotNormalized": [
+        0.5,
+        0.5
+      ],
+      "pivotScope": "static_master_center_only",
+      "actionRoot": null,
+      "actionRootMeasured": false,
+      "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
+        "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+          "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+        }
+      },
+      "warnings": [
+        "Source contains neither declared sRGB chunk nor ICC; sRGB encoding remains unverified.",
+        "Native nonzero alpha touches an outer edge; inspect faint residue. No alpha cleanup was applied."
+      ],
+      "unityValidation": "not_started"
+    },
+    "masterAssetId": "master-classic-xiyou-zhubajie",
+    "generatedClip": null,
+    "outputDirectory": "delivery/animations/classic-xiyou-zhubajie/front3q/attack",
+    "workingSourceDirectory": "animations/classic-xiyou-zhubajie/front3q/attack/source",
+    "rgbaSequence": null,
+    "atlas": null,
+    "sliceMap": null,
+    "playbackPreview": null,
+    "generationRecord": null,
+    "model": null,
+    "quality": null,
+    "blockers": [
+      "direct_2d_keyframes_not_yet_generated"
+    ],
+    "unityValidation": "not_started",
+    "actualReferenceInputRecord": null,
+    "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+  },
+  {
+    "id": "anim-classic-xiyou-zhubajie-portrait-hurt",
+    "entityId": "classic-xiyou-zhubajie",
+    "entityName": "猪八戒",
+    "scopeGroupId": "classic-literature-01",
+    "viewId": "portrait-front-three-quarter",
+    "actionId": "hurt",
+    "status": "pending_direct_2d_keyframes",
+    "acceptanceStatus": "not_reviewed",
+    "motionSource": "direct_ai_drawn_2d_keyframes",
+    "designSpecification": {
+      "kind": "oneshot",
+      "targetDurationMs": 400,
+      "targetFrames": 4,
+      "events": [
+        {
+          "name": "custom:recoil",
+          "atMs": 160
+        }
+      ],
+      "motion": "直接绘制4帧受击、后挫、缓和、恢复，不只闪烁整张卡图"
+    },
+    "actualFrames": null,
+    "actualDurationMs": null,
+    "actualSourceCanvas": null,
+    "actualOutputCanvas": null,
+    "actualAnchor": null,
+    "actualFps": null,
+    "approvedMaster": {
+      "file": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+      "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40",
+      "source": "classic-expansion-20261129/zhubajie-master-v1/source.png",
+      "sourceSha256": "a5fda772f0960cd2dc0bcda427fea2a5a9320a22c57a85fe2a61af1e4fce5055",
+      "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-source-link.json",
+      "generationRecordSha256": "05d02942845194ddd8e9a76fb75744ad862e8269d4005226b363f993bad10915",
+      "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-processing.json",
+      "processingRecordSha256": "b529342b1400197dafb425cd2b57909b082494cfd91c30bd254455651b54f41f",
+      "qaRecord": "qa/continuation-20261127/classic-xiyou-zhubajie-master.json",
+      "originalPackageManifest": "classic-expansion-20261129/zhubajie-master-v1/package-manifest.json",
+      "originalPackageManifestSha256": "24e2f5c82eb7307b6ae155b9e36b93abaa62d8e188dcde28e82654b9f8646793",
+      "originalPackageIsPreApprovalHistoricalSnapshot": true,
+      "canvas": [
+        1344,
+        1344
+      ],
+      "sourceNativeSize": [
+        1254,
+        1254
+      ],
+      "sourceOffset": [
+        45,
+        45
+      ],
+      "sourceScale": 1,
+      "pivotNormalized": [
+        0.5,
+        0.5
+      ],
+      "pivotScope": "static_master_center_only",
+      "actionRoot": null,
+      "actionRootMeasured": false,
+      "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
+        "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+          "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+        }
+      },
+      "warnings": [
+        "Source contains neither declared sRGB chunk nor ICC; sRGB encoding remains unverified.",
+        "Native nonzero alpha touches an outer edge; inspect faint residue. No alpha cleanup was applied."
+      ],
+      "unityValidation": "not_started"
+    },
+    "masterAssetId": "master-classic-xiyou-zhubajie",
+    "generatedClip": null,
+    "outputDirectory": "delivery/animations/classic-xiyou-zhubajie/front3q/hurt",
+    "workingSourceDirectory": "animations/classic-xiyou-zhubajie/front3q/hurt/source",
+    "rgbaSequence": null,
+    "atlas": null,
+    "sliceMap": null,
+    "playbackPreview": null,
+    "generationRecord": null,
+    "model": null,
+    "quality": null,
+    "blockers": [
+      "direct_2d_keyframes_not_yet_generated"
+    ],
+    "unityValidation": "not_started",
+    "actualReferenceInputRecord": null,
+    "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master",
+    "candidatePackage": {
+      "animation": "delivery/animations/classic-xiyou-zhubajie/front3q/hurt/animation.json",
+      "sha256": "2b5c5250e1b092bab28e4cffcf424fd00ac4e4abea3e702a0521b9d798f1385c",
+      "qaRecord": "qa/continuation-20261127/zhubajie-hurt-candidate.json",
+      "frameCount": 4,
+      "durationsMs": [
+        70,
+        90,
+        100,
+        140
+      ],
+      "totalDurationMs": 400,
+      "loop": false,
+      "canvas": [
+        1344,
+        1344
+      ],
+      "userReviewStatus": "pending",
+      "completedActionCount": 0,
+      "batchDate": "20261127"
+    },
+    "candidateProduction": "packaged_pending_user_review"
+  },
+  {
+    "id": "anim-classic-xiyou-zhubajie-portrait-exit",
+    "entityId": "classic-xiyou-zhubajie",
+    "entityName": "猪八戒",
+    "scopeGroupId": "classic-literature-01",
+    "viewId": "portrait-front-three-quarter",
+    "actionId": "exit",
+    "status": "pending_direct_2d_keyframes",
+    "acceptanceStatus": "not_reviewed",
+    "motionSource": "direct_ai_drawn_2d_keyframes",
+    "designSpecification": {
+      "kind": "oneshot",
+      "targetDurationMs": 560,
+      "targetFrames": 6,
+      "events": [
+        {
+          "name": "custom:leave",
+          "atMs": 400
+        }
+      ],
+      "motion": "直接绘制6帧角色收势退场，与独立烟云配合；非整张静图缩小淡出"
+    },
+    "actualFrames": null,
+    "actualDurationMs": null,
+    "actualSourceCanvas": null,
+    "actualOutputCanvas": null,
+    "actualAnchor": null,
+    "actualFps": null,
+    "approvedMaster": {
+      "file": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+      "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40",
+      "source": "classic-expansion-20261129/zhubajie-master-v1/source.png",
+      "sourceSha256": "a5fda772f0960cd2dc0bcda427fea2a5a9320a22c57a85fe2a61af1e4fce5055",
+      "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-source-link.json",
+      "generationRecordSha256": "05d02942845194ddd8e9a76fb75744ad862e8269d4005226b363f993bad10915",
+      "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-processing.json",
+      "processingRecordSha256": "b529342b1400197dafb425cd2b57909b082494cfd91c30bd254455651b54f41f",
+      "qaRecord": "qa/continuation-20261127/classic-xiyou-zhubajie-master.json",
+      "originalPackageManifest": "classic-expansion-20261129/zhubajie-master-v1/package-manifest.json",
+      "originalPackageManifestSha256": "24e2f5c82eb7307b6ae155b9e36b93abaa62d8e188dcde28e82654b9f8646793",
+      "originalPackageIsPreApprovalHistoricalSnapshot": true,
+      "canvas": [
+        1344,
+        1344
+      ],
+      "sourceNativeSize": [
+        1254,
+        1254
+      ],
+      "sourceOffset": [
+        45,
+        45
+      ],
+      "sourceScale": 1,
+      "pivotNormalized": [
+        0.5,
+        0.5
+      ],
+      "pivotScope": "static_master_center_only",
+      "actionRoot": null,
+      "actionRootMeasured": false,
+      "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
+        "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+          "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+        }
+      },
+      "warnings": [
+        "Source contains neither declared sRGB chunk nor ICC; sRGB encoding remains unverified.",
+        "Native nonzero alpha touches an outer edge; inspect faint residue. No alpha cleanup was applied."
+      ],
+      "unityValidation": "not_started"
+    },
+    "masterAssetId": "master-classic-xiyou-zhubajie",
+    "generatedClip": null,
+    "outputDirectory": "delivery/animations/classic-xiyou-zhubajie/front3q/exit",
+    "workingSourceDirectory": "animations/classic-xiyou-zhubajie/front3q/exit/source",
+    "rgbaSequence": null,
+    "atlas": null,
+    "sliceMap": null,
+    "playbackPreview": null,
+    "generationRecord": null,
+    "model": null,
+    "quality": null,
+    "blockers": [
+      "direct_2d_keyframes_not_yet_generated"
+    ],
+    "unityValidation": "not_started",
+    "actualReferenceInputRecord": null,
+    "coordinateSpecificationStatus": "full_body_anchor_pending_measurement_after_master"
+  }
+]

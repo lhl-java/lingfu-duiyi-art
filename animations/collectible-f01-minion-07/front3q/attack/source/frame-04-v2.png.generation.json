@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "entityId": "collectible-f01-minion-07",
+  "entityName": "霜眉剑师",
+  "actionId": "attack",
+  "frame": 4,
+  "phase": "followthrough",
+  "file": "animations/collectible-f01-minion-07/front3q/attack/source/frame-04-v2.png",
+  "sha256": "3018be8c90e71af2b5b20c7508a98c78c551a2db5d2472902c2bb145fef61c07",
+  "generatedAt": "2026-12-04T06:05:37.379600+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "prompt": "records/continuation-20261204/frost-attack/frame-04-grounding-edit-v2-prompt.txt",
+  "promptSha256": "739738f2daac070c354d1381839e469f5d4f7aec3e7da61f95abf9fd7e4b8452",
+  "actualPrompt": "Use case: precise-object-edit\nAsset: 霜眉剑师 normal sheathed teaching-tap ATTACK frame4/6, phase followthrough, 90ms at 310ms. Output ONE native 1254x1254 genuinely transparent RGBA full-frame image.\nImage1 PRIMARY approved master: identity, art direction, native whole-body scale, exact TWO boot shapes and ground placement. Image2 EDIT TARGET: retain its existing attack upper-body pose, hand placement, elbow/wrist articulation, face/expression, white hair, jade-gold bun ornament, ivory/jade/gold fur robes, ONE complete rigid fully SHEATHED ornate black-jade/gold sword including its gold point, jade ornaments, taiji charm and green tassels.\nONLY CORRECT THE LOWER-LEG AND BOOT GROUNDING. In image2 the boot stance has widened compared with the approved mother. Redraw both ankles and boots so they return to image1's original native positions: viewer-left low jade/ivory boot sole bottom about y1211, bottom support center about x537.5; viewer-right boot sole bottom about y1224, support center about x817.5. Keep their complete original shoe volumes and original width, do not narrow, flatten, crop, or erase either boot. Adapt knee/ankle joint articulation naturally under the puffed trouser hems while retaining the same head/torso/upper-arm attack pose and same body height. This is a true image edit, not an instruction to shift or resize the whole figure.\nDo not alter the upper-body teaching-tap phase or replace it by idle. Both elderly feminine hands still control the SAME SINGLE pommel of ONE complete fully closed scabbard. Keep the current compact sword angle for this phase, never unsheathe, split, bend or shorten the weapon. Keep all body, boot, hair, fur, ribbon and sword tips inside the canvas with clear space.\nIdentity: kind elderly FEMALE grandmother teacher with a round wrinkled face, white hair and eyebrows, no beard or moustache, no young girl or man. Same Daoist Q soft hand-painted style as image1. Exterior empty space and all holes are alpha=0; no wash, scenery, ground, shadow, FX, text, labels, grid or checkerboard. Native root [677.5,1225] and eventual +45 padding are metadata only. No image-wide translation, scale, warp or mirror.\n",
+  "submittedParameters": {
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-07-master-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-07\\front3q\\attack\\source\\frame-04-v1.png"
+    ]
+  },
+  "references": [
+    {
+      "path": "art/characters/collectible-f01-minion-07-master-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-07-master-v1.png",
+      "sha256": "cb4eb315c1013c6982aafc1429260f698ad15ff6417d83c06e6109e6e01a7934",
+      "role": "PRIMARY human-approved Daoist Q elderly FEMALE grandmother identity, white hair and brows, no beard, jade/ivory/gold fur robe, original boots and one black-gold sheathed sword.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-04T06:04:18.592861+00:00",
+      "viewTool": "tools.view_image"
+    },
+    {
+      "path": "animations/collectible-f01-minion-07/front3q/attack/source/frame-04-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-07\\front3q\\attack\\source\\frame-04-v1.png",
+      "sha256": "35e9035416518c18da47af17f7a4b0ead31a513e62982fb6a86cb84d87b0036c",
+      "role": "EDIT TARGET: correct only the specifically described visible issue while keeping the same character, native frame, action phase and complete single sheathed sword.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-04T06:04:18.594988+00:00",
+      "viewTool": "tools.view_image"
+    }
+  ],
+  "referenceInputRecord": "records/continuation-20261204/frost-attack/frame-04-v2-reference-inputs.json",
+  "generationPlan": "records/continuation-20261204/frost-attack/runtime-plan-v4.json",
+  "generationPlanSha256": "3ac0b386a60d3f9a785f6cec2d8d9739ab5d5dbe743336980ccb4a50197f9e9c",
+  "evidence": {
+    "receipt": "records/continuation-20261204/frost-attack/frame-04-v2-imagegen-receipt.json",
+    "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a23f7a-54ef-7b70-a4a9-b0bec66d8257\\exec-44bf2a2e-0423-480c-8a99-b6c7b2ff299a.png",
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a23f7a-54ef-7b70-a4a9-b0bec66d8257 as C:\\Users\\luyua\\.codex\\generated_images\\01a23f7a-54ef-7b70-a4a9-b0bec66d8257\\exec-44bf2a2e-0423-480c-8a99-b6c7b2ff299a.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "toolReturnKeys": [
+      "image_url",
+      "output_hint"
+    ],
+    "pngMetadataKeys": []
+  },
+  "timeEvidence": "Native bytes and receipt captured in the same functions.exec as the actual built-in tool return.",
+  "nativeCanvas": [
+    1254,
+    1254
+  ],
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "format": "PNG",
+  "outputKind": "direct_ai_drawn_original_keyframe",
+  "operation": "byte_identical_copy_of_native_returned_image",
+  "artAcceptance": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "editTarget": {
+    "path": "animations/collectible-f01-minion-07/front3q/attack/source/frame-04-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-07\\front3q\\attack\\source\\frame-04-v1.png",
+    "sha256": "35e9035416518c18da47af17f7a4b0ead31a513e62982fb6a86cb84d87b0036c",
+    "role": "EDIT TARGET: correct only the specifically described visible issue while keeping the same character, native frame, action phase and complete single sheathed sword.",
+    "actuallyViewedBeforeCall": true,
+    "actuallyAttached": true,
+    "viewedAt": "2026-12-04T06:04:18.594988+00:00",
+    "viewTool": "tools.view_image"
+  }
+}

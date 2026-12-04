@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "entityId": "collectible-f01-minion-07",
+  "entityName": "霜眉剑师",
+  "actionId": "enter",
+  "frame": 3,
+  "phase": "present",
+  "file": "animations/collectible-f01-minion-07/front3q/enter/source/frame-03-v2.png",
+  "sha256": "4c22d61129fb83f3130c92c520585a82f6310cbe4687f00b409969c9457cfb44",
+  "generatedAt": "2026-12-04T05:21:30.505561+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "prompt": "records/continuation-20261204/frost-enter/frame-03-prompt.txt",
+  "promptSha256": "8e583fb8a1c31fe98e3c6d0b26ca894c734b5e4403acc427500c7f1b6a035a7f",
+  "actualPrompt": "Use case: background-extraction\nAsset: ONE full-body native1254x1254 RGBA ShuangMeiJianShi ENTER frame3 PRESENT,80ms at160ms.\nImage1 PRIMARY approved mother: elderly FEMALE grandmother sword teacher, white hair/white brows/aged round wrinkled face without beard, jade ivory gold thick fur-trimmed robe, both low jade boots at original supports. Image2 EDIT TARGET: original enter frame3. Its greeting posture, gentle face, clothing, white hair/fur, raised empty upper hand and lower hand retaining ONE full upright SHEATHED black-jade gold sword must stay the same.\nONLY FIX THE ALPHA/BACKGROUND: completely remove the pale gray/white fog/wash and glow behind the head, raised palm, ribbons, sleeves, sheath and around the entire silhouette; all outside empty space and holes between hair/ribbons/arm/sword/body must be true zero-alpha. Keep the opaque elderly character, natural soft fur/hair edges, complete clothing and props. No new background, floor, halo, shadow, FX, text, grid or checkerboard. Preserve head/costume volumes, current gesture and same native body size/front3q camera. Do not replace the greeting with idle. No shifting, shrinking, warping, mirroring or trimming.\nIdentity locks: no beard/moustache, no man or young girl. Preserve all age wrinkles, jade/gold bun ornament and ivory flowers, green ribbons/tassels, white jade taiji charm, one complete ornate charcoal-jade/black-and-gold sword fully INSIDE its original scabbard with original gold point. Never draw a blade, cane or extra sword. Both low boots keep supports near viewer-leftx537.5/y1211 and viewer-rightx817.5/y1224. Frozen root[677.5,1225] is metadata only. Request one genuinely transparent1254square RGBA independent repaired full-frame keyframe, not a grid.\n",
+  "submittedParameters": {
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-07-master-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-07\\front3q\\enter\\source\\frame-03-v1.png"
+    ]
+  },
+  "references": [
+    {
+      "path": "art/characters/collectible-f01-minion-07-master-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\characters\\collectible-f01-minion-07-master-v1.png",
+      "sha256": "cb4eb315c1013c6982aafc1429260f698ad15ff6417d83c06e6109e6e01a7934",
+      "role": "PRIMARY human-approved Daoist Q elderly FEMALE grandmother identity, white hair and brows, no beard, jade/ivory/gold fur robe, original boots and one black-gold sheathed sword.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-04T05:19:13.154053+00:00",
+      "viewTool": "tools.view_image"
+    },
+    {
+      "path": "animations/collectible-f01-minion-07/front3q/enter/source/frame-03-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-07\\front3q\\enter\\source\\frame-03-v1.png",
+      "sha256": "f4915435c2d00ac1711721df2cf79d50de8c775132e7ef6275a683cbee03afad",
+      "role": "EDIT TARGET: retain the original full character and greeting pose; remove only the exterior and interior-gap translucent background wash.",
+      "actuallyViewedBeforeCall": true,
+      "actuallyAttached": true,
+      "viewedAt": "2026-12-04T05:19:13.156334+00:00",
+      "viewTool": "tools.view_image"
+    }
+  ],
+  "referenceInputRecord": "records/continuation-20261204/frost-enter/frame-03-reference-inputs.json",
+  "generationPlan": "records/continuation-20261204/frost-enter/runtime-plan-v4.json",
+  "generationPlanSha256": "2ceb6a29856643134b4aeced844cdcad99aa59d12e9c52c9f262cd3e8b923eee",
+  "evidence": {
+    "receipt": "records/continuation-20261204/frost-enter/frame-03-imagegen-receipt.json",
+    "nativeCacheFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a23f7a-54ef-7b70-a4a9-b0bec66d8257\\exec-55465df3-ff34-4d63-acac-e340d1985716.png",
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a23f7a-54ef-7b70-a4a9-b0bec66d8257 as C:\\Users\\luyua\\.codex\\generated_images\\01a23f7a-54ef-7b70-a4a9-b0bec66d8257\\exec-55465df3-ff34-4d63-acac-e340d1985716.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "toolReturnKeys": [
+      "image_url",
+      "output_hint"
+    ],
+    "pngMetadataKeys": []
+  },
+  "timeEvidence": "Receipt was written in the imagegen exec; native copy completed in the next exec after correcting an overbroad path parser. Actual image generation returned successfully; no failure or same-exec copy is claimed.",
+  "nativeCanvas": [
+    1254,
+    1254
+  ],
+  "width": 1254,
+  "height": 1254,
+  "mode": "RGBA",
+  "format": "PNG",
+  "outputKind": "direct_ai_drawn_original_keyframe",
+  "operation": "byte_identical_copy_of_native_returned_image",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "editTarget": {
+    "path": "animations/collectible-f01-minion-07/front3q/enter/source/frame-03-v1.png",
+    "absolutePath": "E:\\work\\lingfu-duiyi-art\\animations\\collectible-f01-minion-07\\front3q\\enter\\source\\frame-03-v1.png",
+    "sha256": "f4915435c2d00ac1711721df2cf79d50de8c775132e7ef6275a683cbee03afad",
+    "role": "EDIT TARGET: retain the original full character and greeting pose; remove only the exterior and interior-gap translucent background wash.",
+    "actuallyViewedBeforeCall": true,
+    "actuallyAttached": true,
+    "viewedAt": "2026-12-04T05:19:13.156334+00:00",
+    "viewTool": "tools.view_image"
+  },
+  "acceptance": "source_frame_for_user_accepted_2D_action_art",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "2套全部通过",
+    "evidence": "records/user-reviews/20261204/anim-collectible-f01-minion-07-portrait-enter.json",
+    "evidenceSha256": "6fc5d11c0db4d84dfa89419aae8a53ff57f8811aed2fdef758c9f71ab4cb6e6e",
+    "observedAt": "2026-12-04T05:52:19.431579+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-07/front3q/enter/atlas.png",
+      "sha256": "0904505f579b6e4dfc2d32f9c89907bd43ee458ba5affe17dd67563fb7407c6b"
+    },
+    "reviewedSequenceSha256": "db0c5131717b6f186418c136dfedabce5d9e01cf10297c09b009a761f2c651f7",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
+}

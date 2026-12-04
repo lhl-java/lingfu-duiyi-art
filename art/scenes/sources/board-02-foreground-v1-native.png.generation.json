@@ -1,0 +1,84 @@
+{
+  "schema": "lingfu-duiyi.image-generation.v2",
+  "file": "art/scenes/sources/board-02-foreground-v1-native.png",
+  "assetId": "board-02-foreground",
+  "sceneName": "桃溪渡",
+  "sha256": "53d26d20a3e915a004e2f90d6bd6c100c2b59f8310eca94be7a136665f25bf32",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "art_source": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "native": {
+    "size": [
+      1672,
+      941
+    ],
+    "mode": "RGBA",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "transparentPixels": 1523084,
+    "actualNativeNoUpscale": true
+  },
+  "promptFile": "records/continuation-20261204/board02/foreground-v1-prompt.txt",
+  "promptSHA256": "1987e004495527c60377549bbc1fb39da1e48332d16c564fe08ac73ff975a4f1",
+  "submittedParameters": {
+    "prompt": "Use case: stylized-concept. ONE independent transparent FOREGROUND DECOR LAYER for 桃溪渡, the peach-creek board of a Chinese Taoist chibi card duel game.\nImage1 is the exact existing 桃溪渡 scenery: match peach pink, jade-green reeds, ivory stone, soft gold and clear daylight. Image2 is the user-chosen Daoist Q environment painting style reference. Match rounded hand-painted detail and gentle material shading. These are style/setting references, not content to copy into the middle.\nLandscape16:9 RGBA transparent canvas, prefer native1920x1080. Draw ONLY TWO SMALL separated near-camera nature accents: bottom-left a short curled peach twig with3-5 plump pale-pink blossoms and a few thick jade leaves; bottom-right a modest low tuft of jade creek reeds plus one tiny pale stone. They must sit only in extreme lower OUTER corners. Left cluster: x1%..9%, y76%..98%. Right cluster: x91%..99%, y74%..98%. Keep both fully inside canvas with tiny transparent margin; do not crop tips. Slight asymmetry, same miniature-scale workmanship as background.\nABSOLUTE EMPTY PLAY AREA: all pixels within x12%..88%, y19%..87% must remain fully transparent. The entire rest of canvas except the two small corner clusters is fully transparent. No haze, fog, wash, soil base, water surface, solid backdrop, cast-shadow field, checkerboard or broad semiopaque region. No tabletop, decorative border, railing, bridge, building, lantern, tree trunk, hanging branch across screen, card, hero, UI, text, logo or numbers. Foreground must be reusable cutouts rather than a second background scene.",
+    "referenced_image_paths": [
+      "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-02-background-v1.png",
+      "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png"
+    ],
+    "transparent_background": true
+  },
+  "references": [
+    {
+      "path": "art/scenes/board-02-background-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\board-02-background-v1.png",
+      "sha256": "1a3d2d2a889183b0fa14197496e45d0753081df8f44f73fa9bf47c28a8792354",
+      "purpose": "Exact same-board peach flowers/reeds, miniature scale, ivory/jade/pink daylight; not an approved full board.",
+      "actuallyViewedBeforeCall": true,
+      "viewEvidence": "Exact path opened through tools.view_image in this agent immediately before this call."
+    },
+    {
+      "path": "references/art/continuation-20261127/world-map-style.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+      "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+      "purpose": "User-selected Daoist Q rounded botanical painting and environment color language; no copied labels/layout.",
+      "actuallyViewedBeforeCall": true,
+      "viewEvidence": "Exact path opened through tools.view_image in this agent immediately before this call."
+    }
+  ],
+  "evidence": {
+    "schema": "lingfu-duiyi.actual-builtin-board-layer-receipt.v1",
+    "tool": "image_gen.imagegen",
+    "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a23f7a-a92b-7b63-bfdb-ba26fbef4b12 as C:\\Users\\luyua\\.codex\\generated_images\\01a23f7a-a92b-7b63-bfdb-ba26fbef4b12\\exec-905b14c6-d21d-40f7-8208-f9b1f039c2ce.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "builtinOutputPath": "C:\\Users\\luyua\\.codex\\generated_images\\01a23f7a-a92b-7b63-bfdb-ba26fbef4b12\\exec-905b14c6-d21d-40f7-8208-f9b1f039c2ce.png",
+    "savedProjectPath": "art/scenes/sources/board-02-foreground-v1-native.png",
+    "sha256": "53d26d20a3e915a004e2f90d6bd6c100c2b59f8310eca94be7a136665f25bf32",
+    "copiedByteIdentically": true,
+    "imagegenActuallyCalled": true,
+    "captureSameExecAsTool": true,
+    "captureBoundaryNote": null,
+    "actualModel": null,
+    "actualQuality": null,
+    "native": {
+      "size": [
+        1672,
+        941
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "transparentPixels": 1523084,
+      "actualNativeNoUpscale": true
+    },
+    "recordedAt": "2026-12-04T05:56:31.345105+00:00"
+  },
+  "acceptance": "candidate_pending_technical_and_user_review",
+  "noSourcePixelsRescaled": true,
+  "unityValidation": "not_started"
+}

@@ -7,7 +7,7 @@
       "path": "animations/collectible-f01-minion-07/front3q/idle/source/frame-01-v1.png",
       "sha256": "106851ba548580d5ea612e320f657a483a9a0c33d4a49a3fafca796cb076852a",
       "generationRecord": "animations/collectible-f01-minion-07/front3q/idle/source/frame-01-v1.png.generation.json",
-      "generationRecordSha256": "2e4ee291165b88f749847679517ac70c571f252f12d5d3f344e12d35e7b877a0",
+      "generationRecordSha256": "6aa282a73ee3ddbb9373fa3d15367b6c3610368f2d76d3fdd8f836e9f39f0214",
       "nativePixelHash": "40ba34867b529e2a698727907b693c78e9ea0bbbbff33fdfd4681ae43920ce88",
       "phase": "rest",
       "measurement": {
@@ -74,8 +74,8 @@
       "alphaCleanupChangedPixelCount": 25131
     }
   ],
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "actualModel": null,
   "actualQuality": null,
@@ -88,5 +88,21 @@
     45,
     45
   ],
-  "sourceScale": 1
+  "sourceScale": 1,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "7套全部通过",
+    "evidence": "records/user-reviews/20261204/anim-collectible-f01-minion-07-portrait-idle.json",
+    "evidenceSha256": "ba210f35e358a5b541e015d88c94156955411f6580ed9c2d2e217337912f0a29",
+    "observedAt": "2026-12-04T05:25:55.589900+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-07/front3q/idle/atlas.png",
+      "sha256": "47a21c4a80e3a3fa1b69f3fadfb80d38be9117ed72a78157cbfb02984b583f75"
+    },
+    "reviewedSequenceSha256": "434f7f6e0b03f90237b40b0eed818b819bac452c16f46e68db0a625732528cd0",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

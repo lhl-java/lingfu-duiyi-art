@@ -1,0 +1,93 @@
+{
+  "schema": "lingfu-duiyi.scene01-native-assembly.v1",
+  "recordedAt": "2026-12-04T05:43:50.564141+00:00",
+  "assetId": "scene-01",
+  "file": "delivery/scenes/login/candidates/background-native-tiles-20261204-v1.png",
+  "sha256": "b077efc13c509be0341e86d192982db7c6bf7706506c202f73fb304a75d65f7c",
+  "canvas": [
+    1920,
+    1080
+  ],
+  "mode": "RGB",
+  "sources": [
+    {
+      "side": "left",
+      "source": "art/scenes/scene-01-native-tiles/left-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\scene-01-native-tiles\\left-v1.png",
+      "sha256": "d3caa1d9eb1b1e3ec9fa6805ce0a7c2d4f95fa2e57757c500864343006555300",
+      "crop": [
+        0,
+        87,
+        1254,
+        1167
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "scale": 1,
+      "generationRecord": "art/scenes/scene-01-native-tiles/left-v1.png.generation.json",
+      "actualReferences": [
+        {
+          "path": "references/art/continuation-20261127/world-map-style.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+          "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+          "purpose": "道家Q版环境色、圆润山体与云海、青玉/暖象牙/细金材质；仅风格，不复制地图文字/布局",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ]
+    },
+    {
+      "side": "right",
+      "source": "art/scenes/scene-01-native-tiles/right-v1.png",
+      "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\scene-01-native-tiles\\right-v1.png",
+      "sha256": "dd67fa02e098d822cf759eed96d5a0fd4f061f4a0dd41764da2698e68bc6dd43",
+      "crop": [
+        0,
+        87,
+        1254,
+        1167
+      ],
+      "offset": [
+        666,
+        0
+      ],
+      "scale": 1,
+      "generationRecord": "art/scenes/scene-01-native-tiles/right-v1.png.generation.json",
+      "actualReferences": [
+        {
+          "path": "art/scenes/scene-01-native-tiles/left-v1.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\art\\scenes\\scene-01-native-tiles\\left-v1.png",
+          "sha256": "d3caa1d9eb1b1e3ec9fa6805ce0a7c2d4f95fa2e57757c500864343006555300",
+          "purpose": "实际左原画：同场景云海高度/颜色/光照及原生重叠区衔接；候选非已验收",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        },
+        {
+          "path": "references/art/continuation-20261127/world-map-style.png",
+          "absolutePath": "E:\\work\\lingfu-duiyi-art\\references\\art\\continuation-20261127\\world-map-style.png",
+          "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+          "purpose": "道家Q版地图画法及青玉/暖象牙/金色环境风格，禁止复制文字和UI",
+          "actuallyViewedBeforeCall": true,
+          "actuallyAttached": true
+        }
+      ]
+    }
+  ],
+  "single1920NativeImage": false,
+  "sourceScale": 1,
+  "sourceFilesUnchanged": true,
+  "operation": "native_1to1_crop_and_fixed_alpha_crossfade_of_two_genuine_painted_tiles",
+  "transitionCanvasX": [
+    666,
+    1253
+  ],
+  "transitionMask": "E:\\work\\lingfu-duiyi-art\\qa\\continuation-20261204\\scene01-native-tiles\\native-overlap-mask.png",
+  "transitionMaskSHA256": "ad8462b3ff3cdabb60b22bf47204660136c8d4f7e73b11ceabb07ebbfddfa0ba",
+  "userVisualReviewPending": true,
+  "artAcceptance": "candidate_pending_user_review",
+  "sceneAssemblyMethodPresentedForVisualReview": true,
+  "unityValidation": "not_started",
+  "releaseReady": false
+}

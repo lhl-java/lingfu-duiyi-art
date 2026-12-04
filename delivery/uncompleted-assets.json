@@ -1,5 +1,5 @@
 {
-  "recordedAt": "2026-12-03T15:46:12.941266+00:00",
+  "recordedAt": "2026-12-04T06:03:44.428432+00:00",
   "staticUseCases": [
     {
       "rowId": "ui-001",
@@ -1408,14 +1408,13 @@
       "name": "登录仙山牌亭",
       "category": "scene-background",
       "state": "default",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "expectedFile": "delivery/scenes/login/background.png",
-      "actualFile": null,
+      "actualFile": "delivery/scenes/login/candidates/background-native-tiles-20261204-v1.png",
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
+        "完整1920x1080登录背景由两张真实原生画作按1:1裁切/固定alpha衔接，画面和场景拼装方案待人审",
+        "待正式登录UI背景接入及Unity实际核验"
       ]
     },
     {
@@ -2041,141 +2040,6 @@
       ]
     },
     {
-      "id": "anim-collectible-f01-minion-01-portrait-exit",
-      "entityId": "collectible-f01-minion-01",
-      "action": "exit",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-03-portrait-idle",
-      "entityId": "collectible-f01-minion-03",
-      "action": "idle",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-03-portrait-enter",
-      "entityId": "collectible-f01-minion-03",
-      "action": "enter",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-03-portrait-attack",
-      "entityId": "collectible-f01-minion-03",
-      "action": "attack",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-03-portrait-hurt",
-      "entityId": "collectible-f01-minion-03",
-      "action": "hurt",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-03-portrait-exit",
-      "entityId": "collectible-f01-minion-03",
-      "action": "exit",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-04-portrait-idle",
-      "entityId": "collectible-f01-minion-04",
-      "action": "idle",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-04-portrait-enter",
-      "entityId": "collectible-f01-minion-04",
-      "action": "enter",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-04-portrait-attack",
-      "entityId": "collectible-f01-minion-04",
-      "action": "attack",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-04-portrait-hurt",
-      "entityId": "collectible-f01-minion-04",
-      "action": "hurt",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-04-portrait-exit",
-      "entityId": "collectible-f01-minion-04",
-      "action": "exit",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-05-portrait-enter",
-      "entityId": "collectible-f01-minion-05",
-      "action": "enter",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-05-portrait-attack",
-      "entityId": "collectible-f01-minion-05",
-      "action": "attack",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-05-portrait-exit",
-      "entityId": "collectible-f01-minion-05",
-      "action": "exit",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-06-portrait-enter",
-      "entityId": "collectible-f01-minion-06",
-      "action": "enter",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
       "id": "anim-collectible-f01-minion-06-portrait-attack",
       "entityId": "collectible-f01-minion-06",
       "action": "attack",
@@ -2194,36 +2058,9 @@
       ]
     },
     {
-      "id": "anim-collectible-f01-minion-07-portrait-idle",
-      "entityId": "collectible-f01-minion-07",
-      "action": "idle",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-07-portrait-enter",
-      "entityId": "collectible-f01-minion-07",
-      "action": "enter",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
       "id": "anim-collectible-f01-minion-07-portrait-attack",
       "entityId": "collectible-f01-minion-07",
       "action": "attack",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-07-portrait-hurt",
-      "entityId": "collectible-f01-minion-07",
-      "action": "hurt",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
         "direct_2d_keyframes_not_yet_generated"
@@ -5164,33 +5001,6 @@
       ]
     },
     {
-      "id": "anim-classic-shuihu-wusong-portrait-attack",
-      "entityId": "classic-shuihu-wusong",
-      "action": "attack",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-shuihu-wusong-portrait-exit",
-      "entityId": "classic-shuihu-wusong",
-      "action": "exit",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-shuihu-luzhishen-portrait-enter",
-      "entityId": "classic-shuihu-luzhishen",
-      "action": "enter",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
       "id": "anim-classic-xiyou-zhubajie-portrait-enter",
       "entityId": "classic-xiyou-zhubajie",
       "action": "enter",
@@ -5229,24 +5039,6 @@
     {
       "id": "anim-classic-xiyou-zhubajie-portrait-exit",
       "entityId": "classic-xiyou-zhubajie",
-      "action": "exit",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-xiyou-tangsanzang-portrait-attack",
-      "entityId": "classic-xiyou-tangsanzang",
-      "action": "attack",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-xiyou-tangsanzang-portrait-exit",
-      "entityId": "classic-xiyou-tangsanzang",
       "action": "exit",
       "acceptanceStatus": "not_reviewed",
       "blockers": [

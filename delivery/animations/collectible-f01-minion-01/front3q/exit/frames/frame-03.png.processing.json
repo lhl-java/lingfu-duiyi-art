@@ -7,7 +7,7 @@
       "path": "animations/collectible-f01-minion-01/front3q/exit/source/frame-04-v1.png",
       "sha256": "8b84a5a02e997ae4929531a25261cac0372cfd098139519825fcdca37cbbed5b",
       "generationRecord": "animations/collectible-f01-minion-01/front3q/exit/source/frame-04-v1.png.generation.json",
-      "generationRecordSha256": "430a253d627b1f3d677e631af6fde5e2cd0962c5718db56d11e60a1b5453233a",
+      "generationRecordSha256": "ed539ee40d2db6fb5de0c9444c3c330b40b5bfd03d406e03e80f017cd3d164a0",
       "nativeCanvas": [
         1254,
         1254
@@ -78,8 +78,8 @@
   ],
   "actualModel": null,
   "actualQuality": null,
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "canvas": [
     1344,
@@ -91,5 +91,21 @@
   ],
   "sourceScale": 1,
   "upscaled": false,
-  "alphaCleanupChangedPixelCount": 51177
+  "alphaCleanupChangedPixelCount": 51177,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "14套全部通过",
+    "evidence": "records/user-reviews/20261204/anim-collectible-f01-minion-01-portrait-exit.json",
+    "evidenceSha256": "4c1fbe5da0aec3754ba6474690ded84e1bdd936f4f87b5795fa3014b8f66bc67",
+    "observedAt": "2026-12-04T05:52:06.386594+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-01/front3q/exit/atlas.png",
+      "sha256": "a24c9a8878851f2571c6c31f993fbe536e15dd613e12ce6c5906ad2031b98d82"
+    },
+    "reviewedSequenceSha256": "b8170bc1a119c181b9a25ce28b1caee04dec889654bef960beb2015bdec5b142",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

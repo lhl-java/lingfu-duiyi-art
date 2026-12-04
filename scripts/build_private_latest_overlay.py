@@ -102,6 +102,11 @@ def sha256(content):
     return hashlib.sha256(content).hexdigest()
 
 
+def replaceable_overlay_path(path):
+    return path in {'README.md', 'restore-latest.py',
+                    '.github/workflows/verify-latest-restore.yml'} or path.startswith('latest/')
+
+
 def reachable_objects(commit, excluded=None, allow_missing_blobs=False):
     command = ['rev-list', '--objects', '--no-object-names']
     if allow_missing_blobs:
@@ -119,11 +124,11 @@ def reachable_objects(commit, excluded=None, allow_missing_blobs=False):
     return result
 
 
-def recovery_pack(target, payload_oids):
+def recovery_pack(target, payload_oids, overlay_parent):
     # An overwritten blob can still be required by an earlier target parent.
     # Include every such historical object absent from the restoration layers.
     baseline = reachable_objects(PUBLIC_BASE)
-    older_overlay = reachable_objects(OVERLAY_PARENT, allow_missing_blobs=True)
+    older_overlay = reachable_objects(overlay_parent, allow_missing_blobs=True)
     target_objects = reachable_objects(target)
     target_range = reachable_objects(target, PUBLIC_BASE)
     if target_range != target_objects - baseline:
@@ -193,15 +198,16 @@ def check_publication(content, target_files):
     return publication
 
 
-def readme(target, target_tree, counts):
+def readme(target, target_tree, counts, branch, overlay_parent):
     return f'''# 灵符对弈最新私有迁移增量
 
 此分支保留既有冻结增量，并追加冻结之后的精确文件差分、Git 元数据及恢复完整历史所必需且未在前置层出现的旧版文件对象。它不是整款游戏美术验收结论；本构建脚本也不会声称最新恢复已经验证成功。
 
 - 私有仓库：{PRIVATE_HTTPS.removesuffix('.git')}
-- 本窗口分支：`{BRANCH}`。
+- 本窗口分支：`{branch}`。
 - 公开历史固定基线：`{PUBLIC_BASE}`，来源 {PUBLIC_URL}。
 - 已有私有冻结增量父提交：`{OVERLAY_PARENT}`，其 `checkpoint/`、`restore.py` 原样保留。
+- 本次正常提交的直接父提交：`{overlay_parent}`，保留此前的验证回执和备份历史。
 - 前置冻结恢复项目提交：`{FROZEN}`，树 `{FROZEN_TREE}`。
 - 本次恢复目标项目提交：`{target}`，树 `{target_tree}`。
 - 精确差分：新增 {counts['added']}、修改 {counts['modified']}、删除 {counts['deleted']}；删除只描述新目标树，不修改既有冻结分支。
@@ -211,7 +217,7 @@ def readme(target, target_tree, counts):
 需要 Git、Git LFS 命令及 Python 3，并具有私有仓库读取权限。选用两个不存在的新目录，在 E 盘执行：
 
 ```powershell
-git clone --config core.autocrlf=false --single-branch --branch {BRANCH} {PRIVATE_HTTPS} E:\\work\\lingfu-latest-overlay
+git clone --config core.autocrlf=false --single-branch --branch {branch} {PRIVATE_HTTPS} E:\\work\\lingfu-latest-overlay
 python E:\\work\\lingfu-latest-overlay\\restore-latest.py E:\\work\\lingfu-latest-restored --receipt E:\\work\\lingfu-latest-verification.json
 ```
 
@@ -221,16 +227,16 @@ python E:\\work\\lingfu-latest-overlay\\restore-latest.py E:\\work\\lingfu-lates
 
 恢复脚本会逐文件校验 `PUBLICATION_MANIFEST.json` 的真实字节数及 SHA-256，核对完整 Git 对象图、`fsck`、无对象借用、非浅或 partial 检出、LFS、子模块和验收记录。输出回执必须位于恢复目录之外。恢复后从项目内 `docs/PRIVATE-MIGRATION-20261203.md` 接续。
 
-`latest/restore.json` 与 `latest/difference.json` 保存本次实际目标和差分。随分支提供的 GitHub Actions 工作流在独立运行器恢复，只有成功后才向一个全新 `migration/lingfu-art-20261203-verified-<run>-<attempt>` 分支正常提交验证报告；不会覆盖冻结分支或默认分支。在实际取得并核对成功回执之前，继续保留旧机器及 C 盘文件。
+`latest/restore.json` 与 `latest/difference.json` 保存本次实际目标和差分。随分支提供的 GitHub Actions 工作流在独立运行器恢复，只有成功后才向一个全新 `{branch}-verified-<run>-<attempt>` 分支正常提交验证报告；不会覆盖冻结分支或默认分支。C 盘已执行的精确重复文件清理记录见恢复项目 `records/disk-cleanup-20261204/`；其余唯一素材继续保留。
 '''.encode('utf-8')
 
 
-def create_commit(output, written, target):
+def create_commit(output, written, target, overlay_parent):
     index = output / '.isolated-git-index'
     env = environment()
     env['GIT_INDEX_FILE'] = str(index)
     try:
-        git('read-tree', OVERLAY_PARENT, env=env)
+        git('read-tree', overlay_parent, env=env)
         update = []
         for rel in sorted(written):
             path = output / rel
@@ -246,15 +252,15 @@ def create_commit(output, written, target):
                    f'Exact recoverable project: {target}\n'
                    f'Frozen overlay parent retained: {OVERLAY_PARENT}\n'
                    'No existing branch, source working tree or source index is changed.\n')
-        commit = git('commit-tree', tree, '-p', OVERLAY_PARENT, '-m', message, env=env).decode('ascii').strip()
+        commit = git('commit-tree', tree, '-p', overlay_parent, '-m', message, env=env).decode('ascii').strip()
         if not HEX.fullmatch(commit):
             raise ValueError('Git did not create a valid normal overlay commit.')
-        if git('rev-parse', commit + '^', env=env).decode('ascii').strip() != OVERLAY_PARENT:
+        if git('rev-parse', commit + '^', env=env).decode('ascii').strip() != overlay_parent:
             raise ValueError('The overlay commit parent was not preserved.')
-        original = tree_files(OVERLAY_PARENT)
+        original = tree_files(overlay_parent)
         created = tree_files(commit)
         for path, entry in original.items():
-            if path != 'README.md' and created.get(path) != entry:
+            if not replaceable_overlay_path(path) and created.get(path) != entry:
                 raise ValueError(f'Frozen overlay content changed unexpectedly: {path}')
         return commit, tree
     finally:
@@ -267,11 +273,20 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--target', required=True, help='Full, immutable project commit SHA.')
     parser.add_argument('--output', required=True, type=Path, help='A new directory on the E drive.')
+    parser.add_argument('--parent-overlay', default=OVERLAY_PARENT,
+                        help='An existing private overlay descendant retained as the normal commit parent.')
+    parser.add_argument('--branch', default=BRANCH,
+                        help='Exact dated migration branch; never the public origin.')
     parser.add_argument('--create-commit', action='store_true',
                         help='Create an unreferenced normal child commit with an isolated index; never push.')
     args = parser.parse_args()
     if not HEX.fullmatch(args.target):
         raise ValueError('--target must be a full SHA-1 commit ID.')
+    if not HEX.fullmatch(args.parent_overlay):
+        raise ValueError('--parent-overlay must be a full SHA-1 commit ID.')
+    if not re.fullmatch(r'migration/lingfu-art-\d{8}', args.branch):
+        raise ValueError('Only dated project-private migration branches are permitted.')
+    git('merge-base', '--is-ancestor', OVERLAY_PARENT, args.parent_overlay)
     output = args.output.resolve()
     if output.exists():
         raise ValueError('Choose a new output directory; existing output is never overwritten.')
@@ -288,7 +303,7 @@ def main():
     source_index_before = source_index_fingerprint()
     frozen_files = tree_files(FROZEN)
     target_files = tree_files(args.target)
-    parent_files = tree_files(OVERLAY_PARENT)
+    parent_files = tree_files(args.parent_overlay)
     target_tree = git('rev-parse', args.target + '^{tree}').decode('ascii').strip()
     required_templates = {
         'restore-latest.py': 'scripts/restore_private_latest.py',
@@ -319,14 +334,15 @@ def main():
         changes.append(row)
         payload['latest/payload/' + path] = content
     packed, metadata_count, coverage = recovery_pack(
-        args.target, {row['gitBlob'] for row in changes if row['status'] != 'D'})
+        args.target, {row['gitBlob'] for row in changes if row['status'] != 'D'}, args.parent_overlay)
     counts = dict(added=sum(row['status'] == 'A' for row in changes),
                   modified=sum(row['status'] == 'M' for row in changes),
                   deleted=sum(row['status'] == 'D' for row in changes))
     config = dict(schema='lingfu-duiyi.latest-private-recovery-overlay.v1',
         preparedAt=datetime.now(timezone.utc).isoformat(),
         privateRemote=PRIVATE_URL, privateRepository=PRIVATE_HTTPS.removesuffix('.git'),
-        privateBranch=BRANCH, privateOverlayParent=OVERLAY_PARENT,
+        privateBranch=args.branch, privateOverlayParent=OVERLAY_PARENT,
+        overlayCommitParent=args.parent_overlay,
         frozenCommit=FROZEN, frozenTree=FROZEN_TREE,
         frozenRestoreConfigPath='checkpoint/restore.json',
         publicBaselineCommit=PUBLIC_BASE, publicBaselineUrl=PUBLIC_URL,
@@ -353,10 +369,12 @@ def main():
     written['latest/difference.json'] = json_bytes(difference)
     for destination, source in required_templates.items():
         written[destination] = blob(target_files[source]['gitBlob'])
-    written['README.md'] = readme(args.target, target_tree, counts)
+    workflow = '.github/workflows/verify-latest-restore.yml'
+    written[workflow] = written[workflow].replace(BRANCH.encode(), args.branch.encode())
+    written['README.md'] = readme(args.target, target_tree, counts, args.branch, args.parent_overlay)
     for rel in written:
         safe_path(rel)
-        if rel in parent_files and rel != 'README.md':
+        if rel in parent_files and not replaceable_overlay_path(rel):
             raise ValueError(f'New preparation would overwrite existing frozen overlay content: {rel}')
     output.mkdir(parents=True)
     for rel, content in written.items():
@@ -365,15 +383,15 @@ def main():
         path.write_bytes(content)
     overlay_commit = overlay_tree = None
     if args.create_commit:
-        overlay_commit, overlay_tree = create_commit(output, written, args.target)
+        overlay_commit, overlay_tree = create_commit(output, written, args.target, args.parent_overlay)
     if git('rev-parse', 'HEAD').decode('ascii').strip() != head_before:
         raise RuntimeError('Source HEAD changed concurrently; inspect before publishing the prepared result.')
     if source_index_fingerprint() != source_index_before:
         raise RuntimeError('Source index changed concurrently; inspect before publishing the prepared result.')
     print(json.dumps(dict(output=str(output), projectCommit=args.target,
-        projectTree=target_tree, overlayParent=OVERLAY_PARENT,
+        projectTree=target_tree, overlayParent=args.parent_overlay,
         overlayCommit=overlay_commit, overlayTree=overlay_tree,
-        suggestedPrivateBranch=BRANCH, fixedPrivateRemote=PRIVATE_URL,
+        suggestedPrivateBranch=args.branch, fixedPrivateRemote=PRIVATE_URL,
         filesPrepared=len(written), payloadFiles=len(payload), payloadBytes=config['payloadBytes'],
         differenceCounts=counts, metadataPackBytes=len(packed), metadataObjectCount=metadata_count,
         recoveryMissingObjectCount=coverage['missingObjectCount'],

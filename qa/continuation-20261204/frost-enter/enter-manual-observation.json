@@ -1,0 +1,68 @@
+{
+  "entityId": "collectible-f01-minion-07",
+  "entityName": "霜眉剑师",
+  "actionId": "enter",
+  "recordedAt": "2026-12-04T05:34:21.531467+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261204/frost-enter/enter-native-contact.png",
+    "qa/continuation-20261204/frost-enter/enter-native-foot-grid.png",
+    "qa/continuation-20261204/frost-enter/frame-03-v2-light-dark.png",
+    "qa/continuation-20261204/frost-enter/frame-04-cleaned-native-crop.png"
+  ],
+  "sourceAnchorTopLeft": [
+    677.5,
+    1225
+  ],
+  "anchorTopLeft": [
+    722.5,
+    1270
+  ],
+  "originalSpeedPlaybackActuallyViewed": false,
+  "sourceTransformsApplied": false,
+  "observations": [
+    "Six independent natural greeting phases: gather, partial upper-hand lift, full open-palm present, warm smiling crest, hand collection, two-hand ready rest.",
+    "White-haired, white-browed elderly FEMALE identity, jade/ivory/gold fur-trimmed costume, one complete black-gold sheathed sword and both boots preserved.",
+    "Frame3 prior large backdrop wash is removed by genuine built-in image edit. Frame4 dark-background native crop after uniform alpha<=8 cleanup shows no broad backdrop patch.",
+    "Boot bottom7px contour support spread remains small; no per-frame adjustment or sole snapping."
+  ],
+  "bootSupportRangeNativePixels": {
+    "viewer-left": {
+      "xRange": 2.5,
+      "soleYRange": 2
+    },
+    "viewer-right": {
+      "xRange": 2.0,
+      "soleYRange": 3
+    }
+  },
+  "warnings": [
+    {
+      "id": "reveal_waist_ornament_variation",
+      "severity": "review_required",
+      "frames": [
+        3,
+        4,
+        5
+      ],
+      "note": "At frame4 greeting crest the gold waist clasp and chain folds vary visibly from neighboring drawings. Judge continuity at original speed; native art retained and no procedural repair was applied."
+    },
+    {
+      "id": "frame3_native_copy_after_path_parse_correction",
+      "severity": "provenance_disclosure",
+      "frame": 3,
+      "note": "Receipt written in actual generation exec; exact returned native PNG copied in next exec after correcting overbroad path parsing. captureSameExec=false remains explicit and exact SHA-bound exception documented."
+    }
+  ],
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "postPackageContactsActuallyViewed": true,
+  "postPackageViewTool": "tools.view_image",
+  "postPackageInspectedFiles": [
+    "delivery/animations/collectible-f01-minion-07/front3q/enter/previews/contact-light-dark.png",
+    "delivery/animations/collectible-f01-minion-07/front3q/enter/previews/contact-128-light-dark.png"
+  ]
+}

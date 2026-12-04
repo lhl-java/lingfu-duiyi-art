@@ -1,0 +1,46 @@
+{
+  "motionObservation": "已实际查看六帧原生明暗联系表：双枝低放、收胸准备、半闭眼致意、画面右枝抬起挥别、双枝再收胸、低放半闭眼收定。刚性桃木剑身直立，圆脸玉眼、云护手、柄顶桃花、两枝花叶、玉饰红穗、青丝带和双圆木足完整。第3帧双枝相对第2帧重新张开后接第4帧挥别，需原速审核其节奏。",
+  "rootObservation": "实际查看原生1:1木足grid：左右soleY依次1209/1209、1209/1210、1209/1209、1210/1209、1209/1209、1208/1208，母图1208/1208；左proxy464.5/463.5/463/462.5/465/465，右686/688/687/686.5/685/686。足底最大Y偏2px、X偏2px；木剑尖未计入地面，未程序平移、缩放、旋转、镜像、变形或脚底吸附。",
+  "warnings": [
+    {
+      "id": "original_speed_exit_requires_human_review",
+      "severity": "review_required",
+      "note": "已实看静态联系表和木足grid；未使用GUI观看560ms实速。80/80/80/80/80/160ms、leave@400ms及2→3→4枝臂张合、5→6收定需要用户原速审核。"
+    },
+    {
+      "id": "acknowledge_branches_reopen_before_farewell",
+      "severity": "review_required",
+      "note": "第3帧半闭眼致意时双枝比第2帧更展开，随后第4帧右枝挥别，第5帧收胸；请结合原速判断体积与节奏。"
+    }
+  ],
+  "entityId": "collectible-f01-minion-05",
+  "actionId": "exit",
+  "recordedAt": "2026-12-04T05:24:12.663994+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/taomujianling-exit-runtime-v2-native-contact.png",
+    "qa/continuation-20261127/taomujianling-exit-runtime-v2-native-foot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    574.25,
+    1208
+  ],
+  "anchorTopLeft": [
+    619.25,
+    1253
+  ],
+  "sharedRootRegistration": "records/continuation-20261127/taomujianling-registration-plan.json",
+  "sharedRootRegistrationSha256": "44d53f87209a0ef58c14910afbc6685a2299a4d9d91b15bc7cc3d273667e1fb6",
+  "originalSpeedPlaybackActuallyViewed": false,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "postPackageContactsActuallyViewed": true,
+  "postPackageViewTool": "tools.view_image",
+  "postPackageInspectedFiles": [
+    "delivery/animations/collectible-f01-minion-05/front3q/exit/previews/contact-light-dark.png",
+    "delivery/animations/collectible-f01-minion-05/front3q/exit/previews/contact-128-light-dark.png"
+  ]
+}

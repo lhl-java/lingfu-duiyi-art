@@ -1,0 +1,266 @@
+{
+  "id": "master-classic-xiyou-zhubajie",
+  "name": "猪八戒·经典人物扩展母图",
+  "system": "characters/classic-literature",
+  "category": "character-master",
+  "entityId": "classic-xiyou-zhubajie",
+  "scopeGroupId": "classic-literature-01",
+  "sourceGroup": "西游",
+  "basis": "authorized_append_independent_character_art_group",
+  "evidence": [
+    "records/user-reviews/20261129/classic-character-roster-append.json",
+    "records/continuation-20261127/classic-character-expansion-proposal.json",
+    "records/continuation-20261127/classic-expansion-contract-patch.json"
+  ],
+  "quantity": 1,
+  "usage": "独立完整透明角色母图；统一项目道家Q版画风，保留经典人物身份。卡面和动作另行制作验收。",
+  "identityMotifs": "钉耙、猪耳猪鼻、宽袍",
+  "specification": {
+    "requestedCanvas": [
+      1344,
+      1344
+    ],
+    "actualNativeCanvas": [
+      1254,
+      1254
+    ],
+    "actualOutputCanvas": [
+      1344,
+      1344
+    ],
+    "nativeSourceMinimum": [
+      1024,
+      1024
+    ],
+    "format": "PNG",
+    "colorSpace": "sRGB",
+    "alphaRequired": true,
+    "noUpscaleClaim": true,
+    "exportCanvasMayUsePaddingWithoutUpscale": true,
+    "unitySpriteType": "Single",
+    "pivotNormalized": [
+      0.5,
+      0.5
+    ],
+    "ppuSuggested": 100,
+    "filterSuggested": "Bilinear",
+    "wrapSuggested": "Clamp",
+    "mipmapsSuggested": false,
+    "nineSliceBorderLBRTPixels": null,
+    "basisNote": "用户已审核此确切SHA的静态母图；1254原生RGBA像素保持1:1，每边45px透明补边成1344。动作、色彩编码和Unity另验。",
+    "colorSpaceVerified": false,
+    "actualColorMetadata": {
+      "sRGBChunkPresent": false,
+      "iccProfilePresent": false,
+      "colorSpaceVerified": false,
+      "metadataPreservedInSource": true,
+      "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
+    },
+    "sourceScale": 1
+  },
+  "sourceDesignPath": "classic-expansion-20261129/zhubajie-master-v1/source.png",
+  "formalOutputPath": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+  "previewPath": "classic-expansion-20261129/zhubajie-master-v1/light-dark-512.png",
+  "production": "processed",
+  "artAcceptance": "accepted",
+  "unityValidation": "not_started",
+  "variants": [
+    {
+      "id": "master-classic-xiyou-zhubajie::default",
+      "state": "default",
+      "outputPath": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+      "production": "processed",
+      "artAcceptance": "accepted",
+      "unityValidation": "not_started",
+      "actualCanvas": [
+        1344,
+        1344
+      ],
+      "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40",
+      "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-source-link.json",
+      "formalFileExists": true,
+      "actualOutputPath": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+      "mode": "RGBA",
+      "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261127/classic-xiyou-zhubajie-master.json",
+        "classic-expansion-20261129/zhubajie-master-v1/qa.json"
+      ],
+      "actualFileExists": true,
+      "candidateStatus": "accepted_static_master_identity",
+      "userVisualReviewPending": false,
+      "candidateBatchDate": "20261127",
+      "originalOutputPath": "delivery/characters/classic-xiyou-zhubajie/master.png",
+      "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
+        "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+          "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+        }
+      },
+      "userVisualReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
+        "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
+        "source": "user_message_in_current_chat",
+        "quote": "这 9 张新增角色母图全部通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+        "observedAt": "2026-11-30T12:56:08.644473+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+          "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+        }
+      },
+      "userVisualReviewStatus": "confirmed",
+      "visualReview": {
+        "at": "2026-11-30T12:56:23.763521+00:00",
+        "scope": "static_character_master_identity_and_silhouette_only",
+        "humanReview": {
+          "status": "confirmed",
+          "reviewerType": "human_user",
+          "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
+          "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
+          "source": "user_message_in_current_chat",
+          "quote": "这 9 张新增角色母图全部通过",
+          "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+          "observedAt": "2026-11-30T12:56:08.644473+00:00",
+          "timestampEvidence": "recorded_observation_time_not_message_service_time",
+          "candidate": {
+            "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+            "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+          }
+        },
+        "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+        "animationAccepted": false,
+        "colorSpaceVerified": false,
+        "unityValidated": false
+      },
+      "originalPackageIsPreApprovalHistoricalSnapshot": true,
+      "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+      "generationRecordSha256": "05d02942845194ddd8e9a76fb75744ad862e8269d4005226b363f993bad10915",
+      "processingRecordSha256": "b529342b1400197dafb425cd2b57909b082494cfd91c30bd254455651b54f41f",
+      "sourceScale": 1,
+      "pivotNormalized": [
+        0.5,
+        0.5
+      ],
+      "actionRoot": null
+    }
+  ],
+  "directions": [
+    "portrait-front-three-quarter"
+  ],
+  "actions": [
+    "enter",
+    "idle",
+    "attack",
+    "hurt",
+    "exit"
+  ],
+  "gaps": [
+    "卡面与玩法定义未纳入本角色美术扩展",
+    "待Unity下一阶段接入验证",
+    "5动作仍需独立绘制关键帧、实测动画根点和用户速度验收"
+  ],
+  "plannedSourceDesignPath": "art/characters/classic-xiyou-zhubajie-master-v1.png",
+  "actualReferenceInputRecord": "records/continuation-20261127/classic-master-actual-reference-inputs.json",
+  "isProducedByBattlefieldPortraitCrop": false,
+  "gameplayCardStatus": "not_defined_by_character_art_authorization",
+  "actualOutputPath": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+  "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40",
+  "actualNativeCanvas": [
+    1254,
+    1254
+  ],
+  "actualOutputCanvas": [
+    1344,
+    1344
+  ],
+  "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-source-link.json",
+  "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-processing.json",
+  "qaEvidence": [
+    "qa/continuation-20261127/classic-xiyou-zhubajie-master.json",
+    "classic-expansion-20261129/zhubajie-master-v1/qa.json"
+  ],
+  "candidateStatus": "accepted_static_master_identity",
+  "userVisualReviewPending": false,
+  "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
+    "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
+    "source": "user_message_in_current_chat",
+    "quote": "这 9 张新增角色母图全部通过",
+    "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+    "observedAt": "2026-11-30T12:56:08.644473+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "candidate": {
+      "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+      "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+    }
+  },
+  "userVisualReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
+    "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
+    "source": "user_message_in_current_chat",
+    "quote": "这 9 张新增角色母图全部通过",
+    "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+    "observedAt": "2026-11-30T12:56:08.644473+00:00",
+    "timestampEvidence": "recorded_observation_time_not_message_service_time",
+    "candidate": {
+      "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+      "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+    }
+  },
+  "userVisualReviewStatus": "confirmed",
+  "visualReview": {
+    "at": "2026-11-30T12:56:23.763521+00:00",
+    "scope": "static_character_master_identity_and_silhouette_only",
+    "humanReview": {
+      "status": "confirmed",
+      "reviewerType": "human_user",
+      "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
+      "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
+      "source": "user_message_in_current_chat",
+      "quote": "这 9 张新增角色母图全部通过",
+      "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+      "observedAt": "2026-11-30T12:56:08.644473+00:00",
+      "timestampEvidence": "recorded_observation_time_not_message_service_time",
+      "candidate": {
+        "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+        "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+      }
+    },
+    "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+    "animationAccepted": false,
+    "colorSpaceVerified": false,
+    "unityValidated": false
+  },
+  "originalPackageIsPreApprovalHistoricalSnapshot": true,
+  "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+  "actualFileExists": true,
+  "formalFileExists": true,
+  "generationRecordSha256": "05d02942845194ddd8e9a76fb75744ad862e8269d4005226b363f993bad10915",
+  "processingRecordSha256": "b529342b1400197dafb425cd2b57909b082494cfd91c30bd254455651b54f41f",
+  "sourceScale": 1,
+  "pivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "actionRoot": null,
+  "originalFormalOutputPath": "delivery/characters/classic-xiyou-zhubajie/master.png"
+}

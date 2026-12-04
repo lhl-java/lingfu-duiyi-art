@@ -30,7 +30,23 @@
   ],
   "actualModel": null,
   "actualQuality": null,
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
-  "unityValidation": "not_started"
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
+  "unityValidation": "not_started",
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "14套全部通过",
+    "evidence": "records/user-reviews/20261204/anim-collectible-f01-minion-04-portrait-exit.json",
+    "evidenceSha256": "96e22fcf247a47828356cfc3cd68ee18a31a72dd07b38fdad1143ba39fb357c0",
+    "observedAt": "2026-12-04T05:52:06.386594+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-04/front3q/exit/atlas.png",
+      "sha256": "21c2a9ee06c3379976cbefb13da3ff84853f988005bbb34d4970e0c4ee951aa4"
+    },
+    "reviewedSequenceSha256": "e1e8e6fa3fe515cee6dcdafd42c9bd009d1782637a4bb21bbf93459d1ac7c16c",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "userVisualReviewPending": false
 }

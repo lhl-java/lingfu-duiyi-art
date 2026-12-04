@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T15:46:12.941266+00:00",
+  "checkedAt": "2026-12-04T06:03:44.428432+00:00",
   "projectName": "灵符对弈",
   "projectDirectory": "E:\\work\\lingfu-duiyi-art",
   "summary": {
@@ -27,8 +27,8 @@
       "fx-sequence": 30,
       "font-support": 1
     },
-    "rowsWithAnyObservedOutput": 476,
-    "observedUseCaseVariants": 752,
+    "rowsWithAnyObservedOutput": 477,
+    "observedUseCaseVariants": 753,
     "unityValidatedRows": 0,
     "cardArtRequired": 121,
     "cardArtGenerated": 121,
@@ -48,25 +48,25 @@
     "cardFrameStateFilesAccepted": 15,
     "staticCardUIPortraitsAccepted": 84,
     "cardPortraitAttackDerivativeAccepted": true,
-    "acceptedActionNativePoses": 354,
-    "acceptedActionFrameOutputFiles": 360,
+    "acceptedActionNativePoses": 480,
+    "acceptedActionFrameOutputFiles": 486,
     "backgroundPlatesGenerated": 6,
     "completeBoardPackagesAccepted": 0,
     "requiredActions": 456,
-    "completeActionsAccepted": 69,
-    "completeActionsProduced": 92,
-    "remainingUnacceptedActions": 387,
+    "completeActionsAccepted": 92,
+    "completeActionsProduced": 95,
+    "remainingUnacceptedActions": 364,
     "requiredFXSequences": 30,
     "acceptedFXSequences": 30,
     "wholeGameArtComplete": false,
     "readyForFinalSubmission": false,
     "countingNote": "用途变体包含复用/派生/适配与静态UI，不等于模型生成原画数；84个卡内肖像与动作帧另外列出，不重复增补清单行。",
-    "completeActionCandidatesProduced": 23,
-    "fullActionPackagesOnDisk": 92,
+    "completeActionCandidatesProduced": 3,
+    "fullActionPackagesOnDisk": 95,
     "uiSpringThemeRequiredStates": 248,
-    "uiSpringThemeAcceptedStates": 8,
+    "uiSpringThemeAcceptedStates": 248,
     "uiSpringControlRequiredStates": 81,
-    "uiSpringControlAcceptedStates": 0,
+    "uiSpringControlAcceptedStates": 81,
     "actionCountingNote": "Produced counts existing complete packages, including candidates; Accepted requires actual human approval. A produced package is not final approval or Unity validation."
   },
   "byCategory": {
@@ -138,7 +138,7 @@
       "requiredVariants": 6,
       "acceptedRows": 0,
       "acceptedVariants": 0,
-      "observedVariantFiles": 1
+      "observedVariantFiles": 2
     },
     "map-prop": {
       "rows": 6,
@@ -211,15 +211,33 @@
     "qa/continuation-20261127/tingfeng-enter-candidate.json",
     "qa/continuation-20261127/tingfeng-attack-candidate.json",
     "qa/continuation-20261127/tingfeng-hurt-candidate.json",
+    "qa/continuation-20261127/tingfeng-exit-candidate.json",
     "qa/continuation-20261127/collectible-f01-minion-02-idle-candidate.json",
     "qa/continuation-20261127/qingzhu-enter-candidate.json",
     "qa/continuation-20261127/qingzhu-attack-candidate.json",
     "qa/continuation-20261127/collectible-f01-minion-02-hurt-candidate.json",
     "qa/continuation-20261127/qingzhu-exit-candidate.json",
+    "qa/continuation-20261127/minion03-idle-candidate.json",
+    "qa/continuation-20261127/minion03-enter-candidate.json",
+    "qa/continuation-20261127/minion03-attack-candidate.json",
+    "qa/continuation-20261127/minion03-hurt-candidate.json",
+    "qa/continuation-20261127/minion03-exit-candidate.json",
+    "qa/continuation-20261127/minion04-idle-candidate.json",
+    "qa/continuation-20261127/minion04-enter-candidate.json",
+    "qa/continuation-20261127/minion04-attack-candidate.json",
+    "qa/continuation-20261127/minion04-hurt-candidate.json",
+    "qa/continuation-20261127/minion04-exit-candidate.json",
     "qa/continuation-20261127/taomujianling-idle-candidate.json",
+    "qa/continuation-20261127/taomujianling-enter-candidate.json",
+    "qa/continuation-20261127/taomujianling-attack-runtime-v2-candidate.json",
     "qa/continuation-20261127/taomujianling-hurt-runtime-v2-candidate.json",
+    "qa/continuation-20261127/taomujianling-exit-runtime-v2-candidate.json",
     "qa/continuation-20261127/guiyanjianshi-idle-candidate.json",
+    "qa/continuation-20261127/guiyanjianshi-enter-runtime-v3-candidate.json",
     "qa/continuation-20261127/guiyanjianshi-hurt-candidate.json",
+    "qa/continuation-20261127/shuangmeijianshi-idle-runtime-v2-candidate.json",
+    "qa/continuation-20261204/frost-enter/enter-candidate.json",
+    "qa/continuation-20261127/shuangmeijianshi-hurt-runtime-v2-candidate.json",
     "qa/hero01-attack-art-acceptance.json",
     "qa/continuation-20261127/hero-02-attack-candidate.json",
     "qa/continuation-20261127/hero-03-attack-candidate.json",
@@ -245,7 +263,10 @@
     "qa/continuation-20261127/linchong-exit-candidate.json",
     "qa/continuation-20261127/wusong-enter-candidate.json",
     "qa/continuation-20261127/wusong-idle-candidate.json",
+    "qa/continuation-20261127/wusong-attack-candidate.json",
     "qa/continuation-20261127/wusong-hurt-candidate.json",
+    "qa/continuation-20261127/wusong-exit-candidate.json",
+    "qa/continuation-20261127/luzhishen-enter-candidate.json",
     "qa/continuation-20261127/luzhishen-idle-candidate.json",
     "qa/continuation-20261127/luzhishen-attack-candidate.json",
     "qa/continuation-20261127/luzhishen-hurt-candidate.json",
@@ -257,7 +278,9 @@
     "qa/continuation-20261127/sunwukong-exit-runtime-v2-candidate.json",
     "qa/continuation-20261127/tangsanzang-enter-candidate.json",
     "qa/continuation-20261127/tangsanzang-idle-candidate.json",
-    "qa/continuation-20261127/tangsanzang-hurt-candidate.json"
+    "qa/continuation-20261127/tangsanzang-attack-candidate.json",
+    "qa/continuation-20261127/tangsanzang-hurt-candidate.json",
+    "qa/continuation-20261127/tangsanzang-exit-candidate.json"
   ],
   "animationPortraitDerivativeReview": "qa/hero01-attack-portrait-acceptance.json",
   "missingStaticUseCaseVariants": [
@@ -1668,14 +1691,13 @@
       "name": "登录仙山牌亭",
       "category": "scene-background",
       "state": "default",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "expectedFile": "delivery/scenes/login/background.png",
-      "actualFile": null,
+      "actualFile": "delivery/scenes/login/candidates/background-native-tiles-20261204-v1.png",
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
+        "完整1920x1080登录背景由两张真实原生画作按1:1裁切/固定alpha衔接，画面和场景拼装方案待人审",
+        "待正式登录UI背景接入及Unity实际核验"
       ]
     },
     {
@@ -2301,141 +2323,6 @@
       ]
     },
     {
-      "id": "anim-collectible-f01-minion-01-portrait-exit",
-      "entityId": "collectible-f01-minion-01",
-      "action": "exit",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-03-portrait-idle",
-      "entityId": "collectible-f01-minion-03",
-      "action": "idle",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-03-portrait-enter",
-      "entityId": "collectible-f01-minion-03",
-      "action": "enter",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-03-portrait-attack",
-      "entityId": "collectible-f01-minion-03",
-      "action": "attack",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-03-portrait-hurt",
-      "entityId": "collectible-f01-minion-03",
-      "action": "hurt",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-03-portrait-exit",
-      "entityId": "collectible-f01-minion-03",
-      "action": "exit",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-04-portrait-idle",
-      "entityId": "collectible-f01-minion-04",
-      "action": "idle",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-04-portrait-enter",
-      "entityId": "collectible-f01-minion-04",
-      "action": "enter",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-04-portrait-attack",
-      "entityId": "collectible-f01-minion-04",
-      "action": "attack",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-04-portrait-hurt",
-      "entityId": "collectible-f01-minion-04",
-      "action": "hurt",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-04-portrait-exit",
-      "entityId": "collectible-f01-minion-04",
-      "action": "exit",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-05-portrait-enter",
-      "entityId": "collectible-f01-minion-05",
-      "action": "enter",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-05-portrait-attack",
-      "entityId": "collectible-f01-minion-05",
-      "action": "attack",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-05-portrait-exit",
-      "entityId": "collectible-f01-minion-05",
-      "action": "exit",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-06-portrait-enter",
-      "entityId": "collectible-f01-minion-06",
-      "action": "enter",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
       "id": "anim-collectible-f01-minion-06-portrait-attack",
       "entityId": "collectible-f01-minion-06",
       "action": "attack",
@@ -2454,36 +2341,9 @@
       ]
     },
     {
-      "id": "anim-collectible-f01-minion-07-portrait-idle",
-      "entityId": "collectible-f01-minion-07",
-      "action": "idle",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-07-portrait-enter",
-      "entityId": "collectible-f01-minion-07",
-      "action": "enter",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
       "id": "anim-collectible-f01-minion-07-portrait-attack",
       "entityId": "collectible-f01-minion-07",
       "action": "attack",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-collectible-f01-minion-07-portrait-hurt",
-      "entityId": "collectible-f01-minion-07",
-      "action": "hurt",
       "acceptanceStatus": "not_reviewed",
       "blockers": [
         "direct_2d_keyframes_not_yet_generated"
@@ -5424,33 +5284,6 @@
       ]
     },
     {
-      "id": "anim-classic-shuihu-wusong-portrait-attack",
-      "entityId": "classic-shuihu-wusong",
-      "action": "attack",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-shuihu-wusong-portrait-exit",
-      "entityId": "classic-shuihu-wusong",
-      "action": "exit",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-shuihu-luzhishen-portrait-enter",
-      "entityId": "classic-shuihu-luzhishen",
-      "action": "enter",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
       "id": "anim-classic-xiyou-zhubajie-portrait-enter",
       "entityId": "classic-xiyou-zhubajie",
       "action": "enter",
@@ -5494,24 +5327,6 @@
       "blockers": [
         "direct_2d_keyframes_not_yet_generated"
       ]
-    },
-    {
-      "id": "anim-classic-xiyou-tangsanzang-portrait-attack",
-      "entityId": "classic-xiyou-tangsanzang",
-      "action": "attack",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
-    },
-    {
-      "id": "anim-classic-xiyou-tangsanzang-portrait-exit",
-      "entityId": "classic-xiyou-tangsanzang",
-      "action": "exit",
-      "acceptanceStatus": "not_reviewed",
-      "blockers": [
-        "direct_2d_keyframes_not_yet_generated"
-      ]
     }
   ],
   "currentExternalBlocker": null,
@@ -5520,13 +5335,13 @@
   "implementedFunctionsVerified": false,
   "allGameArtComplete": false,
   "git": {
-    "targetRepository": "https://github.com/lhl-java/lingfu-duiyi-art",
+    "targetRepository": "https://github.com/luyuan-cpp/lingfu-duiyi-art-backup",
     "localResultsRepositoryInitialized": true,
     "committed": true,
     "pushed": null,
     "publishReady": false,
     "historicalBoundaryIncident": "logs/boundary-incident.json",
-    "currentHead": "23a28e373d525870bc2a073d26b6caae26573eaa",
+    "currentHead": "b88d6ad4c4b0135a474d6e21364e00f6048abd48",
     "currentBranch": "main",
     "pushEvidence": "Not inferred by index refresh; consult explicit save/push receipt.",
     "partialSaveAuthorized": true

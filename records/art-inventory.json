@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "projectName": "灵符对弈",
   "projectId": "lingfu-duiyi",
-  "updatedAt": "2026-12-03T15:46:12.941266+00:00",
+  "updatedAt": "2026-12-04T06:11:37.618096+00:00",
   "scopeStatus": "original_first_release_assumptions_no_game_source",
   "gameSourceRepository": null,
   "implementedFunctionStatus": "not_verified_no_source",
@@ -62,8 +62,8 @@
       "fx-sequence": 30,
       "font-support": 1
     },
-    "rowsWithAnyObservedOutput": 476,
-    "observedUseCaseVariants": 752,
+    "rowsWithAnyObservedOutput": 477,
+    "observedUseCaseVariants": 753,
     "unityValidatedRows": 0,
     "cardArtRequired": 121,
     "cardArtGenerated": 121,
@@ -83,25 +83,25 @@
     "cardFrameStateFilesAccepted": 15,
     "staticCardUIPortraitsAccepted": 84,
     "cardPortraitAttackDerivativeAccepted": true,
-    "acceptedActionNativePoses": 354,
-    "acceptedActionFrameOutputFiles": 360,
+    "acceptedActionNativePoses": 480,
+    "acceptedActionFrameOutputFiles": 486,
     "backgroundPlatesGenerated": 6,
     "completeBoardPackagesAccepted": 0,
     "requiredActions": 456,
-    "completeActionsAccepted": 69,
-    "completeActionsProduced": 92,
-    "remainingUnacceptedActions": 387,
+    "completeActionsAccepted": 92,
+    "completeActionsProduced": 95,
+    "remainingUnacceptedActions": 364,
     "requiredFXSequences": 30,
     "acceptedFXSequences": 30,
     "wholeGameArtComplete": false,
     "readyForFinalSubmission": false,
     "countingNote": "用途变体包含复用/派生/适配与静态UI，不等于模型生成原画数；84个卡内肖像与动作帧另外列出，不重复增补清单行。",
-    "completeActionCandidatesProduced": 23,
-    "fullActionPackagesOnDisk": 92,
+    "completeActionCandidatesProduced": 3,
+    "fullActionPackagesOnDisk": 95,
     "uiSpringThemeRequiredStates": 248,
-    "uiSpringThemeAcceptedStates": 8,
+    "uiSpringThemeAcceptedStates": 248,
     "uiSpringControlRequiredStates": 81,
-    "uiSpringControlAcceptedStates": 0,
+    "uiSpringControlAcceptedStates": 81,
     "actionCountingNote": "Produced counts existing complete packages, including candidates; Accepted requires actual human approval. A produced package is not final approval or Unity validation."
   },
   "notApplicable": [
@@ -36816,53 +36816,51 @@
       },
       "sourceDesignPath": "art/scenes/board-01-background-v1.png",
       "formalOutputPath": "delivery/scenes/board-01/background.png",
-      "previewPath": "art/scenes/board-01-background-v1.png",
-      "production": "generated",
-      "artAcceptance": "pending_native_resolution_and_layers",
+      "previewPath": "previews/continuation-20261204/board01/index.html",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "board-01-background::default",
           "state": "default",
           "outputPath": "delivery/scenes/board-01/background.png",
-          "production": "generated",
-          "artAcceptance": "pending_native_resolution_and_layers",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
           "actualCanvas": [
-            1672,
-            941
+            1920,
+            1080
           ],
-          "sha256": "ecc5e55c6191b5108c77d6090dbab3becfb8877dec4130da8582aa5d982a59e5",
+          "sha256": "c1a37f036404b9fc07bb920619d2f2fdfbcc5667f7876b0bbd36fea0a3f00f53",
           "generationRecord": "art/scenes/board-01-background-v1.png.generation.json",
-          "actualOutputPath": "art/scenes/board-01-background-v1.png",
+          "actualOutputPath": "delivery/boards/board-01/candidates/complete-20261204-v1/background.png",
           "mode": "RGB",
           "generationRecords": [
             "art/scenes/board-01-background-v1.png.generation.json"
           ],
-          "processingRecord": null,
+          "processingRecord": "delivery/boards/board-01/candidates/complete-20261204-v1/background.png.processing.json",
           "actualModel": null,
           "actualQuality": null,
           "modelQualityEvidence": "宿主管理返回未披露；加工文件仅追溯来源，不冒称新生成。",
           "formalFileExists": false,
           "updatedAt": "2026-10-29T07:29:29.0691284-04:00",
           "qaEvidence": [
-            "qa/board-backgrounds-v1.json"
+            "qa/continuation-20261204/board01/technical-v1.json"
           ],
-          "scopeLimit": "仅不透明背景源图；1920原生、完整卡牌叠放及桌面/前景/道具分层待完成。"
+          "scopeLimit": "仅不透明背景源图；1920原生、完整卡牌叠放及桌面/前景/道具分层待完成。",
+          "actualFileExists": true,
+          "userVisualReviewPending": true
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
-        "实际原生1672×941低于1920×1080目标，未放大",
-        "table/foreground/props独立资源未制作",
-        "待14灵侍+上下英雄及完整HUD叠放",
-        "正式分层棋盘包未验收",
-        "待Unity验证"
+        "完整四层棋盘原生1:1候选已实际导出，等待画面及离线布局目验；不以规格批准代替画面批准"
       ],
       "actualOutputCanvas": [
-        1672,
-        941
+        1920,
+        1080
       ],
       "sha256": "ecc5e55c6191b5108c77d6090dbab3becfb8877dec4130da8582aa5d982a59e5",
       "generationRecord": "art/scenes/board-01-background-v1.png.generation.json",
@@ -36873,7 +36871,16 @@
       "updatedAt": "2026-10-29T07:29:29.0691284-04:00",
       "qaEvidence": [
         "qa/board-backgrounds-v1.json"
-      ]
+      ],
+      "actualOutputPath": "delivery/boards/board-01/candidates/complete-20261204-v1/background.png",
+      "candidateReviewReady": true,
+      "candidatePackage": {
+        "record": "records/continuation-20261204/board01/package-v1.json",
+        "sha256": "72821b3140ff270da57f7a439a6533519d3b03b13a5cf922c9df9e0617209708",
+        "layer": "background",
+        "file": "delivery/boards/board-01/candidates/complete-20261204-v1/background.png",
+        "sha256Output": "c1a37f036404b9fc07bb920619d2f2fdfbcc5667f7876b0bbd36fea0a3f00f53"
+      }
     },
     {
       "id": "board-01-table",
@@ -36911,7 +36918,7 @@
       },
       "sourceDesignPath": "art/scenes/sources/board-01-table-v1-native.png",
       "formalOutputPath": "delivery/scenes/board-01/table.png",
-      "previewPath": "previews/board-layer/board-01-table.png",
+      "previewPath": "previews/continuation-20261204/board01/index.html",
       "production": "processed",
       "artAcceptance": "in_review",
       "unityValidation": "not_started",
@@ -36940,9 +36947,9 @@
             1920,
             1080
           ],
-          "processingRecord": "art/scenes/board-01-table-v1.png.processing.json",
+          "processingRecord": "delivery/boards/board-01/candidates/complete-20261204-v1/table.png.processing.json",
           "qaEvidence": [
-            "qa/continuation-20261127/board-01-table-layers-review.json"
+            "qa/continuation-20261204/board01/technical-v1.json"
           ],
           "warnings": [
             {
@@ -37012,18 +37019,17 @@
             }
           ],
           "nativeResolutionRequirementMet": false,
-          "actualOutputPath": "art/scenes/board-01-table-v1.png",
+          "actualOutputPath": "delivery/boards/board-01/candidates/complete-20261204-v1/table.png",
           "mode": "RGBA",
-          "formalFileExists": true,
-          "sourceScale": 1
+          "formalFileExists": false,
+          "sourceScale": 1,
+          "actualFileExists": true
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
-        "原生分层尺寸仍不足1920×1080；透明补边不是原生补足",
-        "前景净空、明暗色边、摆件比例和叠层仍需检查；具体FAIL保留在QA",
-        "完整棋盘、背景原生尺寸和Unity接入尚未验收"
+        "完整四层棋盘原生1:1候选已实际导出，等待画面及离线布局目验；不以规格批准代替画面批准"
       ],
       "acceptanceScope": "incomplete_static_board_layer_candidate_only",
       "userVisualReviewPending": true,
@@ -37108,7 +37114,16 @@
           ]
         }
       ],
-      "nativeResolutionRequirementMet": false
+      "nativeResolutionRequirementMet": false,
+      "actualOutputPath": "delivery/boards/board-01/candidates/complete-20261204-v1/table.png",
+      "candidateReviewReady": true,
+      "candidatePackage": {
+        "record": "records/continuation-20261204/board01/package-v1.json",
+        "sha256": "72821b3140ff270da57f7a439a6533519d3b03b13a5cf922c9df9e0617209708",
+        "layer": "table",
+        "file": "delivery/boards/board-01/candidates/complete-20261204-v1/table.png",
+        "sha256Output": "10e8bf18cef390c14640c1e6a39502d4d30650f87f487768c7b1a93654b30338"
+      }
     },
     {
       "id": "board-01-foreground",
@@ -37146,7 +37161,7 @@
       },
       "sourceDesignPath": "art/scenes/sources/board-01-foreground-v3-native.png",
       "formalOutputPath": "delivery/scenes/board-01/foreground.png",
-      "previewPath": "previews/board-layer/board-01-foreground.png",
+      "previewPath": "previews/continuation-20261204/board01/index.html",
       "production": "processed",
       "artAcceptance": "in_review",
       "unityValidation": "not_started",
@@ -37175,9 +37190,9 @@
             1920,
             1080
           ],
-          "processingRecord": "delivery/boards/board-01/candidates/foreground-registered-v1.png.processing.json",
+          "processingRecord": "delivery/boards/board-01/candidates/complete-20261204-v1/foreground.png.processing.json",
           "qaEvidence": [
-            "qa/continuation-20261127/board-01-foreground-registered-v1-review.json"
+            "qa/continuation-20261204/board01/technical-v1.json"
           ],
           "warnings": [
             "Native source remains1671x941, below the recorded1920x1080 source-canvas minimum.",
@@ -37185,18 +37200,17 @@
             "Original color fringes and alpha appearance remain for user review."
           ],
           "nativeResolutionRequirementMet": false,
-          "actualOutputPath": "delivery/boards/board-01/candidates/foreground-registered-v1.png",
+          "actualOutputPath": "delivery/boards/board-01/candidates/complete-20261204-v1/foreground.png",
           "mode": "RGBA",
-          "formalFileExists": true,
-          "sourceScale": 1
+          "formalFileExists": false,
+          "sourceScale": 1,
+          "actualFileExists": true
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
-        "原生分层尺寸仍不足1920×1080；透明补边不是原生补足",
-        "前景净空、明暗色边、摆件比例和叠层仍需检查；具体FAIL保留在QA",
-        "完整棋盘、背景原生尺寸和Unity接入尚未验收"
+        "完整四层棋盘原生1:1候选已实际导出，等待画面及离线布局目验；不以规格批准代替画面批准"
       ],
       "acceptanceScope": "incomplete_static_board_layer_candidate_only",
       "userVisualReviewPending": true,
@@ -37220,7 +37234,16 @@
         "Original color fringes and alpha appearance remain for user review."
       ],
       "nativeResolutionRequirementMet": false,
-      "fixedDesignClearanceVerified": true
+      "fixedDesignClearanceVerified": true,
+      "actualOutputPath": "delivery/boards/board-01/candidates/complete-20261204-v1/foreground.png",
+      "candidateReviewReady": true,
+      "candidatePackage": {
+        "record": "records/continuation-20261204/board01/package-v1.json",
+        "sha256": "72821b3140ff270da57f7a439a6533519d3b03b13a5cf922c9df9e0617209708",
+        "layer": "foreground",
+        "file": "delivery/boards/board-01/candidates/complete-20261204-v1/foreground.png",
+        "sha256Output": "094f1670e5882ccea336f434d2466eaeac1054b1679a2d5143f0d3ea8008885f"
+      }
     },
     {
       "id": "board-01-props",
@@ -37258,7 +37281,7 @@
       },
       "sourceDesignPath": "art/scenes/sources/board-01-props-v1-native.png",
       "formalOutputPath": "delivery/scenes/board-01/props.png",
-      "previewPath": "previews/board-layer/board-01-props.png",
+      "previewPath": "previews/continuation-20261204/board01/index.html",
       "production": "processed",
       "artAcceptance": "in_review",
       "unityValidation": "not_started",
@@ -37287,9 +37310,9 @@
             1920,
             1080
           ],
-          "processingRecord": "art/scenes/board-01-props-v1.png.processing.json",
+          "processingRecord": "delivery/boards/board-01/candidates/complete-20261204-v1/props.png.processing.json",
           "qaEvidence": [
-            "qa/continuation-20261127/board-01-props-layers-review.json"
+            "qa/continuation-20261204/board01/technical-v1.json"
           ],
           "warnings": [
             {
@@ -37388,18 +37411,17 @@
             }
           ],
           "nativeResolutionRequirementMet": false,
-          "actualOutputPath": "art/scenes/board-01-props-v1.png",
+          "actualOutputPath": "delivery/boards/board-01/candidates/complete-20261204-v1/props.png",
           "mode": "RGBA",
-          "formalFileExists": true,
-          "sourceScale": 1
+          "formalFileExists": false,
+          "sourceScale": 1,
+          "actualFileExists": true
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
-        "原生分层尺寸仍不足1920×1080；透明补边不是原生补足",
-        "前景净空、明暗色边、摆件比例和叠层仍需检查；具体FAIL保留在QA",
-        "完整棋盘、背景原生尺寸和Unity接入尚未验收"
+        "完整四层棋盘原生1:1候选已实际导出，等待画面及离线布局目验；不以规格批准代替画面批准"
       ],
       "acceptanceScope": "incomplete_static_board_layer_candidate_only",
       "userVisualReviewPending": true,
@@ -37513,7 +37535,16 @@
           ]
         }
       ],
-      "nativeResolutionRequirementMet": false
+      "nativeResolutionRequirementMet": false,
+      "actualOutputPath": "delivery/boards/board-01/candidates/complete-20261204-v1/props.png",
+      "candidateReviewReady": true,
+      "candidatePackage": {
+        "record": "records/continuation-20261204/board01/package-v1.json",
+        "sha256": "72821b3140ff270da57f7a439a6533519d3b03b13a5cf922c9df9e0617209708",
+        "layer": "props",
+        "file": "delivery/boards/board-01/candidates/complete-20261204-v1/props.png",
+        "sha256Output": "1b791bf726218d210211268c93d122c6c8c2d527b193a91cd528aa02c9109d91"
+      }
     },
     {
       "id": "board-02-background",
@@ -37560,53 +37591,51 @@
       },
       "sourceDesignPath": "art/scenes/board-02-background-v1.png",
       "formalOutputPath": "delivery/scenes/board-02/background.png",
-      "previewPath": "art/scenes/board-02-background-v1.png",
-      "production": "generated",
-      "artAcceptance": "pending_native_resolution_and_layers",
+      "previewPath": "previews/continuation-20261204/board02/index.html",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "board-02-background::default",
           "state": "default",
           "outputPath": "delivery/scenes/board-02/background.png",
-          "production": "generated",
-          "artAcceptance": "pending_native_resolution_and_layers",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
           "actualCanvas": [
-            1672,
-            941
+            1920,
+            1080
           ],
-          "sha256": "1a3d2d2a889183b0fa14197496e45d0753081df8f44f73fa9bf47c28a8792354",
+          "sha256": "9bab1fd493422317b6262d990697cf56903f112880db762814a8ab90a0440d70",
           "generationRecord": "art/scenes/board-02-background-v1.png.generation.json",
-          "actualOutputPath": "art/scenes/board-02-background-v1.png",
+          "actualOutputPath": "delivery/boards/board-02/candidates/complete-20261204-v1/background.png",
           "mode": "RGB",
           "generationRecords": [
             "art/scenes/board-02-background-v1.png.generation.json"
           ],
-          "processingRecord": null,
+          "processingRecord": "delivery/boards/board-02/candidates/complete-20261204-v1/background.png.processing.json",
           "actualModel": null,
           "actualQuality": null,
           "modelQualityEvidence": "宿主管理返回未披露；加工文件仅追溯来源，不冒称新生成。",
           "formalFileExists": false,
           "updatedAt": "2026-10-29T07:29:29.0691284-04:00",
           "qaEvidence": [
-            "qa/board-backgrounds-v1.json"
+            "qa/continuation-20261204/board02/technical-v1.json"
           ],
-          "scopeLimit": "仅不透明背景源图；1920原生、完整卡牌叠放及桌面/前景/道具分层待完成。"
+          "scopeLimit": "仅不透明背景源图；1920原生、完整卡牌叠放及桌面/前景/道具分层待完成。",
+          "actualFileExists": true,
+          "userVisualReviewPending": true
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
-        "实际原生1672×941低于1920×1080目标，未放大",
-        "table/foreground/props独立资源未制作",
-        "待14灵侍+上下英雄及完整HUD叠放",
-        "正式分层棋盘包未验收",
-        "待Unity验证"
+        "完整四层棋盘原生1:1候选已实际导出，等待画面及离线布局目验；不以规格批准代替画面批准"
       ],
       "actualOutputCanvas": [
-        1672,
-        941
+        1920,
+        1080
       ],
       "sha256": "1a3d2d2a889183b0fa14197496e45d0753081df8f44f73fa9bf47c28a8792354",
       "generationRecord": "art/scenes/board-02-background-v1.png.generation.json",
@@ -37617,7 +37646,16 @@
       "updatedAt": "2026-10-29T07:29:29.0691284-04:00",
       "qaEvidence": [
         "qa/board-backgrounds-v1.json"
-      ]
+      ],
+      "actualOutputPath": "delivery/boards/board-02/candidates/complete-20261204-v1/background.png",
+      "candidateReviewReady": true,
+      "candidatePackage": {
+        "record": "records/continuation-20261204/board02/package-v1.json",
+        "sha256": "23b8149c19530d27090192af71f8b67af88f7e23a0e1c2acad12416ebaf7120a",
+        "layer": "background",
+        "file": "delivery/boards/board-02/candidates/complete-20261204-v1/background.png",
+        "sha256Output": "9bab1fd493422317b6262d990697cf56903f112880db762814a8ab90a0440d70"
+      }
     },
     {
       "id": "board-02-table",
@@ -37655,30 +37693,52 @@
       },
       "sourceDesignPath": null,
       "formalOutputPath": "delivery/scenes/board-02/table.png",
-      "previewPath": "previews/board-layer/board-02-table.png",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "previewPath": "previews/continuation-20261204/board02/index.html",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "board-02-table::default",
           "state": "default",
           "outputPath": "delivery/scenes/board-02/table.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            1920,
+            1080
+          ],
+          "sha256": "552942844c7a4fe1f059bbe574656b854c6c3dcf3616659b68ba1915fd95f91a",
+          "generationRecord": null,
+          "actualOutputPath": "delivery/boards/board-02/candidates/complete-20261204-v1/table.png",
+          "processingRecord": "delivery/boards/board-02/candidates/complete-20261204-v1/table.png.processing.json",
+          "formalFileExists": false,
+          "actualFileExists": true,
+          "userVisualReviewPending": true,
+          "qaEvidence": [
+            "qa/continuation-20261204/board02/technical-v1.json"
+          ]
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
-      ]
+        "完整四层棋盘原生1:1候选已实际导出，等待画面及离线布局目验；不以规格批准代替画面批准"
+      ],
+      "actualOutputPath": "delivery/boards/board-02/candidates/complete-20261204-v1/table.png",
+      "actualOutputCanvas": [
+        1920,
+        1080
+      ],
+      "candidateReviewReady": true,
+      "candidatePackage": {
+        "record": "records/continuation-20261204/board02/package-v1.json",
+        "sha256": "23b8149c19530d27090192af71f8b67af88f7e23a0e1c2acad12416ebaf7120a",
+        "layer": "table",
+        "file": "delivery/boards/board-02/candidates/complete-20261204-v1/table.png",
+        "sha256Output": "552942844c7a4fe1f059bbe574656b854c6c3dcf3616659b68ba1915fd95f91a"
+      }
     },
     {
       "id": "board-02-foreground",
@@ -37716,30 +37776,52 @@
       },
       "sourceDesignPath": null,
       "formalOutputPath": "delivery/scenes/board-02/foreground.png",
-      "previewPath": "previews/board-layer/board-02-foreground.png",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "previewPath": "previews/continuation-20261204/board02/index.html",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "board-02-foreground::default",
           "state": "default",
           "outputPath": "delivery/scenes/board-02/foreground.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            1920,
+            1080
+          ],
+          "sha256": "2bdb5a86e03bdaab94946285b8360a6d1d7c7ca7387ca34d3af5040330df41bd",
+          "generationRecord": null,
+          "actualOutputPath": "delivery/boards/board-02/candidates/complete-20261204-v1/foreground.png",
+          "processingRecord": "delivery/boards/board-02/candidates/complete-20261204-v1/foreground.png.processing.json",
+          "formalFileExists": false,
+          "actualFileExists": true,
+          "userVisualReviewPending": true,
+          "qaEvidence": [
+            "qa/continuation-20261204/board02/technical-v1.json"
+          ]
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
-      ]
+        "完整四层棋盘原生1:1候选已实际导出，等待画面及离线布局目验；不以规格批准代替画面批准"
+      ],
+      "actualOutputPath": "delivery/boards/board-02/candidates/complete-20261204-v1/foreground.png",
+      "actualOutputCanvas": [
+        1920,
+        1080
+      ],
+      "candidateReviewReady": true,
+      "candidatePackage": {
+        "record": "records/continuation-20261204/board02/package-v1.json",
+        "sha256": "23b8149c19530d27090192af71f8b67af88f7e23a0e1c2acad12416ebaf7120a",
+        "layer": "foreground",
+        "file": "delivery/boards/board-02/candidates/complete-20261204-v1/foreground.png",
+        "sha256Output": "2bdb5a86e03bdaab94946285b8360a6d1d7c7ca7387ca34d3af5040330df41bd"
+      }
     },
     {
       "id": "board-02-props",
@@ -37777,30 +37859,52 @@
       },
       "sourceDesignPath": null,
       "formalOutputPath": "delivery/scenes/board-02/props.png",
-      "previewPath": "previews/board-layer/board-02-props.png",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "previewPath": "previews/continuation-20261204/board02/index.html",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "board-02-props::default",
           "state": "default",
           "outputPath": "delivery/scenes/board-02/props.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            1920,
+            1080
+          ],
+          "sha256": "cacd86bd023ba3594a0d724f824518997d2841325758d895d2bcfaf5b861cc0e",
+          "generationRecord": null,
+          "actualOutputPath": "delivery/boards/board-02/candidates/complete-20261204-v1/props.png",
+          "processingRecord": "delivery/boards/board-02/candidates/complete-20261204-v1/props.png.processing.json",
+          "formalFileExists": false,
+          "actualFileExists": true,
+          "userVisualReviewPending": true,
+          "qaEvidence": [
+            "qa/continuation-20261204/board02/technical-v1.json"
+          ]
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
-      ]
+        "完整四层棋盘原生1:1候选已实际导出，等待画面及离线布局目验；不以规格批准代替画面批准"
+      ],
+      "actualOutputPath": "delivery/boards/board-02/candidates/complete-20261204-v1/props.png",
+      "actualOutputCanvas": [
+        1920,
+        1080
+      ],
+      "candidateReviewReady": true,
+      "candidatePackage": {
+        "record": "records/continuation-20261204/board02/package-v1.json",
+        "sha256": "23b8149c19530d27090192af71f8b67af88f7e23a0e1c2acad12416ebaf7120a",
+        "layer": "props",
+        "file": "delivery/boards/board-02/candidates/complete-20261204-v1/props.png",
+        "sha256Output": "cacd86bd023ba3594a0d724f824518997d2841325758d895d2bcfaf5b861cc0e"
+      }
     },
     {
       "id": "board-03-background",
@@ -38984,32 +39088,57 @@
         "mipmapsSuggested": false,
         "nineSliceBorderLBRTPixels": null
       },
-      "sourceDesignPath": null,
+      "sourceDesignPath": "art/scenes/scene-01-native-tiles/left-v1.png",
       "formalOutputPath": "delivery/scenes/login/background.png",
-      "previewPath": "previews/scene-background/scene-01.png",
-      "production": "not_started",
-      "artAcceptance": "not_reviewed",
+      "previewPath": "previews/continuation-20261204/scene01-native-tiles/index.html",
+      "production": "processed",
+      "artAcceptance": "in_review",
       "unityValidation": "not_started",
       "variants": [
         {
           "id": "scene-01::default",
           "state": "default",
           "outputPath": "delivery/scenes/login/background.png",
-          "production": "not_started",
-          "artAcceptance": "not_reviewed",
+          "production": "processed",
+          "artAcceptance": "in_review",
           "unityValidation": "not_started",
-          "actualCanvas": null,
-          "sha256": null,
-          "generationRecord": null
+          "actualCanvas": [
+            1920,
+            1080
+          ],
+          "sha256": "b077efc13c509be0341e86d192982db7c6bf7706506c202f73fb304a75d65f7c",
+          "generationRecord": null,
+          "actualOutputPath": "delivery/scenes/login/candidates/background-native-tiles-20261204-v1.png",
+          "mode": "RGB",
+          "processingRecord": "delivery/scenes/login/candidates/background-native-tiles-20261204-v1.png.processing.json",
+          "formalFileExists": false,
+          "userVisualReviewPending": true,
+          "qaEvidence": [
+            "qa/continuation-20261204/scene01-native-tiles/assembly-v1.json"
+          ]
         }
       ],
       "directions": [],
       "actions": [],
       "gaps": [
-        "待实际制作",
-        "待逐项美术验收",
-        "待Unity下一阶段接入验证"
-      ]
+        "完整1920x1080登录背景由两张真实原生画作按1:1裁切/固定alpha衔接，画面和场景拼装方案待人审",
+        "待正式登录UI背景接入及Unity实际核验"
+      ],
+      "actualOutputPath": "delivery/scenes/login/candidates/background-native-tiles-20261204-v1.png",
+      "actualOutputCanvas": [
+        1920,
+        1080
+      ],
+      "candidateReviewReady": true,
+      "candidateProduction": "native_1to1_two_source_scene_candidate_pending_review",
+      "candidatePackage": {
+        "record": "records/continuation-20261204/scene01-native-tiles/assembly-v1.json",
+        "file": "delivery/scenes/login/candidates/background-native-tiles-20261204-v1.png",
+        "sha256Output": "b077efc13c509be0341e86d192982db7c6bf7706506c202f73fb304a75d65f7c",
+        "sourceScale": 1,
+        "single1920NativeImage": false,
+        "readyForUserReview": true
+      }
     },
     {
       "id": "scene-02",
@@ -72178,9 +72307,9 @@
         },
         "sourceScale": 1
       },
-      "sourceDesignPath": "classic-expansion-20261129/zhubajie-master-v1/source.png",
-      "formalOutputPath": "classic-expansion-20261129/zhubajie-master-v1/master.png",
-      "previewPath": "classic-expansion-20261129/zhubajie-master-v1/light-dark-512.png",
+      "sourceDesignPath": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/source.png",
+      "formalOutputPath": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/master.png",
+      "previewPath": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/preview.html",
       "production": "processed",
       "artAcceptance": "accepted",
       "unityValidation": "not_started",
@@ -72188,7 +72317,7 @@
         {
           "id": "master-classic-xiyou-zhubajie::default",
           "state": "default",
-          "outputPath": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+          "outputPath": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/master.png",
           "production": "processed",
           "artAcceptance": "accepted",
           "unityValidation": "not_started",
@@ -72196,15 +72325,15 @@
             1344,
             1344
           ],
-          "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40",
-          "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-source-link.json",
+          "sha256": "9dc92bc836c2d253659146e1c15c9459103aba3f16307ec2d80fe219af117da8",
+          "generationRecord": "records/continuation-20261204/zhubajie-master-v2/source-link.json",
           "formalFileExists": true,
-          "actualOutputPath": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+          "actualOutputPath": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/master.png",
           "mode": "RGBA",
-          "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-processing.json",
+          "processingRecord": "records/continuation-20261204/zhubajie-master-v2/processing.json",
           "qaEvidence": [
-            "qa/continuation-20261127/classic-xiyou-zhubajie-master.json",
-            "classic-expansion-20261129/zhubajie-master-v1/qa.json"
+            "qa/continuation-20261204/classic-xiyou-zhubajie-master-v2.json",
+            "classic-expansion-20261129/zhubajie-master-v2-nine-tines/qa.json"
           ],
           "actualFileExists": true,
           "candidateStatus": "accepted_static_master_identity",
@@ -72215,38 +72344,262 @@
           "userReview": {
             "status": "confirmed",
             "reviewerType": "human_user",
-            "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
-            "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
             "source": "user_message_in_current_chat",
-            "quote": "这 9 张新增角色母图全部通过",
-            "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
-            "observedAt": "2026-11-30T12:56:08.644473+00:00",
+            "evidence": "records/user-reviews/20261204/approved-zhubajie-nine-tine-static-master.json",
+            "evidenceSha256": "c3afd1ff4a32f4388392b81e83d050153638b94bd9539f126666b1b0331f34e4",
+            "quote": "九齿母图修正版通过",
+            "questionItemId": "[\"request_user_input_async\",\"call_8465cd726daa4a23b04485fa7ec2938a\",2]",
+            "observedAt": "2026-12-04T05:52:06.207934+00:00",
             "timestampEvidence": "recorded_observation_time_not_message_service_time",
             "candidate": {
-              "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
-              "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+              "path": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/master.png",
+              "sha256": "9dc92bc836c2d253659146e1c15c9459103aba3f16307ec2d80fe219af117da8"
             }
           },
           "userVisualReview": {
             "status": "confirmed",
             "reviewerType": "human_user",
-            "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
-            "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
             "source": "user_message_in_current_chat",
-            "quote": "这 9 张新增角色母图全部通过",
-            "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
-            "observedAt": "2026-11-30T12:56:08.644473+00:00",
+            "evidence": "records/user-reviews/20261204/approved-zhubajie-nine-tine-static-master.json",
+            "evidenceSha256": "c3afd1ff4a32f4388392b81e83d050153638b94bd9539f126666b1b0331f34e4",
+            "quote": "九齿母图修正版通过",
+            "questionItemId": "[\"request_user_input_async\",\"call_8465cd726daa4a23b04485fa7ec2938a\",2]",
+            "observedAt": "2026-12-04T05:52:06.207934+00:00",
             "timestampEvidence": "recorded_observation_time_not_message_service_time",
             "candidate": {
-              "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
-              "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+              "path": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/master.png",
+              "sha256": "9dc92bc836c2d253659146e1c15c9459103aba3f16307ec2d80fe219af117da8"
             }
           },
           "userVisualReviewStatus": "confirmed",
           "visualReview": {
-            "at": "2026-11-30T12:56:23.763521+00:00",
+            "at": "2026-12-04T05:52:06.207934+00:00",
             "scope": "static_character_master_identity_and_silhouette_only",
             "humanReview": {
+              "status": "confirmed",
+              "reviewerType": "human_user",
+              "source": "user_message_in_current_chat",
+              "evidence": "records/user-reviews/20261204/approved-zhubajie-nine-tine-static-master.json",
+              "evidenceSha256": "c3afd1ff4a32f4388392b81e83d050153638b94bd9539f126666b1b0331f34e4",
+              "quote": "九齿母图修正版通过",
+              "questionItemId": "[\"request_user_input_async\",\"call_8465cd726daa4a23b04485fa7ec2938a\",2]",
+              "observedAt": "2026-12-04T05:52:06.207934+00:00",
+              "timestampEvidence": "recorded_observation_time_not_message_service_time",
+              "candidate": {
+                "path": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/master.png",
+                "sha256": "9dc92bc836c2d253659146e1c15c9459103aba3f16307ec2d80fe219af117da8"
+              }
+            }
+          },
+          "originalPackageIsPreApprovalHistoricalSnapshot": true,
+          "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+          "generationRecordSha256": "0c861bf4e5acb0513776abdca689613a46caa51048a562a907d61d3cf7f7ef1e",
+          "processingRecordSha256": "f7b1905923109d1ac33f2a7a4f2aacc029c6a86393c5920785082b8a8aeccbd3",
+          "sourceScale": 1,
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "actionRoot": null,
+          "masterVersion": 2
+        }
+      ],
+      "directions": [
+        "portrait-front-three-quarter"
+      ],
+      "actions": [
+        "enter",
+        "idle",
+        "attack",
+        "hurt",
+        "exit"
+      ],
+      "gaps": [
+        "九齿静态母图已通过；旧十齿待机/受击必须真实逐帧重绘，其他动作仍待制作",
+        "待Unity导入与显示核验"
+      ],
+      "plannedSourceDesignPath": "art/characters/classic-xiyou-zhubajie-master-v1.png",
+      "actualReferenceInputRecord": "records/continuation-20261127/classic-master-actual-reference-inputs.json",
+      "isProducedByBattlefieldPortraitCrop": false,
+      "gameplayCardStatus": "not_defined_by_character_art_authorization",
+      "actualOutputPath": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/master.png",
+      "sha256": "9dc92bc836c2d253659146e1c15c9459103aba3f16307ec2d80fe219af117da8",
+      "actualNativeCanvas": [
+        1254,
+        1254
+      ],
+      "actualOutputCanvas": [
+        1344,
+        1344
+      ],
+      "generationRecord": "records/continuation-20261204/zhubajie-master-v2/source-link.json",
+      "processingRecord": "records/continuation-20261204/zhubajie-master-v2/processing.json",
+      "qaEvidence": [
+        "qa/continuation-20261204/classic-xiyou-zhubajie-master-v2.json",
+        "classic-expansion-20261129/zhubajie-master-v2-nine-tines/qa.json"
+      ],
+      "candidateStatus": "accepted_static_master_identity",
+      "userVisualReviewPending": false,
+      "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+      "userReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "evidence": "records/user-reviews/20261204/approved-zhubajie-nine-tine-static-master.json",
+        "evidenceSha256": "c3afd1ff4a32f4388392b81e83d050153638b94bd9539f126666b1b0331f34e4",
+        "quote": "九齿母图修正版通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_8465cd726daa4a23b04485fa7ec2938a\",2]",
+        "observedAt": "2026-12-04T05:52:06.207934+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/master.png",
+          "sha256": "9dc92bc836c2d253659146e1c15c9459103aba3f16307ec2d80fe219af117da8"
+        }
+      },
+      "userVisualReview": {
+        "status": "confirmed",
+        "reviewerType": "human_user",
+        "source": "user_message_in_current_chat",
+        "evidence": "records/user-reviews/20261204/approved-zhubajie-nine-tine-static-master.json",
+        "evidenceSha256": "c3afd1ff4a32f4388392b81e83d050153638b94bd9539f126666b1b0331f34e4",
+        "quote": "九齿母图修正版通过",
+        "questionItemId": "[\"request_user_input_async\",\"call_8465cd726daa4a23b04485fa7ec2938a\",2]",
+        "observedAt": "2026-12-04T05:52:06.207934+00:00",
+        "timestampEvidence": "recorded_observation_time_not_message_service_time",
+        "candidate": {
+          "path": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/master.png",
+          "sha256": "9dc92bc836c2d253659146e1c15c9459103aba3f16307ec2d80fe219af117da8"
+        }
+      },
+      "userVisualReviewStatus": "confirmed",
+      "visualReview": {
+        "at": "2026-12-04T05:52:06.207934+00:00",
+        "scope": "static_character_master_identity_and_silhouette_only",
+        "humanReview": {
+          "status": "confirmed",
+          "reviewerType": "human_user",
+          "source": "user_message_in_current_chat",
+          "evidence": "records/user-reviews/20261204/approved-zhubajie-nine-tine-static-master.json",
+          "evidenceSha256": "c3afd1ff4a32f4388392b81e83d050153638b94bd9539f126666b1b0331f34e4",
+          "quote": "九齿母图修正版通过",
+          "questionItemId": "[\"request_user_input_async\",\"call_8465cd726daa4a23b04485fa7ec2938a\",2]",
+          "observedAt": "2026-12-04T05:52:06.207934+00:00",
+          "timestampEvidence": "recorded_observation_time_not_message_service_time",
+          "candidate": {
+            "path": "classic-expansion-20261129/zhubajie-master-v2-nine-tines/master.png",
+            "sha256": "9dc92bc836c2d253659146e1c15c9459103aba3f16307ec2d80fe219af117da8"
+          }
+        }
+      },
+      "originalPackageIsPreApprovalHistoricalSnapshot": true,
+      "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+      "actualFileExists": true,
+      "formalFileExists": true,
+      "generationRecordSha256": "0c861bf4e5acb0513776abdca689613a46caa51048a562a907d61d3cf7f7ef1e",
+      "processingRecordSha256": "f7b1905923109d1ac33f2a7a4f2aacc029c6a86393c5920785082b8a8aeccbd3",
+      "sourceScale": 1,
+      "pivotNormalized": [
+        0.5,
+        0.5
+      ],
+      "actionRoot": null,
+      "originalFormalOutputPath": "delivery/characters/classic-xiyou-zhubajie/master.png",
+      "masterVersion": 2,
+      "supersededAcceptedMaster": {
+        "id": "master-classic-xiyou-zhubajie",
+        "name": "猪八戒·经典人物扩展母图",
+        "system": "characters/classic-literature",
+        "category": "character-master",
+        "entityId": "classic-xiyou-zhubajie",
+        "scopeGroupId": "classic-literature-01",
+        "sourceGroup": "西游",
+        "basis": "authorized_append_independent_character_art_group",
+        "evidence": [
+          "records/user-reviews/20261129/classic-character-roster-append.json",
+          "records/continuation-20261127/classic-character-expansion-proposal.json",
+          "records/continuation-20261127/classic-expansion-contract-patch.json"
+        ],
+        "quantity": 1,
+        "usage": "独立完整透明角色母图；统一项目道家Q版画风，保留经典人物身份。卡面和动作另行制作验收。",
+        "identityMotifs": "钉耙、猪耳猪鼻、宽袍",
+        "specification": {
+          "requestedCanvas": [
+            1344,
+            1344
+          ],
+          "actualNativeCanvas": [
+            1254,
+            1254
+          ],
+          "actualOutputCanvas": [
+            1344,
+            1344
+          ],
+          "nativeSourceMinimum": [
+            1024,
+            1024
+          ],
+          "format": "PNG",
+          "colorSpace": "sRGB",
+          "alphaRequired": true,
+          "noUpscaleClaim": true,
+          "exportCanvasMayUsePaddingWithoutUpscale": true,
+          "unitySpriteType": "Single",
+          "pivotNormalized": [
+            0.5,
+            0.5
+          ],
+          "ppuSuggested": 100,
+          "filterSuggested": "Bilinear",
+          "wrapSuggested": "Clamp",
+          "mipmapsSuggested": false,
+          "nineSliceBorderLBRTPixels": null,
+          "basisNote": "用户已审核此确切SHA的静态母图；1254原生RGBA像素保持1:1，每边45px透明补边成1344。动作、色彩编码和Unity另验。",
+          "colorSpaceVerified": false,
+          "actualColorMetadata": {
+            "sRGBChunkPresent": false,
+            "iccProfilePresent": false,
+            "colorSpaceVerified": false,
+            "metadataPreservedInSource": true,
+            "note": "No color conversion performed; source bytes retained. Available sRGB/gamma/chromaticity/ICC metadata retained in derivative."
+          },
+          "sourceScale": 1
+        },
+        "sourceDesignPath": "classic-expansion-20261129/zhubajie-master-v1/source.png",
+        "formalOutputPath": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+        "previewPath": "classic-expansion-20261129/zhubajie-master-v1/light-dark-512.png",
+        "production": "processed",
+        "artAcceptance": "accepted",
+        "unityValidation": "not_started",
+        "variants": [
+          {
+            "id": "master-classic-xiyou-zhubajie::default",
+            "state": "default",
+            "outputPath": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+            "production": "processed",
+            "artAcceptance": "accepted",
+            "unityValidation": "not_started",
+            "actualCanvas": [
+              1344,
+              1344
+            ],
+            "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40",
+            "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-source-link.json",
+            "formalFileExists": true,
+            "actualOutputPath": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+            "mode": "RGBA",
+            "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-processing.json",
+            "qaEvidence": [
+              "qa/continuation-20261127/classic-xiyou-zhubajie-master.json",
+              "classic-expansion-20261129/zhubajie-master-v1/qa.json"
+            ],
+            "actualFileExists": true,
+            "candidateStatus": "accepted_static_master_identity",
+            "userVisualReviewPending": false,
+            "candidateBatchDate": "20261127",
+            "originalOutputPath": "delivery/characters/classic-xiyou-zhubajie/master.png",
+            "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+            "userReview": {
               "status": "confirmed",
               "reviewerType": "human_user",
               "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
@@ -72261,96 +72614,96 @@
                 "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
               }
             },
-            "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
-            "animationAccepted": false,
-            "colorSpaceVerified": false,
-            "unityValidated": false
-          },
-          "originalPackageIsPreApprovalHistoricalSnapshot": true,
-          "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
-          "generationRecordSha256": "05d02942845194ddd8e9a76fb75744ad862e8269d4005226b363f993bad10915",
-          "processingRecordSha256": "b529342b1400197dafb425cd2b57909b082494cfd91c30bd254455651b54f41f",
-          "sourceScale": 1,
-          "pivotNormalized": [
-            0.5,
-            0.5
-          ],
-          "actionRoot": null
-        }
-      ],
-      "directions": [
-        "portrait-front-three-quarter"
-      ],
-      "actions": [
-        "enter",
-        "idle",
-        "attack",
-        "hurt",
-        "exit"
-      ],
-      "gaps": [
-        "卡面与玩法定义未纳入本角色美术扩展",
-        "待Unity下一阶段接入验证",
-        "5动作仍需独立绘制关键帧、实测动画根点和用户速度验收"
-      ],
-      "plannedSourceDesignPath": "art/characters/classic-xiyou-zhubajie-master-v1.png",
-      "actualReferenceInputRecord": "records/continuation-20261127/classic-master-actual-reference-inputs.json",
-      "isProducedByBattlefieldPortraitCrop": false,
-      "gameplayCardStatus": "not_defined_by_character_art_authorization",
-      "actualOutputPath": "classic-expansion-20261129/zhubajie-master-v1/master.png",
-      "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40",
-      "actualNativeCanvas": [
-        1254,
-        1254
-      ],
-      "actualOutputCanvas": [
-        1344,
-        1344
-      ],
-      "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-source-link.json",
-      "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-processing.json",
-      "qaEvidence": [
-        "qa/continuation-20261127/classic-xiyou-zhubajie-master.json",
-        "classic-expansion-20261129/zhubajie-master-v1/qa.json"
-      ],
-      "candidateStatus": "accepted_static_master_identity",
-      "userVisualReviewPending": false,
-      "acceptanceScope": "static_character_master_identity_and_silhouette_only",
-      "userReview": {
-        "status": "confirmed",
-        "reviewerType": "human_user",
-        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
-        "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
-        "source": "user_message_in_current_chat",
-        "quote": "这 9 张新增角色母图全部通过",
-        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
-        "observedAt": "2026-11-30T12:56:08.644473+00:00",
-        "timestampEvidence": "recorded_observation_time_not_message_service_time",
-        "candidate": {
-          "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
-          "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
-        }
-      },
-      "userVisualReview": {
-        "status": "confirmed",
-        "reviewerType": "human_user",
-        "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
-        "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
-        "source": "user_message_in_current_chat",
-        "quote": "这 9 张新增角色母图全部通过",
-        "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
-        "observedAt": "2026-11-30T12:56:08.644473+00:00",
-        "timestampEvidence": "recorded_observation_time_not_message_service_time",
-        "candidate": {
-          "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
-          "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
-        }
-      },
-      "userVisualReviewStatus": "confirmed",
-      "visualReview": {
-        "at": "2026-11-30T12:56:23.763521+00:00",
-        "scope": "static_character_master_identity_and_silhouette_only",
-        "humanReview": {
+            "userVisualReview": {
+              "status": "confirmed",
+              "reviewerType": "human_user",
+              "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
+              "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
+              "source": "user_message_in_current_chat",
+              "quote": "这 9 张新增角色母图全部通过",
+              "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+              "observedAt": "2026-11-30T12:56:08.644473+00:00",
+              "timestampEvidence": "recorded_observation_time_not_message_service_time",
+              "candidate": {
+                "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+                "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+              }
+            },
+            "userVisualReviewStatus": "confirmed",
+            "visualReview": {
+              "at": "2026-11-30T12:56:23.763521+00:00",
+              "scope": "static_character_master_identity_and_silhouette_only",
+              "humanReview": {
+                "status": "confirmed",
+                "reviewerType": "human_user",
+                "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
+                "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
+                "source": "user_message_in_current_chat",
+                "quote": "这 9 张新增角色母图全部通过",
+                "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+                "observedAt": "2026-11-30T12:56:08.644473+00:00",
+                "timestampEvidence": "recorded_observation_time_not_message_service_time",
+                "candidate": {
+                  "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+                  "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+                }
+              },
+              "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+              "animationAccepted": false,
+              "colorSpaceVerified": false,
+              "unityValidated": false
+            },
+            "originalPackageIsPreApprovalHistoricalSnapshot": true,
+            "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+            "generationRecordSha256": "05d02942845194ddd8e9a76fb75744ad862e8269d4005226b363f993bad10915",
+            "processingRecordSha256": "b529342b1400197dafb425cd2b57909b082494cfd91c30bd254455651b54f41f",
+            "sourceScale": 1,
+            "pivotNormalized": [
+              0.5,
+              0.5
+            ],
+            "actionRoot": null
+          }
+        ],
+        "directions": [
+          "portrait-front-three-quarter"
+        ],
+        "actions": [
+          "enter",
+          "idle",
+          "attack",
+          "hurt",
+          "exit"
+        ],
+        "gaps": [
+          "卡面与玩法定义未纳入本角色美术扩展",
+          "待Unity下一阶段接入验证",
+          "5动作仍需独立绘制关键帧、实测动画根点和用户速度验收"
+        ],
+        "plannedSourceDesignPath": "art/characters/classic-xiyou-zhubajie-master-v1.png",
+        "actualReferenceInputRecord": "records/continuation-20261127/classic-master-actual-reference-inputs.json",
+        "isProducedByBattlefieldPortraitCrop": false,
+        "gameplayCardStatus": "not_defined_by_character_art_authorization",
+        "actualOutputPath": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+        "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40",
+        "actualNativeCanvas": [
+          1254,
+          1254
+        ],
+        "actualOutputCanvas": [
+          1344,
+          1344
+        ],
+        "generationRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-source-link.json",
+        "processingRecord": "records/continuation-20261127/classic-master-bridges/classic-xiyou-zhubajie-processing.json",
+        "qaEvidence": [
+          "qa/continuation-20261127/classic-xiyou-zhubajie-master.json",
+          "classic-expansion-20261129/zhubajie-master-v1/qa.json"
+        ],
+        "candidateStatus": "accepted_static_master_identity",
+        "userVisualReviewPending": false,
+        "acceptanceScope": "static_character_master_identity_and_silhouette_only",
+        "userReview": {
           "status": "confirmed",
           "reviewerType": "human_user",
           "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
@@ -72365,24 +72718,59 @@
             "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
           }
         },
-        "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
-        "animationAccepted": false,
-        "colorSpaceVerified": false,
-        "unityValidated": false
-      },
-      "originalPackageIsPreApprovalHistoricalSnapshot": true,
-      "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
-      "actualFileExists": true,
-      "formalFileExists": true,
-      "generationRecordSha256": "05d02942845194ddd8e9a76fb75744ad862e8269d4005226b363f993bad10915",
-      "processingRecordSha256": "b529342b1400197dafb425cd2b57909b082494cfd91c30bd254455651b54f41f",
-      "sourceScale": 1,
-      "pivotNormalized": [
-        0.5,
-        0.5
-      ],
-      "actionRoot": null,
-      "originalFormalOutputPath": "delivery/characters/classic-xiyou-zhubajie/master.png"
+        "userVisualReview": {
+          "status": "confirmed",
+          "reviewerType": "human_user",
+          "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
+          "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
+          "source": "user_message_in_current_chat",
+          "quote": "这 9 张新增角色母图全部通过",
+          "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+          "observedAt": "2026-11-30T12:56:08.644473+00:00",
+          "timestampEvidence": "recorded_observation_time_not_message_service_time",
+          "candidate": {
+            "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+            "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+          }
+        },
+        "userVisualReviewStatus": "confirmed",
+        "visualReview": {
+          "at": "2026-11-30T12:56:23.763521+00:00",
+          "scope": "static_character_master_identity_and_silhouette_only",
+          "humanReview": {
+            "status": "confirmed",
+            "reviewerType": "human_user",
+            "evidence": "records/user-reviews/classic-master-adoption/c9f07cd4d3a42e8b/classic-xiyou-zhubajie.json",
+            "evidenceSha256": "c9d42bbe71069d2a7510a74c8b1a311170bc68f69fbf5297aacc85809b72f2cb",
+            "source": "user_message_in_current_chat",
+            "quote": "这 9 张新增角色母图全部通过",
+            "questionItemId": "[\"request_user_input_async\",\"call_f6b59eded96849b285bcba9799bf7f0d\",0]",
+            "observedAt": "2026-11-30T12:56:08.644473+00:00",
+            "timestampEvidence": "recorded_observation_time_not_message_service_time",
+            "candidate": {
+              "path": "classic-expansion-20261129/zhubajie-master-v1/master.png",
+              "sha256": "9fdc47b6186cba168b730f42e3692d4545b48f59f5547df0032e5c22212dfe40"
+            }
+          },
+          "method": "Exact-nine human-user receipt, exact candidate SHA256 and independent original-package technical checks",
+          "animationAccepted": false,
+          "colorSpaceVerified": false,
+          "unityValidated": false
+        },
+        "originalPackageIsPreApprovalHistoricalSnapshot": true,
+        "originalPackageStatusNote": "Original classic-expansion-20261129 packages and reviewed overview are immutable pre-approval historical snapshots. Their pending statuses are preserved; current acceptance exists only in canonical bridge/QA/index metadata and SHA-bound human evidence. No original package bytes changed.",
+        "actualFileExists": true,
+        "formalFileExists": true,
+        "generationRecordSha256": "05d02942845194ddd8e9a76fb75744ad862e8269d4005226b363f993bad10915",
+        "processingRecordSha256": "b529342b1400197dafb425cd2b57909b082494cfd91c30bd254455651b54f41f",
+        "sourceScale": 1,
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "actionRoot": null,
+        "originalFormalOutputPath": "delivery/characters/classic-xiyou-zhubajie/master.png"
+      }
     },
     {
       "id": "master-classic-xiyou-tangsanzang",
@@ -73846,7 +74234,7 @@
       "characterMastersRequired": 81,
       "characterMastersAccepted": 81,
       "requiredActions": 411,
-      "acceptedActions": 34,
+      "acceptedActions": 52,
       "characterMastersProduced": 81,
       "characterMastersPendingUserReview": 0
     },
@@ -73866,11 +74254,15 @@
       "characterMastersRequired": 9,
       "characterMastersAccepted": 9,
       "requiredActions": 45,
-      "acceptedActions": 35,
+      "acceptedActions": 40,
       "suggestedKeyframes": 234,
       "cardArtRowsIncluded": 0,
       "characterMastersProduced": 9,
       "characterMastersPendingUserReview": 0
     }
-  }
+  },
+  "deliveryResponsibility": "art_production_exports_offline_resource_QA_only",
+  "clientIntegrationOwner": "user_on_another_computer",
+  "clientIntegrationRequiredForArtDelivery": false,
+  "deliveryScopeEvidence": "records/user-reviews/20261204/art-only-delivery-scope.json"
 }

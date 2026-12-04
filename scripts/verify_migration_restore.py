@@ -81,7 +81,9 @@ def main():
     assert byte_count == manifest['bytesExcludingManifest']
     contract = json.loads((root / 'animations/action-contract.json').read_text(encoding='utf-8-sig'))
     passed = [action for action in contract['actions'] if action.get('acceptanceStatus', '').startswith('passed_')]
-    assert len(contract['actions']) == 456 and len(passed) == 69
+    delivery_audit = json.loads((root / 'qa/current-delivery-audit.json').read_text(encoding='utf-8-sig'))
+    assert len(contract['actions']) == 456
+    assert len(passed) == delivery_audit['summary']['completeActionsAccepted']
     required = ['docs/PRIVATE-MIGRATION-20261203.md',
                 'records/user-reviews/20261203/received-six-new-actions-v21-reply.json',
                 'records/user-reviews/20261203/received-six-new-actions-v22-reply.json',
@@ -100,7 +102,7 @@ def main():
         allManifestFileSizesAndSHA256Match=not errors, requiredHandoffAndCacheAuditEvidencePresent=True,
         lfs=dict(trackedPointers=0, unresolvedWorktreePointers=0, remoteObjectFetchRequired=False,
                  reason='Repository uses ordinary Git blobs; every actual file was fetched and hashed.'),
-        submodules=0, requiredActions=456, acceptedActions=69,
+        submodules=0, requiredActions=456, acceptedActions=len(passed),
         cleanWorkingTree=clean, gameArtComplete=False, unityValidated=False)
     report.parent.mkdir(parents=True, exist_ok=True)
     report.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')

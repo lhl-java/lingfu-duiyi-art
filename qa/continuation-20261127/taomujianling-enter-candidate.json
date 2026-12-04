@@ -3,7 +3,7 @@
   "actionId": "enter",
   "recordedAt": "2026-12-03T09:49:24.169288+00:00",
   "animation": "delivery/animations/collectible-f01-minion-05/front3q/enter/animation.json",
-  "animationSha256": "8c3c00b1cacbc47a8fc6cbdcc68f94700ab74eaea69252d3817257b29ff4f9cd",
+  "animationSha256": "5e156f9b92b706c9a1129d00404e642430c6582b9de46577f546a6c2131fa94c",
   "sourceCount": 6,
   "frameCount": 6,
   "durationsMs": [
@@ -21,9 +21,9 @@
       "atMs": 240
     }
   ],
-  "status": "candidate_pending_user_review",
-  "artAcceptance": "candidate_pending_user_review",
-  "userReviewConfirmed": false,
+  "status": "accepted",
+  "artAcceptance": "accepted_2d_action_art_stage",
+  "userReviewConfirmed": true,
   "unityValidation": "not_started",
   "releaseReady": false,
   "releaseBlockerCount": 0,
@@ -273,5 +273,27 @@
   },
   "sharedInventoryModified": false,
   "actionContractModified": false,
-  "allGameArtComplete": false
+  "allGameArtComplete": false,
+  "userReview": {
+    "status": "confirmed",
+    "reviewerType": "human_user",
+    "source": "user_message_in_current_chat",
+    "quote": "7套全部通过",
+    "evidence": "records/user-reviews/20261204/anim-collectible-f01-minion-05-portrait-enter.json",
+    "evidenceSha256": "536a3d9d06b249c4ed1517b0b5371c19c7bc74d08e6e9282fade2e974931312f",
+    "observedAt": "2026-12-04T05:25:55.589900+00:00",
+    "candidate": {
+      "path": "delivery/animations/collectible-f01-minion-05/front3q/enter/atlas.png",
+      "sha256": "644fcee167b5f4ea395fd0c8c3cddc782599eca319cf577a5760fa015e9a328f"
+    },
+    "reviewedSequenceSha256": "00b64ac879c8bd2e905a5ae6182f7e12888ec4087634cf393288f9d3e9f1783c",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "preUserVisualReview": null,
+  "visualReview": {
+    "source": "user_message_in_current_chat",
+    "quote": "7套全部通过",
+    "scope": "complete_rendered_2D_keyframe_animation_art_only_not_UI_board_or_Unity"
+  },
+  "warningsRecordedBeforeUserApproval": true
 }

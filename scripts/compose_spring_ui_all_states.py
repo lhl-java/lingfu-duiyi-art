@@ -46,6 +46,20 @@ def compose(base,ornament,slot,dim):
   mask=Image.open(ROOT/MASK).convert('RGBA').resize(o.size,Image.Resampling.NEAREST)
   o=Image.alpha_composite(o,mask);o.putalpha(a)
  result=base.convert('RGBA');result.alpha_composite(o,slot[:2]);return result
+def current_theme_acceptance(identifier,state,manifest):
+ registry='records/ui-spring-theme-acceptance.json';entry=read(registry).get('states',{}).get(identifier)
+ if not entry:return None
+ assert entry['status']=='accepted_festive_composition_art'
+ assert sha(entry['file'])==entry['sha256'] and sha(entry['evidence'])==entry['evidenceSha256']
+ proof=read(entry['evidence']);assert proof['source']=='user_message_in_current_chat' and proof['explicitUserConfirmation'] is True
+ assert any(s['id']==identifier and s['file']==entry['file'] and s['sha256']==entry['sha256'] for s in proof['screens'])
+ if entry.get('layerManifest'):
+  assert entry['layerManifest']==state['layerManifest'] and entry['layerManifestSha256']==state['layerManifestSha256']
+  assert entry['compositeRGBAPixelSha256']==state['compositeRGBAPixelSha256']==manifest['compositeRGBAPixelSha256']
+ else:
+  inherited=manifest['inheritedHumanApproval'];assert inherited and inherited['file']==entry['file'] and inherited['sha256']==entry['sha256']
+ return dict(index=registry,indexSha256=sha(registry),entry=entry)
+
 def export_one(identifier,destination):
  data=read(f'{REC}/index-v1.json');s=next(e for e in data['states'] if e['id']==identifier)
  m=read(s['layerManifest']);assert sha(s['layerManifest'])==s['layerManifestSha256'];assert sha(m['base']['file'])==m['base']['sha256']
@@ -54,11 +68,13 @@ def export_one(identifier,destination):
  assert pixelsha(result)==m['compositeRGBAPixelSha256']
  target=Path(destination).resolve();assert target.is_relative_to(ROOT) and not target.exists(),'Use a new file inside this project'
  target.parent.mkdir(parents=True,exist_ok=True);result.save(target)
+ acceptance=current_theme_acceptance(identifier,s,m)
  write(str(target.relative_to(ROOT)).replace('\\','/')+'.processing.json',dict(operation='full1920_export_from_verified_festive_layer_manifest',
   file=str(target.relative_to(ROOT)).replace('\\','/'),sha256=hashlib.sha256(target.read_bytes()).hexdigest(),canvas=[1920,1080],
   layerManifest=s['layerManifest'],layerManifestSha256=sha(s['layerManifest']),newImageGeneration=False,
   derivedFrom=[dict(path=m['base']['file'],sha256=m['base']['sha256']),dict(path=ORNAMENT,sha256=m['ornament']['sha256'])]+([dict(path=MASK,sha256=sha(MASK))] if m['maskAppliedToOrnamentRGB'] else []),
-  themeArtAcceptance=m['themeArtAcceptance'],baseArtAcceptance=m['baseArtAcceptance'],unityValidation='not_started'))
+  themeArtAcceptance=acceptance['entry']['status'] if acceptance else m['themeArtAcceptance'],
+  themeAcceptanceEvidence=acceptance,baseArtAcceptance=m['baseArtAcceptance'],unityValidation='not_started'))
  print(json.dumps(dict(exported=str(target),state=identifier,pixelHashVerified=True),ensure_ascii=False))
 
 def main():

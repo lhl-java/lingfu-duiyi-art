@@ -207,7 +207,7 @@ def main():
             if publication.get('migrationBackup'):
                 if (publication['repository'] != 'https://github.com/luyuan-cpp/lingfu-duiyi-art-backup'
                     or publication['visibility'] != 'private'
-                    or publication['branch'] != 'migration/lingfu-art-20261203'):
+                    or not re.fullmatch(r'migration/lingfu-art-\d{8}', publication['branch'])):
                     raise ValueError('Migration publication target differs from explicit authorization')
                 authorization = read_json(publication['visibilityEvidence'])
                 if (authorization['target'] != publication['repository']

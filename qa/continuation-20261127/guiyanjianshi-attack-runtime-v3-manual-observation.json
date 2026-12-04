@@ -1,0 +1,46 @@
+{
+  "motionObservation": "已实看原生六帧明暗contact：准备时左手触剑柄；蓄力左手紧握原剑柄并短拔出银刃；第3帧左手向前右短刺、左髋空鞘；第4帧单剑向右下随势；第5帧银刃部分回鞘；第6帧佩剑全入鞘，左手恢复空手。右手六帧始终握包带，唯一挎包/铺盖卷/棕马尾与青云围巾完整，未换持侧或新增道具。第2帧v1灰wash被保留排除，实际imagegen定向透明返修为v2后入选。",
+  "rootObservation": "实际查看1:1靴底grid：左soleY1222/1222/1223/1221/1220/1221，右1205/1206/1205/1204/1203/1205；母图exclusive Y1221/1202。同一bottom7px proxy母图左467/右793.5，六帧左467/465.5/466.5/467/467/467，右797/794.5/795/797/794.5/795.5。相对本次母图同法测量X最大3.5px、Y最大4px。角色冻结native root[630.5,1221]→[675.5,1266]原样；无平移缩放镜像warp或脚底吸附。",
+  "warnings": [
+    {
+      "id": "original_speed_attack_requires_human_review",
+      "severity": "review_required",
+      "note": "未使用GUI实看640ms原速；100/140/70/90/100/140ms与hit@240ms需用户审核。准备/蓄力/打击表情变化请连看。"
+    },
+    {
+      "id": "compact_blade_and_scabbard_followthrough_review",
+      "severity": "review_required",
+      "note": "第3→4帧银刃投影角度、空鞘角度及左袖/红穗变化，第4→5回鞘需原速和128像素目验。六帧静态已实看，单剑/单鞘数量正确，不代表整段已通过。"
+    }
+  ],
+  "entityId": "collectible-f01-minion-06",
+  "actionId": "attack",
+  "recordedAt": "2026-12-04T05:51:35.780014+00:00",
+  "actuallyInspectedNativeContactAndBootGrid": true,
+  "viewTool": "tools.view_image",
+  "inspectedFiles": [
+    "qa/continuation-20261127/guiyanjianshi-attack-runtime-v3-native-contact.png",
+    "qa/continuation-20261127/guiyanjianshi-attack-runtime-v3-native-foot-grid.png"
+  ],
+  "sourceAnchorTopLeft": [
+    630.5,
+    1221
+  ],
+  "anchorTopLeft": [
+    675.5,
+    1266
+  ],
+  "sharedRootRegistration": "records/continuation-20261127/guiyanjianshi-registration-plan.json",
+  "sharedRootRegistrationSha256": "c9a0916400a9fb7e7febb7069a48c71b2abbde9bf9d09b96f0024725eadabbdd",
+  "originalSpeedPlaybackActuallyViewed": false,
+  "status": "candidate_pending_user_review",
+  "userReviewConfirmed": false,
+  "unityValidation": "not_started",
+  "releaseReady": false,
+  "postPackageContactsActuallyViewed": true,
+  "postPackageViewTool": "tools.view_image",
+  "postPackageInspectedFiles": [
+    "delivery/animations/collectible-f01-minion-06/front3q/attack/previews/contact-light-dark.png",
+    "delivery/animations/collectible-f01-minion-06/front3q/attack/previews/contact-128-light-dark.png"
+  ]
+}
