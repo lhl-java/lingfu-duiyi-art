@@ -102,11 +102,18 @@ def sha256(content):
     return hashlib.sha256(content).hexdigest()
 
 
-def reachable_objects(commit, excluded=None):
-    command = ['rev-list', '--objects', '--no-object-names', commit]
+def reachable_objects(commit, excluded=None, allow_missing_blobs=False):
+    command = ['rev-list', '--objects', '--no-object-names']
+    if allow_missing_blobs:
+        # This source checkout fetched only remote overlay metadata. Its full
+        # blobs are independently restored from that already verified private
+        # branch, rather than needlessly downloaded and uploaded once again.
+        command.append('--missing=print')
+    command.append(commit)
     if excluded is not None:
         command.append('^' + excluded)
-    result = set(git(*command).decode('ascii').splitlines())
+    lines = git(*command).decode('ascii').splitlines()
+    result = {line.removeprefix('?') if allow_missing_blobs else line for line in lines}
     if not result or any(not HEX.fullmatch(oid) for oid in result):
         raise ValueError('Invalid or empty reachable Git object set.')
     return result
@@ -116,7 +123,7 @@ def recovery_pack(target, payload_oids):
     # An overwritten blob can still be required by an earlier target parent.
     # Include every such historical object absent from the restoration layers.
     baseline = reachable_objects(PUBLIC_BASE)
-    older_overlay = reachable_objects(OVERLAY_PARENT)
+    older_overlay = reachable_objects(OVERLAY_PARENT, allow_missing_blobs=True)
     target_objects = reachable_objects(target)
     target_range = reachable_objects(target, PUBLIC_BASE)
     if target_range != target_objects - baseline:
