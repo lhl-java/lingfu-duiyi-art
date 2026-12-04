@@ -1,0 +1,51 @@
+name: Verify latest Lingfu private migration restore
+on:
+  push:
+    branches: ['migration/lingfu-art-20261203']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  independent-restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          path: overlay
+          persist-credentials: false
+      - name: Restore exact project using only remote backup data
+        run: python3 overlay/restore-latest.py "$RUNNER_TEMP/lingfu-latest-restored" --receipt "$RUNNER_TEMP/lingfu-latest-verification.json"
+      - name: Record successful independent verification on a new branch
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd overlay
+          mkdir -p verification
+          cp "$RUNNER_TEMP/lingfu-latest-verification.json" verification/latest-independent-restore.json
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          path = Path('verification/latest-independent-restore.json')
+          data = json.loads(path.read_text())
+          assert data['allManifestFileSizesAndSHA256Match'] and not data['errors']
+          assert data['restorationTransport']['latestOverlayCommit'] == os.environ['GITHUB_SHA']
+          data['githubActionsRun'] = os.environ['GITHUB_SERVER_URL'] + '/' + os.environ['GITHUB_REPOSITORY'] + '/actions/runs/' + os.environ['GITHUB_RUN_ID']
+          path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n')
+          readme = Path('README.md')
+          readme.write_text(readme.read_text() + '\n## 最新独立恢复验证已通过\n\n'
+              + '完整项目提交：`' + data['commit'] + '`。\n\n'
+              + '私有增量提交：`' + os.environ['GITHUB_SHA'] + '`。\n\n'
+              + '实际逐字节核对 ' + str(data['filesChecked']) + ' 份文件，共 '
+              + str(data['bytesChecked']) + ' 字节，错误数 0。Git 对象完整、fsck 通过，无 LFS 指针或子模块缺项。\n\n'
+              + '证据：`verification/latest-independent-restore.json`；运行：' + data['githubActionsRun']
+              + '\n\n本分支包含完整恢复交接和已验证回执。游戏美术仍为制作检查点，尚未整款终验；C 盘清理由总控统一协调。\n')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md verification/latest-independent-restore.json
+          git commit -m 'Record independent recovery verification of latest artwork checkpoint'
+          git -c 'credential.helper=!f() { echo username=x-access-token; echo password="$GITHUB_TOKEN"; }; f' push origin "HEAD:refs/heads/migration/lingfu-art-20261203-verified-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"

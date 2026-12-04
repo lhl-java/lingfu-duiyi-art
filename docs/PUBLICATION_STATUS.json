@@ -10,7 +10,7 @@
   "unityIntegrationComplete": false,
   "publicationIsFullArtAcceptance": false,
   "manifest": "PUBLICATION_MANIFEST.json",
-  "receiptLocalPath": "records/migration-20261203/remote-recovery-verification.json",
+  "receiptLocalPath": "verification/latest-independent-restore.json in the independently generated verification branch; exact branch is reported after recovery succeeds",
   "authorization": "User explicitly supplied this existing owner-verified private migration repository and requested complete upload plus independent recovery verification.",
   "initialAuthorization": {
     "authorizedAt": "2026-11-06",
@@ -18,15 +18,23 @@
     "authorization": "User requested separate corresponding-account repositories, chose lhl-java, and accepted private repositories named after each game."
   },
   "visibilityEvidence": "records/continuation-20261127/PRIVATE-MIGRATION-20261203-authorization.json",
-  "visibilityVerifiedAt": null,
+  "visibilityVerifiedAt": "2026-12-04T01:29:43.774292+00:00",
   "migrationBackup": true,
   "localBackupRemote": "migration-private",
-  "visibilityVerificationSource": "Repository-owner verification explicitly relayed in the current user delegation; no independent API visibility result claimed.",
+  "visibilityVerificationSource": "records/migration-20261203/private-repository-owner-verification.json",
   "historicalPublicRepository": {
     "url": "https://github.com/lhl-java/lingfu-duiyi-art",
     "lastVerifiedCommit": "23a28e373d525870bc2a073d26b6caae26573eaa",
     "originalStatusArchive": "records/continuation-20261127/publication-status-before-private-migration-20261203.json"
   },
   "handoff": "docs/PRIVATE-MIGRATION-20261203.md",
-  "productionSuspended": true
+  "productionSuspended": true,
+  "transport": "pinned_public_baseline_plus_private_frozen_overlay_and_latest_delta",
+  "recoveryDependencies": {
+    "publicBaselineRepository": "https://github.com/lhl-java/lingfu-duiyi-art",
+    "publicBaselineCommit": "23a28e373d525870bc2a073d26b6caae26573eaa",
+    "privateFrozenOverlayCommit": "7a201dd1dd6bb4884f8ffdb358a4c8ed912809ee",
+    "frozenProjectCommit": "df4aa7a9ae4252edb01666f34acde6a3747ab431",
+    "latestOverlayRestoreScript": "restore-latest.py"
+  }
 }

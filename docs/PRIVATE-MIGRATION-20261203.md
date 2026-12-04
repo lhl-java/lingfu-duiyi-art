@@ -6,7 +6,7 @@
 
 - 原工作目录：`E:\work\lingfu-duiyi-art`。建议新电脑恢复到相同目录；大多数脚本由自身位置求项目根，但部分旧运输脚本明确限定此路径。
 - 本次获准私有备份：`https://github.com/luyuan-cpp/lingfu-duiyi-art-backup`。
-- 本窗口独立分支：`migration/lingfu-art-20261203`。私有库中其他 `codex/` 迁移分支属于已有备份，不能覆盖；默认分支不一定是本窗口分支。
+- 本窗口独立增量分支：`migration/lingfu-art-20261203`。它继承已验证私有 overlay `7a201dd1dd6bb4884f8ffdb358a4c8ed912809ee`，保存最新差分和重建元数据；恢复后得到完整项目，不能把 overlay 本身当成游戏项目。私有库中其他 `codex/` 迁移分支及默认分支均不覆盖。
 - 当前机器新增本地远端名 `migration-private`，SSH 地址为 `ssh://git@ssh.github.com:443/luyuan-cpp/lingfu-duiyi-art-backup.git`。不要运行无远端名称的旧公开上传脚本。
 - 历史公开库 `https://github.com/lhl-java/lingfu-duiyi-art` 的最后核验提交为 `23a28e373d525870bc2a073d26b6caae26573eaa`；本轮后续素材和迁移稿未继续推向该公开库。旧公开发布证据保留在历史记录中。
 - 用户提供的私有迁移授权：`records/continuation-20261127/PRIVATE-MIGRATION-20261203-authorization.json`。本次保留原正常 Git 历史，不强推、不重置历史，不发布到旧公开仓库。
@@ -57,17 +57,20 @@
 
 ## 恢复与验证
 
-在 E 盘新目录从私有远端完整克隆，不借用旧工作树的 objects／alternates，不用 `--shared`：
+完整历史从旧机器上传的首段连续三次失败，私有目标分支尚未由该方案建立；改用用户明确允许的“已验证冻结备份＋最新差分”。冻结项目为 `df4aa7a9ae4252edb01666f34acde6a3747ab431`（树 `768a14d8c343e19241b7fbf0479edda56eb53ad1`），私有冻结 overlay 为 `7a201dd1dd6bb4884f8ffdb358a4c8ed912809ee`，公开固定历史基线为 `23a28e373d525870bc2a073d26b6caae26573eaa`。此前冻结独立验证：https://github.com/luyuan-cpp/lingfu-duiyi-art-backup/actions/runs/47148240113 。该旧验证不能代替本次最新差分验证。
+
+在 E 盘两个全新目录恢复，不借用旧机器工作树的 objects／alternates，不用 `--shared`：
 
 ```powershell
-git clone --config core.autocrlf=false --single-branch --branch migration/lingfu-art-20261203 https://github.com/luyuan-cpp/lingfu-duiyi-art-backup.git E:\work\lingfu-duiyi-art
-Set-Location E:\work\lingfu-duiyi-art
+git clone --config core.autocrlf=false --single-branch --branch migration/lingfu-art-20261203 https://github.com/luyuan-cpp/lingfu-duiyi-art-backup.git E:\work\lingfu-duiyi-overlay
+python E:\work\lingfu-duiyi-overlay\restore-latest.py E:\work\lingfu-duiyi-restored --receipt E:\work\lingfu-duiyi-latest-verification.json
+Set-Location E:\work\lingfu-duiyi-restored
 git rev-parse HEAD
-git fsck --full
-git lfs ls-files
 ```
 
 需要 SSH 时用 `ssh://git@ssh.github.com:443/luyuan-cpp/lingfu-duiyi-art-backup.git`。本次旧机器 DNS/代理存在故障，曾用单次命令指定实时查得 IP，并以 `HostKeyAlias=github.com`、`StrictHostKeyChecking=yes` 校验已有主机指纹。IP 会变化，不应当作永久配置；不关闭 TLS／SSH 主机校验，不把私钥、token 或用户 `.ssh` 配置放进项目。
+
+旧机器的 USB 无线网卡接口索引在迁移期间发生变化，不能永久写死。`scripts/migration_ssh_tcp_connect.py` 可按单进程环境变量 `LINGFU_MIGRATION_AUTO_PHYSICAL=1` 查询当前有网关的接口，为该连接选择出口并转发不落盘的 SSH 字节流。它只用 Python 标准库，不依赖其他项目脚本，不修改全局代理、VPN、路由表或 SSH 配置。正常网络不需要该桥接。`push_private_migration_ancestors.py --tcp-bridge --auto-physical` 是此前完整祖先运输方案的历史工具；本次目标已改为 overlay 继承链，不应对增量分支运行该祖先脚本。后续 Git 操作仍可单进程使用桥接，始终保留主机指纹校验。
 
 本项目没有 `.gitmodules`，无子模块。当前无 `.gitattributes`、`git lfs ls-files` 为零，素材为实际普通 Git blob；保留既有设置，未把指针检查冒充大文件取回验证。恢复检查必须逐文件比对 `PUBLICATION_MANIFEST.json` 的路径、字节数和 SHA-256，并核对全部引用、原图、待审稿、交接文件，不只看文件名或指针。
 
@@ -82,3 +85,7 @@ git lfs ls-files
 首次字节比较曾把仅存 C 的听风剑童旧缓存误称为“找回原图”；进一步 PNG 解码证实它已全零损坏，初版审计保留作修正前历史，当前报告明确有效原图恢复数为 0。损坏原字节保存在 `migration-recovery-20261203/corrupt-codex-cache-evidence/4d91c0c6fba2f8fb-exec-28c78c17-f533-49c8-b6af-e3368d262ccf.bin` 及来源记录中，不作为可用图片、生成成功或验收。项目当前采用的听风剑童源图和交付帧仍有效，并与已保存基线字节一致。
 
 本项目 `.work` 的运输索引、旧状态、临时路径表和日志以及 `__pycache__` 为可重建或已有正式回执替代的工作缓存，不进入 GitHub；目录、大小及排除理由另列迁移审计。尚无远端验证前，保留旧工作树、原聊天和 C 盘唯一素材，不自行归档、重建聊天或清理文件。
+
+最新 overlay 的 `latest/restore.json` 固定完整项目提交、树、逐文件差分 SHA-256、元数据 pack SHA 和完整发布清单 SHA。`restore-latest.py` 先按固定旧脚本恢复并验证冻结提交，再在自己新建的恢复目录检出最新精确提交，逐文件验证整款已保存成果。删除清单只用于该新目录的目标树，不修改旧项目和冻结分支。公开基线是明确恢复依赖，当前私有库并非仅一次 clone 就得到完整项目。
+
+最新分支自带独立 GitHub Actions 恢复验证：新的 runner 仅从 GitHub 取回公开固定历史和私有 overlay，核对所有材料实际字节及完整 Git 对象；成功报告保存到全新 `migration/lingfu-art-20261203-verified-<run>-<attempt>` 分支的 `verification/latest-independent-restore.json`。只有实际取回并核对该成功报告后，才能回报最新远端已验真；本交接写入时该验证尚待执行。

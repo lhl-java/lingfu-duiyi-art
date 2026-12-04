@@ -53,6 +53,10 @@ def main():
     assert manifest['visibility'] == 'private'
     files = manifest['files']
     assert len(files) == manifest['fileCountExcludingManifest']
+    listed = [entry['path'] for entry in files]
+    tracked = {name.decode('utf-8') for name in git('ls-files', '-z').split(b'\0') if name}
+    assert len(set(listed)) == len(listed), 'Publication manifest contains duplicate paths.'
+    assert tracked == set(listed) | {'PUBLICATION_MANIFEST.json'}, 'Manifest must cover every tracked file.'
     errors = []
     byte_count = 0
     for entry in files:
@@ -66,7 +70,7 @@ def main():
         digest = hashlib.sha256()
         with path.open('rb') as stream:
             prefix = stream.read(200)
-            if prefix.startswith(b'version https://git-lfs.github.com/spec/v1\n'):
+            if prefix.startswith(b'version https://git-lfs.github.com/spec/v1'):
                 errors.append(dict(path=str(rel), error='unresolved_lfs_pointer'))
             digest.update(prefix)
             for chunk in iter(lambda: stream.read(1024 * 1024), b''):
